@@ -63,19 +63,18 @@ final class SmokeTests: XCTestCase {
         tap(app.buttons.containing(NSPredicate(format: "label CONTAINS '1 paragraf oku'")).firstMatch, "Paragraf satırı")
         XCTAssertTrue(app.staticTexts["HEALTH SCIENCES · READING 01"].waitForExistence(timeout: 10))
         shot("05-paragraf")
-        let link = app.links["evidence"]
-        if link.waitForExistence(timeout: 5) {
-            let start = Date()
-            link.tap()
-            XCTAssertTrue(app.buttons["Kelime kartının tamamı"].waitForExistence(timeout: 5), "Kelime paneli")
-            print("Kelime paneli açılma süresi (UI testi, üst sınır): \(Date().timeIntervalSince(start)) s")
-            shot("06-kelime-paneli")
-            app.buttons["Kelime kartının tamamı"].tap()
-            XCTAssertTrue(app.staticTexts["Kalıplar"].waitForExistence(timeout: 5) || app.staticTexts["KALIPLAR"].exists)
-            shot("07-kelime-karti")
-            app.navigationBars.buttons.element(boundBy: 0).tap()
-            tap(app.buttons["Kapat"], "Paneli kapat")
-        }
+        let chip = app.buttons["peek-evidence"]
+        if !chip.waitForExistence(timeout: 3) || !chip.isHittable { app.swipeUp() }
+        let start = Date()
+        tap(chip, "Kelime düğmesi")
+        XCTAssertTrue(app.buttons["Kelime kartının tamamı"].waitForExistence(timeout: 5), "Kelime paneli")
+        print("Kelime paneli açılma süresi (UI testi, üst sınır): \(Date().timeIntervalSince(start)) s")
+        shot("06-kelime-paneli")
+        app.buttons["Kelime kartının tamamı"].tap()
+        XCTAssertTrue(app.staticTexts["Kalıplar"].waitForExistence(timeout: 5) || app.staticTexts["KALIPLAR"].exists)
+        shot("07-kelime-karti")
+        app.navigationBars["evidence"].buttons.element(boundBy: 0).tap()
+        tap(app.buttons["Kapat"], "Paneli kapat")
 
         // Anlama soruları (FR-05).
         tap(app.buttons["Anlama sorularına geç"], "Sorulara geç")

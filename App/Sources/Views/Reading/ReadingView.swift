@@ -38,6 +38,7 @@ struct ReadingView: View {
                         sentenceView(index: index, sentence: sentence)
                     }
                 }
+                targetWordList
                 NavigationLink {
                     ComprehensionView(paragraph: paragraph)
                 } label: {
@@ -62,7 +63,7 @@ struct ReadingView: View {
             NavigationStack {
                 WordPeekView(word: word)
             }
-            .presentationDetents([.fraction(0.4), .large])
+            .presentationDetents([.medium, .large])
             .presentationDragIndicator(.visible)
         }
         .toolbar {
@@ -89,6 +90,33 @@ struct ReadingView: View {
             }
         }
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Paragraftaki hedef kelimeler: metin içi bağlantılara ek olarak VoiceOver ile de kolay erişim.
+    private var targetWordList: some View {
+        var seen = Set<String>()
+        let words = paragraph.targets.compactMap { t -> Word? in
+            guard seen.insert(t.wordID).inserted else { return nil }
+            return model.content.wordsByID[t.wordID]
+        }
+        return VStack(alignment: .leading, spacing: 8) {
+            Text("Bu paragraftaki kelimeler")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.secondary)
+            FlowLayout {
+                ForEach(words) { word in
+                    Button {
+                        peekWord = word
+                    } label: {
+                        Chip(text: word.word)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("peek-\(word.word)")
+                    .accessibilityHint(word.primaryMeaning)
+                }
+            }
+        }
+        .padding(.top, 8)
     }
 
     private func sentenceView(index: Int, sentence: Bilingual) -> some View {
@@ -166,16 +194,14 @@ struct WordPeekView: View {
                     SpeakButton(text: word.word)
                 }
                 Text(word.meanings.joined(separator: ", ")).font(.title3)
-            }
-            if let pattern = word.patterns.first {
-                Section("Kalıp") {
+                if let pattern = word.patterns.first {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(pattern.en).font(.headline)
                         Text(pattern.tr).foregroundStyle(.secondary)
                     }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel("Kalıp: \(pattern.en), \(pattern.tr)")
                 }
-            }
-            Section {
                 NavigationLink("Kelime kartının tamamı") { WordCardView(word: word) }
             }
         }
