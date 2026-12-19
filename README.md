@@ -1,1 +1,63 @@
-# exam
+# Akademik Kelime (çalışma adı)
+
+YDS ve YÖKDİL adayları için akademik kelime ve okuma uygulaması (iPhone ve iPad, iOS 17+).
+Her gün kısa bir akademik paragraf: **Oku → Keşfet → Anla → Test et → Tekrar et.**
+Hesap yok, reklam yok, içerik tamamen çevrimdışı; ilerleme iCloud ile eşitlenir.
+
+İş analizi: [`docs/is-analizi.md`](docs/is-analizi.md) · Gereksinim/test eşlemesi: [`docs/GEREKSINIM_ESLEME.md`](docs/GEREKSINIM_ESLEME.md) · Yayın kontrolü: [`docs/YAYIN_KONTROL.md`](docs/YAYIN_KONTROL.md)
+
+## Yapı
+
+| Klasör | İçerik |
+| --- | --- |
+| `Packages/VocabCore` | Platformdan bağımsız iş mantığı (Swift paketi): günlük plan, aralıklı tekrar, seviye testi, alıştırma üretimi, ücretsiz/ücretli erişim, eşitleme birleştirme, fotoğraf metni işleme, içerik doğrulayıcı. Linux'ta da derlenir ve test edilir. |
+| `App/Sources` | SwiftUI uygulaması: SwiftData (CloudKit) modelleri, `AppModel`, StoreKit 2, bildirim, Vision/NaturalLanguage/Translation, ekranlar. |
+| `Widget/Sources` | WidgetKit uzantısı (küçük ve orta boy). |
+| `Content` | Uygulamayla gelen salt okunur içerik: bölüm başına bir JSON (`saglik`, `fen`, `sosyal`, `yds`). |
+| `tools` | İçerik araçları (seviye testi taslak soru üretici). |
+| `project.yml` | XcodeGen proje tanımı (`.xcodeproj` depoda tutulmaz). |
+
+## Mac olmadan derleme
+
+Mac olmadığı için derleme GitHub Actions'ta yapılır (`.github/workflows/ci.yml`):
+
+1. **Linux:** `VocabCore` testleri ve içerik doğrulama (`swift test`).
+2. **macOS 15 / Xcode 16:** `xcodegen generate`, ardından uygulama + widget hem simülatör hem cihaz (`generic/platform=iOS`) için imzasız derlenir; paket içinde `Content/` ve widget uzantısının bulunduğu kontrol edilir.
+
+Cihaza yükleme ve App Store'a gönderim imza gerektirir. Bunun için iki yol var:
+- **Xcode Cloud** (App Store Connect üzerinden, Mac gerektirmez) — `project.yml`'den üretilen projeyi kullanmak için `ci_scripts/ci_post_clone.sh` ile `xcodegen generate` çalıştırılır.
+- **GitHub Actions + imza sırları** — dağıtım sertifikası ve profil sırlara eklenip `xcodebuild archive` / `altool` adımı eklenir.
+
+Yerelde (Mac'te) çalışmak için: `brew install xcodegen && xcodegen generate && open AkademikKelime.xcodeproj`.
+
+## Çekirdek testleri yerelde
+
+```bash
+cd Packages/VocabCore && swift test
+# Swift kurulu değilse:
+docker run --rm -v "$PWD":/src -w /src/Packages/VocabCore swift:5.10-jammy swift test
+```
+
+## İçerik
+
+Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` alanlarını içerir. Kurallar
+(`ContentValidator`, testlerde otomatik çalışır):
+
+- Kimlikler kalıcıdır ve bütün dosyalarda tekildir; düzeltmede kimlik değişmez.
+- Her kelimede 1–2 kalıp, örnek cümle (kelime cümlede geçmeli) ve Türkçe çeviri; paragraf + örnek + kalıplar en az 3 bağlam.
+- Paragraf 80–120 kelime, 10–15 hedef kelime (öneri), cümle cümle çeviri, tam olarak 3 soru (ana fikir, çıkarım, bağlam).
+- Sorular 5 şıklı, Türkçe açıklamalı; bağlam sorusu paragraftaki bir hedef kelimeye bağlı.
+- Seviye testi için her bölümde 7 temel, 7 akademik, 6 alan sorusu.
+- Her kayıtta `approved` alanı kontrolcü onayını tutar; yayın öncesi `ContentValidator.validate(_, requireApproval: true)` hatasız olmalı.
+
+Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
+
+Depodaki içerik **tohum içeriktir** (bölüm başına 21–24 kelime, 2 paragraf, 6 anlama sorusu, 20 seviye sorusu); şemayı,
+kuralları ve uygulama akışını göstermek içindir. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
+ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
+
+## Yer tutucular (yayından önce değişmeli)
+
+- Paket kimliği `com.example.akademikkelime`, iCloud kapsayıcısı, App Group ve ürün kimlikleri (`StoreProductID`).
+- Hata bildirimi adresi (`ErrorReport.recipient`), gizlilik ve kullanım şartları adresleri (`LegalLinks`).
+- Uygulama adı ve simgesi (açık soru).

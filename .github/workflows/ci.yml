@@ -48,6 +48,27 @@ jobs:
           ls "$APP/PlugIns"
           test -f "$APP/Content/saglik.json"
           test -d "$APP/PlugIns/AkademikKelimeWidget.appex"
+      - name: UI duman testi (iPhone ve iPad simülatörü)
+        run: |
+          set -o pipefail
+          IPHONE=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k,v in sorted(d.items(), reverse=True) if 'iOS' in k for x in v if x['name'].startswith('iPhone 16')))")
+          IPAD=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k,v in sorted(d.items(), reverse=True) if 'iOS' in k for x in v if x['name'].startswith('iPad Air')))")
+          xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime \
+            -destination "id=$IPHONE" -destination "id=$IPAD" \
+            -derivedDataPath build -resultBundlePath UITests.xcresult \
+            CODE_SIGNING_ALLOWED=NO test | tee uitest.log | grep -E "error:|Test Case|TEST|Kelime paneli" || true
+          grep -q "TEST SUCCEEDED" uitest.log
+      - name: Ekran görüntülerini çıkar
+        if: always()
+        run: |
+          mkdir -p screenshots
+          test -d UITests.xcresult && xcrun xcresulttool export attachments --path UITests.xcresult --output-path screenshots || true
+          ls screenshots | head -80
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: screenshots
       - name: VocabCore testleri (macOS)
         working-directory: Packages/VocabCore
         run: swift test
@@ -58,3 +79,4 @@ jobs:
           path: |
             build.log
             device.log
+            uitest.log

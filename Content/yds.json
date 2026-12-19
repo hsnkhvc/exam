@@ -956,13 +956,13 @@
       "paragraph": "yds-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Several explanations exist for how children learn language, and interaction plays an important role.",
         "Children cannot learn a language without formal instruction.",
         "Linguists have agreed on a single theory of language learning.",
-        "Adults learn languages faster than children.",
-        "Hearing more words slows down language learning."
+        "Several explanations exist for how children learn language, and interaction plays an important role.",
+        "Hearing more words slows down language learning.",
+        "Adults learn languages faster than children."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Metin çocukların dil edinimine ilişkin farklı açıklamaları sunar ve etkileşimin önemini vurgular.",
       "approved": false
     },
@@ -972,13 +972,13 @@
       "paragraph": "yds-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "a child who rarely talks with adults may develop language more slowly",
-        "formal lessons are the main source of first-language learning",
-        "the quality of interaction has no effect on learning",
         "children are born knowing every word of their language",
-        "linguists are no longer interested in language acquisition"
+        "formal lessons are the main source of first-language learning",
+        "linguists are no longer interested in language acquisition",
+        "a child who rarely talks with adults may develop language more slowly",
+        "the quality of interaction has no effect on learning"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Yetişkinlerin karşılık vermesi dikkati ve başarıyı artırıyorsa, az etkileşim kuran bir çocuk daha yavaş gelişebilir.",
       "approved": false
     },
@@ -988,13 +988,13 @@
       "paragraph": "yds-p001",
       "text": "The word 'sustain' in the passage is closest in meaning to ___.",
       "options": [
+        "obtain",
         "maintain",
         "reveal",
         "require",
-        "decline",
-        "obtain"
+        "decline"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'sustain attention' dikkati sürdürmek anlamındadır; en yakın seçenek 'maintain'.",
       "approved": false,
       "word": "yds-0018"
@@ -1005,13 +1005,13 @@
       "paragraph": "yds-p002",
       "text": "What is the passage mainly about?",
       "options": [
-        "Many species are declining, mainly because of habitat loss, and protecting them needs careful planning.",
         "Satellite images are the best way to protect animals.",
-        "Farming has no effect on wildlife.",
+        "Climate is the only cause of species loss.",
         "Protected areas always fail.",
-        "Climate is the only cause of species loss."
+        "Many species are declining, mainly because of habitat loss, and protecting them needs careful planning.",
+        "Farming has no effect on wildlife."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin türlerin yaşam alanı kaybı nedeniyle azaldığını ve korumanın uzun vadeli planlama gerektirdiğini anlatır.",
       "approved": false
     },
@@ -1021,13 +1021,13 @@
       "paragraph": "yds-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "small protected areas with little funding may fail to protect species",
-        "species decline has stopped in recent years",
-        "researchers do not use field observations",
         "short-term solutions are enough for conservation",
-        "human activity always helps wildlife"
+        "human activity always helps wildlife",
+        "species decline has stopped in recent years",
+        "small protected areas with little funding may fail to protect species",
+        "researchers do not use field observations"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Korunan alanlar ancak büyük ve yeterince fonlanmışsa işe yarıyorsa, küçük ve az fonlu alanlar başarısız olabilir.",
       "approved": false
     },
@@ -1039,8 +1039,8 @@
       "options": [
         "sufficient",
         "common",
-        "protected",
         "alarming",
+        "protected",
         "crucial"
       ],
       "answer": 0,

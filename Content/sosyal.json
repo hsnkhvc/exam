@@ -838,9 +838,9 @@
       "options": [
         "Urbanization changed family structures and brought both benefits and social challenges.",
         "Rural life is always better than city life.",
-        "Families in cities have more children than before.",
+        "Migration to cities has stopped completely.",
         "Economic growth has ended loneliness in cities.",
-        "Migration to cities has stopped completely."
+        "Families in cities have more children than before."
       ],
       "answer": 0,
       "explanation": "Metin kentleşmenin aile yapısını değiştirdiğini, fırsatlarla birlikte yalnızlık gibi sorunlar getirdiğini anlatır.",
@@ -852,13 +852,13 @@
       "paragraph": "sos-p001",
       "text": "The author suggests that ___.",
       "options": [
-        "economic growth alone may not solve the problem of loneliness in cities",
         "urban residents earn less than rural residents",
+        "people in cities marry earlier than before",
         "extended families are growing in crowded cities",
-        "public policy should ignore community networks",
-        "people in cities marry earlier than before"
+        "economic growth alone may not solve the problem of loneliness in cities",
+        "public policy should ignore community networks"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Gelirler yükselse de yalnızlık sürdüğü için yazar yalnızca büyümeye odaklanmanın yetmeyeceğini ima eder.",
       "approved": false
     },
@@ -868,13 +868,13 @@
       "paragraph": "sos-p001",
       "text": "The word 'perspective' in the passage is closest in meaning to ___.",
       "options": [
-        "viewpoint",
         "population",
-        "income",
         "policy",
+        "income",
+        "viewpoint",
         "growth"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'From a sociological perspective' sosyolojik bir bakış açısından demektir; en yakın anlam 'viewpoint'.",
       "approved": false,
       "word": "sos-0009"
@@ -885,13 +885,13 @@
       "paragraph": "sos-p002",
       "text": "What is the passage mainly about?",
       "options": [
-        "Unequal access to university has financial, cultural and personal causes.",
-        "Scholarships have completely solved educational inequality.",
         "Teachers are the only reason for poverty.",
+        "Scholarships have completely solved educational inequality.",
         "Most children from low-income families attend university.",
+        "Unequal access to university has financial, cultural and personal causes.",
         "Survey data about education are unreliable."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin üniversiteye erişimdeki eşitsizliğin maddi, kültürel ve kimlikle ilgili nedenlerini tartışır.",
       "approved": false
     },
@@ -901,13 +901,13 @@
       "paragraph": "sos-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "scholarships alone are not enough to reduce educational inequality",
-        "students who feel they belong are more likely to leave early",
         "financial barriers have no effect on education",
         "welfare programmes have made schools unnecessary",
+        "scholarships alone are not enough to reduce educational inequality",
+        "students who feel they belong are more likely to leave early",
         "sociologists agree on a single explanation"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Son cümle eşitsizliği azaltmanın burstan fazlasını gerektirdiğini söyler; yani burs tek başına yetmez.",
       "approved": false
     },
@@ -918,10 +918,10 @@
       "text": "The word 'emerged' in the passage is closest in meaning to ___.",
       "options": [
         "appeared",
-        "declined",
-        "belonged",
+        "considered",
         "failed",
-        "considered"
+        "belonged",
+        "declined"
       ],
       "answer": 0,
       "explanation": "'new welfare programmes have emerged' yeni programların ortaya çıktığını anlatır; en yakın anlam 'appeared'.",

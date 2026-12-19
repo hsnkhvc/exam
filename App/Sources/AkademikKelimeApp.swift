@@ -7,7 +7,13 @@ struct AkademikKelimeApp: App {
     @State private var model: AppModel
 
     init() {
-        let (container, cloud) = Persistence.makeContainer()
+        // UI testleri temiz bir durumla başlar: bellek içi depo, sıfırlanmış ayarlar.
+        let uiTesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+        if uiTesting, let bundleID = Bundle.main.bundleIdentifier {
+            UserDefaults.standard.removePersistentDomain(forName: bundleID)
+            UserDefaults.standard.set(true, forKey: "iCloudNoticeShown")
+        }
+        let (container, cloud) = Persistence.makeContainer(inMemory: uiTesting)
         var library = ContentLibrary(sections: [])
         var contentError: String?
         if let url = Bundle.main.url(forResource: "Content", withExtension: nil) {

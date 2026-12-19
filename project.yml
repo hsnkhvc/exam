@@ -109,12 +109,30 @@ targets:
         SKIP_INSTALL: YES
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
 
+  AkademikKelimeUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: AkademikKelime
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.akademikkelime.uitests
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: AkademikKelime
+
 schemes:
   AkademikKelime:
     build:
       targets:
         AkademikKelime: all
         AkademikKelimeWidget: all
+    test:
+      config: Debug
+      targets:
+        - AkademikKelimeUITests
     run:
       config: Debug
       storeKitConfiguration: App/Products.storekit

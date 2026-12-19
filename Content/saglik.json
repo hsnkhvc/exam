@@ -860,13 +860,13 @@
       "paragraph": "sag-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Regular exercise supports heart health, but only as long as it is continued.",
         "Intense training is more useful than moderate activity.",
-        "Blood pressure cannot be changed by lifestyle.",
+        "Regular exercise supports heart health, but only as long as it is continued.",
         "Most adults exercise several times a week.",
-        "Body weight has little to do with heart problems."
+        "Body weight has little to do with heart problems.",
+        "Blood pressure cannot be changed by lifestyle."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin düzenli egzersizin kalbe yararını anlatır ve son cümlelerde yararın sürekliliğe bağlı olduğunu vurgular.",
       "approved": false
     },
@@ -876,13 +876,13 @@
       "paragraph": "sag-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
+        "only young people benefit from physical activity",
+        "daily walks are more effective than any other activity",
         "a person who stops exercising may lose its protective effect on the heart",
         "inactive adults never have high blood pressure",
-        "daily walks are more effective than any other activity",
-        "only young people benefit from physical activity",
         "experts recommend training as hard as possible"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Metne göre antrenman bırakılınca yararlar hızla kaybolur; dolayısıyla koruyucu etki de azalabilir.",
       "approved": false
     },
@@ -892,13 +892,13 @@
       "paragraph": "sag-p001",
       "text": "The word 'maintain' in the passage is closest in meaning to ___.",
       "options": [
+        "prevent",
         "keep",
         "reduce",
         "measure",
-        "prevent",
         "indicate"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metinde 'maintain a healthy weight' sağlıklı kiloyu korumak/sürdürmek anlamındadır; en yakın seçenek 'keep'.",
       "approved": false,
       "word": "sag-0011"
@@ -909,13 +909,13 @@
       "paragraph": "sag-p002",
       "text": "The passage mainly focuses on ___.",
       "options": [
-        "why detecting chronic diseases early is important",
-        "how the immune system fights infection",
         "the history of screening programmes",
+        "how the immune system fights infection",
         "the cost of medical treatment in different countries",
-        "the symptoms of serious infections"
+        "the symptoms of serious infections",
+        "why detecting chronic diseases early is important"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metnin merkezinde kronik hastalıklarda erken tanının neden önemli olduğu vardır.",
       "approved": false
     },
@@ -926,10 +926,10 @@
       "text": "According to the passage, why do patients often seek help late?",
       "options": [
         "Because chronic diseases may show few symptoms in their early stages.",
-        "Because screening programmes are free.",
         "Because treatment is always simple.",
-        "Because doctors refuse routine check-ups.",
-        "Because the immune system becomes stronger."
+        "Because screening programmes are free.",
+        "Because the immune system becomes stronger.",
+        "Because doctors refuse routine check-ups."
       ],
       "answer": 0,
       "explanation": "İlk iki cümleye göre kronik hastalıklar erken evrede az belirti verdiği için hastalar geç başvurur.",
@@ -942,10 +942,10 @@
       "text": "The word 'assess' in the passage is closest in meaning to ___.",
       "options": [
         "evaluate",
-        "ignore",
-        "increase",
         "prevent",
-        "treat"
+        "ignore",
+        "treat",
+        "increase"
       ],
       "answer": 0,
       "explanation": "'assess risk factors' risk etkenlerini değerlendirmek demektir; en yakın anlam 'evaluate'.",

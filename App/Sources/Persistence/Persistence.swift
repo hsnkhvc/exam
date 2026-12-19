@@ -10,7 +10,11 @@ enum Persistence {
     ])
 
     /// iCloud hesabı varsa CloudKit özel veritabanıyla, yoksa yalnızca yerel çalışır (FR-17).
-    static func makeContainer() -> (container: ModelContainer, cloudEnabled: Bool) {
+    static func makeContainer(inMemory: Bool = false) -> (container: ModelContainer, cloudEnabled: Bool) {
+        if inMemory {
+            let memory = ModelConfiguration(schema: schema, isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+            return (try! ModelContainer(for: schema, configurations: memory), false)
+        }
         let iCloudAvailable = FileManager.default.ubiquityIdentityToken != nil
         if iCloudAvailable {
             let config = ModelConfiguration(schema: schema, cloudKitDatabase: .private(cloudContainerID))

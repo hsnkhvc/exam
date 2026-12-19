@@ -1,0 +1,124 @@
+import XCTest
+
+/// Ana akışın simülatörde uçtan uca çalıştığını doğrular ve ekran görüntüsü alır.
+final class SmokeTests: XCTestCase {
+    var app: XCUIApplication!
+
+    override func setUpWithError() throws {
+        continueAfterFailure = false
+        app = XCUIApplication()
+        app.launchArguments += ["-uiTesting", "-AppleLanguages", "(tr)", "-AppleLocale", "tr_TR"]
+        app.launch()
+    }
+
+    private func shot(_ name: String) {
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    private func tap(_ element: XCUIElement, _ message: String, timeout: TimeInterval = 10) {
+        XCTAssertTrue(element.waitForExistence(timeout: timeout), message)
+        element.tap()
+    }
+
+    private func onboardWithSkippedTest() {
+        shot("01-karsilama")
+        tap(app.buttons["Başla"], "Karşılama ekranı")
+        shot("02-bolum")
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL Sağlık'")).firstMatch, "Bölüm listesi")
+        shot("03-sinav")
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL/1 2027'")).firstMatch, "Sınav listesi")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'Testi atla'")).firstMatch, "Seviye testi girişi")
+    }
+
+    func testDailyFlow() throws {
+        onboardWithSkippedTest()
+
+        // Bugün ekranı: geri sayım ve plan (FR-03, FR-13).
+        XCTAssertTrue(app.staticTexts["Bugünkü plan"].waitForExistence(timeout: 10) || app.staticTexts["BUGÜNKÜ PLAN"].exists)
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label BEGINSWITH 'Sınava'")).firstMatch.exists)
+        shot("04-bugun")
+
+        // Paragraf (FR-04).
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS '1 paragraf oku'")).firstMatch, "Paragraf satırı")
+        XCTAssertTrue(app.staticTexts["HEALTH SCIENCES · READING 01"].waitForExistence(timeout: 10))
+        shot("05-paragraf")
+        let link = app.links["evidence"]
+        if link.waitForExistence(timeout: 5) {
+            let start = Date()
+            link.tap()
+            XCTAssertTrue(app.buttons["Kelime kartının tamamı"].waitForExistence(timeout: 5), "Kelime paneli")
+            print("Kelime paneli açılma süresi (UI testi, üst sınır): \(Date().timeIntervalSince(start)) s")
+            shot("06-kelime-paneli")
+            app.buttons["Kelime kartının tamamı"].tap()
+            XCTAssertTrue(app.staticTexts["Kalıplar"].waitForExistence(timeout: 5) || app.staticTexts["KALIPLAR"].exists)
+            shot("07-kelime-karti")
+            app.swipeDown(velocity: .fast)
+        }
+
+        // Anlama soruları (FR-05).
+        let toQuestions = app.buttons["Anlama sorularına geç"]
+        if !toQuestions.waitForExistence(timeout: 5) { app.swipeDown(velocity: .fast) }
+        tap(app.buttons["Anlama sorularına geç"], "Sorulara geç")
+        for i in 0..<3 {
+            tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, "Soru \(i + 1)")
+            if i == 0 { shot("08-anlama-sorusu") }
+            let next = app.buttons[i < 2 ? "Sonraki soru" : "Bitir"]
+            if !next.isHittable { app.swipeUp() }
+            tap(next, "İlerle \(i + 1)")
+        }
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'doğru'")).firstMatch.waitForExistence(timeout: 5))
+        tap(app.buttons["Bugün ekranına dön"], "Özet")
+
+        // Paragraf maddesi tamamlandı.
+        let navBack = app.navigationBars.buttons.element(boundBy: 0)
+        while !app.staticTexts.containing(NSPredicate(format: "label BEGINSWITH 'Sınava'")).firstMatch.exists && navBack.exists {
+            navBack.tap()
+        }
+
+        // Yeni kelimeler (FR-06, FR-07).
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'yeni kelime'")).firstMatch, "Yeni kelime satırı")
+        tap(app.buttons["Öğrendim, tekrara ekle"], "Öğrendim düğmesi")
+        shot("09-yeni-kelime")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
+        // Alıştırma (FR-08).
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'alıştırma sorusu'")).firstMatch, "Alıştırma satırı")
+        XCTAssertTrue(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch.waitForExistence(timeout: 5))
+        shot("10-alistirma")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        shot("11-bugun-ilerleme")
+
+        // Sekmeler.
+        app.tabBars.buttons["Kelimeler"].tap()
+        XCTAssertTrue(app.staticTexts["significant"].waitForExistence(timeout: 5))
+        shot("12-kelimeler")
+        app.tabBars.buttons["İlerleme"].tap()
+        XCTAssertTrue(app.staticTexts["Öğrenilen kelime"].waitForExistence(timeout: 5))
+        shot("13-ilerleme")
+        app.tabBars.buttons["Ayarlar"].tap()
+        XCTAssertTrue(app.buttons["Satın alımları geri yükle"].waitForExistence(timeout: 5))
+        shot("14-ayarlar")
+        app.buttons["Paketleri gör"].tap()
+        XCTAssertTrue(app.staticTexts["Bütün kelimeler ve paragraflar"].waitForExistence(timeout: 5))
+        shot("15-paketler")
+    }
+
+    func testLevelTestAndDeepLinks() throws {
+        tap(app.buttons["Başla"], "Karşılama ekranı")
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'Genel YDS'")).firstMatch, "Bölüm")
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YDS/1 2027'")).firstMatch, "Sınav")
+        tap(app.buttons["Teste başla"], "Seviye testi")
+        XCTAssertTrue(app.staticTexts["Soru 1 / 20"].waitForExistence(timeout: 5))
+        shot("20-seviye-testi")
+        for _ in 0..<20 {
+            tap(app.buttons["Bilmiyorum"], "Bilmiyorum")
+        }
+        XCTAssertTrue(app.staticTexts["Başlangıç"].waitForExistence(timeout: 5))
+        shot("21-seviye-sonucu")
+        tap(app.buttons["Devam"], "Devam")
+        XCTAssertTrue(app.tabBars.buttons["Bugün"].waitForExistence(timeout: 5))
+    }
+}

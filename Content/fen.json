@@ -837,10 +837,10 @@
       "text": "What is the main idea of the passage?",
       "options": [
         "Solar power is a clean and improving energy source, although it has some limits.",
-        "Coal is still the most efficient source of energy.",
         "Solar panels have not changed since they were invented.",
-        "Weather conditions have no effect on solar power.",
-        "Engineers have stopped researching solar technology."
+        "Engineers have stopped researching solar technology.",
+        "Coal is still the most efficient source of energy.",
+        "Weather conditions have no effect on solar power."
       ],
       "answer": 0,
       "explanation": "Metin güneş enerjisinin temiz ve gelişen bir kaynak olduğunu, ancak hava koşullarına bağlı olduğunu anlatır.",
@@ -852,13 +852,13 @@
       "paragraph": "fen-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "the output of solar panels may vary with the weather",
+        "solar energy is too expensive to use",
         "solar panels release more carbon than coal",
-        "early panels absorbed all the light reaching them",
         "modern panels no longer need sunlight",
-        "solar energy is too expensive to use"
+        "the output of solar panels may vary with the weather",
+        "early panels absorbed all the light reaching them"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Son cümle teknolojinin hâlâ hava koşullarına bağlı olduğunu söyler; üretim havaya göre değişebilir.",
       "approved": false
     },
@@ -869,10 +869,10 @@
       "text": "The word 'efficient' in the passage is closest in meaning to ___.",
       "options": [
         "effective",
+        "solar",
         "expensive",
         "renewable",
-        "heavy",
-        "solar"
+        "heavy"
       ],
       "answer": 0,
       "explanation": "'efficient' burada verimli, işini iyi yapan anlamındadır; en yakın seçenek 'effective'.",
@@ -885,13 +885,13 @@
       "paragraph": "fen-p002",
       "text": "The passage is mainly about ___.",
       "options": [
-        "how friction can be both useful and harmful, so it must be controlled",
         "why brakes are the most important part of a vehicle",
-        "the chemical structure of oil",
+        "how to build a car without moving parts",
         "the history of engine design",
-        "how to build a car without moving parts"
+        "the chemical structure of oil",
+        "how friction can be both useful and harmful, so it must be controlled"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin sürtünmenin frenlerde yararlı, motorlarda zararlı olduğunu ve dengelenmesi gerektiğini anlatır.",
       "approved": false
     },
@@ -901,13 +901,13 @@
       "paragraph": "fen-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "a lubricant that breaks down at high temperatures would be a poor choice for engines",
         "engines work best with as much friction as possible",
+        "a lubricant that breaks down at high temperatures would be a poor choice for engines",
         "brakes do not need any friction",
         "oil increases the energy lost as heat",
         "engineers never test different lubricants"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Mühendisler yüksek sıcaklıkta bozulmayan yağlayıcıları aradığına göre, bozulan bir yağlayıcı motor için uygun olmaz.",
       "approved": false
     },
@@ -918,9 +918,9 @@
       "text": "The word 'demonstrated' in the passage is closest in meaning to ___.",
       "options": [
         "shown",
+        "produced",
         "denied",
         "measured",
-        "produced",
         "compared"
       ],
       "answer": 0,
