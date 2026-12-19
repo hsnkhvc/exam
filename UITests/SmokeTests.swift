@@ -23,6 +23,12 @@ final class SmokeTests: XCTestCase {
         element.tap()
     }
 
+    /// iPhone'da alt sekme çubuğu, iOS 26 iPad'de üstteki sekme seçici.
+    private func tab(_ name: String) -> XCUIElement {
+        let bar = app.tabBars.buttons[name]
+        return bar.exists ? bar : app.buttons.matching(identifier: name).firstMatch
+    }
+
     private func onboardWithSkippedTest() {
         shot("01-karsilama")
         tap(app.buttons["Başla"], "Karşılama ekranı")
@@ -55,12 +61,11 @@ final class SmokeTests: XCTestCase {
             app.buttons["Kelime kartının tamamı"].tap()
             XCTAssertTrue(app.staticTexts["Kalıplar"].waitForExistence(timeout: 5) || app.staticTexts["KALIPLAR"].exists)
             shot("07-kelime-karti")
-            app.swipeDown(velocity: .fast)
+            app.navigationBars.buttons.element(boundBy: 0).tap()
+            tap(app.buttons["Kapat"], "Paneli kapat")
         }
 
         // Anlama soruları (FR-05).
-        let toQuestions = app.buttons["Anlama sorularına geç"]
-        if !toQuestions.waitForExistence(timeout: 5) { app.swipeDown(velocity: .fast) }
         tap(app.buttons["Anlama sorularına geç"], "Sorulara geç")
         for i in 0..<3 {
             tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, "Soru \(i + 1)")
@@ -92,13 +97,13 @@ final class SmokeTests: XCTestCase {
         shot("11-bugun-ilerleme")
 
         // Sekmeler.
-        app.tabBars.buttons["Kelimeler"].tap()
+        tab("Kelimeler").tap()
         XCTAssertTrue(app.buttons.containing(NSPredicate(format: "label CONTAINS 'significant'")).firstMatch.waitForExistence(timeout: 5))
         shot("12-kelimeler")
-        app.tabBars.buttons["İlerleme"].tap()
+        tab("İlerleme").tap()
         XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label CONTAINS 'Öğrenilen kelime'")).firstMatch.waitForExistence(timeout: 5))
         shot("13-ilerleme")
-        app.tabBars.buttons["Ayarlar"].tap()
+        tab("Ayarlar").tap()
         XCTAssertTrue(app.buttons["Satın alımları geri yükle"].waitForExistence(timeout: 5))
         shot("14-ayarlar")
         app.buttons["Paketleri gör"].tap()
@@ -119,6 +124,7 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Başlangıç"].waitForExistence(timeout: 5))
         shot("21-seviye-sonucu")
         tap(app.buttons["Devam"], "Devam")
-        XCTAssertTrue(app.tabBars.buttons["Bugün"].waitForExistence(timeout: 5))
+        XCTAssertTrue(tab("Bugün").waitForExistence(timeout: 5))
+        shot("22-bugun-yds")
     }
 }

@@ -82,6 +82,7 @@ struct ExerciseView: View {
                 }
             }
             .padding()
+            .readableWidth()
         }
     }
 }

@@ -46,6 +46,9 @@ final class AppModel {
 
     var context: ModelContext { container.mainContext }
 
+    /// UI testlerinde sistem izin pencereleri açılmaz.
+    static let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+
     init(container: ModelContainer, cloudEnabled: Bool, content: ContentLibrary, contentError: String?) {
         self.container = container
         self.cloudEnabled = cloudEnabled
@@ -123,7 +126,7 @@ final class AppModel {
         save()
         rebuildPlan()
         Task {
-            if settings.reminderEnabled { _ = await ReminderScheduler.requestAuthorization() }
+            if settings.reminderEnabled && !Self.isUITesting { _ = await ReminderScheduler.requestAuthorization() }
             await rescheduleReminders()
         }
     }
@@ -459,7 +462,7 @@ final class AppModel {
         settings.updatedAt = Date()
         save()
         Task {
-            if enabled { _ = await ReminderScheduler.requestAuthorization() }
+            if enabled && !Self.isUITesting { _ = await ReminderScheduler.requestAuthorization() }
             await rescheduleReminders()
         }
     }

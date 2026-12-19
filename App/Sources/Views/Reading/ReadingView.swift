@@ -49,6 +49,7 @@ struct ReadingView: View {
                 .padding(.top, 8)
             }
             .padding()
+            .readableWidth()
         }
         .environment(\.openURL, OpenURLAction { url in
             if url.scheme == Self.wordScheme, let id = url.host, let word = model.content.wordsByID[id] {
@@ -150,6 +151,7 @@ struct ReadingView: View {
 
 /// Paragrafta kelimeye dokununca açılan alt panel: anlam, tür ve kalıp.
 struct WordPeekView: View {
+    @Environment(\.dismiss) private var dismiss
     let word: Word
 
     var body: some View {
@@ -178,5 +180,8 @@ struct WordPeekView: View {
             }
         }
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .cancellationAction) { Button("Kapat") { dismiss() } }
+        }
     }
 }

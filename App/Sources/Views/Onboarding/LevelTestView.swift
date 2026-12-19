@@ -51,6 +51,7 @@ struct LevelTestView: View {
                 .padding(.top, 8)
             }
             .padding()
+            .readableWidth()
         }
     }
 

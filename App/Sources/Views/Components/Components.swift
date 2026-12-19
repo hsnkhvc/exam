@@ -1,6 +1,13 @@
 import SwiftUI
 import VocabCore
 
+extension View {
+    /// iPad'de satırların okunabilir genişlikte kalması için.
+    func readableWidth(_ width: CGFloat = 720) -> some View {
+        frame(maxWidth: width, alignment: .leading).frame(maxWidth: .infinity)
+    }
+}
+
 /// Telaffuz düğmesi (FR-10).
 struct SpeakButton: View {
     let text: String

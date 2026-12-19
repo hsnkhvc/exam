@@ -77,6 +77,7 @@ struct ComprehensionView: View {
                 }
             }
             .padding()
+            .readableWidth()
         }
     }
 
