@@ -20,9 +20,16 @@ struct PaywallView: View {
                 }
                 Section {
                     if model.purchases.products.isEmpty {
-                        HStack {
-                            ProgressView()
-                            Text("Ürünler yükleniyor…")
+                        if model.purchases.productsRequested {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text("Ürünler şu anda yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.")
+                                Button("Yeniden dene") { Task { await model.purchases.load() } }
+                            }
+                        } else {
+                            HStack {
+                                ProgressView()
+                                Text("Ürünler yükleniyor…")
+                            }
                         }
                     }
                     ForEach(model.purchases.products, id: \.id) { product in

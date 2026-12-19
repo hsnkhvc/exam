@@ -9,6 +9,8 @@ import VocabCore
 @Observable
 final class PurchaseManager {
     var products: [Product] = []
+    /// Ürün listesi en az bir kez istendi mi (boş liste ile "yükleniyor" ayrımı için).
+    var productsRequested = false
     var records: [PurchaseRecord] = []
     var isWorking = false
     var message: String?
@@ -46,6 +48,7 @@ final class PurchaseManager {
             } catch {
                 message = "Ürünler yüklenemedi. İnternet bağlantını kontrol et."
             }
+            productsRequested = true
         }
         await refresh()
     }

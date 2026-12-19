@@ -6,6 +6,15 @@ Hesap yok, reklam yok, içerik tamamen çevrimdışı; ilerleme iCloud ile eşit
 
 İş analizi: [`docs/is-analizi.md`](docs/is-analizi.md) · Gereksinim/test eşlemesi: [`docs/GEREKSINIM_ESLEME.md`](docs/GEREKSINIM_ESLEME.md) · Yayın kontrolü: [`docs/YAYIN_KONTROL.md`](docs/YAYIN_KONTROL.md)
 
+## Ekran görüntüleri
+
+CI'daki UI testinin (iOS 26.2 simülatörü) çektiği görüntüler; içerik tohum içeriktir.
+
+![Açılış, seviye testi, Bugün, okuma](docs/ekran-goruntuleri/iphone-1.jpg)
+![Kelime paneli, kart, anlama, yeni kelime, alıştırma, listeler](docs/ekran-goruntuleri/iphone-2.jpg)
+![İlerleme, ayarlar, paketler](docs/ekran-goruntuleri/iphone-3.jpg)
+![iPad](docs/ekran-goruntuleri/ipad.jpg)
+
 ## Yapı
 
 | Klasör | İçerik |
@@ -23,6 +32,7 @@ Mac olmadığı için derleme GitHub Actions'ta yapılır (`.github/workflows/ci
 
 1. **Linux:** `VocabCore` testleri ve içerik doğrulama (`swift test`).
 2. **macOS 15 / Xcode 16:** `xcodegen generate`, ardından uygulama + widget hem simülatör hem cihaz (`generic/platform=iOS`) için imzasız derlenir; paket içinde `Content/` ve widget uzantısının bulunduğu kontrol edilir.
+3. **UI duman testi** (`UITests/SmokeTests.swift`): iPhone ve iPad simülatöründe açılış → Bugün → paragraf → kelime paneli/kartı → anlama soruları → yeni kelime → alıştırma → sekmeler → paketler ve ayrıca seviye testi akışı. Ekran görüntüleri artefakt olarak yüklenir; ayrıca `ci_scripts/print_test_results.py` hata özetini ve küçültülmüş görüntüleri iş günlüğüne yazar.
 
 Cihaza yükleme ve App Store'a gönderim imza gerektirir. Bunun için iki yol var:
 - **Xcode Cloud** (App Store Connect üzerinden, Mac gerektirmez) — `project.yml`'den üretilen projeyi kullanmak için `ci_scripts/ci_post_clone.sh` ile `xcodegen generate` çalıştırılır.
