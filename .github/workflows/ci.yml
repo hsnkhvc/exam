@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  core-linux:
+    name: VocabCore testleri ve içerik doğrulama (Linux)
+    runs-on: ubuntu-latest
+    container: swift:5.10-jammy
+    steps:
+      - uses: actions/checkout@v4
+      - name: swift test
+        working-directory: Packages/VocabCore
+        run: swift test
+
+  ios:
+    name: iOS uygulaması ve widget derlemesi (macOS)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode sürümü
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | sort -V | tail -1)"
+          xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: Simülatör için derle (imzasız)
+        run: |
+          set -o pipefail
+          xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tee build.log | grep -E "error:|warning:|BUILD" || true
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Cihaz için derle (imzasız) — widget uzantısının Mac'siz derleme yolu
+        run: |
+          set -o pipefail
+          xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime \
+            -destination 'generic/platform=iOS' -configuration Release \
+            -derivedDataPath build-device CODE_SIGNING_ALLOWED=NO build | tee device.log | grep -E "error:|BUILD" || true
+          grep -q "BUILD SUCCEEDED" device.log
+      - name: Uygulama paketinde içerik ve widget var mı
+        run: |
+          APP=$(find build-device -name "AkademikKelime.app" -type d | head -1)
+          ls "$APP/Content"
+          ls "$APP/PlugIns"
+          test -f "$APP/Content/saglik.json"
+          test -d "$APP/PlugIns/AkademikKelimeWidget.appex"
+      - name: VocabCore testleri (macOS)
+        working-directory: Packages/VocabCore
+        run: swift test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-logs
+          path: |
+            build.log
+            device.log

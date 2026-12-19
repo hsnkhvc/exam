@@ -1,0 +1,49 @@
+{
+  "identifier" : "6E0C7A1B-5B0A-4E1B-9B6C-1A2B3C4D5E60",
+  "nonRenewingSubscriptions" : [
+    {
+      "displayPrice" : "149.99",
+      "familyShareable" : false,
+      "internalID" : "6739000001",
+      "localizations" : [
+        {
+          "description" : "Bütün kelime ve paragraflara 90 gün erişim",
+          "displayName" : "3 aylık paket",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "com.example.akademikkelime.quarterly",
+      "referenceName" : "3 aylik paket",
+      "type" : "NonRenewingSubscription"
+    }
+  ],
+  "products" : [
+    {
+      "displayPrice" : "349.99",
+      "familyShareable" : false,
+      "internalID" : "6739000002",
+      "localizations" : [
+        {
+          "description" : "Bütün kelime ve paragraflara süresiz erişim",
+          "displayName" : "Ömür boyu",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "com.example.akademikkelime.lifetime",
+      "referenceName" : "Omur boyu",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6739000000",
+    "_developerTeamID" : "",
+    "_locale" : "tr",
+    "_storefront" : "TUR",
+    "_storeKitErrors" : [ ]
+  },
+  "subscriptionGroups" : [ ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

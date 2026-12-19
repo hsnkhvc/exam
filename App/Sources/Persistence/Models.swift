@@ -1,0 +1,139 @@
+import Foundation
+import SwiftData
+import VocabCore
+
+// CloudKit ile eşitlenen modellerde bütün özelliklerin varsayılan değeri olmalı, benzersizlik
+// kısıtı kullanılamaz. Aynı anahtarlı kopyalar Persistence.deduplicate ile ayıklanır (FR-17).
+
+/// Kelime ilerlemesi (veri modeli: kelime id, durum, aralık basamağı, sonraki tekrar, yanlış sayısı,
+/// favori, zor, son güncelleme). Kişisel kelimeler "p-<uid>" kimliğiyle burada izlenir.
+@Model
+final class WordProgress {
+    var wordID: String = ""
+    var section: String = ""
+    var status: String = WordStatus.new.rawValue
+    var stage: Int = 0
+    var nextReview: String? = nil
+    var wrongCount: Int = 0
+    var isFavorite: Bool = false
+    var isHard: Bool = false
+    var updatedAt: Date = Date()
+
+    init(wordID: String, section: String) {
+        self.wordID = wordID
+        self.section = section
+        self.updatedAt = Date()
+    }
+
+    var srs: SRSState {
+        get {
+            SRSState(status: WordStatus(rawValue: status) ?? .new, stage: stage,
+                     nextReview: nextReview.flatMap(Day.init(iso:)), wrongCount: wrongCount, isHard: isHard)
+        }
+        set {
+            status = newValue.status.rawValue
+            stage = newValue.stage
+            nextReview = newValue.nextReview?.iso
+            wrongCount = newValue.wrongCount
+            isHard = newValue.isHard
+            updatedAt = Date()
+        }
+    }
+
+    var isPersonal: Bool { wordID.hasPrefix("p-") }
+}
+
+/// Fotoğraftan eklenen kişisel kelime (FR-11). Fotoğraf saklanmaz.
+@Model
+final class PersonalWord {
+    var uid: String = UUID().uuidString
+    var text: String = ""
+    var lemma: String = ""
+    var meaning: String = ""
+    var source: String = "fotograf"
+    var section: String = ""
+    var addedAt: Date = Date()
+    var updatedAt: Date = Date()
+
+    init(text: String, lemma: String, meaning: String, section: String) {
+        self.uid = UUID().uuidString
+        self.text = text
+        self.lemma = lemma
+        self.meaning = meaning
+        self.section = section
+        self.addedAt = Date()
+        self.updatedAt = Date()
+    }
+
+    var progressID: String { "p-\(uid)" }
+}
+
+/// Paragraf ilerlemesi: okundu tarihi, soru yanıtları ve doğru sayısı.
+@Model
+final class ParagraphProgress {
+    var paragraphID: String = ""
+    var section: String = ""
+    var readOn: String? = nil
+    var answersJSON: String = "{}"
+    var answeredCount: Int = 0
+    var correctCount: Int = 0
+    var updatedAt: Date = Date()
+
+    init(paragraphID: String, section: String) {
+        self.paragraphID = paragraphID
+        self.section = section
+        self.updatedAt = Date()
+    }
+
+    var answers: [String: Int] {
+        get { (try? JSONDecoder().decode([String: Int].self, from: Data(answersJSON.utf8))) ?? [:] }
+        set { answersJSON = (try? String(data: JSONEncoder().encode(newValue), encoding: .utf8) ?? "{}") ?? "{}" }
+    }
+}
+
+/// Kullanıcı ayarları (tek kayıt, anahtar "main").
+@Model
+final class UserSettings {
+    var key: String = "main"
+    var activeSection: String = ""
+    var onboardingDone: Bool = false
+    var reminderEnabled: Bool = true
+    var reminderHour: Int = 20
+    var reminderMinute: Int = 0
+    var streak: Int = 0
+    var lastCompletedDay: String? = nil
+    var updatedAt: Date = Date()
+
+    init() {
+        self.updatedAt = Date()
+    }
+
+    var streakState: StreakState {
+        get { StreakState(count: streak, lastCompletedDay: lastCompletedDay.flatMap(Day.init(iso:))) }
+        set {
+            streak = newValue.count
+            lastCompletedDay = newValue.lastCompletedDay?.iso
+            updatedAt = Date()
+        }
+    }
+}
+
+/// Bölüme özgü ayarlar: her bölümün sınavı, seviyesi ve ilerlemesi ayrı tutulur (FR-01).
+@Model
+final class SectionSettings {
+    var section: String = ""
+    var examID: String = ""
+    var examName: String = ""
+    var examDate: String = ""
+    var level: String? = nil
+    var levelTestDone: Bool = false
+    var updatedAt: Date = Date()
+
+    init(section: String) {
+        self.section = section
+        self.updatedAt = Date()
+    }
+
+    var examDay: Day? { Day(iso: examDate) }
+    var levelValue: Level? { level.flatMap(Level.init(rawValue:)) }
+}
