@@ -93,10 +93,10 @@ final class SmokeTests: XCTestCase {
 
         // Sekmeler.
         app.tabBars.buttons["Kelimeler"].tap()
-        XCTAssertTrue(app.staticTexts["significant"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons.containing(NSPredicate(format: "label CONTAINS 'significant'")).firstMatch.waitForExistence(timeout: 5))
         shot("12-kelimeler")
         app.tabBars.buttons["İlerleme"].tap()
-        XCTAssertTrue(app.staticTexts["Öğrenilen kelime"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label CONTAINS 'Öğrenilen kelime'")).firstMatch.waitForExistence(timeout: 5))
         shot("13-ilerleme")
         app.tabBars.buttons["Ayarlar"].tap()
         XCTAssertTrue(app.buttons["Satın alımları geri yükle"].waitForExistence(timeout: 5))

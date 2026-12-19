@@ -56,14 +56,14 @@ jobs:
           xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime \
             -destination "id=$IPHONE" -destination "id=$IPAD" \
             -derivedDataPath build -resultBundlePath UITests.xcresult \
-            CODE_SIGNING_ALLOWED=NO test | tee uitest.log | grep -E "error:|Test Case|TEST|Kelime paneli" || true
+            CODE_SIGNING_ALLOWED=NO test | tee uitest.log | grep -iE "error:|test case|TEST (SUCCEEDED|FAILED)|Kelime paneli" || true
           grep -q "TEST SUCCEEDED" uitest.log
       - name: Ekran görüntülerini çıkar
         if: always()
         run: |
           mkdir -p screenshots
           test -d UITests.xcresult && xcrun xcresulttool export attachments --path UITests.xcresult --output-path screenshots || true
-          ls screenshots | head -80
+          test -d UITests.xcresult && python3 ci_scripts/print_test_results.py UITests.xcresult screenshots || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
