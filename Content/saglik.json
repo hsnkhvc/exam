@@ -1,0 +1,1276 @@
+{
+  "version": "2026.12.19-tohum",
+  "section": "saglik",
+  "words": [
+    {
+      "id": "sag-0001",
+      "band": "temel",
+      "word": "increase",
+      "pos": "verb",
+      "meanings": [
+        "artmak",
+        "artırmak"
+      ],
+      "patterns": [
+        {
+          "en": "increase in",
+          "tr": "...de artış"
+        },
+        {
+          "en": "increase the risk of",
+          "tr": "...riskini artırmak"
+        }
+      ],
+      "example": {
+        "en": "Smoking can increase the risk of lung disease.",
+        "tr": "Sigara içmek akciğer hastalığı riskini artırabilir."
+      },
+      "synonyms": [
+        "rise",
+        "grow"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 1,
+      "approved": false
+    },
+    {
+      "id": "sag-0002",
+      "band": "temel",
+      "word": "reduce",
+      "pos": "verb",
+      "meanings": [
+        "azaltmak",
+        "düşürmek"
+      ],
+      "patterns": [
+        {
+          "en": "reduce the risk of",
+          "tr": "...riskini azaltmak"
+        },
+        {
+          "en": "reduce stress",
+          "tr": "stresi azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Regular walking may reduce blood pressure.",
+        "tr": "Düzenli yürüyüş kan basıncını düşürebilir."
+      },
+      "synonyms": [
+        "decrease",
+        "lower"
+      ],
+      "paragraphs": [],
+      "rank": 2,
+      "approved": false
+    },
+    {
+      "id": "sag-0003",
+      "band": "temel",
+      "word": "effect",
+      "pos": "noun",
+      "meanings": [
+        "etki"
+      ],
+      "patterns": [
+        {
+          "en": "have an effect on",
+          "tr": "...üzerinde etkisi olmak"
+        },
+        {
+          "en": "side effect",
+          "tr": "yan etki"
+        }
+      ],
+      "example": {
+        "en": "The drug had a strong effect on sleep quality.",
+        "tr": "İlaç uyku kalitesi üzerinde güçlü bir etki gösterdi."
+      },
+      "synonyms": [
+        "impact",
+        "influence"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 3,
+      "approved": false
+    },
+    {
+      "id": "sag-0004",
+      "band": "temel",
+      "word": "regular",
+      "pos": "adjective",
+      "meanings": [
+        "düzenli"
+      ],
+      "patterns": [
+        {
+          "en": "regular exercise",
+          "tr": "düzenli egzersiz"
+        },
+        {
+          "en": "on a regular basis",
+          "tr": "düzenli olarak"
+        }
+      ],
+      "example": {
+        "en": "Patients were asked to take the tablets at regular intervals.",
+        "tr": "Hastalardan tabletleri düzenli aralıklarla almaları istendi."
+      },
+      "synonyms": [
+        "routine",
+        "consistent"
+      ],
+      "paragraphs": [
+        "sag-p001",
+        "sag-p002"
+      ],
+      "rank": 4,
+      "approved": false
+    },
+    {
+      "id": "sag-0005",
+      "band": "temel",
+      "word": "risk",
+      "pos": "noun",
+      "meanings": [
+        "risk",
+        "tehlike"
+      ],
+      "patterns": [
+        {
+          "en": "at risk of",
+          "tr": "...riski altında"
+        },
+        {
+          "en": "risk factor",
+          "tr": "risk etkeni"
+        }
+      ],
+      "example": {
+        "en": "Obesity is a major risk factor for diabetes.",
+        "tr": "Obezite, diyabet için önemli bir risk etkenidir."
+      },
+      "synonyms": [
+        "danger",
+        "threat"
+      ],
+      "paragraphs": [
+        "sag-p001",
+        "sag-p002"
+      ],
+      "rank": 5,
+      "approved": false
+    },
+    {
+      "id": "sag-0006",
+      "band": "temel",
+      "word": "improve",
+      "pos": "verb",
+      "meanings": [
+        "iyileştirmek",
+        "geliştirmek"
+      ],
+      "patterns": [
+        {
+          "en": "improve health",
+          "tr": "sağlığı iyileştirmek"
+        },
+        {
+          "en": "improve the quality of",
+          "tr": "...kalitesini artırmak"
+        }
+      ],
+      "example": {
+        "en": "A balanced diet can improve the quality of sleep.",
+        "tr": "Dengeli beslenme uyku kalitesini artırabilir."
+      },
+      "synonyms": [
+        "enhance",
+        "better"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 6,
+      "approved": false
+    },
+    {
+      "id": "sag-0007",
+      "band": "temel",
+      "word": "prevent",
+      "pos": "verb",
+      "meanings": [
+        "önlemek"
+      ],
+      "patterns": [
+        {
+          "en": "prevent someone from",
+          "tr": "birinin ...mesini engellemek"
+        },
+        {
+          "en": "prevent the spread of",
+          "tr": "...yayılmasını önlemek"
+        }
+      ],
+      "example": {
+        "en": "Vaccines help prevent the spread of infection.",
+        "tr": "Aşılar enfeksiyonun yayılmasını önlemeye yardımcı olur."
+      },
+      "synonyms": [
+        "stop",
+        "avert"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 7,
+      "approved": false
+    },
+    {
+      "id": "sag-0008",
+      "band": "akademik",
+      "word": "significant",
+      "pos": "adjective",
+      "meanings": [
+        "önemli",
+        "anlamlı"
+      ],
+      "patterns": [
+        {
+          "en": "a significant difference",
+          "tr": "anlamlı bir fark"
+        },
+        {
+          "en": "statistically significant",
+          "tr": "istatistiksel olarak anlamlı"
+        }
+      ],
+      "example": {
+        "en": "The study found a significant reduction in pain.",
+        "tr": "Çalışma, ağrıda anlamlı bir azalma buldu."
+      },
+      "synonyms": [
+        "considerable",
+        "notable"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 8,
+      "approved": false
+    },
+    {
+      "id": "sag-0009",
+      "band": "akademik",
+      "word": "evidence",
+      "pos": "noun",
+      "meanings": [
+        "kanıt"
+      ],
+      "patterns": [
+        {
+          "en": "evidence for",
+          "tr": "...için kanıt"
+        },
+        {
+          "en": "growing evidence",
+          "tr": "artan kanıtlar"
+        }
+      ],
+      "example": {
+        "en": "There is growing evidence that sleep affects memory.",
+        "tr": "Uykunun belleği etkilediğine dair artan kanıtlar var."
+      },
+      "synonyms": [
+        "proof",
+        "indication"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 9,
+      "approved": false
+    },
+    {
+      "id": "sag-0010",
+      "band": "akademik",
+      "word": "indicate",
+      "pos": "verb",
+      "meanings": [
+        "göstermek",
+        "işaret etmek"
+      ],
+      "patterns": [
+        {
+          "en": "indicate that",
+          "tr": "...olduğunu göstermek"
+        },
+        {
+          "en": "as indicated by",
+          "tr": "...nin gösterdiği gibi"
+        }
+      ],
+      "example": {
+        "en": "Recent findings indicate that the treatment is safe.",
+        "tr": "Son bulgular tedavinin güvenli olduğunu gösteriyor."
+      },
+      "synonyms": [
+        "suggest",
+        "show"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 10,
+      "approved": false
+    },
+    {
+      "id": "sag-0011",
+      "band": "akademik",
+      "word": "maintain",
+      "pos": "verb",
+      "meanings": [
+        "sürdürmek",
+        "korumak"
+      ],
+      "patterns": [
+        {
+          "en": "maintain a healthy weight",
+          "tr": "sağlıklı kiloyu korumak"
+        },
+        {
+          "en": "maintain that",
+          "tr": "...olduğunu ileri sürmek"
+        }
+      ],
+      "example": {
+        "en": "It is difficult to maintain a healthy weight without exercise.",
+        "tr": "Egzersiz yapmadan sağlıklı kiloyu korumak zordur."
+      },
+      "synonyms": [
+        "keep",
+        "sustain"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 11,
+      "approved": false
+    },
+    {
+      "id": "sag-0012",
+      "band": "akademik",
+      "word": "factor",
+      "pos": "noun",
+      "meanings": [
+        "etken",
+        "faktör"
+      ],
+      "patterns": [
+        {
+          "en": "a key factor in",
+          "tr": "...de önemli bir etken"
+        },
+        {
+          "en": "genetic factors",
+          "tr": "genetik etkenler"
+        }
+      ],
+      "example": {
+        "en": "Diet is a key factor in heart health.",
+        "tr": "Beslenme, kalp sağlığında önemli bir etkendir."
+      },
+      "synonyms": [
+        "element",
+        "cause"
+      ],
+      "paragraphs": [
+        "sag-p001",
+        "sag-p002"
+      ],
+      "rank": 12,
+      "approved": false
+    },
+    {
+      "id": "sag-0013",
+      "band": "akademik",
+      "word": "consequently",
+      "pos": "adverb",
+      "meanings": [
+        "sonuç olarak",
+        "bu nedenle"
+      ],
+      "patterns": [
+        {
+          "en": "and consequently",
+          "tr": "ve dolayısıyla"
+        },
+        {
+          "en": "consequently, the results",
+          "tr": "sonuç olarak bulgular"
+        }
+      ],
+      "example": {
+        "en": "Blood flow was reduced; consequently, the tissue was damaged.",
+        "tr": "Kan akışı azaldı; sonuç olarak doku hasar gördü."
+      },
+      "synonyms": [
+        "therefore",
+        "thus"
+      ],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 13,
+      "approved": false
+    },
+    {
+      "id": "sag-0014",
+      "band": "akademik",
+      "word": "assess",
+      "pos": "verb",
+      "meanings": [
+        "değerlendirmek"
+      ],
+      "patterns": [
+        {
+          "en": "assess the effect of",
+          "tr": "...etkisini değerlendirmek"
+        },
+        {
+          "en": "assess the risk",
+          "tr": "riski değerlendirmek"
+        }
+      ],
+      "example": {
+        "en": "Doctors must assess each patient's condition carefully.",
+        "tr": "Doktorlar her hastanın durumunu dikkatle değerlendirmelidir."
+      },
+      "synonyms": [
+        "evaluate",
+        "measure"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 14,
+      "approved": false
+    },
+    {
+      "id": "sag-0015",
+      "band": "alan",
+      "word": "cardiovascular",
+      "pos": "adjective",
+      "meanings": [
+        "kalp-damar (ile ilgili)"
+      ],
+      "patterns": [
+        {
+          "en": "cardiovascular disease",
+          "tr": "kalp-damar hastalığı"
+        },
+        {
+          "en": "cardiovascular risk",
+          "tr": "kalp-damar riski"
+        }
+      ],
+      "example": {
+        "en": "Cardiovascular disease is a leading cause of death worldwide.",
+        "tr": "Kalp-damar hastalığı dünya genelinde başlıca ölüm nedenlerindendir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 15,
+      "approved": false
+    },
+    {
+      "id": "sag-0016",
+      "band": "alan",
+      "word": "chronic",
+      "pos": "adjective",
+      "meanings": [
+        "kronik",
+        "süregen"
+      ],
+      "patterns": [
+        {
+          "en": "chronic disease",
+          "tr": "kronik hastalık"
+        },
+        {
+          "en": "chronic pain",
+          "tr": "kronik ağrı"
+        }
+      ],
+      "example": {
+        "en": "Chronic pain can reduce a person's ability to work.",
+        "tr": "Kronik ağrı kişinin çalışma yeteneğini azaltabilir."
+      },
+      "synonyms": [
+        "persistent",
+        "long-term"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 16,
+      "approved": false
+    },
+    {
+      "id": "sag-0017",
+      "band": "alan",
+      "word": "symptom",
+      "pos": "noun",
+      "meanings": [
+        "belirti"
+      ],
+      "patterns": [
+        {
+          "en": "symptoms of",
+          "tr": "...belirtileri"
+        },
+        {
+          "en": "relieve symptoms",
+          "tr": "belirtileri hafifletmek"
+        }
+      ],
+      "example": {
+        "en": "Fever is a common symptom of infection.",
+        "tr": "Ateş, enfeksiyonun yaygın bir belirtisidir."
+      },
+      "synonyms": [
+        "sign",
+        "indication"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 17,
+      "approved": false
+    },
+    {
+      "id": "sag-0018",
+      "band": "alan",
+      "word": "diagnosis",
+      "pos": "noun",
+      "meanings": [
+        "tanı",
+        "teşhis"
+      ],
+      "patterns": [
+        {
+          "en": "early diagnosis",
+          "tr": "erken tanı"
+        },
+        {
+          "en": "make a diagnosis",
+          "tr": "tanı koymak"
+        }
+      ],
+      "example": {
+        "en": "Early diagnosis improves the chances of recovery.",
+        "tr": "Erken tanı iyileşme şansını artırır."
+      },
+      "synonyms": [
+        "identification"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 18,
+      "approved": false
+    },
+    {
+      "id": "sag-0019",
+      "band": "alan",
+      "word": "blood pressure",
+      "pos": "noun",
+      "meanings": [
+        "kan basıncı",
+        "tansiyon"
+      ],
+      "patterns": [
+        {
+          "en": "high blood pressure",
+          "tr": "yüksek tansiyon"
+        },
+        {
+          "en": "lower blood pressure",
+          "tr": "tansiyonu düşürmek"
+        }
+      ],
+      "example": {
+        "en": "High blood pressure often has no clear symptoms.",
+        "tr": "Yüksek tansiyonun çoğu zaman belirgin belirtisi yoktur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p001"
+      ],
+      "rank": 19,
+      "approved": false
+    },
+    {
+      "id": "sag-0020",
+      "band": "alan",
+      "word": "immune",
+      "pos": "adjective",
+      "meanings": [
+        "bağışık",
+        "bağışıklıkla ilgili"
+      ],
+      "patterns": [
+        {
+          "en": "immune system",
+          "tr": "bağışıklık sistemi"
+        },
+        {
+          "en": "immune response",
+          "tr": "bağışıklık tepkisi"
+        }
+      ],
+      "example": {
+        "en": "Sleep helps the immune system fight infection.",
+        "tr": "Uyku, bağışıklık sisteminin enfeksiyonla savaşmasına yardım eder."
+      },
+      "synonyms": [
+        "resistant"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 20,
+      "approved": false
+    },
+    {
+      "id": "sag-0021",
+      "band": "alan",
+      "word": "treatment",
+      "pos": "noun",
+      "meanings": [
+        "tedavi"
+      ],
+      "patterns": [
+        {
+          "en": "treatment for",
+          "tr": "...tedavisi"
+        },
+        {
+          "en": "receive treatment",
+          "tr": "tedavi görmek"
+        }
+      ],
+      "example": {
+        "en": "The new treatment for asthma was tested on adult patients.",
+        "tr": "Yeni astım tedavisi yetişkin hastalarda denendi."
+      },
+      "synonyms": [
+        "therapy",
+        "cure"
+      ],
+      "paragraphs": [
+        "sag-p002"
+      ],
+      "rank": 21,
+      "approved": false
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "sag-p001",
+      "order": 1,
+      "title": "The effects of regular exercise on cardiovascular health",
+      "sentences": [
+        {
+          "en": "There is growing evidence that regular physical activity has a positive effect on the heart and blood vessels.",
+          "tr": "Düzenli fiziksel etkinliğin kalp ve damarlar üzerinde olumlu bir etkisi olduğuna dair kanıtlar artıyor."
+        },
+        {
+          "en": "Studies indicate that people who exercise several times a week tend to have lower blood pressure than inactive adults.",
+          "tr": "Araştırmalar, haftada birkaç kez egzersiz yapan kişilerin hareketsiz yetişkinlere göre daha düşük kan basıncına sahip olma eğiliminde olduğunu gösteriyor."
+        },
+        {
+          "en": "Exercise also helps people maintain a healthy weight, which is a key factor in preventing heart problems.",
+          "tr": "Egzersiz ayrıca insanların sağlıklı kilolarını korumalarına yardım eder; bu da kalp sorunlarını önlemede önemli bir etkendir."
+        },
+        {
+          "en": "Consequently, active individuals face a significant reduction in cardiovascular risk.",
+          "tr": "Sonuç olarak, hareketli bireyler kalp-damar riskinde anlamlı bir azalma yaşar."
+        },
+        {
+          "en": "However, the benefits disappear quickly if training stops, so experts argue that the key is not intensity but consistency.",
+          "tr": "Ancak antrenman bırakılırsa yararlar hızla kaybolur; bu nedenle uzmanlar asıl önemli olanın yoğunluk değil süreklilik olduğunu savunur."
+        },
+        {
+          "en": "Even moderate activity, such as a daily walk, can improve fitness when it becomes part of a person's routine.",
+          "tr": "Günlük bir yürüyüş gibi orta düzeyde bir etkinlik bile kişinin rutininin parçası olduğunda zindeliği artırabilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0009",
+          "form": "evidence"
+        },
+        {
+          "word": "sag-0004",
+          "form": "regular"
+        },
+        {
+          "word": "sag-0003",
+          "form": "effect"
+        },
+        {
+          "word": "sag-0010",
+          "form": "indicate"
+        },
+        {
+          "word": "sag-0019",
+          "form": "blood pressure"
+        },
+        {
+          "word": "sag-0011",
+          "form": "maintain"
+        },
+        {
+          "word": "sag-0012",
+          "form": "factor"
+        },
+        {
+          "word": "sag-0007",
+          "form": "preventing"
+        },
+        {
+          "word": "sag-0013",
+          "form": "Consequently"
+        },
+        {
+          "word": "sag-0008",
+          "form": "significant"
+        },
+        {
+          "word": "sag-0015",
+          "form": "cardiovascular"
+        },
+        {
+          "word": "sag-0005",
+          "form": "risk"
+        },
+        {
+          "word": "sag-0006",
+          "form": "improve"
+        }
+      ],
+      "questions": [
+        "sag-p001-q1",
+        "sag-p001-q2",
+        "sag-p001-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p002",
+      "order": 2,
+      "title": "Early diagnosis of chronic disease",
+      "sentences": [
+        {
+          "en": "Many chronic diseases develop slowly and may cause few symptoms in their early stages.",
+          "tr": "Birçok kronik hastalık yavaş gelişir ve erken evrelerinde az belirtiye yol açabilir."
+        },
+        {
+          "en": "For this reason, patients often seek help only when the condition has already become serious.",
+          "tr": "Bu nedenle hastalar çoğu zaman ancak durum ciddileştiğinde yardım arar."
+        },
+        {
+          "en": "Early diagnosis is therefore essential, because treatment tends to be simpler and more effective before damage spreads.",
+          "tr": "Bu yüzden erken tanı çok önemlidir; çünkü hasar yayılmadan önce tedavi daha basit ve daha etkili olma eğilimindedir."
+        },
+        {
+          "en": "Regular check-ups allow doctors to assess risk factors and to notice small changes in the body.",
+          "tr": "Düzenli kontroller doktorların risk etkenlerini değerlendirmesine ve vücuttaki küçük değişiklikleri fark etmesine olanak tanır."
+        },
+        {
+          "en": "Some conditions weaken the immune system, which can increase the likelihood of infection.",
+          "tr": "Bazı hastalıklar bağışıklık sistemini zayıflatır ve bu da enfeksiyon olasılığını artırabilir."
+        },
+        {
+          "en": "Screening programmes, however, are costly, so health systems must decide carefully which groups to test first and how often.",
+          "tr": "Ancak tarama programları maliyetlidir; bu yüzden sağlık sistemleri önce hangi grupları ve ne sıklıkla test edeceklerine dikkatle karar vermelidir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0016",
+          "form": "chronic"
+        },
+        {
+          "word": "sag-0017",
+          "form": "symptoms"
+        },
+        {
+          "word": "sag-0018",
+          "form": "diagnosis"
+        },
+        {
+          "word": "sag-0021",
+          "form": "treatment"
+        },
+        {
+          "word": "sag-0004",
+          "form": "Regular"
+        },
+        {
+          "word": "sag-0014",
+          "form": "assess"
+        },
+        {
+          "word": "sag-0005",
+          "form": "risk"
+        },
+        {
+          "word": "sag-0012",
+          "form": "factors"
+        },
+        {
+          "word": "sag-0020",
+          "form": "immune"
+        },
+        {
+          "word": "sag-0001",
+          "form": "increase"
+        }
+      ],
+      "questions": [
+        "sag-p002-q1",
+        "sag-p002-q2",
+        "sag-p002-q3"
+      ],
+      "approved": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "sag-p001-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p001",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Regular exercise supports heart health, but only as long as it is continued.",
+        "Intense training is more useful than moderate activity.",
+        "Blood pressure cannot be changed by lifestyle.",
+        "Most adults exercise several times a week.",
+        "Body weight has little to do with heart problems."
+      ],
+      "answer": 0,
+      "explanation": "Metin düzenli egzersizin kalbe yararını anlatır ve son cümlelerde yararın sürekliliğe bağlı olduğunu vurgular.",
+      "approved": false
+    },
+    {
+      "id": "sag-p001-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p001",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "a person who stops exercising may lose its protective effect on the heart",
+        "inactive adults never have high blood pressure",
+        "daily walks are more effective than any other activity",
+        "only young people benefit from physical activity",
+        "experts recommend training as hard as possible"
+      ],
+      "answer": 0,
+      "explanation": "Metne göre antrenman bırakılınca yararlar hızla kaybolur; dolayısıyla koruyucu etki de azalabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p001-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p001",
+      "text": "The word 'maintain' in the passage is closest in meaning to ___.",
+      "options": [
+        "keep",
+        "reduce",
+        "measure",
+        "prevent",
+        "indicate"
+      ],
+      "answer": 0,
+      "explanation": "Metinde 'maintain a healthy weight' sağlıklı kiloyu korumak/sürdürmek anlamındadır; en yakın seçenek 'keep'.",
+      "approved": false,
+      "word": "sag-0011"
+    },
+    {
+      "id": "sag-p002-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p002",
+      "text": "The passage mainly focuses on ___.",
+      "options": [
+        "why detecting chronic diseases early is important",
+        "how the immune system fights infection",
+        "the history of screening programmes",
+        "the cost of medical treatment in different countries",
+        "the symptoms of serious infections"
+      ],
+      "answer": 0,
+      "explanation": "Metnin merkezinde kronik hastalıklarda erken tanının neden önemli olduğu vardır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p002-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p002",
+      "text": "According to the passage, why do patients often seek help late?",
+      "options": [
+        "Because chronic diseases may show few symptoms in their early stages.",
+        "Because screening programmes are free.",
+        "Because treatment is always simple.",
+        "Because doctors refuse routine check-ups.",
+        "Because the immune system becomes stronger."
+      ],
+      "answer": 0,
+      "explanation": "İlk iki cümleye göre kronik hastalıklar erken evrede az belirti verdiği için hastalar geç başvurur.",
+      "approved": false
+    },
+    {
+      "id": "sag-p002-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p002",
+      "text": "The word 'assess' in the passage is closest in meaning to ___.",
+      "options": [
+        "evaluate",
+        "ignore",
+        "increase",
+        "prevent",
+        "treat"
+      ],
+      "answer": 0,
+      "explanation": "'assess risk factors' risk etkenlerini değerlendirmek demektir; en yakın anlam 'evaluate'.",
+      "approved": false,
+      "word": "sag-0014"
+    },
+    {
+      "id": "sag-0001-lv",
+      "kind": "seviye",
+      "word": "sag-0001",
+      "text": "“increase” kelimesinin anlamı nedir?",
+      "options": [
+        "azaltmak",
+        "düzenli",
+        "risk",
+        "etki",
+        "artmak"
+      ],
+      "answer": 4,
+      "explanation": "increase: artmak, artırmak",
+      "approved": false
+    },
+    {
+      "id": "sag-0002-lv",
+      "kind": "seviye",
+      "word": "sag-0002",
+      "text": "“reduce” kelimesinin anlamı nedir?",
+      "options": [
+        "düzenli",
+        "etki",
+        "artmak",
+        "risk",
+        "azaltmak"
+      ],
+      "answer": 4,
+      "explanation": "reduce: azaltmak, düşürmek",
+      "approved": false
+    },
+    {
+      "id": "sag-0003-lv",
+      "kind": "seviye",
+      "word": "sag-0003",
+      "text": "“effect” kelimesinin anlamı nedir?",
+      "options": [
+        "düzenli",
+        "artmak",
+        "risk",
+        "azaltmak",
+        "etki"
+      ],
+      "answer": 4,
+      "explanation": "effect: etki",
+      "approved": false
+    },
+    {
+      "id": "sag-0004-lv",
+      "kind": "seviye",
+      "word": "sag-0004",
+      "text": "“regular” kelimesinin anlamı nedir?",
+      "options": [
+        "azaltmak",
+        "etki",
+        "düzenli",
+        "artmak",
+        "risk"
+      ],
+      "answer": 2,
+      "explanation": "regular: düzenli",
+      "approved": false
+    },
+    {
+      "id": "sag-0005-lv",
+      "kind": "seviye",
+      "word": "sag-0005",
+      "text": "“risk” kelimesinin anlamı nedir?",
+      "options": [
+        "azaltmak",
+        "artmak",
+        "etki",
+        "düzenli",
+        "risk"
+      ],
+      "answer": 4,
+      "explanation": "risk: risk, tehlike",
+      "approved": false
+    },
+    {
+      "id": "sag-0006-lv",
+      "kind": "seviye",
+      "word": "sag-0006",
+      "text": "“improve” kelimesinin anlamı nedir?",
+      "options": [
+        "artmak",
+        "iyileştirmek",
+        "düzenli",
+        "etki",
+        "azaltmak"
+      ],
+      "answer": 1,
+      "explanation": "improve: iyileştirmek, geliştirmek",
+      "approved": false
+    },
+    {
+      "id": "sag-0007-lv",
+      "kind": "seviye",
+      "word": "sag-0007",
+      "text": "“prevent” kelimesinin anlamı nedir?",
+      "options": [
+        "artmak",
+        "önlemek",
+        "azaltmak",
+        "düzenli",
+        "etki"
+      ],
+      "answer": 1,
+      "explanation": "prevent: önlemek",
+      "approved": false
+    },
+    {
+      "id": "sag-0008-lv",
+      "kind": "seviye",
+      "word": "sag-0008",
+      "text": "“significant” kelimesinin anlamı nedir?",
+      "options": [
+        "önemli",
+        "kanıt",
+        "göstermek",
+        "etken",
+        "sürdürmek"
+      ],
+      "answer": 0,
+      "explanation": "significant: önemli, anlamlı",
+      "approved": false
+    },
+    {
+      "id": "sag-0009-lv",
+      "kind": "seviye",
+      "word": "sag-0009",
+      "text": "“evidence” kelimesinin anlamı nedir?",
+      "options": [
+        "etken",
+        "göstermek",
+        "önemli",
+        "kanıt",
+        "sürdürmek"
+      ],
+      "answer": 3,
+      "explanation": "evidence: kanıt",
+      "approved": false
+    },
+    {
+      "id": "sag-0010-lv",
+      "kind": "seviye",
+      "word": "sag-0010",
+      "text": "“indicate” kelimesinin anlamı nedir?",
+      "options": [
+        "kanıt",
+        "sürdürmek",
+        "önemli",
+        "etken",
+        "göstermek"
+      ],
+      "answer": 4,
+      "explanation": "indicate: göstermek, işaret etmek",
+      "approved": false
+    },
+    {
+      "id": "sag-0011-lv",
+      "kind": "seviye",
+      "word": "sag-0011",
+      "text": "“maintain” kelimesinin anlamı nedir?",
+      "options": [
+        "önemli",
+        "sürdürmek",
+        "göstermek",
+        "kanıt",
+        "etken"
+      ],
+      "answer": 1,
+      "explanation": "maintain: sürdürmek, korumak",
+      "approved": false
+    },
+    {
+      "id": "sag-0012-lv",
+      "kind": "seviye",
+      "word": "sag-0012",
+      "text": "“factor” kelimesinin anlamı nedir?",
+      "options": [
+        "kanıt",
+        "etken",
+        "göstermek",
+        "sürdürmek",
+        "önemli"
+      ],
+      "answer": 1,
+      "explanation": "factor: etken, faktör",
+      "approved": false
+    },
+    {
+      "id": "sag-0013-lv",
+      "kind": "seviye",
+      "word": "sag-0013",
+      "text": "“consequently” kelimesinin anlamı nedir?",
+      "options": [
+        "önemli",
+        "göstermek",
+        "sürdürmek",
+        "kanıt",
+        "sonuç olarak"
+      ],
+      "answer": 4,
+      "explanation": "consequently: sonuç olarak, bu nedenle",
+      "approved": false
+    },
+    {
+      "id": "sag-0014-lv",
+      "kind": "seviye",
+      "word": "sag-0014",
+      "text": "“assess” kelimesinin anlamı nedir?",
+      "options": [
+        "değerlendirmek",
+        "önemli",
+        "kanıt",
+        "sürdürmek",
+        "göstermek"
+      ],
+      "answer": 0,
+      "explanation": "assess: değerlendirmek",
+      "approved": false
+    },
+    {
+      "id": "sag-0015-lv",
+      "kind": "seviye",
+      "word": "sag-0015",
+      "text": "“cardiovascular” kelimesinin anlamı nedir?",
+      "options": [
+        "belirti",
+        "tanı",
+        "kan basıncı",
+        "kronik",
+        "kalp-damar (ile ilgili)"
+      ],
+      "answer": 4,
+      "explanation": "cardiovascular: kalp-damar (ile ilgili)",
+      "approved": false
+    },
+    {
+      "id": "sag-0016-lv",
+      "kind": "seviye",
+      "word": "sag-0016",
+      "text": "“chronic” kelimesinin anlamı nedir?",
+      "options": [
+        "kronik",
+        "kan basıncı",
+        "kalp-damar (ile ilgili)",
+        "tanı",
+        "belirti"
+      ],
+      "answer": 0,
+      "explanation": "chronic: kronik, süregen",
+      "approved": false
+    },
+    {
+      "id": "sag-0017-lv",
+      "kind": "seviye",
+      "word": "sag-0017",
+      "text": "“symptom” kelimesinin anlamı nedir?",
+      "options": [
+        "belirti",
+        "tanı",
+        "kronik",
+        "kalp-damar (ile ilgili)",
+        "kan basıncı"
+      ],
+      "answer": 0,
+      "explanation": "symptom: belirti",
+      "approved": false
+    },
+    {
+      "id": "sag-0018-lv",
+      "kind": "seviye",
+      "word": "sag-0018",
+      "text": "“diagnosis” kelimesinin anlamı nedir?",
+      "options": [
+        "kronik",
+        "belirti",
+        "kan basıncı",
+        "kalp-damar (ile ilgili)",
+        "tanı"
+      ],
+      "answer": 4,
+      "explanation": "diagnosis: tanı, teşhis",
+      "approved": false
+    },
+    {
+      "id": "sag-0019-lv",
+      "kind": "seviye",
+      "word": "sag-0019",
+      "text": "“blood pressure” kelimesinin anlamı nedir?",
+      "options": [
+        "kronik",
+        "kan basıncı",
+        "belirti",
+        "tanı",
+        "kalp-damar (ile ilgili)"
+      ],
+      "answer": 1,
+      "explanation": "blood pressure: kan basıncı, tansiyon",
+      "approved": false
+    },
+    {
+      "id": "sag-0020-lv",
+      "kind": "seviye",
+      "word": "sag-0020",
+      "text": "“immune” kelimesinin anlamı nedir?",
+      "options": [
+        "kalp-damar (ile ilgili)",
+        "bağışık",
+        "tanı",
+        "kronik",
+        "belirti"
+      ],
+      "answer": 1,
+      "explanation": "immune: bağışık, bağışıklıkla ilgili",
+      "approved": false
+    }
+  ]
+}

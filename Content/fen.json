@@ -1,0 +1,1252 @@
+{
+  "version": "2026.12.19-tohum",
+  "section": "fen",
+  "words": [
+    {
+      "id": "fen-0001",
+      "band": "temel",
+      "word": "measure",
+      "pos": "verb",
+      "meanings": [
+        "ölçmek"
+      ],
+      "patterns": [
+        {
+          "en": "measure the amount of",
+          "tr": "...miktarını ölçmek"
+        },
+        {
+          "en": "measured in",
+          "tr": "...cinsinden ölçülen"
+        }
+      ],
+      "example": {
+        "en": "Scientists measure temperature in degrees Celsius.",
+        "tr": "Bilim insanları sıcaklığı santigrat derece cinsinden ölçer."
+      },
+      "synonyms": [
+        "gauge",
+        "quantify"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 1,
+      "approved": false
+    },
+    {
+      "id": "fen-0002",
+      "band": "temel",
+      "word": "produce",
+      "pos": "verb",
+      "meanings": [
+        "üretmek"
+      ],
+      "patterns": [
+        {
+          "en": "produce energy",
+          "tr": "enerji üretmek"
+        },
+        {
+          "en": "be produced by",
+          "tr": "...tarafından üretilmek"
+        }
+      ],
+      "example": {
+        "en": "Plants produce oxygen during the day.",
+        "tr": "Bitkiler gün içinde oksijen üretir."
+      },
+      "synonyms": [
+        "generate",
+        "create"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 2,
+      "approved": false
+    },
+    {
+      "id": "fen-0003",
+      "band": "temel",
+      "word": "surface",
+      "pos": "noun",
+      "meanings": [
+        "yüzey"
+      ],
+      "patterns": [
+        {
+          "en": "on the surface",
+          "tr": "yüzeyde"
+        },
+        {
+          "en": "surface area",
+          "tr": "yüzey alanı"
+        }
+      ],
+      "example": {
+        "en": "Water covers most of the Earth's surface.",
+        "tr": "Su, Dünya'nın yüzeyinin çoğunu kaplar."
+      },
+      "synonyms": [
+        "exterior"
+      ],
+      "paragraphs": [
+        "fen-p001",
+        "fen-p002"
+      ],
+      "rank": 3,
+      "approved": false
+    },
+    {
+      "id": "fen-0004",
+      "band": "temel",
+      "word": "change",
+      "pos": "noun",
+      "meanings": [
+        "değişim",
+        "değişiklik"
+      ],
+      "patterns": [
+        {
+          "en": "climate change",
+          "tr": "iklim değişikliği"
+        },
+        {
+          "en": "a change in",
+          "tr": "...de bir değişiklik"
+        }
+      ],
+      "example": {
+        "en": "A small change in temperature can affect the reaction.",
+        "tr": "Sıcaklıktaki küçük bir değişiklik tepkimeyi etkileyebilir."
+      },
+      "synonyms": [
+        "shift",
+        "alteration"
+      ],
+      "paragraphs": [],
+      "rank": 4,
+      "approved": false
+    },
+    {
+      "id": "fen-0005",
+      "band": "temel",
+      "word": "material",
+      "pos": "noun",
+      "meanings": [
+        "malzeme",
+        "madde"
+      ],
+      "patterns": [
+        {
+          "en": "raw material",
+          "tr": "ham madde"
+        },
+        {
+          "en": "building material",
+          "tr": "yapı malzemesi"
+        }
+      ],
+      "example": {
+        "en": "Steel is a strong building material.",
+        "tr": "Çelik sağlam bir yapı malzemesidir."
+      },
+      "synonyms": [
+        "substance"
+      ],
+      "paragraphs": [
+        "fen-p001",
+        "fen-p002"
+      ],
+      "rank": 5,
+      "approved": false
+    },
+    {
+      "id": "fen-0006",
+      "band": "temel",
+      "word": "heat",
+      "pos": "noun",
+      "meanings": [
+        "ısı"
+      ],
+      "patterns": [
+        {
+          "en": "heat loss",
+          "tr": "ısı kaybı"
+        },
+        {
+          "en": "absorb heat",
+          "tr": "ısı emmek"
+        }
+      ],
+      "example": {
+        "en": "Dark surfaces absorb heat more quickly than light ones.",
+        "tr": "Koyu yüzeyler ısıyı açık renklilerden daha hızlı emer."
+      },
+      "synonyms": [
+        "warmth"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 6,
+      "approved": false
+    },
+    {
+      "id": "fen-0007",
+      "band": "temel",
+      "word": "compare",
+      "pos": "verb",
+      "meanings": [
+        "karşılaştırmak"
+      ],
+      "patterns": [
+        {
+          "en": "compare with",
+          "tr": "...ile karşılaştırmak"
+        },
+        {
+          "en": "compared to",
+          "tr": "...e kıyasla"
+        }
+      ],
+      "example": {
+        "en": "Researchers compared the new battery with older models.",
+        "tr": "Araştırmacılar yeni bataryayı eski modellerle karşılaştırdı."
+      },
+      "synonyms": [
+        "contrast"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 7,
+      "approved": false
+    },
+    {
+      "id": "fen-0008",
+      "band": "akademik",
+      "word": "process",
+      "pos": "noun",
+      "meanings": [
+        "süreç"
+      ],
+      "patterns": [
+        {
+          "en": "in the process of",
+          "tr": "...sürecinde"
+        },
+        {
+          "en": "a natural process",
+          "tr": "doğal bir süreç"
+        }
+      ],
+      "example": {
+        "en": "Photosynthesis is a natural process that uses sunlight.",
+        "tr": "Fotosentez güneş ışığını kullanan doğal bir süreçtir."
+      },
+      "synonyms": [
+        "procedure",
+        "mechanism"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 8,
+      "approved": false
+    },
+    {
+      "id": "fen-0009",
+      "band": "akademik",
+      "word": "derive",
+      "pos": "verb",
+      "meanings": [
+        "elde etmek",
+        "türetmek"
+      ],
+      "patterns": [
+        {
+          "en": "derive from",
+          "tr": "...den elde etmek"
+        },
+        {
+          "en": "be derived from",
+          "tr": "...den türetilmek"
+        }
+      ],
+      "example": {
+        "en": "Many medicines are derived from plants.",
+        "tr": "Birçok ilaç bitkilerden elde edilir."
+      },
+      "synonyms": [
+        "obtain",
+        "extract"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 9,
+      "approved": false
+    },
+    {
+      "id": "fen-0010",
+      "band": "akademik",
+      "word": "potential",
+      "pos": "adjective",
+      "meanings": [
+        "olası",
+        "muhtemel"
+      ],
+      "patterns": [
+        {
+          "en": "potential risk",
+          "tr": "olası risk"
+        },
+        {
+          "en": "potential benefit",
+          "tr": "olası fayda"
+        }
+      ],
+      "example": {
+        "en": "Researchers are testing the potential benefits of the new material.",
+        "tr": "Araştırmacılar yeni malzemenin olası yararlarını test ediyor."
+      },
+      "synonyms": [
+        "possible",
+        "prospective"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 10,
+      "approved": false
+    },
+    {
+      "id": "fen-0011",
+      "band": "akademik",
+      "word": "efficient",
+      "pos": "adjective",
+      "meanings": [
+        "verimli",
+        "etkin"
+      ],
+      "patterns": [
+        {
+          "en": "energy efficient",
+          "tr": "enerji verimli"
+        },
+        {
+          "en": "more efficient than",
+          "tr": "...den daha verimli"
+        }
+      ],
+      "example": {
+        "en": "LED lamps are more efficient than traditional bulbs.",
+        "tr": "LED lambalar geleneksel ampullerden daha verimlidir."
+      },
+      "synonyms": [
+        "effective",
+        "productive"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 11,
+      "approved": false
+    },
+    {
+      "id": "fen-0012",
+      "band": "akademik",
+      "word": "rely",
+      "pos": "verb",
+      "meanings": [
+        "güvenmek",
+        "dayanmak"
+      ],
+      "patterns": [
+        {
+          "en": "rely on",
+          "tr": "...e dayanmak"
+        },
+        {
+          "en": "heavily rely on",
+          "tr": "büyük ölçüde ...e dayanmak"
+        }
+      ],
+      "example": {
+        "en": "Modern farming relies on accurate weather data.",
+        "tr": "Modern tarım doğru hava durumu verilerine dayanır."
+      },
+      "synonyms": [
+        "depend"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 12,
+      "approved": false
+    },
+    {
+      "id": "fen-0013",
+      "band": "akademik",
+      "word": "demonstrate",
+      "pos": "verb",
+      "meanings": [
+        "göstermek",
+        "kanıtlamak"
+      ],
+      "patterns": [
+        {
+          "en": "demonstrate that",
+          "tr": "...olduğunu göstermek"
+        },
+        {
+          "en": "clearly demonstrate",
+          "tr": "açıkça göstermek"
+        }
+      ],
+      "example": {
+        "en": "The experiment demonstrated that light travels in straight lines.",
+        "tr": "Deney ışığın düz çizgiler halinde ilerlediğini gösterdi."
+      },
+      "synonyms": [
+        "show",
+        "prove"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 13,
+      "approved": false
+    },
+    {
+      "id": "fen-0014",
+      "band": "akademik",
+      "word": "approximately",
+      "pos": "adverb",
+      "meanings": [
+        "yaklaşık olarak"
+      ],
+      "patterns": [
+        {
+          "en": "approximately equal to",
+          "tr": "yaklaşık olarak ...e eşit"
+        },
+        {
+          "en": "approximately half",
+          "tr": "yaklaşık yarısı"
+        }
+      ],
+      "example": {
+        "en": "The sample weighed approximately two grams.",
+        "tr": "Örnek yaklaşık iki gram ağırlığındaydı."
+      },
+      "synonyms": [
+        "roughly",
+        "about"
+      ],
+      "paragraphs": [],
+      "rank": 14,
+      "approved": false
+    },
+    {
+      "id": "fen-0015",
+      "band": "alan",
+      "word": "renewable",
+      "pos": "adjective",
+      "meanings": [
+        "yenilenebilir"
+      ],
+      "patterns": [
+        {
+          "en": "renewable energy",
+          "tr": "yenilenebilir enerji"
+        },
+        {
+          "en": "renewable resources",
+          "tr": "yenilenebilir kaynaklar"
+        }
+      ],
+      "example": {
+        "en": "Wind is a renewable source of energy.",
+        "tr": "Rüzgâr yenilenebilir bir enerji kaynağıdır."
+      },
+      "synonyms": [
+        "sustainable"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 15,
+      "approved": false
+    },
+    {
+      "id": "fen-0016",
+      "band": "alan",
+      "word": "emission",
+      "pos": "noun",
+      "meanings": [
+        "salım",
+        "emisyon"
+      ],
+      "patterns": [
+        {
+          "en": "carbon emissions",
+          "tr": "karbon salımı"
+        },
+        {
+          "en": "reduce emissions",
+          "tr": "salımı azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Cars are a major source of carbon emissions.",
+        "tr": "Otomobiller başlıca karbon salımı kaynaklarındandır."
+      },
+      "synonyms": [
+        "discharge",
+        "release"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 16,
+      "approved": false
+    },
+    {
+      "id": "fen-0017",
+      "band": "alan",
+      "word": "molecule",
+      "pos": "noun",
+      "meanings": [
+        "molekül"
+      ],
+      "patterns": [
+        {
+          "en": "water molecule",
+          "tr": "su molekülü"
+        },
+        {
+          "en": "molecules of",
+          "tr": "...molekülleri"
+        }
+      ],
+      "example": {
+        "en": "A water molecule contains two hydrogen atoms.",
+        "tr": "Bir su molekülü iki hidrojen atomu içerir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 17,
+      "approved": false
+    },
+    {
+      "id": "fen-0018",
+      "band": "alan",
+      "word": "conductor",
+      "pos": "noun",
+      "meanings": [
+        "iletken"
+      ],
+      "patterns": [
+        {
+          "en": "a good conductor of",
+          "tr": "iyi bir ... iletkeni"
+        },
+        {
+          "en": "electrical conductor",
+          "tr": "elektrik iletkeni"
+        }
+      ],
+      "example": {
+        "en": "Copper is a good conductor of electricity.",
+        "tr": "Bakır iyi bir elektrik iletkenidir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 18,
+      "approved": false
+    },
+    {
+      "id": "fen-0019",
+      "band": "alan",
+      "word": "solar",
+      "pos": "adjective",
+      "meanings": [
+        "güneşle ilgili",
+        "güneş"
+      ],
+      "patterns": [
+        {
+          "en": "solar panel",
+          "tr": "güneş paneli"
+        },
+        {
+          "en": "solar energy",
+          "tr": "güneş enerjisi"
+        }
+      ],
+      "example": {
+        "en": "Solar panels convert sunlight into electricity.",
+        "tr": "Güneş panelleri güneş ışığını elektriğe dönüştürür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 19,
+      "approved": false
+    },
+    {
+      "id": "fen-0020",
+      "band": "alan",
+      "word": "absorb",
+      "pos": "verb",
+      "meanings": [
+        "emmek",
+        "soğurmak"
+      ],
+      "patterns": [
+        {
+          "en": "absorb light",
+          "tr": "ışığı soğurmak"
+        },
+        {
+          "en": "be absorbed by",
+          "tr": "...tarafından emilmek"
+        }
+      ],
+      "example": {
+        "en": "Plants absorb carbon dioxide from the air.",
+        "tr": "Bitkiler havadan karbondioksit emer."
+      },
+      "synonyms": [
+        "soak up",
+        "take in"
+      ],
+      "paragraphs": [
+        "fen-p001"
+      ],
+      "rank": 20,
+      "approved": false
+    },
+    {
+      "id": "fen-0021",
+      "band": "alan",
+      "word": "friction",
+      "pos": "noun",
+      "meanings": [
+        "sürtünme"
+      ],
+      "patterns": [
+        {
+          "en": "reduce friction",
+          "tr": "sürtünmeyi azaltmak"
+        },
+        {
+          "en": "friction between",
+          "tr": "...arasındaki sürtünme"
+        }
+      ],
+      "example": {
+        "en": "Oil is used to reduce friction between moving parts.",
+        "tr": "Hareketli parçalar arasındaki sürtünmeyi azaltmak için yağ kullanılır."
+      },
+      "synonyms": [
+        "resistance"
+      ],
+      "paragraphs": [
+        "fen-p002"
+      ],
+      "rank": 21,
+      "approved": false
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "fen-p001",
+      "order": 1,
+      "title": "Solar energy and the future of renewable power",
+      "sentences": [
+        {
+          "en": "Solar panels produce electricity by converting sunlight into an electrical current.",
+          "tr": "Güneş panelleri güneş ışığını elektrik akımına dönüştürerek elektrik üretir."
+        },
+        {
+          "en": "Because sunlight is free and widely available, solar power is considered a renewable source of energy.",
+          "tr": "Güneş ışığı ücretsiz ve yaygın olarak bulunduğu için güneş enerjisi yenilenebilir bir enerji kaynağı sayılır."
+        },
+        {
+          "en": "Unlike coal, it does not release carbon emissions during operation.",
+          "tr": "Kömürün aksine, çalışırken karbon salımı yapmaz."
+        },
+        {
+          "en": "However, early panels were not very efficient, and they absorbed only a small part of the light that reached their surface.",
+          "tr": "Ancak ilk paneller pek verimli değildi ve yüzeylerine ulaşan ışığın yalnızca küçük bir bölümünü soğuruyordu."
+        },
+        {
+          "en": "Engineers have since improved the materials used in panels, so modern devices convert far more energy.",
+          "tr": "Mühendisler o zamandan beri panellerde kullanılan malzemeleri geliştirdi; böylece modern cihazlar çok daha fazla enerji dönüştürüyor."
+        },
+        {
+          "en": "Researchers believe that this technology has the potential to supply a large share of global demand, although it still relies on weather conditions.",
+          "tr": "Araştırmacılar bu teknolojinin küresel talebin büyük bir kısmını karşılama potansiyeli olduğuna inanıyor; yine de hâlâ hava koşullarına bağlıdır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "fen-0019",
+          "form": "Solar"
+        },
+        {
+          "word": "fen-0002",
+          "form": "produce"
+        },
+        {
+          "word": "fen-0015",
+          "form": "renewable"
+        },
+        {
+          "word": "fen-0016",
+          "form": "emissions"
+        },
+        {
+          "word": "fen-0011",
+          "form": "efficient"
+        },
+        {
+          "word": "fen-0020",
+          "form": "absorbed"
+        },
+        {
+          "word": "fen-0003",
+          "form": "surface"
+        },
+        {
+          "word": "fen-0005",
+          "form": "materials"
+        },
+        {
+          "word": "fen-0010",
+          "form": "potential"
+        },
+        {
+          "word": "fen-0012",
+          "form": "relies"
+        }
+      ],
+      "questions": [
+        "fen-p001-q1",
+        "fen-p001-q2",
+        "fen-p001-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "fen-p002",
+      "order": 2,
+      "title": "Why friction matters in engineering",
+      "sentences": [
+        {
+          "en": "Friction is the force that resists motion when two surfaces move against each other.",
+          "tr": "Sürtünme, iki yüzey birbirine karşı hareket ettiğinde harekete direnen kuvvettir."
+        },
+        {
+          "en": "Engineers measure friction carefully, because it can either help or harm a machine.",
+          "tr": "Mühendisler sürtünmeyi dikkatle ölçer; çünkü sürtünme bir makineye yardım da edebilir, zarar da verebilir."
+        },
+        {
+          "en": "In brakes, for example, high friction is necessary to stop a vehicle safely.",
+          "tr": "Örneğin frenlerde, aracı güvenle durdurmak için yüksek sürtünme gereklidir."
+        },
+        {
+          "en": "In engines, by contrast, friction turns useful energy into heat and wears down the material of moving parts.",
+          "tr": "Motorlarda ise tersine, sürtünme yararlı enerjiyi ısıya dönüştürür ve hareketli parçaların malzemesini aşındırır."
+        },
+        {
+          "en": "Experiments have demonstrated that thin layers of oil can reduce this loss considerably.",
+          "tr": "Deneyler ince yağ katmanlarının bu kaybı önemli ölçüde azaltabildiğini göstermiştir."
+        },
+        {
+          "en": "When engineers compare different lubricants, they look for those derived from stable molecules that do not break down at high temperatures.",
+          "tr": "Mühendisler farklı yağlayıcıları karşılaştırırken yüksek sıcaklıklarda bozulmayan kararlı moleküllerden elde edilenleri ararlar."
+        },
+        {
+          "en": "Good design is therefore a process of balancing these competing needs.",
+          "tr": "Bu nedenle iyi tasarım, bu birbiriyle çatışan ihtiyaçları dengeleme sürecidir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "fen-0021",
+          "form": "Friction"
+        },
+        {
+          "word": "fen-0003",
+          "form": "surfaces"
+        },
+        {
+          "word": "fen-0001",
+          "form": "measure"
+        },
+        {
+          "word": "fen-0006",
+          "form": "heat"
+        },
+        {
+          "word": "fen-0005",
+          "form": "material"
+        },
+        {
+          "word": "fen-0013",
+          "form": "demonstrated"
+        },
+        {
+          "word": "fen-0007",
+          "form": "compare"
+        },
+        {
+          "word": "fen-0009",
+          "form": "derived"
+        },
+        {
+          "word": "fen-0017",
+          "form": "molecules"
+        },
+        {
+          "word": "fen-0008",
+          "form": "process"
+        }
+      ],
+      "questions": [
+        "fen-p002-q1",
+        "fen-p002-q2",
+        "fen-p002-q3"
+      ],
+      "approved": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "fen-p001-q1",
+      "kind": "anaFikir",
+      "paragraph": "fen-p001",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Solar power is a clean and improving energy source, although it has some limits.",
+        "Coal is still the most efficient source of energy.",
+        "Solar panels have not changed since they were invented.",
+        "Weather conditions have no effect on solar power.",
+        "Engineers have stopped researching solar technology."
+      ],
+      "answer": 0,
+      "explanation": "Metin güneş enerjisinin temiz ve gelişen bir kaynak olduğunu, ancak hava koşullarına bağlı olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "fen-p001-q2",
+      "kind": "cikarim",
+      "paragraph": "fen-p001",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "the output of solar panels may vary with the weather",
+        "solar panels release more carbon than coal",
+        "early panels absorbed all the light reaching them",
+        "modern panels no longer need sunlight",
+        "solar energy is too expensive to use"
+      ],
+      "answer": 0,
+      "explanation": "Son cümle teknolojinin hâlâ hava koşullarına bağlı olduğunu söyler; üretim havaya göre değişebilir.",
+      "approved": false
+    },
+    {
+      "id": "fen-p001-q3",
+      "kind": "baglam",
+      "paragraph": "fen-p001",
+      "text": "The word 'efficient' in the passage is closest in meaning to ___.",
+      "options": [
+        "effective",
+        "expensive",
+        "renewable",
+        "heavy",
+        "solar"
+      ],
+      "answer": 0,
+      "explanation": "'efficient' burada verimli, işini iyi yapan anlamındadır; en yakın seçenek 'effective'.",
+      "approved": false,
+      "word": "fen-0011"
+    },
+    {
+      "id": "fen-p002-q1",
+      "kind": "anaFikir",
+      "paragraph": "fen-p002",
+      "text": "The passage is mainly about ___.",
+      "options": [
+        "how friction can be both useful and harmful, so it must be controlled",
+        "why brakes are the most important part of a vehicle",
+        "the chemical structure of oil",
+        "the history of engine design",
+        "how to build a car without moving parts"
+      ],
+      "answer": 0,
+      "explanation": "Metin sürtünmenin frenlerde yararlı, motorlarda zararlı olduğunu ve dengelenmesi gerektiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "fen-p002-q2",
+      "kind": "cikarim",
+      "paragraph": "fen-p002",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "a lubricant that breaks down at high temperatures would be a poor choice for engines",
+        "engines work best with as much friction as possible",
+        "brakes do not need any friction",
+        "oil increases the energy lost as heat",
+        "engineers never test different lubricants"
+      ],
+      "answer": 0,
+      "explanation": "Mühendisler yüksek sıcaklıkta bozulmayan yağlayıcıları aradığına göre, bozulan bir yağlayıcı motor için uygun olmaz.",
+      "approved": false
+    },
+    {
+      "id": "fen-p002-q3",
+      "kind": "baglam",
+      "paragraph": "fen-p002",
+      "text": "The word 'demonstrated' in the passage is closest in meaning to ___.",
+      "options": [
+        "shown",
+        "denied",
+        "measured",
+        "produced",
+        "compared"
+      ],
+      "answer": 0,
+      "explanation": "'Experiments have demonstrated that...' deneylerin bir şeyi gösterdiğini/kanıtladığını anlatır; en yakın anlam 'shown'.",
+      "approved": false,
+      "word": "fen-0013"
+    },
+    {
+      "id": "fen-0001-lv",
+      "kind": "seviye",
+      "word": "fen-0001",
+      "text": "“measure” kelimesinin anlamı nedir?",
+      "options": [
+        "malzeme",
+        "ölçmek",
+        "yüzey",
+        "değişim",
+        "üretmek"
+      ],
+      "answer": 1,
+      "explanation": "measure: ölçmek",
+      "approved": false
+    },
+    {
+      "id": "fen-0002-lv",
+      "kind": "seviye",
+      "word": "fen-0002",
+      "text": "“produce” kelimesinin anlamı nedir?",
+      "options": [
+        "değişim",
+        "üretmek",
+        "malzeme",
+        "yüzey",
+        "ölçmek"
+      ],
+      "answer": 1,
+      "explanation": "produce: üretmek",
+      "approved": false
+    },
+    {
+      "id": "fen-0003-lv",
+      "kind": "seviye",
+      "word": "fen-0003",
+      "text": "“surface” kelimesinin anlamı nedir?",
+      "options": [
+        "yüzey",
+        "malzeme",
+        "ölçmek",
+        "değişim",
+        "üretmek"
+      ],
+      "answer": 0,
+      "explanation": "surface: yüzey",
+      "approved": false
+    },
+    {
+      "id": "fen-0004-lv",
+      "kind": "seviye",
+      "word": "fen-0004",
+      "text": "“change” kelimesinin anlamı nedir?",
+      "options": [
+        "malzeme",
+        "üretmek",
+        "ölçmek",
+        "yüzey",
+        "değişim"
+      ],
+      "answer": 4,
+      "explanation": "change: değişim, değişiklik",
+      "approved": false
+    },
+    {
+      "id": "fen-0005-lv",
+      "kind": "seviye",
+      "word": "fen-0005",
+      "text": "“material” kelimesinin anlamı nedir?",
+      "options": [
+        "yüzey",
+        "değişim",
+        "ölçmek",
+        "malzeme",
+        "üretmek"
+      ],
+      "answer": 3,
+      "explanation": "material: malzeme, madde",
+      "approved": false
+    },
+    {
+      "id": "fen-0006-lv",
+      "kind": "seviye",
+      "word": "fen-0006",
+      "text": "“heat” kelimesinin anlamı nedir?",
+      "options": [
+        "üretmek",
+        "ölçmek",
+        "değişim",
+        "yüzey",
+        "ısı"
+      ],
+      "answer": 4,
+      "explanation": "heat: ısı",
+      "approved": false
+    },
+    {
+      "id": "fen-0007-lv",
+      "kind": "seviye",
+      "word": "fen-0007",
+      "text": "“compare” kelimesinin anlamı nedir?",
+      "options": [
+        "üretmek",
+        "karşılaştırmak",
+        "ölçmek",
+        "değişim",
+        "yüzey"
+      ],
+      "answer": 1,
+      "explanation": "compare: karşılaştırmak",
+      "approved": false
+    },
+    {
+      "id": "fen-0008-lv",
+      "kind": "seviye",
+      "word": "fen-0008",
+      "text": "“process” kelimesinin anlamı nedir?",
+      "options": [
+        "süreç",
+        "elde etmek",
+        "güvenmek",
+        "olası",
+        "verimli"
+      ],
+      "answer": 0,
+      "explanation": "process: süreç",
+      "approved": false
+    },
+    {
+      "id": "fen-0009-lv",
+      "kind": "seviye",
+      "word": "fen-0009",
+      "text": "“derive” kelimesinin anlamı nedir?",
+      "options": [
+        "güvenmek",
+        "verimli",
+        "elde etmek",
+        "olası",
+        "süreç"
+      ],
+      "answer": 2,
+      "explanation": "derive: elde etmek, türetmek",
+      "approved": false
+    },
+    {
+      "id": "fen-0010-lv",
+      "kind": "seviye",
+      "word": "fen-0010",
+      "text": "“potential” kelimesinin anlamı nedir?",
+      "options": [
+        "elde etmek",
+        "güvenmek",
+        "verimli",
+        "süreç",
+        "olası"
+      ],
+      "answer": 4,
+      "explanation": "potential: olası, muhtemel",
+      "approved": false
+    },
+    {
+      "id": "fen-0011-lv",
+      "kind": "seviye",
+      "word": "fen-0011",
+      "text": "“efficient” kelimesinin anlamı nedir?",
+      "options": [
+        "süreç",
+        "olası",
+        "elde etmek",
+        "verimli",
+        "güvenmek"
+      ],
+      "answer": 3,
+      "explanation": "efficient: verimli, etkin",
+      "approved": false
+    },
+    {
+      "id": "fen-0012-lv",
+      "kind": "seviye",
+      "word": "fen-0012",
+      "text": "“rely” kelimesinin anlamı nedir?",
+      "options": [
+        "güvenmek",
+        "olası",
+        "elde etmek",
+        "verimli",
+        "süreç"
+      ],
+      "answer": 0,
+      "explanation": "rely: güvenmek, dayanmak",
+      "approved": false
+    },
+    {
+      "id": "fen-0013-lv",
+      "kind": "seviye",
+      "word": "fen-0013",
+      "text": "“demonstrate” kelimesinin anlamı nedir?",
+      "options": [
+        "göstermek",
+        "verimli",
+        "olası",
+        "süreç",
+        "elde etmek"
+      ],
+      "answer": 0,
+      "explanation": "demonstrate: göstermek, kanıtlamak",
+      "approved": false
+    },
+    {
+      "id": "fen-0014-lv",
+      "kind": "seviye",
+      "word": "fen-0014",
+      "text": "“approximately” kelimesinin anlamı nedir?",
+      "options": [
+        "elde etmek",
+        "olası",
+        "süreç",
+        "verimli",
+        "yaklaşık olarak"
+      ],
+      "answer": 4,
+      "explanation": "approximately: yaklaşık olarak",
+      "approved": false
+    },
+    {
+      "id": "fen-0015-lv",
+      "kind": "seviye",
+      "word": "fen-0015",
+      "text": "“renewable” kelimesinin anlamı nedir?",
+      "options": [
+        "iletken",
+        "salım",
+        "molekül",
+        "güneşle ilgili",
+        "yenilenebilir"
+      ],
+      "answer": 4,
+      "explanation": "renewable: yenilenebilir",
+      "approved": false
+    },
+    {
+      "id": "fen-0016-lv",
+      "kind": "seviye",
+      "word": "fen-0016",
+      "text": "“emission” kelimesinin anlamı nedir?",
+      "options": [
+        "güneşle ilgili",
+        "molekül",
+        "yenilenebilir",
+        "iletken",
+        "salım"
+      ],
+      "answer": 4,
+      "explanation": "emission: salım, emisyon",
+      "approved": false
+    },
+    {
+      "id": "fen-0017-lv",
+      "kind": "seviye",
+      "word": "fen-0017",
+      "text": "“molecule” kelimesinin anlamı nedir?",
+      "options": [
+        "yenilenebilir",
+        "güneşle ilgili",
+        "molekül",
+        "salım",
+        "iletken"
+      ],
+      "answer": 2,
+      "explanation": "molecule: molekül",
+      "approved": false
+    },
+    {
+      "id": "fen-0018-lv",
+      "kind": "seviye",
+      "word": "fen-0018",
+      "text": "“conductor” kelimesinin anlamı nedir?",
+      "options": [
+        "salım",
+        "yenilenebilir",
+        "iletken",
+        "güneşle ilgili",
+        "molekül"
+      ],
+      "answer": 2,
+      "explanation": "conductor: iletken",
+      "approved": false
+    },
+    {
+      "id": "fen-0019-lv",
+      "kind": "seviye",
+      "word": "fen-0019",
+      "text": "“solar” kelimesinin anlamı nedir?",
+      "options": [
+        "molekül",
+        "salım",
+        "yenilenebilir",
+        "iletken",
+        "güneşle ilgili"
+      ],
+      "answer": 4,
+      "explanation": "solar: güneşle ilgili, güneş",
+      "approved": false
+    },
+    {
+      "id": "fen-0020-lv",
+      "kind": "seviye",
+      "word": "fen-0020",
+      "text": "“absorb” kelimesinin anlamı nedir?",
+      "options": [
+        "iletken",
+        "molekül",
+        "yenilenebilir",
+        "salım",
+        "emmek"
+      ],
+      "answer": 4,
+      "explanation": "absorb: emmek, soğurmak",
+      "approved": false
+    }
+  ]
+}

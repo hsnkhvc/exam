@@ -1,0 +1,1252 @@
+{
+  "version": "2026.12.19-tohum",
+  "section": "sosyal",
+  "words": [
+    {
+      "id": "sos-0001",
+      "band": "temel",
+      "word": "society",
+      "pos": "noun",
+      "meanings": [
+        "toplum"
+      ],
+      "patterns": [
+        {
+          "en": "in modern society",
+          "tr": "modern toplumda"
+        },
+        {
+          "en": "members of society",
+          "tr": "toplumun üyeleri"
+        }
+      ],
+      "example": {
+        "en": "Education plays a central role in modern society.",
+        "tr": "Eğitim modern toplumda merkezi bir rol oynar."
+      },
+      "synonyms": [
+        "community"
+      ],
+      "paragraphs": [],
+      "rank": 1,
+      "approved": false
+    },
+    {
+      "id": "sos-0002",
+      "band": "temel",
+      "word": "population",
+      "pos": "noun",
+      "meanings": [
+        "nüfus"
+      ],
+      "patterns": [
+        {
+          "en": "population growth",
+          "tr": "nüfus artışı"
+        },
+        {
+          "en": "the elderly population",
+          "tr": "yaşlı nüfus"
+        }
+      ],
+      "example": {
+        "en": "The population of the city has grown quickly in recent years.",
+        "tr": "Şehrin nüfusu son yıllarda hızla arttı."
+      },
+      "synonyms": [
+        "inhabitants"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 2,
+      "approved": false
+    },
+    {
+      "id": "sos-0003",
+      "band": "temel",
+      "word": "support",
+      "pos": "verb",
+      "meanings": [
+        "desteklemek"
+      ],
+      "patterns": [
+        {
+          "en": "support the idea that",
+          "tr": "...fikrini desteklemek"
+        },
+        {
+          "en": "be supported by",
+          "tr": "...tarafından desteklenmek"
+        }
+      ],
+      "example": {
+        "en": "Most teachers support the new curriculum.",
+        "tr": "Öğretmenlerin çoğu yeni öğretim programını destekliyor."
+      },
+      "synonyms": [
+        "back",
+        "assist"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 3,
+      "approved": false
+    },
+    {
+      "id": "sos-0004",
+      "band": "temel",
+      "word": "culture",
+      "pos": "noun",
+      "meanings": [
+        "kültür"
+      ],
+      "patterns": [
+        {
+          "en": "popular culture",
+          "tr": "popüler kültür"
+        },
+        {
+          "en": "local culture",
+          "tr": "yerel kültür"
+        }
+      ],
+      "example": {
+        "en": "Language is an important part of culture.",
+        "tr": "Dil, kültürün önemli bir parçasıdır."
+      },
+      "synonyms": [
+        "tradition"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 4,
+      "approved": false
+    },
+    {
+      "id": "sos-0005",
+      "band": "temel",
+      "word": "public",
+      "pos": "adjective",
+      "meanings": [
+        "kamusal",
+        "halka açık"
+      ],
+      "patterns": [
+        {
+          "en": "public opinion",
+          "tr": "kamuoyu"
+        },
+        {
+          "en": "public services",
+          "tr": "kamu hizmetleri"
+        }
+      ],
+      "example": {
+        "en": "Public opinion can influence government decisions.",
+        "tr": "Kamuoyu hükümet kararlarını etkileyebilir."
+      },
+      "synonyms": [
+        "civic",
+        "communal"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 5,
+      "approved": false
+    },
+    {
+      "id": "sos-0006",
+      "band": "temel",
+      "word": "income",
+      "pos": "noun",
+      "meanings": [
+        "gelir"
+      ],
+      "patterns": [
+        {
+          "en": "low-income families",
+          "tr": "düşük gelirli aileler"
+        },
+        {
+          "en": "income inequality",
+          "tr": "gelir eşitsizliği"
+        }
+      ],
+      "example": {
+        "en": "Families with a low income often spend more on food.",
+        "tr": "Düşük gelirli aileler çoğu zaman yiyeceğe daha fazla harcar."
+      },
+      "synonyms": [
+        "earnings",
+        "revenue"
+      ],
+      "paragraphs": [
+        "sos-p001",
+        "sos-p002"
+      ],
+      "rank": 6,
+      "approved": false
+    },
+    {
+      "id": "sos-0007",
+      "band": "temel",
+      "word": "behaviour",
+      "pos": "noun",
+      "meanings": [
+        "davranış"
+      ],
+      "patterns": [
+        {
+          "en": "social behaviour",
+          "tr": "toplumsal davranış"
+        },
+        {
+          "en": "change behaviour",
+          "tr": "davranışı değiştirmek"
+        }
+      ],
+      "example": {
+        "en": "Children learn social behaviour by watching adults.",
+        "tr": "Çocuklar toplumsal davranışı yetişkinleri izleyerek öğrenir."
+      },
+      "synonyms": [
+        "conduct"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 7,
+      "approved": false
+    },
+    {
+      "id": "sos-0008",
+      "band": "akademik",
+      "word": "contribute",
+      "pos": "verb",
+      "meanings": [
+        "katkıda bulunmak",
+        "yol açmak"
+      ],
+      "patterns": [
+        {
+          "en": "contribute to",
+          "tr": "...e katkıda bulunmak"
+        },
+        {
+          "en": "contribute significantly",
+          "tr": "önemli ölçüde katkıda bulunmak"
+        }
+      ],
+      "example": {
+        "en": "Many factors contribute to poverty.",
+        "tr": "Yoksulluğa birçok etken katkıda bulunur."
+      },
+      "synonyms": [
+        "add to",
+        "help"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 8,
+      "approved": false
+    },
+    {
+      "id": "sos-0009",
+      "band": "akademik",
+      "word": "perspective",
+      "pos": "noun",
+      "meanings": [
+        "bakış açısı"
+      ],
+      "patterns": [
+        {
+          "en": "from a historical perspective",
+          "tr": "tarihsel bir bakış açısından"
+        },
+        {
+          "en": "a different perspective",
+          "tr": "farklı bir bakış açısı"
+        }
+      ],
+      "example": {
+        "en": "Historians examine events from a different perspective.",
+        "tr": "Tarihçiler olayları farklı bir bakış açısından inceler."
+      },
+      "synonyms": [
+        "viewpoint",
+        "outlook"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 9,
+      "approved": false
+    },
+    {
+      "id": "sos-0010",
+      "band": "akademik",
+      "word": "tend",
+      "pos": "verb",
+      "meanings": [
+        "eğiliminde olmak"
+      ],
+      "patterns": [
+        {
+          "en": "tend to",
+          "tr": "...me eğiliminde olmak"
+        },
+        {
+          "en": "tend to be",
+          "tr": "...olma eğiliminde olmak"
+        }
+      ],
+      "example": {
+        "en": "Older voters tend to support traditional parties.",
+        "tr": "Yaşlı seçmenler geleneksel partileri destekleme eğilimindedir."
+      },
+      "synonyms": [
+        "incline"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 10,
+      "approved": false
+    },
+    {
+      "id": "sos-0011",
+      "band": "akademik",
+      "word": "approach",
+      "pos": "noun",
+      "meanings": [
+        "yaklaşım"
+      ],
+      "patterns": [
+        {
+          "en": "approach to",
+          "tr": "...e yaklaşım"
+        },
+        {
+          "en": "a new approach",
+          "tr": "yeni bir yaklaşım"
+        }
+      ],
+      "example": {
+        "en": "The school adopted a new approach to teaching reading.",
+        "tr": "Okul okuma öğretimine yeni bir yaklaşım benimsedi."
+      },
+      "synonyms": [
+        "method",
+        "strategy"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 11,
+      "approved": false
+    },
+    {
+      "id": "sos-0012",
+      "band": "akademik",
+      "word": "consider",
+      "pos": "verb",
+      "meanings": [
+        "göz önünde bulundurmak",
+        "düşünmek"
+      ],
+      "patterns": [
+        {
+          "en": "be considered as",
+          "tr": "...olarak kabul edilmek"
+        },
+        {
+          "en": "consider the possibility",
+          "tr": "olasılığı göz önünde bulundurmak"
+        }
+      ],
+      "example": {
+        "en": "Researchers must consider the cultural background of participants.",
+        "tr": "Araştırmacılar katılımcıların kültürel geçmişini göz önünde bulundurmalıdır."
+      },
+      "synonyms": [
+        "regard",
+        "examine"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 12,
+      "approved": false
+    },
+    {
+      "id": "sos-0013",
+      "band": "akademik",
+      "word": "despite",
+      "pos": "preposition",
+      "meanings": [
+        "-e rağmen"
+      ],
+      "patterns": [
+        {
+          "en": "despite the fact that",
+          "tr": "...olmasına rağmen"
+        },
+        {
+          "en": "despite efforts",
+          "tr": "çabalara rağmen"
+        }
+      ],
+      "example": {
+        "en": "Despite rising incomes, many families feel insecure.",
+        "tr": "Artan gelirlere rağmen birçok aile kendini güvensiz hissediyor."
+      },
+      "synonyms": [
+        "notwithstanding"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 13,
+      "approved": false
+    },
+    {
+      "id": "sos-0014",
+      "band": "akademik",
+      "word": "emerge",
+      "pos": "verb",
+      "meanings": [
+        "ortaya çıkmak"
+      ],
+      "patterns": [
+        {
+          "en": "emerge as",
+          "tr": "...olarak ortaya çıkmak"
+        },
+        {
+          "en": "it emerged that",
+          "tr": "...olduğu ortaya çıktı"
+        }
+      ],
+      "example": {
+        "en": "New forms of work have emerged with the internet.",
+        "tr": "İnternetle birlikte yeni çalışma biçimleri ortaya çıktı."
+      },
+      "synonyms": [
+        "appear",
+        "arise"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 14,
+      "approved": false
+    },
+    {
+      "id": "sos-0015",
+      "band": "alan",
+      "word": "inequality",
+      "pos": "noun",
+      "meanings": [
+        "eşitsizlik"
+      ],
+      "patterns": [
+        {
+          "en": "social inequality",
+          "tr": "toplumsal eşitsizlik"
+        },
+        {
+          "en": "reduce inequality",
+          "tr": "eşitsizliği azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Income inequality has grown in many countries.",
+        "tr": "Birçok ülkede gelir eşitsizliği arttı."
+      },
+      "synonyms": [
+        "disparity"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 15,
+      "approved": false
+    },
+    {
+      "id": "sos-0016",
+      "band": "alan",
+      "word": "migration",
+      "pos": "noun",
+      "meanings": [
+        "göç"
+      ],
+      "patterns": [
+        {
+          "en": "rural-urban migration",
+          "tr": "kırdan kente göç"
+        },
+        {
+          "en": "patterns of migration",
+          "tr": "göç örüntüleri"
+        }
+      ],
+      "example": {
+        "en": "Migration often changes the culture of both regions.",
+        "tr": "Göç çoğu zaman iki bölgenin de kültürünü değiştirir."
+      },
+      "synonyms": [
+        "relocation"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 16,
+      "approved": false
+    },
+    {
+      "id": "sos-0017",
+      "band": "alan",
+      "word": "urbanization",
+      "pos": "noun",
+      "meanings": [
+        "kentleşme"
+      ],
+      "patterns": [
+        {
+          "en": "rapid urbanization",
+          "tr": "hızlı kentleşme"
+        },
+        {
+          "en": "the process of urbanization",
+          "tr": "kentleşme süreci"
+        }
+      ],
+      "example": {
+        "en": "Rapid urbanization has put pressure on housing.",
+        "tr": "Hızlı kentleşme konut üzerinde baskı yarattı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 17,
+      "approved": false
+    },
+    {
+      "id": "sos-0018",
+      "band": "alan",
+      "word": "identity",
+      "pos": "noun",
+      "meanings": [
+        "kimlik"
+      ],
+      "patterns": [
+        {
+          "en": "national identity",
+          "tr": "ulusal kimlik"
+        },
+        {
+          "en": "sense of identity",
+          "tr": "kimlik duygusu"
+        }
+      ],
+      "example": {
+        "en": "Language is closely linked to national identity.",
+        "tr": "Dil ulusal kimlikle yakından bağlantılıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 18,
+      "approved": false
+    },
+    {
+      "id": "sos-0019",
+      "band": "alan",
+      "word": "welfare",
+      "pos": "noun",
+      "meanings": [
+        "refah",
+        "sosyal yardım"
+      ],
+      "patterns": [
+        {
+          "en": "social welfare",
+          "tr": "sosyal refah"
+        },
+        {
+          "en": "welfare state",
+          "tr": "sosyal devlet"
+        }
+      ],
+      "example": {
+        "en": "The welfare state provides support for the unemployed.",
+        "tr": "Sosyal devlet işsizlere destek sağlar."
+      },
+      "synonyms": [
+        "well-being"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 19,
+      "approved": false
+    },
+    {
+      "id": "sos-0020",
+      "band": "alan",
+      "word": "survey",
+      "pos": "noun",
+      "meanings": [
+        "anket",
+        "araştırma"
+      ],
+      "patterns": [
+        {
+          "en": "conduct a survey",
+          "tr": "anket yapmak"
+        },
+        {
+          "en": "survey data",
+          "tr": "anket verileri"
+        }
+      ],
+      "example": {
+        "en": "The researchers conducted a survey of young workers.",
+        "tr": "Araştırmacılar genç çalışanlarla bir anket yaptı."
+      },
+      "synonyms": [
+        "poll",
+        "questionnaire"
+      ],
+      "paragraphs": [
+        "sos-p002"
+      ],
+      "rank": 20,
+      "approved": false
+    },
+    {
+      "id": "sos-0021",
+      "band": "alan",
+      "word": "norm",
+      "pos": "noun",
+      "meanings": [
+        "norm",
+        "toplumsal kural"
+      ],
+      "patterns": [
+        {
+          "en": "social norms",
+          "tr": "toplumsal normlar"
+        },
+        {
+          "en": "cultural norms",
+          "tr": "kültürel normlar"
+        }
+      ],
+      "example": {
+        "en": "Social norms shape how people dress at work.",
+        "tr": "Toplumsal normlar insanların işte nasıl giyindiğini biçimlendirir."
+      },
+      "synonyms": [
+        "standard",
+        "convention"
+      ],
+      "paragraphs": [
+        "sos-p001"
+      ],
+      "rank": 21,
+      "approved": false
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "sos-p001",
+      "order": 1,
+      "title": "Urbanization and changing family life",
+      "sentences": [
+        {
+          "en": "Over the past century, rapid urbanization has transformed the way families live and work.",
+          "tr": "Geçen yüzyıl boyunca hızlı kentleşme ailelerin yaşama ve çalışma biçimini dönüştürdü."
+        },
+        {
+          "en": "As rural populations declined, migration to cities created new opportunities but also new problems.",
+          "tr": "Kırsal nüfus azaldıkça kentlere göç yeni fırsatlar ama aynı zamanda yeni sorunlar yarattı."
+        },
+        {
+          "en": "In crowded urban areas, extended families tend to be replaced by smaller households.",
+          "tr": "Kalabalık kentsel alanlarda geniş aileler yerini daha küçük hanelere bırakma eğilimindedir."
+        },
+        {
+          "en": "From a sociological perspective, this shift has contributed to changes in social norms, such as later marriage and fewer children.",
+          "tr": "Sosyolojik bir bakış açısından bu değişim, daha geç evlilik ve daha az çocuk gibi toplumsal normlardaki değişimlere katkıda bulunmuştur."
+        },
+        {
+          "en": "Despite higher average incomes, many urban residents report feeling isolated.",
+          "tr": "Daha yüksek ortalama gelirlere rağmen birçok kent sakini kendini yalnız hissettiğini belirtiyor."
+        },
+        {
+          "en": "Some researchers therefore argue that public policy should support community networks rather than focus only on economic growth.",
+          "tr": "Bu nedenle bazı araştırmacılar kamu politikasının yalnızca ekonomik büyümeye odaklanmak yerine topluluk ağlarını desteklemesi gerektiğini savunuyor."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0017",
+          "form": "urbanization"
+        },
+        {
+          "word": "sos-0002",
+          "form": "populations"
+        },
+        {
+          "word": "sos-0016",
+          "form": "migration"
+        },
+        {
+          "word": "sos-0010",
+          "form": "tend"
+        },
+        {
+          "word": "sos-0009",
+          "form": "perspective"
+        },
+        {
+          "word": "sos-0008",
+          "form": "contributed"
+        },
+        {
+          "word": "sos-0021",
+          "form": "norms"
+        },
+        {
+          "word": "sos-0013",
+          "form": "Despite"
+        },
+        {
+          "word": "sos-0006",
+          "form": "incomes"
+        },
+        {
+          "word": "sos-0005",
+          "form": "public"
+        },
+        {
+          "word": "sos-0003",
+          "form": "support"
+        }
+      ],
+      "questions": [
+        "sos-p001-q1",
+        "sos-p001-q2",
+        "sos-p001-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p002",
+      "order": 2,
+      "title": "Inequality and access to education",
+      "sentences": [
+        {
+          "en": "Education is often seen as the most reliable path out of poverty.",
+          "tr": "Eğitim çoğu zaman yoksulluktan çıkışın en güvenilir yolu olarak görülür."
+        },
+        {
+          "en": "Yet survey data consistently show that children from low-income families are less likely to attend university.",
+          "tr": "Ancak anket verileri, düşük gelirli ailelerden gelen çocukların üniversiteye gitme olasılığının daha düşük olduğunu sürekli olarak gösteriyor."
+        },
+        {
+          "en": "Sociologists consider several explanations for this pattern.",
+          "tr": "Sosyologlar bu örüntü için çeşitli açıklamaları göz önünde bulundurur."
+        },
+        {
+          "en": "One approach emphasises financial barriers, while another focuses on cultural expectations and the behaviour of teachers.",
+          "tr": "Bir yaklaşım maddi engelleri vurgularken bir diğeri kültürel beklentilere ve öğretmenlerin davranışına odaklanır."
+        },
+        {
+          "en": "Recent work suggests that a sense of identity also matters: students who feel they do not belong may leave early.",
+          "tr": "Son çalışmalar kimlik duygusunun da önemli olduğunu öne sürüyor: kendini ait hissetmeyen öğrenciler okulu erken bırakabiliyor."
+        },
+        {
+          "en": "Reducing inequality, therefore, requires more than scholarships; new welfare programmes have emerged that also try to change how schools shape students' experiences.",
+          "tr": "Bu nedenle eşitsizliği azaltmak bursun ötesini gerektirir; okulların öğrenci deneyimlerini nasıl biçimlendirdiğini de değiştirmeye çalışan yeni sosyal yardım programları ortaya çıkmıştır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0020",
+          "form": "survey"
+        },
+        {
+          "word": "sos-0006",
+          "form": "income"
+        },
+        {
+          "word": "sos-0012",
+          "form": "consider"
+        },
+        {
+          "word": "sos-0011",
+          "form": "approach"
+        },
+        {
+          "word": "sos-0007",
+          "form": "behaviour"
+        },
+        {
+          "word": "sos-0018",
+          "form": "identity"
+        },
+        {
+          "word": "sos-0015",
+          "form": "inequality"
+        },
+        {
+          "word": "sos-0019",
+          "form": "welfare"
+        },
+        {
+          "word": "sos-0014",
+          "form": "emerged"
+        },
+        {
+          "word": "sos-0004",
+          "form": "cultural"
+        }
+      ],
+      "questions": [
+        "sos-p002-q1",
+        "sos-p002-q2",
+        "sos-p002-q3"
+      ],
+      "approved": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "sos-p001-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p001",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Urbanization changed family structures and brought both benefits and social challenges.",
+        "Rural life is always better than city life.",
+        "Families in cities have more children than before.",
+        "Economic growth has ended loneliness in cities.",
+        "Migration to cities has stopped completely."
+      ],
+      "answer": 0,
+      "explanation": "Metin kentleşmenin aile yapısını değiştirdiğini, fırsatlarla birlikte yalnızlık gibi sorunlar getirdiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p001-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p001",
+      "text": "The author suggests that ___.",
+      "options": [
+        "economic growth alone may not solve the problem of loneliness in cities",
+        "urban residents earn less than rural residents",
+        "extended families are growing in crowded cities",
+        "public policy should ignore community networks",
+        "people in cities marry earlier than before"
+      ],
+      "answer": 0,
+      "explanation": "Gelirler yükselse de yalnızlık sürdüğü için yazar yalnızca büyümeye odaklanmanın yetmeyeceğini ima eder.",
+      "approved": false
+    },
+    {
+      "id": "sos-p001-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p001",
+      "text": "The word 'perspective' in the passage is closest in meaning to ___.",
+      "options": [
+        "viewpoint",
+        "population",
+        "income",
+        "policy",
+        "growth"
+      ],
+      "answer": 0,
+      "explanation": "'From a sociological perspective' sosyolojik bir bakış açısından demektir; en yakın anlam 'viewpoint'.",
+      "approved": false,
+      "word": "sos-0009"
+    },
+    {
+      "id": "sos-p002-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p002",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "Unequal access to university has financial, cultural and personal causes.",
+        "Scholarships have completely solved educational inequality.",
+        "Teachers are the only reason for poverty.",
+        "Most children from low-income families attend university.",
+        "Survey data about education are unreliable."
+      ],
+      "answer": 0,
+      "explanation": "Metin üniversiteye erişimdeki eşitsizliğin maddi, kültürel ve kimlikle ilgili nedenlerini tartışır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p002-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p002",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "scholarships alone are not enough to reduce educational inequality",
+        "students who feel they belong are more likely to leave early",
+        "financial barriers have no effect on education",
+        "welfare programmes have made schools unnecessary",
+        "sociologists agree on a single explanation"
+      ],
+      "answer": 0,
+      "explanation": "Son cümle eşitsizliği azaltmanın burstan fazlasını gerektirdiğini söyler; yani burs tek başına yetmez.",
+      "approved": false
+    },
+    {
+      "id": "sos-p002-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p002",
+      "text": "The word 'emerged' in the passage is closest in meaning to ___.",
+      "options": [
+        "appeared",
+        "declined",
+        "belonged",
+        "failed",
+        "considered"
+      ],
+      "answer": 0,
+      "explanation": "'new welfare programmes have emerged' yeni programların ortaya çıktığını anlatır; en yakın anlam 'appeared'.",
+      "approved": false,
+      "word": "sos-0014"
+    },
+    {
+      "id": "sos-0001-lv",
+      "kind": "seviye",
+      "word": "sos-0001",
+      "text": "“society” kelimesinin anlamı nedir?",
+      "options": [
+        "nüfus",
+        "desteklemek",
+        "kamusal",
+        "toplum",
+        "kültür"
+      ],
+      "answer": 3,
+      "explanation": "society: toplum",
+      "approved": false
+    },
+    {
+      "id": "sos-0002-lv",
+      "kind": "seviye",
+      "word": "sos-0002",
+      "text": "“population” kelimesinin anlamı nedir?",
+      "options": [
+        "desteklemek",
+        "toplum",
+        "kültür",
+        "kamusal",
+        "nüfus"
+      ],
+      "answer": 4,
+      "explanation": "population: nüfus",
+      "approved": false
+    },
+    {
+      "id": "sos-0003-lv",
+      "kind": "seviye",
+      "word": "sos-0003",
+      "text": "“support” kelimesinin anlamı nedir?",
+      "options": [
+        "kamusal",
+        "toplum",
+        "kültür",
+        "desteklemek",
+        "nüfus"
+      ],
+      "answer": 3,
+      "explanation": "support: desteklemek",
+      "approved": false
+    },
+    {
+      "id": "sos-0004-lv",
+      "kind": "seviye",
+      "word": "sos-0004",
+      "text": "“culture” kelimesinin anlamı nedir?",
+      "options": [
+        "toplum",
+        "kültür",
+        "nüfus",
+        "desteklemek",
+        "kamusal"
+      ],
+      "answer": 1,
+      "explanation": "culture: kültür",
+      "approved": false
+    },
+    {
+      "id": "sos-0005-lv",
+      "kind": "seviye",
+      "word": "sos-0005",
+      "text": "“public” kelimesinin anlamı nedir?",
+      "options": [
+        "kamusal",
+        "desteklemek",
+        "kültür",
+        "nüfus",
+        "toplum"
+      ],
+      "answer": 0,
+      "explanation": "public: kamusal, halka açık",
+      "approved": false
+    },
+    {
+      "id": "sos-0006-lv",
+      "kind": "seviye",
+      "word": "sos-0006",
+      "text": "“income” kelimesinin anlamı nedir?",
+      "options": [
+        "desteklemek",
+        "kültür",
+        "toplum",
+        "nüfus",
+        "gelir"
+      ],
+      "answer": 4,
+      "explanation": "income: gelir",
+      "approved": false
+    },
+    {
+      "id": "sos-0007-lv",
+      "kind": "seviye",
+      "word": "sos-0007",
+      "text": "“behaviour” kelimesinin anlamı nedir?",
+      "options": [
+        "kültür",
+        "toplum",
+        "desteklemek",
+        "nüfus",
+        "davranış"
+      ],
+      "answer": 4,
+      "explanation": "behaviour: davranış",
+      "approved": false
+    },
+    {
+      "id": "sos-0008-lv",
+      "kind": "seviye",
+      "word": "sos-0008",
+      "text": "“contribute” kelimesinin anlamı nedir?",
+      "options": [
+        "göz önünde bulundurmak",
+        "eğiliminde olmak",
+        "katkıda bulunmak",
+        "yaklaşım",
+        "bakış açısı"
+      ],
+      "answer": 2,
+      "explanation": "contribute: katkıda bulunmak, yol açmak",
+      "approved": false
+    },
+    {
+      "id": "sos-0009-lv",
+      "kind": "seviye",
+      "word": "sos-0009",
+      "text": "“perspective” kelimesinin anlamı nedir?",
+      "options": [
+        "eğiliminde olmak",
+        "bakış açısı",
+        "yaklaşım",
+        "katkıda bulunmak",
+        "göz önünde bulundurmak"
+      ],
+      "answer": 1,
+      "explanation": "perspective: bakış açısı",
+      "approved": false
+    },
+    {
+      "id": "sos-0010-lv",
+      "kind": "seviye",
+      "word": "sos-0010",
+      "text": "“tend” kelimesinin anlamı nedir?",
+      "options": [
+        "bakış açısı",
+        "katkıda bulunmak",
+        "eğiliminde olmak",
+        "göz önünde bulundurmak",
+        "yaklaşım"
+      ],
+      "answer": 2,
+      "explanation": "tend: eğiliminde olmak",
+      "approved": false
+    },
+    {
+      "id": "sos-0011-lv",
+      "kind": "seviye",
+      "word": "sos-0011",
+      "text": "“approach” kelimesinin anlamı nedir?",
+      "options": [
+        "bakış açısı",
+        "göz önünde bulundurmak",
+        "katkıda bulunmak",
+        "eğiliminde olmak",
+        "yaklaşım"
+      ],
+      "answer": 4,
+      "explanation": "approach: yaklaşım",
+      "approved": false
+    },
+    {
+      "id": "sos-0012-lv",
+      "kind": "seviye",
+      "word": "sos-0012",
+      "text": "“consider” kelimesinin anlamı nedir?",
+      "options": [
+        "katkıda bulunmak",
+        "bakış açısı",
+        "göz önünde bulundurmak",
+        "eğiliminde olmak",
+        "yaklaşım"
+      ],
+      "answer": 2,
+      "explanation": "consider: göz önünde bulundurmak, düşünmek",
+      "approved": false
+    },
+    {
+      "id": "sos-0013-lv",
+      "kind": "seviye",
+      "word": "sos-0013",
+      "text": "“despite” kelimesinin anlamı nedir?",
+      "options": [
+        "bakış açısı",
+        "yaklaşım",
+        "-e rağmen",
+        "eğiliminde olmak",
+        "katkıda bulunmak"
+      ],
+      "answer": 2,
+      "explanation": "despite: -e rağmen",
+      "approved": false
+    },
+    {
+      "id": "sos-0014-lv",
+      "kind": "seviye",
+      "word": "sos-0014",
+      "text": "“emerge” kelimesinin anlamı nedir?",
+      "options": [
+        "yaklaşım",
+        "bakış açısı",
+        "eğiliminde olmak",
+        "ortaya çıkmak",
+        "katkıda bulunmak"
+      ],
+      "answer": 3,
+      "explanation": "emerge: ortaya çıkmak",
+      "approved": false
+    },
+    {
+      "id": "sos-0015-lv",
+      "kind": "seviye",
+      "word": "sos-0015",
+      "text": "“inequality” kelimesinin anlamı nedir?",
+      "options": [
+        "kentleşme",
+        "göç",
+        "eşitsizlik",
+        "refah",
+        "kimlik"
+      ],
+      "answer": 2,
+      "explanation": "inequality: eşitsizlik",
+      "approved": false
+    },
+    {
+      "id": "sos-0016-lv",
+      "kind": "seviye",
+      "word": "sos-0016",
+      "text": "“migration” kelimesinin anlamı nedir?",
+      "options": [
+        "refah",
+        "kentleşme",
+        "eşitsizlik",
+        "göç",
+        "kimlik"
+      ],
+      "answer": 3,
+      "explanation": "migration: göç",
+      "approved": false
+    },
+    {
+      "id": "sos-0017-lv",
+      "kind": "seviye",
+      "word": "sos-0017",
+      "text": "“urbanization” kelimesinin anlamı nedir?",
+      "options": [
+        "kimlik",
+        "kentleşme",
+        "eşitsizlik",
+        "refah",
+        "göç"
+      ],
+      "answer": 1,
+      "explanation": "urbanization: kentleşme",
+      "approved": false
+    },
+    {
+      "id": "sos-0018-lv",
+      "kind": "seviye",
+      "word": "sos-0018",
+      "text": "“identity” kelimesinin anlamı nedir?",
+      "options": [
+        "göç",
+        "kentleşme",
+        "eşitsizlik",
+        "refah",
+        "kimlik"
+      ],
+      "answer": 4,
+      "explanation": "identity: kimlik",
+      "approved": false
+    },
+    {
+      "id": "sos-0019-lv",
+      "kind": "seviye",
+      "word": "sos-0019",
+      "text": "“welfare” kelimesinin anlamı nedir?",
+      "options": [
+        "eşitsizlik",
+        "göç",
+        "refah",
+        "kimlik",
+        "kentleşme"
+      ],
+      "answer": 2,
+      "explanation": "welfare: refah, sosyal yardım",
+      "approved": false
+    },
+    {
+      "id": "sos-0020-lv",
+      "kind": "seviye",
+      "word": "sos-0020",
+      "text": "“survey” kelimesinin anlamı nedir?",
+      "options": [
+        "kentleşme",
+        "göç",
+        "eşitsizlik",
+        "kimlik",
+        "anket"
+      ],
+      "answer": 4,
+      "explanation": "survey: anket, araştırma",
+      "approved": false
+    }
+  ]
+}
