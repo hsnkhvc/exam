@@ -23,6 +23,16 @@ final class SmokeTests: XCTestCase {
         element.tap()
     }
 
+    /// Uygulama yeni açılırken ilk dokunuş kaçabilir: beklenen öğe görünene kadar en çok üç kez dener.
+    private func tap(_ element: XCUIElement, until next: XCUIElement, _ message: String) {
+        for _ in 0..<3 {
+            XCTAssertTrue(element.waitForExistence(timeout: 10), message)
+            element.tap()
+            if next.waitForExistence(timeout: 5) { return }
+        }
+        XCTFail("\(message): sonraki ekran açılmadı")
+    }
+
     /// iPhone'da alt sekme çubuğu, iOS 26 iPad'de üstteki sekme seçici.
     private func tab(_ name: String) -> XCUIElement {
         let bar = app.tabBars.buttons[name]
@@ -31,11 +41,13 @@ final class SmokeTests: XCTestCase {
 
     private func onboardWithSkippedTest() {
         shot("01-karsilama")
-        tap(app.buttons["Başla"], "Karşılama ekranı")
+        let health = app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL Sağlık'")).firstMatch
+        tap(app.buttons["Başla"], until: health, "Karşılama ekranı")
         shot("02-bolum")
-        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL Sağlık'")).firstMatch, "Bölüm listesi")
+        let exam = app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL/1 2027'")).firstMatch
+        tap(health, until: exam, "Bölüm listesi")
         shot("03-sinav")
-        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YÖKDİL/1 2027'")).firstMatch, "Sınav listesi")
+        tap(exam, "Sınav listesi")
         tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'Testi atla'")).firstMatch, "Seviye testi girişi")
     }
 
@@ -112,8 +124,9 @@ final class SmokeTests: XCTestCase {
     }
 
     func testLevelTestAndDeepLinks() throws {
-        tap(app.buttons["Başla"], "Karşılama ekranı")
-        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'Genel YDS'")).firstMatch, "Bölüm")
+        let yds = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Genel YDS'")).firstMatch
+        tap(app.buttons["Başla"], until: yds, "Karşılama ekranı")
+        tap(yds, "Bölüm")
         tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'YDS/1 2027'")).firstMatch, "Sınav")
         tap(app.buttons["Teste başla"], "Seviye testi")
         XCTAssertTrue(app.staticTexts["Soru 1 / 20"].waitForExistence(timeout: 5))
