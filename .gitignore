@@ -5,3 +5,4 @@ xcuserdata/
 DerivedData/
 build/
 Packages/VocabCore/.swiftpm/
+__pycache__/
