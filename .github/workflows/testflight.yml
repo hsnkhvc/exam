@@ -37,7 +37,23 @@ jobs:
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             mkdir -p "$RUNNER_TEMP/asc"
-            printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey.p8"
+            # Telefondan yapıştırırken satır sonları kaybolabilir: başlık/son satırı ve boşlukları
+            # atıp gövdeyi 64 karakterlik satırlara bölerek PEM'i yeniden kur. Anahtar loga yazılmaz.
+            body=$(printf '%s' "$ASC_KEY_P8" | sed -e 's/-----BEGIN PRIVATE KEY-----//' -e 's/-----END PRIVATE KEY-----//' | tr -d ' \r\n\t')
+            if ! printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then
+              # Dosyanın tamamı base64 olarak yapıştırılmış olabilir.
+              decoded=$(printf '%s' "$body" | base64 -D 2>/dev/null || true)
+              if printf '%s' "$decoded" | grep -q "BEGIN PRIVATE KEY"; then
+                body=$(printf '%s' "$decoded" | sed -e 's/-----BEGIN PRIVATE KEY-----//' -e 's/-----END PRIVATE KEY-----//' | tr -d ' \r\n\t')
+              fi
+            fi
+            { echo "-----BEGIN PRIVATE KEY-----"; printf '%s' "$body" | fold -w 64; echo; echo "-----END PRIVATE KEY-----"; } > "$RUNNER_TEMP/asc/AuthKey.p8"
+            if openssl pkey -in "$RUNNER_TEMP/asc/AuthKey.p8" -noout 2>/dev/null; then
+              echo "Anahtar biçimi geçerli (gövde ${#body} karakter)."
+            else
+              echo "::error::ASC_KEY_P8 okunamadı (gövde ${#body} karakter; geçerli bir anahtarda yaklaşık 200). .p8 dosyasının tüm metnini yeniden yapıştırın."
+              exit 1
+            fi
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Derleme numarası
