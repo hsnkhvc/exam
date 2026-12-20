@@ -42,6 +42,18 @@ jobs:
               print(f"Derleme {a['version']}: işlenme={a['processingState']} süresi_doldu={a['expired']} "
                     f"yüklendi={a['uploadedDate']} şifreleme_beyanı={a.get('usesNonExemptEncryption')} "
                     f"iç_test={details.get(bd.get('id'), {}).get('internalBuildState')}")
+          groups = get(f"/apps/{app['id']}/betaGroups?limit=20")
+          for g in groups.get("data", []):
+              ga = g["attributes"]
+              testers = get(f"/betaGroups/{g['id']}/betaTesters?limit=50").get("data", [])
+              gb = get(f"/betaGroups/{g['id']}/builds?limit=20").get("data", [])
+              print(f"Grup '{ga['name']}': iç={ga.get('isInternalGroup')} tüm_derlemeler={ga.get('hasAccessToAllBuilds')} "
+                    f"tester={len(testers)} derlemeler={[x['attributes']['version'] for x in gb]}")
+              for t in testers:
+                  ta = t["attributes"]
+                  print(f"   tester: davet={ta.get('state')} tür={ta.get('inviteType')}")
+          if not groups.get("data"):
+              print("Test grubu yok.", json.dumps(groups)[:300])
           if not builds["data"]:
               print("Hiç derleme yok. Ham yanıt:", json.dumps(builds)[:800])
           PY
