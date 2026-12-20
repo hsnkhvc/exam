@@ -126,9 +126,9 @@ Açıklama: Metin GSYH'nin bir ilerleme ölçütü olarak sınırlılıklarını
 
 **☐ sos-p036-q2 (cikarim)** It can be inferred from the passage that a country with high GDP ___.
 
-- A) does not need any other measures of wellbeing
-- B) always has the happiest citizens in the world
-- C) has little or no pollution to clean up
+- A) does not need other measures of wellbeing
+- B) tends to have the happiest citizens in the world
+- C) has little pollution to clean up
 - D) gives its people the most leisure time
 - E) is not necessarily one where people feel best ✅
 
@@ -160,7 +160,7 @@ Açıklama: 'an indicator of progress' ilerlemenin bir işareti, göstergesi dem
 - A) the history of newspapers and the first false news stories
 - B) the reasons why accurate stories are shared faster than false ones
 - C) the reasons why corrections usually travel further than false claims
-- D) why social media should be banned for pupils in all schools
+- D) why social media should be banned for pupils in schools
 - E) why false information spreads quickly and how people can resist it ✅
 
 Açıklama: Metin yanlış bilginin neden hızla yayıldığını ve insanların ona nasıl karşı koyabileceğini anlatır.
@@ -200,9 +200,9 @@ Açıklama: 'spread deliberately' bilerek, kasıtlı olarak yayılmak demektir.
 **☐ sos-p038-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the role and benefits of voluntary groups in society ✅
-- B) the reasons why the state should provide all public services
+- B) the reasons why the state should provide most public services
 - C) the history of religious groups and residents' associations
-- D) the way online contacts have fully replaced local associations
+- D) the way online contacts have replaced local associations
 - E) the reasons why volunteers should be paid for their time
 
 Açıklama: Metin gönüllü grupların toplumdaki rolünü ve yararlarını anlatır.
@@ -287,7 +287,7 @@ Açıklama: 'traffic congestion' trafik yoğunluğu, sıkışıklık demektir.
 - B) why the extended family is still the most common household in modern cities
 - C) why nuclear families have replaced all contact between generations
 - D) how family structures have changed while support between relatives continues ✅
-- E) why grandparents no longer look after grandchildren in most modern cultures
+- E) why grandparents rarely look after grandchildren in modern cultures
 
 Açıklama: Metin aile yapılarının nasıl değiştiğini, akrabalar arası desteğin ise sürdüğünü anlatır.
 
@@ -295,8 +295,8 @@ Açıklama: Metin aile yapılarının nasıl değiştiğini, akrabalar arası de
 
 - A) was caused mainly by longer lives
 - B) made care for older relatives unnecessary
-- C) ended all contact with grandparents
-- D) happened only in rural villages
+- C) ended contact with grandparents
+- D) happened mainly in rural villages
 - E) did not end support between relatives ✅
 
 Açıklama: Akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor; çekirdek aileye geçiş bu desteği bitirmedi.
@@ -327,7 +327,7 @@ Açıklama: 'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü dem
 
 - A) how political parties use polls to win elections at the last minute
 - B) why most voters decide early, which makes forecasts easy to produce
-- C) how pollsters choose samples that include every member of the public
+- C) how pollsters choose samples that include most members of the public
 - D) how opinion polls are carried out and why they can be wrong ✅
 - E) why polls based on small samples should be banned before elections
 
@@ -335,11 +335,11 @@ Açıklama: Metin kamuoyu yoklamalarının nasıl yapıldığını ve neden yan�
 
 **☐ sos-p041-q2 (cikarim)** It can be inferred from the passage that a poll taken a month before an election ___.
 
-- A) includes every voter in the country
+- A) includes most voters in the country
 - B) may differ from the final result ✅
 - C) is more accurate than a later poll
 - D) has no margin of error at all
-- E) always predicts the winner exactly
+- E) predicts the winner exactly
 
 Açıklama: Anket bir andaki fotoğraftır ve seçmenler son dakikaya kadar kararsız; bir ay önceki anket sonuçtan farklı olabilir.
 

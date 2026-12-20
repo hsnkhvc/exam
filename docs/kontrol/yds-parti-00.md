@@ -49,21 +49,21 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p001-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) The number of words children hear has little effect on how fast they learn language.
-- B) Linguists now agree that children learn language mainly through formal instruction.
-- C) Children learn their first language slowly unless they are born with a grammar ability.
-- D) There are several explanations of how children learn language, and interaction matters. ✅
-- E) Interaction with adults matters less than the ability to recognise grammatical patterns.
+- A) Linguists now agree that children learn language mainly through formal instruction.
+- B) Children learn their first language slowly unless they are born with a grammar ability.
+- C) The number of words children hear has little effect on how fast they learn language.
+- D) Interaction with adults matters less than the ability to recognise grammatical patterns.
+- E) There are several explanations of how children learn language, and interaction matters. ✅
 
 Açıklama: Metin çocukların dil edinimine ilişkin farklı açıklamaları sunar ve etkileşimin önemini vurgular.
 
 **☐ yds-p001-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) the quality of interaction matters less than the number of words heard
-- B) a child who rarely talks with adults may learn language more slowly ✅
-- C) formal lessons are the main source of learning a first language
-- D) children are born already knowing many of the words of their language
-- E) linguists have lost interest in how children acquire their language
+- A) children are born already knowing many of the words of their language
+- B) formal lessons are the main source of learning a first language
+- C) linguists have lost interest in how children acquire their language
+- D) a child who rarely talks with adults may learn language more slowly ✅
+- E) the quality of interaction matters less than the number of words heard
 
 Açıklama: Yetişkinlerin karşılık vermesi dikkati ve başarıyı artırıyorsa, az etkileşim kuran bir çocuk daha yavaş gelişebilir.
 
@@ -94,29 +94,29 @@ Açıklama: 'sustain attention' dikkati sürdürmek anlamındadır; en yakın se
 
 - A) Protected areas have failed to help species, so conservation should rely on short-term solutions.
 - B) Satellite images have shown that climate, not habitat loss, is the main cause of species decline.
-- C) Scientists have found that animal species are no longer declining as fast as they once were.
-- D) Farming and housing have little effect on wildlife compared with changes in the climate.
-- E) Many species are declining because of habitat loss, so protecting them needs long-term planning. ✅
+- C) Many species are declining because of habitat loss, so protecting them needs long-term planning. ✅
+- D) Scientists have found that animal species are no longer declining as fast as they once were.
+- E) Farming and housing have little effect on wildlife compared with changes in the climate.
 
 Açıklama: Metin türlerin yaşam alanı kaybı nedeniyle azaldığını ve korumanın uzun vadeli planlama gerektirdiğini anlatır.
 
 **☐ yds-p002-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) researchers rely only on satellite images rather than field work
-- B) small, poorly funded protected areas may fail to protect species ✅
-- C) areas with more human activity tend to have more animal species
-- D) short-term solutions are usually enough to protect declining species
-- E) the decline of most animal species has stopped in recent years
+- A) short-term solutions are usually enough to protect declining species
+- B) areas with more human activity tend to have more animal species
+- C) the decline of most animal species has stopped in recent years
+- D) researchers rely mainly on satellite images rather than field work
+- E) small, poorly funded protected areas may fail to protect species ✅
 
 Açıklama: Korunan alanlar ancak büyük ve yeterince fonlanmışsa işe yarıyorsa, küçük ve az fonlu alanlar başarısız olabilir.
 
 **☐ yds-p002-q3 (baglam)** The word 'adequate' in the passage is closest in meaning to ___.
 
-- A) sufficient ✅
-- B) common
-- C) alarming
-- D) crucial
-- E) protected
+- A) common
+- B) alarming
+- C) crucial
+- D) protected
+- E) sufficient ✅
 
 Açıklama: 'adequate funding' yeterli fon demektir; en yakın anlam 'sufficient'.
 

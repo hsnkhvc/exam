@@ -46,10 +46,10 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p001-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Solar power could meet global demand today because it never depends on weather.
+- A) Solar power could meet global demand today because it hardly depends on weather.
 - B) Solar power is a clean and improving energy source, though it has limits. ✅
 - C) Solar panels produce carbon emissions in the same way as coal does.
-- D) Solar power was efficient from the start, so engineers no longer improve it.
+- D) Solar power was efficient from the start, so engineers have stopped improving it.
 - E) Engineers have found that solar panels absorb only a small part of light.
 
 Açıklama: Metin güneş enerjisinin temiz ve gelişen bir kaynak olduğunu, ancak hava koşullarına bağlı olduğunu anlatır.
@@ -92,7 +92,7 @@ Açıklama: 'efficient' burada verimli, işini iyi yapan anlamındadır; en yak�
 
 - A) oil increases friction and is therefore used in vehicle brakes
 - B) friction can be useful or harmful, so engineers must control it ✅
-- C) friction is always harmful and should be removed from machines
+- C) friction is harmful and should be removed from machines
 - D) engines need as much friction as possible to work efficiently
 - E) brakes would work more safely if there were less friction in them
 

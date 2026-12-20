@@ -174,28 +174,28 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 **☐ yds-p003-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the main causes of poor sleep among students
-- B) the role of sleep in forming long-term memories ✅
+- B) why studying at night improves exam results
 - C) how deep sleep affects physical health
-- D) how exams are designed to test memory
-- E) why studying at night improves exam results
+- D) the role of sleep in forming long-term memories ✅
+- E) how exams are designed to test memory
 
 Açıklama: Metin uykunun uzun süreli anıların oluşmasındaki rolünü anlatır.
 
 **☐ yds-p003-q2 (cikarim)** It can be inferred from the passage that a student who sleeps well after studying ___.
 
-- A) will probably perform worse in later tests
-- B) should try to avoid deep sleep that night
+- A) will forget most of the material by morning
+- B) will not need to review the material again
 - C) is likely to remember more of what was learned ✅
-- D) will forget most of the material by morning
-- E) will not need to review the material again
+- D) will probably perform worse in later tests
+- E) should try to avoid deep sleep that night
 
 Açıklama: Uyku bilgiyi uzun süreli belleğe aktarır; iyi uyuyan öğrenci daha fazlasını hatırlar.
 
 **☐ yds-p003-q3 (baglam)** The word 'retain' in the passage is closest in meaning to ___.
 
-- A) repeat
-- B) forget
-- C) keep in mind ✅
+- A) keep in mind ✅
+- B) repeat
+- C) forget
 - D) write down
 - E) explain
 
@@ -216,29 +216,29 @@ Açıklama: 'retain what they have studied' çalıştıklarını akılda tutmak 
 
 - A) how dark roofs help cities to reflect sunlight and stay cooler at night
 - B) why people who live in the countryside suffer more during a heatwave
-- C) why cities are warmer than the countryside and how this can be reduced ✅
-- D) why concrete and roads lose their heat quickly once the sun goes down
+- C) why concrete and roads lose their heat quickly once the sun goes down
+- D) why cities are warmer than the countryside and how this can be reduced ✅
 - E) why heatwaves have become less dangerous for the elderly in large cities
 
 Açıklama: Metin kentlerin neden kırsaldan daha sıcak olduğunu ve bunun nasıl azaltılabileceğini anlatır.
 
 **☐ yds-p004-q2 (cikarim)** It can be inferred from the passage that a city with many parks and trees ___.
 
-- A) is likely to suffer from more heatwaves
-- B) is usually warmer at night than other cities
-- C) will need darker roofs to reflect sunlight
+- A) is likely to be cooler than one without them ✅
+- B) will need darker roofs to reflect sunlight
+- C) is usually warmer at night than other cities
 - D) will absorb more heat during the day
-- E) is likely to be cooler than one without them ✅
+- E) is likely to suffer from more heatwaves
 
 Açıklama: Ağaçlar gölge sağlar ve sorunu hafifletir; parkı çok olan kent daha serin olur.
 
 **☐ yds-p004-q3 (baglam)** The word 'mitigate' in the passage is closest in meaning to ___.
 
 - A) describe
-- B) ignore
-- C) reduce ✅
+- B) study
+- C) ignore
 - D) cause
-- E) study
+- E) reduce ✅
 
 Açıklama: 'mitigate the problem' sorunu hafifletmek, azaltmak demektir.
 
@@ -258,18 +258,18 @@ Açıklama: 'mitigate the problem' sorunu hafifletmek, azaltmak demektir.
 - A) how the decline of bees has increased crop yields
 - B) how honey is produced by bees in wild flower meadows
 - C) why farmers prefer single crops to diverse meadows
-- D) the reasons for the decline of bees and responses to it ✅
-- E) why pesticides are safe for bees but not for other insects
+- D) why pesticides are safe for bees but not for other insects
+- E) the reasons for the decline of bees and responses to it ✅
 
 Açıklama: Metin arıların azalmasının nedenlerini ve buna verilen tepkileri anlatır.
 
 **☐ yds-p005-q2 (cikarim)** It can be inferred from the passage that the decline of bees ___.
 
-- A) is caused only by the use of pesticides
+- A) has little effect on the production of food
 - B) has now been stopped in most countries
-- C) cannot be explained by a single cause ✅
-- D) has led to higher yields for most crops
-- E) has no effect on the production of food
+- C) is caused only by the use of pesticides
+- D) cannot be explained by a single cause ✅
+- E) has led to higher yields for most crops
 
 Açıklama: Birkaç etken aynı anda etkili; düşüş tek bir nedenle açıklanamaz.
 
@@ -277,8 +277,8 @@ Açıklama: Birkaç etken aynı anda etkili; düşüş tek bir nedenle açıklan
 
 - A) in secret
 - B) one after another
-- C) slowly
-- D) at the same time ✅
+- C) at the same time ✅
+- D) slowly
 - E) rarely
 
 Açıklama: 'acting simultaneously' aynı anda etkili olan demektir.
@@ -297,31 +297,31 @@ Açıklama: 'acting simultaneously' aynı anda etkili olan demektir.
 
 **☐ yds-p006-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how plastic can be recycled an unlimited number of times
-- B) how households can sort food waste from plastic packaging
-- C) why reusable bottles create more waste than recycled ones
-- D) why recycling alone cannot solve the problem of plastic waste ✅
-- E) why landfill and incineration are the best options for plastic
+- A) why landfill and incineration are the best options for plastic
+- B) why recycling alone cannot solve the problem of plastic waste ✅
+- C) how households can sort food waste from plastic packaging
+- D) how plastic can be recycled an unlimited number of times
+- E) why reusable bottles create more waste than recycled ones
 
 Açıklama: Metin geri dönüşümün tek başına plastik atık sorununu neden çözemeyeceğini anlatır.
 
 **☐ yds-p006-q2 (cikarim)** It can be inferred from the passage that the best way to deal with plastic waste is to ___.
 
-- A) burn all of it rather than recycle it
-- B) send more of it to landfill sites
-- C) recycle every item as many times as possible
-- D) mix different materials in each product
-- E) produce less of it in the first place ✅
+- A) burn most of it rather than recycle it
+- B) mix different materials in each product
+- C) produce less of it in the first place ✅
+- D) send more of it to landfill sites
+- E) recycle each item as many times as possible
 
 Açıklama: Uzmanlar tüketimi azaltmanın daha etkili olduğunu savunuyor; en iyi yol baştan daha az üretmektir.
 
 **☐ yds-p006-q3 (baglam)** The word 'fraction' in the passage is closest in meaning to ___.
 
-- A) type
+- A) large amount
 - B) small part ✅
-- C) copy
-- D) large amount
-- E) price
+- C) price
+- D) type
+- E) copy
 
 Açıklama: 'a small fraction' küçük bir bölüm demektir.
 
@@ -339,31 +339,31 @@ Açıklama: 'a small fraction' küçük bir bölüm demektir.
 
 **☐ yds-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why idioms should be avoided by people who write for translation
-- B) the progress and remaining limitations of machine translation ✅
-- C) why human translators are no longer needed for most kinds of text
-- D) how early translation programs produced more fluent results
-- E) why modern programs still rely on grammar rules written by linguists
+- A) how early translation programs produced more fluent results
+- B) why modern programs still rely on grammar rules written by linguists
+- C) the progress and remaining limitations of machine translation ✅
+- D) why idioms should be avoided by people who write for translation
+- E) why human translators are rarely needed for most kinds of text
 
 Açıklama: Metin makine çevirisindeki ilerlemeyi ve kalan sınırlılıkları anlatır.
 
 **☐ yds-p007-q2 (cikarim)** It can be inferred from the passage that a text full of idioms ___.
 
 - A) is rarely translated by human translators
-- B) was used mainly to train early programs
-- C) contains almost no ambiguity of meaning
-- D) is easy to translate correctly word for word
-- E) is likely to be difficult for machine translation ✅
+- B) is likely to be difficult for machine translation ✅
+- C) was used mainly to train early programs
+- D) contains very little ambiguity of meaning
+- E) is easy to translate correctly word for word
 
 Açıklama: Deyimler bilinen bir sorun; deyim dolu bir metin makine çevirisi için zordur.
 
 **☐ yds-p007-q3 (baglam)** The word 'ambiguous' in the passage is closest in meaning to ___.
 
-- A) grammatically wrong
-- B) very simple
-- C) old-fashioned
-- D) having more than one meaning ✅
-- E) very long
+- A) having more than one meaning ✅
+- B) old-fashioned
+- C) very long
+- D) grammatically wrong
+- E) very simple
 
 Açıklama: 'a sentence is ambiguous' cümle birden fazla anlama gelebilir demektir.
 
@@ -382,19 +382,19 @@ Açıklama: 'a sentence is ambiguous' cümle birden fazla anlama gelebilir demek
 **☐ yds-p008-q1 (anaFikir)** What is the passage mainly about?
 
 - A) how geoengineering has already cooled the planet
-- B) why most famines in history were caused by farmers
-- C) how scientists predict when a volcano will erupt
-- D) why the Earth has been getting steadily colder
-- E) how large volcanic eruptions can affect the climate ✅
+- B) how large volcanic eruptions can affect the climate ✅
+- C) why most famines in history were caused by farmers
+- D) how scientists predict when a volcano will erupt
+- E) why the Earth has been getting steadily colder
 
 Açıklama: Metin büyük yanardağ püskürmelerinin iklimi nasıl etkileyebileceğini anlatır.
 
 **☐ yds-p008-q2 (cikarim)** It can be inferred from the passage that the cooling caused by a volcanic eruption ___.
 
 - A) causes global warming
-- B) does not last permanently ✅
-- C) is a widely accepted solution
-- D) has never been recorded
+- B) is a widely accepted solution
+- C) has rarely been recorded
+- D) does not last permanently ✅
 - E) usually improves harvests
 
 Açıklama: Gezegen geçici olarak soğur; etki kalıcı değildir.
@@ -403,9 +403,9 @@ Açıklama: Gezegen geçici olarak soğur; etki kalıcı değildir.
 
 - A) dangerously
 - B) quickly
-- C) forever
-- D) slightly
-- E) for a limited time ✅
+- C) for a limited time ✅
+- D) forever
+- E) slightly
 
 Açıklama: 'temporarily cool the planet' gezegeni bir süreliğine soğutmak demektir.
 
@@ -423,31 +423,31 @@ Açıklama: 'temporarily cool the planet' gezegeni bir süreliğine soğutmak de
 
 **☐ yds-p009-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why anxiety helps people to complete tasks on time
-- B) how mobile phones affect the quality of sleep
-- C) why lazy people usually fail at work and school
-- D) why people delay tasks and how they can stop ✅
-- E) how managers set deadlines for their employees
+- A) how mobile phones affect the quality of sleep
+- B) how managers set deadlines for their employees
+- C) why people delay tasks and how they can stop ✅
+- D) why lazy people usually fail at work and school
+- E) why anxiety helps people to complete tasks on time
 
 Açıklama: Metin insanların işleri neden ertelediğini ve bunu nasıl bırakabileceklerini anlatır.
 
 **☐ yds-p009-q2 (cikarim)** It can be inferred from the passage that procrastination provides ___.
 
-- A) less guilt as the deadline approaches
-- B) lasting happiness and less anxiety
-- C) better results in exams and tests
-- D) no relief from unpleasant feelings
-- E) short-term comfort but long-term stress ✅
+- A) short-term comfort but long-term stress ✅
+- B) less guilt as the deadline approaches
+- C) lasting happiness and less anxiety
+- D) better results in exams and tests
+- E) little relief from unpleasant feelings
 
 Açıklama: Anında rahatlama sağlar, sonra suçluluk ve stres artar; kısa vadeli rahatlık, uzun vadeli stres.
 
 **☐ yds-p009-q3 (baglam)** The word 'manageable' in the passage is closest in meaning to ___.
 
-- A) boring
-- B) very difficult
-- C) unnecessary
-- D) possible to deal with ✅
-- E) expensive
+- A) unnecessary
+- B) possible to deal with ✅
+- C) expensive
+- D) boring
+- E) very difficult
 
 Açıklama: 'manageable steps' üstesinden gelinebilir adımlar demektir.
 

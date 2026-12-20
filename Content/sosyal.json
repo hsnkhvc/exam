@@ -22562,8 +22562,8 @@
           "tr": "Bu kararları çözümleyen araştırmacılar maliyetin yalnızca bir etken olduğunu görür; üniversitenin ünü ve bir dil öğrenme fırsatı da önemlidir."
         },
         {
-          "en": "Many governments see international students as a useful tool for building links with other nations, and they design a policy to attract them.",
-          "tr": "Birçok hükûmet uluslararası öğrencileri öteki uluslarla bağ kurmak için yararlı bir araç olarak görür ve onları çekmek için bir politika tasarlar."
+          "en": "Many governments see international students as a useful tool for building links with other nations, and they design policies to attract them.",
+          "tr": "Birçok hükûmet uluslararası öğrencileri öteki uluslarla bağ kurmak için yararlı bir araç olarak görür ve onları çekmek için politikalar tasarlar."
         },
         {
           "en": "Some families, however, remain sceptical about the benefits and prefer to be cautious, because living far from home can be lonely and expensive.",
@@ -22585,7 +22585,7 @@
         },
         {
           "word": "sos-0099",
-          "form": "policy"
+          "form": "policies"
         },
         {
           "word": "sos-0102",
@@ -22659,7 +22659,7 @@
         "extended families are growing larger in crowded cities",
         "economic growth alone may not solve loneliness in cities",
         "urban residents earn less on average than rural residents",
-        "public policy should focus only on economic growth"
+        "public policy should focus mainly on economic growth"
       ],
       "answer": 2,
       "explanation": "Gelirler yükselse de yalnızlık sürdüğü için yazar yalnızca büyümeye odaklanmanın yetmeyeceğini ima eder.",
@@ -22691,7 +22691,7 @@
         "Most children from low-income families now attend university in rich countries.",
         "Unequal access to university has financial, cultural and personal causes.",
         "Scholarships have largely solved the problem of unequal access to university.",
-        "Survey data on access to university are too unreliable to support any explanation.",
+        "Survey data on access to university are too unreliable to support an explanation.",
         "Unequal access to university is caused mainly by the behaviour of teachers."
       ],
       "answer": 1,
@@ -22741,7 +22741,7 @@
         "the causes of inflation and how central banks try to control it",
         "how central banks lower interest rates to reduce spending",
         "why cost-push inflation is more dangerous than demand-pull",
-        "why rising unemployment always leads to higher inflation"
+        "why rising unemployment tends to lead to higher inflation"
       ],
       "answer": 1,
       "explanation": "Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır.",
@@ -22756,7 +22756,7 @@
         "involves a risk as well as a benefit",
         "makes borrowing money cheaper for firms",
         "tends to increase consumer spending",
-        "always brings a recession to an end",
+        "usually brings a recession to an end",
         "has little effect on the wider economy"
       ],
       "answer": 0,
@@ -22851,7 +22851,7 @@
       "paragraph": "sos-p005",
       "text": "It can be inferred from the passage that the first laws regulating labour ___.",
       "options": [
-        "applied only to farms and other rural workplaces",
+        "applied mainly to farms and other rural workplaces",
         "were introduced before the Industrial Revolution began",
         "were partly a response to pressure from workers",
         "made the working day in factories even longer",
@@ -22885,10 +22885,10 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why compulsory voting has reduced trust in politicians",
-        "why older voters no longer trust democratic institutions",
+        "why older voters have lost trust in democratic institutions",
         "how postal voting has caused turnout to fall in democracies",
         "why voting has declined and how countries try to increase it",
-        "why young people have lost all interest in political activity"
+        "why young people have lost interest in political activity"
       ],
       "answer": 3,
       "explanation": "Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır.",
@@ -22902,7 +22902,7 @@
       "options": [
         "is caused mainly by laws that make voting compulsory",
         "proves that young people do not care about their society",
-        "is the same in every country, whatever the voting rules are",
+        "is similar across countries, whatever the voting rules are",
         "has increased young people's trust in political institutions",
         "does not necessarily mean they have no interest in politics"
       ],
@@ -22934,7 +22934,7 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why monolingual children usually have larger vocabularies",
-        "why bilingual children always have cognitive advantages",
+        "why bilingual children have clear cognitive advantages",
         "why learning two languages delays children's development",
         "how parents can teach grammar in two languages at home",
         "what research says about children who learn two languages"
@@ -23032,10 +23032,10 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why eyewitness memories can be unreliable",
-        "why witnesses always exaggerate the speed of cars",
+        "why witnesses tend to exaggerate the speed of cars",
         "how people can train their memory to improve it",
         "how police investigate serious car accidents",
-        "why courts no longer accept eyewitness evidence"
+        "why courts have stopped accepting eyewitness evidence"
       ],
       "answer": 0,
       "explanation": "Metin görgü tanığı anılarının neden güvenilmez olabileceğini anlatır.",
@@ -23047,8 +23047,8 @@
       "paragraph": "sos-p009",
       "text": "It can be inferred from the passage that the way a question is worded ___.",
       "options": [
-        "matters only in written questionnaires",
-        "has no effect on a person's memory",
+        "matters mainly in written questionnaires",
+        "has little effect on a person's memory",
         "can change what a witness remembers",
         "is usually decided by the court itself",
         "makes most witnesses more accurate"
@@ -23100,7 +23100,7 @@
         "printed most of the available books themselves",
         "found it easier to control which ideas spread",
         "made books cheaper so that more people read them",
-        "had no interest in what people were reading"
+        "had little interest in what people were reading"
       ],
       "answer": 2,
       "explanation": "Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağladı; öncesinde yetkililer fikirlerin yayılmasını daha kolay denetliyordu.",
@@ -23131,7 +23131,7 @@
       "options": [
         "the way social media companies design their algorithms to divide users",
         "the reasons why calm posts spread faster than emotional ones online",
-        "the evidence that social media users see only one side of every debate",
+        "the evidence that social media users see just one side of a debate",
         "the reasons why traditional news sources are more reliable than others",
         "the debate over whether social media increases political division"
       ],
@@ -23147,9 +23147,9 @@
       "options": [
         "has nothing to do with algorithms",
         "is not yet clearly established",
-        "has been fully proven by researchers",
-        "is always positive for public debate",
-        "affects only older users of social media"
+        "has been proven by researchers",
+        "is generally positive for public debate",
+        "affects mainly older users of social media"
       ],
       "answer": 1,
       "explanation": "Kanıtların karışık olduğu belirtiliyor; etki henüz kesin olarak ortaya konmamıştır.",
@@ -23194,7 +23194,7 @@
       "paragraph": "sos-p012",
       "text": "It can be inferred from the passage that waiting until children start school to help them ___.",
       "options": [
-        "usually closes the gap between children completely",
+        "usually closes the gap between children",
         "is what most economists now recommend",
         "is the most effective approach available",
         "may be less effective than helping them earlier",
@@ -23245,7 +23245,7 @@
       "options": [
         "may reduce the number of future crimes",
         "costs less than providing no programmes",
-        "is supported by all victims of crime",
+        "is supported by most victims of crime",
         "makes reoffending more likely",
         "is one form of harsh punishment"
       ],
@@ -23293,9 +23293,9 @@
       "text": "It can be inferred from the passage that a graduation ceremony ___.",
       "options": [
         "separates students from the community for good",
-        "is found only in traditional societies",
-        "has no real social function today",
-        "creates a period of uncertainty that never ends",
+        "is found mainly in traditional societies",
+        "has little social function today",
+        "creates a period of uncertainty that lasts for life",
         "could be seen as a modern rite of passage"
       ],
       "answer": 4,
@@ -23390,7 +23390,7 @@
       "paragraph": "sos-p016",
       "text": "It can be inferred from the passage that an ageing population is a problem for the welfare state because ___.",
       "options": [
-        "pensions will no longer be needed in the future",
+        "pensions will be less needed in the future",
         "older people usually refuse to accept benefits",
         "more people will need pensions and health care",
         "older people pay more taxes than young workers",
@@ -23474,7 +23474,7 @@
       "options": [
         "how mass education caused the collapse of ancient empires",
         "how newspapers were printed in a common language in the nineteenth century",
-        "why minorities have always supported the idea of the nation-state",
+        "why minorities have generally supported the idea of the nation-state",
         "how the idea of the nation-state developed and its effects",
         "why empires gave people a stronger sense of identity than nations"
       ],
@@ -23488,7 +23488,7 @@
       "paragraph": "sos-p018",
       "text": "It can be inferred from the passage that before the nineteenth century, most people ___.",
       "options": [
-        "all spoke the same language as their rulers",
+        "mostly spoke the same language as their rulers",
         "regularly read newspapers in their own language",
         "already lived in modern nation-states",
         "had a strong sense of national identity",
@@ -23537,11 +23537,11 @@
       "paragraph": "sos-p019",
       "text": "It can be inferred from the passage that some conflicts in former colonies ___.",
       "options": [
-        "have no connection with the history of the region",
+        "are unconnected with the history of the region",
         "ended immediately after these countries became independent",
         "were caused mainly by the growth of local industry",
         "may be partly linked to borders drawn by colonial powers",
-        "began long before any of the present borders existed"
+        "began long before the present borders existed"
       ],
       "answer": 3,
       "explanation": "Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğundan bazı çatışmalar kısmen bu sınırlarla bağlantılı olabilir.",
@@ -23571,9 +23571,9 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why nudges are considered fair by critics because choices remain voluntary",
-        "why people always calculate the costs and benefits of each choice carefully",
+        "why people carefully calculate the costs and benefits of each choice",
         "how pension schemes are funded by governments, employers and individual workers",
-        "why traditional economic theory explains people's decisions better than any other",
+        "why traditional economic theory explains people's decisions best",
         "how the way choices are presented can change behaviour, and concerns about this"
       ],
       "answer": 4,
@@ -23619,9 +23619,9 @@
       "paragraph": "sos-p021",
       "text": "What is the passage mainly about?",
       "options": [
-        "evidence that crime falls only in cities that police small offences strictly",
+        "evidence that crime falls mainly in cities that police small offences strictly",
         "a theory linking small signs of disorder to crime, and doubts about its effect",
-        "the reasons why economic growth always leads to more crime in large cities",
+        "the reasons why economic growth leads to more crime in large cities",
         "a theory that serious crime causes the disorder seen in poor neighbourhoods",
         "the way police officers are trained to deal with litter and broken windows"
       ],
@@ -23636,7 +23636,7 @@
       "text": "It can be inferred from the passage that the fall in crime in cities using the approach ___.",
       "options": [
         "was smaller than in other cities",
-        "did not in fact take place at all",
+        "did not in fact take place",
         "was definitely caused by the approach",
         "might have happened even without it",
         "led to more disorder in the streets"
@@ -23684,9 +23684,9 @@
       "paragraph": "sos-p022",
       "text": "It can be inferred from the passage that in a society with high social mobility ___.",
       "options": [
-        "all people would eventually earn exactly the same income",
-        "children would no longer inherit anything from parents",
-        "every child would be required to attend the same school",
+        "people would eventually earn the same income",
+        "children would stop inheriting from parents",
+        "children would be required to attend the same school",
         "private tutors would be banned by the government",
         "parents' income would predict less about their children's"
       ],
@@ -23733,10 +23733,10 @@
       "paragraph": "sos-p023",
       "text": "It can be inferred from the passage that if gig workers were classified as employees, they would probably ___.",
       "options": [
-        "lose all of their flexibility",
+        "lose most of their flexibility",
         "receive more legal protection",
         "earn less than the minimum wage",
-        "pay no taxes on their income",
+        "pay very little tax on their income",
         "stop using online platforms"
       ],
       "answer": 1,
@@ -23770,7 +23770,7 @@
         "how advertising links buying with happiness, and evidence against this",
         "why the pleasure of buying something new usually lasts for many years",
         "why children are less influenced by advertising than adults are",
-        "how companies design advertisements that give useful information only"
+        "how companies design advertisements that give purely useful information"
       ],
       "answer": 1,
       "explanation": "Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğini ve buna karşı çıkan kanıtları anlatır.",
@@ -23784,7 +23784,7 @@
       "options": [
         "has been proven true by scientists",
         "is designed mainly for psychologists",
-        "has no effect at all on children",
+        "has little effect on children",
         "usually aims to reduce consumption",
         "is not supported by psychological research"
       ],
@@ -23883,7 +23883,7 @@
         "are unlikely to solve the problem on their own",
         "are the main reason why fertility has fallen",
         "have doubled birth rates in most countries",
-        "are no longer offered by any government",
+        "are rarely offered by governments today",
         "have pushed up the cost of housing for families"
       ],
       "answer": 0,
@@ -23930,7 +23930,7 @@
       "text": "It can be inferred from the passage that overtourism can ___.",
       "options": [
         "destroy the qualities that make a place attractive",
-        "be solved only by building many more hotels",
+        "be solved mainly by building more hotels",
         "make the streets of a city quieter and safer",
         "lower the rents that local people have to pay",
         "increase the number of traditional shops"
@@ -24031,7 +24031,7 @@
         "inequality tends to decrease over time",
         "officials rarely ask for or accept bribes",
         "corruption is more likely to remain hidden",
-        "budgets are always published in full"
+        "budgets are published in full"
       ],
       "answer": 3,
       "explanation": "Özgür basın usulsüzlükleri ortaya çıkarır; o olmadan yolsuzluk gizli kalabilir.",
@@ -24078,8 +24078,8 @@
       "options": [
         "employs most of the workers",
         "has simple and cheap procedures",
-        "has no bureaucracy to speak of",
-        "protects all workers equally",
+        "has little bureaucracy to speak of",
+        "protects workers equally",
         "collects less tax revenue"
       ],
       "answer": 4,
@@ -24109,8 +24109,8 @@
       "paragraph": "sos-p031",
       "text": "What is the passage mainly about?",
       "options": [
-        "the evidence that any minimum wage destroys many jobs",
-        "the reasons why employers always hire more workers",
+        "the evidence that a minimum wage destroys many jobs",
+        "the reasons why employers hire more workers",
         "the way the minimum wage is calculated in each region",
         "the debate about how the minimum wage affects jobs",
         "the reasons why higher pay makes workers less productive"
@@ -24125,8 +24125,8 @@
       "paragraph": "sos-p031",
       "text": "It can be inferred from the passage that a very large increase in the minimum wage ___.",
       "options": [
-        "would reduce staff turnover without any risk",
-        "would certainly create many new jobs in every region",
+        "would reduce staff turnover without risk",
+        "would certainly create many new jobs",
         "has been shown to be harmless in every country",
         "is supported by all economists who study the issue",
         "might lead to more job losses than a moderate one"
@@ -24209,7 +24209,7 @@
       "options": [
         "why the public decides which issues newspapers should report on",
         "how the media influence which issues the public considers important",
-        "why the way a story is framed has no effect on how audiences respond",
+        "why the way a story is framed has little effect on how audiences respond",
         "why newspapers are disappearing and being replaced by television news",
         "how journalists are trained to write headlines for national newspapers"
       ],
@@ -24227,7 +24227,7 @@
         "the government would be forced to solve it",
         "many journalists would lose their jobs",
         "the public might consider it less important",
-        "the problem would soon disappear completely"
+        "the problem would soon disappear"
       ],
       "answer": 3,
       "explanation": "En çok yer alan konular öncelik olarak algılanır; haber yapılmazsa kamuoyu onu daha az önemli görebilir.",
@@ -24257,10 +24257,10 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why shared resources can be overused and how communities can prevent this",
-        "why private ownership is the only solution to the tragedy of the commons",
-        "why the state should own all land and lakes to stop them from being overused",
-        "why every farmer in a village should take as much from the field as possible",
-        "how the costs of overusing a resource fall only on the people who overuse it"
+        "why private ownership is the best solution to the tragedy of the commons",
+        "why the state should own land and lakes to stop them from being overused",
+        "why each farmer in a village should take as much from the field as possible",
+        "how the costs of overusing a resource fall mainly on the people who overuse it"
       ],
       "answer": 0,
       "explanation": "Metin ortak kaynakların neden aşırı kullanılabileceğini ve toplulukların bunu nasıl önleyebileceğini anlatır.",
@@ -24305,10 +24305,10 @@
       "paragraph": "sos-p035",
       "text": "What is the passage mainly about?",
       "options": [
-        "the reasons why scientists always behave ethically",
+        "the reasons why scientists tend to behave ethically",
         "the use of electric shocks in medicine in the 1960s",
         "the way the experiment caused real physical harm",
-        "the reasons why only unusual people obey authority",
+        "the reasons why unusual people obey authority",
         "an experiment showing how far people will obey authority"
       ],
       "answer": 4,
@@ -24370,9 +24370,9 @@
       "paragraph": "sos-p036",
       "text": "It can be inferred from the passage that a country with high GDP ___.",
       "options": [
-        "does not need any other measures of wellbeing",
-        "always has the happiest citizens in the world",
-        "has little or no pollution to clean up",
+        "does not need other measures of wellbeing",
+        "tends to have the happiest citizens in the world",
+        "has little pollution to clean up",
         "gives its people the most leisure time",
         "is not necessarily one where people feel best"
       ],
@@ -24406,7 +24406,7 @@
         "the history of newspapers and the first false news stories",
         "the reasons why accurate stories are shared faster than false ones",
         "the reasons why corrections usually travel further than false claims",
-        "why social media should be banned for pupils in all schools",
+        "why social media should be banned for pupils in schools",
         "why false information spreads quickly and how people can resist it"
       ],
       "answer": 4,
@@ -24453,9 +24453,9 @@
       "text": "What is the passage mainly about?",
       "options": [
         "the role and benefits of voluntary groups in society",
-        "the reasons why the state should provide all public services",
+        "the reasons why the state should provide most public services",
         "the history of religious groups and residents' associations",
-        "the way online contacts have fully replaced local associations",
+        "the way online contacts have replaced local associations",
         "the reasons why volunteers should be paid for their time"
       ],
       "answer": 0,
@@ -24554,7 +24554,7 @@
         "why the extended family is still the most common household in modern cities",
         "why nuclear families have replaced all contact between generations",
         "how family structures have changed while support between relatives continues",
-        "why grandparents no longer look after grandchildren in most modern cultures"
+        "why grandparents rarely look after grandchildren in modern cultures"
       ],
       "answer": 3,
       "explanation": "Metin aile yapılarının nasıl değiştiğini, akrabalar arası desteğin ise sürdüğünü anlatır.",
@@ -24568,8 +24568,8 @@
       "options": [
         "was caused mainly by longer lives",
         "made care for older relatives unnecessary",
-        "ended all contact with grandparents",
-        "happened only in rural villages",
+        "ended contact with grandparents",
+        "happened mainly in rural villages",
         "did not end support between relatives"
       ],
       "answer": 4,
@@ -24601,7 +24601,7 @@
       "options": [
         "how political parties use polls to win elections at the last minute",
         "why most voters decide early, which makes forecasts easy to produce",
-        "how pollsters choose samples that include every member of the public",
+        "how pollsters choose samples that include most members of the public",
         "how opinion polls are carried out and why they can be wrong",
         "why polls based on small samples should be banned before elections"
       ],
@@ -24615,11 +24615,11 @@
       "paragraph": "sos-p041",
       "text": "It can be inferred from the passage that a poll taken a month before an election ___.",
       "options": [
-        "includes every voter in the country",
+        "includes most voters in the country",
         "may differ from the final result",
         "is more accurate than a later poll",
         "has no margin of error at all",
-        "always predicts the winner exactly"
+        "predicts the winner exactly"
       ],
       "answer": 1,
       "explanation": "Anket bir andaki fotoğraftır ve seçmenler son dakikaya kadar kararsız; bir ay önceki anket sonuçtan farklı olabilir.",
@@ -24701,7 +24701,7 @@
         "how working from home has changed office work, with its benefits and drawbacks",
         "why employers want to close their offices and let staff work at home",
         "how the pandemic made remote work less common among office workers",
-        "why commuting to the office is healthier than working from home every day"
+        "why commuting to the office is healthier than working from home"
       ],
       "answer": 1,
       "explanation": "Metin evden çalışmanın ofis işini nasıl değiştirdiğini, yararları ve sakıncalarıyla anlatır.",
@@ -24713,7 +24713,7 @@
       "paragraph": "sos-p043",
       "text": "It can be inferred from the passage that a young worker who never goes to the office ___.",
       "options": [
-        "cannot work for a large international employer",
+        "is unable to work for a large international employer",
         "may learn less from experienced colleagues",
         "will be promoted faster than other workers",
         "spends more money on commuting than before",
@@ -24747,10 +24747,10 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why banks have stopped lending to people without collateral",
-        "how poor people can start a business without borrowing any money",
+        "how poor people can start a business without borrowing money",
         "what microfinance is and what research has found about its effects",
         "how microfinance has ended poverty among women in many countries",
-        "why rigorous studies found that microfinance had no effect at all"
+        "why rigorous studies found that microfinance had little effect"
       ],
       "answer": 2,
       "explanation": "Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır.",
@@ -24763,10 +24763,10 @@
       "text": "It can be inferred from the passage that the early hopes for microfinance ___.",
       "options": [
         "were too optimistic",
-        "focused only on large banks",
-        "were shared by no economists",
-        "were fully achieved",
-        "were never tested by research"
+        "focused mainly on large banks",
+        "were shared by few economists",
+        "were largely achieved",
+        "were rarely tested by research"
       ],
       "answer": 0,
       "explanation": "Etkiler gerçek ama dönüştürücü değildi; ilk umutlar fazla iyimserdi.",
@@ -24795,13 +24795,13 @@
       "paragraph": "sos-p045",
       "text": "What is the passage mainly about?",
       "options": [
-        "how families decide which language their children should learn",
-        "why studying abroad is always cheaper than studying at home",
-        "how universities choose students from other nations",
-        "why governments try to stop students from leaving the country",
-        "the reasons behind studying abroad and different views about it"
+        "why living far from home can be lonely and expensive",
+        "why governments want to attract foreign students",
+        "why students study abroad and how people view it",
+        "how studying abroad helps people learn a language",
+        "how universities build their reputation abroad"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin yurt dışında okumanın nedenlerini ve buna ilişkin farklı görüşleri anlatır.",
       "approved": false
     },
@@ -24811,13 +24811,13 @@
       "paragraph": "sos-p045",
       "text": "It can be inferred from the passage that a student's decision to study abroad ___.",
       "options": [
-        "is usually shaped by more than one consideration",
-        "is always supported by the student's family",
-        "rarely has any effect on the student's career",
-        "depends only on the cost of the programme",
-        "is made by the government on the student's behalf"
+        "is often made against the family's wishes",
+        "depends mainly on the cost of the programme",
+        "is mostly made for the sake of a language",
+        "is usually shaped by more than one factor",
+        "is largely shaped by government policy"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Maliyet yalnızca bir etkendir; üniversitenin ünü ve dil öğrenme fırsatı da önemlidir.",
       "approved": false
     },

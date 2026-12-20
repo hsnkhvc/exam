@@ -12,11 +12,11 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ yds-p065 · Cooperation among animals
 
-112 kelime · hedefler: reciprocate (reciprocate), distinct (distinct), dominant (dominant), identical (identical), prevails (prevail), resemble (resemble), derives (derive), exploits (exploit), spontaneous (spontaneous), trait (trait), benevolent (benevolent), elicit (elicit), erratic (erratic), anomaly (anomaly), astute (astute)
+118 kelime · hedefler: reciprocate (reciprocate), distinct (distinct), dominant (dominant), identical (identical), prevails (prevail), resemble (resemble), derives (derive), exploits (exploit), spontaneous (spontaneous), trait (trait), benevolent (benevolent), elicit (elicit), erratic (erratic), anomaly (anomaly), astute (astute)
 
 | Cümle | Çeviri |
 | --- | --- |
-| Cooperation is a common trait in the animal world, although its forms are very distinct. | İş birliği hayvanlar âleminde yaygın bir özelliktir, ancak biçimleri birbirinden çok farklıdır. |
+| Cooperation is a common trait in the animal world, but its forms vary widely, and each is distinct from the others. | İş birliği hayvanlar âleminde yaygın bir özelliktir, ama biçimleri çok çeşitlidir ve her biri ötekilerden farklıdır. |
 | In some species, a dominant individual controls the group, yet even it may reciprocate favours by sharing food with those who have groomed it. | Bazı türlerde baskın bir birey grubu yönetir, ama o bile kendisini tımar edenlerle yiyecek paylaşarak iyiliklere karşılık verebilir. |
 | Some birds appear benevolent, feeding the young of others, but researchers suspect that such behaviour derives from the benefits of living in a group. | Bazı kuşlar başkalarının yavrularını besleyerek iyiliksever görünür, ama araştırmacılar bu davranışın grup hâlinde yaşamanın yararlarından kaynaklandığını düşünür. |
 | Many acts that resemble kindness may be spontaneous, while others seem astute, as when an animal exploits the work of a neighbour. | İyiliğe benzeyen birçok davranış kendiliğinden olabilir, başkaları ise kurnazca görünür; örneğin bir hayvanın komşusunun emeğinden yararlanması gibi. |
@@ -24,31 +24,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p065-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how scientists train animals to behave in identical ways
-- B) how birds teach their young to feed the chicks of other birds
-- C) the different forms of cooperation among animals and their causes ✅
-- D) why dominant animals never share food with the rest of the group
-- E) why all cooperation in animals follows one simple rule
+- A) why some birds feed the young of other birds
+- B) how animals exploit the work of their neighbours
+- C) how dominant animals control the rest of the group
+- D) how and why animals cooperate with each other ✅
+- E) how scientists design experiments on animal behaviour
 
 Açıklama: Metin hayvanlardaki farklı iş birliği biçimlerini ve nedenlerini anlatır.
 
 **☐ yds-p065-q2 (cikarim)** It can be inferred from the passage that a bird that feeds another bird's young ___.
 
-- A) has been trained to do so by scientists
-- B) may also gain something for itself ✅
-- C) is acting against its own interests
-- D) is showing an anomaly in its species
-- E) is always the dominant bird in the group
+- A) may also gain something for itself ✅
+- B) is acting purely out of kindness
+- C) is usually the dominant bird in the group
+- D) is showing a rare anomaly in its species
+- E) has been trained to do so by scientists
 
 Açıklama: Araştırmacılar bu davranışın grup hâlinde yaşamanın yararlarından kaynaklandığını düşünür.
 
 **☐ yds-p065-q3 (baglam)** The word 'reciprocate' in the passage is closest in meaning to ___.
 
-- A) return ✅
-- B) hide
-- C) steal
-- D) forget
-- E) refuse
+- A) hide
+- B) steal
+- C) forget
+- D) refuse
+- E) return ✅
 
 Açıklama: 'reciprocate' karşılık vermek demektir.
 
@@ -67,31 +67,31 @@ Açıklama: 'reciprocate' karşılık vermek demektir.
 
 **☐ yds-p066-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why sick adults are the main group affected by the disease
-- B) how crowded housing protects families from infection
-- C) how a widespread disease affects poor regions and how it is fought ✅
-- D) why mosquitoes have stopped spreading disease in poor regions
-- E) how bed nets alone have removed the disease from every region
+- A) the impact of a widespread disease and efforts to control it ✅
+- B) how volunteers make sure that each eligible family receives a bed net
+- C) how crowded housing and poor drainage affect children's health
+- D) why insects that resist old methods are spreading in poor regions
+- E) the economic costs of disease for local communities and workers
 
 Açıklama: Metin yaygın bir hastalığın yoksul bölgeleri nasıl etkilediğini ve onunla nasıl mücadele edildiğini anlatır.
 
 **☐ yds-p066-q2 (cikarim)** It can be inferred from the passage that using only one old method against the disease ___.
 
-- A) would probably be less effective today ✅
-- B) is what health authorities recommend
-- C) would remove the need for volunteers
-- D) would stop insects from becoming resistant
-- E) would be the most comprehensive approach
+- A) is what health authorities recommend
+- B) would probably be less effective today ✅
+- C) may stop insects from becoming resistant
+- D) would be cheaper and just as effective
+- E) would reduce the need for volunteers
 
 Açıklama: Dirençli böceklerin çoğalması eski yöntemleri daha az etkili kılar; bu yüzden kapsamlı bir program uygulanır.
 
 **☐ yds-p066-q3 (baglam)** The word 'rampant' in the passage is closest in meaning to ___.
 
-- A) slowly disappearing
-- B) easily treated
+- A) limited to children
+- B) carefully monitored
 - C) spreading out of control ✅
-- D) carefully monitored
-- E) limited to children
+- D) easily treated
+- E) slowly disappearing
 
 Açıklama: 'rampant' kontrolsüz yayılan demektir.
 
@@ -109,31 +109,31 @@ Açıklama: 'rampant' kontrolsüz yayılan demektir.
 
 **☐ yds-p067-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how sensors have made human effort unnecessary in cycling
-- B) why mountain stages attract smaller audiences than flat races
-- C) why nutrition is unimportant for riders in mountain races
-- D) how cyclists prepare for mountain races and why the outcome is uncertain ✅
-- E) how a single rider can win every race with a good plan
+- A) how riders prepare for mountain races and why the result is uncertain ✅
+- B) why nutrition is the most important part of a team's preparation for a race
+- C) how sensors and computers help coaches to collect accurate data on riders
+- D) how strength training is used to complement long rides and build confidence
+- E) why mountain stages attract the largest audiences in professional cycling
 
 Açıklama: Metin bisikletçilerin dağ yarışlarına nasıl hazırlandığını ve sonucun neden belirsiz olduğunu anlatır.
 
 **☐ yds-p067-q2 (cikarim)** It can be inferred from the passage that careful preparation ___.
 
-- A) is less important than the size of the audience
-- B) is used only by riders who seem unbeatable
-- C) makes long rides and strength training unnecessary
-- D) improves a rider's chances but does not ensure a win ✅
-- E) guarantees that the strongest team always wins
+- A) improves a rider's chances but cannot ensure a win ✅
+- B) usually allows the favourite to win the race
+- C) makes long training rides in the mountains unnecessary
+- D) matters less than the support of the audience
+- E) is mainly useful for riders who are already strong
 
 Açıklama: En ayrıntılı plan bile zaferi garanti edemez.
 
 **☐ yds-p067-q3 (baglam)** The word 'meticulous' in the passage is closest in meaning to ___.
 
-- A) very fast
-- B) very simple
-- C) very costly
-- D) very careful ✅
-- E) very risky
+- A) very careful ✅
+- B) very risky
+- C) very fast
+- D) very costly
+- E) very simple
 
 Açıklama: 'meticulous' titiz demektir.
 
@@ -152,31 +152,31 @@ Açıklama: 'meticulous' titiz demektir.
 
 **☐ yds-p068-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why urban populations are certain to fall in the future
-- B) how housing prices are fixed by city planners
-- C) why public transport always costs more than it saves
-- D) how planners have foreseen every recent development
+- A) the costs and benefits of building public transport
+- B) the methods planners use to model future events
+- C) the causes of sudden falls in housing prices
+- D) the effect of rising populations on urban traffic
 - E) the difficulty of predicting how cities will change ✅
 
 Açıklama: Metin kentlerin nasıl değişeceğini öngörmenin zorluğunu anlatır.
 
 **☐ yds-p068-q2 (cikarim)** It can be inferred from the passage that a forecast made before an unexpected crisis ___.
 
-- A) already took the crisis into account
-- B) is not affected by housing prices
-- C) can never be useful to planners
-- D) may quickly become out of date ✅
+- A) is usually based on housing prices
+- B) may quickly become out of date ✅
+- C) already took the crisis into account
+- D) is the most useful guide for planners
 - E) will become more accurate over time
 
 Açıklama: Ani bir kriz önceki tahminleri işe yaramaz kılabilir.
 
 **☐ yds-p068-q3 (baglam)** The word 'plummet' in the passage is closest in meaning to ___.
 
-- A) stay stable
-- B) fall sharply ✅
+- A) be fixed
+- B) rise slowly
 - C) change often
-- D) rise slowly
-- E) be fixed
+- D) fall sharply ✅
+- E) stay stable
 
 Açıklama: 'plummet' hızla düşmek demektir.
 
@@ -195,31 +195,31 @@ Açıklama: 'plummet' hızla düşmek demektir.
 
 **☐ yds-p069-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why minority languages are always fully protected by law
-- B) why the borders of languages match the borders of states
-- C) how festivals are organised in neighbouring cultures
-- D) how emigrants learn the languages of their new countries
-- E) the role of language in the identity of communities ✅
+- A) why radical groups demand a separate political entity
+- B) how language borders differ from national borders
+- C) the role of language in the identity of communities ✅
+- D) how emigrants keep their language alive abroad
+- E) why minority languages receive only nominal recognition
 
 Açıklama: Metin dilin toplulukların kimliğindeki rolünü anlatır.
 
 **☐ yds-p069-q2 (cikarim)** It can be inferred from the passage that a language that is official only on paper ___.
 
-- A) is no longer part of anyone's identity
-- B) may still be little used in public life ✅
-- C) has the same scope as the main language
-- D) always leads to demands for independence
-- E) is spoken by everyone in the country
+- A) is spoken mainly by older members of the community
+- B) will probably lead to demands for independence
+- C) is protected more strongly than other languages
+- D) is likely to have the same scope as the main language
+- E) may still be little used in public life ✅
 
 Açıklama: Göstermelik tanınan bir dil kâğıt üzerinde resmîdir, ama kullanım alanı dardır.
 
 **☐ yds-p069-q3 (baglam)** The word 'nominal' in the passage is closest in meaning to ___.
 
-- A) widely respected
-- B) newly invented
-- C) existing in name only ✅
-- D) legally required
-- E) carefully planned
+- A) carefully planned
+- B) legally required
+- C) newly invented
+- D) existing in name only ✅
+- E) widely respected
 
 Açıklama: 'nominal' göstermelik, yalnızca adı olan demektir.
 
@@ -237,28 +237,28 @@ Açıklama: 'nominal' göstermelik, yalnızca adı olan demektir.
 
 **☐ yds-p070-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why researchers should exaggerate the importance of their findings
-- B) how scientists avoid writing a final report at all
-- C) why reviewers prefer superficial analysis to careful work
-- D) the steps of a research project from the proposal to the final report ✅
-- E) how funding bodies conduct research on behalf of scientists
+- A) the stages of a research project from proposal to final report ✅
+- B) how reviewers judge the evidence presented in a scientific report
+- C) the reasons why funding bodies reject so many research proposals
+- D) how clear writing helps scientists to communicate with one another
+- E) why scientists are tempted to exaggerate the importance of their findings
 
 Açıklama: Metin bir araştırma projesinin öneriden son rapora kadar aşamalarını anlatır.
 
 **☐ yds-p070-q2 (cikarim)** It can be inferred from the passage that a report that hides the limitations of a study ___.
 
-- A) has been evaluated more carefully
-- B) contains more tangible evidence
-- C) resolves earlier disagreements
-- D) goes against good research practice ✅
-- E) is more likely to be accepted
+- A) can help to resolve earlier disagreements
+- B) goes against good research practice ✅
+- C) is more likely to be accepted by reviewers
+- D) was probably evaluated more carefully
+- E) may contain more tangible evidence
 
 Açıklama: Yazarların çalışmalarının sınırlılıklarını kabul etmesi gerekir.
 
 **☐ yds-p070-q3 (baglam)** The word 'superficial' in the passage is closest in meaning to ___.
 
-- A) official
-- B) shallow ✅
+- A) shallow ✅
+- B) official
 - C) costly
 - D) thorough
 - E) original

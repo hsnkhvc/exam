@@ -125,8 +125,8 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 **☐ sag-p029-q1 (anaFikir)** What is the main idea of the passage?
 
 - A) Migraine is a bad headache that usually disappears within a few hours.
-- B) Migraine attacks are always the same in length and in intensity.
-- C) Every migraine attack is preceded by an aura such as flashing lights.
+- B) Migraine attacks tend to be the same in length and in intensity.
+- C) Most migraine attacks are preceded by an aura such as flashing lights.
 - D) Migraine is a neurological condition with typical symptoms and triggers. ✅
 - E) Migraine is caused mainly by bright light and loud noise in the home.
 
@@ -134,10 +134,10 @@ Açıklama: Metin migrenin tipik belirtileri ve tetikleyicileri olan nörolojik 
 
 **☐ sag-p029-q2 (cikarim)** It can be inferred from the passage that a person who often has migraines ___.
 
-- A) always sees flashing lights before the pain
-- B) has attacks of the same length every time
+- A) usually sees flashing lights before the pain
+- B) has attacks of a similar length each time
 - C) should spend more time in bright light
-- D) will never need to see a neurologist
+- D) will not need to see a neurologist
 - E) may benefit from getting enough sleep ✅
 
 Açıklama: Uykusuz kalmak yaygın bir tetikleyicidir; yeterli uyku atakları azaltabilir.
@@ -170,13 +170,13 @@ Açıklama: 'The duration and intensity of attacks fluctuate' süre ve şiddetin
 - B) how scientists discovered the electrical activity of the human brain
 - C) what epilepsy is and how most patients can live normally with treatment ✅
 - D) why people with epilepsy are usually unable to work or drive a car
-- E) why every seizure is dangerous and needs emergency treatment in hospital
+- E) why a seizure is dangerous and needs emergency treatment in hospital
 
 Açıklama: Metin epilepsinin ne olduğunu ve tedaviyle hastaların çoğunun normal yaşayabildiğini anlatır.
 
 **☐ sag-p030-q2 (cikarim)** It can be inferred from the passage that people with epilepsy ___.
 
-- A) always know what causes their seizures
+- A) usually know what causes their seizures
 - B) may need to avoid flashing lights ✅
 - C) are not allowed to work or drive
 - D) usually find medication ineffective
@@ -219,9 +219,9 @@ Açıklama: Metin inmenin nedenlerini ve erken rehabilitasyonun önemini anlatı
 **☐ sag-p031-q2 (cikarim)** It can be inferred from the passage that recovery after a stroke ___.
 
 - A) is usually faster without physiotherapy
-- B) is always complete within a few days
+- B) is usually complete within a few days
 - C) is impossible if an arm or a leg is paralysed
-- D) does not require any regular practice
+- D) does not require regular practice
 - E) depends partly on how early treatment starts ✅
 
 Açıklama: Erken müdahale esastır; yani iyileşme kısmen tedavinin ne kadar erken başladığına bağlıdır.
@@ -251,7 +251,7 @@ Açıklama: 'accelerate recovery' iyileşmeyi hızlandırmak demektir.
 **☐ sag-p032-q1 (anaFikir)** The main purpose of the passage is to ___.
 
 - A) argue that sunscreen is the main cause of skin cancer in fair skin
-- B) prove that melanoma cannot be cured even when it is found early
+- B) prove that melanoma is hard to cure even when it is found early
 - C) show that people with dark skin are most at risk from the sun
 - D) explain how sun exposure causes melanoma and how to reduce the risk ✅
 - E) describe how the colour of a mole changes as a person gets older
@@ -260,7 +260,7 @@ Açıklama: Metin güneşin melanoma nasıl yol açtığını ve riskin nasıl a
 
 **☐ sag-p032-q2 (cikarim)** It can be inferred from the passage that sunburn in childhood ___.
 
-- A) is harmless if it happens only once or twice
+- A) is harmless if it happens once or twice
 - B) protects the skin against sun damage in adulthood
 - C) reduces the number of moles that a person has
 - D) may increase the risk of skin cancer later in life ✅
@@ -294,7 +294,7 @@ Açıklama: 'To minimise the risk' riski en aza indirmek demektir.
 
 - A) how people can lose weight simply by eating less and exercising more
 - B) why the thyroid is the largest and most important gland in the body
-- C) why all the hormones in the body are produced by glands in the neck
+- C) why most hormones in the body are produced by glands in the neck
 - D) how the thyroid controls metabolism and what happens when it fails ✅
 - E) the side effects of the blood tests used to check thyroid hormones
 
@@ -337,7 +337,7 @@ Açıklama: 'a daily tablet compensates for a slow thyroid' eksik hormonu telafi
 - A) Plasma is the most useful part of the blood for patients with leukaemia.
 - B) Blood components can be stored for years, so hospitals keep large supplies.
 - C) Different parts of donated blood help different patients, so donors are needed. ✅
-- D) Anyone can give blood, because donors do not have to meet any criteria.
+- D) Most people can give blood, because donors need to meet few criteria.
 - E) Only accident victims need blood, while other patients need medicines instead.
 
 Açıklama: Metin bağışlanan kanın farklı bileşenlerinin farklı hastalara yardım ettiğini ve düzenli bağışçıya ihtiyaç olduğunu anlatır.
@@ -379,7 +379,7 @@ Açıklama: 'hospitals cannot retain large supplies' hastanelerin büyük stok t
 
 - A) the dangers of giving a placebo to patients in clinical trials
 - B) the methods used to make clinical trials fair and trustworthy ✅
-- C) the reasons why consent is no longer necessary in research
+- C) the reasons why consent is not necessary in research
 - D) the way doctors choose which patients should receive treatment
 - E) the history of the first antibiotic and how it was tested
 
@@ -391,7 +391,7 @@ Açıklama: Metin klinik araştırmaları adil ve güvenilir kılmak için kulla
 - B) the placebo would become more effective
 - C) consent from patients would not be needed
 - D) the trial would become more valid
-- E) the protocol would no longer be needed
+- E) the protocol would not be needed
 
 Açıklama: Çift kör tasarım yanlılığı önlemek içindir; doktorlar bilirse sonuçlar daha az güvenilir olabilir.
 
@@ -430,7 +430,7 @@ Açıklama: Metin uzun ekran süresinin çocukların görme ve kilosu üzerindek
 **☐ sag-p036-q2 (cikarim)** It can be inferred from the passage that playing outdoors ___.
 
 - A) may help to protect children's eyesight ✅
-- B) has no effect on children's body weight
+- B) has little effect on children's body weight
 - C) is one of the main causes of myopia
 - D) should be limited to twenty minutes a day
 - E) makes children less active during the day

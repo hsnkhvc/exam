@@ -170,7 +170,7 @@ Açıklama: Metin refah devletinin ne sağladığını ve hakkındaki tartışma
 
 **☐ sos-p016-q2 (cikarim)** It can be inferred from the passage that an ageing population is a problem for the welfare state because ___.
 
-- A) pensions will no longer be needed in the future
+- A) pensions will be less needed in the future
 - B) older people usually refuse to accept benefits
 - C) more people will need pensions and health care ✅
 - D) older people pay more taxes than young workers
@@ -246,7 +246,7 @@ Açıklama: 'a disproportionate share' olması gerekenden büyük, orantısız b
 
 - A) how mass education caused the collapse of ancient empires
 - B) how newspapers were printed in a common language in the nineteenth century
-- C) why minorities have always supported the idea of the nation-state
+- C) why minorities have generally supported the idea of the nation-state
 - D) how the idea of the nation-state developed and its effects ✅
 - E) why empires gave people a stronger sense of identity than nations
 
@@ -254,7 +254,7 @@ Açıklama: Metin ulus-devlet fikrinin nasıl geliştiğini ve etkilerini anlat�
 
 **☐ sos-p018-q2 (cikarim)** It can be inferred from the passage that before the nineteenth century, most people ___.
 
-- A) all spoke the same language as their rulers
+- A) mostly spoke the same language as their rulers
 - B) regularly read newspapers in their own language
 - C) already lived in modern nation-states
 - D) had a strong sense of national identity
@@ -296,11 +296,11 @@ Açıklama: Metin sömürge yönetiminin birçok ülkenin sınırlarını ve eko
 
 **☐ sos-p019-q2 (cikarim)** It can be inferred from the passage that some conflicts in former colonies ___.
 
-- A) have no connection with the history of the region
+- A) are unconnected with the history of the region
 - B) ended immediately after these countries became independent
 - C) were caused mainly by the growth of local industry
 - D) may be partly linked to borders drawn by colonial powers ✅
-- E) began long before any of the present borders existed
+- E) began long before the present borders existed
 
 Açıklama: Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğundan bazı çatışmalar kısmen bu sınırlarla bağlantılı olabilir.
 
@@ -329,9 +329,9 @@ Açıklama: 'reflects this legacy' geçmişten kalan bu kalıcı etkiyi yansıt�
 **☐ sos-p020-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why nudges are considered fair by critics because choices remain voluntary
-- B) why people always calculate the costs and benefits of each choice carefully
+- B) why people carefully calculate the costs and benefits of each choice
 - C) how pension schemes are funded by governments, employers and individual workers
-- D) why traditional economic theory explains people's decisions better than any other
+- D) why traditional economic theory explains people's decisions best
 - E) how the way choices are presented can change behaviour, and concerns about this ✅
 
 Açıklama: Metin seçeneklerin sunuluş biçiminin davranışı nasıl değiştirebileceğini ve buna ilişkin kaygıları anlatır.
@@ -370,9 +370,9 @@ Açıklama: 'people are rational' insanlar mantıklı, akılcıdır demektir.
 
 **☐ sos-p021-q1 (anaFikir)** What is the passage mainly about?
 
-- A) evidence that crime falls only in cities that police small offences strictly
+- A) evidence that crime falls mainly in cities that police small offences strictly
 - B) a theory linking small signs of disorder to crime, and doubts about its effect ✅
-- C) the reasons why economic growth always leads to more crime in large cities
+- C) the reasons why economic growth leads to more crime in large cities
 - D) a theory that serious crime causes the disorder seen in poor neighbourhoods
 - E) the way police officers are trained to deal with litter and broken windows
 
@@ -381,7 +381,7 @@ Açıklama: Metin küçük düzensizlik belirtilerini suçla ilişkilendiren bir
 **☐ sos-p021-q2 (cikarim)** It can be inferred from the passage that the fall in crime in cities using the approach ___.
 
 - A) was smaller than in other cities
-- B) did not in fact take place at all
+- B) did not in fact take place
 - C) was definitely caused by the approach
 - D) might have happened even without it ✅
 - E) led to more disorder in the streets

@@ -25,21 +25,21 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p057-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why every forest is destroyed for ever by a single fire
-- B) why forests differ in how well they recover after a fire ✅
-- C) how scientists put out intense fires in forests
-- D) why blackened trees are the healthiest after a fire
-- E) how animals start most wildfires in dry forests
+- A) why blackened trees can be seen from far away
+- B) why some trees need fire to release their seeds
+- C) how animals spread seeds through burnt forests
+- D) why forests differ in how well they recover after fire ✅
+- E) how wildfires damage the soil of a forest
 
 Açıklama: Metin ormanların yangından sonra farklı biçimlerde toparlandığını anlatır.
 
 **☐ yds-p057-q2 (cikarim)** It can be inferred from the passage that a forest where seed-spreading animals have disappeared ___.
 
-- A) does not need healthy soil to regrow
-- B) will show vigorous growth at once
-- C) is protected from fire by its trees
-- D) may recover only slowly after a fire ✅
-- E) will recover faster than other forests
+- A) may depend more on trees that need fire
+- B) will recover as quickly as other forests
+- C) may recover only slowly after a fire ✅
+- D) will need healthy soil less than before
+- E) is less likely to catch fire again
 
 Açıklama: Tohum yayan hayvanlar olmadan dirençli ormanlar bile toparlanmakta zorlanır.
 
@@ -55,12 +55,12 @@ Açıklama: 'feeble' zayıf, güçsüz demektir.
 
 ### ☐ yds-p058 · How a scandal is reported
 
-119 kelime · hedefler: imminent (imminent), invariably (invariably), merely (merely), predominantly (predominantly), Prior (prior), readily (readily), simultaneous (simultaneous), Subsequent (subsequent), successive (successive), wholly (wholly), allegedly (allegedly), forthcoming (forthcoming), interim (interim), adversely (adversely), inextricably (inextricably)
+118 kelime · hedefler: imminent (imminent), invariably (invariably), merely (merely), predominantly (predominantly), Prior (prior), readily (readily), simultaneous (simultaneous), Subsequent (subsequent), successive (successive), wholly (wholly), allegedly (allegedly), forthcoming (forthcoming), interim (interim), adversely (adversely), inextricably (inextricably)
 
 | Cümle | Çeviri |
 | --- | --- |
 | When a scandal breaks, the first reports are invariably incomplete. | Bir skandal patlak verdiğinde ilk haberler her zaman eksiktir. |
-| A minister may have allegedly misused public funds, but at this point journalists are merely repeating claims that have not been checked. | Bir bakanın iddiaya göre kamu parasını kötüye kullandığı söylenebilir, ama bu noktada gazeteciler yalnızca doğrulanmamış iddiaları tekrarlamaktadır. |
+| A minister has allegedly misused public funds, but at this point journalists are merely repeating claims that have not been checked. | İddiaya göre bir bakan kamu parasını kötüye kullanmıştır, ama bu noktada gazeteciler yalnızca doğrulanmamış iddiaları tekrarlamaktadır. |
 | Prior to any official investigation, an interim report may be published, and its findings are not readily accepted by everyone. | Resmî soruşturmadan önce geçici bir rapor yayımlanabilir ve bulguları herkes tarafından kolayca kabul edilmez. |
 | Subsequent reports often reveal a more complex picture, and successive inquiries may reach different results. | Sonraki haberler çoğu zaman daha karmaşık bir tablo ortaya koyar ve art arda yapılan soruşturmalar farklı sonuçlara ulaşabilir. |
 | Because the minister and the government are inextricably linked, the scandal can adversely affect the whole party, especially when an election is imminent or a forthcoming budget must be approved. | Bakan ile hükümet ayrılmaz biçimde bağlı olduğundan skandal, özellikle seçim yakınsa ya da yaklaşan bir bütçenin onaylanması gerekiyorsa bütün partiyi olumsuz etkileyebilir. |
@@ -68,30 +68,30 @@ Açıklama: 'feeble' zayıf, güçsüz demektir.
 
 **☐ yds-p058-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how the picture of a scandal develops and why it affects politics ✅
-- B) why scandals rarely have any effect on a political party
-- C) why ministers who misuse public funds are always found guilty
-- D) why online news is more accurate than an official investigation
-- E) how journalists check every claim before they publish a report
+- A) how journalists check claims before an investigation
+- B) how ministers are found guilty of misusing funds
+- C) how the story of a scandal develops and affects politics ✅
+- D) why interim reports are published before inquiries
+- E) why online news gives readers conflicting accounts
 
 Açıklama: Metin bir skandalın haberlerde nasıl geliştiğini ve siyaseti nasıl etkilediğini anlatır.
 
 **☐ yds-p058-q2 (cikarim)** It can be inferred from the passage that the earliest reports of a scandal ___.
 
-- A) are rarely read by the public
+- A) are usually based on official findings
 - B) should be treated with some caution ✅
-- C) are based on official investigations
-- D) always reach the same results
-- E) are more reliable than later ones
+- C) rarely affect the minister's party
+- D) are read mainly by online audiences
+- E) tend to be more reliable than later ones
 
 Açıklama: İlk haberler her zaman eksiktir ve doğrulanmamış iddiaları tekrarlar.
 
 **☐ yds-p058-q3 (baglam)** The word 'imminent' in the passage is closest in meaning to ___.
 
-- A) already finished
-- B) very unlikely
-- C) highly unusual
-- D) badly organised
+- A) highly unusual
+- B) badly organised
+- C) already finished
+- D) very unlikely
 - E) about to happen ✅
 
 Açıklama: 'imminent' yakın, eli kulağında demektir.
@@ -111,31 +111,31 @@ Açıklama: 'imminent' yakın, eli kulağında demektir.
 
 **☐ yds-p059-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how engineers design trains for very long and difficult routes
-- B) why railway lines are always finished on time and on budget
-- C) why public opinion never changes during building projects
-- D) the stages of a large building project and the risks of delay ✅
-- E) how economic crises encourage governments to build railways
+- A) how economic crises change public opinion about railways
+- B) the stages of a large building project and the risks of delay ✅
+- C) why governments terminate contracts with building companies
+- D) why the costs of new projects are often underestimated
+- E) how engineers survey and plan the route of a new railway line
 
 Açıklama: Metin büyük bir inşaat projesinin aşamalarını ve gecikme risklerini anlatır.
 
 **☐ yds-p059-q2 (cikarim)** It can be inferred from the passage that the timetable published at the start of a project ___.
 
-- A) may change as the work goes on ✅
-- B) is the final and fixed schedule
-- C) is written by the new company
-- D) is decided after the work ends
-- E) cannot be affected by funding
+- A) is the final schedule for the work
+- B) takes economic crises into account
+- C) is prepared by the new company
+- D) is usually too generous with time
+- E) may change as the work goes on ✅
 
 Açıklama: Başta yayımlanan takvim geçicidir; sonradan sorunlar ve gecikmeler çıkabilir.
 
 **☐ yds-p059-q3 (baglam)** The word 'tentative' in the passage is closest in meaning to ___.
 
-- A) not yet final ✅
-- B) fully agreed
+- A) fully agreed
+- B) very detailed
 - C) kept secret
-- D) badly written
-- E) very detailed
+- D) not yet final ✅
+- E) badly written
 
 Açıklama: 'tentative' geçici, kesinleşmemiş demektir.
 
@@ -153,30 +153,30 @@ Açıklama: 'tentative' geçici, kesinleşmemiş demektir.
 
 **☐ yds-p060-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why most music students become famous after a few years
-- B) why people who fail at music should stop practising early
-- C) why repeating scales is the easiest part of learning music
-- D) the hard work needed to become a musician and what it can bring ✅
-- E) how teachers choose which instrument a child should play
+- A) how students choose the right musical instrument
+- B) how young musicians share music with other people
+- C) the reasons why few musicians ever become famous
+- D) why repeating scales is the hardest part of practice
+- E) the effort needed to become a musician and its rewards ✅
 
 Açıklama: Metin müzisyen olmanın gerektirdiği emeği ve kazandırdıklarını anlatır.
 
 **☐ yds-p060-q2 (cikarim)** It can be inferred from the passage that a student who gives up after the first failure ___.
 
-- A) is more likely than others to become famous
-- B) will soon thrive in a professional orchestra
-- C) has found the easiest way to learn scales
-- D) has shown the persistence that musicians need
-- E) lacks a quality that successful musicians share ✅
+- A) has probably practised the scales too often each day
+- B) has shown the persistence that musicians need
+- C) has chosen the wrong instrument to learn
+- D) lacks a quality that successful musicians share ✅
+- E) may become famous more quickly than others
 
 Açıklama: Başarılı olanlar azimlidir ve başarısızlığa dayanır.
 
 **☐ yds-p060-q3 (baglam)** The word 'daunting' in the passage is closest in meaning to ___.
 
 - A) cheap and easy
-- B) short and simple
-- C) pleasant and relaxing
-- D) frightening and difficult ✅
+- B) frightening and difficult ✅
+- C) short and simple
+- D) pleasant and relaxing
 - E) new and exciting
 
 Açıklama: 'daunting' göz korkutucu demektir.
@@ -195,37 +195,37 @@ Açıklama: 'daunting' göz korkutucu demektir.
 
 **☐ yds-p061-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why foreign plants help native species and young trees to grow
-- B) how streams carry the seeds of native plants to farmland
-- C) why residents prefer chemicals to grazing animals in their gardens
-- D) the harm caused by an invasive plant and the difficulty of controlling it ✅
-- E) how herbicides have removed invasive plants from every region
+- A) why residents protest against the use of herbicides
+- B) why gardeners should stop growing plants from abroad
+- C) how invasive plants change the flow of local streams
+- D) the harm an invasive plant causes and why it is hard to control ✅
+- E) how grazing animals can be used to restrain the spread of foreign plants
 
 Açıklama: Metin istilacı bir bitkinin zararlarını ve onu kontrol etmenin zorluğunu anlatır.
 
 **☐ yds-p061-q2 (cikarim)** It can be inferred from the passage that a sudden cut in funding for the project ___.
 
-- A) has no effect once the plant is confined
-- B) could undo much of the earlier work ✅
-- C) would improve coordination between experts
-- D) would encourage residents to use herbicides
-- E) would make the plant spread more slowly
+- A) could undo much of the earlier work ✅
+- B) may slow the spread of the plant
+- C) would make residents accept herbicides
+- D) would matter little once it is confined
+- E) would improve coordination between experts
 
 Açıklama: Finansman geri çekildiğinde çalışma durur ve yılların emeği tehlikeye girer.
 
 **☐ yds-p061-q3 (baglam)** The word 'deter' in the passage is closest in meaning to ___.
 
-- A) teach
-- B) encourage
-- C) allow
-- D) discourage ✅
-- E) pay
+- A) discourage ✅
+- B) pay
+- C) encourage
+- D) teach
+- E) allow
 
 Açıklama: 'deter' caydırmak demektir.
 
 ### ☐ yds-p062 · Water and the human body
 
-112 kelime · hedefler: commensurate (commensurate), fundamental (fundamental), inadequate (inadequate), inevitable (inevitable), inherent (inherent), integral (integral), intrinsic (intrinsic), sole (sole), vital (vital), ample (ample), entails (entail), excessive (excessive), indispensable (indispensable), insufficient (insufficient), oblige (oblige)
+115 kelime · hedefler: commensurate (commensurate), fundamental (fundamental), inadequate (inadequate), inevitable (inevitable), inherent (inherent), integral (integral), intrinsic (intrinsic), sole (sole), vital (vital), ample (ample), entails (entail), excessive (excessive), indispensable (indispensable), insufficient (insufficient), oblige (oblige)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -233,26 +233,26 @@ Açıklama: 'deter' caydırmak demektir.
 | Its intrinsic properties, such as its ability to dissolve many substances, make it indispensable for digestion. | Birçok maddeyi çözebilmesi gibi içsel özellikleri onu sindirim için vazgeçilmez kılar. |
 | Drinking is not the sole source of water, since food also supplies a fundamental share. | İçmek suyun tek kaynağı değildir, çünkü yiyecekler de temel bir pay sağlar. |
 | An inadequate intake leads to dehydration, which is almost inevitable in very hot weather if people do not drink more. | Yetersiz alım susuzluğa yol açar; çok sıcak havada insanlar daha fazla içmezse bu neredeyse kaçınılmazdır. |
-| However, excessive drinking also entails risks, because the inherent balance of salts in the blood can be disturbed. | Ancak aşırı su içmek de risk taşır, çünkü kandaki tuzların doğal dengesi bozulabilir. |
+| However, drinking excessive amounts of water also entails risks, because the inherent balance of salts in the blood can be disturbed. | Ancak aşırı miktarda su içmek de risk taşır, çünkü kandaki tuzların doğal dengesi bozulabilir. |
 | Doctors do not oblige healthy people to follow strict rules; instead, they advise an intake commensurate with their activity, since an ample supply prevents problems and an insufficient one causes tiredness. | Doktorlar sağlıklı insanları katı kurallara uymaya zorlamaz; bunun yerine etkinlikleriyle orantılı bir alım önerir, çünkü bol su sorunları önler, yetersiz su ise yorgunluğa yol açar. |
 
 **☐ yds-p062-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how doctors set strict drinking rules for healthy people
-- B) why dehydration never happens in very hot weather
-- C) why drinking as much water as possible is always healthy
+- A) how much of the body's water comes from food rather than drinks
+- B) the rules doctors give healthy people about drinking
+- C) how the properties of water help the body to digest food
 - D) why the body needs water and how much people should drink ✅
-- E) why food contains no water that the body can use
+- E) the dangers of drinking too little in very hot weather
 
 Açıklama: Metin suyun vücut için önemini ve ne kadar su içilmesi gerektiğini anlatır.
 
 **☐ yds-p062-q2 (cikarim)** It can be inferred from the passage that a person who does hard physical work ___.
 
-- A) gets all the water needed from food
-- B) should drink less to protect salt balance
-- C) probably needs to drink more than others ✅
-- D) cannot become dehydrated in hot weather
-- E) must follow strict rules set by doctors
+- A) probably needs to drink more than others ✅
+- B) must follow strict rules set by doctors
+- C) gets most of the water needed from food
+- D) should drink less to protect salt balance
+- E) is less likely to become dehydrated
 
 Açıklama: Önerilen alım etkinlikle orantılıdır; çok çalışan kişi daha fazla içmelidir.
 
@@ -260,9 +260,9 @@ Açıklama: Önerilen alım etkinlikle orantılıdır; çok çalışan kişi dah
 
 - A) in contrast
 - B) opposed
-- C) inferior
-- D) unrelated
-- E) in proportion ✅
+- C) in proportion ✅
+- D) inferior
+- E) unrelated
 
 Açıklama: 'commensurate' orantılı demektir.
 
@@ -281,30 +281,30 @@ Açıklama: 'commensurate' orantılı demektir.
 
 **☐ yds-p063-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why hypothetical scenarios are stronger than empirical findings
-- B) how students can judge whether information online is reliable ✅
-- C) how researchers hide their data from other scientists
-- D) why students should use as much material as possible
-- E) why statistics found on the internet are always accurate
+- A) how students should select and organise the material for a topic
+- B) why statistics quoted without context can be misleading
+- C) how students can judge whether online information is reliable ✅
+- D) the difference between empirical and hypothetical studies
+- E) how researchers make their data accessible to others
 
 Açıklama: Metin öğrencilerin çevrimiçi bilginin güvenilirliğini nasıl değerlendirebileceğini anlatır.
 
 **☐ yds-p063-q2 (cikarim)** It can be inferred from the passage that a study that refuses to share its data ___.
 
-- A) is more credible than a transparent study
-- B) contains no errors that readers could detect
-- C) is the most pertinent source for students
-- D) is harder to check and therefore less trustworthy ✅
-- E) must be based on empirical findings
+- A) may still be the most pertinent source
+- B) is probably based on empirical findings
+- C) is more credible than an open study
+- D) contains fewer errors than transparent ones
+- E) is harder to check and so less trustworthy ✅
 
 Açıklama: Şeffaf ve erişilebilir veriler hataların saptanmasını sağlar; paylaşılmayan veri denetlenemez.
 
 **☐ yds-p063-q3 (baglam)** The word 'dubious' in the passage is closest in meaning to ___.
 
 - A) simple
-- B) doubtful ✅
-- C) recent
-- D) official
+- B) recent
+- C) official
+- D) doubtful ✅
 - E) accurate
 
 Açıklama: 'dubious' şüpheli, kuşku uyandıran demektir.
@@ -323,30 +323,30 @@ Açıklama: 'dubious' şüpheli, kuşku uyandıran demektir.
 
 **☐ yds-p064-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how old factories are converted into places to live ✅
-- B) how young professionals build their own homes in factories
-- C) why old factories are always demolished in modern cities
-- D) how planning rules protect factories that are still in use
-- E) why gardens are too expensive to add in city projects
+- A) why planning rules protect adjacent rivers
+- B) how builders dispose of old machinery safely
+- C) why gardens improve the well-being of residents
+- D) how young professionals choose where to live
+- E) how old factories are converted into homes ✅
 
 Açıklama: Metin eski fabrikaların konuta nasıl dönüştürüldüğünü anlatır.
 
 **☐ yds-p064-q2 (cikarim)** It can be inferred from the passage that architects add gardens mainly because they ___.
 
-- A) help builders to dispose of old machines
-- B) improve the quality of residents' lives ✅
-- C) make the structure of the building stable
-- D) protect the adjoining streets and rivers
-- E) are required by rigid planning rules
+- A) make the flats easier to sell to families
+- B) are required by rigid planning rules
+- C) help builders to dispose of old machines
+- D) improve the quality of residents' lives ✅
+- E) make the structure of the building stable
 
 Açıklama: Sakin bir çevre esenliğe elverişlidir.
 
 **☐ yds-p064-q3 (baglam)** The word 'redundant' in the passage is closest in meaning to ___.
 
-- A) newly built
-- B) very crowded
-- C) no longer needed ✅
-- D) badly damaged
+- A) badly damaged
+- B) no longer needed ✅
+- C) newly built
+- D) very crowded
 - E) privately owned
 
 Açıklama: 'redundant' artık gerekli olmayan demektir.

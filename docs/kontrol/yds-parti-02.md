@@ -176,31 +176,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p010-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why sugar pills are dangerous for patients in pain
-- B) how expectations can change the way patients feel ✅
-- C) why doctors should never warn patients about risks
-- D) how new medicines are developed in laboratories
-- E) how patients can reduce pain without any medicine
+- A) how patients can reduce pain without medicine
+- B) why doctors should not warn patients about risks
+- C) how expectations can change the way patients feel ✅
+- D) why sugar pills are dangerous for patients in pain
+- E) how new medicines are developed in laboratories
 
 Açıklama: Metin beklentilerin hastaların hissettiklerini nasıl değiştirebileceğini anlatır.
 
 **☐ yds-p010-q2 (cikarim)** It can be inferred from the passage that without a placebo group, researchers ___.
 
 - A) would obtain more accurate results than before
-- B) would no longer need any patients in the trial
-- C) would find more adverse effects in patients
-- D) could safely ignore what patients expect
-- E) could not be sure that a new drug really works ✅
+- B) would need fewer patients in the trial
+- C) could not be sure that a new drug really works ✅
+- D) would find more adverse effects in patients
+- E) could safely ignore what patients expect
 
 Açıklama: Plasebo da iyileşme sağlayabildiğinden, karşılaştırma olmadan ilacın gerçekten işe yarayıp yaramadığı bilinemez.
 
 **☐ yds-p010-q3 (baglam)** The word 'trigger' in the passage is closest in meaning to ___.
 
-- A) reduce
-- B) measure
+- A) hide
+- B) cause ✅
 - C) prevent
-- D) hide
-- E) cause ✅
+- D) measure
+- E) reduce
 
 Açıklama: 'trigger changes in the brain' beyinde değişikliklere neden olmak demektir.
 
@@ -218,18 +218,18 @@ Açıklama: 'trigger changes in the brain' beyinde değişikliklere neden olmak 
 
 **☐ yds-p011-q1 (anaFikir)** What is the passage mainly about?
 
-- A) what daily life was like for ancient scribes
-- B) how adults can learn a new alphabet quickly
-- C) why literature was written before any records
-- D) how writing began and developed into alphabets ✅
-- E) why the first alphabets were harder to learn
+- A) why the first alphabets were harder to learn
+- B) how writing began and developed into alphabets ✅
+- C) why literature was written before records
+- D) how adults can learn a new alphabet quickly
+- E) what daily life was like for ancient scribes
 
 Açıklama: Metin yazının nasıl başladığını ve alfabelere dönüştüğünü anlatır.
 
 **☐ yds-p011-q2 (cikarim)** It can be inferred from the passage that picture-based writing systems ___.
 
-- A) were invented by a single civilisation
-- B) were harder to learn than alphabets ✅
+- A) were harder to learn than alphabets ✅
+- B) were invented by a single civilisation
 - C) were used mainly for literature
 - D) needed fewer signs than alphabets
 - E) were easy for everyone to read
@@ -238,11 +238,11 @@ Açıklama: Alfabe çok daha az işaret gerektirir ve öğrenmeyi kolaylaştırd
 
 **☐ yds-p011-q3 (baglam)** The word 'initially' in the passage is closest in meaning to ___.
 
-- A) officially
-- B) rarely
+- A) at first ✅
+- B) secretly
 - C) finally
-- D) secretly
-- E) at first ✅
+- D) rarely
+- E) officially
 
 Açıklama: 'Initially, it was used...' başlangıçta kullanıldı demektir.
 
@@ -260,20 +260,20 @@ Açıklama: 'Initially, it was used...' başlangıçta kullanıldı demektir.
 
 **☐ yds-p012-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why the algae that live in corals are harmful to them
+- A) why storms have become less frequent along tropical coasts
 - B) why coral reefs are important and how warming threatens them ✅
-- C) how corals produce food without the help of any algae
+- C) why the algae that live in corals are harmful to them
 - D) how tourism and fishing have increased the size of reefs
-- E) why storms have become less frequent along tropical coasts
+- E) how corals produce food without the help of algae
 
 Açıklama: Metin mercan resiflerinin neden önemli olduğunu ve ısınmanın onları nasıl tehdit ettiğini anlatır.
 
 **☐ yds-p012-q2 (cikarim)** It can be inferred from the passage that bleaching is dangerous for corals because ___.
 
-- A) the algae inside them grow too quickly
-- B) the water around them becomes too cold
-- C) it attracts more tourists to the reef
-- D) fishermen are able to catch more fish
+- A) it attracts more tourists to the reef
+- B) fishermen are able to catch more fish
+- C) the algae inside them grow too quickly
+- D) the water around them becomes too cold
 - E) they lose their main source of food ✅
 
 Açıklama: Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca besin kaynaklarını yitirirler.
@@ -281,9 +281,9 @@ Açıklama: Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca be
 **☐ yds-p012-q3 (baglam)** The word 'prolonged' in the passage is closest in meaning to ___.
 
 - A) rare
-- B) long-lasting ✅
-- C) sudden
-- D) natural
+- B) sudden
+- C) natural
+- D) long-lasting ✅
 - E) mild
 
 Açıklama: 'prolonged heat' uzun süren sıcaklık demektir.
@@ -302,31 +302,31 @@ Açıklama: 'prolonged heat' uzun süren sıcaklık demektir.
 
 **☐ yds-p013-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how engineers build quieter road surfaces
-- B) how birds find food in busy urban areas
+- A) how city noise affects birds and how they respond ✅
+- B) why traffic noise is increasing in cities
 - C) why birds prefer living in cities to forests
-- D) why traffic noise is increasing in cities
-- E) how city noise affects birds and how they respond ✅
+- D) how birds find food in busy urban areas
+- E) how engineers build quieter road surfaces
 
 Açıklama: Metin kent gürültüsünün kuşları nasıl etkilediğini ve kuşların nasıl tepki verdiğini anlatır.
 
 **☐ yds-p013-q2 (cikarim)** It can be inferred from the passage that birds singing at a higher pitch ___.
 
-- A) sing at the same frequency as traffic
-- B) usually sing only late at night
-- C) are easier to hear above traffic noise ✅
-- D) find it harder to attract a mate
-- E) are less stressed than forest birds
+- A) find it harder to attract a mate
+- B) are less stressed than forest birds
+- C) sing at the same frequency as traffic
+- D) are easier to hear above traffic noise ✅
+- E) usually sing only late at night
 
 Açıklama: Trafik gürültüsü düşük frekanslarda; daha tiz ötüş gürültünün üstünde daha kolay duyulur.
 
 **☐ yds-p013-q3 (baglam)** The word 'adapt' in the passage is closest in meaning to ___.
 
-- A) fight
-- B) complain
-- C) disappear
+- A) disappear
+- B) adjust ✅
+- C) complain
 - D) escape
-- E) adjust ✅
+- E) fight
 
 Açıklama: 'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak demektir.
 
@@ -344,21 +344,21 @@ Açıklama: 'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak
 
 **☐ yds-p014-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the reasons why people should work more hours for more pay
-- B) the way hospitals organise their staff during the week
-- C) the history of the weekend in different countries
-- D) the possible benefits and limits of a shorter working week ✅
-- E) the reasons why productivity always falls with shorter hours
+- A) the way hospitals organise their staff during the week
+- B) the reasons why productivity falls with shorter hours
+- C) the possible benefits and limits of a shorter working week ✅
+- D) the history of the weekend in different countries
+- E) the reasons why people should work more hours for more pay
 
 Açıklama: Metin daha kısa bir çalışma haftasının olası yararlarını ve sınırlarını anlatır.
 
 **☐ yds-p014-q2 (cikarim)** It can be inferred from the passage that a four-day week in a hospital would probably ___.
 
 - A) require hiring more workers ✅
-- B) reduce the number of staff
-- C) lead to lower wages for staff
-- D) close the hospital for a day
-- E) increase burnout among staff
+- B) lead to lower wages for staff
+- C) reduce the number of staff
+- D) increase burnout among staff
+- E) close the hospital for a day
 
 Açıklama: Hizmetler kesintisiz olmalı, daha fazla personel gerekir.
 
@@ -366,9 +366,9 @@ Açıklama: Hizmetler kesintisiz olmalı, daha fazla personel gerekir.
 
 - A) practical ✅
 - B) illegal
-- C) expensive
-- D) popular
-- E) dangerous
+- C) popular
+- D) dangerous
+- E) expensive
 
 Açıklama: 'may be feasible' uygulanabilir olabilir demektir.
 
@@ -386,29 +386,29 @@ Açıklama: 'may be feasible' uygulanabilir olabilir demektir.
 
 **☐ yds-p015-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why new antibiotics are no longer needed for routine surgery
+- A) why new antibiotics are not needed for routine surgery
 - B) why farmers should stop keeping livestock to prevent resistance
 - C) how doctors decide which patients need surgery for an infection
-- D) why antibiotics are the most effective treatment for a common cold
-- E) how bacteria become resistant to antibiotics and why this is dangerous ✅
+- D) how bacteria become resistant to antibiotics and why this is dangerous ✅
+- E) why antibiotics are the most effective treatment for a common cold
 
 Açıklama: Metin bakterilerin antibiyotiklere nasıl direnç kazandığını ve bunun neden tehlikeli olduğunu anlatır.
 
 **☐ yds-p015-q2 (cikarim)** It can be inferred from the passage that taking antibiotics for a cold ___.
 
-- A) is what most experts recommend
-- B) makes routine surgery much safer
-- C) reduces the need for new antibiotics
-- D) cures the virus that causes the cold
+- A) makes routine surgery much safer
+- B) is what most experts recommend
+- C) cures the virus that causes the cold
+- D) reduces the need for new antibiotics
 - E) does not help and may add to resistance ✅
 
 Açıklama: Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve dirence katkıda bulunabilir.
 
 **☐ yds-p015-q3 (baglam)** The word 'multiply' in the passage is closest in meaning to ___.
 
-- A) become weaker
-- B) die
-- C) increase in number ✅
+- A) increase in number ✅
+- B) become weaker
+- C) die
 - D) change shape
 - E) move away
 
@@ -429,30 +429,30 @@ Açıklama: 'survive and multiply' hayatta kalıp sayıca artmak demektir.
 **☐ yds-p016-q1 (anaFikir)** What is the passage mainly about?
 
 - A) how farmers grow vegetables successfully in sandy soil
-- B) why drought is the only real cause of desertification
-- C) the history of agriculture in the world's dry regions
-- D) the causes of desertification and efforts to reverse it ✅
+- B) the causes of desertification and efforts to reverse it ✅
+- C) why drought is the only real cause of desertification
+- D) the history of agriculture in the world's dry regions
 - E) why planting trees makes the soil easier to erode
 
 Açıklama: Metin çölleşmenin nedenlerini ve onu tersine çevirme çabalarını anlatır.
 
 **☐ yds-p016-q2 (cikarim)** It can be inferred from the passage that tree-planting projects may fail when ___.
 
-- A) local people are not involved ✅
-- B) the soil is protected by plants
-- C) there is a long-term commitment
-- D) rain falls regularly in the area
-- E) residents look after the trees
+- A) residents look after the trees
+- B) local people are not involved ✅
+- C) rain falls regularly in the area
+- D) there is a long-term commitment
+- E) the soil is protected by plants
 
 Açıklama: Projeler yerel sakinler katıldığında en iyi sonucu verir; katılmadıklarında başarısız olabilir.
 
 **☐ yds-p016-q3 (baglam)** The word 'restore' in the passage is closest in meaning to ___.
 
-- A) abandon
-- B) divide
-- C) sell
-- D) measure
-- E) bring back to a good condition ✅
+- A) measure
+- B) bring back to a good condition ✅
+- C) divide
+- D) abandon
+- E) sell
 
 Açıklama: 'restore land' araziyi eski, iyi hâline getirmek demektir.
 

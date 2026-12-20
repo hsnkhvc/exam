@@ -60,7 +60,7 @@ Açıklama: Metin kentleşmenin aile yapısını değiştirdiğini, fırsatlarla
 - B) extended families are growing larger in crowded cities
 - C) economic growth alone may not solve loneliness in cities ✅
 - D) urban residents earn less on average than rural residents
-- E) public policy should focus only on economic growth
+- E) public policy should focus mainly on economic growth
 
 Açıklama: Gelirler yükselse de yalnızlık sürdüğü için yazar yalnızca büyümeye odaklanmanın yetmeyeceğini ima eder.
 
@@ -92,7 +92,7 @@ Açıklama: 'From a sociological perspective' sosyolojik bir bakış açısında
 - A) Most children from low-income families now attend university in rich countries.
 - B) Unequal access to university has financial, cultural and personal causes. ✅
 - C) Scholarships have largely solved the problem of unequal access to university.
-- D) Survey data on access to university are too unreliable to support any explanation.
+- D) Survey data on access to university are too unreliable to support an explanation.
 - E) Unequal access to university is caused mainly by the behaviour of teachers.
 
 Açıklama: Metin üniversiteye erişimdeki eşitsizliğin maddi, kültürel ve kimlikle ilgili nedenlerini tartışır.

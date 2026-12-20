@@ -177,7 +177,7 @@ Açıklama: Metin ozon tabakasının nasıl zarar gördüğünü ve uluslararas�
 **☐ fen-p037-q2 (cikarim)** It can be inferred from the passage that without the international agreement, ___.
 
 - A) CFCs would probably have been banned in any case
-- B) skin cancer would probably have disappeared entirely
+- B) skin cancer would probably have disappeared
 - C) the ozone layer would probably have continued to thin ✅
 - D) ultraviolet radiation at the surface would have fallen
 - E) crops would probably have grown faster than before
@@ -218,7 +218,7 @@ Açıklama: Metin hücrelerin glikozdan nasıl enerji elde ettiğini anlatır.
 
 **☐ fen-p038-q2 (cikarim)** It can be inferred from the passage that during intense exercise, muscles ___.
 
-- A) stop breaking down glucose entirely
+- A) stop breaking down glucose
 - B) no longer need any energy at all
 - C) may produce energy less efficiently ✅
 - D) produce more oxygen than they use
@@ -260,9 +260,9 @@ Açıklama: Metin kimyanın nasıl daha temiz ve verimli hâle getirilebileceği
 
 **☐ fen-p039-q2 (cikarim)** It can be inferred from the passage that a catalyst ___.
 
-- A) works only at very high temperatures
+- A) works best at very high temperatures
 - B) usually increases the pollution produced
-- C) is destroyed in every reaction it speeds up
+- C) is destroyed in the reaction it speeds up
 - D) is a kind of harmless liquid solvent
 - E) can be used again after a reaction ✅
 
@@ -295,7 +295,7 @@ Açıklama: 'hazardous solvents' tehlikeli çözücüler demektir.
 - A) how robotic rovers explore Mars and what they have discovered ✅
 - B) how radio signals are sent between Earth and other planets
 - C) the history of human missions to the surface of Mars and the Moon
-- D) why laboratories on Earth cannot study rocks from Mars
+- D) why laboratories on Earth are unable to study rocks from Mars
 - E) why Mars is much colder and drier than the Earth today
 
 Açıklama: Metin robotik gezgin araçların Mars'ı nasıl keşfettiğini ve neler bulduğunu anlatır.
@@ -304,7 +304,7 @@ Açıklama: Metin robotik gezgin araçların Mars'ı nasıl keşfettiğini ve ne
 
 - A) is easier than controlling one on the Moon
 - B) is impossible because of the signal delay ✅
-- C) can be done without any radio signals
+- C) can be done without radio signals
 - D) is the way all of its decisions are made
 - E) takes less than a second for each command
 
@@ -418,7 +418,7 @@ Açıklama: 'easier to dismantle' sökülmesi daha kolay demektir.
 
 **☐ fen-p043-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why satellite navigation systems no longer depend on precise clocks
+- A) why satellite navigation systems depend less on precise clocks
 - B) why medieval clocks were more accurate than modern quartz watches
 - C) how to repair a mechanical watch that gains several minutes a day
 - D) how quartz crystals are mined and prepared for use in watches
@@ -429,9 +429,9 @@ Açıklama: Metin saatlerin nasıl giderek daha doğru hâle geldiğini ve bunun
 **☐ fen-p043-q2 (cikarim)** It can be inferred from the passage that a satellite clock that was wrong by a few millionths of a second ___.
 
 - A) would be more accurate than an atomic clock
-- B) would have no noticeable effect on satellite navigation
+- B) would have little noticeable effect on satellite navigation
 - C) could give a position wrong by about a kilometre ✅
-- D) would stop the satellite from working at all
+- D) would stop the satellite from working
 - E) would make its quartz crystals vibrate faster
 
 Açıklama: Saniyenin milyonda biri yaklaşık 300 metreye karşılık gelir; birkaç milyonda birlik hata yaklaşık bir kilometrelik konum hatası demektir.

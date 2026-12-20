@@ -60,7 +60,7 @@ Açıklama: Metin düzenli egzersizin kalbe yararını anlatır ve son cümleler
 - B) consistency matters less than the intensity of each training session
 - C) inactive adults usually have lower blood pressure than active ones
 - D) people who exercise intensely gain benefits that last for many years
-- E) a daily walk is too gentle to have any real effect on fitness
+- E) a daily walk is too gentle to have a real effect on fitness
 
 Açıklama: Metne göre antrenman bırakılınca yararlar birkaç ay içinde kaybolur; dolayısıyla koruyucu etki de azalabilir.
 
@@ -89,8 +89,8 @@ Açıklama: Metinde 'maintain a healthy weight' sağlıklı kiloyu korumak/sürd
 
 **☐ sag-p002-q1 (anaFikir)** The passage mainly focuses on ___.
 
-- A) why chronic diseases always cause serious symptoms very early
-- B) why regular check-ups are no longer needed in modern health care
+- A) why chronic diseases tend to cause serious symptoms early
+- B) why regular check-ups matter less in modern health care
 - C) how the immune system protects the body against chronic disease
 - D) why detecting chronic diseases at an early stage is important ✅
 - E) how screening programmes have reduced the cost of health care

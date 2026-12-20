@@ -110,7 +110,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 - B) the causes of inflation and how central banks try to control it ✅
 - C) how central banks lower interest rates to reduce spending
 - D) why cost-push inflation is more dangerous than demand-pull
-- E) why rising unemployment always leads to higher inflation
+- E) why rising unemployment tends to lead to higher inflation
 
 Açıklama: Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır.
 
@@ -119,7 +119,7 @@ Açıklama: Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl de
 - A) involves a risk as well as a benefit ✅
 - B) makes borrowing money cheaper for firms
 - C) tends to increase consumer spending
-- D) always brings a recession to an end
+- D) usually brings a recession to an end
 - E) has little effect on the wider economy
 
 Açıklama: Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunluğa yol açabilir; yarar kadar risk de taşır.
@@ -200,7 +200,7 @@ Açıklama: Metin sanayileşmenin çalışma hayatını nasıl değiştirdiğini
 
 **☐ sos-p005-q2 (cikarim)** It can be inferred from the passage that the first laws regulating labour ___.
 
-- A) applied only to farms and other rural workplaces
+- A) applied mainly to farms and other rural workplaces
 - B) were introduced before the Industrial Revolution began
 - C) were partly a response to pressure from workers ✅
 - D) made the working day in factories even longer
@@ -233,10 +233,10 @@ Açıklama: 'working conditions were often harsh' çalışma koşulları çoğu 
 **☐ sos-p006-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why compulsory voting has reduced trust in politicians
-- B) why older voters no longer trust democratic institutions
+- B) why older voters have lost trust in democratic institutions
 - C) how postal voting has caused turnout to fall in democracies
 - D) why voting has declined and how countries try to increase it ✅
-- E) why young people have lost all interest in political activity
+- E) why young people have lost interest in political activity
 
 Açıklama: Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır.
 
@@ -244,7 +244,7 @@ Açıklama: Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl
 
 - A) is caused mainly by laws that make voting compulsory
 - B) proves that young people do not care about their society
-- C) is the same in every country, whatever the voting rules are
+- C) is similar across countries, whatever the voting rules are
 - D) has increased young people's trust in political institutions
 - E) does not necessarily mean they have no interest in politics ✅
 
@@ -275,7 +275,7 @@ Açıklama: 'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.
 **☐ sos-p007-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why monolingual children usually have larger vocabularies
-- B) why bilingual children always have cognitive advantages
+- B) why bilingual children have clear cognitive advantages
 - C) why learning two languages delays children's development
 - D) how parents can teach grammar in two languages at home
 - E) what research says about children who learn two languages ✅

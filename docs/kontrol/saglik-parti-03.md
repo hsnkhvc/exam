@@ -124,19 +124,19 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p015-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Opioids should never be prescribed to patients after surgery.
+- A) Opioids should not be prescribed to patients after surgery.
 - B) Withdrawal symptoms occur mainly with mild painkillers like paracetamol.
 - C) Painkillers are useful, but strong ones must be used with care. ✅
-- D) Mild pain can only be relieved with strong medicine like opioids.
-- E) Paracetamol is usually stronger and safer than any type of opioid.
+- D) Mild pain usually needs strong medicine like opioids.
+- E) Paracetamol is usually stronger and safer than an opioid.
 
 Açıklama: Metin ağrı kesicilerin yararlı olduğunu, ancak güçlü olanların tolerans ve yoksunluk riski nedeniyle dikkatli kullanılması gerektiğini anlatır.
 
 **☐ sag-p015-q2 (cikarim)** It can be inferred from the passage that a patient who has developed tolerance ___.
 
-- A) can no longer experience any withdrawal symptoms
-- B) should stop taking the drug suddenly and fully
-- C) will soon stop feeling any pain at all
+- A) is unlikely to experience withdrawal symptoms
+- B) should stop taking the drug suddenly
+- C) will soon stop feeling pain
 - D) may need a higher dose to get the same effect ✅
 - E) has probably been taking only mild painkillers
 
@@ -167,9 +167,9 @@ Açıklama: 'relieve mild pain' hafif ağrıyı gidermek, hafifletmek demektir.
 **☐ sag-p016-q1 (anaFikir)** The passage mainly describes ___.
 
 - A) why everyone who feels nervous has an anxiety disorder
-- B) why antidepressants are the only effective treatment for anxiety
+- B) why antidepressants are the most effective treatment for anxiety
 - C) how insomnia and fatigue cause anxiety disorders to develop
-- D) how people can learn to avoid stressful situations completely
+- D) how people can learn to avoid stressful situations altogether
 - E) what an anxiety disorder is and how it can be treated ✅
 
 Açıklama: Metin kaygı bozukluğunun ne olduğunu, belirtilerini ve tedavisini anlatır.
@@ -177,9 +177,9 @@ Açıklama: Metin kaygı bozukluğunun ne olduğunu, belirtilerini ve tedavisini
 **☐ sag-p016-q2 (cikarim)** It can be inferred from the passage that patients with an anxiety disorder ___.
 
 - A) should continue treatment even after they start to feel better ✅
-- B) usually recover fully without any medication or talking therapy
+- B) usually recover without medication or talking therapy
 - C) rarely suffer from insomnia or fatigue in their daily lives
-- D) only feel worried on a few occasions during the year
+- D) feel worried on just a few occasions during the year
 - E) can safely end their treatment as soon as they feel calm
 
 Açıklama: Tedavi erken biterse nüks sık görülür; yani iyileşme başladıktan sonra da tedaviyi sürdürmek gerekir.
@@ -219,7 +219,7 @@ Açıklama: Metin kemiklerin yaşla zayıflamasını ve onları korumanın yolla
 
 **☐ sag-p017-q2 (cikarim)** It can be inferred from the passage that exercise helps to prevent fractures because it ___.
 
-- A) cures arthritis completely in stiff joints
+- A) cures arthritis in stiff joints
 - B) slows bone loss in the same way as new drugs
 - C) increases hormone levels after the menopause
 - D) makes people stronger and less likely to fall ✅
@@ -294,7 +294,7 @@ Açıklama: 'exceed safe limits' güvenli sınırları aşmak demektir.
 **☐ sag-p019-q1 (anaFikir)** What is the main idea of the passage?
 
 - A) Most bacteria in the intestine are harmful and should be removed.
-- B) The gut community is the same in almost every healthy individual.
+- B) The gut community is much the same in most healthy individuals.
 - C) Probiotic products have been proven to improve health in most people.
 - D) Gut microbes play several useful roles, but much is still unknown. ✅
 - E) Scientists now fully understand how gut microbes inhibit bacteria.
@@ -303,11 +303,11 @@ Açıklama: Metin bağırsak mikroorganizmalarının yararlı işlevlerini anlat
 
 **☐ sag-p019-q2 (cikarim)** It can be inferred from the passage that taking antibiotics ___.
 
-- A) has no connection with the digestive system
+- A) is not connected with the digestive system
 - B) may change the community of microbes in the gut ✅
 - C) helps the stomach to digest fibre more easily
 - D) always increases the immunity of the patient
-- E) makes probiotic products completely unnecessary
+- E) makes probiotic products unnecessary
 
 Açıklama: Bağırsaktaki topluluk antibiyotik kullanımına bağlı olarak değişir.
 
@@ -336,7 +336,7 @@ Açıklama: 'inhibit the growth of harmful bacteria' zararlı bakterilerin büy�
 **☐ sag-p020-q1 (anaFikir)** The passage mainly explains ___.
 
 - A) why newborn infants are rarely infected in hospitals
-- B) why surgery is always dangerous for elderly patients
+- B) why surgery is too dangerous for elderly patients
 - C) how hospital staff are trained to perform surgery safely
 - D) how hospitals reduce the risk of infection among patients ✅
 - E) how bacteria cause disease in otherwise healthy people
@@ -379,7 +379,7 @@ Açıklama: 'Good hygiene is hence the simplest form of protection' önceki cüm
 **☐ sag-p021-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why cardiac arrest usually gives clear warning signs beforehand
-- B) why defibrillators should be used only by trained ambulance staff
+- B) why defibrillators should be used by trained ambulance staff
 - C) the long-term treatment of hypertension with modern medicines
 - D) why fast action by people nearby matters when the heart stops ✅
 - E) the difference between cardiac arrest and a stroke in the brain
@@ -388,11 +388,11 @@ Açıklama: Metin kalp durmasında yakındakilerin hızlı davranmasının hayat
 
 **☐ sag-p021-q2 (cikarim)** It can be inferred from the passage that people with hypertension ___.
 
-- A) always notice clear warning signs before an arrest
+- A) usually notice clear warning signs before an arrest
 - B) may not know that they are at risk of cardiac arrest ✅
 - C) are less likely to have a cardiac arrest than others
 - D) do not need to have their blood pressure checked
-- E) cannot be helped by a defibrillator in an emergency
+- E) are unlikely to be helped by a defibrillator
 
 Açıklama: Birçok kurbanın belirti vermeyen yüksek tansiyonu vardır; yani risk altında olduklarını bilmeyebilirler.
 

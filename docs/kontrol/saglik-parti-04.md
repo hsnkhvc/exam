@@ -126,7 +126,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 - A) the health benefits of eating more calories in rich and poor countries
 - B) the reasons why malnutrition and hidden hunger are exactly the same
-- C) why rich countries no longer have any serious nutritional problems
+- C) why rich countries have few serious nutritional problems
 - D) why pregnant women and children need fewer vitamins than other adults
 - E) vitamin and mineral deficiency, even among people who eat enough calories ✅
 
@@ -134,11 +134,11 @@ Açıklama: Metin yeterli kalori alan insanlarda bile görülen vitamin ve miner
 
 **☐ sag-p022-q2 (cikarim)** It can be inferred from the passage that a person who is not underweight ___.
 
-- A) always eats enough fruit and vegetables
-- B) cannot develop anaemia or iron deficiency
+- A) probably eats enough fruit and vegetables
+- B) is unlikely to develop anaemia or iron deficiency
 - C) may still lack certain vitamins or minerals ✅
 - D) usually gets far too much iron from food
-- E) does not need to change their diet at all
+- E) does not need to change their diet
 
 Açıklama: "Gizli açlık"ta insanlar bol kalori alıp yine de vitamin eksikliği yaşayabilir.
 
@@ -208,7 +208,7 @@ Açıklama: 'may eventually damage the heart' sonunda, zamanla zarar verebilece�
 
 **☐ sag-p024-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Only members of the patient's family are allowed to donate a kidney.
+- A) Usually only members of the patient's family may donate a kidney.
 - B) Kidney failure is treated with dialysis or transplants, but organs are scarce. ✅
 - C) Kidney transplants are usually rejected unless the donor is still alive.
 - D) The demand for kidney transplants is falling because dialysis has improved.
@@ -218,10 +218,10 @@ Açıklama: Metin böbrek yetmezliğinin diyaliz ya da nakille tedavi edildiğin
 
 **☐ sag-p024-q2 (cikarim)** It can be inferred from the passage that patients on dialysis ___.
 
-- A) clean their blood at home without any machine
+- A) clean their blood at home without a machine
 - B) have to spend a lot of time receiving treatment ✅
-- C) no longer need to wait for a kidney transplant
-- D) do not take any medicine between their sessions
+- C) do not need to wait for a kidney transplant
+- D) take little medicine between their sessions
 - E) are usually cured after a few weeks of sessions
 
 Açıklama: Diyaliz haftada birkaç kez yapılır; yani hastalar tedaviye çok zaman ayırmak zorundadır.
@@ -263,7 +263,7 @@ Açıklama: Metin yaşlılarda sık görülen görme ve işitme sorunlarını ve
 - A) refuse cataract surgery because they are afraid of the operation
 - B) do not seek treatment because they think the problems are normal ✅
 - C) hear high sounds more clearly than they hear low sounds
-- D) are already tested regularly by geriatric specialists every year
+- D) are already tested regularly by geriatric specialists
 - E) lose their sight and hearing suddenly rather than gradually
 
 Açıklama: Bu değişikliklerin olağan olduğu varsayılır; bu yüzden birçok yaşlı tedavi aramayabilir.
@@ -294,7 +294,7 @@ Açıklama: 'perceive high sounds less clearly' tiz sesleri daha az net fark etm
 
 - A) the advantages and the limits of telemedicine ✅
 - B) the cost of building clinics in remote areas
-- C) the reasons why clinics should be closed completely
+- C) the reasons why clinics should be closed down
 - D) the reasons why doctors dislike video consultations
 - E) the history of health care during the pandemic
 
@@ -302,7 +302,7 @@ Açıklama: Metin uzaktan sağlık hizmetinin yararlarını ve sınırlarını a
 
 **☐ sag-p026-q2 (cikarim)** It can be inferred from the passage that telemedicine ___.
 
-- A) makes every physical examination unnecessary
+- A) makes a physical examination unnecessary
 - B) increases the cost of travel for most patients
 - C) was rarely used during the recent pandemic
 - D) cannot completely replace face-to-face visits ✅
@@ -344,7 +344,7 @@ Açıklama: Metin ömrün uzadığını, ancak artık amacın bu yılları sağl
 
 **☐ sag-p027-q2 (cikarim)** It can be inferred from the passage that a more active population ___.
 
-- A) would no longer need vaccines or clean water
+- A) would not need vaccines or clean water
 - B) would lead to more chronic diseases in old age
 - C) could reduce the pressure on health systems ✅
 - D) would live shorter but much healthier lives
@@ -376,7 +376,7 @@ Açıklama: 'To sustain public services' kamu hizmetlerini sürdürmek demektir.
 
 **☐ sag-p028-q1 (anaFikir)** The passage is mainly concerned with ___.
 
-- A) the reasons why vaccines are no longer needed against measles
+- A) the reasons why vaccines are not needed against measles
 - B) the reasons why most childhood diseases are hereditary and not infectious
 - C) the correct way for adults to take medicine according to their weight
 - D) the high cost of genetic tests for hereditary diseases in children

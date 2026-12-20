@@ -24,29 +24,29 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p041-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why most laboratory instruments are badly adjusted and unreliable
-- B) why new scientific findings must be checked before they are accepted ✅
-- C) how researchers hide discrepancies between their sets of results
-- D) why one remarkable experiment is usually enough to prove a claim
-- E) how scientists choose which laboratory they want to work in
+- A) the need to confirm new findings before they are accepted ✅
+- B) the competition between laboratories to publish new results
+- C) the problems caused by badly adjusted laboratory instruments
+- D) the methods scientists use to design their first experiments
+- E) the reasons why remarkable results usually turn out wrong
 
 Açıklama: Metin yeni bulguların kabul edilmeden önce tekrarlanıp doğrulanması gerektiğini anlatır.
 
 **☐ yds-p041-q2 (cikarim)** It can be inferred from the passage that a result which no other laboratory can reproduce ___.
 
-- A) is accepted at once by most scientists
+- A) is treated as valid once it is published
 - B) is unlikely to be regarded as valid ✅
-- C) proves that the original method was sound
-- D) is more reliable than repeated results
-- E) must have come from a faulty instrument
+- C) is usually caused by a faulty instrument
+- D) will be accepted after a second experiment
+- E) points to a flaw in the other laboratories
 
 Açıklama: Bir iddia ancak bağımsız ekipler doğrulayabildiğinde geçerli sayılır.
 
 **☐ yds-p041-q3 (baglam)** The word 'trivial' in the passage is closest in meaning to ___.
 
 - A) hidden
-- B) unimportant ✅
-- C) serious
+- B) serious
+- C) unimportant ✅
 - D) frequent
 - E) expensive
 
@@ -54,43 +54,43 @@ Açıklama: 'trivial' önemsiz, küçük demektir.
 
 ### ☐ yds-p042 · How vaccines protect the body
 
-109 kelime · hedefler: dormant (dormant), occur (occur), susceptible (susceptible), vaccination (vaccination), bloodstream (bloodstream), deficiency (deficiency), incidence (incidence), induces (induce), aggravate (aggravate), alleviate (alleviate), fatigue (fatigue), impairs (impair), precaution (precaution), remedy (remedy)
+118 kelime · hedefler: dormant (dormant), occur (occur), susceptible (susceptible), vaccination (vaccination), bloodstream (bloodstream), deficiency (deficiency), incidence (incidence), induces (induce), aggravate (aggravate), alleviate (alleviate), fatigue (fatigue), impairs (impair), precaution (precaution), remedy (remedy)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Some people are more susceptible to infection than others, for example because of a vitamin deficiency or an illness that impairs the immune system, and stress can aggravate the problem. | Bazı insanlar enfeksiyona diğerlerinden daha yatkındır; örneğin bir vitamin eksikliği ya da bağışıklık sistemini bozan bir hastalık nedeniyle; stres de sorunu ağırlaştırabilir. |
-| For these groups, vaccination is an important precaution, because it induces a response before a real infection enters the bloodstream. | Bu gruplar için aşılama önemli bir önlemdir, çünkü gerçek bir enfeksiyon kan dolaşımına girmeden önce bir yanıt oluşturur. |
+| For these groups, vaccination is an important precaution, because it induces a response before a real infection occurs: antibodies then circulate in the bloodstream, ready to recognise the virus. | Bu gruplar için aşılama önemli bir önlemdir, çünkü gerçek bir enfeksiyon oluşmadan önce bir yanıt oluşturur: antikorlar kan dolaşımında dolaşır ve virüsü tanımaya hazır bekler. |
 | Some viruses can remain dormant in the body for years and cause disease again later, so preventing infection is better than searching for a remedy afterwards. | Bazı virüsler vücutta yıllarca uykuda kalıp daha sonra yeniden hastalığa yol açabilir; bu yüzden enfeksiyonu önlemek, sonradan bir çare aramaktan iyidir. |
 | After an injection, mild fatigue may occur, but it usually passes within a day. | Aşıdan sonra hafif bir yorgunluk görülebilir, ancak genellikle bir gün içinde geçer. |
 | Where vaccination rates are high, the incidence of many diseases falls sharply, which helps to alleviate pressure on hospitals. | Aşılama oranlarının yüksek olduğu yerlerde birçok hastalığın görülme sıklığı keskin biçimde düşer; bu da hastaneler üzerindeki baskıyı hafifletir. |
 
 **☐ yds-p042-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why vaccination is an important way to protect people from infection ✅
-- B) how viruses become dormant in the body after an injection
-- C) how fatigue after an injection damages the immune system
-- D) why a lack of vitamins is the main cause of infection in most people
-- E) why hospitals no longer need to treat patients with infections
+- A) the side effects that people may notice after an injection
+- B) the value of vaccination in protecting people from infection ✅
+- C) the way some viruses can remain dormant in the body for years
+- D) the reasons why some people are more susceptible to infection
+- E) the pressure that infectious diseases put on local hospitals
 
 Açıklama: Metin aşılamanın özellikle yatkın gruplar için neden önemli bir önlem olduğunu anlatır.
 
 **☐ yds-p042-q2 (cikarim)** It can be inferred from the passage that a person whose immune system is weak ___.
 
-- A) needs no precautions against disease
-- B) cannot be infected by dormant viruses
-- C) may benefit greatly from vaccination ✅
-- D) should avoid vaccination because of fatigue
-- E) is less susceptible to infection than others
+- A) can rely on a remedy once infected
+- B) should wait until their stress has eased
+- C) may suffer more fatigue after an injection
+- D) is protected from dormant viruses
+- E) may benefit greatly from vaccination ✅
 
 Açıklama: Bağışıklığı zayıf kişiler enfeksiyona yatkındır; aşılama onlar için önemli bir önlemdir.
 
 **☐ yds-p042-q3 (baglam)** The word 'dormant' in the passage is closest in meaning to ___.
 
-- A) rapid
+- A) visible
 - B) inactive ✅
-- C) visible
-- D) harmless
-- E) deadly
+- C) rapid
+- D) deadly
+- E) harmless
 
 Açıklama: 'dormant' uykuda, etkin olmayan demektir.
 
@@ -109,31 +109,31 @@ Açıklama: 'dormant' uykuda, etkin olmayan demektir.
 
 **☐ yds-p043-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how planting trees has already solved the problem of pollution
-- B) how factories can treat hazardous materials at very low cost
-- C) why fresh water is becoming more abundant in the world's dry regions
-- D) the pressure humans put on natural resources and possible responses ✅
-- E) why severe storms have become much less common in recent years
+- A) the high cost of clearing debris from coasts and rivers
+- B) the growing shortage of fresh water in the world's dry regions
+- C) human pressure on natural resources and ways to reduce it ✅
+- D) the success of tree planting as a way to offset pollution
+- E) the link between overfishing and more frequent severe storms
 
 Açıklama: Metin doğal kaynaklar üzerindeki baskıyı ve olası çözümleri anlatır.
 
 **☐ yds-p043-q2 (cikarim)** It can be inferred from the passage that the critics mentioned believe that planting trees ___.
 
-- A) causes more severe storms than factories do
-- B) is not enough on its own to deal with pollution ✅
-- C) has already depleted the world's remaining forests
-- D) is the most drastic step that companies can take
-- E) should replace every other form of mitigation
+- A) should be paid for by the government
+- B) is too expensive for most companies
+- C) can make up for most factory pollution
+- D) may increase the risk of severe storms
+- E) is not enough on its own ✅
 
 Açıklama: Eleştirmenler ağaç dikmek yerine sert kesintiler gerektiğini savunur; yani ağaç dikmek tek başına yetmez.
 
 **☐ yds-p043-q3 (baglam)** The word 'scarce' in the passage is closest in meaning to ___.
 
-- A) badly polluted
-- B) widely available
+- A) frozen solid
+- B) costly to clean
 - C) in short supply ✅
-- D) costly to clean
-- E) frozen solid
+- D) widely available
+- E) badly polluted
 
 Açıklama: 'scarce' kıt, az bulunan demektir.
 
@@ -151,31 +151,31 @@ Açıklama: 'scarce' kıt, az bulunan demektir.
 
 **☐ yds-p044-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how affluent firms manage to avoid paying any taxes
-- B) why budget deficits help stagnant economies to grow
-- C) why new businesses are always lucrative from the start
-- D) the reasons for subsidies and their possible weaknesses ✅
-- E) how governments fix prices in the poorest regions
+- A) how new ventures become profitable without help
+- B) why regional differences in wealth are growing
+- C) why subsidies are used and when they may fail ✅
+- D) why affluent firms receive most public money
+- E) how governments reduce a large budget deficit
 
 Açıklama: Metin sübvansiyonların neden verildiğini ve zayıf yönlerini anlatır.
 
 **☐ yds-p044-q2 (cikarim)** It can be inferred from the passage that a subsidy is most likely to be effective when ___.
 
-- A) the economy is growing and demand is stable ✅
-- B) demand for the product suddenly plummets
-- C) the economy as a whole is stagnant
-- D) most of the money goes to affluent firms
-- E) the budget deficit is already very large
+- A) the money is directed to the largest firms
+- B) prices in the industry change from day to day
+- C) the economy is growing and demand is stable ✅
+- D) demand for the product is falling sharply
+- E) the government already has a large deficit
 
 Açıklama: Talep düştüğünde ya da ekonomi durgunken etki küçük kalır; dolayısıyla istikrarlı bir ortamda daha etkilidir.
 
 **☐ yds-p044-q3 (baglam)** The word 'lucrative' in the passage is closest in meaning to ___.
 
-- A) risky
-- B) public
-- C) temporary
-- D) popular
-- E) profitable ✅
+- A) public
+- B) risky
+- C) popular
+- D) profitable ✅
+- E) temporary
 
 Açıklama: 'lucrative' kazançlı, kârlı demektir.
 
@@ -193,31 +193,31 @@ Açıklama: 'lucrative' kazançlı, kârlı demektir.
 
 **☐ yds-p045-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how laws are made and applied, and the place of criticism in free societies ✅
-- B) how oppressive regimes encourage peaceful dissent and open criticism
-- C) why a law can never be amended once parliament has enacted it
-- D) how citizens in a democracy are exempt from most safety measures
-- E) why courts in free societies should always impose stringent penalties
+- A) how parliament amends laws that prove to be unfair
+- B) how oppressive regimes keep control of their people
+- C) how laws are made and applied, and the role of dissent ✅
+- D) how courts decide whether penalties should be strict
+- E) why some groups are exempt from certain laws
 
 Açıklama: Metin yasaların nasıl çıkarılıp uygulandığını ve özgür toplumlarda eleştirinin yerini anlatır.
 
 **☐ yds-p045-q2 (cikarim)** It can be inferred from the passage that in an oppressive regime, a citizen who openly criticises a law ___.
 
-- A) is seen as legitimate
-- B) is protected by the courts
-- C) is likely to be punished ✅
-- D) will see the law amended
-- E) is exempt from that law
+- A) will be protected by the courts
+- B) is seen as a legitimate critic
+- C) can ask a court to amend it
+- D) may be exempted from that law
+- E) is likely to face punishment ✅
 
 Açıklama: Halkını ezen rejimler her eleştiriyi cezalandırır.
 
 **☐ yds-p045-q3 (baglam)** The word 'lenient' in the passage is closest in meaning to ___.
 
-- A) mild ✅
-- B) recent
+- A) strict
+- B) mild ✅
 - C) costly
-- D) strict
-- E) fair
+- D) fair
+- E) recent
 
 Açıklama: 'lenient' hoşgörülü, hafif demektir.
 
@@ -235,29 +235,29 @@ Açıklama: 'lenient' hoşgörülü, hafif demektir.
 
 **☐ yds-p046-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why diligent students rarely need to reread their own essays
-- B) what makes academic writing good and how students can improve it ✅
-- C) why a talent for writing is innate and cannot be learned
-- D) how teachers compile notes from sources for their students
-- E) why concise essays are less convincing than very long ones
+- A) how students should compile notes from several sources
+- B) what makes an essay good and how writing skill develops ✅
+- C) why some students have an innate talent for writing
+- D) why rereading drafts is tedious for most students
+- E) how teachers judge whether an essay is coherent
 
 Açıklama: Metin iyi bir akademik metnin özelliklerini ve öğrencilerin nasıl gelişebileceğini anlatır.
 
 **☐ yds-p046-q2 (cikarim)** It can be inferred from the passage that rereading a draft ___.
 
-- A) is unnecessary once notes have been compiled
-- B) can help a writer express ideas more clearly ✅
-- C) makes an essay less concise and less coherent
-- D) should be avoided because it is so tedious
-- E) is useful only for students with innate talent
+- A) may make an essay longer and less concise
+- B) is mainly useful for finding spelling mistakes
+- C) is a habit that adept writers tend to skip
+- D) matters less than compiling notes beforehand
+- E) can help a writer express ideas more clearly ✅
 
 Açıklama: Taslağı yeniden okumak fikirleri netleştirmenin yoludur.
 
 **☐ yds-p046-q3 (baglam)** The word 'concise' in the passage is closest in meaning to ___.
 
 - A) long and detailed
-- B) full of errors
-- C) brief and clear ✅
+- B) brief and clear ✅
+- C) full of errors
 - D) richly illustrated
 - E) hard to follow
 
@@ -277,31 +277,31 @@ Açıklama: 'concise' özlü, kısa ve net demektir.
 
 **☐ yds-p047-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why plane crashes are more common than ordinary everyday dangers
-- B) why psychologists advise people to trust their very first feelings
-- C) why overwhelming information helps people to decide more quickly
-- D) the ways in which people misjudge risks and how to judge them better ✅
-- E) how complacent people tend to make the safest possible decisions
+- A) common errors in how people judge risks ✅
+- B) the reasons some people worry about everything
+- C) the methods psychologists use to measure fear
+- D) the real dangers of travelling by plane
+- E) the effect of stress on everyday decisions
 
 Açıklama: Metin insanların riskleri nasıl yanlış değerlendirdiğini ve nasıl daha iyi değerlendirebileceğini anlatır.
 
 **☐ yds-p047-q2 (cikarim)** It can be inferred from the passage that a person who fears flying but drives carelessly every day ___.
 
-- A) has carefully pondered the actual figures first
-- B) is indifferent to every kind of possible danger
-- C) has a rational view of the risks that are involved
-- D) may be showing the bias described in the passage ✅
-- E) is far too cautious about everyday risks
+- A) may be showing the bias the passage describes ✅
+- B) may simply be indifferent to all risks
+- C) is too cautious about everyday dangers
+- D) has weighed the actual figures for both dangers
+- E) has judged both risks in a rational way
 
 Açıklama: Çarpıcı ama nadir tehlikeden korkup gündelik riski küçümsemek metindeki önyargının örneğidir.
 
 **☐ yds-p047-q3 (baglam)** The word 'reluctant' in the passage is closest in meaning to ___.
 
-- A) unwilling ✅
-- B) eager
-- C) quick
-- D) careful
-- E) unable
+- A) eager
+- B) careful
+- C) unwilling ✅
+- D) unable
+- E) quick
 
 Açıklama: 'reluctant' isteksiz demektir.
 
@@ -319,29 +319,29 @@ Açıklama: 'reluctant' isteksiz demektir.
 
 **☐ yds-p048-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how new technologies replace older ones and become common ✅
-- B) why smartphones have failed to replace cameras and maps
-- C) why older equipment is more versatile than modern devices
-- D) why sophisticated products appear only every few decades
-- E) how companies make sure that all software stays compatible
+- A) the environmental cost of electronic rubbish
+- B) how the first smartphone came to be invented
+- C) how companies decide which products to unveil
+- D) why older equipment is hard to use today
+- E) how new technologies replace older ones and spread ✅
 
 Açıklama: Metin yeni teknolojilerin eskilerin yerini alıp nasıl yaygınlaştığını anlatır.
 
 **☐ yds-p048-q2 (cikarim)** It can be inferred from the passage that a feature which is ubiquitous today ___.
 
-- A) was designed for cumbersome older machines
-- B) is always used fully before devices change
-- C) has never been included in a smartphone
-- D) is likely to be incompatible with software
-- E) may once have been seen as a breakthrough ✅
+- A) is usually used to its full capability
+- B) will soon be replaced by a cheaper one
+- C) may once have been seen as a breakthrough ✅
+- D) is likely to be incompatible with old software
+- E) was first designed for older equipment
 
 Açıklama: Bir zamanlar çığır açan özellikler kısa sürede her yerde bulunur hâle gelir.
 
 **☐ yds-p048-q3 (baglam)** The word 'cumbersome' in the passage is closest in meaning to ___.
 
-- A) large and awkward to use ✅
-- B) light and easy to carry
-- C) fast and efficient
+- A) light and easy to carry
+- B) fast and efficient
+- C) large and awkward to use ✅
 - D) cheap and very reliable
 - E) modern and attractive
 

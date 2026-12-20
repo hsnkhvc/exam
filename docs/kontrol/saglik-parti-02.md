@@ -125,8 +125,8 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p008-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Every tumour found by screening turns out to be malignant later.
-- B) Tissue samples are no longer needed to decide if a tumour is malignant.
+- A) Most tumours found by screening turn out to be malignant later.
+- B) Tissue samples are rarely needed to decide if a tumour is malignant.
 - C) Screening helps to find cancer early, when it is easier to treat. ✅
 - D) Regular screening has little effect on the number of cancer deaths.
 - E) Screening is useful mainly after a patient has noticed symptoms.
@@ -178,8 +178,8 @@ Açıklama: Metin sigaranın akciğer, damar ve kalp üzerindeki zararlarını v
 **☐ sag-p009-q2 (cikarim)** It can be inferred from the passage that ___.
 
 - A) the lungs are the only part of the body that smoking affects
-- B) smokers rarely have a cough or any difficulty in breathing
-- C) all the damage caused by smoking is permanent and cannot recover
+- B) smokers rarely have a cough or difficulty in breathing
+- C) most of the damage caused by smoking is permanent
 - D) nicotine addiction makes it easier for smokers to quit for good
 - E) stopping smoking is beneficial even after many years of damage ✅
 
@@ -211,7 +211,7 @@ Açıklama: 'Some of the damage may persist for years' hasarın yıllarca süreb
 **☐ sag-p010-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the long and careful process of testing a new drug before use ✅
-- B) the reasons why clinical trials no longer include animal studies
+- B) the reasons why clinical trials have stopped including animal studies
 - C) the high cost of producing a new medicine for ordinary patients
 - D) the way doctors decide which drug to prescribe for each patient
 - E) the reasons why most new drugs are found to be too dangerous
@@ -255,7 +255,7 @@ Açıklama: 'the drug is administered' ilacın verildiği, uygulandığı anlam�
 - A) argue that pandemics are impossible to detect at an early stage
 - B) explain why local outbreaks rarely turn into a global pandemic
 - C) describe how antibodies are produced after a person has a fever
-- D) show that washing hands can remove all danger of infection
+- D) show that washing hands can remove most danger of infection
 - E) explain how infectious diseases spread and how spread can be slowed ✅
 
 Açıklama: Metin bulaşıcı hastalıkların nasıl yayıldığını ve yayılmanın nasıl yavaşlatılabileceğini açıklar.
@@ -263,7 +263,7 @@ Açıklama: Metin bulaşıcı hastalıkların nasıl yayıldığını ve yayılm
 **☐ sag-p011-q2 (cikarim)** According to the passage, a new pathogen can spread very quickly because ___.
 
 - A) new pathogens spread only through direct physical contact
-- B) people with a fever cannot pass it on to other people
+- B) people with a fever are unlikely to pass it on to others
 - C) hospitals are not able to measure the incidence of fever
 - D) people have not yet developed any antibodies against it ✅
 - E) washing hands increases the transmission of new viruses
@@ -296,19 +296,19 @@ Açıklama: 'highly contagious' bir hastalığın kolayca bulaştığı anlamın
 
 - A) how enzymes help the body to process food and protect the kidneys
 - B) how changes in genes can lead to disease, and what remains unknown ✅
-- C) why every mutation in a gene leads to a serious disease in the body
+- C) why most mutations in a gene lead to a serious disease in the body
 - D) how scientists have identified the genes behind most common diseases
-- E) why the environment has no influence on diseases passed on in families
+- E) why the environment has little influence on diseases passed on in families
 
 Açıklama: Metin gen mutasyonlarının hastalığa nasıl yol açabileceğini ve henüz bilinmeyenleri anlatır.
 
 **☐ sag-p012-q2 (cikarim)** It can be inferred from the passage that most common conditions ___.
 
 - A) are each caused by a single gene that is known
-- B) cannot be passed on from parents to children
+- B) are rarely passed on from parents to children
 - C) mainly affect organs such as the kidney or liver
 - D) are caused by both genes and the environment ✅
-- E) are never related to any kind of gene mutation
+- E) are seldom related to a gene mutation
 
 Açıklama: Yaygın hastalıklarda ilgili genler henüz saptanamamıştır çünkü çevre de rol oynar; yani hem gen hem çevre etkilidir.
 
@@ -378,17 +378,17 @@ Açıklama: 'primarily damages the liver' esas olarak karaciğere zarar verdiği
 
 **☐ sag-p014-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Pregnant women should avoid all medication until the baby is born.
+- A) Pregnant women should stop taking medication until the baby is born.
 - B) A mother's health and habits during pregnancy can affect her baby. ✅
 - C) Iron is more important than calcium for the baby's bone development.
-- D) Regular check-ups are needed only when a pregnant woman feels unwell.
+- D) Regular check-ups are needed mainly when a pregnant woman feels unwell.
 - E) Stress and sleep during pregnancy have little effect on the baby.
 
 Açıklama: Metin gebelikteki beslenme, uyku, stres ve ilaç kullanımının bebeği etkileyebileceğini anlatır.
 
 **☐ sag-p014-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) most drugs are safe to take at any stage of pregnancy without advice
+- A) most drugs are safe to take during pregnancy without advice
 - B) getting enough sleep matters little for the health of pregnant women
 - C) calcium is the mineral that carries oxygen in the mother's blood
 - D) reducing stress during pregnancy may help the baby grow normally ✅

@@ -124,9 +124,9 @@ Açıklama: Metin aile geçmişinin insanların toplumda yükselme şansını na
 
 **☐ sos-p022-q2 (cikarim)** It can be inferred from the passage that in a society with high social mobility ___.
 
-- A) all people would eventually earn exactly the same income
-- B) children would no longer inherit anything from parents
-- C) every child would be required to attend the same school
+- A) people would eventually earn the same income
+- B) children would stop inheriting from parents
+- C) children would be required to attend the same school
 - D) private tutors would be banned by the government
 - E) parents' income would predict less about their children's ✅
 
@@ -166,10 +166,10 @@ Açıklama: Metin çevrimiçi platformlar üzerinden bulunan işlerin avantaj ve
 
 **☐ sos-p023-q2 (cikarim)** It can be inferred from the passage that if gig workers were classified as employees, they would probably ___.
 
-- A) lose all of their flexibility
+- A) lose most of their flexibility
 - B) receive more legal protection ✅
 - C) earn less than the minimum wage
-- D) pay no taxes on their income
+- D) pay very little tax on their income
 - E) stop using online platforms
 
 Açıklama: İşçi sayılsalar ücretli izin ve asgari ücret gibi haklardan yararlanır, daha fazla yasal koruma alırlardı.
@@ -202,7 +202,7 @@ Açıklama: 'makes their situation insecure' durumlarını belirsiz ve güvences
 - B) how advertising links buying with happiness, and evidence against this ✅
 - C) why the pleasure of buying something new usually lasts for many years
 - D) why children are less influenced by advertising than adults are
-- E) how companies design advertisements that give useful information only
+- E) how companies design advertisements that give purely useful information
 
 Açıklama: Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğini ve buna karşı çıkan kanıtları anlatır.
 
@@ -210,7 +210,7 @@ Açıklama: Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğin
 
 - A) has been proven true by scientists
 - B) is designed mainly for psychologists
-- C) has no effect at all on children
+- C) has little effect on children
 - D) usually aims to reduce consumption
 - E) is not supported by psychological research ✅
 
@@ -294,7 +294,7 @@ Açıklama: Metin doğum oranlarının neden düştüğünü ve hükümetlerin n
 - A) are unlikely to solve the problem on their own ✅
 - B) are the main reason why fertility has fallen
 - C) have doubled birth rates in most countries
-- D) are no longer offered by any government
+- D) are rarely offered by governments today
 - E) have pushed up the cost of housing for families
 
 Açıklama: Çoğu çalışma yalnızca sınırlı etki buluyor ve bir politika bileşimi gerekiyor; nakit ödemeler tek başına sorunu çözmez.
@@ -334,7 +334,7 @@ Açıklama: Metin çok sayıda turistin popüler yerlere getirdiği yararları v
 **☐ sos-p027-q2 (cikarim)** It can be inferred from the passage that overtourism can ___.
 
 - A) destroy the qualities that make a place attractive ✅
-- B) be solved only by building many more hotels
+- B) be solved mainly by building more hotels
 - C) make the streets of a city quieter and safer
 - D) lower the rents that local people have to pay
 - E) increase the number of traditional shops

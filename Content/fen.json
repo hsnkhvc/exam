@@ -22421,24 +22421,24 @@
           "tr": "Un zararsız görünür, ama havadaki ince un tozu bulutu bir patlamaya yol açabilir."
         },
         {
-          "en": "Each tiny grain has a large surface in contact with oxygen, so it burns very quickly, whereas a solid block of flour burns only slowly at its surface.",
-          "tr": "Her küçük tanenin oksijenle temas eden geniş bir yüzeyi vardır, bu yüzden çok hızlı yanar; katı bir un kütlesi ise yalnızca yüzeyinde yavaşça yanar."
+          "en": "Each tiny grain has a large surface in contact with oxygen, so it burns very quickly, whereas a solid block burns slowly at its surface.",
+          "tr": "Her küçük tanenin oksijenle temas eden geniş bir yüzeyi vardır, bu yüzden çok hızlı yanar; katı bir kütle ise yüzeyinde yavaşça yanar."
         },
         {
-          "en": "A single spark can thus set off a chain reaction that releases a considerable amount of energy in a fraction of a second.",
-          "tr": "Bu nedenle tek bir kıvılcım, saniyenin çok küçük bir bölümünde önemli miktarda enerji açığa çıkaran bir zincirleme tepkime başlatabilir."
+          "en": "A single spark can thus start a fire that spreads through the cloud, releasing a considerable amount of energy in a fraction of a second.",
+          "tr": "Bu nedenle tek bir kıvılcım, bulut boyunca yayılan ve saniyenin çok küçük bir bölümünde önemli miktarda enerji açığa çıkaran bir yangın başlatabilir."
         },
         {
-          "en": "Despite modern safety rules, mills, sugar factories and grain stores remain potentially risky places.",
-          "tr": "Modern güvenlik kurallarına rağmen değirmenler, şeker fabrikaları ve tahıl depoları potansiyel olarak riskli yerler olmayı sürdürür."
+          "en": "Despite modern safety rules, mills, sugar factories and grain stores remain potentially risky places; hence the need for machines that remove airborne dust.",
+          "tr": "Modern güvenlik kurallarına rağmen değirmenler, şeker fabrikaları ve tahıl depoları potansiyel olarak riskli yerler olmayı sürdürür; havadaki tozu temizleyen makinelere bu yüzden ihtiyaç duyulur."
         },
         {
-          "en": "Engineers hence install machines that remove dust from the air, and they keep electrical equipment sealed.",
-          "tr": "Mühendisler bu yüzden havadaki tozu temizleyen makineler kurar ve elektrikli donanımı kapalı tutar."
+          "en": "Electrical equipment is sealed, since a faulty switch is a potential source of disaster.",
+          "tr": "Elektrikli donanım da kapalı tutulur, çünkü arızalı bir şalter olası bir felaket kaynağıdır."
         },
         {
-          "en": "Moreover, workers are trained to clean surfaces regularly, because dust that settles on a shelf can rise again at any moment.",
-          "tr": "Ayrıca işçiler yüzeyleri düzenli temizlemek üzere eğitilir, çünkü bir rafa çöken toz her an yeniden havalanabilir."
+          "en": "Moreover, workers clean surfaces regularly, because settled dust can rise again.",
+          "tr": "Ayrıca işçiler yüzeyleri düzenli olarak temizler, çünkü çöken toz yeniden havalanabilir."
         }
       ],
       "targets": [
@@ -22484,7 +22484,7 @@
         },
         {
           "word": "fen-0023",
-          "form": "releases"
+          "form": "releasing"
         },
         {
           "word": "fen-0427",
@@ -22496,7 +22496,7 @@
         },
         {
           "word": "fen-0010",
-          "form": "potentially"
+          "form": "potential"
         }
       ],
       "questions": [
@@ -22605,10 +22605,10 @@
       "paragraph": "fen-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Solar power could meet global demand today because it never depends on weather.",
+        "Solar power could meet global demand today because it hardly depends on weather.",
         "Solar power is a clean and improving energy source, though it has limits.",
         "Solar panels produce carbon emissions in the same way as coal does.",
-        "Solar power was efficient from the start, so engineers no longer improve it.",
+        "Solar power was efficient from the start, so engineers have stopped improving it.",
         "Engineers have found that solar panels absorb only a small part of light."
       ],
       "answer": 1,
@@ -22656,7 +22656,7 @@
       "options": [
         "oil increases friction and is therefore used in vehicle brakes",
         "friction can be useful or harmful, so engineers must control it",
-        "friction is always harmful and should be removed from machines",
+        "friction is harmful and should be removed from machines",
         "engines need as much friction as possible to work efficiently",
         "brakes would work more safely if there were less friction in them"
       ],
@@ -22706,7 +22706,7 @@
         "how greenhouse gases are warming the Earth",
         "how methane is produced by modern factories",
         "why sea levels have stayed stable for centuries",
-        "why the greenhouse effect is harmful to all life",
+        "why the greenhouse effect is harmful to most life",
         "why the sun is sending more energy to Earth"
       ],
       "answer": 0,
@@ -22723,7 +22723,7 @@
         "would be too cold for most life",
         "would have more extreme weather",
         "would have much higher sea levels",
-        "would receive no energy from the sun"
+        "would receive very little energy from the sun"
       ],
       "answer": 1,
       "explanation": "Sera etkisi gezegeni yaşam için yeterince sıcak tutar; o olmasa Dünya çok soğuk olurdu.",
@@ -22770,7 +22770,7 @@
       "options": [
         "releases much more energy than one of magnitude 6",
         "releases slightly less energy than one of magnitude 6",
-        "occurs only in places that are far from any fault",
+        "occurs mainly in places far from a fault",
         "can be predicted to the minute by modern scientists",
         "shakes the ground without producing seismic waves"
       ],
@@ -22852,7 +22852,7 @@
       "options": [
         "why rivers always flow from the mountains to the sea",
         "why the water in the oceans is salty but rain is not",
-        "how clouds form only above oceans and large lakes",
+        "how clouds form mainly above oceans and large lakes",
         "how water moves around the Earth in a continuous cycle",
         "how people can store rainwater at home for long periods"
       ],
@@ -22899,7 +22899,7 @@
       "paragraph": "fen-p007",
       "text": "What is the passage mainly about?",
       "options": [
-        "why lithium-ion batteries cannot be recharged many times",
+        "why lithium-ion batteries can be recharged only a few times",
         "why electric cars are more expensive than ordinary ones",
         "how batteries store energy and how they might be improved",
         "how lithium forms in nature and where it can be found",
@@ -22968,7 +22968,7 @@
         "proves that the hypothesis is true",
         "is usually more accurate than others",
         "immediately becomes an accepted theory",
-        "does not need any statistical analysis"
+        "does not need statistical analysis"
       ],
       "answer": 0,
       "explanation": "Sonuçlar yinelenebildikçe kanıt güçlenir; yinelenemeyen sonuç zayıf kanıttır.",
@@ -23001,7 +23001,7 @@
         "what DNA is and how it is passed on and changed",
         "how proteins are broken down and digested in cells",
         "why mutations are always harmful to an organism",
-        "why cells copy only part of their DNA before dividing"
+        "why cells copy part of their DNA before dividing"
       ],
       "answer": 1,
       "explanation": "Metin DNA'nın ne olduğunu, nasıl aktarıldığını ve nasıl değiştiğini anlatır.",
@@ -23014,7 +23014,7 @@
       "text": "It can be inferred from the passage that without any mutations, ___.",
       "options": [
         "proteins could not be made in the cell",
-        "cells would no longer be able to divide",
+        "cells would be unable to divide",
         "species would show much less variation",
         "organisms would evolve more quickly",
         "DNA would contain no code for genes"
@@ -23047,7 +23047,7 @@
       "text": "What is the passage mainly about?",
       "options": [
         "how gravity and other forces affect the movement of objects",
-        "why heavy objects lose all of their mass in outer space",
+        "why heavy objects lose their mass in outer space",
         "why the Moon produces its own light as it moves in orbit",
         "why spacecraft must burn fuel continuously during travel",
         "how modern spacecraft are designed to carry enough fuel for long trips"
@@ -23062,7 +23062,7 @@
       "paragraph": "fen-p010",
       "text": "It can be inferred from the passage that if Earth's gravity suddenly disappeared, the Moon would ___.",
       "options": [
-        "stop moving completely",
+        "stop moving",
         "begin to orbit more closely",
         "fall towards the Earth faster",
         "gain more mass than before",
@@ -23111,7 +23111,7 @@
       "paragraph": "fen-p011",
       "text": "It can be inferred from the passage that a solution with a pH of 2 ___.",
       "options": [
-        "contains no hydrogen ions at all",
+        "contains very few hydrogen ions",
         "is neutral like ordinary pure water",
         "is a strong base, such as soap",
         "is more acidic than one with a pH of 5",
@@ -23210,9 +23210,9 @@
       "text": "It can be inferred from the passage that nuclear power ___.",
       "options": [
         "contributes little to global warming",
-        "produces no dangerous waste at all",
-        "is completely free of any risk",
-        "cannot be used to generate electricity",
+        "produces very little dangerous waste",
+        "is free of risk",
+        "is unsuitable for generating electricity",
         "already relies on fusion in its reactors"
       ],
       "answer": 0,
@@ -23340,7 +23340,7 @@
       "paragraph": "fen-p016",
       "text": "What is the passage mainly about?",
       "options": [
-        "why all volcanoes explode violently when they erupt",
+        "why volcanoes usually explode violently when they erupt",
         "how volcanoes form and erupt, and why people live near them",
         "how volcanic ash has changed the history of air travel",
         "how scientists can now predict the exact time of each eruption",
@@ -23356,7 +23356,7 @@
       "paragraph": "fen-p016",
       "text": "It can be inferred from the passage that a volcano with thin, runny magma ___.",
       "options": [
-        "cannot produce any lava at all",
+        "is unable to produce lava",
         "will always produce clouds of ash",
         "makes the nearby soil less fertile",
         "is found only under the ocean floor",
@@ -23391,7 +23391,7 @@
       "options": [
         "why atoms cannot be divided further",
         "the uses of radioactive isotopes",
-        "why all atoms of an element are identical",
+        "why atoms of an element are identical",
         "how the electron was first discovered",
         "the parts that make up an atom"
       ],
@@ -23406,7 +23406,7 @@
       "text": "It can be inferred from the passage that two atoms with the same number of protons ___.",
       "options": [
         "belong to the same element",
-        "must always be isotopes",
+        "must be isotopes",
         "belong to different elements",
         "must have the same mass",
         "have no electrons around them"
@@ -23458,7 +23458,7 @@
         "lenses would focus light more sharply",
         "it would not bend when entering water",
         "it would travel in curved lines in air",
-        "mirrors would no longer reflect light"
+        "mirrors would stop reflecting light"
       ],
       "answer": 2,
       "explanation": "Işık hız değiştirdiği için kırılır; hız değişmeseydi suya girerken kırılmazdı.",
@@ -23555,7 +23555,7 @@
         "have already been eliminated",
         "are now well understood",
         "still need further research",
-        "are known to be entirely harmless",
+        "are known to be harmless",
         "affect only fish and shellfish"
       ],
       "answer": 2,
@@ -23586,7 +23586,7 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why aircraft are mainly made of pure iron and steel",
-        "why pure metals are stronger than any kind of alloy",
+        "why pure metals are stronger than alloys",
         "why alloys are made and why recycling metals is useful",
         "the history of stainless steel and its use in aircraft",
         "how iron ore is mined and turned into pure metal"
@@ -23604,7 +23604,7 @@
         "is weaker than aluminium produced from ore",
         "contains a large amount of iron and carbon",
         "needs far less energy than new aluminium",
-        "cannot be used to make aircraft parts",
+        "is unsuitable for aircraft parts",
         "increases the need for mining new ore"
       ],
       "answer": 2,
@@ -23650,7 +23650,7 @@
       "paragraph": "fen-p022",
       "text": "It can be inferred from the passage that hydrogen made from natural gas ___.",
       "options": [
-        "cannot be used in fuel cells",
+        "is unsuitable for fuel cells",
         "is not completely clean",
         "is found pure in nature",
         "costs more than other kinds",
@@ -23702,7 +23702,7 @@
         "is still part of a cloud of gas and dust",
         "will end its life in a violent supernova explosion",
         "has already used up most of its fuel",
-        "does not produce any helium in its core",
+        "does not produce helium in its core",
         "is not massive enough to become a black hole"
       ],
       "answer": 4,
@@ -23782,8 +23782,8 @@
       "text": "What is the passage mainly about?",
       "options": [
         "the history of the first aeroplane and the materials it was made of",
-        "the reasons why composite aircraft cannot withstand repeated stress",
-        "the reasons why aluminium is no longer used in any kind of aircraft",
+        "the reasons why composite aircraft fail under repeated stress",
+        "the reasons why aluminium has disappeared from aircraft",
         "the methods pilots use to save fuel during long international flights",
         "the materials used to make aircraft lighter, with their pros and cons"
       ],
@@ -23880,10 +23880,10 @@
       "text": "What is the passage mainly about?",
       "options": [
         "the history of DNA research from its beginnings to the present day",
-        "why scientists are not allowed to study human embryos in any country",
-        "how crops are able to survive for long periods without any water",
+        "why scientists are not allowed to study human embryos",
+        "how crops are able to survive for long periods without water",
         "how modern gene editing works, how it is used and why it is debated",
-        "why genetic engineering has been banned in almost every country"
+        "why genetic engineering has been banned in most countries"
       ],
       "answer": 3,
       "explanation": "Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kullanıldığını ve neden tartışmalı olduğunu anlatır.",
@@ -23897,7 +23897,7 @@
       "options": [
         "would be passed on to all of their future generations",
         "would raise more ethical questions than embryos",
-        "would always cause an inherited disorder",
+        "would usually cause an inherited disorder",
         "are impossible to make with modern techniques",
         "would probably not be passed on to their children"
       ],
@@ -23946,8 +23946,8 @@
       "options": [
         "would be just as accurate as a forecast for two days",
         "would be much less reliable than one for tomorrow",
-        "could be made without any initial observations",
-        "would not need powerful computers or any models",
+        "could be made without initial observations",
+        "would not need powerful computers or models",
         "would be easier to make than a one-day forecast"
       ],
       "answer": 1,
@@ -23981,7 +23981,7 @@
         "how the brain creates and stores memories",
         "why people need eight hours of sleep",
         "the structure and function of one neuron",
-        "why connections between neurons never change"
+        "why connections between neurons stay the same"
       ],
       "answer": 1,
       "explanation": "Metin beynin anıları nasıl oluşturup depoladığını anlatır.",
@@ -24029,7 +24029,7 @@
         "how glaciers form, shape the land and are changing today",
         "how scientists predict when the next ice age will begin",
         "why more snow falls in winter than melts in summer",
-        "why deep valleys are always formed by rivers, not ice",
+        "why deep valleys are usually formed by rivers, not ice",
         "the animals that lived in Europe during the last ice age"
       ],
       "answer": 0,
@@ -24042,7 +24042,7 @@
       "paragraph": "fen-p030",
       "text": "It can be inferred from the passage that a valley carved by a glacier ___.",
       "options": [
-        "cannot contain any rocks or sand",
+        "is unlikely to contain rocks or sand",
         "is usually found near the equator today",
         "was formed by melting snow alone",
         "may have been formed during an ice age",
@@ -24140,7 +24140,7 @@
       "paragraph": "fen-p032",
       "text": "It can be inferred from the passage that Mars ___.",
       "options": [
-        "has a magnetic field whose poles have never reversed",
+        "has a magnetic field whose poles have stayed fixed",
         "has more frequent auroras than the Earth",
         "probably lacks a strong magnetic field today",
         "has a thicker atmosphere than the Earth",
@@ -24222,11 +24222,11 @@
       "paragraph": "fen-p034",
       "text": "What is the passage mainly about?",
       "options": [
-        "why yoghurt and cheese contain no living bacteria",
+        "why yoghurt and cheese contain few living bacteria",
         "how to keep a kitchen clean when making bread at home",
         "how bread was invented long before people used yeast",
         "how microorganisms are used to make and preserve food",
-        "why all bacteria are harmful and must be removed from food"
+        "why bacteria are harmful and must be removed from food"
       ],
       "answer": 3,
       "explanation": "Metin mikroorganizmaların yiyecek yapmak ve korumak için nasıl kullanıldığını anlatır.",
@@ -24386,7 +24386,7 @@
       "text": "It can be inferred from the passage that without the international agreement, ___.",
       "options": [
         "CFCs would probably have been banned in any case",
-        "skin cancer would probably have disappeared entirely",
+        "skin cancer would probably have disappeared",
         "the ozone layer would probably have continued to thin",
         "ultraviolet radiation at the surface would have fallen",
         "crops would probably have grown faster than before"
@@ -24434,7 +24434,7 @@
       "paragraph": "fen-p038",
       "text": "It can be inferred from the passage that during intense exercise, muscles ___.",
       "options": [
-        "stop breaking down glucose entirely",
+        "stop breaking down glucose",
         "no longer need any energy at all",
         "may produce energy less efficiently",
         "produce more oxygen than they use",
@@ -24483,9 +24483,9 @@
       "paragraph": "fen-p039",
       "text": "It can be inferred from the passage that a catalyst ___.",
       "options": [
-        "works only at very high temperatures",
+        "works best at very high temperatures",
         "usually increases the pollution produced",
-        "is destroyed in every reaction it speeds up",
+        "is destroyed in the reaction it speeds up",
         "is a kind of harmless liquid solvent",
         "can be used again after a reaction"
       ],
@@ -24519,7 +24519,7 @@
         "how robotic rovers explore Mars and what they have discovered",
         "how radio signals are sent between Earth and other planets",
         "the history of human missions to the surface of Mars and the Moon",
-        "why laboratories on Earth cannot study rocks from Mars",
+        "why laboratories on Earth are unable to study rocks from Mars",
         "why Mars is much colder and drier than the Earth today"
       ],
       "answer": 0,
@@ -24534,7 +24534,7 @@
       "options": [
         "is easier than controlling one on the Moon",
         "is impossible because of the signal delay",
-        "can be done without any radio signals",
+        "can be done without radio signals",
         "is the way all of its decisions are made",
         "takes less than a second for each command"
       ],
@@ -24663,7 +24663,7 @@
       "paragraph": "fen-p043",
       "text": "What is the passage mainly about?",
       "options": [
-        "why satellite navigation systems no longer depend on precise clocks",
+        "why satellite navigation systems depend less on precise clocks",
         "why medieval clocks were more accurate than modern quartz watches",
         "how to repair a mechanical watch that gains several minutes a day",
         "how quartz crystals are mined and prepared for use in watches",
@@ -24680,9 +24680,9 @@
       "text": "It can be inferred from the passage that a satellite clock that was wrong by a few millionths of a second ___.",
       "options": [
         "would be more accurate than an atomic clock",
-        "would have no noticeable effect on satellite navigation",
+        "would have little noticeable effect on satellite navigation",
         "could give a position wrong by about a kilometre",
-        "would stop the satellite from working at all",
+        "would stop the satellite from working",
         "would make its quartz crystals vibrate faster"
       ],
       "answer": 2,
@@ -24712,13 +24712,13 @@
       "paragraph": "fen-p044",
       "text": "What is the passage mainly about?",
       "options": [
-        "how sugar is turned into flour in grain stores and mills",
-        "why fine dust in the air can explode and how the risk is reduced",
-        "why flour is no longer produced in modern mills and factories",
-        "why solid blocks of flour are more dangerous than dust clouds",
-        "how electrical equipment is used to create useful explosions"
+        "how electrical equipment is sealed in modern mills",
+        "why solid blocks of flour burn more slowly than dust",
+        "how sugar factories store grain and other foods",
+        "how much energy a single spark can release in a mill",
+        "why fine dust can explode and how the risk is reduced"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin havadaki ince tozun neden patlayabildiğini ve riskin nasıl azaltıldığını anlatır.",
       "approved": false
     },
@@ -24728,13 +24728,13 @@
       "paragraph": "fen-p044",
       "text": "It can be inferred from the passage that the danger of a dust explosion ___.",
       "options": [
-        "is greater for solid blocks than for fine powders",
-        "has completely disappeared thanks to modern rules",
+        "exists mainly in factories that produce sugar",
         "depends largely on how finely the material is divided",
-        "exists only in factories that produce sugar",
-        "cannot be reduced by cleaning or sealing equipment"
+        "has mostly been removed by modern safety rules",
+        "is greater for solid blocks than for fine powders",
+        "can be reduced by leaving electrical equipment open to the air"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Tanelerin küçük olması geniş yüzey ve hızlı yanma demektir; katı kütle yavaş yanar.",
       "approved": false
     },
@@ -24761,13 +24761,13 @@
       "paragraph": "fen-p045",
       "text": "What is the passage mainly about?",
       "options": [
-        "how users charge batteries thousands of times every year",
-        "how chemical reactions make batteries stronger over time",
-        "why fire tests are no longer required for new batteries",
-        "why batteries last longer in hot cars than in laboratories",
-        "how new batteries are tested and why laboratory tests are not enough"
+        "how users charge and empty their batteries each day",
+        "how engineers design batteries that can be used safely in hot cars",
+        "why fire tests are the most important battery tests",
+        "how new batteries are tested and why lab tests are not enough",
+        "how high temperatures affect the chemical reactions inside batteries"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin yeni pillerin nasıl test edildiğini ve laboratuvar testlerinin neden yetmediğini anlatır.",
       "approved": false
     },
@@ -24777,13 +24777,13 @@
       "paragraph": "fen-p045",
       "text": "It can be inferred from the passage that a battery kept in a hot place ___.",
       "options": [
-        "slows down its own chemical reactions",
+        "needs to be charged less often than usual",
+        "may pass the strict fire tests more easily than others",
         "will last longer than laboratory tests predict",
-        "does not need to pass any fire tests",
-        "is likely to wear out faster than one kept cool",
-        "is charged and emptied fewer times"
+        "slows down the reactions that wear it out",
+        "is likely to wear out faster than one kept cool"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Yüksek sıcaklıklar pili yıpratan tepkimeleri hızlandırır.",
       "approved": false
     },

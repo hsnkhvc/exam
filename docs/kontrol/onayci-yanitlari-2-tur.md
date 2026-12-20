@@ -24,7 +24,7 @@ Bu belge 2. tur kontrol raporundaki her maddenin nasıl ele alındığını gös
 
 %20, beş şıkta rastlantıyla beklenen orandır.
 
-**Cevap konumları:** Bağlam soruları da dahil olmak üzere bütün anlama sorularında doğru şık beş konuma eşit dağıtıldı. Sosyal'de dağılım 27 / 27 / 26 / 26 / 26 (A–E), öteki bölümlerde de aynı düzeyde. Seviye testi soruları her bant değişikliğinde yeniden üretildiği için dağılımları rastgele.
+**Cevap konumları:** Bağlam soruları da dahil olmak üzere bütün anlama sorularında doğru şık beş konuma eşit dağıtıldı. Sosyal'de dağılım 27 / 27 / 26 / 26 / 26 (A–E). (3. tur notu: Bu cümle yazıldığında YDS'nin yeni soruları dengelenmemişti; YDS 3. turda dengelendi, bkz. `onayci-yanitlari-3-tur.md`.) Seviye testi soruları her bant değişikliğinde yeniden üretildiği için dağılımları rastgele.
 
 ## 3. Yapı ve tutarlılık
 

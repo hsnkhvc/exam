@@ -166,7 +166,7 @@ Açıklama: 'expel the algae' algleri dışarı atmak demektir.
 
 **☐ fen-p016-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why all volcanoes explode violently when they erupt
+- A) why volcanoes usually explode violently when they erupt
 - B) how volcanoes form and erupt, and why people live near them ✅
 - C) how volcanic ash has changed the history of air travel
 - D) how scientists can now predict the exact time of each eruption
@@ -176,7 +176,7 @@ Açıklama: Metin yanardağların nasıl oluşup püskürdüğünü ve insanlar�
 
 **☐ fen-p016-q2 (cikarim)** It can be inferred from the passage that a volcano with thin, runny magma ___.
 
-- A) cannot produce any lava at all
+- A) is unable to produce lava
 - B) will always produce clouds of ash
 - C) makes the nearby soil less fertile
 - D) is found only under the ocean floor
@@ -210,7 +210,7 @@ Açıklama: 'disrupt air travel' hava yolculuğunu aksatmak demektir.
 
 - A) why atoms cannot be divided further
 - B) the uses of radioactive isotopes
-- C) why all atoms of an element are identical
+- C) why atoms of an element are identical
 - D) how the electron was first discovered
 - E) the parts that make up an atom ✅
 
@@ -219,7 +219,7 @@ Açıklama: Metin atomu oluşturan parçaları anlatır.
 **☐ fen-p017-q2 (cikarim)** It can be inferred from the passage that two atoms with the same number of protons ___.
 
 - A) belong to the same element ✅
-- B) must always be isotopes
+- B) must be isotopes
 - C) belong to different elements
 - D) must have the same mass
 - E) have no electrons around them
@@ -264,7 +264,7 @@ Açıklama: Metin ışığın nasıl yansıdığını, kırıldığını ve renk
 - B) lenses would focus light more sharply
 - C) it would not bend when entering water ✅
 - D) it would travel in curved lines in air
-- E) mirrors would no longer reflect light
+- E) mirrors would stop reflecting light
 
 Açıklama: Işık hız değiştirdiği için kırılır; hız değişmeseydi suya girerken kırılmazdı.
 
@@ -347,7 +347,7 @@ Açıklama: Metin plastiğin okyanusları nasıl kirlettiğini ve neden önlem g
 - A) have already been eliminated
 - B) are now well understood
 - C) still need further research ✅
-- D) are known to be entirely harmless
+- D) are known to be harmless
 - E) affect only fish and shellfish
 
 Açıklama: Etkileri hâlâ belirsiz olduğuna göre daha fazla araştırma gerekir.
@@ -377,7 +377,7 @@ Açıklama: 'plastic is durable' plastik dayanıklıdır, uzun ömürlüdür dem
 **☐ fen-p021-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why aircraft are mainly made of pure iron and steel
-- B) why pure metals are stronger than any kind of alloy
+- B) why pure metals are stronger than alloys
 - C) why alloys are made and why recycling metals is useful ✅
 - D) the history of stainless steel and its use in aircraft
 - E) how iron ore is mined and turned into pure metal
@@ -389,7 +389,7 @@ Açıklama: Metin alaşımların neden yapıldığını ve metallerin geri dön�
 - A) is weaker than aluminium produced from ore
 - B) contains a large amount of iron and carbon
 - C) needs far less energy than new aluminium ✅
-- D) cannot be used to make aircraft parts
+- D) is unsuitable for aircraft parts
 - E) increases the need for mining new ore
 
 Açıklama: Geri dönüşüm yaklaşık yüzde 95 daha az enerji harcar; enerji açısından çok daha ucuzdur.

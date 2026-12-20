@@ -178,7 +178,7 @@ Açıklama: Metin tip 1 diyabet hastalarının kan şekerini her gün nasıl kon
 
 - A) are caused only by skipped meals
 - B) are signs of good daily control
-- C) never occur in type 1 diabetes
+- C) rarely occur in type 1 diabetes
 - D) can be safely ignored by patients
 - E) can be harmful to patients ✅
 
@@ -211,7 +211,7 @@ Açıklama: 'those who adhere to their plan' planlarına uyanlar demektir.
 - A) Isolation from friends and family helps people recover more quickly.
 - B) Stigma stops many people seeking help for mental illness, but support exists. ✅
 - C) Mental illness is now rare because schools offer counselling services.
-- D) Psychologists work only in hospitals, so most people cannot reach them.
+- D) Psychologists work mainly in hospitals, so most people cannot reach them.
 - E) Talking openly about mental illness usually makes the problem worse.
 
 Açıklama: Metin damgalamanın insanları yardım almaktan alıkoyduğunu ve desteğin mevcut olduğunu anlatır.
@@ -222,7 +222,7 @@ Açıklama: Metin damgalamanın insanları yardım almaktan alıkoyduğunu ve de
 - B) is impossible to achieve in schools and workplaces
 - C) would make more people willing to seek treatment ✅
 - D) would make counselling services unnecessary
-- E) would have no effect on how people recover
+- E) would have little effect on how people recover
 
 Açıklama: Utanç ve yargılanma korkusu insanları yardım aramaktan alıkoyar; damgalama azalırsa daha çok kişi tedaviye başvurur.
 
@@ -260,7 +260,7 @@ Açıklama: Metin gelir, yaşanılan yer ve sağlık arasındaki bağlantıyı a
 
 **☐ sag-p040-q2 (cikarim)** It can be inferred from the passage that people living in remote villages ___.
 
-- A) rarely need to go to hospital at all
+- A) rarely need to go to hospital
 - B) may find it harder to get specialist care ✅
 - C) are generally healthier than people in cities
 - D) usually have higher incomes than city residents
@@ -337,7 +337,7 @@ Açıklama: 'put a strain on these structures' bu yapılara yük, baskı bindirm
 
 - A) Regular care during pregnancy helps to find and manage problems early. ✅
 - B) Ultrasound scans may harm the foetus if they are carried out too often.
-- C) Midwives cannot measure blood pressure, so an obstetrician is needed.
+- C) Midwives are not trained to measure blood pressure, so an obstetrician is needed.
 - D) Hormonal changes during pregnancy are a sign of serious problems.
 - E) Most babies are now born by caesarean because it is the safest option.
 

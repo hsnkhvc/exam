@@ -110,7 +110,7 @@ Açıklama: 'alleviate symptoms' belirtileri hafifletmek demektir.
 
 - A) how antibiotics were discovered and first used in hospitals
 - B) why babies and older adults rarely develop serious infections
-- C) why sepsis follows only respiratory infections in adults
+- C) why sepsis follows mainly respiratory infections in adults
 - D) what sepsis is, who is at risk and how it is treated ✅
 - E) the history of the scoring tools used in hospital wards
 
@@ -121,7 +121,7 @@ Açıklama: Metin sepsisin ne olduğunu, kimlerin risk altında olduğunu ve nas
 - A) only babies are at risk of developing sepsis
 - B) they can cure viral infections directly
 - C) they make antibiotic treatment unnecessary
-- D) sepsis usually develops without any symptoms
+- D) sepsis usually develops without symptoms
 - E) recognising sepsis early is important ✅
 
 Açıklama: Araçlar ağır vakaları erken fark etmek için kullanılır; demek ki erken tanı önemlidir.
@@ -235,7 +235,7 @@ Açıklama: 'the subsequent days' ameliyatı izleyen, sonraki günler demektir.
 **☐ sag-p048-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why hair loss after chemotherapy is permanent
-- B) why chemotherapy is no longer used for cancer
+- B) why chemotherapy is rarely used for cancer
 - C) why plant-based drugs are the main cause of cancer
 - D) how chemotherapy works and how it has improved ✅
 - E) how the Pacific yew tree was first discovered
@@ -245,7 +245,7 @@ Açıklama: Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anla
 **☐ sag-p048-q2 (cikarim)** It can be inferred from the passage that a second course of chemotherapy ___.
 
 - A) may be less effective than the first ✅
-- B) causes no side effects such as hair loss
+- B) causes few side effects such as hair loss
 - C) usually cures the cancer that the first did not
 - D) uses only drugs that are derived from plants
 - E) is rarely offered to patients with tumours
@@ -290,7 +290,7 @@ Açıklama: Metin sigara içmenin azalmasının nedenlerini anlatır.
 - B) can replace nicotine patches for most smokers
 - C) tends to increase smoking among young people
 - D) is more effective when combined with others ✅
-- E) has no measurable effect on smoking rates
+- E) has little measurable effect on smoking rates
 
 Açıklama: Önlemlerin etkileri birbirini güçlendirir; tek bir önlem diğerleriyle birlikte daha etkilidir.
 

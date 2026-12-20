@@ -179,31 +179,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p024-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the evidence that all microbes in the gut are harmful
-- B) the reasons why commercial products can cure obesity quickly
-- C) the role of gut microbes and the limits of current research ✅
-- D) the history of the microscope and the discovery of microbes
-- E) the reasons why vitamins from food are no longer necessary
+- A) the role of gut microbes and the limits of current research ✅
+- B) the reasons why vitamins from food are unnecessary
+- C) the history of the microscope and the discovery of microbes
+- D) the reasons why commercial products can cure obesity quickly
+- E) the evidence that most microbes in the gut are harmful
 
 Açıklama: Metin bağırsak mikroplarının rolünü ve mevcut araştırmaların sınırlarını anlatır.
 
 **☐ yds-p024-q2 (cikarim)** It can be inferred from the passage that claims made for some commercial products ___.
 
-- A) are rejected by most consumers
+- A) may go beyond what the evidence shows ✅
 - B) are supported by all the researchers
-- C) may go beyond what the evidence shows ✅
+- C) are based only on trials with humans
 - D) have been proven in large human studies
-- E) are based only on trials with humans
+- E) are rejected by most consumers
 
 Açıklama: Bulguların çoğu hayvan çalışmalarından; ürünlerin sorunları iyileştireceği sonucuna varmak erken; iddialar kanıtın ötesine geçebilir.
 
 **☐ yds-p024-q3 (baglam)** The word 'premature' in the passage is closest in meaning to ___.
 
-- A) too early ✅
-- B) common
-- C) correct
-- D) necessary
-- E) dangerous
+- A) common
+- B) too early ✅
+- C) necessary
+- D) dangerous
+- E) correct
 
 Açıklama: 'it would be premature to conclude' sonuca varmak için çok erken olur demektir.
 
@@ -221,31 +221,31 @@ Açıklama: 'it would be premature to conclude' sonuca varmak için çok erken o
 
 **☐ yds-p025-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of a famous earthquake and the damage that it caused
+- A) how flexible steel is produced for use in modern building frames
 - B) why old buildings are usually safer than new ones in an earthquake
-- C) how good construction and preparation can reduce deaths in earthquakes ✅
+- C) the history of a famous earthquake and the damage that it caused
 - D) why scientists can now predict exactly when an earthquake will occur
-- E) how flexible steel is produced for use in modern building frames
+- E) how good construction and preparation can reduce deaths in earthquakes ✅
 
 Açıklama: Metin iyi yapım ve hazırlığın depremlerdeki ölümleri nasıl azaltabileceğini anlatır.
 
 **☐ yds-p025-q2 (cikarim)** It can be inferred from the passage that strict building rules ___.
 
-- A) have little effect on the number of casualties
-- B) are always followed by builders and engineers
-- C) are not enough on their own without inspections ✅
-- D) can prevent earthquakes from happening at all
-- E) make regular inspections of buildings unnecessary
+- A) are not enough on their own without inspections ✅
+- B) are usually followed by builders and engineers
+- C) have little effect on the number of casualties
+- D) make regular inspections of buildings unnecessary
+- E) can prevent earthquakes from happening
 
 Açıklama: İyi yönetmelikler denetimle uygulanmadıkça işe yaramaz; tek başına yeterli değildir.
 
 **☐ yds-p025-q3 (baglam)** The word 'enforced' in the passage is closest in meaning to ___.
 
-- A) made sure to be obeyed ✅
+- A) written
 - B) ignored
-- C) written
+- C) cancelled
 - D) discussed
-- E) cancelled
+- E) made sure to be obeyed ✅
 
 Açıklama: 'unless they are enforced' uyulması sağlanmadıkça demektir.
 
@@ -263,9 +263,9 @@ Açıklama: 'unless they are enforced' uyulması sağlanmadıkça demektir.
 
 **☐ yds-p026-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how wolves may have gradually become domestic dogs ✅
-- B) why hunters killed wolves that came near their camps
-- C) why wolves became more aggressive near human camps
+- A) why hunters killed wolves that came near their camps
+- B) why wolves became more aggressive near human camps
+- C) how wolves may have gradually become domestic dogs ✅
 - D) how modern dogs are trained to guard homes and herds
 - E) how farmers first began to keep animals for food
 
@@ -273,21 +273,21 @@ Açıklama: Metin kurtların nasıl yavaş yavaş evcil köpeklere dönüşmüş
 
 **☐ yds-p026-q2 (cikarim)** It can be inferred from the passage that according to the theory, dogs ___.
 
-- A) partly domesticated themselves by living near humans ✅
-- B) were first used to guard homes and herd animals
-- C) have always been tame and unafraid of people
-- D) were captured and trained by hunters from the start
-- E) descend from foxes rather than from the wolf
+- A) were captured and trained by hunters from the start
+- B) partly domesticated themselves by living near humans ✅
+- C) descend from foxes rather than from the wolf
+- D) were first used to guard homes and herd animals
+- E) have generally been tame and unafraid of people
 
 Açıklama: Daha az saldırgan kurtlar kendiliğinden insanların yakınına yerleşti; kısmen kendilerini evcilleştirdiler.
 
 **☐ yds-p026-q3 (baglam)** The word 'tame' in the passage is closest in meaning to ___.
 
-- A) hungry
-- B) aggressive
-- C) not wild ✅
-- D) large
-- E) lost
+- A) aggressive
+- B) lost
+- C) large
+- D) hungry
+- E) not wild ✅
 
 Açıklama: 'became tame' evcilleşti, vahşi olmaktan çıktı demektir.
 
@@ -305,31 +305,31 @@ Açıklama: 'became tame' evcilleşti, vahşi olmaktan çıktı demektir.
 
 **☐ yds-p027-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how desalination works and what its drawbacks are ✅
-- B) how households can save water in dry regions
-- C) why desalination plants are cheap to run today
-- D) how brine is used to protect marine life
-- E) why seawater is safe to drink without any treatment
+- A) how brine is used to protect marine life
+- B) why seawater is safe to drink without treatment
+- C) how households can save water in dry regions
+- D) why desalination plants are cheap to run today
+- E) how desalination works and what its drawbacks are ✅
 
 Açıklama: Metin tuzdan arındırmanın nasıl işlediğini ve sakıncalarını anlatır.
 
 **☐ yds-p027-q2 (cikarim)** It can be inferred from the passage that the main factor limiting desalination today is ___.
 
-- A) the absence of membranes
+- A) low demand for water
 - B) a lack of seawater
-- C) a lack of rainfall
-- D) low demand for water
+- C) the absence of membranes
+- D) a lack of rainfall
 - E) its high energy cost ✅
 
 Açıklama: Yöntem çok enerji gerektiriyor ve pahalı; asıl sınırlayıcı enerji maliyetidir.
 
 **☐ yds-p027-q3 (baglam)** The word 'arid' in the passage is closest in meaning to ___.
 
-- A) crowded
-- B) rich
+- A) cold
+- B) crowded
 - C) coastal
-- D) cold
-- E) dry ✅
+- D) dry ✅
+- E) rich
 
 Açıklama: 'arid regions' kurak bölgeler demektir.
 
@@ -347,18 +347,18 @@ Açıklama: 'arid regions' kurak bölgeler demektir.
 
 **☐ yds-p028-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of the pen and its use in schools
-- B) the possible learning benefits of writing by hand ✅
+- A) the best way for students to type notes faster
+- B) the reasons why laptops should be banned in lectures
 - C) the reasons why most children dislike handwriting
-- D) the reasons why laptops should be banned in lectures
-- E) the best way for students to type notes faster
+- D) the possible learning benefits of writing by hand ✅
+- E) the history of the pen and its use in schools
 
 Açıklama: Metin elle yazmanın olası öğrenme yararlarını anlatır.
 
 **☐ yds-p028-q2 (cikarim)** It can be inferred from the passage that taking notes on a laptop ___.
 
 - A) is slower than taking notes by hand
-- B) always improves students' memory of a lecture
+- B) usually improves students' memory of a lecture
 - C) helps young children develop fine motor skills
 - D) may lead to less thinking about the content ✅
 - E) forces students to summarise what they hear
@@ -368,9 +368,9 @@ Açıklama: Klavyeyle yazanlar kelimesi kelimesine kopyalıyor; içerik üzerind
 **☐ yds-p028-q3 (baglam)** The word 'summarise' in the passage is closest in meaning to ___.
 
 - A) read aloud
-- B) repeat exactly
-- C) forget
-- D) give the main points ✅
+- B) give the main points ✅
+- C) repeat exactly
+- D) forget
 - E) translate
 
 Açıklama: 'forces students to summarise' öğrencileri ana noktaları vermeye zorlar demektir.
@@ -389,30 +389,30 @@ Açıklama: 'forces students to summarise' öğrencileri ana noktaları vermeye 
 
 **☐ yds-p029-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the reasons why vaccines are more dangerous than the diseases
+- A) the life of a famous doctor who discovered the first vaccine
 - B) the reasons why smallpox still exists in parts of Asia and Africa
-- C) the life of a famous doctor who discovered the first vaccine
+- C) how vaccination developed and its achievements and challenges ✅
 - D) the way cattle diseases spread from animals to human beings
-- E) how vaccination developed and its achievements and challenges ✅
+- E) the reasons why vaccines are more dangerous than the diseases
 
 Açıklama: Metin aşılamanın nasıl geliştiğini, başarılarını ve güçlüklerini anlatır.
 
 **☐ yds-p029-q2 (cikarim)** It can be inferred from the passage that the idea behind vaccination ___.
 
-- A) was based on a cattle disease from the very start
-- B) was first developed in the twentieth century
+- A) was first developed in the twentieth century
+- B) existed in some form before the first vaccine ✅
 - C) came only from European doctors and scientists
-- D) has never succeeded in removing any disease
-- E) existed in some form before the first vaccine ✅
+- D) was based on a cattle disease from the very start
+- E) has rarely succeeded in removing a disease
 
 Açıklama: Asya ve Afrika'da eski bir uygulama vardı; fikir ilk aşıdan önce bir biçimde mevcuttu.
 
 **☐ yds-p029-q3 (baglam)** The word 'eradicated' in the passage is closest in meaning to ___.
 
 - A) completely removed ✅
-- B) studied
-- C) weakened
-- D) spread
+- B) spread
+- C) studied
+- D) weakened
 - E) described
 
 Açıklama: 'eradicated smallpox' çiçek hastalığını tamamen ortadan kaldırdı demektir.
@@ -433,20 +433,20 @@ Açıklama: 'eradicated smallpox' çiçek hastalığını tamamen ortadan kaldı
 **☐ yds-p030-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why loneliness and social isolation mean exactly the same thing
-- B) what loneliness is, how it affects health, and how it can be reduced ✅
-- C) how doctors measure blood pressure in people who live alone
-- D) why older people prefer to live alone after they have retired
+- B) how doctors measure blood pressure in people who live alone
+- C) why older people prefer to live alone after they have retired
+- D) what loneliness is, how it affects health, and how it can be reduced ✅
 - E) why retirement usually protects people's health and wellbeing
 
 Açıklama: Metin yalnızlığın ne olduğunu, sağlığı nasıl etkilediğini ve nasıl azaltılabileceğini anlatır.
 
 **☐ yds-p030-q2 (cikarim)** It can be inferred from the passage that a person who lives with family ___.
 
-- A) can still feel lonely ✅
-- B) needs no social contact
-- C) cannot ever feel lonely
-- D) has no risk of dementia
-- E) is socially isolated
+- A) has a low risk of dementia
+- B) is unlikely to feel lonely
+- C) can still feel lonely ✅
+- D) is socially isolated
+- E) needs little social contact
 
 Açıklama: Yalnızlık başkalarıyla çevrili olsa bile hissedilebilen öznel bir duygu; ailesiyle yaşayan biri de yalnız hissedebilir.
 

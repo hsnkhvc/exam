@@ -128,7 +128,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 - B) how the brain creates and stores memories ✅
 - C) why people need eight hours of sleep
 - D) the structure and function of one neuron
-- E) why connections between neurons never change
+- E) why connections between neurons stay the same
 
 Açıklama: Metin beynin anıları nasıl oluşturup depoladığını anlatır.
 
@@ -169,14 +169,14 @@ Açıklama: 'recall recent events' yakın zamandaki olayları hatırlamak demekt
 - A) how glaciers form, shape the land and are changing today ✅
 - B) how scientists predict when the next ice age will begin
 - C) why more snow falls in winter than melts in summer
-- D) why deep valleys are always formed by rivers, not ice
+- D) why deep valleys are usually formed by rivers, not ice
 - E) the animals that lived in Europe during the last ice age
 
 Açıklama: Metin buzulların nasıl oluştuğunu, araziyi nasıl biçimlendirdiğini ve bugün nasıl değiştiğini anlatır.
 
 **☐ fen-p030-q2 (cikarim)** It can be inferred from the passage that a valley carved by a glacier ___.
 
-- A) cannot contain any rocks or sand
+- A) is unlikely to contain rocks or sand
 - B) is usually found near the equator today
 - C) was formed by melting snow alone
 - D) may have been formed during an ice age ✅
@@ -260,7 +260,7 @@ Açıklama: Metin Dünya'nın manyetik alanının gezegeni nasıl koruduğunu an
 
 **☐ fen-p032-q2 (cikarim)** It can be inferred from the passage that Mars ___.
 
-- A) has a magnetic field whose poles have never reversed
+- A) has a magnetic field whose poles have stayed fixed
 - B) has more frequent auroras than the Earth
 - C) probably lacks a strong magnetic field today ✅
 - D) has a thicker atmosphere than the Earth
@@ -334,11 +334,11 @@ Açıklama: 'echoes that bounce back' geri sekip yansıyan yankılar demektir.
 
 **☐ fen-p034-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why yoghurt and cheese contain no living bacteria
+- A) why yoghurt and cheese contain few living bacteria
 - B) how to keep a kitchen clean when making bread at home
 - C) how bread was invented long before people used yeast
 - D) how microorganisms are used to make and preserve food ✅
-- E) why all bacteria are harmful and must be removed from food
+- E) why bacteria are harmful and must be removed from food
 
 Açıklama: Metin mikroorganizmaların yiyecek yapmak ve korumak için nasıl kullanıldığını anlatır.
 

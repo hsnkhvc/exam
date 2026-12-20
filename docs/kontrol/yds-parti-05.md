@@ -165,30 +165,30 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 **☐ yds-p031-q1 (anaFikir)** What is the passage mainly about?
 
 - A) how language apps are designed by memory researchers
-- B) the history of the first experiments on forgetting
-- C) why people eventually forget everything they learn
+- B) why rereading notes is the most efficient way to study
+- C) the history of the first experiments on forgetting
 - D) how spacing and active recall help people remember ✅
-- E) why rereading notes is the most efficient way to study
+- E) why people eventually forget everything they learn
 
 Açıklama: Metin aralıklı tekrar ve etkin hatırlamanın insanların hatırlamasına nasıl yardım ettiğini anlatır.
 
 **☐ yds-p031-q2 (cikarim)** It can be inferred from the passage that a student who studies all night before an exam ___.
 
-- A) is likely to forget the material sooner ✅
+- A) is using the most efficient study method
 - B) is testing themselves actively with flashcards
-- C) is using the most efficient study method
-- D) is making use of spaced review sessions
-- E) will remember it longer than other students
+- C) is likely to forget the material sooner ✅
+- D) will remember it longer than other students
+- E) is making use of spaced review sessions
 
 Açıklama: Her şeyi bir kerede çalışmak daha az kalıcı anılar oluşturur; bilgi daha çabuk unutulur.
 
 **☐ yds-p031-q3 (baglam)** The word 'durable' in the passage is closest in meaning to ___.
 
-- A) long-lasting ✅
-- B) recent
-- C) emotional
-- D) weak
-- E) clear
+- A) clear
+- B) long-lasting ✅
+- C) weak
+- D) emotional
+- E) recent
 
 Açıklama: 'more durable memories' daha uzun süre kalan anılar demektir.
 
@@ -207,30 +207,30 @@ Açıklama: 'more durable memories' daha uzun süre kalan anılar demektir.
 **☐ yds-p032-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the causes of food waste in poor and rich countries and some responses ✅
-- B) the reasons why food prices are rising in both poor and rich countries
-- C) the way households in poor countries throw away most of their food
-- D) the way landfill sites are designed to reduce greenhouse gases
-- E) the reasons why supermarkets prefer imperfect fruit and vegetables
+- B) the reasons why supermarkets prefer imperfect fruit and vegetables
+- C) the way landfill sites are designed to reduce greenhouse gases
+- D) the way households in poor countries throw away most of their food
+- E) the reasons why food prices are rising in both poor and rich countries
 
 Açıklama: Metin yoksul ve zengin ülkelerde gıda israfının nedenlerini ve bazı çözümleri anlatır.
 
 **☐ yds-p032-q2 (cikarim)** It can be inferred from the passage that better storage would mainly reduce food waste ___.
 
-- A) in restaurants
-- B) in supermarkets
-- C) in rich households
-- D) in poorer countries ✅
-- E) at landfill sites
+- A) at landfill sites
+- B) in rich households
+- C) in supermarkets
+- D) in restaurants
+- E) in poorer countries ✅
 
 Açıklama: Kötü depolama sorunu yoksul ülkelerde; daha iyi depolama esas olarak orada israfı azaltır.
 
 **☐ yds-p032-q3 (baglam)** The word 'edible' in the passage is closest in meaning to ___.
 
-- A) expensive
-- B) safe to eat ✅
-- C) cooked
-- D) fresh from the farm
-- E) imported
+- A) cooked
+- B) imported
+- C) fresh from the farm
+- D) expensive
+- E) safe to eat ✅
 
 Açıklama: 'still edible' hâlâ yenilebilir demektir.
 
@@ -249,30 +249,30 @@ Açıklama: 'still edible' hâlâ yenilebilir demektir.
 **☐ yds-p033-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the reasons why people laugh more when alone
-- B) the way scientists measure pain thresholds
-- C) the reasons why other primates cannot laugh
-- D) the social role and origins of laughter ✅
+- B) the social role and origins of laughter ✅
+- C) the way scientists measure pain thresholds
+- D) the reasons why other primates are unable to laugh
 - E) the best way to tell a good joke to friends
 
 Açıklama: Metin kahkahanın toplumsal rolünü ve kökenlerini anlatır.
 
 **☐ yds-p033-q2 (cikarim)** It can be inferred from the passage that laughter mainly serves to ___.
 
-- A) build relationships between people ✅
+- A) replace the need for language
 - B) show that a joke was clever
-- C) replace the need for language
-- D) make people more sensitive to pain
-- E) frighten other animals away
+- C) frighten other animals away
+- D) build relationships between people ✅
+- E) make people more sensitive to pain
 
 Açıklama: Kahkaha öncelikle bağları güçlendiren toplumsal bir işarettir.
 
 **☐ yds-p033-q3 (baglam)** The word 'contagious' in the passage is closest in meaning to ___.
 
-- A) loud
-- B) rare
-- C) easily spread to others ✅
-- D) false
-- E) dangerous
+- A) rare
+- B) easily spread to others ✅
+- C) loud
+- D) dangerous
+- E) false
 
 Açıklama: 'highly contagious' başkalarına kolayca geçen demektir.
 
@@ -292,16 +292,16 @@ Açıklama: 'highly contagious' başkalarına kolayca geçen demektir.
 
 - A) why cosmetics have become the main source of microplastics in the ocean
 - B) why fish from remote mountain lakes are unhealthy to eat for most people
-- C) where microplastics come from, where they are found and what is being done ✅
-- D) how car tyres are designed so that they release fewer plastic fragments
-- E) how synthetic clothing is made comfortable by adding small plastic beads
+- C) how car tyres are designed so that they release fewer plastic fragments
+- D) how synthetic clothing is made comfortable by adding small plastic beads
+- E) where microplastics come from, where they are found and what is being done ✅
 
 Açıklama: Metin mikroplastiklerin nereden geldiğini, nerede bulunduğunu ve neler yapıldığını anlatır.
 
 **☐ yds-p034-q2 (cikarim)** It can be inferred from the passage that the health effects of microplastics ___.
 
-- A) have not yet been clearly established ✅
-- B) are already known to be very serious
+- A) are already known to be very serious
+- B) have not yet been clearly established ✅
 - C) come mainly from the use of cosmetics
 - D) have been proven harmless to people
 - E) affect only fish and other sea animals
@@ -310,9 +310,9 @@ Açıklama: Etkiler belirsiz ve bilim insanları dikkat çağrısında bulunuyor
 
 **☐ yds-p034-q3 (baglam)** The word 'ingest' in the passage is closest in meaning to ___.
 
-- A) swallow ✅
-- B) clean
-- C) detect
+- A) clean
+- B) detect
+- C) swallow ✅
 - D) avoid
 - E) produce
 
@@ -332,19 +332,19 @@ Açıklama: 'Fish ... ingest them' balıklar onları yutar demektir.
 
 **☐ yds-p035-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why some languages are easier for the human brain to process than others
-- B) why fast and slow languages transmit information at similar speeds ✅
-- C) how speakers can learn to talk a foreign language much more quickly
-- D) why Spanish and Japanese convey more information than other languages
-- E) why languages with dense syllables are spoken faster than others
+- A) how speakers can learn to talk a foreign language much more quickly
+- B) why languages with dense syllables are spoken faster than others
+- C) why Spanish and Japanese convey more information than other languages
+- D) why some languages are easier for the human brain to process than others
+- E) why fast and slow languages transmit information at similar speeds ✅
 
 Açıklama: Metin hızlı ve yavaş dillerin bilgiyi neden benzer hızlarda aktardığını anlatır.
 
 **☐ yds-p035-q2 (cikarim)** It can be inferred from the passage that a language spoken very quickly ___.
 
-- A) does not necessarily communicate more information per second ✅
-- B) is not limited by any constraints of the human brain
-- C) always conveys more information than a slow one
+- A) is not limited by the constraints of the human brain
+- B) usually conveys more information than a slow one
+- C) does not necessarily communicate more information per second ✅
 - D) is much harder for the human brain to process
 - E) has more information in each of its syllables
 

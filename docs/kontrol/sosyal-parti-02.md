@@ -168,17 +168,17 @@ Açıklama: 'unevenly distributed' eşitsiz dağılmış demektir.
 **☐ sos-p009-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why eyewitness memories can be unreliable ✅
-- B) why witnesses always exaggerate the speed of cars
+- B) why witnesses tend to exaggerate the speed of cars
 - C) how people can train their memory to improve it
 - D) how police investigate serious car accidents
-- E) why courts no longer accept eyewitness evidence
+- E) why courts have stopped accepting eyewitness evidence
 
 Açıklama: Metin görgü tanığı anılarının neden güvenilmez olabileceğini anlatır.
 
 **☐ sos-p009-q2 (cikarim)** It can be inferred from the passage that the way a question is worded ___.
 
-- A) matters only in written questionnaires
-- B) has no effect on a person's memory
+- A) matters mainly in written questionnaires
+- B) has little effect on a person's memory
 - C) can change what a witness remembers ✅
 - D) is usually decided by the court itself
 - E) makes most witnesses more accurate
@@ -223,7 +223,7 @@ Açıklama: Metin matbaanın kitapları nasıl ucuzlattığını ve fikirlerin y
 - B) printed most of the available books themselves
 - C) found it easier to control which ideas spread ✅
 - D) made books cheaper so that more people read them
-- E) had no interest in what people were reading
+- E) had little interest in what people were reading
 
 Açıklama: Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağladı; öncesinde yetkililer fikirlerin yayılmasını daha kolay denetliyordu.
 
@@ -253,7 +253,7 @@ Açıklama: 'new ideas could circulate' yeni fikirler yayılabilirdi demektir.
 
 - A) the way social media companies design their algorithms to divide users
 - B) the reasons why calm posts spread faster than emotional ones online
-- C) the evidence that social media users see only one side of every debate
+- C) the evidence that social media users see just one side of a debate
 - D) the reasons why traditional news sources are more reliable than others
 - E) the debate over whether social media increases political division ✅
 
@@ -263,9 +263,9 @@ Açıklama: Metin sosyal medyanın siyasi ayrılıkları artırıp artırmadığ
 
 - A) has nothing to do with algorithms
 - B) is not yet clearly established ✅
-- C) has been fully proven by researchers
-- D) is always positive for public debate
-- E) affects only older users of social media
+- C) has been proven by researchers
+- D) is generally positive for public debate
+- E) affects mainly older users of social media
 
 Açıklama: Kanıtların karışık olduğu belirtiliyor; etki henüz kesin olarak ortaya konmamıştır.
 
@@ -303,7 +303,7 @@ Açıklama: Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken e
 
 **☐ sos-p012-q2 (cikarim)** It can be inferred from the passage that waiting until children start school to help them ___.
 
-- A) usually closes the gap between children completely
+- A) usually closes the gap between children
 - B) is what most economists now recommend
 - C) is the most effective approach available
 - D) may be less effective than helping them earlier ✅
@@ -347,7 +347,7 @@ Açıklama: Metin suçla mücadelede cezalandırma ile rehabilitasyon arasındak
 
 - A) may reduce the number of future crimes ✅
 - B) costs less than providing no programmes
-- C) is supported by all victims of crime
+- C) is supported by most victims of crime
 - D) makes reoffending more likely
 - E) is one form of harsh punishment
 
@@ -388,9 +388,9 @@ Açıklama: Metin yaşamdaki değişimleri simgeleyen törenlerin ortak yapısı
 **☐ sos-p014-q2 (cikarim)** It can be inferred from the passage that a graduation ceremony ___.
 
 - A) separates students from the community for good
-- B) is found only in traditional societies
-- C) has no real social function today
-- D) creates a period of uncertainty that never ends
+- B) is found mainly in traditional societies
+- C) has little social function today
+- D) creates a period of uncertainty that lasts for life
 - E) could be seen as a modern rite of passage ✅
 
 Açıklama: Mezuniyet bir evreden diğerine geçişi simgeleyen bir tören; modern bir geçiş ayini olarak görülebilir.

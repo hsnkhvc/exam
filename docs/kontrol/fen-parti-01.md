@@ -106,7 +106,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 - A) how greenhouse gases are warming the Earth ✅
 - B) how methane is produced by modern factories
 - C) why sea levels have stayed stable for centuries
-- D) why the greenhouse effect is harmful to all life
+- D) why the greenhouse effect is harmful to most life
 - E) why the sun is sending more energy to Earth
 
 Açıklama: Metin sera gazlarının Dünya'yı nasıl ısıttığını anlatır.
@@ -117,7 +117,7 @@ Açıklama: Metin sera gazlarının Dünya'yı nasıl ısıttığını anlatır.
 - B) would be too cold for most life ✅
 - C) would have more extreme weather
 - D) would have much higher sea levels
-- E) would receive no energy from the sun
+- E) would receive very little energy from the sun
 
 Açıklama: Sera etkisi gezegeni yaşam için yeterince sıcak tutar; o olmasa Dünya çok soğuk olurdu.
 
@@ -157,7 +157,7 @@ Açıklama: Metin depremlerin nedenini ve etkilerinin nasıl azaltılabileceğin
 
 - A) releases much more energy than one of magnitude 6 ✅
 - B) releases slightly less energy than one of magnitude 6
-- C) occurs only in places that are far from any fault
+- C) occurs mainly in places far from a fault
 - D) can be predicted to the minute by modern scientists
 - E) shakes the ground without producing seismic waves
 
@@ -231,7 +231,7 @@ Açıklama: 'convert light energy into chemical energy' ışık enerjisini kimya
 
 - A) why rivers always flow from the mountains to the sea
 - B) why the water in the oceans is salty but rain is not
-- C) how clouds form only above oceans and large lakes
+- C) how clouds form mainly above oceans and large lakes
 - D) how water moves around the Earth in a continuous cycle ✅
 - E) how people can store rainwater at home for long periods
 
@@ -271,7 +271,7 @@ Açıklama: 'moves constantly' sürekli, durmadan hareket eder demektir.
 
 **☐ fen-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why lithium-ion batteries cannot be recharged many times
+- A) why lithium-ion batteries can be recharged only a few times
 - B) why electric cars are more expensive than ordinary ones
 - C) how batteries store energy and how they might be improved ✅
 - D) how lithium forms in nature and where it can be found

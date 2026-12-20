@@ -175,30 +175,30 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p017-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how Chinese religions spread to Europe without any trade routes
-- B) the role of the Silk Road in spreading goods, ideas and disease ✅
-- C) why sea travel was more dangerous than the land routes to China
-- D) how silk was produced and traded by merchants in the Mediterranean
-- E) why the trade routes brought peace to every region they passed through
+- A) why sea travel was more dangerous than the land routes to China
+- B) how silk was produced and traded by merchants in the Mediterranean
+- C) the role of the Silk Road in spreading goods, ideas and disease ✅
+- D) how Chinese religions spread to Europe without trade routes
+- E) why the trade routes brought peace to the regions they passed through
 
 Açıklama: Metin İpek Yolu'nun mal, fikir ve hastalık yayılmasındaki rolünü anlatır.
 
 **☐ yds-p017-q2 (cikarim)** It can be inferred from the passage that the Silk Road ___.
 
-- A) carried only silk and no other goods
-- B) was safe from the spread of disease
-- C) grew more important after sea routes developed
+- A) was safe from the spread of disease
+- B) carried mainly silk and few other goods
+- C) was rarely used to exchange ideas
 - D) had both positive and negative effects ✅
-- E) was never used to exchange ideas
+- E) grew more important after sea routes developed
 
 Açıklama: Fikir ve teknoloji yayıldı, ama hastalık da yayıldı; hem olumlu hem olumsuz etkileri oldu.
 
 **☐ yds-p017-q3 (baglam)** The word 'transmitted' in the passage is closest in meaning to ___.
 
-- A) passed on ✅
-- B) discovered
-- C) cured
-- D) described
+- A) discovered
+- B) cured
+- C) described
+- D) passed on ✅
 - E) prevented
 
 Açıklama: 'the plague... transmitted partly through trade' veba kısmen ticaret yoluyla bulaştı, aktarıldı demektir.
@@ -217,29 +217,29 @@ Açıklama: 'the plague... transmitted partly through trade' veba kısmen ticare
 
 **☐ yds-p018-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the reasons why birds avoid cities with bright street lights
-- B) the effects of artificial light on the night sky and animals ✅
-- C) the way young sea turtles find food on beaches at night
-- D) the reasons why cities need more street lights for safety
-- E) the history of astronomy and the discovery of distant stars
+- A) the reasons why cities need more street lights for safety
+- B) the history of astronomy and the discovery of distant stars
+- C) the effects of artificial light on the night sky and animals ✅
+- D) the reasons why birds avoid cities with bright street lights
+- E) the way young sea turtles find food on beaches at night
 
 Açıklama: Metin yapay ışığın gece gökyüzü ve hayvanlar üzerindeki etkilerini anlatır.
 
 **☐ yds-p018-q2 (cikarim)** It can be inferred from the passage that baby sea turtles normally ___.
 
-- A) move towards the sea after hatching ✅
+- A) use street lamps to find their way
 - B) are attracted to the darkest places
-- C) use street lamps to find their way
-- D) hatch far away from any beaches
-- E) stay on the beach for several years
+- C) stay on the beach for several years
+- D) hatch far away from beaches
+- E) move towards the sea after hatching ✅
 
 Açıklama: Parlak ışıklarla şaşırıp denizden uzaklaşabilirler; normalde yumurtadan çıkınca denize doğru giderler.
 
 **☐ yds-p018-q3 (baglam)** The word 'disrupt' in the passage is closest in meaning to ___.
 
-- A) disturb ✅
-- B) create
-- C) improve
+- A) create
+- B) improve
+- C) disturb ✅
 - D) protect
 - E) measure
 
@@ -259,29 +259,29 @@ Açıklama: 'disrupt the natural rhythm' doğal ritmi bozmak demektir.
 
 **☐ yds-p019-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the intelligence of the octopus and why it interests scientists ✅
-- B) how octopuses use their arms to catch fish in the deep sea
-- C) how octopuses can be kept successfully as pets at home
-- D) why octopuses are dangerous to the scientists who study them
-- E) why the octopus is closely related to humans and other mammals
+- A) how octopuses can be kept successfully as pets at home
+- B) why octopuses are dangerous to the scientists who study them
+- C) how octopuses use their arms to catch fish in the deep sea
+- D) why the octopus is closely related to humans and other mammals
+- E) the intelligence of the octopus and why it interests scientists ✅
 
 Açıklama: Metin ahtapotun zekâsını ve bilim insanlarının neden ilgisini çektiğini anlatır.
 
 **☐ yds-p019-q2 (cikarim)** It can be inferred from the passage that intelligence ___.
 
-- A) exists only in animals closely related to humans
-- B) can develop in very different kinds of animals ✅
-- C) is always located in the brain rather than the body
-- D) cannot evolve more than once in the history of life
-- E) is rare among animals that live in the sea
+- A) exists mainly in animals closely related to humans
+- B) is always located in the brain rather than the body
+- C) is unlikely to evolve more than once in the history of life
+- D) is rare among animals that live in the sea
+- E) can develop in very different kinds of animals ✅
 
 Açıklama: Ahtapot zekâsı insanlarınkinden ayrı evrimleşti; zekâ çok farklı hayvanlarda gelişebilir.
 
 **☐ yds-p019-q3 (baglam)** The word 'separately' in the passage is closest in meaning to ___.
 
-- A) recently
-- B) quickly
-- C) partly
+- A) quickly
+- B) partly
+- C) recently
 - D) independently ✅
 - E) together
 
@@ -301,29 +301,29 @@ Açıklama: 'evolved separately' ayrı, bağımsız olarak evrimleşti demektir.
 
 **☐ yds-p020-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why reading novels is more useful for empathy than watching films
-- B) why people who read a lot of fiction are less curious about other people
+- A) why people who read a lot of fiction are less curious about other people
+- B) how writers create characters whose feelings differ from their own
 - C) whether reading fiction really makes people more understanding of others ✅
 - D) the history of the novel and its influence on modern readers
-- E) how writers create characters whose feelings differ from their own
+- E) why reading novels is more useful for empathy than watching films
 
 Açıklama: Metin kurgu okumanın insanları gerçekten başkalarını daha iyi anlayan kişiler yapıp yapmadığını tartışır.
 
 **☐ yds-p020-q2 (cikarim)** It can be inferred from the passage that the link between reading and empathy ___.
 
-- A) does not exist, according to most of the studies
-- B) has been clearly proven by many short-story experiments
-- C) is caused only by readers' curiosity about other people
-- D) is much stronger for short stories than for novels
-- E) may partly reflect the type of people who choose to read ✅
+- A) may partly reflect the type of people who choose to read ✅
+- B) is caused only by readers' curiosity about other people
+- C) is much stronger for short stories than for novels
+- D) does not exist, according to most of the studies
+- E) has been clearly proven by many short-story experiments
 
 Açıklama: Meraklı kişiler daha çok okumayı seçiyor olabilir; bağ kısmen okuyan insanların özelliğini yansıtabilir.
 
 **☐ yds-p020-q3 (baglam)** The word 'inconsistent' in the passage is closest in meaning to ___.
 
-- A) permanent
-- B) expected
-- C) strong
+- A) expected
+- B) strong
+- C) permanent
 - D) varying ✅
 - E) harmful
 
@@ -352,21 +352,21 @@ Açıklama: Metin elektrikli arabaların çevresel maliyetlerini ve yararların�
 
 **☐ yds-p021-q2 (cikarim)** It can be inferred from the passage that an electric car is most beneficial for the environment in a country that ___.
 
-- A) has a large number of mines for minerals
-- B) does not recycle the batteries of electric cars
-- C) produces electricity mainly from renewable sources ✅
-- D) burns large amounts of coal to make electricity
-- E) generates most of its electricity from petrol
+- A) generates most of its electricity from petrol
+- B) burns large amounts of coal to make electricity
+- C) does not recycle the batteries of electric cars
+- D) produces electricity mainly from renewable sources ✅
+- E) has a large number of mines for minerals
 
 Açıklama: Avantaj yenilenebilir enerji kullanılan yerlerde önemlidir.
 
 **☐ yds-p021-q3 (baglam)** The word 'generally' in the passage is closest in meaning to ___.
 
-- A) rarely
-- B) officially
-- C) in most cases ✅
-- D) never
-- E) recently
+- A) in most cases ✅
+- B) rarely
+- C) recently
+- D) officially
+- E) never
 
 Açıklama: 'generally find' çoğu durumda bulur demektir.
 
@@ -384,31 +384,31 @@ Açıklama: 'generally find' çoğu durumda bulur demektir.
 
 **☐ yds-p022-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how people in mountain regions store snow for use in the dry season
-- B) why melting glaciers are a problem for water supplies and sea levels ✅
+- A) why melting glaciers are a problem for water supplies and sea levels ✅
+- B) how people in mountain regions store snow for use in the dry season
 - C) how glaciers are formed and why they grow faster in recent decades
 - D) why floods have become less common in regions that depend on glaciers
-- E) why the melting of glaciers can no longer be slowed by any measure
+- E) why the melting of glaciers can hardly be slowed by any measure
 
 Açıklama: Metin eriyen buzulların su kaynakları ve deniz seviyeleri için neden sorun olduğunu anlatır.
 
 **☐ yds-p022-q2 (cikarim)** It can be inferred from the passage that once a glacier has largely disappeared, nearby rivers ___.
 
-- A) will flood every single year
-- B) will freeze over completely
-- C) will no longer depend on rain
-- D) may carry less water in summer ✅
+- A) may carry less water in summer ✅
+- B) will flood each year
+- C) will freeze over
+- D) will depend less on rain
 - E) will carry more water than before
 
 Açıklama: Buzullar yazın su salar; buzul kaybolunca yazın nehirlerde daha az su olabilir.
 
 **☐ yds-p022-q3 (baglam)** The word 'irreversible' in the passage is closest in meaning to ___.
 
-- A) impossible to undo ✅
-- B) unimportant
-- C) easy to prevent
-- D) temporary
-- E) surprising
+- A) unimportant
+- B) easy to prevent
+- C) temporary
+- D) surprising
+- E) impossible to undo ✅
 
 Açıklama: 'now irreversible' artık geri döndürülemez demektir.
 
@@ -428,28 +428,28 @@ Açıklama: 'now irreversible' artık geri döndürülemez demektir.
 
 - A) the reasons why the modern Olympics are better than the ancient ones
 - B) the reasons why wrestling was banned at the ancient Olympic Games
-- C) the nature of the ancient Olympic Games and their later revival ✅
-- D) the way athletes trained for running races in ancient Greek cities
+- C) the way athletes trained for running races in ancient Greek cities
+- D) the nature of the ancient Olympic Games and their later revival ✅
 - E) the history of Greek religion and the gods that people worshipped
 
 Açıklama: Metin antik Olimpiyat Oyunlarının niteliğini ve sonradan yeniden canlandırılmasını anlatır.
 
 **☐ yds-p023-q2 (cikarim)** It can be inferred from the passage that winning at the ancient games ___.
 
-- A) was rewarded with gold by the organisers
-- B) had little value for the athletes themselves
-- C) was possible only for skilled wrestlers
-- D) often led to war between Greek cities
-- E) brought rewards beyond the official prize ✅
+- A) had little value for the athletes themselves
+- B) brought rewards beyond the official prize ✅
+- C) was possible mainly for skilled wrestlers
+- D) was rewarded with gold by the organisers
+- E) often led to war between Greek cities
 
 Açıklama: Resmî ödül çelenkti ama kentler kazananları cömertçe ödüllendirirdi; resmî ödülün ötesinde kazançlar vardı.
 
 **☐ yds-p023-q3 (baglam)** The word 'truce' in the passage is closest in meaning to ___.
 
-- A) journey
-- B) competition
-- C) religious ceremony
-- D) agreement to stop fighting ✅
+- A) agreement to stop fighting ✅
+- B) religious ceremony
+- C) journey
+- D) competition
 - E) tax
 
 Açıklama: 'A truce was declared' ateşkes, yani savaşmayı durdurma anlaşması ilan edildi demektir.

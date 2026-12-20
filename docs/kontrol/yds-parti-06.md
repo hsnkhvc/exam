@@ -253,18 +253,18 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 **☐ yds-p036-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the history of newspapers in the Middle East
-- B) the social and political role of early coffeehouses ✅
-- C) the way coffee was grown and traded in Europe
-- D) the reasons why the authorities supported coffeehouses
+- B) the way coffee was grown and traded in Europe
+- C) the reasons why the authorities supported coffeehouses
+- D) the social and political role of early coffeehouses ✅
 - E) the effects of coffee on health in early modern Europe
 
 Açıklama: Metin ilk kahvehanelerin toplumsal ve siyasal rolünü anlatır.
 
 **☐ yds-p036-q2 (cikarim)** It can be inferred from the passage that the authorities feared coffeehouses mainly because ___.
 
-- A) coffee was considered bad for people's health
-- B) they sold alcohol as well as coffee
-- C) people discussed politics freely there ✅
+- A) people discussed politics freely there ✅
+- B) coffee was considered bad for people's health
+- C) they sold alcohol as well as coffee
 - D) they were open only to the rich and powerful
 - E) they were too expensive for ordinary people
 
@@ -272,11 +272,11 @@ Açıklama: Yetkililer onları dedikodu ve muhalefet merkezi olarak görüyordu;
 
 **☐ yds-p036-q3 (baglam)** The word 'suspicious' in the passage is closest in meaning to ___.
 
-- A) generous
-- B) distrustful ✅
-- C) careless
-- D) tired
-- E) proud
+- A) careless
+- B) generous
+- C) proud
+- D) distrustful ✅
+- E) tired
 
 Açıklama: 'were occasionally suspicious of coffeehouses' zaman zaman kahvehanelere güvenmiyorlardı demektir.
 
@@ -294,30 +294,30 @@ Açıklama: 'were occasionally suspicious of coffeehouses' zaman zaman kahvehane
 **☐ yds-p037-q1 (anaFikir)** What is the passage mainly about?
 
 - A) how wind turbines are designed and built at sea
-- B) the growth of wind power and the challenges it faces ✅
-- C) the history of electricity grids and energy companies
-- D) why wind power remains too expensive in most places
+- B) the history of electricity grids and energy companies
+- C) why wind power remains too expensive in most places
+- D) the growth of wind power and the challenges it faces ✅
 - E) why fossil fuels are more reliable than wind power
 
 Açıklama: Metin rüzgâr enerjisinin büyümesini ve karşılaştığı güçlükleri anlatır.
 
 **☐ yds-p037-q2 (cikarim)** It can be inferred from the passage that offshore wind farms ___.
 
-- A) are cheaper than fossil fuels everywhere
-- B) produce no electricity on calm days
-- C) do not need to be connected to the grid
+- A) do not need to be connected to the grid
+- B) work even when there is no wind
+- C) are cheaper than fossil fuels everywhere
 - D) cause fewer complaints about the landscape ✅
-- E) work even when there is no wind at all
+- E) produce no electricity on calm days
 
 Açıklama: Sakinler manzara nedeniyle itiraz ediyor; açık deniz santralleri manzara konusunda daha az şikâyete yol açar.
 
 **☐ yds-p037-q3 (baglam)** The word 'intermittent' in the passage is closest in meaning to ___.
 
-- A) not continuous ✅
+- A) dangerous
 - B) cheap
-- C) dangerous
+- C) powerful
 - D) permanent
-- E) powerful
+- E) not continuous ✅
 
 Açıklama: 'it is intermittent' kesintilidir, sürekli değildir demektir.
 
@@ -335,31 +335,31 @@ Açıklama: 'it is intermittent' kesintilidir, sürekli değildir demektir.
 
 **☐ yds-p038-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why dreams can be used to predict the future
-- B) how people can remember their dreams better
-- C) different theories about why we dream ✅
-- D) why rapid eye movement during sleep is harmful
-- E) how much sleep adults need each night
+- A) why rapid eye movement during sleep is harmful
+- B) how much sleep adults need each night
+- C) why dreams can be used to predict the future
+- D) how people can remember their dreams better
+- E) different theories about why we dream ✅
 
 Açıklama: Metin neden rüya gördüğümüze ilişkin farklı kuramları anlatır.
 
 **☐ yds-p038-q2 (cikarim)** It can be inferred from the passage that books claiming to explain the meaning of every dream ___.
 
 - A) rest on strong scientific evidence
-- B) explain the purpose of sleep
-- C) are written by most sleep scientists
-- D) should not be fully trusted ✅
+- B) should not be fully trusted ✅
+- C) explain the purpose of sleep
+- D) are written by most sleep scientists
 - E) prove the random activity theory
 
 Açıklama: Tek tek rüyaların yorumuna ihtiyatla yaklaşılmalı; bu tür kitaplara tam güvenilmemeli.
 
 **☐ yds-p038-q3 (baglam)** The word 'rehearse' in the passage is closest in meaning to ___.
 
-- A) avoid
-- B) practise ✅
-- C) forget
-- D) describe
-- E) record
+- A) record
+- B) avoid
+- C) describe
+- D) forget
+- E) practise ✅
 
 Açıklama: 'rehearse responses' tepkileri prova etmek, alıştırma yapmak demektir.
 
@@ -377,19 +377,19 @@ Açıklama: 'rehearse responses' tepkileri prova etmek, alıştırma yapmak deme
 
 **☐ yds-p039-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of poaching and laws against hunting
-- B) the reasons why elephants usually live alone
-- C) the reasons why elephants are dangerous to humans
-- D) the role of memory and older females in elephant groups ✅
-- E) the way elephants find food in thick tropical forests
+- A) the role of memory and older females in elephant groups ✅
+- B) the reasons why elephants are dangerous to humans
+- C) the way elephants find food in thick tropical forests
+- D) the history of poaching and laws against hunting
+- E) the reasons why elephants usually live alone
 
 Açıklama: Metin fil gruplarında bellek ve yaşlı dişilerin rolünü anlatır.
 
 **☐ yds-p039-q2 (cikarim)** It can be inferred from the passage that hunting older female elephants is especially harmful because ___.
 
-- A) it makes droughts in the region more frequent
-- B) young elephants cannot hear the low rumbles
-- C) it removes knowledge the herd needs to survive ✅
+- A) it removes knowledge the herd needs to survive ✅
+- B) it makes droughts in the region more frequent
+- C) young elephants are unable to hear the low rumbles
 - D) older females are the fastest runners in the herd
 - E) males are unable to find water on their own
 
@@ -399,9 +399,9 @@ Açıklama: Yaşlı dişilerle değerli bilgi kaybolur ve sürünün hayatta kal
 
 - A) very loud
 - B) unclear in meaning
-- C) frightening
-- D) pleasant
-- E) impossible to hear ✅
+- C) impossible to hear ✅
+- D) frightening
+- E) pleasant
 
 Açıklama: 'largely inaudible to humans' insanlarca büyük ölçüde duyulamayan demektir.
 
@@ -418,10 +418,10 @@ Açıklama: 'largely inaudible to humans' insanlarca büyük ölçüde duyulamay
 
 **☐ yds-p040-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the reasons why universities should close their campuses
-- B) the history of the internet and online education
-- C) the fastest way to get a degree through online study
-- D) the promise and limits of free online courses ✅
+- A) the promise and limits of free online courses ✅
+- B) the reasons why universities should close their campuses
+- C) the history of the internet and online education
+- D) the fastest way to get a degree through online study
 - E) the reasons why deadlines are unnecessary for learners
 
 Açıklama: Metin ücretsiz çevrimiçi kursların vaadini ve sınırlarını anlatır.
@@ -429,8 +429,8 @@ Açıklama: Metin ücretsiz çevrimiçi kursların vaadini ve sınırlarını an
 **☐ yds-p040-q2 (cikarim)** It can be inferred from the passage that online courses have so far mainly benefited ___.
 
 - A) instructors rather than the students
-- B) people who were already well educated ✅
-- C) people who had no previous education
+- B) people who had little previous education
+- C) people who were already well educated ✅
 - D) those who dislike studying on their own
 - E) traditional universities rather than learners
 
@@ -438,11 +438,11 @@ Açıklama: Bitirenler orantısız biçimde zaten diploması olanlar; en çok iy
 
 **☐ yds-p040-q3 (baglam)** The word 'substitute' in the passage is closest in meaning to ___.
 
-- A) cause
-- B) addition
-- C) replacement ✅
-- D) example
-- E) improvement
+- A) example
+- B) replacement ✅
+- C) addition
+- D) improvement
+- E) cause
 
 Açıklama: 'not yet a substitute for traditional teaching' henüz geleneksel öğretimin yerine geçecek bir şey değil demektir.
 

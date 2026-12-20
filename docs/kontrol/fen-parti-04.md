@@ -134,7 +134,7 @@ Açıklama: Metin hidrojen yakıtının vaadini ve onu temiz biçimde üretmenin
 
 **☐ fen-p022-q2 (cikarim)** It can be inferred from the passage that hydrogen made from natural gas ___.
 
-- A) cannot be used in fuel cells
+- A) is unsuitable for fuel cells
 - B) is not completely clean ✅
 - C) is found pure in nature
 - D) costs more than other kinds
@@ -179,7 +179,7 @@ Açıklama: Metin yıldızların nasıl oluştuğunu, parladığını ve sonunda
 - A) is still part of a cloud of gas and dust
 - B) will end its life in a violent supernova explosion
 - C) has already used up most of its fuel
-- D) does not produce any helium in its core
+- D) does not produce helium in its core
 - E) is not massive enough to become a black hole ✅
 
 Açıklama: Güneş gibi yıldızlar beyaz cüce olur; süpernova ve kara delik çok daha kütleli yıldızlara özgüdür.
@@ -251,8 +251,8 @@ Açıklama: 'when the ground is left bare' toprak çıplak, örtüsüz bırakıl
 **☐ fen-p025-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the history of the first aeroplane and the materials it was made of
-- B) the reasons why composite aircraft cannot withstand repeated stress
-- C) the reasons why aluminium is no longer used in any kind of aircraft
+- B) the reasons why composite aircraft fail under repeated stress
+- C) the reasons why aluminium has disappeared from aircraft
 - D) the methods pilots use to save fuel during long international flights
 - E) the materials used to make aircraft lighter, with their pros and cons ✅
 
@@ -335,10 +335,10 @@ Açıklama: 'scatter blue light' mavi ışığı her yöne saçmak demektir.
 **☐ fen-p027-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the history of DNA research from its beginnings to the present day
-- B) why scientists are not allowed to study human embryos in any country
-- C) how crops are able to survive for long periods without any water
+- B) why scientists are not allowed to study human embryos
+- C) how crops are able to survive for long periods without water
 - D) how modern gene editing works, how it is used and why it is debated ✅
-- E) why genetic engineering has been banned in almost every country
+- E) why genetic engineering has been banned in most countries
 
 Açıklama: Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kullanıldığını ve neden tartışmalı olduğunu anlatır.
 
@@ -346,7 +346,7 @@ Açıklama: Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kul
 
 - A) would be passed on to all of their future generations
 - B) would raise more ethical questions than embryos
-- C) would always cause an inherited disorder
+- C) would usually cause an inherited disorder
 - D) are impossible to make with modern techniques
 - E) would probably not be passed on to their children ✅
 
@@ -388,8 +388,8 @@ Açıklama: Metin hava tahminlerinin nasıl yapıldığını ve neden sınırlar
 
 - A) would be just as accurate as a forecast for two days
 - B) would be much less reliable than one for tomorrow ✅
-- C) could be made without any initial observations
-- D) would not need powerful computers or any models
+- C) could be made without initial observations
+- D) would not need powerful computers or models
 - E) would be easier to make than a one-day forecast
 
 Açıklama: Hatalar zamanla büyür ve bir haftadan sonra güvenilirlik düşer; üç hafta sonrası için tahmin çok daha az güvenilirdir.

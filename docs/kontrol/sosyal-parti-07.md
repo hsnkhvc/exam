@@ -58,13 +58,13 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 - B) how working from home has changed office work, with its benefits and drawbacks ✅
 - C) why employers want to close their offices and let staff work at home
 - D) how the pandemic made remote work less common among office workers
-- E) why commuting to the office is healthier than working from home every day
+- E) why commuting to the office is healthier than working from home
 
 Açıklama: Metin evden çalışmanın ofis işini nasıl değiştirdiğini, yararları ve sakıncalarıyla anlatır.
 
 **☐ sos-p043-q2 (cikarim)** It can be inferred from the passage that a young worker who never goes to the office ___.
 
-- A) cannot work for a large international employer
+- A) is unable to work for a large international employer
 - B) may learn less from experienced colleagues ✅
 - C) will be promoted faster than other workers
 - D) spends more money on commuting than before
@@ -97,20 +97,20 @@ Açıklama: 'a common compromise' yaygın bir orta yol demektir.
 **☐ sos-p044-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why banks have stopped lending to people without collateral
-- B) how poor people can start a business without borrowing any money
+- B) how poor people can start a business without borrowing money
 - C) what microfinance is and what research has found about its effects ✅
 - D) how microfinance has ended poverty among women in many countries
-- E) why rigorous studies found that microfinance had no effect at all
+- E) why rigorous studies found that microfinance had little effect
 
 Açıklama: Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır.
 
 **☐ sos-p044-q2 (cikarim)** It can be inferred from the passage that the early hopes for microfinance ___.
 
 - A) were too optimistic ✅
-- B) focused only on large banks
-- C) were shared by no economists
-- D) were fully achieved
-- E) were never tested by research
+- B) focused mainly on large banks
+- C) were shared by few economists
+- D) were largely achieved
+- E) were rarely tested by research
 
 Açıklama: Etkiler gerçek ama dönüştürücü değildi; ilk umutlar fazla iyimserdi.
 

@@ -138,7 +138,7 @@ Açıklama: Metin bilim insanlarının bir fikri sınarken izlediği adımları 
 - B) proves that the hypothesis is true
 - C) is usually more accurate than others
 - D) immediately becomes an accepted theory
-- E) does not need any statistical analysis
+- E) does not need statistical analysis
 
 Açıklama: Sonuçlar yinelenebildikçe kanıt güçlenir; yinelenemeyen sonuç zayıf kanıttır.
 
@@ -170,14 +170,14 @@ Açıklama: 'reproduce the results' sonuçları yinelemek, tekrar elde etmek dem
 - B) what DNA is and how it is passed on and changed ✅
 - C) how proteins are broken down and digested in cells
 - D) why mutations are always harmful to an organism
-- E) why cells copy only part of their DNA before dividing
+- E) why cells copy part of their DNA before dividing
 
 Açıklama: Metin DNA'nın ne olduğunu, nasıl aktarıldığını ve nasıl değiştiğini anlatır.
 
 **☐ fen-p009-q2 (cikarim)** It can be inferred from the passage that without any mutations, ___.
 
 - A) proteins could not be made in the cell
-- B) cells would no longer be able to divide
+- B) cells would be unable to divide
 - C) species would show much less variation ✅
 - D) organisms would evolve more quickly
 - E) DNA would contain no code for genes
@@ -209,7 +209,7 @@ Açıklama: 'a major source of variation' çeşitliliğin, farklılığın başl
 **☐ fen-p010-q1 (anaFikir)** What is the passage mainly about?
 
 - A) how gravity and other forces affect the movement of objects ✅
-- B) why heavy objects lose all of their mass in outer space
+- B) why heavy objects lose their mass in outer space
 - C) why the Moon produces its own light as it moves in orbit
 - D) why spacecraft must burn fuel continuously during travel
 - E) how modern spacecraft are designed to carry enough fuel for long trips
@@ -218,7 +218,7 @@ Açıklama: Metin kütleçekimi ve diğer kuvvetlerin cisimlerin hareketini nas�
 
 **☐ fen-p010-q2 (cikarim)** It can be inferred from the passage that if Earth's gravity suddenly disappeared, the Moon would ___.
 
-- A) stop moving completely
+- A) stop moving
 - B) begin to orbit more closely
 - C) fall towards the Earth faster
 - D) gain more mass than before
@@ -260,7 +260,7 @@ Açıklama: Metin asit ve bazların farklarını ve nasıl ölçüldüklerini an
 
 **☐ fen-p011-q2 (cikarim)** It can be inferred from the passage that a solution with a pH of 2 ___.
 
-- A) contains no hydrogen ions at all
+- A) contains very few hydrogen ions
 - B) is neutral like ordinary pure water
 - C) is a strong base, such as soap
 - D) is more acidic than one with a pH of 5 ✅
@@ -345,9 +345,9 @@ Açıklama: Metin nükleer enerjinin nasıl çalıştığını, yararlarını ve
 **☐ fen-p013-q2 (cikarim)** It can be inferred from the passage that nuclear power ___.
 
 - A) contributes little to global warming ✅
-- B) produces no dangerous waste at all
-- C) is completely free of any risk
-- D) cannot be used to generate electricity
+- B) produces very little dangerous waste
+- C) is free of risk
+- D) is unsuitable for generating electricity
 - E) already relies on fusion in its reactors
 
 Açıklama: Nükleer enerji çok az karbondioksit üretir; dolayısıyla küresel ısınmaya katkısı azdır.

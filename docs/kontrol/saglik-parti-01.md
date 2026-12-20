@@ -146,7 +146,7 @@ Açıklama: 'impair the way cells respond' hücrelerin yanıtını bozmak, zayı
 
 **☐ sag-p004-q1 (anaFikir)** What is the passage mainly about?
 
-- A) Epidemics have disappeared now that most communities are fully vaccinated.
+- A) Epidemics have become rare now that most communities are vaccinated.
 - B) Accurate information about vaccines matters less than high vaccination rates.
 - C) Vaccines protect individuals and communities if enough people are vaccinated. ✅
 - D) Vaccines protect the people who receive them but not the rest of the community.
@@ -159,7 +159,7 @@ Açıklama: Metin aşının hem bireyi hem topluluğu koruduğunu, ancak bunun y
 - A) patients with weak immune systems should receive extra vaccine doses
 - B) falling vaccination rates could put newborn babies at greater risk ✅
 - C) trust in vaccination programmes does not depend on accurate information
-- D) vaccinated people never develop any illness after a real infection
+- D) vaccinated people rarely become ill after a real infection
 - E) a virus spreads more easily when most people in a community are immune
 
 Açıklama: Aşılar aşı olamayan bebekleri de korur; oranlar düşerse korunmasız gruplar yeniden açıkta kalır.
@@ -192,7 +192,7 @@ Açıklama: 'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar 
 - A) Surgery has replaced antibiotics as the main treatment for most serious infections.
 - B) The misuse of antibiotics creates resistant bacteria, which calls for several measures. ✅
 - C) Antibiotics have lost their value because most bacteria are now resistant to them.
-- D) Resistant bacteria are found only in hospitals, so the problem is easy to control.
+- D) Resistant bacteria are found mainly in hospitals, so the problem is easy to control.
 - E) New antibiotics are being introduced quickly enough to solve the problem of resistance.
 
 Açıklama: Metin antibiyotiklerin yanlış kullanımının dirence yol açtığını ve bununla mücadele için önlemler gerektiğini anlatır.
@@ -236,7 +236,7 @@ Açıklama: 'some bacteria survive' bazı bakterilerin hayatta kaldığını anl
 - B) Lack of sleep mainly causes tiredness and has little effect on mood or memory.
 - C) Sleep and mental health affect each other, so better sleep can support treatment. ✅
 - D) Treatment for depression works best when sleep habits are left unchanged.
-- E) Poor sleep causes depression, but depression itself has no effect on sleep.
+- E) Poor sleep causes depression, but depression itself has little effect on sleep.
 
 Açıklama: Metin uyku ile ruh sağlığının birbirini etkilediğini ve uyku düzeninin tedavinin parçası olduğunu anlatır.
 
@@ -285,9 +285,9 @@ Açıklama: Metin yaşın en güçlü etken olduğunu, ama yaşam tarzının da 
 
 **☐ sag-p007-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) smoking and lack of exercise have no link with damage to blood vessels
-- B) researchers no longer regard age as an important risk factor for dementia
-- C) mental activity is useful for the heart but has no effect on dementia
+- A) smoking and lack of exercise are not linked to damage to blood vessels
+- B) researchers now regard age as a minor risk factor for dementia
+- C) mental activity is useful for the heart but does little for dementia
 - D) a healthy diet can reverse the changes that dementia causes in the brain
 - E) a healthy lifestyle may delay dementia even though it cannot cure it ✅
 

@@ -127,7 +127,7 @@ Açıklama: Metin yolsuzluğun verdiği zararı ve şeffaflığın onu nasıl az
 - B) inequality tends to decrease over time
 - C) officials rarely ask for or accept bribes
 - D) corruption is more likely to remain hidden ✅
-- E) budgets are always published in full
+- E) budgets are published in full
 
 Açıklama: Özgür basın usulsüzlükleri ortaya çıkarır; o olmadan yolsuzluk gizli kalabilir.
 
@@ -167,8 +167,8 @@ Açıklama: Metin kayıt dışı ekonominin ne olduğunu ve neden birçok kişin
 
 - A) employs most of the workers
 - B) has simple and cheap procedures
-- C) has no bureaucracy to speak of
-- D) protects all workers equally
+- C) has little bureaucracy to speak of
+- D) protects workers equally
 - E) collects less tax revenue ✅
 
 Açıklama: Gelirler vergilendirilmediğinden hükümet daha az vergi geliri toplar.
@@ -197,8 +197,8 @@ Açıklama: 'simplify registration procedures' kayıt işlemlerini kolaylaştır
 
 **☐ sos-p031-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the evidence that any minimum wage destroys many jobs
-- B) the reasons why employers always hire more workers
+- A) the evidence that a minimum wage destroys many jobs
+- B) the reasons why employers hire more workers
 - C) the way the minimum wage is calculated in each region
 - D) the debate about how the minimum wage affects jobs ✅
 - E) the reasons why higher pay makes workers less productive
@@ -207,8 +207,8 @@ Açıklama: Metin asgari ücretin işleri nasıl etkilediğine ilişkin tartış
 
 **☐ sos-p031-q2 (cikarim)** It can be inferred from the passage that a very large increase in the minimum wage ___.
 
-- A) would reduce staff turnover without any risk
-- B) would certainly create many new jobs in every region
+- A) would reduce staff turnover without risk
+- B) would certainly create many new jobs
 - C) has been shown to be harmless in every country
 - D) is supported by all economists who study the issue
 - E) might lead to more job losses than a moderate one ✅
@@ -281,7 +281,7 @@ Açıklama: 'forced to flee their country' ülkelerinden kaçmak zorunda kalmı�
 
 - A) why the public decides which issues newspapers should report on
 - B) how the media influence which issues the public considers important ✅
-- C) why the way a story is framed has no effect on how audiences respond
+- C) why the way a story is framed has little effect on how audiences respond
 - D) why newspapers are disappearing and being replaced by television news
 - E) how journalists are trained to write headlines for national newspapers
 
@@ -293,7 +293,7 @@ Açıklama: Metin medyanın kamuoyunun hangi konuları önemli gördüğünü na
 - B) the government would be forced to solve it
 - C) many journalists would lose their jobs
 - D) the public might consider it less important ✅
-- E) the problem would soon disappear completely
+- E) the problem would soon disappear
 
 Açıklama: En çok yer alan konular öncelik olarak algılanır; haber yapılmazsa kamuoyu onu daha az önemli görebilir.
 
@@ -322,10 +322,10 @@ Açıklama: 'the public perceives as national priorities' kamuoyunun ulusal önc
 **☐ sos-p034-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why shared resources can be overused and how communities can prevent this ✅
-- B) why private ownership is the only solution to the tragedy of the commons
-- C) why the state should own all land and lakes to stop them from being overused
-- D) why every farmer in a village should take as much from the field as possible
-- E) how the costs of overusing a resource fall only on the people who overuse it
+- B) why private ownership is the best solution to the tragedy of the commons
+- C) why the state should own land and lakes to stop them from being overused
+- D) why each farmer in a village should take as much from the field as possible
+- E) how the costs of overusing a resource fall mainly on the people who overuse it
 
 Açıklama: Metin ortak kaynakların neden aşırı kullanılabileceğini ve toplulukların bunu nasıl önleyebileceğini anlatır.
 
@@ -363,10 +363,10 @@ Açıklama: 'the resource is depleted' kaynak tükenir demektir.
 
 **☐ sos-p035-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the reasons why scientists always behave ethically
+- A) the reasons why scientists tend to behave ethically
 - B) the use of electric shocks in medicine in the 1960s
 - C) the way the experiment caused real physical harm
-- D) the reasons why only unusual people obey authority
+- D) the reasons why unusual people obey authority
 - E) an experiment showing how far people will obey authority ✅
 
 Açıklama: Metin insanların otoriteye ne ölçüde itaat edeceğini gösteren bir deneyi anlatır.
