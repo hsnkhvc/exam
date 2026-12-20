@@ -81,3 +81,14 @@ ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 - Paket kimliği `com.hkahveci.akademikkelime`, iCloud kapsayıcısı, App Group ve ürün kimlikleri (`StoreProductID`).
 - Hata bildirimi adresi (`ErrorReport.recipient`), gizlilik ve kullanım şartları adresleri (`LegalLinks`).
 - Uygulama adı ve simgesi (açık soru).
+
+## TestFlight'a yükleme
+
+`.github/workflows/testflight.yml` Mac ve kayıtlı cihaz olmadan imzalar ve yükler:
+
+1. App Store Connect API ekip anahtarıyla (Admin; Key ID ve Issuer ID iş akışında, `.p8` metni `ASC_KEY_P8` gizli bilgisinde) giriş yapılır.
+2. `ci_scripts/asc_signing.py setup` geçici bir dağıtım sertifikası ve iki App Store profili oluşturur.
+3. Xcode 26 ile arşivlenir, `xcodebuild -exportArchive` ile App Store Connect'e yüklenir. Derleme numarası `run_number + 1`.
+4. `asc_signing.py cleanup` profilleri siler, sertifikayı iptal eder.
+
+Başlatmak için commit mesajına `[testflight]` yazın ya da (iş akışı varsayılan dalda olunca) Actions → TestFlight → Run workflow.
