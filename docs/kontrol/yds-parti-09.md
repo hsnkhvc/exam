@@ -291,7 +291,7 @@ Açıklama: Metin öğrencilerin çevrimiçi bilginin güvenilirliğini nasıl d
 
 **☐ yds-p063-q2 (cikarim)** It can be inferred from the passage that a study that refuses to share its data ___.
 
-- A) may still be the most pertinent source
+- A) is the most pertinent source for students
 - B) is probably based on empirical findings
 - C) is more credible than an open study
 - D) contains fewer errors than transparent ones

@@ -307,7 +307,7 @@ Açıklama: Metin rüzgâr enerjisinin büyümesini ve karşılaştığı güçl
 - B) work even when there is no wind
 - C) are cheaper than fossil fuels everywhere
 - D) cause fewer complaints about the landscape ✅
-- E) produce no electricity on calm days
+- E) produce electricity at a steady rate all year
 
 Açıklama: Sakinler manzara nedeniyle itiraz ediyor; açık deniz santralleri manzara konusunda daha az şikâyete yol açar.
 

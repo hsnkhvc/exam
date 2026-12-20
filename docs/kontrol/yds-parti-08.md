@@ -12,13 +12,13 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ yds-p049 · Is homework useful?
 
-115 kelime · hedefler: albeit (albeit), accordingly (accordingly), consequently (consequently), furthermore (furthermore), hence (hence), likewise (likewise), Moreover (moreover), namely (namely), nevertheless (nevertheless), Notwithstanding (notwithstanding), seemingly (seemingly), thereby (thereby), In spite of (in spite of), on the contrary (on the contrary), Admittedly (admittedly)
+118 kelime · hedefler: albeit (albeit), accordingly (accordingly), consequently (consequently), furthermore (furthermore), hence (hence), likewise (likewise), Moreover (moreover), namely (namely), nevertheless (nevertheless), Notwithstanding (notwithstanding), seemingly (seemingly), thereby (thereby), In spite of (in spite of), on the contrary (on the contrary), Admittedly (admittedly)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Most schools set homework; nevertheless, its value is debated. | Çoğu okul ödev verir; yine de değeri tartışılmaktadır. |
 | Some studies suggest that it improves results, albeit mainly for older pupils. | Bazı çalışmalar, esas olarak büyük öğrenciler için de olsa, ödevin başarıyı artırdığını gösteriyor. |
-| Moreover, it may teach a useful skill, namely the ability to work alone; hence its popularity. | Üstelik yararlı bir beceri, yani tek başına çalışabilme yeteneği kazandırabilir; ödevin bu kadar yaygın olması bu yüzdendir. |
+| Moreover, it may teach a useful skill, namely the ability to work alone; hence its place in most schools. | Üstelik yararlı bir beceri, yani tek başına çalışabilme yeteneği kazandırabilir; ödevin çoğu okulda yer alması bu yüzdendir. |
 | Critics do not see it as harmless; on the contrary, they argue that heavy homework causes stress, and furthermore it seemingly favours children whose parents can help them. | Eleştirmenler ödevi zararsız görmez; tam tersine, ağır ödevin strese yol açtığını savunurlar; ayrıca görünüşe göre ailesi yardım edebilen çocukları kayırır. |
 | Admittedly, the evidence for young children is weak, and some schools have accordingly set less. | Kabul etmek gerekir ki küçük çocuklara ilişkin kanıtlar zayıftır ve bazı okullar buna göre daha az ödev vermeye başlamıştır. |
 | Few schools have abolished it in spite of these doubts, and parents likewise tend to expect it. | Bu kuşkulara rağmen çok az okul ödevi kaldırmıştır; veliler de aynı şekilde ödev beklemeye eğilimlidir. |
@@ -166,7 +166,7 @@ Açıklama: Metin egzersizin bedeni nasıl değiştirdiğini ve güvenli antrenm
 
 **☐ yds-p052-q2 (cikarim)** It can be inferred from the passage that a beginner who doubles the training load every week ___.
 
-- A) may soon lose interest in training
+- A) will soon stop feeling muscle pain
 - B) is following the trainers' advice
 - C) is more likely to get injured ✅
 - D) will see faster gains in strength

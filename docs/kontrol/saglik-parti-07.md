@@ -245,7 +245,7 @@ Açıklama: Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anla
 **☐ sag-p048-q2 (cikarim)** It can be inferred from the passage that a second course of chemotherapy ___.
 
 - A) may be less effective than the first ✅
-- B) causes few side effects such as hair loss
+- B) rarely causes side effects such as hair loss
 - C) usually cures the cancer that the first did not
 - D) uses only drugs that are derived from plants
 - E) is rarely offered to patients with tumours
