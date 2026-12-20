@@ -37,6 +37,10 @@ jobs:
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             mkdir -p "$RUNNER_TEMP/asc"
+            # Kopyalarken kalan boşlukları temizle.
+            ASC_KEY_ID=$(printf '%s' "$ASC_KEY_ID" | tr -d ' \r\n\t'); ASC_ISSUER_ID=$(printf '%s' "$ASC_ISSUER_ID" | tr -d ' \r\n\t')
+            echo "ASC_KEY_ID=$ASC_KEY_ID" >> "$GITHUB_ENV"; echo "ASC_ISSUER_ID=$ASC_ISSUER_ID" >> "$GITHUB_ENV"
+            echo "Key ID ${#ASC_KEY_ID} karakter (10 olmalı), Issuer ID ${#ASC_ISSUER_ID} karakter (36 olmalı)."
             # Telefondan yapıştırırken satır sonları kaybolabilir: başlık/son satırı ve boşlukları
             # atıp gövdeyi 64 karakterlik satırlara bölerek PEM'i yeniden kur. Anahtar loga yazılmaz.
             body=$(printf '%s' "$ASC_KEY_P8" | sed -e 's/-----BEGIN PRIVATE KEY-----//' -e 's/-----END PRIVATE KEY-----//' | tr -d ' \r\n\t')
@@ -56,6 +60,25 @@ jobs:
             fi
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: App Store Connect girişini dene
+        if: steps.key.outputs.ready == 'true'
+        run: |
+          pip3 install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || pip3 install --quiet pyjwt cryptography
+          python3 - <<'PY'
+          import os, time, jwt, urllib.request, urllib.error, json
+          key = open(os.environ["RUNNER_TEMP"] + "/asc/AuthKey.p8").read()
+          now = int(time.time())
+          token = jwt.encode({"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": now + 600, "aud": "appstoreconnect-v1"},
+                             key, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"})
+          req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps?fields[apps]=bundleId,name",
+                                       headers={"Authorization": "Bearer " + token})
+          try:
+              data = json.load(urllib.request.urlopen(req))
+              print("Giriş başarılı. Uygulamalar:", [(a["attributes"]["name"], a["attributes"]["bundleId"]) for a in data["data"]])
+          except urllib.error.HTTPError as e:
+              print(f"::error::App Store Connect girişi başarısız (HTTP {e.code}): {e.read().decode()[:300]}")
+              raise SystemExit(1)
+          PY
       - name: Derleme numarası
         run: echo "BUILD_NUMBER=$(( ${{ github.run_number }} + 1 ))" >> "$GITHUB_ENV"
       - name: İmzasız derleme denemesi (anahtar yoksa)
