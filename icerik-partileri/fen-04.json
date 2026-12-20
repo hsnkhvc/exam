@@ -2841,16 +2841,17 @@
     },
     {
      "kind": "baglam",
-     "text": "The word 'compensate' in the passage is closest in meaning to ___.",
+     "text": "The word 'bare' in the passage is closest in meaning to ___.",
      "options": [
-      "make up for the loss",
-      "cause damage",
-      "save money",
-      "stop farming",
-      "measure the soil"
+      "uncovered",
+      "wet",
+      "fertile",
+      "frozen",
+      "rocky"
      ],
      "answer": 0,
-     "explanation": "'apply more fertiliser to compensate' kaybı telafi etmek için daha çok gübre kullanmak demektir."
+     "explanation": "'when the ground is left bare' toprak çıplak, örtüsüz bırakıldığında demektir.",
+     "word": "bare"
     }
    ]
   },

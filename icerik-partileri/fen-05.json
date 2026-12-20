@@ -1,0 +1,3330 @@
+{
+ "section": "fen",
+ "batch": "05",
+ "words": [
+  {
+   "band": "temel",
+   "word": "brain",
+   "pos": "noun",
+   "meanings": [
+    "beyin"
+   ],
+   "patterns": [
+    [
+     "brain cells",
+     "beyin hücreleri"
+    ],
+    [
+     "brain activity",
+     "beyin etkinliği"
+    ]
+   ],
+   "example": [
+    "The human brain uses about a fifth of the body's energy.",
+    "İnsan beyni vücudun enerjisinin yaklaşık beşte birini kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "neuron",
+   "pos": "noun",
+   "meanings": [
+    "nöron",
+    "sinir hücresi"
+   ],
+   "patterns": [
+    [
+     "motor neuron",
+     "motor nöron"
+    ],
+    [
+     "neurons fire",
+     "nöronlar uyarı iletir"
+    ]
+   ],
+   "example": [
+    "A neuron passes signals to other cells.",
+    "Bir nöron sinyalleri diğer hücrelere iletir."
+   ],
+   "synonyms": [
+    "nerve cell"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "connect",
+   "pos": "verb",
+   "meanings": [
+    "bağlamak",
+    "bağlanmak"
+   ],
+   "patterns": [
+    [
+     "connect to",
+     "...e bağlamak"
+    ],
+    [
+     "closely connected",
+     "yakından bağlantılı"
+    ]
+   ],
+   "example": [
+    "The Bosphorus Bridge connects Europe and Asia.",
+    "Boğaziçi Köprüsü Avrupa ile Asya'yı birbirine bağlar."
+   ],
+   "synonyms": [
+    "link",
+    "join"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "synapse",
+   "pos": "noun",
+   "meanings": [
+    "sinaps"
+   ],
+   "patterns": [
+    [
+     "across the synapse",
+     "sinaps boyunca"
+    ],
+    [
+     "synapse strength",
+     "sinaps gücü"
+    ]
+   ],
+   "example": [
+    "Chemical signals cross the synapse between two neurons.",
+    "Kimyasal sinyaller iki nöron arasındaki sinapsı geçer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pattern",
+   "pos": "noun",
+   "meanings": [
+    "örüntü",
+    "düzen"
+   ],
+   "patterns": [
+    [
+     "a regular pattern",
+     "düzenli bir örüntü"
+    ],
+    [
+     "weather patterns",
+     "hava düzenleri"
+    ]
+   ],
+   "example": [
+    "Scientists noticed a pattern in the data.",
+    "Bilim insanları verilerde bir örüntü fark etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "connection",
+   "pos": "noun",
+   "meanings": [
+    "bağlantı"
+   ],
+   "patterns": [
+    [
+     "a connection between",
+     "...arasında bir bağlantı"
+    ],
+    [
+     "internet connection",
+     "internet bağlantısı"
+    ]
+   ],
+   "example": [
+    "There is a strong connection between sleep and memory.",
+    "Uyku ile bellek arasında güçlü bir bağlantı vardır."
+   ],
+   "synonyms": [
+    "link"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "memory",
+   "pos": "noun",
+   "meanings": [
+    "bellek",
+    "anı"
+   ],
+   "patterns": [
+    [
+     "long-term memory",
+     "uzun süreli bellek"
+    ],
+    [
+     "memory loss",
+     "bellek kaybı"
+    ]
+   ],
+   "example": [
+    "Computers store data in their memory.",
+    "Bilgisayarlar veriyi belleklerinde saklar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "crucial",
+   "pos": "adjective",
+   "meanings": [
+    "çok önemli",
+    "kritik"
+   ],
+   "patterns": [
+    [
+     "play a crucial role",
+     "çok önemli bir rol oynamak"
+    ],
+    [
+     "crucial for",
+     "...için kritik"
+    ]
+   ],
+   "example": [
+    "Water is crucial for all known forms of life.",
+    "Su bilinen tüm yaşam biçimleri için çok önemlidir."
+   ],
+   "synonyms": [
+    "vital",
+    "essential"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "transfer",
+   "pos": "verb",
+   "meanings": [
+    "aktarmak",
+    "iletmek"
+   ],
+   "patterns": [
+    [
+     "transfer heat",
+     "ısı aktarmak"
+    ],
+    [
+     "be transferred to",
+     "...e aktarılmak"
+    ]
+   ],
+   "example": [
+    "Metals transfer heat quickly.",
+    "Metaller ısıyı hızla iletir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "permanent",
+   "pos": "adjective",
+   "meanings": [
+    "kalıcı"
+   ],
+   "patterns": [
+    [
+     "permanent damage",
+     "kalıcı hasar"
+    ],
+    [
+     "permanent magnet",
+     "kalıcı mıknatıs"
+    ]
+   ],
+   "example": [
+    "Loud noise can cause permanent damage to hearing.",
+    "Yüksek ses işitmede kalıcı hasara yol açabilir."
+   ],
+   "synonyms": [
+    "lasting"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "storage",
+   "pos": "noun",
+   "meanings": [
+    "depolama"
+   ],
+   "patterns": [
+    [
+     "energy storage",
+     "enerji depolama"
+    ],
+    [
+     "data storage",
+     "veri depolama"
+    ]
+   ],
+   "example": [
+    "Cheap energy storage is essential for solar power.",
+    "Ucuz enerji depolama güneş enerjisi için vazgeçilmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "recall",
+   "pos": "verb",
+   "meanings": [
+    "hatırlamak",
+    "anımsamak"
+   ],
+   "patterns": [
+    [
+     "recall information",
+     "bilgiyi hatırlamak"
+    ],
+    [
+     "difficult to recall",
+     "hatırlanması zor"
+    ]
+   ],
+   "example": [
+    "People recall pictures more easily than words.",
+    "İnsanlar resimleri sözcüklerden daha kolay hatırlar."
+   ],
+   "synonyms": [
+    "remember"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "recent",
+   "pos": "adjective",
+   "meanings": [
+    "yakın zamandaki",
+    "son"
+   ],
+   "patterns": [
+    [
+     "recent research",
+     "son araştırmalar"
+    ],
+    [
+     "in recent years",
+     "son yıllarda"
+    ]
+   ],
+   "example": [
+    "Recent research suggests that octopuses can solve puzzles.",
+    "Son araştırmalar ahtapotların bulmaca çözebildiğini düşündürüyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "glacier",
+   "pos": "noun",
+   "meanings": [
+    "buzul"
+   ],
+   "patterns": [
+    [
+     "a melting glacier",
+     "eriyen bir buzul"
+    ],
+    [
+     "glacier retreat",
+     "buzul gerilemesi"
+    ]
+   ],
+   "example": [
+    "This glacier has lost half of its ice since 1900.",
+    "Bu buzul 1900'den bu yana buzunun yarısını kaybetti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "melt",
+   "pos": "verb",
+   "meanings": [
+    "erimek",
+    "eritmek"
+   ],
+   "patterns": [
+    [
+     "melt away",
+     "eriyip gitmek"
+    ],
+    [
+     "melting point",
+     "erime noktası"
+    ]
+   ],
+   "example": [
+    "Ice begins to melt at zero degrees Celsius.",
+    "Buz sıfır santigrat derecede erimeye başlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "compress",
+   "pos": "verb",
+   "meanings": [
+    "sıkıştırmak"
+   ],
+   "patterns": [
+    [
+     "compress air",
+     "havayı sıkıştırmak"
+    ],
+    [
+     "be compressed into",
+     "...e sıkıştırılmak"
+    ]
+   ],
+   "example": [
+    "Gases are easy to compress, but liquids are not.",
+    "Gazlar kolayca sıkıştırılabilir, ama sıvılar sıkıştırılamaz."
+   ],
+   "synonyms": [
+    "squeeze"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "solid",
+   "pos": "adjective",
+   "meanings": [
+    "katı"
+   ],
+   "patterns": [
+    [
+     "solid rock",
+     "sağlam kaya"
+    ],
+    [
+     "solid state",
+     "katı hâl"
+    ]
+   ],
+   "example": [
+    "Ice is the solid form of water.",
+    "Buz suyun katı hâlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "downhill",
+   "pos": "adverb",
+   "meanings": [
+    "yokuş aşağı"
+   ],
+   "patterns": [
+    [
+     "flow downhill",
+     "yokuş aşağı akmak"
+    ],
+    [
+     "move downhill",
+     "aşağı doğru hareket etmek"
+    ]
+   ],
+   "example": [
+    "Water always flows downhill.",
+    "Su her zaman yokuş aşağı akar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ice age",
+   "pos": "noun",
+   "meanings": [
+    "buzul çağı"
+   ],
+   "patterns": [
+    [
+     "the last ice age",
+     "son buzul çağı"
+    ],
+    [
+     "during an ice age",
+     "bir buzul çağı sırasında"
+    ]
+   ],
+   "example": [
+    "Mammoths lived during the last ice age.",
+    "Mamutlar son buzul çağında yaşadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "advance",
+   "pos": "verb",
+   "meanings": [
+    "ilerlemek"
+   ],
+   "patterns": [
+    [
+     "advance slowly",
+     "yavaşça ilerlemek"
+    ],
+    [
+     "advance rapidly",
+     "hızla ilerlemek"
+    ]
+   ],
+   "example": [
+    "The ice sheet advanced hundreds of kilometres south.",
+    "Buz örtüsü yüzlerce kilometre güneye ilerledi."
+   ],
+   "synonyms": [
+    "move forward"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "retreat",
+   "pos": "verb",
+   "meanings": [
+    "geri çekilmek"
+   ],
+   "patterns": [
+    [
+     "retreat rapidly",
+     "hızla geri çekilmek"
+    ],
+    [
+     "retreating glaciers",
+     "geri çekilen buzullar"
+    ]
+   ],
+   "example": [
+    "Glaciers in the Himalayas are retreating.",
+    "Himalayalardaki buzullar geri çekiliyor."
+   ],
+   "synonyms": [
+    "withdraw"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "carve",
+   "pos": "verb",
+   "meanings": [
+    "oymak"
+   ],
+   "patterns": [
+    [
+     "carve a valley",
+     "bir vadi oymak"
+    ],
+    [
+     "carved by",
+     "...tarafından oyulmuş"
+    ]
+   ],
+   "example": [
+    "Over millions of years, the river carved a deep canyon.",
+    "Nehir milyonlarca yıl içinde derin bir kanyon oydu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "valley",
+   "pos": "noun",
+   "meanings": [
+    "vadi"
+   ],
+   "patterns": [
+    [
+     "a deep valley",
+     "derin bir vadi"
+    ],
+    [
+     "river valley",
+     "nehir vadisi"
+    ]
+   ],
+   "example": [
+    "The village lies in a narrow valley.",
+    "Köy dar bir vadide yer alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pile",
+   "pos": "noun",
+   "meanings": [
+    "yığın"
+   ],
+   "patterns": [
+    [
+     "a pile of",
+     "bir yığın ..."
+    ],
+    [
+     "piles of rock",
+     "kaya yığınları"
+    ]
+   ],
+   "example": [
+    "A pile of rocks marked the edge of the old glacier.",
+    "Bir kaya yığını eski buzulun kenarını gösteriyordu."
+   ],
+   "synonyms": [
+    "heap"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "contribute",
+   "pos": "verb",
+   "meanings": [
+    "katkıda bulunmak"
+   ],
+   "patterns": [
+    [
+     "contribute to",
+     "...e katkıda bulunmak"
+    ],
+    [
+     "contribute significantly",
+     "önemli ölçüde katkıda bulunmak"
+    ]
+   ],
+   "example": [
+    "Cars contribute to air pollution in cities.",
+    "Otomobiller kentlerdeki hava kirliliğine katkıda bulunur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sea level",
+   "pos": "noun",
+   "meanings": [
+    "deniz seviyesi"
+   ],
+   "patterns": [
+    [
+     "above sea level",
+     "deniz seviyesinin üstünde"
+    ],
+    [
+     "rising sea levels",
+     "yükselen deniz seviyeleri"
+    ]
+   ],
+   "example": [
+    "The city is only two metres above sea level.",
+    "Kent deniz seviyesinin yalnızca iki metre üzerinde."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fraction",
+   "pos": "noun",
+   "meanings": [
+    "küçük bir kısım",
+    "kesir"
+   ],
+   "patterns": [
+    [
+     "a small fraction of",
+     "küçük bir kısmı"
+    ],
+    [
+     "a fraction of a second",
+     "saniyenin bir kesri"
+    ]
+   ],
+   "example": [
+    "Only a fraction of the Sun's energy reaches the Earth.",
+    "Güneş enerjisinin yalnızca küçük bir kısmı Dünya'ya ulaşır."
+   ],
+   "synonyms": [
+    "portion"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "fresh",
+   "pos": "adjective",
+   "meanings": [
+    "tatlı (su)",
+    "taze"
+   ],
+   "patterns": [
+    [
+     "fresh water",
+     "tatlı su"
+    ],
+    [
+     "fresh air",
+     "temiz hava"
+    ]
+   ],
+   "example": [
+    "Most of the Earth's fresh water is frozen in ice sheets.",
+    "Dünya'daki tatlı suyun çoğu buz örtülerinde donmuş hâldedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "desalination",
+   "pos": "noun",
+   "meanings": [
+    "tuzdan arındırma"
+   ],
+   "patterns": [
+    [
+     "desalination plant",
+     "arıtma tesisi"
+    ],
+    [
+     "sea water desalination",
+     "deniz suyunun tuzdan arındırılması"
+    ]
+   ],
+   "example": [
+    "Many Gulf countries rely on desalination for drinking water.",
+    "Körfez ülkelerinin çoğu içme suyu için tuzdan arındırmaya bağımlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "removal",
+   "pos": "noun",
+   "meanings": [
+    "giderme",
+    "uzaklaştırma"
+   ],
+   "patterns": [
+    [
+     "the removal of",
+     "...in giderilmesi"
+    ],
+    [
+     "waste removal",
+     "atık uzaklaştırma"
+    ]
+   ],
+   "example": [
+    "The removal of trees increased the risk of floods.",
+    "Ağaçların kesilip kaldırılması sel riskini artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "membrane",
+   "pos": "noun",
+   "meanings": [
+    "zar",
+    "membran"
+   ],
+   "patterns": [
+    [
+     "cell membrane",
+     "hücre zarı"
+    ],
+    [
+     "thin membrane",
+     "ince zar"
+    ]
+   ],
+   "example": [
+    "The cell membrane controls what enters the cell.",
+    "Hücre zarı hücreye neyin gireceğini denetler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "consume",
+   "pos": "verb",
+   "meanings": [
+    "tüketmek"
+   ],
+   "patterns": [
+    [
+     "consume energy",
+     "enerji tüketmek"
+    ],
+    [
+     "consume less",
+     "daha az tüketmek"
+    ]
+   ],
+   "example": [
+    "Data centres consume huge amounts of electricity.",
+    "Veri merkezleri çok büyük miktarda elektrik tüketir."
+   ],
+   "synonyms": [
+    "use"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "concentrated",
+   "pos": "adjective",
+   "meanings": [
+    "derişik",
+    "yoğun"
+   ],
+   "patterns": [
+    [
+     "concentrated solution",
+     "derişik çözelti"
+    ],
+    [
+     "highly concentrated",
+     "çok yoğun"
+    ]
+   ],
+   "example": [
+    "Concentrated acid must be diluted before use.",
+    "Derişik asit kullanılmadan önce seyreltilmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "brine",
+   "pos": "noun",
+   "meanings": [
+    "tuzlu su",
+    "salamura"
+   ],
+   "patterns": [
+    [
+     "concentrated brine",
+     "yoğun tuzlu su"
+    ],
+    [
+     "brine disposal",
+     "tuzlu suyun bertarafı"
+    ]
+   ],
+   "example": [
+    "Brine is much saltier than ordinary sea water.",
+    "Salamura sıradan deniz suyundan çok daha tuzludur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "carelessly",
+   "pos": "adverb",
+   "meanings": [
+    "dikkatsizce"
+   ],
+   "patterns": [
+    [
+     "carelessly discarded",
+     "dikkatsizce atılmış"
+    ],
+    [
+     "handle carelessly",
+     "özensizce kullanmak"
+    ]
+   ],
+   "example": [
+    "Carelessly discarded batteries can leak toxic metals.",
+    "Dikkatsizce atılan piller zehirli metaller sızdırabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "harm",
+   "pos": "verb",
+   "meanings": [
+    "zarar vermek"
+   ],
+   "patterns": [
+    [
+     "harm the environment",
+     "çevreye zarar vermek"
+    ],
+    [
+     "seriously harm",
+     "ciddi zarar vermek"
+    ]
+   ],
+   "example": [
+    "Some pesticides harm bees.",
+    "Bazı tarım ilaçları arılara zarar verir."
+   ],
+   "synonyms": [
+    "damage",
+    "hurt"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "minimise",
+   "pos": "verb",
+   "meanings": [
+    "en aza indirmek"
+   ],
+   "patterns": [
+    [
+     "minimise the risk",
+     "riski en aza indirmek"
+    ],
+    [
+     "minimise waste",
+     "atığı en aza indirmek"
+    ]
+   ],
+   "example": [
+    "Engineers try to minimise heat loss.",
+    "Mühendisler ısı kaybını en aza indirmeye çalışır."
+   ],
+   "synonyms": [
+    "reduce"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impact",
+   "pos": "noun",
+   "meanings": [
+    "etki",
+    "çarpma"
+   ],
+   "patterns": [
+    [
+     "environmental impact",
+     "çevresel etki"
+    ],
+    [
+     "have an impact on",
+     "...üzerinde etkisi olmak"
+    ]
+   ],
+   "example": [
+    "The new dam had a major impact on the river.",
+    "Yeni barajın nehir üzerinde büyük bir etkisi oldu."
+   ],
+   "synonyms": [
+    "effect"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "movement",
+   "pos": "noun",
+   "meanings": [
+    "hareket"
+   ],
+   "patterns": [
+    [
+     "the movement of",
+     "...in hareketi"
+    ],
+    [
+     "plate movement",
+     "levha hareketi"
+    ]
+   ],
+   "example": [
+    "The movement of the plates is only a few centimetres a year.",
+    "Levhaların hareketi yılda yalnızca birkaç santimetredir."
+   ],
+   "synonyms": [
+    "motion"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "surround",
+   "pos": "verb",
+   "meanings": [
+    "çevrelemek",
+    "kuşatmak"
+   ],
+   "patterns": [
+    [
+     "surrounded by",
+     "...ile çevrili"
+    ],
+    [
+     "the surrounding area",
+     "çevredeki bölge"
+    ]
+   ],
+   "example": [
+    "The Moon is surrounded by a very thin layer of gas.",
+    "Ay çok ince bir gaz katmanıyla çevrilidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "shield",
+   "pos": "noun",
+   "meanings": [
+    "kalkan",
+    "koruma"
+   ],
+   "patterns": [
+    [
+     "act as a shield",
+     "kalkan işlevi görmek"
+    ],
+    [
+     "heat shield",
+     "ısı kalkanı"
+    ]
+   ],
+   "example": [
+    "The spacecraft has a heat shield to protect it on return.",
+    "Uzay aracının dönüşte onu koruyan bir ısı kalkanı vardır."
+   ],
+   "synonyms": [
+    "barrier"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "deflect",
+   "pos": "verb",
+   "meanings": [
+    "saptırmak"
+   ],
+   "patterns": [
+    [
+     "deflect particles",
+     "parçacıkları saptırmak"
+    ],
+    [
+     "be deflected by",
+     "...tarafından saptırılmak"
+    ]
+   ],
+   "example": [
+    "A magnet can deflect a beam of electrons.",
+    "Bir mıknatıs bir elektron demetini saptırabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "particle",
+   "pos": "noun",
+   "meanings": [
+    "parçacık"
+   ],
+   "patterns": [
+    [
+     "charged particles",
+     "yüklü parçacıklar"
+    ],
+    [
+     "dust particles",
+     "toz parçacıkları"
+    ]
+   ],
+   "example": [
+    "Smoke consists of tiny solid particles.",
+    "Duman minik katı parçacıklardan oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "solar wind",
+   "pos": "noun",
+   "meanings": [
+    "güneş rüzgârı"
+   ],
+   "patterns": [
+    [
+     "the solar wind",
+     "güneş rüzgârı"
+    ],
+    [
+     "solar wind particles",
+     "güneş rüzgârı parçacıkları"
+    ]
+   ],
+   "example": [
+    "The solar wind pushes the tails of comets away from the Sun.",
+    "Güneş rüzgârı kuyruklu yıldızların kuyruklarını Güneş'ten uzağa iter."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "strip",
+   "pos": "verb",
+   "meanings": [
+    "soymak",
+    "sıyırmak"
+   ],
+   "patterns": [
+    [
+     "strip away",
+     "sıyırıp götürmek"
+    ],
+    [
+     "strip off",
+     "soymak"
+    ]
+   ],
+   "example": [
+    "Strong winds can strip the leaves from trees.",
+    "Şiddetli rüzgârlar ağaçların yapraklarını sıyırıp götürebilir."
+   ],
+   "synonyms": [
+    "remove"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "aurora",
+   "pos": "noun",
+   "meanings": [
+    "kutup ışığı",
+    "aurora"
+   ],
+   "patterns": [
+    [
+     "the northern aurora",
+     "kuzey ışıkları"
+    ],
+    [
+     "see an aurora",
+     "kutup ışığı görmek"
+    ]
+   ],
+   "example": [
+    "An aurora is most often seen near the poles.",
+    "Kutup ışığı çoğunlukla kutuplara yakın yerlerde görülür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "interestingly",
+   "pos": "adverb",
+   "meanings": [
+    "ilginç biçimde"
+   ],
+   "patterns": [
+    [
+     "interestingly enough",
+     "ilginçtir ki"
+    ],
+    [
+     "interestingly, ...",
+     "ilginç olan şu ki ..."
+    ]
+   ],
+   "example": [
+    "Interestingly, some frogs can survive being frozen.",
+    "İlginç biçimde bazı kurbağalar donmaya dayanabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fixed",
+   "pos": "adjective",
+   "meanings": [
+    "sabit"
+   ],
+   "patterns": [
+    [
+     "fixed position",
+     "sabit konum"
+    ],
+    [
+     "a fixed amount",
+     "sabit bir miktar"
+    ]
+   ],
+   "example": [
+    "The stars appear to stay in fixed positions.",
+    "Yıldızlar sabit konumlarda duruyor gibi görünür."
+   ],
+   "synonyms": [
+    "constant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vary",
+   "pos": "verb",
+   "meanings": [
+    "değişmek",
+    "farklılık göstermek"
+   ],
+   "patterns": [
+    [
+     "vary widely",
+     "büyük farklılık göstermek"
+    ],
+    [
+     "vary from ... to",
+     "...den ...e değişmek"
+    ]
+   ],
+   "example": [
+    "Daily temperatures in the desert vary greatly.",
+    "Çölde günlük sıcaklıklar büyük ölçüde değişir."
+   ],
+   "synonyms": [
+    "differ",
+    "change"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "geological",
+   "pos": "adjective",
+   "meanings": [
+    "jeolojik"
+   ],
+   "patterns": [
+    [
+     "geological time",
+     "jeolojik zaman"
+    ],
+    [
+     "geological survey",
+     "jeolojik araştırma"
+    ]
+   ],
+   "example": [
+    "Mountains form over geological time.",
+    "Dağlar jeolojik zaman içinde oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "reverse",
+   "pos": "verb",
+   "meanings": [
+    "tersine çevirmek"
+   ],
+   "patterns": [
+    [
+     "reverse the process",
+     "süreci tersine çevirmek"
+    ],
+    [
+     "reverse direction",
+     "yön değiştirmek"
+    ]
+   ],
+   "example": [
+    "Some chemical reactions are easy to reverse.",
+    "Bazı kimyasal tepkimeleri tersine çevirmek kolaydır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vibration",
+   "pos": "noun",
+   "meanings": [
+    "titreşim"
+   ],
+   "patterns": [
+    [
+     "sound vibrations",
+     "ses titreşimleri"
+    ],
+    [
+     "reduce vibration",
+     "titreşimi azaltmak"
+    ]
+   ],
+   "example": [
+    "Sensitive instruments can detect the vibration of passing trucks.",
+    "Hassas aletler geçen kamyonların titreşimini algılayabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vacuum",
+   "pos": "noun",
+   "meanings": [
+    "boşluk",
+    "vakum"
+   ],
+   "patterns": [
+    [
+     "in a vacuum",
+     "boşlukta"
+    ],
+    [
+     "a perfect vacuum",
+     "kusursuz boşluk"
+    ]
+   ],
+   "example": [
+    "Sound cannot travel through a vacuum.",
+    "Ses boşlukta yayılamaz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "navigation",
+   "pos": "noun",
+   "meanings": [
+    "yön bulma",
+    "seyrüsefer"
+   ],
+   "patterns": [
+    [
+     "satellite navigation",
+     "uydu ile yön bulma"
+    ],
+    [
+     "navigation system",
+     "seyrüsefer sistemi"
+    ]
+   ],
+   "example": [
+    "Birds use the Earth's magnetic field for navigation.",
+    "Kuşlar yön bulmak için Dünya'nın manyetik alanını kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dolphin",
+   "pos": "noun",
+   "meanings": [
+    "yunus"
+   ],
+   "patterns": [
+    [
+     "a group of dolphins",
+     "bir yunus sürüsü"
+    ],
+    [
+     "dolphins communicate",
+     "yunuslar iletişim kurar"
+    ]
+   ],
+   "example": [
+    "A dolphin must come to the surface to breathe.",
+    "Yunus nefes almak için yüzeye çıkmak zorundadır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "echo",
+   "pos": "noun",
+   "meanings": [
+    "yankı"
+   ],
+   "patterns": [
+    [
+     "hear an echo",
+     "yankı duymak"
+    ],
+    [
+     "echo location",
+     "yankıyla yer bulma"
+    ]
+   ],
+   "example": [
+    "An echo is a sound that is reflected back to the listener.",
+    "Yankı, dinleyiciye geri yansıyan bir sestir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "bounce",
+   "pos": "verb",
+   "meanings": [
+    "sekmek",
+    "yansımak"
+   ],
+   "patterns": [
+    [
+     "bounce off",
+     "...den sekmek"
+    ],
+    [
+     "bounce back",
+     "geri sekmek"
+    ]
+   ],
+   "example": [
+    "Radio waves bounce off a layer of the upper atmosphere.",
+    "Radyo dalgaları üst atmosferin bir katmanından yansır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "delay",
+   "pos": "noun",
+   "meanings": [
+    "gecikme"
+   ],
+   "patterns": [
+    [
+     "a short delay",
+     "kısa bir gecikme"
+    ],
+    [
+     "time delay",
+     "zaman gecikmesi"
+    ]
+   ],
+   "example": [
+    "There is a delay of about two seconds in messages from the Moon.",
+    "Ay'dan gelen mesajlarda yaklaşık iki saniyelik bir gecikme olur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "frequency",
+   "pos": "noun",
+   "meanings": [
+    "frekans",
+    "sıklık"
+   ],
+   "patterns": [
+    [
+     "high frequency",
+     "yüksek frekans"
+    ],
+    [
+     "the frequency of",
+     "...in sıklığı"
+    ]
+   ],
+   "example": [
+    "Dogs can hear sounds at a higher frequency than humans.",
+    "Köpekler insanlardan daha yüksek frekanstaki sesleri duyabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "distance",
+   "pos": "noun",
+   "meanings": [
+    "uzaklık",
+    "mesafe"
+   ],
+   "patterns": [
+    [
+     "at a distance of",
+     "...uzaklıkta"
+    ],
+    [
+     "measure the distance",
+     "mesafeyi ölçmek"
+    ]
+   ],
+   "example": [
+    "Astronomers measure distance in light years.",
+    "Gökbilimciler uzaklığı ışık yılı ile ölçer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "texture",
+   "pos": "noun",
+   "meanings": [
+    "doku",
+    "yüzey yapısı"
+   ],
+   "patterns": [
+    [
+     "rough texture",
+     "pürüzlü doku"
+    ],
+    [
+     "soil texture",
+     "toprak dokusu"
+    ]
+   ],
+   "example": [
+    "Sandy soil has a coarse texture.",
+    "Kumlu toprağın dokusu iridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "darkness",
+   "pos": "noun",
+   "meanings": [
+    "karanlık"
+   ],
+   "patterns": [
+    [
+     "in complete darkness",
+     "tam karanlıkta"
+    ],
+    [
+     "total darkness",
+     "zifiri karanlık"
+    ]
+   ],
+   "example": [
+    "Many deep-sea fish live in total darkness.",
+    "Birçok derin deniz balığı zifiri karanlıkta yaşar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sonar",
+   "pos": "noun",
+   "meanings": [
+    "sonar"
+   ],
+   "patterns": [
+    [
+     "sonar system",
+     "sonar sistemi"
+    ],
+    [
+     "use sonar",
+     "sonar kullanmak"
+    ]
+   ],
+   "example": [
+    "Sonar was used to find the wreck on the sea floor.",
+    "Deniz tabanındaki enkazı bulmak için sonar kullanıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "submarine",
+   "pos": "noun",
+   "meanings": [
+    "denizaltı"
+   ],
+   "patterns": [
+    [
+     "nuclear submarine",
+     "nükleer denizaltı"
+    ],
+    [
+     "research submarine",
+     "araştırma denizaltısı"
+    ]
+   ],
+   "example": [
+    "A research submarine explored the deepest part of the ocean.",
+    "Bir araştırma denizaltısı okyanusun en derin bölümünü keşfetti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "microorganism",
+   "pos": "noun",
+   "meanings": [
+    "mikroorganizma"
+   ],
+   "patterns": [
+    [
+     "harmful microorganisms",
+     "zararlı mikroorganizmalar"
+    ],
+    [
+     "soil microorganisms",
+     "toprak mikroorganizmaları"
+    ]
+   ],
+   "example": [
+    "A single gram of soil can contain billions of microorganisms.",
+    "Tek bir gram toprak milyarlarca mikroorganizma içerebilir."
+   ],
+   "synonyms": [
+    "microbe"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fermentation",
+   "pos": "noun",
+   "meanings": [
+    "mayalanma",
+    "fermantasyon"
+   ],
+   "patterns": [
+    [
+     "alcoholic fermentation",
+     "alkol fermantasyonu"
+    ],
+    [
+     "fermentation process",
+     "mayalanma süreci"
+    ]
+   ],
+   "example": [
+    "Yoghurt is made by the fermentation of milk.",
+    "Yoğurt sütün mayalanmasıyla yapılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "yeast",
+   "pos": "noun",
+   "meanings": [
+    "maya"
+   ],
+   "patterns": [
+    [
+     "dried yeast",
+     "kuru maya"
+    ],
+    [
+     "yeast cells",
+     "maya hücreleri"
+    ]
+   ],
+   "example": [
+    "Yeast is a single-celled fungus.",
+    "Maya tek hücreli bir mantardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "absence",
+   "pos": "noun",
+   "meanings": [
+    "yokluk",
+    "bulunmama"
+   ],
+   "patterns": [
+    [
+     "in the absence of",
+     "...in yokluğunda"
+    ],
+    [
+     "absence of oxygen",
+     "oksijen yokluğu"
+    ]
+   ],
+   "example": [
+    "Some bacteria can survive in the absence of oxygen.",
+    "Bazı bakteriler oksijen yokluğunda yaşayabilir."
+   ],
+   "synonyms": [
+    "lack"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "bake",
+   "pos": "verb",
+   "meanings": [
+    "fırında pişirmek"
+   ],
+   "patterns": [
+    [
+     "bake bread",
+     "ekmek pişirmek"
+    ],
+    [
+     "baked clay",
+     "pişmiş kil"
+    ]
+   ],
+   "example": [
+    "Potters bake clay at a high temperature to make it hard.",
+    "Çömlekçiler kili sertleştirmek için yüksek sıcaklıkta pişirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dough",
+   "pos": "noun",
+   "meanings": [
+    "hamur"
+   ],
+   "patterns": [
+    [
+     "bread dough",
+     "ekmek hamuru"
+    ],
+    [
+     "the dough rises",
+     "hamur kabarır"
+    ]
+   ],
+   "example": [
+    "The dough doubled in size after an hour.",
+    "Hamur bir saat sonra iki katına çıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "prevent",
+   "pos": "verb",
+   "meanings": [
+    "önlemek"
+   ],
+   "patterns": [
+    [
+     "prevent the spread of",
+     "...in yayılmasını önlemek"
+    ],
+    [
+     "prevent damage",
+     "hasarı önlemek"
+    ]
+   ],
+   "example": [
+    "Paint helps to prevent rust.",
+    "Boya pası önlemeye yardımcı olur."
+   ],
+   "synonyms": [
+    "stop"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "spoil",
+   "pos": "verb",
+   "meanings": [
+    "bozulmak",
+    "bozmak"
+   ],
+   "patterns": [
+    [
+     "food spoils",
+     "yiyecek bozulur"
+    ],
+    [
+     "spoil quickly",
+     "çabuk bozulmak"
+    ]
+   ],
+   "example": [
+    "Milk spoils quickly in hot weather.",
+    "Süt sıcak havada çabuk bozulur."
+   ],
+   "synonyms": [
+    "go bad"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "illness",
+   "pos": "noun",
+   "meanings": [
+    "hastalık"
+   ],
+   "patterns": [
+    [
+     "serious illness",
+     "ciddi hastalık"
+    ],
+    [
+     "cause illness",
+     "hastalığa yol açmak"
+    ]
+   ],
+   "example": [
+    "Contaminated water can cause serious illness.",
+    "Kirlenmiş su ciddi hastalığa yol açabilir."
+   ],
+   "synonyms": [
+    "disease"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hygiene",
+   "pos": "noun",
+   "meanings": [
+    "hijyen",
+    "temizlik"
+   ],
+   "patterns": [
+    [
+     "food hygiene",
+     "gıda hijyeni"
+    ],
+    [
+     "good hygiene",
+     "iyi hijyen"
+    ]
+   ],
+   "example": [
+    "Good hygiene reduces the spread of bacteria.",
+    "İyi hijyen bakterilerin yayılmasını azaltır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "principle",
+   "pos": "noun",
+   "meanings": [
+    "ilke",
+    "prensip"
+   ],
+   "patterns": [
+    [
+     "basic principle",
+     "temel ilke"
+    ],
+    [
+     "in principle",
+     "ilke olarak"
+    ]
+   ],
+   "example": [
+    "A rocket works on the same principle as a balloon releasing air.",
+    "Roket, havasını boşaltan bir balonla aynı ilkeye göre çalışır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "industrial",
+   "pos": "adjective",
+   "meanings": [
+    "endüstriyel",
+    "sanayi"
+   ],
+   "patterns": [
+    [
+     "industrial scale",
+     "endüstriyel ölçek"
+    ],
+    [
+     "industrial waste",
+     "sanayi atığı"
+    ]
+   ],
+   "example": [
+    "The industrial revolution began in the eighteenth century.",
+    "Sanayi devrimi on sekizinci yüzyılda başladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "biofuel",
+   "pos": "noun",
+   "meanings": [
+    "biyoyakıt"
+   ],
+   "patterns": [
+    [
+     "produce biofuel",
+     "biyoyakıt üretmek"
+    ],
+    [
+     "biofuel crops",
+     "biyoyakıt bitkileri"
+    ]
+   ],
+   "example": [
+    "Ethanol made from sugar cane is a common biofuel.",
+    "Şeker kamışından yapılan etanol yaygın bir biyoyakıttır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "tsunami",
+   "pos": "noun",
+   "meanings": [
+    "tsunami"
+   ],
+   "patterns": [
+    [
+     "tsunami warning",
+     "tsunami uyarısı"
+    ],
+    [
+     "a devastating tsunami",
+     "yıkıcı bir tsunami"
+    ]
+   ],
+   "example": [
+    "The tsunami reached the coast twenty minutes after the earthquake.",
+    "Tsunami depremden yirmi dakika sonra kıyıya ulaştı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "series",
+   "pos": "noun",
+   "meanings": [
+    "dizi",
+    "seri"
+   ],
+   "patterns": [
+    [
+     "a series of",
+     "bir dizi ..."
+    ],
+    [
+     "series of experiments",
+     "deney dizisi"
+    ]
+   ],
+   "example": [
+    "The team carried out a series of tests.",
+    "Ekip bir dizi test yaptı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "trigger",
+   "pos": "verb",
+   "meanings": [
+    "tetiklemek"
+   ],
+   "patterns": [
+    [
+     "trigger a reaction",
+     "bir tepkimeyi tetiklemek"
+    ],
+    [
+     "be triggered by",
+     "...tarafından tetiklenmek"
+    ]
+   ],
+   "example": [
+    "A small spark can trigger an explosion.",
+    "Küçük bir kıvılcım bir patlamayı tetikleyebilir."
+   ],
+   "synonyms": [
+    "set off"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "undersea",
+   "pos": "adjective",
+   "meanings": [
+    "denizaltı",
+    "deniz altındaki"
+   ],
+   "patterns": [
+    [
+     "undersea earthquake",
+     "deniz altı depremi"
+    ],
+    [
+     "undersea cable",
+     "deniz altı kablosu"
+    ]
+   ],
+   "example": [
+    "Undersea cables carry most of the world's internet traffic.",
+    "Deniz altı kabloları dünyadaki internet trafiğinin çoğunu taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "landslide",
+   "pos": "noun",
+   "meanings": [
+    "heyelan",
+    "toprak kayması"
+   ],
+   "patterns": [
+    [
+     "cause a landslide",
+     "heyelana yol açmak"
+    ],
+    [
+     "landslide risk",
+     "heyelan riski"
+    ]
+   ],
+   "example": [
+    "Heavy rain caused a landslide that blocked the road.",
+    "Şiddetli yağmur yolu kapatan bir heyelana yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "volcanic",
+   "pos": "adjective",
+   "meanings": [
+    "volkanik"
+   ],
+   "patterns": [
+    [
+     "volcanic eruption",
+     "volkanik püskürme"
+    ],
+    [
+     "volcanic rock",
+     "volkanik kaya"
+    ]
+   ],
+   "example": [
+    "Iceland has a lot of volcanic activity.",
+    "İzlanda'da çok fazla volkanik etkinlik vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unnoticed",
+   "pos": "adjective",
+   "meanings": [
+    "fark edilmeden"
+   ],
+   "patterns": [
+    [
+     "go unnoticed",
+     "fark edilmemek"
+    ],
+    [
+     "pass unnoticed",
+     "fark edilmeden geçmek"
+    ]
+   ],
+   "example": [
+    "Small earthquakes often go unnoticed.",
+    "Küçük depremler çoğu zaman fark edilmez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "coast",
+   "pos": "noun",
+   "meanings": [
+    "kıyı",
+    "sahil"
+   ],
+   "patterns": [
+    [
+     "along the coast",
+     "kıyı boyunca"
+    ],
+    [
+     "off the coast",
+     "kıyı açıklarında"
+    ]
+   ],
+   "example": [
+    "Strong currents flow along the coast.",
+    "Kıyı boyunca güçlü akıntılar vardır."
+   ],
+   "synonyms": [
+    "shore"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shallow",
+   "pos": "adjective",
+   "meanings": [
+    "sığ"
+   ],
+   "patterns": [
+    [
+     "shallow water",
+     "sığ su"
+    ],
+    [
+     "a shallow lake",
+     "sığ bir göl"
+    ]
+   ],
+   "example": [
+    "Coral grows best in warm, shallow water.",
+    "Mercan en iyi ılık, sığ suda büyür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "height",
+   "pos": "noun",
+   "meanings": [
+    "yükseklik",
+    "boy"
+   ],
+   "patterns": [
+    [
+     "reach a height of",
+     "...yüksekliğe ulaşmak"
+    ],
+    [
+     "the height of",
+     "...in yüksekliği"
+    ]
+   ],
+   "example": [
+    "The waves reached a height of ten metres.",
+    "Dalgalar on metre yüksekliğe ulaştı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dramatically",
+   "pos": "adverb",
+   "meanings": [
+    "büyük ölçüde",
+    "çarpıcı biçimde"
+   ],
+   "patterns": [
+    [
+     "change dramatically",
+     "çarpıcı biçimde değişmek"
+    ],
+    [
+     "increase dramatically",
+     "büyük ölçüde artmak"
+    ]
+   ],
+   "example": [
+    "The number of known planets has increased dramatically.",
+    "Bilinen gezegen sayısı büyük ölçüde arttı."
+   ],
+   "synonyms": [
+    "sharply"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "withdraw",
+   "pos": "verb",
+   "meanings": [
+    "çekilmek",
+    "geri çekmek"
+   ],
+   "patterns": [
+    [
+     "withdraw from",
+     "...den çekilmek"
+    ],
+    [
+     "the sea withdraws",
+     "deniz çekilir"
+    ]
+   ],
+   "example": [
+    "At low tide the sea withdraws from the beach.",
+    "Cezir sırasında deniz kumsaldan çekilir."
+   ],
+   "synonyms": [
+    "retreat"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shore",
+   "pos": "noun",
+   "meanings": [
+    "kıyı",
+    "sahil"
+   ],
+   "patterns": [
+    [
+     "on the shore",
+     "kıyıda"
+    ],
+    [
+     "wash up on the shore",
+     "kıyıya vurmak"
+    ]
+   ],
+   "example": [
+    "Plastic waste washed up on the shore.",
+    "Plastik atıklar kıyıya vurdu."
+   ],
+   "synonyms": [
+    "coast"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "sensor",
+   "pos": "noun",
+   "meanings": [
+    "algılayıcı",
+    "sensör"
+   ],
+   "patterns": [
+    [
+     "temperature sensor",
+     "sıcaklık algılayıcısı"
+    ],
+    [
+     "motion sensor",
+     "hareket algılayıcısı"
+    ]
+   ],
+   "example": [
+    "A sensor switches on the light when someone enters.",
+    "Biri girdiğinde bir algılayıcı ışığı açar."
+   ],
+   "synonyms": [
+    "detector"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "evacuate",
+   "pos": "verb",
+   "meanings": [
+    "tahliye etmek"
+   ],
+   "patterns": [
+    [
+     "evacuate a building",
+     "bir binayı boşaltmak"
+    ],
+    [
+     "be evacuated",
+     "tahliye edilmek"
+    ]
+   ],
+   "example": [
+    "Thousands of people were evacuated before the storm.",
+    "Fırtınadan önce binlerce kişi tahliye edildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "warning",
+   "pos": "noun",
+   "meanings": [
+    "uyarı"
+   ],
+   "patterns": [
+    [
+     "early warning",
+     "erken uyarı"
+    ],
+    [
+     "without warning",
+     "uyarısız"
+    ]
+   ],
+   "example": [
+    "The system gives a warning before the wave arrives.",
+    "Sistem dalga gelmeden önce uyarı verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "valuable",
+   "pos": "adjective",
+   "meanings": [
+    "değerli"
+   ],
+   "patterns": [
+    [
+     "valuable information",
+     "değerli bilgi"
+    ],
+    [
+     "valuable resource",
+     "değerli kaynak"
+    ]
+   ],
+   "example": [
+    "Fossils provide valuable information about the past.",
+    "Fosiller geçmiş hakkında değerli bilgiler sağlar."
+   ],
+   "synonyms": [
+    "precious"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "community",
+   "pos": "noun",
+   "meanings": [
+    "topluluk",
+    "toplum"
+   ],
+   "patterns": [
+    [
+     "local community",
+     "yerel topluluk"
+    ],
+    [
+     "scientific community",
+     "bilim camiası"
+    ]
+   ],
+   "example": [
+    "The scientific community welcomed the discovery.",
+    "Bilim camiası keşfi memnuniyetle karşıladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expose",
+   "pos": "verb",
+   "meanings": [
+    "maruz bırakmak",
+    "açığa çıkarmak"
+   ],
+   "patterns": [
+    [
+     "be exposed to",
+     "...e maruz kalmak"
+    ],
+    [
+     "expose to light",
+     "ışığa maruz bırakmak"
+    ]
+   ],
+   "example": [
+    "Film is damaged if it is exposed to light.",
+    "Film ışığa maruz kalırsa bozulur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "frequently",
+   "pos": "adverb",
+   "meanings": [
+    "sık sık"
+   ],
+   "patterns": [
+    [
+     "frequently used",
+     "sık kullanılan"
+    ],
+    [
+     "occur frequently",
+     "sık görülmek"
+    ]
+   ],
+   "example": [
+    "Earthquakes occur frequently in this region.",
+    "Bu bölgede depremler sık sık olur."
+   ],
+   "synonyms": [
+    "often"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "consequence",
+   "pos": "noun",
+   "meanings": [
+    "sonuç"
+   ],
+   "patterns": [
+    [
+     "as a consequence",
+     "bunun sonucu olarak"
+    ],
+    [
+     "serious consequences",
+     "ciddi sonuçlar"
+    ]
+   ],
+   "example": [
+    "Melting ice has serious consequences for polar bears.",
+    "Eriyen buzun kutup ayıları için ciddi sonuçları vardır."
+   ],
+   "synonyms": [
+    "result",
+    "effect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "benefit",
+   "pos": "noun",
+   "meanings": [
+    "yarar"
+   ],
+   "patterns": [
+    [
+     "the benefits of",
+     "...in yararları"
+    ],
+    [
+     "of benefit to",
+     "...e yararlı"
+    ]
+   ],
+   "example": [
+    "The benefits of the new material outweigh its cost.",
+    "Yeni malzemenin yararları maliyetinden ağır basar."
+   ],
+   "synonyms": [
+    "advantage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "limit",
+   "pos": "noun",
+   "meanings": [
+    "sınır"
+   ],
+   "patterns": [
+    [
+     "speed limit",
+     "hız sınırı"
+    ],
+    [
+     "set a limit",
+     "sınır koymak"
+    ]
+   ],
+   "example": [
+    "There is a limit to how small a transistor can be.",
+    "Bir transistörün ne kadar küçük olabileceğinin bir sınırı vardır."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "How memories are formed",
+   "sentences": [
+    [
+     "The brain contains roughly 86 billion neurons, each connected to thousands of others through junctions called synapses.",
+     "Beyin, her biri sinaps denen bağlantı noktaları aracılığıyla binlerce başka nörona bağlanan yaklaşık 86 milyar nöron içerir."
+    ],
+    [
+     "When we learn something new, specific patterns of neurons become active together, and the connections between them grow stronger.",
+     "Yeni bir şey öğrendiğimizde belirli nöron örüntüleri birlikte etkinleşir ve aralarındaki bağlantılar güçlenir."
+    ],
+    [
+     "This process, which depends on repeated activity, allows the brain to store information as long-term memories.",
+     "Tekrarlanan etkinliğe dayanan bu süreç, beynin bilgiyi uzun süreli anılar olarak depolamasını sağlar."
+    ],
+    [
+     "Sleep appears to play a crucial role: during deep sleep, the brain replays the events of the day and transfers them to more permanent storage.",
+     "Uykunun çok önemli bir rol oynadığı görülüyor: derin uyku sırasında beyin günün olaylarını yeniden oynatır ve onları daha kalıcı bir depolamaya aktarır."
+    ],
+    [
+     "Researchers assume that disorders such as dementia damage these connections, which would explain why patients gradually lose the ability to recall recent events.",
+     "Araştırmacılar bunama gibi bozuklukların bu bağlantılara zarar verdiğini varsayıyor; bu da hastaların yakın zamandaki olayları hatırlama yeteneğini neden yavaş yavaş yitirdiğini açıklayabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "brain",
+     "brain"
+    ],
+    [
+     "neuron",
+     "neurons"
+    ],
+    [
+     "connect",
+     "connected"
+    ],
+    [
+     "synapse",
+     "synapses"
+    ],
+    [
+     "pattern",
+     "patterns"
+    ],
+    [
+     "connection",
+     "connections"
+    ],
+    [
+     "memory",
+     "memories"
+    ],
+    [
+     "crucial",
+     "crucial"
+    ],
+    [
+     "transfer",
+     "transfers"
+    ],
+    [
+     "permanent",
+     "permanent"
+    ],
+    [
+     "storage",
+     "storage"
+    ],
+    [
+     "assume",
+     "assume"
+    ],
+    [
+     "disorder",
+     "disorders"
+    ],
+    [
+     "recall",
+     "recall"
+    ],
+    [
+     "recent",
+     "recent"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the brain creates and stores memories",
+      "why people need eight hours of sleep",
+      "how dementia is treated",
+      "why neurons never change",
+      "the structure of a single neuron"
+     ],
+     "answer": 0,
+     "explanation": "Metin beynin anıları nasıl oluşturup depoladığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a student who sleeps very little before an exam ___.",
+     "options": [
+      "may remember less of what they studied",
+      "will remember more",
+      "will strengthen all their synapses",
+      "is likely to develop dementia",
+      "needs fewer neurons"
+     ],
+     "answer": 0,
+     "explanation": "Derin uyku anıları kalıcı depolamaya aktarır; az uyuyan öğrenci çalıştığını daha az hatırlayabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'recall' in the passage is closest in meaning to ___.",
+     "options": [
+      "remember",
+      "forget",
+      "record",
+      "explain",
+      "repeat"
+     ],
+     "answer": 0,
+     "explanation": "'recall recent events' yakın zamandaki olayları hatırlamak demektir.",
+     "word": "recall"
+    }
+   ]
+  },
+  {
+   "title": "Glaciers and ice ages",
+   "sentences": [
+    [
+     "A glacier is a huge mass of ice that forms when more snow falls in winter than melts in summer.",
+     "Buzul, kışın yağan kar yazın eriyenden fazla olduğunda oluşan dev bir buz kütlesidir."
+    ],
+    [
+     "Over many years, the weight of the snow compresses the lower layers into solid ice, which then moves slowly downhill.",
+     "Yıllar içinde karın ağırlığı alt katmanları sıkıştırarak katı buza dönüştürür; bu buz da ardından yavaşça yokuş aşağı hareket eder."
+    ],
+    [
+     "During the last ice age, which ended about 11,700 years ago, glaciers covered much of northern Europe and North America.",
+     "Yaklaşık 11.700 yıl önce sona eren son buzul çağında buzullar Kuzey Avrupa'nın ve Kuzey Amerika'nın büyük bölümünü kaplıyordu."
+    ],
+    [
+     "As they advanced and retreated, they carved deep valleys and left behind piles of rock and sand.",
+     "İlerleyip geri çekilirken derin vadiler oydular ve geride kaya ve kum yığınları bıraktılar."
+    ],
+    [
+     "Today, most glaciers are shrinking steadily as global temperatures rise, and their meltwater contributes to rising sea levels.",
+     "Bugün küresel sıcaklıklar yükseldikçe buzulların çoğu istikrarlı biçimde küçülüyor ve eriyen suları deniz seviyelerinin yükselmesine katkıda bulunuyor."
+    ]
+   ],
+   "targets": [
+    [
+     "glacier",
+     "glacier"
+    ],
+    [
+     "melt",
+     "melts"
+    ],
+    [
+     "compress",
+     "compresses"
+    ],
+    [
+     "solid",
+     "solid"
+    ],
+    [
+     "downhill",
+     "downhill"
+    ],
+    [
+     "ice age",
+     "ice age"
+    ],
+    [
+     "advance",
+     "advanced"
+    ],
+    [
+     "retreat",
+     "retreated"
+    ],
+    [
+     "carve",
+     "carved"
+    ],
+    [
+     "valley",
+     "valleys"
+    ],
+    [
+     "pile",
+     "piles"
+    ],
+    [
+     "shrink",
+     "shrinking"
+    ],
+    [
+     "steadily",
+     "steadily"
+    ],
+    [
+     "contribute",
+     "contributes"
+    ],
+    [
+     "sea level",
+     "sea levels"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how glaciers form, shape the land and are changing today",
+      "why snow falls in winter",
+      "how to predict the next ice age",
+      "why valleys are always formed by rivers",
+      "the animals of the last ice age"
+     ],
+     "answer": 0,
+     "explanation": "Metin buzulların nasıl oluştuğunu, araziyi nasıl biçimlendirdiğini ve bugün nasıl değiştiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a valley carved by a glacier ___.",
+     "options": [
+      "may have been formed during an ice age",
+      "was created in the last few years",
+      "cannot contain rocks or sand",
+      "is always found near the equator",
+      "was formed by melting snow alone"
+     ],
+     "answer": 0,
+     "explanation": "Buzullar ilerleyip geri çekilirken vadiler oymuştur; böyle bir vadi bir buzul çağında oluşmuş olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'retreated' in the passage is closest in meaning to ___.",
+     "options": [
+      "moved back",
+      "grew larger",
+      "melted completely",
+      "froze",
+      "divided"
+     ],
+     "answer": 0,
+     "explanation": "'advanced and retreated' ilerleyip geri çekildi demektir.",
+     "word": "retreat"
+    }
+   ]
+  },
+  {
+   "title": "Turning sea water into drinking water",
+   "sentences": [
+    [
+     "Although water covers most of the planet, only a small fraction of it is fresh water that people can drink.",
+     "Su gezegenin büyük bölümünü kaplasa da yalnızca küçük bir kısmı insanların içebileceği tatlı sudur."
+    ],
+    [
+     "In dry regions, governments are therefore turning to desalination, the removal of salt from sea water.",
+     "Bu nedenle kurak bölgelerde hükümetler deniz suyundaki tuzun giderilmesi, yani tuzdan arındırma yöntemine yöneliyor."
+    ],
+    [
+     "The most common technique forces water at high pressure through a thin membrane that lets water molecules pass but blocks salt.",
+     "En yaygın teknik, suyu yüksek basınçla su moleküllerinin geçmesine izin veren ama tuzu engelleyen ince bir zardan geçirir."
+    ],
+    [
+     "The process is reliable, but it consumes a great deal of energy and produces a concentrated salty waste called brine.",
+     "Süreç güvenilirdir, ancak çok fazla enerji tüketir ve salamura denen yoğun, tuzlu bir atık üretir."
+    ],
+    [
+     "If brine is released carelessly, it can harm marine life, so engineers are searching for an approach that minimises its impact.",
+     "Salamura dikkatsizce bırakılırsa deniz yaşamına zarar verebilir; bu yüzden mühendisler etkisini en aza indiren bir yaklaşım arıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "fraction",
+     "fraction"
+    ],
+    [
+     "fresh",
+     "fresh"
+    ],
+    [
+     "region",
+     "regions"
+    ],
+    [
+     "desalination",
+     "desalination"
+    ],
+    [
+     "removal",
+     "removal"
+    ],
+    [
+     "technique",
+     "technique"
+    ],
+    [
+     "membrane",
+     "membrane"
+    ],
+    [
+     "consume",
+     "consumes"
+    ],
+    [
+     "concentrated",
+     "concentrated"
+    ],
+    [
+     "brine",
+     "brine"
+    ],
+    [
+     "carelessly",
+     "carelessly"
+    ],
+    [
+     "harm",
+     "harm"
+    ],
+    [
+     "approach",
+     "approach"
+    ],
+    [
+     "minimise",
+     "minimises"
+    ],
+    [
+     "impact",
+     "impact"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how sea water is made drinkable and what problems this causes",
+      "why most of the Earth is covered by water",
+      "how salt is produced for cooking",
+      "why marine life needs brine",
+      "how rain forms over the ocean"
+     ],
+     "answer": 0,
+     "explanation": "Metin deniz suyunun nasıl içilebilir hâle getirildiğini ve bunun yol açtığı sorunları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that desalination would be more attractive if ___.",
+     "options": [
+      "it used less energy",
+      "it produced more brine",
+      "sea water contained more salt",
+      "membranes let salt pass",
+      "fresh water were more abundant"
+     ],
+     "answer": 0,
+     "explanation": "Sürecin temel sorunlarından biri çok enerji tüketmesidir; daha az enerji kullansa daha cazip olurdu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'minimises' in the passage is closest in meaning to ___.",
+     "options": [
+      "reduces as much as possible",
+      "increases",
+      "measures",
+      "hides",
+      "studies"
+     ],
+     "answer": 0,
+     "explanation": "'minimises its impact' etkisini en aza indirir demektir.",
+     "word": "minimise"
+    }
+   ]
+  },
+  {
+   "title": "The Earth's invisible shield",
+   "sentences": [
+    [
+     "Deep inside the Earth, the movement of molten iron in the outer core generates a magnetic field that surrounds the planet.",
+     "Dünya'nın derinliklerinde, dış çekirdekteki erimiş demirin hareketi gezegeni çevreleyen bir manyetik alan üretir."
+    ],
+    [
+     "This field acts as a shield, deflecting most of the charged particles that stream constantly from the Sun.",
+     "Bu alan bir kalkan işlevi görür ve Güneş'ten sürekli akan yüklü parçacıkların çoğunu saptırır."
+    ],
+    [
+     "Without it, the solar wind could gradually strip away parts of the atmosphere, as appears to have happened on Mars.",
+     "O olmasaydı güneş rüzgârı, Mars'ta olmuş gibi göründüğü üzere, atmosferin bazı bölümlerini yavaş yavaş sıyırıp götürebilirdi."
+    ],
+    [
+     "Near the poles, some particles escape the shield and collide with gases in the upper atmosphere, producing the colourful lights known as auroras.",
+     "Kutuplara yakın yerlerde bazı parçacıklar kalkandan kaçar ve üst atmosferdeki gazlarla çarpışarak kutup ışıkları denen renkli ışıkları oluşturur."
+    ],
+    [
+     "Interestingly, the field is not fixed: its strength varies, and over geological time the magnetic poles have reversed many times.",
+     "İlginç biçimde alan sabit değildir: gücü değişir ve jeolojik zaman boyunca manyetik kutuplar pek çok kez yer değiştirmiştir."
+    ]
+   ],
+   "targets": [
+    [
+     "movement",
+     "movement"
+    ],
+    [
+     "generate",
+     "generates"
+    ],
+    [
+     "surround",
+     "surrounds"
+    ],
+    [
+     "shield",
+     "shield"
+    ],
+    [
+     "deflect",
+     "deflecting"
+    ],
+    [
+     "particle",
+     "particles"
+    ],
+    [
+     "solar wind",
+     "solar wind"
+    ],
+    [
+     "strip",
+     "strip"
+    ],
+    [
+     "escape",
+     "escape"
+    ],
+    [
+     "aurora",
+     "auroras"
+    ],
+    [
+     "interestingly",
+     "Interestingly"
+    ],
+    [
+     "fixed",
+     "fixed"
+    ],
+    [
+     "vary",
+     "varies"
+    ],
+    [
+     "geological",
+     "geological"
+    ],
+    [
+     "reverse",
+     "reversed"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the Earth's magnetic field protects the planet",
+      "why Mars has a strong magnetic field",
+      "how auroras damage the atmosphere",
+      "why molten iron is found on the surface",
+      "how compasses were invented"
+     ],
+     "answer": 0,
+     "explanation": "Metin Dünya'nın manyetik alanının gezegeni nasıl koruduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that Mars ___.",
+     "options": [
+      "probably lacks a strong magnetic field today",
+      "has more auroras than the Earth",
+      "has a thicker atmosphere than the Earth",
+      "is protected from the solar wind",
+      "has a core of solid ice"
+     ],
+     "answer": 0,
+     "explanation": "Mars'ta atmosferin sıyrılmış gibi görünmesi, güçlü bir manyetik kalkanının olmadığını düşündürür."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'deflecting' in the passage is closest in meaning to ___.",
+     "options": [
+      "turning aside",
+      "attracting",
+      "absorbing",
+      "creating",
+      "heating"
+     ],
+     "answer": 0,
+     "explanation": "'deflecting charged particles' yüklü parçacıkları saptırmak, yönünü değiştirmek demektir.",
+     "word": "deflect"
+    }
+   ]
+  },
+  {
+   "title": "Seeing with sound",
+   "sentences": [
+    [
+     "Sound is a wave of vibrations that travels through air, water or solids, but unlike light it cannot cross a vacuum, because there are no particles to carry it.",
+     "Ses hava, su ya da katılar içinde yayılan bir titreşim dalgasıdır; ancak ışığın aksine boşluğu geçemez, çünkü onu taşıyacak parçacık yoktur."
+    ],
+    [
+     "Some animals have evolved a remarkable ability to use sound for navigation.",
+     "Bazı hayvanlar sesi yön bulmak için kullanma konusunda dikkat çekici bir yetenek geliştirmiştir."
+    ],
+    [
+     "Bats and dolphins produce high-pitched clicks and listen for the echoes that bounce back from nearby objects.",
+     "Yarasalar ve yunuslar tiz tıklama sesleri çıkarır ve yakındaki cisimlerden geri sekip gelen yankıları dinler."
+    ],
+    [
+     "By measuring the delay and the frequency of each echo, they can work out the distance, size and even the texture of their prey in complete darkness.",
+     "Her yankının gecikmesini ve frekansını ölçerek, zifiri karanlıkta bile avlarının uzaklığını, büyüklüğünü, hatta yüzey yapısını belirleyebilirler."
+    ],
+    [
+     "Engineers have copied this concept in sonar systems, which ships use to map the ocean floor and to detect submarines.",
+     "Mühendisler bu kavramı, gemilerin okyanus tabanının haritasını çıkarmak ve denizaltıları saptamak için kullandığı sonar sistemlerinde taklit etti."
+    ]
+   ],
+   "targets": [
+    [
+     "vibration",
+     "vibrations"
+    ],
+    [
+     "vacuum",
+     "vacuum"
+    ],
+    [
+     "evolve",
+     "evolved"
+    ],
+    [
+     "navigation",
+     "navigation"
+    ],
+    [
+     "dolphin",
+     "dolphins"
+    ],
+    [
+     "echo",
+     "echoes"
+    ],
+    [
+     "bounce",
+     "bounce"
+    ],
+    [
+     "delay",
+     "delay"
+    ],
+    [
+     "frequency",
+     "frequency"
+    ],
+    [
+     "distance",
+     "distance"
+    ],
+    [
+     "texture",
+     "texture"
+    ],
+    [
+     "darkness",
+     "darkness"
+    ],
+    [
+     "concept",
+     "concept"
+    ],
+    [
+     "sonar",
+     "sonar"
+    ],
+    [
+     "submarine",
+     "submarines"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how some animals and machines use echoes to find objects",
+      "why sound travels faster than light",
+      "how dolphins communicate with ships",
+      "why bats are blind",
+      "how submarines are built"
+     ],
+     "answer": 0,
+     "explanation": "Metin bazı hayvanların ve makinelerin cisimleri bulmak için yankıları nasıl kullandığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a longer delay before an echo returns means that the object is ___.",
+     "options": [
+      "further away",
+      "smaller",
+      "softer",
+      "closer",
+      "moving faster"
+     ],
+     "answer": 0,
+     "explanation": "Gecikme uzaklığa göre belirlenir; yankı ne kadar geç dönerse cisim o kadar uzaktadır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'bounce' in the passage is closest in meaning to ___.",
+     "options": [
+      "be reflected",
+      "disappear",
+      "grow louder",
+      "slow down",
+      "stop"
+     ],
+     "answer": 0,
+     "explanation": "'echoes that bounce back' geri sekip yansıyan yankılar demektir.",
+     "word": "bounce"
+    }
+   ]
+  },
+  {
+   "title": "Microbes in our food",
+   "sentences": [
+    [
+     "Long before scientists understood microorganisms, people used them to make bread, cheese and yoghurt.",
+     "Bilim insanları mikroorganizmaları anlamadan çok önce insanlar onları ekmek, peynir ve yoğurt yapmak için kullanıyordu."
+    ],
+    [
+     "In fermentation, yeast or bacteria break down sugars in the absence of oxygen and produce substances such as alcohol, acids or carbon dioxide.",
+     "Mayalanmada maya ya da bakteriler oksijen yokluğunda şekerleri parçalar ve alkol, asit ya da karbondioksit gibi maddeler üretir."
+    ],
+    [
+     "When bread is baked, for example, the gas released by yeast makes the dough rise.",
+     "Örneğin ekmek pişirilirken mayanın saldığı gaz hamurun kabarmasını sağlar."
+    ],
+    [
+     "Fermentation also helps to keep food safe, because the acid it produces prevents the growth of harmful microbes; in contrast, other bacteria spoil food or cause illness, so maintaining hygiene during production is essential.",
+     "Mayalanma yiyeceklerin güvenli kalmasına da yardımcı olur, çünkü ürettiği asit zararlı mikropların çoğalmasını önler; buna karşın başka bakteriler yiyecekleri bozar ya da hastalığa yol açar, bu yüzden üretim sırasında hijyeni korumak çok önemlidir."
+    ],
+    [
+     "Today, the same principles are applied on an industrial scale to produce medicines and biofuels.",
+     "Bugün aynı ilkeler ilaç ve biyoyakıt üretmek için endüstriyel ölçekte uygulanıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "microorganism",
+     "microorganisms"
+    ],
+    [
+     "fermentation",
+     "fermentation"
+    ],
+    [
+     "yeast",
+     "yeast"
+    ],
+    [
+     "absence",
+     "absence"
+    ],
+    [
+     "bake",
+     "baked"
+    ],
+    [
+     "dough",
+     "dough"
+    ],
+    [
+     "prevent",
+     "prevents"
+    ],
+    [
+     "contrast",
+     "contrast"
+    ],
+    [
+     "spoil",
+     "spoil"
+    ],
+    [
+     "illness",
+     "illness"
+    ],
+    [
+     "maintain",
+     "maintaining"
+    ],
+    [
+     "hygiene",
+     "hygiene"
+    ],
+    [
+     "principle",
+     "principles"
+    ],
+    [
+     "industrial",
+     "industrial"
+    ],
+    [
+     "biofuel",
+     "biofuels"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how microorganisms are used to make and preserve food",
+      "why all bacteria are harmful",
+      "how bread was invented",
+      "why yoghurt contains no bacteria",
+      "how to clean a kitchen"
+     ],
+     "answer": 0,
+     "explanation": "Metin mikroorganizmaların yiyecek yapmak ve korumak için nasıl kullanıldığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that yeast in dough ___.",
+     "options": [
+      "produces carbon dioxide",
+      "needs a lot of oxygen",
+      "kills all bacteria",
+      "makes the bread sour by adding salt",
+      "stops working before baking begins"
+     ],
+     "answer": 0,
+     "explanation": "Mayanın saldığı gaz hamuru kabartır; bu gaz karbondioksittir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'absence' in the passage is closest in meaning to ___.",
+     "options": [
+      "lack",
+      "presence",
+      "excess",
+      "use",
+      "supply"
+     ],
+     "answer": 0,
+     "explanation": "'in the absence of oxygen' oksijen yokluğunda demektir.",
+     "word": "absence"
+    }
+   ]
+  },
+  {
+   "title": "When the sea rises: tsunamis",
+   "sentences": [
+    [
+     "A tsunami is a series of enormous waves usually triggered by an undersea earthquake, although landslides and volcanic eruptions can also generate one.",
+     "Tsunami, genellikle deniz altı depremiyle tetiklenen bir dizi dev dalgadır; ancak heyelanlar ve volkanik püskürmeler de tsunami oluşturabilir."
+    ],
+    [
+     "In the deep ocean, a tsunami may be less than a metre high and pass unnoticed beneath ships, yet it travels as fast as a jet aircraft.",
+     "Derin okyanusta bir tsunami bir metreden alçak olabilir ve gemilerin altından fark edilmeden geçebilir, ama bir jet uçağı kadar hızlı ilerler."
+    ],
+    [
+     "As it reaches the coast and the water becomes shallow, the wave slows down and its height increases dramatically.",
+     "Kıyıya ulaşıp su sığlaştıkça dalga yavaşlar ve yüksekliği çarpıcı biçimde artar."
+    ],
+    [
+     "Often the sea first withdraws from the shore, exposing the seabed, which is a natural warning sign.",
+     "Çoğu zaman deniz önce kıyıdan çekilir ve deniz tabanını açığa çıkarır; bu doğal bir uyarı işaretidir."
+    ],
+    [
+     "Early warning systems that combine seismic sensors and ocean buoys now give coastal communities valuable time to evacuate.",
+     "Sismik algılayıcıları ve okyanus şamandıralarını birleştiren erken uyarı sistemleri artık kıyı topluluklarına tahliye için değerli zaman kazandırıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "tsunami",
+     "tsunami"
+    ],
+    [
+     "series",
+     "series"
+    ],
+    [
+     "trigger",
+     "triggered"
+    ],
+    [
+     "undersea",
+     "undersea"
+    ],
+    [
+     "landslide",
+     "landslides"
+    ],
+    [
+     "volcanic",
+     "volcanic"
+    ],
+    [
+     "unnoticed",
+     "unnoticed"
+    ],
+    [
+     "coast",
+     "coast"
+    ],
+    [
+     "shallow",
+     "shallow"
+    ],
+    [
+     "height",
+     "height"
+    ],
+    [
+     "dramatically",
+     "dramatically"
+    ],
+    [
+     "withdraw",
+     "withdraws"
+    ],
+    [
+     "shore",
+     "shore"
+    ],
+    [
+     "sensor",
+     "sensors"
+    ],
+    [
+     "evacuate",
+     "evacuate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what tsunamis are, how they behave and how people are warned",
+      "why ships sink in tsunamis",
+      "how to measure the depth of the ocean",
+      "why landslides happen at sea",
+      "how jet aircraft fly over oceans"
+     ],
+     "answer": 0,
+     "explanation": "Metin tsunamilerin ne olduğunu, nasıl davrandığını ve insanların nasıl uyarıldığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that people on a beach who see the sea suddenly withdraw ___.",
+     "options": [
+      "should move to higher ground quickly",
+      "are safe to walk on the seabed",
+      "are watching a normal tide",
+      "should wait for the wave to arrive",
+      "will not be affected"
+     ],
+     "answer": 0,
+     "explanation": "Denizin aniden çekilmesi doğal bir uyarı işaretidir; insanlar hızla yüksek yerlere gitmelidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'unnoticed' in the passage is closest in meaning to ___.",
+     "options": [
+      "without being seen",
+      "very slowly",
+      "with great noise",
+      "dangerously",
+      "alone"
+     ],
+     "answer": 0,
+     "explanation": "'pass unnoticed' fark edilmeden geçmek demektir.",
+     "word": "unnoticed"
+    }
+   ]
+  }
+ ]
+}

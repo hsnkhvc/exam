@@ -1,0 +1,3469 @@
+{
+ "section": "fen",
+ "batch": "06",
+ "words": [
+  {
+   "band": "temel",
+   "word": "chip",
+   "pos": "noun",
+   "meanings": [
+    "yonga",
+    "çip"
+   ],
+   "patterns": [
+    [
+     "computer chip",
+     "bilgisayar yongası"
+    ],
+    [
+     "memory chip",
+     "bellek yongası"
+    ]
+   ],
+   "example": [
+    "A modern phone chip contains billions of transistors.",
+    "Modern bir telefon yongası milyarlarca transistör içerir."
+   ],
+   "synonyms": [
+    "microchip"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "transistor",
+   "pos": "noun",
+   "meanings": [
+    "transistör"
+   ],
+   "patterns": [
+    [
+     "silicon transistor",
+     "silikon transistör"
+    ],
+    [
+     "transistor size",
+     "transistör boyutu"
+    ]
+   ],
+   "example": [
+    "The transistor replaced large and fragile glass valves.",
+    "Transistör büyük ve kırılgan cam lambaların yerini aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "switch",
+   "pos": "noun",
+   "meanings": [
+    "anahtar",
+    "şalter"
+   ],
+   "patterns": [
+    [
+     "on/off switch",
+     "aç/kapa düğmesi"
+    ],
+    [
+     "electric switch",
+     "elektrik anahtarı"
+    ]
+   ],
+   "example": [
+    "Pressing the switch completes the circuit.",
+    "Anahtara basmak devreyi tamamlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "silicon",
+   "pos": "noun",
+   "meanings": [
+    "silisyum",
+    "silikon"
+   ],
+   "patterns": [
+    [
+     "silicon chip",
+     "silikon yonga"
+    ],
+    [
+     "pure silicon",
+     "saf silisyum"
+    ]
+   ],
+   "example": [
+    "Silicon is the second most abundant element in the Earth's crust.",
+    "Silisyum yer kabuğunda en bol bulunan ikinci elementtir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "semiconductor",
+   "pos": "noun",
+   "meanings": [
+    "yarı iletken"
+   ],
+   "patterns": [
+    [
+     "semiconductor industry",
+     "yarı iletken sektörü"
+    ],
+    [
+     "semiconductor material",
+     "yarı iletken malzeme"
+    ]
+   ],
+   "example": [
+    "A semiconductor conducts electricity better than glass but worse than copper.",
+    "Yarı iletken elektriği camdan daha iyi, bakırdan daha kötü iletir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "conduct",
+   "pos": "verb",
+   "meanings": [
+    "iletmek",
+    "yürütmek"
+   ],
+   "patterns": [
+    [
+     "conduct electricity",
+     "elektrik iletmek"
+    ],
+    [
+     "conduct an experiment",
+     "deney yürütmek"
+    ]
+   ],
+   "example": [
+    "Metals conduct heat much better than wood.",
+    "Metaller ısıyı tahtadan çok daha iyi iletir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "insulator",
+   "pos": "noun",
+   "meanings": [
+    "yalıtkan"
+   ],
+   "patterns": [
+    [
+     "a good insulator",
+     "iyi bir yalıtkan"
+    ],
+    [
+     "heat insulator",
+     "ısı yalıtkanı"
+    ]
+   ],
+   "example": [
+    "Rubber is a good insulator, so it is used to cover wires.",
+    "Kauçuk iyi bir yalıtkandır, bu yüzden kabloları kaplamak için kullanılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "nanometre",
+   "pos": "noun",
+   "meanings": [
+    "nanometre"
+   ],
+   "patterns": [
+    [
+     "a few nanometres",
+     "birkaç nanometre"
+    ],
+    [
+     "measured in nanometres",
+     "nanometre cinsinden ölçülen"
+    ]
+   ],
+   "example": [
+    "A nanometre is one billionth of a metre.",
+    "Bir nanometre metrenin milyarda biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "previous",
+   "pos": "adjective",
+   "meanings": [
+    "önceki"
+   ],
+   "patterns": [
+    [
+     "previous studies",
+     "önceki çalışmalar"
+    ],
+    [
+     "the previous year",
+     "önceki yıl"
+    ]
+   ],
+   "example": [
+    "The new telescope is ten times more sensitive than the previous one.",
+    "Yeni teleskop bir öncekinden on kat daha duyarlı."
+   ],
+   "synonyms": [
+    "earlier",
+    "prior"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "ozone",
+   "pos": "noun",
+   "meanings": [
+    "ozon"
+   ],
+   "patterns": [
+    [
+     "ozone layer",
+     "ozon tabakası"
+    ],
+    [
+     "ozone hole",
+     "ozon deliği"
+    ]
+   ],
+   "example": [
+    "Ozone near the ground is a harmful pollutant.",
+    "Yere yakın ozon zararlı bir kirleticidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ultraviolet",
+   "pos": "adjective",
+   "meanings": [
+    "morötesi"
+   ],
+   "patterns": [
+    [
+     "ultraviolet light",
+     "morötesi ışık"
+    ],
+    [
+     "ultraviolet radiation",
+     "morötesi ışınım"
+    ]
+   ],
+   "example": [
+    "Ultraviolet light can kill bacteria on surfaces.",
+    "Morötesi ışık yüzeylerdeki bakterileri öldürebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "refrigerator",
+   "pos": "noun",
+   "meanings": [
+    "buzdolabı"
+   ],
+   "patterns": [
+    [
+     "keep in the refrigerator",
+     "buzdolabında saklamak"
+    ],
+    [
+     "refrigerator gases",
+     "buzdolabı gazları"
+    ]
+   ],
+   "example": [
+    "A refrigerator moves heat from inside to outside.",
+    "Buzdolabı ısıyı içeriden dışarıya taşır."
+   ],
+   "synonyms": [
+    "fridge"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "destroy",
+   "pos": "verb",
+   "meanings": [
+    "yok etmek"
+   ],
+   "patterns": [
+    [
+     "completely destroy",
+     "tamamen yok etmek"
+    ],
+    [
+     "be destroyed by",
+     "...tarafından yok edilmek"
+    ]
+   ],
+   "example": [
+    "The fire destroyed thousands of hectares of forest.",
+    "Yangın binlerce hektar ormanı yok etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "exposure",
+   "pos": "noun",
+   "meanings": [
+    "maruz kalma"
+   ],
+   "patterns": [
+    [
+     "exposure to",
+     "...e maruz kalma"
+    ],
+    [
+     "long-term exposure",
+     "uzun süreli maruz kalma"
+    ]
+   ],
+   "example": [
+    "Long-term exposure to noise can damage hearing.",
+    "Gürültüye uzun süre maruz kalmak işitmeye zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "international",
+   "pos": "adjective",
+   "meanings": [
+    "uluslararası"
+   ],
+   "patterns": [
+    [
+     "international agreement",
+     "uluslararası anlaşma"
+    ],
+    [
+     "international cooperation",
+     "uluslararası işbirliği"
+    ]
+   ],
+   "example": [
+    "The space station is an international project.",
+    "Uzay istasyonu uluslararası bir projedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "recover",
+   "pos": "verb",
+   "meanings": [
+    "iyileşmek",
+    "toparlanmak",
+    "geri kazanmak"
+   ],
+   "patterns": [
+    [
+     "recover from",
+     "...den toparlanmak"
+    ],
+    [
+     "recover quickly",
+     "hızla toparlanmak"
+    ]
+   ],
+   "example": [
+    "Forests can recover from fire within a few decades.",
+    "Ormanlar yangından birkaç on yıl içinde toparlanabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expect",
+   "pos": "verb",
+   "meanings": [
+    "beklemek",
+    "ummak"
+   ],
+   "patterns": [
+    [
+     "be expected to",
+     "...mesi beklenmek"
+    ],
+    [
+     "as expected",
+     "beklendiği gibi"
+    ]
+   ],
+   "example": [
+    "Sea levels are expected to rise further.",
+    "Deniz seviyelerinin daha da yükselmesi bekleniyor."
+   ],
+   "synonyms": [
+    "anticipate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "agreement",
+   "pos": "noun",
+   "meanings": [
+    "anlaşma",
+    "uzlaşma"
+   ],
+   "patterns": [
+    [
+     "reach an agreement",
+     "anlaşmaya varmak"
+    ],
+    [
+     "general agreement",
+     "genel uzlaşı"
+    ]
+   ],
+   "example": [
+    "There is general agreement that the climate is warming.",
+    "İklimin ısındığı konusunda genel bir uzlaşı var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cite",
+   "pos": "verb",
+   "meanings": [
+    "göstermek",
+    "alıntılamak"
+   ],
+   "patterns": [
+    [
+     "cite as an example",
+     "örnek olarak göstermek"
+    ],
+    [
+     "widely cited",
+     "çok atıf alan"
+    ]
+   ],
+   "example": [
+    "The study is widely cited by other researchers.",
+    "Çalışma başka araştırmacılar tarafından çok sık alıntılanıyor."
+   ],
+   "synonyms": [
+    "quote"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cooperation",
+   "pos": "noun",
+   "meanings": [
+    "işbirliği"
+   ],
+   "patterns": [
+    [
+     "international cooperation",
+     "uluslararası işbirliği"
+    ],
+    [
+     "in cooperation with",
+     "...ile işbirliği içinde"
+    ]
+   ],
+   "example": [
+    "The project required cooperation between twenty countries.",
+    "Proje yirmi ülke arasında işbirliği gerektirdi."
+   ],
+   "synonyms": [
+    "collaboration"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "supply",
+   "pos": "noun",
+   "meanings": [
+    "arz",
+    "tedarik",
+    "kaynak"
+   ],
+   "patterns": [
+    [
+     "water supply",
+     "su kaynağı"
+    ],
+    [
+     "in short supply",
+     "kıt"
+    ]
+   ],
+   "example": [
+    "The city's water supply comes from a nearby lake.",
+    "Kentin su kaynağı yakındaki bir gölden gelir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "cellular",
+   "pos": "adjective",
+   "meanings": [
+    "hücresel"
+   ],
+   "patterns": [
+    [
+     "cellular respiration",
+     "hücresel solunum"
+    ],
+    [
+     "cellular level",
+     "hücresel düzey"
+    ]
+   ],
+   "example": [
+    "The effect was studied at the cellular level.",
+    "Etki hücresel düzeyde incelendi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "respiration",
+   "pos": "noun",
+   "meanings": [
+    "solunum"
+   ],
+   "patterns": [
+    [
+     "cellular respiration",
+     "hücresel solunum"
+    ],
+    [
+     "aerobic respiration",
+     "oksijenli solunum"
+    ]
+   ],
+   "example": [
+    "Respiration releases energy from food.",
+    "Solunum besinlerdeki enerjiyi açığa çıkarır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "presence",
+   "pos": "noun",
+   "meanings": [
+    "varlık",
+    "bulunma"
+   ],
+   "patterns": [
+    [
+     "in the presence of",
+     "...varlığında"
+    ],
+    [
+     "the presence of water",
+     "suyun varlığı"
+    ]
+   ],
+   "example": [
+    "Iron rusts in the presence of water and oxygen.",
+    "Demir su ve oksijen varlığında paslanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mitochondria",
+   "pos": "noun",
+   "meanings": [
+    "mitokondri"
+   ],
+   "patterns": [
+    [
+     "in the mitochondria",
+     "mitokondride"
+    ],
+    [
+     "mitochondria produce energy",
+     "mitokondriler enerji üretir"
+    ]
+   ],
+   "example": [
+    "Muscle cells contain large numbers of mitochondria.",
+    "Kas hücreleri çok sayıda mitokondri içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "powerhouse",
+   "pos": "noun",
+   "meanings": [
+    "güç merkezi",
+    "santral"
+   ],
+   "patterns": [
+    [
+     "the powerhouse of the cell",
+     "hücrenin güç merkezi"
+    ],
+    [
+     "economic powerhouse",
+     "ekonomik güç merkezi"
+    ]
+   ],
+   "example": [
+    "The region is an industrial powerhouse.",
+    "Bölge bir sanayi güç merkezidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "immediately",
+   "pos": "adverb",
+   "meanings": [
+    "hemen",
+    "derhâl"
+   ],
+   "patterns": [
+    [
+     "immediately after",
+     "hemen ardından"
+    ],
+    [
+     "react immediately",
+     "hemen tepki vermek"
+    ]
+   ],
+   "example": [
+    "The alarm sounds immediately if smoke is detected.",
+    "Duman algılanırsa alarm hemen çalar."
+   ],
+   "synonyms": [
+    "at once"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "muscle",
+   "pos": "noun",
+   "meanings": [
+    "kas"
+   ],
+   "patterns": [
+    [
+     "muscle cells",
+     "kas hücreleri"
+    ],
+    [
+     "heart muscle",
+     "kalp kası"
+    ]
+   ],
+   "example": [
+    "The heart is a muscle that never rests.",
+    "Kalp hiç dinlenmeyen bir kastır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "industry",
+   "pos": "noun",
+   "meanings": [
+    "sanayi",
+    "endüstri"
+   ],
+   "patterns": [
+    [
+     "chemical industry",
+     "kimya sanayii"
+    ],
+    [
+     "heavy industry",
+     "ağır sanayi"
+    ]
+   ],
+   "example": [
+    "The steel industry uses huge amounts of energy.",
+    "Çelik sanayii çok büyük miktarda enerji kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "traditional",
+   "pos": "adjective",
+   "meanings": [
+    "geleneksel"
+   ],
+   "patterns": [
+    [
+     "traditional methods",
+     "geleneksel yöntemler"
+    ],
+    [
+     "traditional energy sources",
+     "geleneksel enerji kaynakları"
+    ]
+   ],
+   "example": [
+    "Traditional light bulbs waste most of their energy as heat.",
+    "Geleneksel ampuller enerjilerinin çoğunu ısı olarak harcar."
+   ],
+   "synonyms": [
+    "conventional"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "toxic",
+   "pos": "adjective",
+   "meanings": [
+    "zehirli",
+    "toksik"
+   ],
+   "patterns": [
+    [
+     "toxic chemicals",
+     "zehirli kimyasallar"
+    ],
+    [
+     "toxic waste",
+     "zehirli atık"
+    ]
+   ],
+   "example": [
+    "Mercury is toxic to humans and animals.",
+    "Cıva insanlar ve hayvanlar için zehirlidir."
+   ],
+   "synonyms": [
+    "poisonous"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "redesign",
+   "pos": "verb",
+   "meanings": [
+    "yeniden tasarlamak"
+   ],
+   "patterns": [
+    [
+     "redesign a process",
+     "bir süreci yeniden tasarlamak"
+    ],
+    [
+     "completely redesign",
+     "tamamen yeniden tasarlamak"
+    ]
+   ],
+   "example": [
+    "Engineers had to redesign the engine to reduce noise.",
+    "Mühendisler gürültüyü azaltmak için motoru yeniden tasarlamak zorunda kaldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "catalyst",
+   "pos": "noun",
+   "meanings": [
+    "katalizör"
+   ],
+   "patterns": [
+    [
+     "act as a catalyst",
+     "katalizör işlevi görmek"
+    ],
+    [
+     "a catalyst for",
+     "...için bir katalizör"
+    ]
+   ],
+   "example": [
+    "Enzymes act as catalysts in living cells.",
+    "Enzimler canlı hücrelerde katalizör işlevi görür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "adopt",
+   "pos": "verb",
+   "meanings": [
+    "benimsemek",
+    "uygulamaya geçirmek"
+   ],
+   "patterns": [
+    [
+     "adopt a method",
+     "bir yöntemi benimsemek"
+    ],
+    [
+     "widely adopted",
+     "yaygın olarak benimsenen"
+    ]
+   ],
+   "example": [
+    "Many farmers have adopted new irrigation methods.",
+    "Birçok çiftçi yeni sulama yöntemlerini benimsedi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "hazardous",
+   "pos": "adjective",
+   "meanings": [
+    "tehlikeli",
+    "zararlı"
+   ],
+   "patterns": [
+    [
+     "hazardous waste",
+     "tehlikeli atık"
+    ],
+    [
+     "hazardous substances",
+     "tehlikeli maddeler"
+    ]
+   ],
+   "example": [
+    "Batteries are classed as hazardous waste.",
+    "Piller tehlikeli atık olarak sınıflandırılır."
+   ],
+   "synonyms": [
+    "dangerous"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "solvent",
+   "pos": "noun",
+   "meanings": [
+    "çözücü"
+   ],
+   "patterns": [
+    [
+     "organic solvent",
+     "organik çözücü"
+    ],
+    [
+     "water as a solvent",
+     "çözücü olarak su"
+    ]
+   ],
+   "example": [
+    "Water is the most common solvent on Earth.",
+    "Su Dünya'daki en yaygın çözücüdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "harmless",
+   "pos": "adjective",
+   "meanings": [
+    "zararsız"
+   ],
+   "patterns": [
+    [
+     "completely harmless",
+     "tamamen zararsız"
+    ],
+    [
+     "harmless to humans",
+     "insanlar için zararsız"
+    ]
+   ],
+   "example": [
+    "Most bacteria are harmless to humans.",
+    "Bakterilerin çoğu insanlar için zararsızdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "robotic",
+   "pos": "adjective",
+   "meanings": [
+    "robotik"
+   ],
+   "patterns": [
+    [
+     "robotic arm",
+     "robot kol"
+    ],
+    [
+     "robotic mission",
+     "robotik görev"
+    ]
+   ],
+   "example": [
+    "A robotic arm collected rocks from the surface.",
+    "Robot bir kol yüzeyden kaya topladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "rover",
+   "pos": "noun",
+   "meanings": [
+    "gezgin araç",
+    "rover"
+   ],
+   "patterns": [
+    [
+     "Mars rover",
+     "Mars gezgini"
+    ],
+    [
+     "lunar rover",
+     "Ay gezgini"
+    ]
+   ],
+   "example": [
+    "The rover has travelled more than thirty kilometres.",
+    "Gezgin araç otuz kilometreden fazla yol kat etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "explore",
+   "pos": "verb",
+   "meanings": [
+    "keşfetmek",
+    "araştırmak"
+   ],
+   "patterns": [
+    [
+     "explore space",
+     "uzayı keşfetmek"
+    ],
+    [
+     "explore the possibility",
+     "olasılığı araştırmak"
+    ]
+   ],
+   "example": [
+    "Robots are used to explore the deep sea.",
+    "Derin denizi keşfetmek için robotlar kullanılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dusty",
+   "pos": "adjective",
+   "meanings": [
+    "tozlu"
+   ],
+   "patterns": [
+    [
+     "dusty surface",
+     "tozlu yüzey"
+    ],
+    [
+     "dusty conditions",
+     "tozlu koşullar"
+    ]
+   ],
+   "example": [
+    "The dusty surface of Mars is red because of iron oxide.",
+    "Mars'ın tozlu yüzeyi demir oksit nedeniyle kırmızıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "drill",
+   "pos": "verb",
+   "meanings": [
+    "delmek",
+    "sondaj yapmak"
+   ],
+   "patterns": [
+    [
+     "drill into",
+     "...e delik açmak"
+    ],
+    [
+     "drill for oil",
+     "petrol için sondaj yapmak"
+    ]
+   ],
+   "example": [
+    "Scientists drill into the ice to study past climates.",
+    "Bilim insanları geçmiş iklimleri incelemek için buzu deler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "collect",
+   "pos": "verb",
+   "meanings": [
+    "toplamak"
+   ],
+   "patterns": [
+    [
+     "collect data",
+     "veri toplamak"
+    ],
+    [
+     "collect samples",
+     "örnek toplamak"
+    ]
+   ],
+   "example": [
+    "Bees collect nectar from flowers.",
+    "Arılar çiçeklerden nektar toplar."
+   ],
+   "synonyms": [
+    "gather"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "signal",
+   "pos": "noun",
+   "meanings": [
+    "sinyal",
+    "işaret"
+   ],
+   "patterns": [
+    [
+     "radio signal",
+     "radyo sinyali"
+    ],
+    [
+     "send a signal",
+     "sinyal göndermek"
+    ]
+   ],
+   "example": [
+    "The signal from the probe took hours to reach Earth.",
+    "Sondadan gelen sinyalin Dünya'ya ulaşması saatler sürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "decision",
+   "pos": "noun",
+   "meanings": [
+    "karar"
+   ],
+   "patterns": [
+    [
+     "make a decision",
+     "karar vermek"
+    ],
+    [
+     "decision-making",
+     "karar verme"
+    ]
+   ],
+   "example": [
+    "The decision to launch was delayed by bad weather.",
+    "Fırlatma kararı kötü hava nedeniyle ertelendi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "suggest",
+   "pos": "verb",
+   "meanings": [
+    "düşündürmek",
+    "önermek"
+   ],
+   "patterns": [
+    [
+     "evidence suggests that",
+     "kanıtlar ...i düşündürüyor"
+    ],
+    [
+     "suggest a solution",
+     "bir çözüm önermek"
+    ]
+   ],
+   "example": [
+    "The data suggest that the lake was once much larger.",
+    "Veriler gölün bir zamanlar çok daha büyük olduğunu düşündürüyor."
+   ],
+   "synonyms": [
+    "indicate",
+    "imply"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "examine",
+   "pos": "verb",
+   "meanings": [
+    "incelemek"
+   ],
+   "patterns": [
+    [
+     "examine closely",
+     "yakından incelemek"
+    ],
+    [
+     "examine the evidence",
+     "kanıtları incelemek"
+    ]
+   ],
+   "example": [
+    "Geologists examine rocks to learn about the past.",
+    "Jeologlar geçmişi öğrenmek için kayaları inceler."
+   ],
+   "synonyms": [
+    "inspect",
+    "study"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "detail",
+   "pos": "noun",
+   "meanings": [
+    "ayrıntı"
+   ],
+   "patterns": [
+    [
+     "in detail",
+     "ayrıntılı olarak"
+    ],
+    [
+     "fine detail",
+     "ince ayrıntı"
+    ]
+   ],
+   "example": [
+    "The new camera shows the surface in great detail.",
+    "Yeni kamera yüzeyi çok ayrıntılı gösteriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ancient",
+   "pos": "adjective",
+   "meanings": [
+    "çok eski",
+    "antik"
+   ],
+   "patterns": [
+    [
+     "ancient rocks",
+     "çok eski kayalar"
+    ],
+    [
+     "ancient times",
+     "eski çağlar"
+    ]
+   ],
+   "example": [
+    "Ancient rocks hold clues about the early Earth.",
+    "Çok eski kayalar Dünya'nın ilk dönemleri hakkında ipuçları barındırır."
+   ],
+   "synonyms": [
+    "very old"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "wildfire",
+   "pos": "noun",
+   "meanings": [
+    "orman yangını"
+   ],
+   "patterns": [
+    [
+     "fight a wildfire",
+     "orman yangınıyla mücadele etmek"
+    ],
+    [
+     "wildfire season",
+     "yangın mevsimi"
+    ]
+   ],
+   "example": [
+    "The wildfire burned for three weeks.",
+    "Orman yangını üç hafta sürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "destructive",
+   "pos": "adjective",
+   "meanings": [
+    "yıkıcı"
+   ],
+   "patterns": [
+    [
+     "highly destructive",
+     "son derece yıkıcı"
+    ],
+    [
+     "destructive force",
+     "yıkıcı güç"
+    ]
+   ],
+   "example": [
+    "Hurricanes are among the most destructive storms.",
+    "Kasırgalar en yıkıcı fırtınalar arasındadır."
+   ],
+   "synonyms": [
+    "damaging"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "vegetation",
+   "pos": "noun",
+   "meanings": [
+    "bitki örtüsü"
+   ],
+   "patterns": [
+    [
+     "dense vegetation",
+     "yoğun bitki örtüsü"
+    ],
+    [
+     "natural vegetation",
+     "doğal bitki örtüsü"
+    ]
+   ],
+   "example": [
+    "The vegetation on the island is mostly grass and low bushes.",
+    "Adadaki bitki örtüsü çoğunlukla ot ve alçak çalılardan oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ignite",
+   "pos": "verb",
+   "meanings": [
+    "tutuşmak",
+    "tutuşturmak"
+   ],
+   "patterns": [
+    [
+     "ignite easily",
+     "kolayca tutuşmak"
+    ],
+    [
+     "ignite a fire",
+     "yangını başlatmak"
+    ]
+   ],
+   "example": [
+    "Dry grass can ignite in extreme heat.",
+    "Kuru ot aşırı sıcakta tutuşabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "spark",
+   "pos": "noun",
+   "meanings": [
+    "kıvılcım"
+   ],
+   "patterns": [
+    [
+     "a single spark",
+     "tek bir kıvılcım"
+    ],
+    [
+     "electric spark",
+     "elektrik kıvılcımı"
+    ]
+   ],
+   "example": [
+    "A spark from a power line started the fire.",
+    "Bir elektrik hattından çıkan kıvılcım yangını başlattı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "flame",
+   "pos": "noun",
+   "meanings": [
+    "alev"
+   ],
+   "patterns": [
+    [
+     "open flame",
+     "açık alev"
+    ],
+    [
+     "burst into flames",
+     "alev almak"
+    ]
+   ],
+   "example": [
+    "The colour of a flame depends on its temperature.",
+    "Bir alevin rengi sıcaklığına bağlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rapidly",
+   "pos": "adverb",
+   "meanings": [
+    "hızla"
+   ],
+   "patterns": [
+    [
+     "grow rapidly",
+     "hızla büyümek"
+    ],
+    [
+     "rapidly changing",
+     "hızla değişen"
+    ]
+   ],
+   "example": [
+    "The ice is melting rapidly.",
+    "Buz hızla eriyor."
+   ],
+   "synonyms": [
+    "quickly"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "smoke",
+   "pos": "noun",
+   "meanings": [
+    "duman"
+   ],
+   "patterns": [
+    [
+     "thick smoke",
+     "yoğun duman"
+    ],
+    [
+     "smoke detector",
+     "duman dedektörü"
+    ]
+   ],
+   "example": [
+    "Smoke from the fires could be seen from space.",
+    "Yangınlardan çıkan duman uzaydan görülebiliyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "firefighter",
+   "pos": "noun",
+   "meanings": [
+    "itfaiyeci"
+   ],
+   "patterns": [
+    [
+     "firefighters battle",
+     "itfaiyeciler mücadele eder"
+    ],
+    [
+     "volunteer firefighter",
+     "gönüllü itfaiyeci"
+    ]
+   ],
+   "example": [
+    "A firefighter must be able to work in extreme heat.",
+    "Bir itfaiyeci aşırı sıcakta çalışabilmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "authority",
+   "pos": "noun",
+   "meanings": [
+    "yetkili makam",
+    "otorite"
+   ],
+   "patterns": [
+    [
+     "local authorities",
+     "yerel yönetimler"
+    ],
+    [
+     "health authority",
+     "sağlık otoritesi"
+    ]
+   ],
+   "example": [
+    "The local authority closed the beach after the oil spill.",
+    "Yerel yönetim petrol sızıntısından sonra plajı kapattı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "electronic",
+   "pos": "adjective",
+   "meanings": [
+    "elektronik"
+   ],
+   "patterns": [
+    [
+     "electronic devices",
+     "elektronik cihazlar"
+    ],
+    [
+     "electronic waste",
+     "elektronik atık"
+    ]
+   ],
+   "example": [
+    "Electronic devices should not be thrown away with ordinary rubbish.",
+    "Elektronik cihazlar sıradan çöple birlikte atılmamalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "screen",
+   "pos": "noun",
+   "meanings": [
+    "ekran"
+   ],
+   "patterns": [
+    [
+     "touch screen",
+     "dokunmatik ekran"
+    ],
+    [
+     "screen time",
+     "ekran süresi"
+    ]
+   ],
+   "example": [
+    "The screen of the phone is made of strengthened glass.",
+    "Telefonun ekranı güçlendirilmiş camdan yapılmıştır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "proportion",
+   "pos": "noun",
+   "meanings": [
+    "oran",
+    "pay"
+   ],
+   "patterns": [
+    [
+     "a large proportion of",
+     "büyük bir kısmı"
+    ],
+    [
+     "in proportion to",
+     "...ile orantılı olarak"
+    ]
+   ],
+   "example": [
+    "A large proportion of the Earth's species live in rainforests.",
+    "Dünya'daki türlerin büyük bir kısmı yağmur ormanlarında yaşar."
+   ],
+   "synonyms": [
+    "share",
+    "percentage"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "landfill",
+   "pos": "noun",
+   "meanings": [
+    "çöp depolama alanı"
+   ],
+   "patterns": [
+    [
+     "landfill site",
+     "çöp depolama sahası"
+    ],
+    [
+     "end up in landfill",
+     "çöplükte son bulmak"
+    ]
+   ],
+   "example": [
+    "Plastic can stay in a landfill for centuries.",
+    "Plastik bir çöp depolama alanında yüzyıllarca kalabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "informally",
+   "pos": "adverb",
+   "meanings": [
+    "kayıt dışı olarak",
+    "resmî olmayan biçimde"
+   ],
+   "patterns": [
+    [
+     "work informally",
+     "kayıt dışı çalışmak"
+    ],
+    [
+     "informally recycled",
+     "kayıt dışı geri dönüştürülen"
+    ]
+   ],
+   "example": [
+    "In many cities, waste is collected informally.",
+    "Birçok kentte atıklar kayıt dışı yollarla toplanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "cable",
+   "pos": "noun",
+   "meanings": [
+    "kablo"
+   ],
+   "patterns": [
+    [
+     "power cable",
+     "güç kablosu"
+    ],
+    [
+     "undersea cable",
+     "deniz altı kablosu"
+    ]
+   ],
+   "example": [
+    "Copper cables carry electricity to homes.",
+    "Bakır kablolar elektriği evlere taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fume",
+   "pos": "noun",
+   "meanings": [
+    "duman",
+    "zehirli gaz"
+   ],
+   "patterns": [
+    [
+     "toxic fumes",
+     "zehirli dumanlar"
+    ],
+    [
+     "exhaust fumes",
+     "egzoz dumanı"
+    ]
+   ],
+   "example": [
+    "Each toxic fume from the factory was measured.",
+    "Fabrikadan çıkan her zehirli gaz ölçüldü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dismantle",
+   "pos": "verb",
+   "meanings": [
+    "sökmek",
+    "parçalarına ayırmak"
+   ],
+   "patterns": [
+    [
+     "dismantle a machine",
+     "bir makineyi sökmek"
+    ],
+    [
+     "easy to dismantle",
+     "kolay sökülebilen"
+    ]
+   ],
+   "example": [
+    "Workers dismantle old ships to recover the steel.",
+    "İşçiler çeliği geri kazanmak için eski gemileri söker."
+   ],
+   "synonyms": [
+    "take apart"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "law",
+   "pos": "noun",
+   "meanings": [
+    "yasa",
+    "kanun"
+   ],
+   "patterns": [
+    [
+     "the laws of physics",
+     "fizik yasaları"
+    ],
+    [
+     "pass a law",
+     "yasa çıkarmak"
+    ]
+   ],
+   "example": [
+    "Nothing can break the laws of physics.",
+    "Hiçbir şey fizik yasalarını çiğneyemez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "manufacturer",
+   "pos": "noun",
+   "meanings": [
+    "üretici"
+   ],
+   "patterns": [
+    [
+     "car manufacturer",
+     "otomobil üreticisi"
+    ],
+    [
+     "leading manufacturer",
+     "önde gelen üretici"
+    ]
+   ],
+   "example": [
+    "The manufacturer recalled the faulty batteries.",
+    "Üretici arızalı pilleri geri çağırdı."
+   ],
+   "synonyms": [
+    "producer"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "responsibility",
+   "pos": "noun",
+   "meanings": [
+    "sorumluluk"
+   ],
+   "patterns": [
+    [
+     "take responsibility for",
+     "...in sorumluluğunu üstlenmek"
+    ],
+    [
+     "shared responsibility",
+     "ortak sorumluluk"
+    ]
+   ],
+   "example": [
+    "Protecting the oceans is a shared responsibility.",
+    "Okyanusları korumak ortak bir sorumluluktur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "product",
+   "pos": "noun",
+   "meanings": [
+    "ürün"
+   ],
+   "patterns": [
+    [
+     "waste product",
+     "atık ürün"
+    ],
+    [
+     "end product",
+     "son ürün"
+    ]
+   ],
+   "example": [
+    "Carbon dioxide is a waste product of respiration.",
+    "Karbondioksit solunumun atık ürünüdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "mechanical",
+   "pos": "adjective",
+   "meanings": [
+    "mekanik"
+   ],
+   "patterns": [
+    [
+     "mechanical energy",
+     "mekanik enerji"
+    ],
+    [
+     "mechanical failure",
+     "mekanik arıza"
+    ]
+   ],
+   "example": [
+    "A generator converts mechanical energy into electricity.",
+    "Jeneratör mekanik enerjiyi elektriğe dönüştürür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "medieval",
+   "pos": "adjective",
+   "meanings": [
+    "ortaçağa ait"
+   ],
+   "patterns": [
+    [
+     "medieval period",
+     "Ortaçağ dönemi"
+    ],
+    [
+     "medieval scholars",
+     "Ortaçağ bilginleri"
+    ]
+   ],
+   "example": [
+    "Medieval scholars translated many ancient scientific texts.",
+    "Ortaçağ bilginleri pek çok eski bilimsel metni çevirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pendulum",
+   "pos": "noun",
+   "meanings": [
+    "sarkaç"
+   ],
+   "patterns": [
+    [
+     "swing of a pendulum",
+     "sarkacın salınımı"
+    ],
+    [
+     "pendulum clock",
+     "sarkaçlı saat"
+    ]
+   ],
+   "example": [
+    "A pendulum swings at a regular rate.",
+    "Sarkaç düzenli bir hızla salınır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "quartz",
+   "pos": "noun",
+   "meanings": [
+    "kuvars"
+   ],
+   "patterns": [
+    [
+     "quartz crystal",
+     "kuvars kristali"
+    ],
+    [
+     "quartz watch",
+     "kuvars saat"
+    ]
+   ],
+   "example": [
+    "Quartz is a hard mineral made of silicon and oxygen.",
+    "Kuvars silisyum ve oksijenden oluşan sert bir mineraldir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "crystal",
+   "pos": "noun",
+   "meanings": [
+    "kristal"
+   ],
+   "patterns": [
+    [
+     "salt crystal",
+     "tuz kristali"
+    ],
+    [
+     "crystal structure",
+     "kristal yapı"
+    ]
+   ],
+   "example": [
+    "Snowflakes are ice crystals with six sides.",
+    "Kar taneleri altı kenarlı buz kristalleridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vibrate",
+   "pos": "verb",
+   "meanings": [
+    "titreşmek"
+   ],
+   "patterns": [
+    [
+     "vibrate rapidly",
+     "hızla titreşmek"
+    ],
+    [
+     "cause to vibrate",
+     "titreştirmek"
+    ]
+   ],
+   "example": [
+    "Guitar strings vibrate to produce sound.",
+    "Gitar telleri ses çıkarmak için titreşir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "precise",
+   "pos": "adjective",
+   "meanings": [
+    "kesin",
+    "hassas"
+   ],
+   "patterns": [
+    [
+     "precise measurement",
+     "kesin ölçüm"
+    ],
+    [
+     "to be precise",
+     "kesin konuşmak gerekirse"
+    ]
+   ],
+   "example": [
+    "Surgeons need precise instruments.",
+    "Cerrahların hassas aletlere ihtiyacı vardır."
+   ],
+   "synonyms": [
+    "exact",
+    "accurate"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "voltage",
+   "pos": "noun",
+   "meanings": [
+    "gerilim",
+    "voltaj"
+   ],
+   "patterns": [
+    [
+     "high voltage",
+     "yüksek gerilim"
+    ],
+    [
+     "apply a voltage",
+     "gerilim uygulamak"
+    ]
+   ],
+   "example": [
+    "High voltage power lines carry electricity over long distances.",
+    "Yüksek gerilim hatları elektriği uzun mesafelere taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "watch",
+   "pos": "noun",
+   "meanings": [
+    "kol saati"
+   ],
+   "patterns": [
+    [
+     "digital watch",
+     "dijital saat"
+    ],
+    [
+     "wear a watch",
+     "saat takmak"
+    ]
+   ],
+   "example": [
+    "A smart watch can measure your heart rate.",
+    "Akıllı saat kalp atış hızınızı ölçebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "oscillation",
+   "pos": "noun",
+   "meanings": [
+    "salınım"
+   ],
+   "patterns": [
+    [
+     "rapid oscillation",
+     "hızlı salınım"
+    ],
+    [
+     "frequency of oscillation",
+     "salınım frekansı"
+    ]
+   ],
+   "example": [
+    "Each oscillation of the crystal takes a fixed time.",
+    "Kristalin her salınımı sabit bir süre alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "precision",
+   "pos": "noun",
+   "meanings": [
+    "kesinlik",
+    "hassasiyet"
+   ],
+   "patterns": [
+    [
+     "with great precision",
+     "büyük bir kesinlikle"
+    ],
+    [
+     "high precision",
+     "yüksek hassasiyet"
+    ]
+   ],
+   "example": [
+    "The parts were made with great precision.",
+    "Parçalar büyük bir hassasiyetle üretildi."
+   ],
+   "synonyms": [
+    "accuracy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "merely",
+   "pos": "adverb",
+   "meanings": [
+    "yalnızca",
+    "sadece"
+   ],
+   "patterns": [
+    [
+     "not merely",
+     "yalnızca ... değil"
+    ],
+    [
+     "merely a theory",
+     "yalnızca bir kuram"
+    ]
+   ],
+   "example": [
+    "The result was not merely a lucky accident.",
+    "Sonuç yalnızca şanslı bir rastlantı değildi."
+   ],
+   "synonyms": [
+    "only",
+    "simply"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "academic",
+   "pos": "adjective",
+   "meanings": [
+    "akademik",
+    "kuramsal"
+   ],
+   "patterns": [
+    [
+     "academic research",
+     "akademik araştırma"
+    ],
+    [
+     "purely academic",
+     "tamamen kuramsal"
+    ]
+   ],
+   "example": [
+    "The question is not purely academic; it has practical consequences.",
+    "Soru tamamen kuramsal değil; pratik sonuçları var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "correspond",
+   "pos": "verb",
+   "meanings": [
+    "karşılık gelmek",
+    "uymak"
+   ],
+   "patterns": [
+    [
+     "correspond to",
+     "...e karşılık gelmek"
+    ],
+    [
+     "correspond closely",
+     "yakından örtüşmek"
+    ]
+   ],
+   "example": [
+    "Each colour on the map corresponds to a different height.",
+    "Haritadaki her renk farklı bir yüksekliğe karşılık gelir."
+   ],
+   "synonyms": [
+    "match"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "considerable",
+   "pos": "adjective",
+   "meanings": [
+    "büyük",
+    "hatırı sayılır"
+   ],
+   "patterns": [
+    [
+     "considerable amount",
+     "hatırı sayılır miktar"
+    ],
+    [
+     "at considerable cost",
+     "büyük bir maliyetle"
+    ]
+   ],
+   "example": [
+    "The project required a considerable amount of energy.",
+    "Proje hatırı sayılır miktarda enerji gerektirdi."
+   ],
+   "synonyms": [
+    "substantial"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "despite",
+   "pos": "preposition",
+   "meanings": [
+    "-e rağmen"
+   ],
+   "patterns": [
+    [
+     "despite the fact that",
+     "...mesine rağmen"
+    ],
+    [
+     "despite efforts",
+     "çabalara rağmen"
+    ]
+   ],
+   "example": [
+    "Despite years of research, the cause remains unknown.",
+    "Yıllarca süren araştırmaya rağmen neden hâlâ bilinmiyor."
+   ],
+   "synonyms": [
+    "in spite of"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "potentially",
+   "pos": "adverb",
+   "meanings": [
+    "potansiyel olarak"
+   ],
+   "patterns": [
+    [
+     "potentially dangerous",
+     "potansiyel olarak tehlikeli"
+    ],
+    [
+     "potentially useful",
+     "yararlı olabilecek"
+    ]
+   ],
+   "example": [
+    "Some asteroids are potentially dangerous to Earth.",
+    "Bazı asteroitler Dünya için potansiyel olarak tehlikelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "whereas",
+   "pos": "conjunction",
+   "meanings": [
+    "oysa",
+    "buna karşın"
+   ],
+   "patterns": [
+    [
+     "whereas others",
+     "oysa diğerleri"
+    ],
+    [
+     "..., whereas ...",
+     "..., oysa ..."
+    ]
+   ],
+   "example": [
+    "Copper conducts electricity, whereas glass does not.",
+    "Bakır elektriği iletir, oysa cam iletmez."
+   ],
+   "synonyms": [
+    "while"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "moreover",
+   "pos": "adverb",
+   "meanings": [
+    "üstelik",
+    "ayrıca"
+   ],
+   "patterns": [
+    [
+     "moreover, ...",
+     "üstelik ..."
+    ],
+    [
+     "and moreover",
+     "ve dahası"
+    ]
+   ],
+   "example": [
+    "Solar power is clean; moreover, its cost has fallen sharply.",
+    "Güneş enerjisi temizdir; üstelik maliyeti keskin biçimde düştü."
+   ],
+   "synonyms": [
+    "furthermore",
+    "in addition"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "thus",
+   "pos": "adverb",
+   "meanings": [
+    "böylece",
+    "bu nedenle"
+   ],
+   "patterns": [
+    [
+     "thus reducing",
+     "böylece azaltarak"
+    ],
+    [
+     "and thus",
+     "ve böylece"
+    ]
+   ],
+   "example": [
+    "Trees absorb carbon dioxide and thus slow climate change.",
+    "Ağaçlar karbondioksit emer ve böylece iklim değişikliğini yavaşlatır."
+   ],
+   "synonyms": [
+    "therefore",
+    "hence"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hence",
+   "pos": "adverb",
+   "meanings": [
+    "bu yüzden",
+    "dolayısıyla"
+   ],
+   "patterns": [
+    [
+     "hence the name",
+     "adı da buradan gelir"
+    ],
+    [
+     "and hence",
+     "ve dolayısıyla"
+    ]
+   ],
+   "example": [
+    "The metal does not rust; hence it is used in kitchens.",
+    "Metal paslanmaz; bu yüzden mutfaklarda kullanılır."
+   ],
+   "synonyms": [
+    "therefore",
+    "thus"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "furthermore",
+   "pos": "adverb",
+   "meanings": [
+    "ayrıca",
+    "bundan başka"
+   ],
+   "patterns": [
+    [
+     "furthermore, ...",
+     "ayrıca ..."
+    ],
+    [
+     "furthermore it is",
+     "bundan başka ...dir"
+    ]
+   ],
+   "example": [
+    "The method is cheap; furthermore, it produces little waste.",
+    "Yöntem ucuz; ayrıca az atık üretiyor."
+   ],
+   "synonyms": [
+    "moreover"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "nevertheless",
+   "pos": "adverb",
+   "meanings": [
+    "yine de",
+    "bununla birlikte"
+   ],
+   "patterns": [
+    [
+     "but nevertheless",
+     "ama yine de"
+    ],
+    [
+     "nevertheless, ...",
+     "bununla birlikte ..."
+    ]
+   ],
+   "example": [
+    "The experiment failed; nevertheless, the team learned a lot.",
+    "Deney başarısız oldu; yine de ekip çok şey öğrendi."
+   ],
+   "synonyms": [
+    "nonetheless",
+    "however"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "therefore",
+   "pos": "adverb",
+   "meanings": [
+    "bu nedenle"
+   ],
+   "patterns": [
+    [
+     "and therefore",
+     "ve bu nedenle"
+    ],
+    [
+     "therefore, ...",
+     "bu nedenle ..."
+    ]
+   ],
+   "example": [
+    "Light is faster than sound; therefore, we see lightning before we hear thunder.",
+    "Işık sesten hızlıdır; bu nedenle şimşeği gök gürültüsünü duymadan önce görürüz."
+   ],
+   "synonyms": [
+    "thus",
+    "consequently"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "although",
+   "pos": "conjunction",
+   "meanings": [
+    "-e rağmen",
+    "-dığı hâlde"
+   ],
+   "patterns": [
+    [
+     "although it is",
+     "...olmasına rağmen"
+    ],
+    [
+     "even although",
+     "...sa bile"
+    ]
+   ],
+   "example": [
+    "Although Venus is further from the Sun, it is hotter than Mercury.",
+    "Venüs Güneş'e daha uzak olmasına rağmen Merkür'den daha sıcaktır."
+   ],
+   "synonyms": [
+    "though"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "unless",
+   "pos": "conjunction",
+   "meanings": [
+    "-medikçe",
+    "-mezse"
+   ],
+   "patterns": [
+    [
+     "unless otherwise stated",
+     "aksi belirtilmedikçe"
+    ],
+    [
+     "unless action is taken",
+     "önlem alınmazsa"
+    ]
+   ],
+   "example": [
+    "Water will not boil unless it reaches 100 degrees at sea level.",
+    "Su deniz seviyesinde 100 dereceye ulaşmadıkça kaynamaz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "whether",
+   "pos": "conjunction",
+   "meanings": [
+    "-ip -mediği"
+   ],
+   "patterns": [
+    [
+     "whether or not",
+     "olsun ya da olmasın"
+    ],
+    [
+     "determine whether",
+     "...ip ...mediğini belirlemek"
+    ]
+   ],
+   "example": [
+    "Scientists want to know whether there is life on Mars.",
+    "Bilim insanları Mars'ta yaşam olup olmadığını bilmek istiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "mainly",
+   "pos": "adverb",
+   "meanings": [
+    "başlıca",
+    "çoğunlukla"
+   ],
+   "patterns": [
+    [
+     "mainly because",
+     "çoğunlukla ... yüzünden"
+    ],
+    [
+     "consist mainly of",
+     "çoğunlukla ...den oluşmak"
+    ]
+   ],
+   "example": [
+    "The Sun consists mainly of hydrogen and helium.",
+    "Güneş çoğunlukla hidrojen ve helyumdan oluşur."
+   ],
+   "synonyms": [
+    "chiefly",
+    "primarily"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "particularly",
+   "pos": "adverb",
+   "meanings": [
+    "özellikle"
+   ],
+   "patterns": [
+    [
+     "particularly important",
+     "özellikle önemli"
+    ],
+    [
+     "particularly in",
+     "özellikle ...de"
+    ]
+   ],
+   "example": [
+    "Coral reefs are particularly sensitive to warming.",
+    "Mercan resifleri ısınmaya karşı özellikle hassastır."
+   ],
+   "synonyms": [
+    "especially"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "The tiny switches inside computers",
+   "sentences": [
+    [
+     "Every computer chip contains billions of transistors, tiny switches that turn an electric current on or off.",
+     "Her bilgisayar yongası, elektrik akımını açıp kapatan minik anahtarlar olan milyarlarca transistör içerir."
+    ],
+    [
+     "They are made from silicon, a semiconductor whose ability to conduct electricity lies between that of a good conductor such as copper and an insulator that resists current.",
+     "Transistörler, elektrik iletme yeteneği bakır gibi iyi bir iletken ile akıma direnen bir yalıtkan arasında yer alan bir yarı iletken olan silisyumdan yapılır."
+    ],
+    [
+     "By adding small amounts of other elements, engineers can change how easily charge moves through the material.",
+     "Mühendisler az miktarda başka element ekleyerek yükün malzeme içinde ne kadar kolay hareket ettiğini değiştirebilir."
+    ],
+    [
+     "For decades, each new generation of chips contained approximately twice as many transistors as the previous one.",
+     "Onlarca yıl boyunca her yeni yonga kuşağı bir öncekinin yaklaşık iki katı transistör içerdi."
+    ],
+    [
+     "Today, however, some parts of a transistor are only a few nanometres wide, and physical limits make further shrinking increasingly difficult.",
+     "Ancak bugün bir transistörün bazı bölümleri yalnızca birkaç nanometre genişliğinde ve fiziksel sınırlar daha fazla küçültmeyi giderek zorlaştırıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "chip",
+     "chip"
+    ],
+    [
+     "transistor",
+     "transistors"
+    ],
+    [
+     "switch",
+     "switches"
+    ],
+    [
+     "silicon",
+     "silicon"
+    ],
+    [
+     "semiconductor",
+     "semiconductor"
+    ],
+    [
+     "conduct",
+     "conduct"
+    ],
+    [
+     "conductor",
+     "conductor"
+    ],
+    [
+     "insulator",
+     "insulator"
+    ],
+    [
+     "resist",
+     "resists"
+    ],
+    [
+     "change",
+     "change"
+    ],
+    [
+     "generation",
+     "generation"
+    ],
+    [
+     "approximately",
+     "approximately"
+    ],
+    [
+     "previous",
+     "previous"
+    ],
+    [
+     "nanometre",
+     "nanometres"
+    ],
+    [
+     "limit",
+     "limits"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how transistors work and why making them smaller is becoming harder",
+      "why copper is used in computer chips",
+      "how insulators are produced",
+      "why computers need less electricity today",
+      "the history of the first computer"
+     ],
+     "answer": 0,
+     "explanation": "Metin transistörlerin nasıl çalıştığını ve onları küçültmenin neden zorlaştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the rapid growth in the number of transistors per chip ___.",
+     "options": [
+      "may not continue in the same way",
+      "will speed up in the future",
+      "has never slowed down",
+      "depends on using more copper",
+      "was caused by insulators"
+     ],
+     "answer": 0,
+     "explanation": "Fiziksel sınırlar küçültmeyi zorlaştırıyor; hızlı artış aynı biçimde sürmeyebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'approximately' in the passage is closest in meaning to ___.",
+     "options": [
+      "roughly",
+      "exactly",
+      "never",
+      "more than",
+      "less than"
+     ],
+     "answer": 0,
+     "explanation": "'approximately twice' yaklaşık iki katı demektir.",
+     "word": "approximately"
+    }
+   ]
+  },
+  {
+   "title": "Repairing the ozone layer",
+   "sentences": [
+    [
+     "High in the atmosphere, a thin layer of ozone absorbs most of the harmful ultraviolet radiation from the Sun.",
+     "Atmosferin yükseklerinde ince bir ozon tabakası Güneş'ten gelen zararlı morötesi ışınımın çoğunu emer."
+    ],
+    [
+     "In the 1980s, scientists discovered that chemicals called CFCs, which were then frequently used in refrigerators and spray cans, were destroying this layer.",
+     "1980'lerde bilim insanları o dönem buzdolaplarında ve sprey kutularında sık kullanılan CFC adlı kimyasalların bu tabakayı yok ettiğini keşfetti."
+    ],
+    [
+     "The consequences could have been serious, because greater exposure to ultraviolet light increases the risk of skin cancer and damages crops.",
+     "Sonuçlar ciddi olabilirdi, çünkü morötesi ışığa daha fazla maruz kalmak deri kanseri riskini artırır ve ürünlere zarar verir."
+    ],
+    [
+     "In response, the international community signed an agreement to stop producing these substances, and the layer is now slowly beginning to recover.",
+     "Buna karşılık uluslararası topluluk bu maddelerin üretimini durdurmak için bir anlaşma imzaladı ve tabaka şimdi yavaş yavaş toparlanmaya başlıyor."
+    ],
+    [
+     "It is expected to return to its earlier condition within the next few decades, and the agreement is often cited as proof that global cooperation can benefit the environment.",
+     "Önümüzdeki birkaç on yıl içinde eski hâline dönmesi bekleniyor ve anlaşma, küresel işbirliğinin çevreye yarar sağlayabileceğinin kanıtı olarak sık sık gösteriliyor."
+    ]
+   ],
+   "targets": [
+    [
+     "ozone",
+     "ozone"
+    ],
+    [
+     "ultraviolet",
+     "ultraviolet"
+    ],
+    [
+     "frequently",
+     "frequently"
+    ],
+    [
+     "refrigerator",
+     "refrigerators"
+    ],
+    [
+     "destroy",
+     "destroying"
+    ],
+    [
+     "consequence",
+     "consequences"
+    ],
+    [
+     "exposure",
+     "exposure"
+    ],
+    [
+     "international",
+     "international"
+    ],
+    [
+     "community",
+     "community"
+    ],
+    [
+     "agreement",
+     "agreement"
+    ],
+    [
+     "recover",
+     "recover"
+    ],
+    [
+     "expect",
+     "expected"
+    ],
+    [
+     "cite",
+     "cited"
+    ],
+    [
+     "cooperation",
+     "cooperation"
+    ],
+    [
+     "benefit",
+     "benefit"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the ozone layer was damaged and how international action is helping it recover",
+      "why ultraviolet light is good for crops",
+      "how refrigerators work",
+      "why CFCs are still widely used",
+      "the causes of skin cancer"
+     ],
+     "answer": 0,
+     "explanation": "Metin ozon tabakasının nasıl zarar gördüğünü ve uluslararası eylemin onun toparlanmasına nasıl yardım ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that without the international agreement, ___.",
+     "options": [
+      "the ozone layer would probably have continued to thin",
+      "skin cancer would have disappeared",
+      "CFCs would have been banned anyway",
+      "crops would have grown faster",
+      "ultraviolet radiation would have decreased"
+     ],
+     "answer": 0,
+     "explanation": "Tabakanın toparlanması anlaşmadan sonra başladı; anlaşma olmasaydı incelmesi büyük olasılıkla sürerdi."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'consequences' in the passage is closest in meaning to ___.",
+     "options": [
+      "results",
+      "causes",
+      "costs",
+      "reasons",
+      "solutions"
+     ],
+     "answer": 0,
+     "explanation": "'The consequences could have been serious' sonuçları ciddi olabilirdi demektir.",
+     "word": "consequence"
+    }
+   ]
+  },
+  {
+   "title": "How cells release energy",
+   "sentences": [
+    [
+     "Every living cell needs a constant supply of energy to grow, repair itself and move.",
+     "Her canlı hücrenin büyümek, kendini onarmak ve hareket etmek için sürekli bir enerji kaynağına ihtiyacı vardır."
+    ],
+    [
+     "In most organisms, this energy comes from cellular respiration, a series of reactions that break down glucose in the presence of oxygen.",
+     "Çoğu organizmada bu enerji, glikozu oksijen varlığında parçalayan bir dizi tepkime olan hücresel solunumdan gelir."
+    ],
+    [
+     "The process takes place mainly in mitochondria, small structures often described as the powerhouses of the cell.",
+     "Süreç çoğunlukla, sıklıkla hücrenin güç merkezleri olarak tanımlanan küçük yapılar olan mitokondrilerde gerçekleşir."
+    ],
+    [
+     "It releases carbon dioxide and water and stores the energy in a molecule that cells can use immediately, while hard-working muscles that lack oxygen switch to a less efficient process.",
+     "Süreç karbondioksit ve su açığa çıkarır ve enerjiyi hücrelerin hemen kullanabileceği bir molekülde depolar; oksijeni yetersiz kalan, yoğun çalışan kaslar ise daha az verimli bir sürece geçer."
+    ],
+    [
+     "In a sense, respiration is the reverse of photosynthesis.",
+     "Bir bakıma solunum fotosentezin tersidir."
+    ]
+   ],
+   "targets": [
+    [
+     "supply",
+     "supply"
+    ],
+    [
+     "organism",
+     "organisms"
+    ],
+    [
+     "cellular",
+     "cellular"
+    ],
+    [
+     "respiration",
+     "respiration"
+    ],
+    [
+     "glucose",
+     "glucose"
+    ],
+    [
+     "presence",
+     "presence"
+    ],
+    [
+     "mitochondria",
+     "mitochondria"
+    ],
+    [
+     "structure",
+     "structures"
+    ],
+    [
+     "powerhouse",
+     "powerhouses"
+    ],
+    [
+     "release",
+     "releases"
+    ],
+    [
+     "immediately",
+     "immediately"
+    ],
+    [
+     "muscle",
+     "muscles"
+    ],
+    [
+     "efficient",
+     "efficient"
+    ],
+    [
+     "reverse",
+     "reverse"
+    ],
+    [
+     "photosynthesis",
+     "photosynthesis"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how cells obtain energy from glucose",
+      "why muscles do not need oxygen",
+      "how mitochondria were discovered",
+      "why plants do not carry out respiration",
+      "how glucose is made in the liver"
+     ],
+     "answer": 0,
+     "explanation": "Metin hücrelerin glikozdan nasıl enerji elde ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that during intense exercise, muscles ___.",
+     "options": [
+      "may produce energy less efficiently",
+      "stop using glucose",
+      "produce more oxygen",
+      "carry out photosynthesis",
+      "do not need energy"
+     ],
+     "answer": 0,
+     "explanation": "Oksijeni yetersiz kalan kaslar daha az verimli bir sürece geçer; enerji daha az verimli üretilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'presence' in the passage is closest in meaning to ___.",
+     "options": [
+      "existence",
+      "absence",
+      "shortage",
+      "temperature",
+      "movement"
+     ],
+     "answer": 0,
+     "explanation": "'in the presence of oxygen' oksijen varken, oksijen varlığında demektir.",
+     "word": "presence"
+    }
+   ]
+  },
+  {
+   "title": "Cleaner chemistry",
+   "sentences": [
+    [
+     "The chemical industry produces materials that modern life depends on, but traditional methods often pollute the air and water and leave toxic residue behind.",
+     "Kimya sanayii modern yaşamın bağımlı olduğu malzemeleri üretir, ancak geleneksel yöntemler çoğu zaman havayı ve suyu kirletir ve geride zehirli kalıntılar bırakır."
+    ],
+    [
+     "Green chemistry aims to redesign these processes so that they generate less waste from the start.",
+     "Yeşil kimya bu süreçleri baştan daha az atık üretecek biçimde yeniden tasarlamayı amaçlar."
+    ],
+    [
+     "One key tool is the catalyst, a substance that speeds up a reaction without being used up.",
+     "Temel araçlardan biri, tükenmeden bir tepkimeyi hızlandıran bir madde olan katalizördür."
+    ],
+    [
+     "Better catalysts allow reactions to run at lower temperatures, which significantly reduces energy use and can increase productivity at the same time.",
+     "Daha iyi katalizörler tepkimelerin daha düşük sıcaklıklarda gerçekleşmesini sağlar; bu da enerji kullanımını önemli ölçüde azaltır ve aynı zamanda verimliliği artırabilir."
+    ],
+    [
+     "New methods must pass careful trials before factories adopt them, but several have already replaced hazardous solvents with water or other harmless liquids.",
+     "Yeni yöntemlerin fabrikalar tarafından benimsenmeden önce dikkatli denemelerden geçmesi gerekir, ancak bazıları tehlikeli çözücülerin yerine şimdiden su ya da başka zararsız sıvılar koydu."
+    ]
+   ],
+   "targets": [
+    [
+     "industry",
+     "industry"
+    ],
+    [
+     "traditional",
+     "traditional"
+    ],
+    [
+     "pollute",
+     "pollute"
+    ],
+    [
+     "toxic",
+     "toxic"
+    ],
+    [
+     "residue",
+     "residue"
+    ],
+    [
+     "redesign",
+     "redesign"
+    ],
+    [
+     "waste",
+     "waste"
+    ],
+    [
+     "catalyst",
+     "catalyst"
+    ],
+    [
+     "significantly",
+     "significantly"
+    ],
+    [
+     "productivity",
+     "productivity"
+    ],
+    [
+     "trial",
+     "trials"
+    ],
+    [
+     "adopt",
+     "adopt"
+    ],
+    [
+     "hazardous",
+     "hazardous"
+    ],
+    [
+     "solvent",
+     "solvents"
+    ],
+    [
+     "harmless",
+     "harmless"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how chemistry can be made cleaner and more efficient",
+      "why the chemical industry should be closed",
+      "how catalysts are used up in reactions",
+      "why water is a dangerous solvent",
+      "the history of toxic waste"
+     ],
+     "answer": 0,
+     "explanation": "Metin kimyanın nasıl daha temiz ve verimli hâle getirilebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a catalyst ___.",
+     "options": [
+      "can be used again after a reaction",
+      "is destroyed in every reaction",
+      "always increases pollution",
+      "only works at high temperatures",
+      "is a type of solvent"
+     ],
+     "answer": 0,
+     "explanation": "Katalizör tükenmeden tepkimeyi hızlandırır; tepkimeden sonra yeniden kullanılabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'hazardous' in the passage is closest in meaning to ___.",
+     "options": [
+      "dangerous",
+      "cheap",
+      "common",
+      "liquid",
+      "useful"
+     ],
+     "answer": 0,
+     "explanation": "'hazardous solvents' tehlikeli çözücüler demektir.",
+     "word": "hazardous"
+    }
+   ]
+  },
+  {
+   "title": "Robots on Mars",
+   "sentences": [
+    [
+     "Since the 1990s, several robotic rovers have explored the surface of Mars.",
+     "1990'lardan bu yana birkaç robotik gezgin araç Mars'ın yüzeyini keşfetti."
+    ],
+    [
+     "Controlled from Earth, they travel slowly across the dusty ground, photographing rocks and drilling into them to collect samples.",
+     "Dünya'dan yönetilen bu araçlar tozlu zeminde yavaşça ilerler, kayaların fotoğrafını çeker ve örnek toplamak için onları deler."
+    ],
+    [
+     "Because radio signals take between three and twenty-two minutes to reach the planet, the rovers must be able to make some decisions on their own.",
+     "Radyo sinyallerinin gezegene ulaşması üç ile yirmi iki dakika arasında sürdüğü için gezgin araçların bazı kararları kendi başlarına verebilmesi gerekir."
+    ],
+    [
+     "Their discoveries have been extremely valuable: they have found minerals that only form in water, which suggests that Mars was once warmer and wetter.",
+     "Keşifleri son derece değerli oldu: yalnızca suda oluşan mineraller buldular; bu da Mars'ın bir zamanlar daha sıcak ve daha ıslak olduğunu düşündürüyor."
+    ],
+    [
+     "Scientists now hope to bring samples back to Earth, where laboratories can examine them in far more detail for possible signs of ancient life.",
+     "Bilim insanları şimdi örnekleri Dünya'ya getirmeyi umuyor; laboratuvarlar burada onları olası eski yaşam izleri için çok daha ayrıntılı inceleyebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "robotic",
+     "robotic"
+    ],
+    [
+     "rover",
+     "rovers"
+    ],
+    [
+     "explore",
+     "explored"
+    ],
+    [
+     "dusty",
+     "dusty"
+    ],
+    [
+     "drill",
+     "drilling"
+    ],
+    [
+     "collect",
+     "collect"
+    ],
+    [
+     "sample",
+     "samples"
+    ],
+    [
+     "signal",
+     "signals"
+    ],
+    [
+     "decision",
+     "decisions"
+    ],
+    [
+     "valuable",
+     "valuable"
+    ],
+    [
+     "mineral",
+     "minerals"
+    ],
+    [
+     "suggest",
+     "suggests"
+    ],
+    [
+     "examine",
+     "examine"
+    ],
+    [
+     "detail",
+     "detail"
+    ],
+    [
+     "ancient",
+     "ancient"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how robotic rovers explore Mars and what they have discovered",
+      "why Mars is colder than the Earth",
+      "how radio signals are produced",
+      "why laboratories cannot study Martian rocks",
+      "the history of human missions to Mars"
+     ],
+     "answer": 0,
+     "explanation": "Metin robotik gezgin araçların Mars'ı nasıl keşfettiğini ve neler bulduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that controlling a rover from Earth in real time ___.",
+     "options": [
+      "is impossible because of the signal delay",
+      "is easier than on the Moon",
+      "needs no radio signals",
+      "is how all decisions are made",
+      "takes less than a second"
+     ],
+     "answer": 0,
+     "explanation": "Sinyaller dakikalarca gecikir; aracı anlık olarak Dünya'dan yönetmek olanaksızdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'examine' in the passage is closest in meaning to ___.",
+     "options": [
+      "study carefully",
+      "destroy",
+      "collect",
+      "send",
+      "clean"
+     ],
+     "answer": 0,
+     "explanation": "'laboratories can examine them' laboratuvarlar onları dikkatle inceleyebilir demektir.",
+     "word": "examine"
+    }
+   ]
+  },
+  {
+   "title": "Why wildfires are getting worse",
+   "sentences": [
+    [
+     "Wildfires are a natural part of many ecosystems, but in recent years they have become larger and more destructive.",
+     "Orman yangınları birçok ekosistemin doğal bir parçasıdır, ancak son yıllarda daha büyük ve daha yıkıcı hâle geldiler."
+    ],
+    [
+     "Hotter summers and longer droughts dry out vegetation, turning forests into fuel that can ignite from a single spark.",
+     "Daha sıcak yazlar ve daha uzun kuraklıklar bitki örtüsünü kurutur ve ormanları tek bir kıvılcımla tutuşabilecek yakıta dönüştürür."
+    ],
+    [
+     "Most fires are caused by human activity, and strong winds then spread the flames rapidly.",
+     "Yangınların çoğu insan etkinliğinden kaynaklanır, ardından güçlü rüzgârlar alevleri hızla yayar."
+    ],
+    [
+     "Fires release vast amounts of smoke, which can expose people hundreds of kilometres away to dangerous air pollution.",
+     "Yangınlar çok büyük miktarda duman salar; bu duman yüzlerce kilometre uzaktaki insanları tehlikeli hava kirliliğine maruz bırakabilir."
+    ],
+    [
+     "Firefighters cannot always compensate for these conditions, so authorities increasingly rely on early warning systems and on removing dry material before the fire season.",
+     "İtfaiyeciler bu koşulları her zaman telafi edemez; bu yüzden yetkililer giderek daha çok erken uyarı sistemlerine ve yangın mevsiminden önce kuru malzemenin temizlenmesine güveniyor."
+    ]
+   ],
+   "targets": [
+    [
+     "wildfire",
+     "Wildfires"
+    ],
+    [
+     "destructive",
+     "destructive"
+    ],
+    [
+     "drought",
+     "droughts"
+    ],
+    [
+     "vegetation",
+     "vegetation"
+    ],
+    [
+     "ignite",
+     "ignite"
+    ],
+    [
+     "spark",
+     "spark"
+    ],
+    [
+     "cause",
+     "caused"
+    ],
+    [
+     "flame",
+     "flames"
+    ],
+    [
+     "rapidly",
+     "rapidly"
+    ],
+    [
+     "smoke",
+     "smoke"
+    ],
+    [
+     "expose",
+     "expose"
+    ],
+    [
+     "firefighter",
+     "Firefighters"
+    ],
+    [
+     "compensate",
+     "compensate"
+    ],
+    [
+     "authority",
+     "authorities"
+    ],
+    [
+     "warning",
+     "warning"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why wildfires are becoming more dangerous and how authorities respond",
+      "why wildfires never happen naturally",
+      "how firefighters are trained",
+      "why smoke is harmless",
+      "how forests grow back after fires"
+     ],
+     "answer": 0,
+     "explanation": "Metin orman yangınlarının neden daha tehlikeli hâle geldiğini ve yetkililerin nasıl karşılık verdiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that removing dry material from forests ___.",
+     "options": [
+      "can reduce the fuel available to a fire",
+      "causes more wildfires",
+      "makes droughts longer",
+      "increases air pollution",
+      "is the job of the wind"
+     ],
+     "answer": 0,
+     "explanation": "Kuraklık ormanları yakıta dönüştürür; kuru malzemeyi temizlemek yangının yakıtını azaltır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'ignite' in the passage is closest in meaning to ___.",
+     "options": [
+      "catch fire",
+      "cool down",
+      "grow",
+      "disappear",
+      "dry out"
+     ],
+     "answer": 0,
+     "explanation": "'can ignite from a single spark' tek bir kıvılcımla tutuşabilir demektir.",
+     "word": "ignite"
+    }
+   ]
+  },
+  {
+   "title": "The problem of electronic waste",
+   "sentences": [
+    [
+     "Each year the world throws away more than fifty million tonnes of electronic waste, from old phones to broken washing machines.",
+     "Dünya her yıl eski telefonlardan bozuk çamaşır makinelerine kadar elli milyon tondan fazla elektronik atık atıyor."
+    ],
+    [
+     "These devices contain valuable metals such as gold, copper and rare elements used in magnets and screens, yet only a small proportion is collected and recycled properly.",
+     "Bu cihazlar altın, bakır ve mıknatıslarda ve ekranlarda kullanılan nadir elementler gibi değerli metaller içerir; yine de yalnızca küçük bir bölümü düzgün biçimde toplanıp geri dönüştürülür."
+    ],
+    [
+     "Much of the rest ends up in landfill or is processed informally, where workers burn cables to recover copper and breathe toxic fumes.",
+     "Geri kalanın çoğu çöp depolama alanlarında son bulur ya da kayıt dışı işlenir; burada işçiler bakırı geri kazanmak için kabloları yakar ve zehirli dumanlar solur."
+    ],
+    [
+     "Better design would make devices easier to dismantle, and stronger laws could require each manufacturer to take responsibility for its products at the end of their life.",
+     "Daha iyi tasarım cihazların sökülmesini kolaylaştırır; daha güçlü yasalar da her üreticinin ürünlerinin ömrü sonunda onların sorumluluğunu üstlenmesini zorunlu kılabilir."
+    ],
+    [
+     "The benefits would include less pollution and a reduced need for new mining.",
+     "Bunun yararları arasında daha az kirlilik ve yeni madenciliğe daha az gereksinim olur."
+    ]
+   ],
+   "targets": [
+    [
+     "electronic",
+     "electronic"
+    ],
+    [
+     "device",
+     "devices"
+    ],
+    [
+     "screen",
+     "screens"
+    ],
+    [
+     "proportion",
+     "proportion"
+    ],
+    [
+     "landfill",
+     "landfill"
+    ],
+    [
+     "informally",
+     "informally"
+    ],
+    [
+     "cable",
+     "cables"
+    ],
+    [
+     "fume",
+     "fumes"
+    ],
+    [
+     "dismantle",
+     "dismantle"
+    ],
+    [
+     "law",
+     "laws"
+    ],
+    [
+     "manufacturer",
+     "manufacturer"
+    ],
+    [
+     "responsibility",
+     "responsibility"
+    ],
+    [
+     "product",
+     "products"
+    ],
+    [
+     "benefit",
+     "benefits"
+    ],
+    [
+     "mining",
+     "mining"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the growing problem of electronic waste and possible solutions",
+      "how mobile phones are manufactured",
+      "why gold is used in washing machines",
+      "the dangers of mining copper",
+      "why landfill sites are the best solution"
+     ],
+     "answer": 0,
+     "explanation": "Metin büyüyen elektronik atık sorununu ve olası çözümleri anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that informal recycling ___.",
+     "options": [
+      "can be harmful to the health of workers",
+      "is the safest way to recover metals",
+      "is required by law",
+      "produces no pollution",
+      "recovers all the valuable metals"
+     ],
+     "answer": 0,
+     "explanation": "Kayıt dışı işlemede işçiler zehirli dumanlar solur; bu sağlıklarına zararlıdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'dismantle' in the passage is closest in meaning to ___.",
+     "options": [
+      "take apart",
+      "build",
+      "sell",
+      "repair",
+      "charge"
+     ],
+     "answer": 0,
+     "explanation": "'easier to dismantle' sökülmesi daha kolay demektir.",
+     "word": "dismantle"
+    }
+   ]
+  },
+  {
+   "title": "Measuring time precisely",
+   "sentences": [
+    [
+     "For most of history, people measured time by observing the sky.",
+     "Tarihin büyük bölümünde insanlar zamanı gökyüzünü gözlemleyerek ölçtü."
+    ],
+    [
+     "Mechanical clocks appeared in medieval Europe, but they could gain or lose several minutes a day.",
+     "Mekanik saatler Ortaçağ Avrupası'nda ortaya çıktı, ancak günde birkaç dakika ileri ya da geri kalabiliyordu."
+    ],
+    [
+     "Pendulum clocks later improved accuracy dramatically, and quartz crystals, which vibrate at a precise frequency when a voltage is applied, made cheap and reliable watches possible.",
+     "Daha sonra sarkaçlı saatler doğruluğu çarpıcı biçimde artırdı; gerilim uygulandığında kesin bir frekansta titreşen kuvars kristalleri de ucuz ve güvenilir kol saatlerini mümkün kıldı."
+    ],
+    [
+     "Today, the most accurate clocks count the oscillations of atoms, and the best of them would neither gain nor lose a second in billions of years.",
+     "Bugün en doğru saatler atomların salınımlarını sayar ve bunların en iyileri milyarlarca yılda bir saniye bile ileri ya da geri kalmaz."
+    ],
+    [
+     "Such precision is not merely academic: satellite navigation depends on it, because an error of one millionth of a second corresponds to roughly 300 metres on the ground.",
+     "Bu kesinlik yalnızca kuramsal bir mesele değildir: uydu ile yön bulma buna bağlıdır, çünkü saniyenin milyonda biri kadar bir hata yerde yaklaşık 300 metreye karşılık gelir."
+    ]
+   ],
+   "targets": [
+    [
+     "mechanical",
+     "Mechanical"
+    ],
+    [
+     "medieval",
+     "medieval"
+    ],
+    [
+     "pendulum",
+     "Pendulum"
+    ],
+    [
+     "accuracy",
+     "accuracy"
+    ],
+    [
+     "quartz",
+     "quartz"
+    ],
+    [
+     "crystal",
+     "crystals"
+    ],
+    [
+     "vibrate",
+     "vibrate"
+    ],
+    [
+     "precise",
+     "precise"
+    ],
+    [
+     "voltage",
+     "voltage"
+    ],
+    [
+     "watch",
+     "watches"
+    ],
+    [
+     "oscillation",
+     "oscillations"
+    ],
+    [
+     "precision",
+     "precision"
+    ],
+    [
+     "merely",
+     "merely"
+    ],
+    [
+     "academic",
+     "academic"
+    ],
+    [
+     "correspond",
+     "corresponds"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how clocks have become more and more accurate and why this matters",
+      "why medieval clocks were more accurate than modern ones",
+      "how quartz is mined",
+      "why satellites do not need clocks",
+      "how to repair a mechanical watch"
+     ],
+     "answer": 0,
+     "explanation": "Metin saatlerin nasıl giderek daha doğru hâle geldiğini ve bunun neden önemli olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a satellite clock that was wrong by a few millionths of a second ___.",
+     "options": [
+      "could give a position that is wrong by about a kilometre",
+      "would have no effect on navigation",
+      "would be more accurate than an atomic clock",
+      "would stop the satellite",
+      "would vibrate faster"
+     ],
+     "answer": 0,
+     "explanation": "Saniyenin milyonda biri yaklaşık 300 metreye karşılık gelir; birkaç milyonda birlik hata yaklaşık bir kilometrelik konum hatası demektir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'merely' in the passage is closest in meaning to ___.",
+     "options": [
+      "only",
+      "very",
+      "not",
+      "fully",
+      "rarely"
+     ],
+     "answer": 0,
+     "explanation": "'not merely academic' yalnızca kuramsal değil demektir.",
+     "word": "merely"
+    }
+   ]
+  }
+ ]
+}
