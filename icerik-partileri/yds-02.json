@@ -1,0 +1,4646 @@
+{
+ "section": "yds",
+ "batch": "02",
+ "words": [
+  {
+   "band": "alan",
+   "word": "placebo",
+   "pos": "noun",
+   "meanings": [
+    "plasebo",
+    "etkisiz ilaç"
+   ],
+   "patterns": [
+    [
+     "placebo effect",
+     "plasebo etkisi"
+    ],
+    [
+     "receive a placebo",
+     "plasebo almak"
+    ]
+   ],
+   "example": [
+    "Half of the patients were given a placebo.",
+    "Hastaların yarısına plasebo verildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "substance",
+   "pos": "noun",
+   "meanings": [
+    "madde"
+   ],
+   "patterns": [
+    [
+     "a harmful substance",
+     "zararlı bir madde"
+    ],
+    [
+     "chemical substances",
+     "kimyasal maddeler"
+    ]
+   ],
+   "example": [
+    "The substance is dangerous if swallowed.",
+    "Madde yutulursa tehlikelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pill",
+   "pos": "noun",
+   "meanings": [
+    "hap"
+   ],
+   "patterns": [
+    [
+     "sugar pill",
+     "şeker hapı"
+    ],
+    [
+     "take a pill",
+     "hap almak"
+    ]
+   ],
+   "example": [
+    "She takes a pill every morning.",
+    "Her sabah bir hap alıyor."
+   ],
+   "synonyms": [
+    "tablet"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "genuine",
+   "pos": "adjective",
+   "meanings": [
+    "gerçek",
+    "sahici"
+   ],
+   "patterns": [
+    [
+     "a genuine improvement",
+     "gerçek bir iyileşme"
+    ],
+    [
+     "genuine interest",
+     "içten ilgi"
+    ]
+   ],
+   "example": [
+    "The painting turned out to be genuine.",
+    "Tablonun gerçek olduğu ortaya çıktı."
+   ],
+   "synonyms": [
+    "real",
+    "authentic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "symptom",
+   "pos": "noun",
+   "meanings": [
+    "belirti"
+   ],
+   "patterns": [
+    [
+     "common symptoms",
+     "yaygın belirtiler"
+    ],
+    [
+     "relieve symptoms",
+     "belirtileri hafifletmek"
+    ]
+   ],
+   "example": [
+    "Fever is a common symptom of infection.",
+    "Ateş enfeksiyonun yaygın bir belirtisidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expectation",
+   "pos": "noun",
+   "meanings": [
+    "beklenti"
+   ],
+   "patterns": [
+    [
+     "high expectations",
+     "yüksek beklentiler"
+    ],
+    [
+     "meet expectations",
+     "beklentileri karşılamak"
+    ]
+   ],
+   "example": [
+    "Parents often have high expectations of their children.",
+    "Ebeveynlerin çoğu zaman çocuklarından yüksek beklentileri olur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "trigger",
+   "pos": "verb",
+   "meanings": [
+    "tetiklemek"
+   ],
+   "patterns": [
+    [
+     "trigger a reaction",
+     "bir tepkiyi tetiklemek"
+    ],
+    [
+     "be triggered by",
+     "...tarafından tetiklenmek"
+    ]
+   ],
+   "example": [
+    "Stress can trigger headaches.",
+    "Stres baş ağrısını tetikleyebilir."
+   ],
+   "synonyms": [
+    "cause",
+    "provoke"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "perception",
+   "pos": "noun",
+   "meanings": [
+    "algı"
+   ],
+   "patterns": [
+    [
+     "pain perception",
+     "ağrı algısı"
+    ],
+    [
+     "public perception",
+     "kamuoyu algısı"
+    ]
+   ],
+   "example": [
+    "Our perception of time changes as we get older.",
+    "Yaşlandıkça zaman algımız değişir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "conversely",
+   "pos": "adverb",
+   "meanings": [
+    "tersine",
+    "buna karşılık"
+   ],
+   "patterns": [
+    [
+     "and conversely",
+     "ve tersi"
+    ],
+    [
+     "conversely, ...",
+     "öte yandan, ..."
+    ]
+   ],
+   "example": [
+    "Some people gain weight when stressed; conversely, others lose it.",
+    "Bazı insanlar stresliyken kilo alır; tersine, diğerleri kilo verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "warn",
+   "pos": "verb",
+   "meanings": [
+    "uyarmak"
+   ],
+   "patterns": [
+    [
+     "warn about",
+     "...hakkında uyarmak"
+    ],
+    [
+     "warn that",
+     "...diye uyarmak"
+    ]
+   ],
+   "example": [
+    "Doctors warn that the drug may cause sleepiness.",
+    "Doktorlar ilacın uyku hâline yol açabileceği konusunda uyarıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "treatment",
+   "pos": "noun",
+   "meanings": [
+    "tedavi"
+   ],
+   "patterns": [
+    [
+     "medical treatment",
+     "tıbbi tedavi"
+    ],
+    [
+     "receive treatment",
+     "tedavi görmek"
+    ]
+   ],
+   "example": [
+    "The new treatment has helped many patients.",
+    "Yeni tedavi birçok hastaya yardım etti."
+   ],
+   "synonyms": [
+    "therapy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "trial",
+   "pos": "noun",
+   "meanings": [
+    "deneme",
+    "klinik çalışma"
+   ],
+   "patterns": [
+    [
+     "clinical trial",
+     "klinik araştırma"
+    ],
+    [
+     "trial and error",
+     "deneme yanılma"
+    ]
+   ],
+   "example": [
+    "The drug is being tested in a clinical trial.",
+    "İlaç bir klinik araştırmada test ediliyor."
+   ],
+   "synonyms": [
+    "test"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "compare",
+   "pos": "verb",
+   "meanings": [
+    "karşılaştırmak"
+   ],
+   "patterns": [
+    [
+     "compare with",
+     "...ile karşılaştırmak"
+    ],
+    [
+     "compared to",
+     "...e kıyasla"
+    ]
+   ],
+   "example": [
+    "Researchers compared the two groups.",
+    "Araştırmacılar iki grubu karşılaştırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "invention",
+   "pos": "noun",
+   "meanings": [
+    "buluş",
+    "icat"
+   ],
+   "patterns": [
+    [
+     "the invention of",
+     "...in icadı"
+    ],
+    [
+     "a recent invention",
+     "yeni bir icat"
+    ]
+   ],
+   "example": [
+    "The invention of the wheel changed transport.",
+    "Tekerleğin icadı ulaşımı değiştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ancient",
+   "pos": "adjective",
+   "meanings": [
+    "antik",
+    "çok eski"
+   ],
+   "patterns": [
+    [
+     "ancient civilisations",
+     "antik uygarlıklar"
+    ],
+    [
+     "ancient history",
+     "eski çağ tarihi"
+    ]
+   ],
+   "example": [
+    "The museum has a collection of ancient coins.",
+    "Müzenin bir antik sikke koleksiyonu var."
+   ],
+   "synonyms": [
+    "old"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "civilisation",
+   "pos": "noun",
+   "meanings": [
+    "uygarlık"
+   ],
+   "patterns": [
+    [
+     "ancient civilisations",
+     "antik uygarlıklar"
+    ],
+    [
+     "Western civilisation",
+     "Batı uygarlığı"
+    ]
+   ],
+   "example": [
+    "Writing is one of the foundations of civilisation.",
+    "Yazı uygarlığın temellerinden biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "emerge",
+   "pos": "verb",
+   "meanings": [
+    "ortaya çıkmak"
+   ],
+   "patterns": [
+    [
+     "emerge from",
+     "...den ortaya çıkmak"
+    ],
+    [
+     "it emerged that",
+     "...olduğu ortaya çıktı"
+    ]
+   ],
+   "example": [
+    "New problems emerged during the project.",
+    "Proje sırasında yeni sorunlar ortaya çıktı."
+   ],
+   "synonyms": [
+    "appear"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "independently",
+   "pos": "adverb",
+   "meanings": [
+    "bağımsız olarak",
+    "birbirinden ayrı"
+   ],
+   "patterns": [
+    [
+     "develop independently",
+     "bağımsız olarak gelişmek"
+    ],
+    [
+     "work independently",
+     "bağımsız çalışmak"
+    ]
+   ],
+   "example": [
+    "The two scientists made the discovery independently.",
+    "İki bilim insanı keşfi birbirinden bağımsız olarak yaptı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "initially",
+   "pos": "adverb",
+   "meanings": [
+    "başlangıçta"
+   ],
+   "patterns": [
+    [
+     "initially intended",
+     "başlangıçta amaçlanan"
+    ],
+    [
+     "initially successful",
+     "başlangıçta başarılı"
+    ]
+   ],
+   "example": [
+    "Initially, the plan seemed to work.",
+    "Başlangıçta plan işe yarıyor gibiydi."
+   ],
+   "synonyms": [
+    "at first"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "tax",
+   "pos": "noun",
+   "meanings": [
+    "vergi"
+   ],
+   "patterns": [
+    [
+     "pay tax",
+     "vergi ödemek"
+    ],
+    [
+     "tax records",
+     "vergi kayıtları"
+    ]
+   ],
+   "example": [
+    "Farmers had to pay tax in grain.",
+    "Çiftçiler vergiyi tahılla ödemek zorundaydı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "symbol",
+   "pos": "noun",
+   "meanings": [
+    "simge",
+    "sembol"
+   ],
+   "patterns": [
+    [
+     "a symbol of",
+     "...in simgesi"
+    ],
+    [
+     "written symbols",
+     "yazılı simgeler"
+    ]
+   ],
+   "example": [
+    "The dove is a symbol of peace.",
+    "Güvercin barışın simgesidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "represent",
+   "pos": "verb",
+   "meanings": [
+    "temsil etmek",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "represent a sound",
+     "bir sesi göstermek"
+    ],
+    [
+     "be represented by",
+     "...ile gösterilmek"
+    ]
+   ],
+   "example": [
+    "Each letter represents a sound.",
+    "Her harf bir sesi gösterir."
+   ],
+   "synonyms": [
+    "stand for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "object",
+   "pos": "noun",
+   "meanings": [
+    "nesne",
+    "obje"
+   ],
+   "patterns": [
+    [
+     "everyday objects",
+     "gündelik nesneler"
+    ],
+    [
+     "an object of study",
+     "bir inceleme konusu"
+    ]
+   ],
+   "example": [
+    "Children learn the names of everyday objects.",
+    "Çocuklar gündelik nesnelerin adlarını öğrenir."
+   ],
+   "synonyms": [
+    "thing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "gradual",
+   "pos": "adjective",
+   "meanings": [
+    "kademeli",
+    "aşamalı"
+   ],
+   "patterns": [
+    [
+     "a gradual change",
+     "kademeli bir değişim"
+    ],
+    [
+     "gradual improvement",
+     "aşamalı iyileşme"
+    ]
+   ],
+   "example": [
+    "There has been a gradual increase in prices.",
+    "Fiyatlarda kademeli bir artış oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sound",
+   "pos": "noun",
+   "meanings": [
+    "ses"
+   ],
+   "patterns": [
+    [
+     "speech sounds",
+     "konuşma sesleri"
+    ],
+    [
+     "the sound of",
+     "...in sesi"
+    ]
+   ],
+   "example": [
+    "English has many vowel sounds.",
+    "İngilizcenin birçok ünlü sesi vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "alphabet",
+   "pos": "noun",
+   "meanings": [
+    "alfabe"
+   ],
+   "patterns": [
+    [
+     "the Latin alphabet",
+     "Latin alfabesi"
+    ],
+    [
+     "letters of the alphabet",
+     "alfabenin harfleri"
+    ]
+   ],
+   "example": [
+    "The Turkish alphabet has twenty-nine letters.",
+    "Türk alfabesinde yirmi dokuz harf vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "scribe",
+   "pos": "noun",
+   "meanings": [
+    "kâtip"
+   ],
+   "patterns": [
+    [
+     "trained scribes",
+     "eğitimli kâtipler"
+    ],
+    [
+     "a royal scribe",
+     "saray kâtibi"
+    ]
+   ],
+   "example": [
+    "Only scribes could read and write.",
+    "Yalnızca kâtipler okuyup yazabiliyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "elite",
+   "pos": "noun",
+   "meanings": [
+    "seçkinler"
+   ],
+   "patterns": [
+    [
+     "a small elite",
+     "küçük bir seçkin zümre"
+    ],
+    [
+     "the political elite",
+     "siyasi seçkinler"
+    ]
+   ],
+   "example": [
+    "Education was once limited to a small elite.",
+    "Eğitim bir zamanlar küçük bir seçkin zümreyle sınırlıydı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "coral reef",
+   "pos": "noun",
+   "meanings": [
+    "mercan resifi"
+   ],
+   "patterns": [
+    [
+     "protect coral reefs",
+     "mercan resiflerini korumak"
+    ],
+    [
+     "coral reef ecosystem",
+     "mercan resifi ekosistemi"
+    ]
+   ],
+   "example": [
+    "Coral reefs are home to thousands of species.",
+    "Mercan resifleri binlerce türe ev sahipliği yapar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cover",
+   "pos": "verb",
+   "meanings": [
+    "kaplamak",
+    "kapsamak"
+   ],
+   "patterns": [
+    [
+     "cover an area",
+     "bir alanı kaplamak"
+    ],
+    [
+     "covered in",
+     "...ile kaplı"
+    ]
+   ],
+   "example": [
+    "Forests cover a third of the country.",
+    "Ormanlar ülkenin üçte birini kaplıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "ocean",
+   "pos": "noun",
+   "meanings": [
+    "okyanus"
+   ],
+   "patterns": [
+    [
+     "ocean floor",
+     "okyanus tabanı"
+    ],
+    [
+     "the Pacific Ocean",
+     "Büyük Okyanus"
+    ]
+   ],
+   "example": [
+    "Plastic waste is polluting the oceans.",
+    "Plastik atıklar okyanusları kirletiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "marine",
+   "pos": "adjective",
+   "meanings": [
+    "deniz",
+    "denizel"
+   ],
+   "patterns": [
+    [
+     "marine life",
+     "deniz yaşamı"
+    ],
+    [
+     "marine biology",
+     "deniz biyolojisi"
+    ]
+   ],
+   "example": [
+    "Marine life is threatened by pollution.",
+    "Deniz yaşamı kirlilik tehdidi altında."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "tiny",
+   "pos": "adjective",
+   "meanings": [
+    "çok küçük",
+    "minik"
+   ],
+   "patterns": [
+    [
+     "tiny animals",
+     "minik hayvanlar"
+    ],
+    [
+     "a tiny amount",
+     "çok küçük bir miktar"
+    ]
+   ],
+   "example": [
+    "The insect is tiny but dangerous.",
+    "Böcek minik ama tehlikeli."
+   ],
+   "synonyms": [
+    "very small"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "alga",
+   "pos": "noun",
+   "meanings": [
+    "alg",
+    "su yosunu"
+   ],
+   "patterns": [
+    [
+     "green algae",
+     "yeşil algler"
+    ],
+    [
+     "algae bloom",
+     "alg patlaması"
+    ]
+   ],
+   "example": [
+    "Algae grow quickly in warm water.",
+    "Algler sıcak suda hızla çoğalır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "warm",
+   "pos": "adjective",
+   "meanings": [
+    "ılık",
+    "sıcak"
+   ],
+   "patterns": [
+    [
+     "warm water",
+     "ılık su"
+    ],
+    [
+     "warm climate",
+     "sıcak iklim"
+    ]
+   ],
+   "example": [
+    "The sea is warm in August.",
+    "Deniz ağustosta ılıktır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expel",
+   "pos": "verb",
+   "meanings": [
+    "dışarı atmak",
+    "kovmak"
+   ],
+   "patterns": [
+    [
+     "expel from",
+     "...den kovmak"
+    ],
+    [
+     "be expelled",
+     "atılmak"
+    ]
+   ],
+   "example": [
+    "The student was expelled from school.",
+    "Öğrenci okuldan atıldı."
+   ],
+   "synonyms": [
+    "throw out"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "bleaching",
+   "pos": "noun",
+   "meanings": [
+    "beyazlaşma",
+    "ağarma"
+   ],
+   "patterns": [
+    [
+     "coral bleaching",
+     "mercan beyazlaşması"
+    ],
+    [
+     "mass bleaching",
+     "toplu beyazlaşma"
+    ]
+   ],
+   "example": [
+    "Rising temperatures have caused widespread coral bleaching.",
+    "Yükselen sıcaklıklar yaygın mercan beyazlaşmasına yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "recover",
+   "pos": "verb",
+   "meanings": [
+    "iyileşmek",
+    "toparlanmak"
+   ],
+   "patterns": [
+    [
+     "recover from",
+     "...den kurtulmak"
+    ],
+    [
+     "fully recover",
+     "tamamen iyileşmek"
+    ]
+   ],
+   "example": [
+    "The economy has slowly recovered.",
+    "Ekonomi yavaş yavaş toparlandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "prolonged",
+   "pos": "adjective",
+   "meanings": [
+    "uzun süreli"
+   ],
+   "patterns": [
+    [
+     "prolonged exposure",
+     "uzun süreli maruz kalma"
+    ],
+    [
+     "a prolonged period",
+     "uzun bir dönem"
+    ]
+   ],
+   "example": [
+    "Prolonged drought has destroyed the crops.",
+    "Uzun süreli kuraklık ürünleri yok etti."
+   ],
+   "synonyms": [
+    "lengthy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "livelihood",
+   "pos": "noun",
+   "meanings": [
+    "geçim",
+    "geçim kaynağı"
+   ],
+   "patterns": [
+    [
+     "lose one's livelihood",
+     "geçim kaynağını kaybetmek"
+    ],
+    [
+     "depend on for a livelihood",
+     "geçimini ...den sağlamak"
+    ]
+   ],
+   "example": [
+    "Fishing is the main livelihood in the village.",
+    "Balıkçılık köydeki temel geçim kaynağıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "coastline",
+   "pos": "noun",
+   "meanings": [
+    "kıyı şeridi"
+   ],
+   "patterns": [
+    [
+     "a rocky coastline",
+     "kayalık bir kıyı şeridi"
+    ],
+    [
+     "protect the coastline",
+     "kıyı şeridini korumak"
+    ]
+   ],
+   "example": [
+    "The country has a long coastline.",
+    "Ülkenin uzun bir kıyı şeridi var."
+   ],
+   "synonyms": [
+    "coast"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "storm",
+   "pos": "noun",
+   "meanings": [
+    "fırtına"
+   ],
+   "patterns": [
+    [
+     "a violent storm",
+     "şiddetli bir fırtına"
+    ],
+    [
+     "storm damage",
+     "fırtına hasarı"
+    ]
+   ],
+   "example": [
+    "The storm destroyed many houses.",
+    "Fırtına birçok evi yıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "threaten",
+   "pos": "verb",
+   "meanings": [
+    "tehdit etmek"
+   ],
+   "patterns": [
+    [
+     "threaten to",
+     "...mekle tehdit etmek"
+    ],
+    [
+     "be threatened by",
+     "...tarafından tehdit edilmek"
+    ]
+   ],
+   "example": [
+    "Pollution threatens the health of millions.",
+    "Kirlilik milyonlarca kişinin sağlığını tehdit ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "noise",
+   "pos": "noun",
+   "meanings": [
+    "gürültü"
+   ],
+   "patterns": [
+    [
+     "traffic noise",
+     "trafik gürültüsü"
+    ],
+    [
+     "make a noise",
+     "ses çıkarmak"
+    ]
+   ],
+   "example": [
+    "The noise from the airport kept us awake.",
+    "Havalimanından gelen gürültü bizi uyutmadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "bird",
+   "pos": "noun",
+   "meanings": [
+    "kuş"
+   ],
+   "patterns": [
+    [
+     "songbirds",
+     "ötücü kuşlar"
+    ],
+    [
+     "a flock of birds",
+     "bir kuş sürüsü"
+    ]
+   ],
+   "example": [
+    "Many birds migrate south in winter.",
+    "Birçok kuş kışın güneye göç eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "communicate",
+   "pos": "verb",
+   "meanings": [
+    "iletişim kurmak"
+   ],
+   "patterns": [
+    [
+     "communicate with",
+     "...ile iletişim kurmak"
+    ],
+    [
+     "communicate effectively",
+     "etkili iletişim kurmak"
+    ]
+   ],
+   "example": [
+    "Dolphins communicate using sounds.",
+    "Yunuslar seslerle iletişim kurar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "mate",
+   "pos": "noun",
+   "meanings": [
+    "eş",
+    "partner (hayvan)"
+   ],
+   "patterns": [
+    [
+     "attract a mate",
+     "eş çekmek"
+    ],
+    [
+     "find a mate",
+     "eş bulmak"
+    ]
+   ],
+   "example": [
+    "Male birds sing to attract a mate.",
+    "Erkek kuşlar eş çekmek için öter."
+   ],
+   "synonyms": [
+    "partner"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "territory",
+   "pos": "noun",
+   "meanings": [
+    "bölge",
+    "toprak"
+   ],
+   "patterns": [
+    [
+     "defend territory",
+     "bölgeyi savunmak"
+    ],
+    [
+     "enemy territory",
+     "düşman toprağı"
+    ]
+   ],
+   "example": [
+    "The animals defend their territory.",
+    "Hayvanlar bölgelerini savunur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "loud",
+   "pos": "adjective",
+   "meanings": [
+    "yüksek sesli",
+    "gürültülü"
+   ],
+   "patterns": [
+    [
+     "loud music",
+     "yüksek sesli müzik"
+    ],
+    [
+     "a loud noise",
+     "gürültülü bir ses"
+    ]
+   ],
+   "example": [
+    "The music was too loud.",
+    "Müzik fazla yüksekti."
+   ],
+   "synonyms": [
+    "noisy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "pitch",
+   "pos": "noun",
+   "meanings": [
+    "ses perdesi",
+    "ton"
+   ],
+   "patterns": [
+    [
+     "high pitch",
+     "tiz ses"
+    ],
+    [
+     "change pitch",
+     "ton değiştirmek"
+    ]
+   ],
+   "example": [
+    "Children's voices have a higher pitch.",
+    "Çocukların seslerinin perdesi daha yüksektir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "frequency",
+   "pos": "noun",
+   "meanings": [
+    "frekans",
+    "sıklık"
+   ],
+   "patterns": [
+    [
+     "low frequency",
+     "düşük frekans"
+    ],
+    [
+     "increase in frequency",
+     "sıklıkta artış"
+    ]
+   ],
+   "example": [
+    "The frequency of accidents has fallen.",
+    "Kazaların sıklığı azaldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "adapt",
+   "pos": "verb",
+   "meanings": [
+    "uyum sağlamak",
+    "uyarlamak"
+   ],
+   "patterns": [
+    [
+     "adapt to",
+     "...e uyum sağlamak"
+    ],
+    [
+     "adapt quickly",
+     "hızla uyum sağlamak"
+    ]
+   ],
+   "example": [
+    "Animals adapt to changes in their environment.",
+    "Hayvanlar çevrelerindeki değişimlere uyum sağlar."
+   ],
+   "synonyms": [
+    "adjust"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "drown out",
+   "pos": "verb",
+   "meanings": [
+    "bastırmak (ses)"
+   ],
+   "patterns": [
+    [
+     "drown out the noise",
+     "gürültüyü bastırmak"
+    ],
+    [
+     "be drowned out",
+     "sesi duyulmaz olmak"
+    ]
+   ],
+   "example": [
+    "Loud music can drown out a conversation.",
+    "Yüksek sesli müzik bir konuşmayı bastırabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "stress",
+   "pos": "noun",
+   "meanings": [
+    "stres"
+   ],
+   "patterns": [
+    [
+     "under stress",
+     "stres altında"
+    ],
+    [
+     "reduce stress",
+     "stresi azaltmak"
+    ]
+   ],
+   "example": [
+    "Noise can cause stress in animals.",
+    "Gürültü hayvanlarda strese yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "breed",
+   "pos": "verb",
+   "meanings": [
+    "üremek",
+    "yetiştirmek"
+   ],
+   "patterns": [
+    [
+     "breed successfully",
+     "başarıyla üremek"
+    ],
+    [
+     "breeding season",
+     "üreme mevsimi"
+    ]
+   ],
+   "example": [
+    "Many birds breed in spring.",
+    "Birçok kuş ilkbaharda ürer."
+   ],
+   "synonyms": [
+    "reproduce"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "quieter",
+   "pos": "adjective",
+   "meanings": [
+    "daha sessiz"
+   ],
+   "patterns": [
+    [
+     "quieter roads",
+     "daha sessiz yollar"
+    ],
+    [
+     "a quieter life",
+     "daha sakin bir yaşam"
+    ]
+   ],
+   "example": [
+    "We moved to a quieter neighbourhood.",
+    "Daha sessiz bir mahalleye taşındık."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "surface",
+   "pos": "noun",
+   "meanings": [
+    "yüzey"
+   ],
+   "patterns": [
+    [
+     "road surface",
+     "yol yüzeyi"
+    ],
+    [
+     "the surface of",
+     "...in yüzeyi"
+    ]
+   ],
+   "example": [
+    "A new road surface can reduce noise.",
+    "Yeni bir yol yüzeyi gürültüyü azaltabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "beneficial",
+   "pos": "adjective",
+   "meanings": [
+    "yararlı"
+   ],
+   "patterns": [
+    [
+     "beneficial effects",
+     "yararlı etkiler"
+    ],
+    [
+     "mutually beneficial",
+     "karşılıklı yararlı"
+    ]
+   ],
+   "example": [
+    "Exercise is beneficial for mental health.",
+    "Egzersiz ruh sağlığı için yararlıdır."
+   ],
+   "synonyms": [
+    "helpful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reduce",
+   "pos": "verb",
+   "meanings": [
+    "azaltmak"
+   ],
+   "patterns": [
+    [
+     "reduce costs",
+     "maliyetleri azaltmak"
+    ],
+    [
+     "reduce the risk",
+     "riski azaltmak"
+    ]
+   ],
+   "example": [
+    "Exercise can reduce the risk of disease.",
+    "Egzersiz hastalık riskini azaltabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "week",
+   "pos": "noun",
+   "meanings": [
+    "hafta"
+   ],
+   "patterns": [
+    [
+     "working week",
+     "çalışma haftası"
+    ],
+    [
+     "once a week",
+     "haftada bir"
+    ]
+   ],
+   "example": [
+    "We meet once a week.",
+    "Haftada bir buluşuyoruz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "maintain",
+   "pos": "verb",
+   "meanings": [
+    "korumak",
+    "sürdürmek"
+   ],
+   "patterns": [
+    [
+     "maintain productivity",
+     "verimliliği korumak"
+    ],
+    [
+     "maintain contact",
+     "bağlantıyı sürdürmek"
+    ]
+   ],
+   "example": [
+    "It is important to maintain a healthy weight.",
+    "Sağlıklı bir kiloyu korumak önemlidir."
+   ],
+   "synonyms": [
+    "keep"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "productivity",
+   "pos": "noun",
+   "meanings": [
+    "verimlilik"
+   ],
+   "patterns": [
+    [
+     "increase productivity",
+     "verimliliği artırmak"
+    ],
+    [
+     "labour productivity",
+     "emek verimliliği"
+    ]
+   ],
+   "example": [
+    "New technology has improved productivity.",
+    "Yeni teknoloji verimliliği artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "output",
+   "pos": "noun",
+   "meanings": [
+    "çıktı",
+    "üretim"
+   ],
+   "patterns": [
+    [
+     "industrial output",
+     "sanayi üretimi"
+    ],
+    [
+     "increase output",
+     "üretimi artırmak"
+    ]
+   ],
+   "example": [
+    "Factory output fell last month.",
+    "Fabrika üretimi geçen ay düştü."
+   ],
+   "synonyms": [
+    "production"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "burnout",
+   "pos": "noun",
+   "meanings": [
+    "tükenmişlik"
+   ],
+   "patterns": [
+    [
+     "suffer from burnout",
+     "tükenmişlik yaşamak"
+    ],
+    [
+     "prevent burnout",
+     "tükenmişliği önlemek"
+    ]
+   ],
+   "example": [
+    "Many nurses suffer from burnout.",
+    "Birçok hemşire tükenmişlik yaşıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "absence",
+   "pos": "noun",
+   "meanings": [
+    "devamsızlık",
+    "yokluk"
+   ],
+   "patterns": [
+    [
+     "sickness absence",
+     "hastalık izni"
+    ],
+    [
+     "in the absence of",
+     "...in yokluğunda"
+    ]
+   ],
+   "example": [
+    "Absence from work fell after the change.",
+    "Değişiklikten sonra işe devamsızlık azaldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "motivated",
+   "pos": "adjective",
+   "meanings": [
+    "istekli",
+    "güdülenmiş"
+   ],
+   "patterns": [
+    [
+     "highly motivated",
+     "son derece istekli"
+    ],
+    [
+     "motivated by",
+     "...ile güdülenmiş"
+    ]
+   ],
+   "example": [
+    "Motivated students learn more quickly.",
+    "İstekli öğrenciler daha hızlı öğrenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "sector",
+   "pos": "noun",
+   "meanings": [
+    "sektör",
+    "kesim"
+   ],
+   "patterns": [
+    [
+     "the public sector",
+     "kamu sektörü"
+    ],
+    [
+     "the service sector",
+     "hizmet sektörü"
+    ]
+   ],
+   "example": [
+    "Jobs in the public sector are relatively secure.",
+    "Kamu sektöründeki işler görece güvencelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "continuous",
+   "pos": "adjective",
+   "meanings": [
+    "sürekli",
+    "kesintisiz"
+   ],
+   "patterns": [
+    [
+     "continuous service",
+     "kesintisiz hizmet"
+    ],
+    [
+     "continuous improvement",
+     "sürekli gelişme"
+    ]
+   ],
+   "example": [
+    "Hospitals must provide continuous care.",
+    "Hastaneler kesintisiz bakım sağlamalıdır."
+   ],
+   "synonyms": [
+    "constant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "staff",
+   "pos": "noun",
+   "meanings": [
+    "personel"
+   ],
+   "patterns": [
+    [
+     "medical staff",
+     "sağlık personeli"
+    ],
+    [
+     "staff shortage",
+     "personel eksikliği"
+    ]
+   ],
+   "example": [
+    "The school needs more staff.",
+    "Okulun daha fazla personele ihtiyacı var."
+   ],
+   "synonyms": [
+    "employees"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "feasible",
+   "pos": "adjective",
+   "meanings": [
+    "uygulanabilir",
+    "yapılabilir"
+   ],
+   "patterns": [
+    [
+     "economically feasible",
+     "ekonomik olarak uygulanabilir"
+    ],
+    [
+     "a feasible plan",
+     "yapılabilir bir plan"
+    ]
+   ],
+   "example": [
+    "The plan is not feasible without more money.",
+    "Plan daha fazla para olmadan uygulanabilir değil."
+   ],
+   "synonyms": [
+    "practical",
+    "possible"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "universal",
+   "pos": "adjective",
+   "meanings": [
+    "evrensel",
+    "genel"
+   ],
+   "patterns": [
+    [
+     "universal access",
+     "herkese açık erişim"
+    ],
+    [
+     "a universal rule",
+     "evrensel bir kural"
+    ]
+   ],
+   "example": [
+    "There is no universal solution to this problem.",
+    "Bu sorunun evrensel bir çözümü yok."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "antibiotic",
+   "pos": "noun",
+   "meanings": [
+    "antibiyotik"
+   ],
+   "patterns": [
+    [
+     "prescribe antibiotics",
+     "antibiyotik yazmak"
+    ],
+    [
+     "antibiotic resistance",
+     "antibiyotik direnci"
+    ]
+   ],
+   "example": [
+    "Antibiotics do not work against viruses.",
+    "Antibiyotikler virüslere karşı etkili değildir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "bacteria",
+   "pos": "noun",
+   "meanings": [
+    "bakteriler"
+   ],
+   "patterns": [
+    [
+     "harmful bacteria",
+     "zararlı bakteriler"
+    ],
+    [
+     "bacteria grow",
+     "bakteriler çoğalır"
+    ]
+   ],
+   "example": [
+    "Some bacteria are useful to the body.",
+    "Bazı bakteriler vücut için yararlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "infection",
+   "pos": "noun",
+   "meanings": [
+    "enfeksiyon"
+   ],
+   "patterns": [
+    [
+     "a serious infection",
+     "ciddi bir enfeksiyon"
+    ],
+    [
+     "risk of infection",
+     "enfeksiyon riski"
+    ]
+   ],
+   "example": [
+    "Wash your hands to prevent infection.",
+    "Enfeksiyonu önlemek için ellerinizi yıkayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "resistant",
+   "pos": "adjective",
+   "meanings": [
+    "dirençli"
+   ],
+   "patterns": [
+    [
+     "resistant to",
+     "...e dirençli"
+    ],
+    [
+     "drug-resistant",
+     "ilaca dirençli"
+    ]
+   ],
+   "example": [
+    "Some bacteria have become resistant to common drugs.",
+    "Bazı bakteriler yaygın ilaçlara dirençli hâle geldi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "survive",
+   "pos": "verb",
+   "meanings": [
+    "hayatta kalmak"
+   ],
+   "patterns": [
+    [
+     "survive an attack",
+     "bir saldırıdan sağ çıkmak"
+    ],
+    [
+     "survive on",
+     "...ile ayakta kalmak"
+    ]
+   ],
+   "example": [
+    "Only a few plants can survive in the desert.",
+    "Çölde yalnızca birkaç bitki hayatta kalabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "multiply",
+   "pos": "verb",
+   "meanings": [
+    "çoğalmak",
+    "çarpmak"
+   ],
+   "patterns": [
+    [
+     "multiply rapidly",
+     "hızla çoğalmak"
+    ],
+    [
+     "multiply by",
+     "...ile çarpmak"
+    ]
+   ],
+   "example": [
+    "Bacteria multiply quickly in warm conditions.",
+    "Bakteriler ılık koşullarda hızla çoğalır."
+   ],
+   "synonyms": [
+    "reproduce"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "misuse",
+   "pos": "noun",
+   "meanings": [
+    "yanlış kullanım",
+    "kötüye kullanım"
+   ],
+   "patterns": [
+    [
+     "drug misuse",
+     "ilaçların yanlış kullanımı"
+    ],
+    [
+     "misuse of power",
+     "gücün kötüye kullanılması"
+    ]
+   ],
+   "example": [
+    "The misuse of antibiotics is a global problem.",
+    "Antibiyotiklerin yanlış kullanımı küresel bir sorundur."
+   ],
+   "synonyms": [
+    "abuse"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prescribe",
+   "pos": "verb",
+   "meanings": [
+    "reçete etmek"
+   ],
+   "patterns": [
+    [
+     "prescribe medicine",
+     "ilaç yazmak"
+    ],
+    [
+     "as prescribed",
+     "reçeteye uygun olarak"
+    ]
+   ],
+   "example": [
+    "The doctor prescribed a course of antibiotics.",
+    "Doktor bir antibiyotik tedavisi yazdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unnecessarily",
+   "pos": "adverb",
+   "meanings": [
+    "gereksiz yere"
+   ],
+   "patterns": [
+    [
+     "unnecessarily expensive",
+     "gereksiz derecede pahalı"
+    ],
+    [
+     "worry unnecessarily",
+     "boş yere endişelenmek"
+    ]
+   ],
+   "example": [
+    "Many people take medicine unnecessarily.",
+    "Birçok kişi gereksiz yere ilaç kullanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "cold",
+   "pos": "noun",
+   "meanings": [
+    "soğuk algınlığı"
+   ],
+   "patterns": [
+    [
+     "catch a cold",
+     "soğuk almak"
+    ],
+    [
+     "the common cold",
+     "nezle"
+    ]
+   ],
+   "example": [
+    "Antibiotics cannot cure a cold.",
+    "Antibiyotikler soğuk algınlığını iyileştiremez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "livestock",
+   "pos": "noun",
+   "meanings": [
+    "çiftlik hayvanları"
+   ],
+   "patterns": [
+    [
+     "raise livestock",
+     "hayvancılık yapmak"
+    ],
+    [
+     "livestock farming",
+     "hayvancılık"
+    ]
+   ],
+   "example": [
+    "Farmers feed antibiotics to livestock.",
+    "Çiftçiler çiftlik hayvanlarına antibiyotik veriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "routine",
+   "pos": "adjective",
+   "meanings": [
+    "olağan",
+    "rutin"
+   ],
+   "patterns": [
+    [
+     "routine surgery",
+     "olağan ameliyat"
+    ],
+    [
+     "a routine check",
+     "rutin kontrol"
+    ]
+   ],
+   "example": [
+    "Even routine operations could become dangerous.",
+    "Olağan ameliyatlar bile tehlikeli hâle gelebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "surgery",
+   "pos": "noun",
+   "meanings": [
+    "ameliyat",
+    "cerrahi"
+   ],
+   "patterns": [
+    [
+     "undergo surgery",
+     "ameliyat olmak"
+    ],
+    [
+     "heart surgery",
+     "kalp ameliyatı"
+    ]
+   ],
+   "example": [
+    "She needed surgery on her knee.",
+    "Dizinden ameliyat olması gerekiyordu."
+   ],
+   "synonyms": [
+    "operation"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "complete",
+   "pos": "verb",
+   "meanings": [
+    "tamamlamak"
+   ],
+   "patterns": [
+    [
+     "complete a course",
+     "bir tedaviyi tamamlamak"
+    ],
+    [
+     "complete a task",
+     "bir görevi tamamlamak"
+    ]
+   ],
+   "example": [
+    "Patients should complete the full course of treatment.",
+    "Hastalar tedavinin tamamını tamamlamalıdır."
+   ],
+   "synonyms": [
+    "finish"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "urgent",
+   "pos": "adjective",
+   "meanings": [
+    "acil"
+   ],
+   "patterns": [
+    [
+     "urgent action",
+     "acil eylem"
+    ],
+    [
+     "an urgent need",
+     "acil bir ihtiyaç"
+    ]
+   ],
+   "example": [
+    "There is an urgent need for new drugs.",
+    "Yeni ilaçlara acil bir ihtiyaç var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "desertification",
+   "pos": "noun",
+   "meanings": [
+    "çölleşme"
+   ],
+   "patterns": [
+    [
+     "combat desertification",
+     "çölleşmeyle mücadele etmek"
+    ],
+    [
+     "the threat of desertification",
+     "çölleşme tehdidi"
+    ]
+   ],
+   "example": [
+    "Desertification threatens farmland in many regions.",
+    "Çölleşme birçok bölgede tarım arazisini tehdit ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fertile",
+   "pos": "adjective",
+   "meanings": [
+    "verimli",
+    "bereketli"
+   ],
+   "patterns": [
+    [
+     "fertile land",
+     "verimli toprak"
+    ],
+    [
+     "fertile soil",
+     "bereketli toprak"
+    ]
+   ],
+   "example": [
+    "The valley has fertile soil.",
+    "Vadinin toprağı verimlidir."
+   ],
+   "synonyms": [
+    "productive"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "desert",
+   "pos": "noun",
+   "meanings": [
+    "çöl"
+   ],
+   "patterns": [
+    [
+     "the Sahara Desert",
+     "Sahra Çölü"
+    ],
+    [
+     "desert climate",
+     "çöl iklimi"
+    ]
+   ],
+   "example": [
+    "Few animals live in the desert.",
+    "Çölde çok az hayvan yaşar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "drought",
+   "pos": "noun",
+   "meanings": [
+    "kuraklık"
+   ],
+   "patterns": [
+    [
+     "severe drought",
+     "şiddetli kuraklık"
+    ],
+    [
+     "a period of drought",
+     "kuraklık dönemi"
+    ]
+   ],
+   "example": [
+    "The region has suffered years of drought.",
+    "Bölge yıllarca kuraklık çekti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "overgrazing",
+   "pos": "noun",
+   "meanings": [
+    "aşırı otlatma"
+   ],
+   "patterns": [
+    [
+     "caused by overgrazing",
+     "aşırı otlatmadan kaynaklanan"
+    ],
+    [
+     "prevent overgrazing",
+     "aşırı otlatmayı önlemek"
+    ]
+   ],
+   "example": [
+    "Overgrazing has destroyed the grassland.",
+    "Aşırı otlatma otlakları yok etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cut down",
+   "pos": "verb",
+   "meanings": [
+    "kesmek (ağaç)",
+    "azaltmak"
+   ],
+   "patterns": [
+    [
+     "cut down trees",
+     "ağaç kesmek"
+    ],
+    [
+     "cut down on sugar",
+     "şekeri azaltmak"
+    ]
+   ],
+   "example": [
+    "People cut down trees for firewood.",
+    "İnsanlar yakacak odun için ağaç kesiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "soil",
+   "pos": "noun",
+   "meanings": [
+    "toprak"
+   ],
+   "patterns": [
+    [
+     "fertile soil",
+     "verimli toprak"
+    ],
+    [
+     "soil erosion",
+     "toprak erozyonu"
+    ]
+   ],
+   "example": [
+    "Plants take nutrients from the soil.",
+    "Bitkiler topraktan besin alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "exposed",
+   "pos": "adjective",
+   "meanings": [
+    "açıkta kalmış",
+    "maruz kalan"
+   ],
+   "patterns": [
+    [
+     "exposed to",
+     "...e maruz kalan"
+    ],
+    [
+     "exposed soil",
+     "açıkta kalan toprak"
+    ]
+   ],
+   "example": [
+    "Exposed soil is easily washed away by rain.",
+    "Açıkta kalan toprak yağmurla kolayca sürüklenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "erode",
+   "pos": "verb",
+   "meanings": [
+    "aşındırmak",
+    "aşınmak"
+   ],
+   "patterns": [
+    [
+     "be eroded by",
+     "...tarafından aşındırılmak"
+    ],
+    [
+     "erode trust",
+     "güveni aşındırmak"
+    ]
+   ],
+   "example": [
+    "Wind and rain erode the rocks.",
+    "Rüzgâr ve yağmur kayaları aşındırır."
+   ],
+   "synonyms": [
+    "wear away"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "restore",
+   "pos": "verb",
+   "meanings": [
+    "eski hâline getirmek",
+    "onarmak"
+   ],
+   "patterns": [
+    [
+     "restore land",
+     "araziyi iyileştirmek"
+    ],
+    [
+     "restore confidence",
+     "güveni yeniden sağlamak"
+    ]
+   ],
+   "example": [
+    "The project aims to restore damaged forests.",
+    "Proje zarar görmüş ormanları eski hâline getirmeyi amaçlıyor."
+   ],
+   "synonyms": [
+    "repair"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "barrier",
+   "pos": "noun",
+   "meanings": [
+    "engel",
+    "set"
+   ],
+   "patterns": [
+    [
+     "a natural barrier",
+     "doğal bir set"
+    ],
+    [
+     "trade barriers",
+     "ticari engeller"
+    ]
+   ],
+   "example": [
+    "The mountains form a natural barrier.",
+    "Dağlar doğal bir set oluşturur."
+   ],
+   "synonyms": [
+    "obstacle"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "initiative",
+   "pos": "noun",
+   "meanings": [
+    "girişim"
+   ],
+   "patterns": [
+    [
+     "a new initiative",
+     "yeni bir girişim"
+    ],
+    [
+     "take the initiative",
+     "inisiyatif almak"
+    ]
+   ],
+   "example": [
+    "The government launched a new initiative to plant trees.",
+    "Hükümet ağaç dikmek için yeni bir girişim başlattı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "resident",
+   "pos": "noun",
+   "meanings": [
+    "sakin"
+   ],
+   "patterns": [
+    [
+     "local residents",
+     "yerel sakinler"
+    ],
+    [
+     "residents of",
+     "...sakinleri"
+    ]
+   ],
+   "example": [
+    "Residents complained about the noise.",
+    "Sakinler gürültüden yakındı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "long-term",
+   "pos": "adjective",
+   "meanings": [
+    "uzun vadeli"
+   ],
+   "patterns": [
+    [
+     "long-term success",
+     "uzun vadeli başarı"
+    ],
+    [
+     "long-term effects",
+     "uzun vadeli etkiler"
+    ]
+   ],
+   "example": [
+    "The long-term effects of the drug are unknown.",
+    "İlacın uzun vadeli etkileri bilinmiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "commitment",
+   "pos": "noun",
+   "meanings": [
+    "bağlılık",
+    "taahhüt"
+   ],
+   "patterns": [
+    [
+     "a long-term commitment",
+     "uzun vadeli bir taahhüt"
+    ],
+    [
+     "commitment to",
+     "...e bağlılık"
+    ]
+   ],
+   "example": [
+    "The project requires a long-term commitment.",
+    "Proje uzun vadeli bir taahhüt gerektiriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "facilitate",
+   "pos": "verb",
+   "meanings": [
+    "kolaylaştırmak"
+   ],
+   "patterns": [
+    [
+     "facilitate learning",
+     "öğrenmeyi kolaylaştırmak"
+    ],
+    [
+     "facilitate trade",
+     "ticareti kolaylaştırmak"
+    ]
+   ],
+   "example": [
+    "The new bridge will facilitate trade between the two towns.",
+    "Yeni köprü iki kasaba arasındaki ticareti kolaylaştıracak."
+   ],
+   "synonyms": [
+    "ease"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "feature",
+   "pos": "noun",
+   "meanings": [
+    "özellik"
+   ],
+   "patterns": [
+    [
+     "a key feature",
+     "temel bir özellik"
+    ],
+    [
+     "distinctive features",
+     "ayırt edici özellikler"
+    ]
+   ],
+   "example": [
+    "The phone has several new features.",
+    "Telefonun birkaç yeni özelliği var."
+   ],
+   "synonyms": [
+    "characteristic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "flaw",
+   "pos": "noun",
+   "meanings": [
+    "kusur"
+   ],
+   "patterns": [
+    [
+     "a serious flaw",
+     "ciddi bir kusur"
+    ],
+    [
+     "a flaw in the argument",
+     "argümandaki bir kusur"
+    ]
+   ],
+   "example": [
+    "There is a flaw in the design.",
+    "Tasarımda bir kusur var."
+   ],
+   "synonyms": [
+    "defect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fluctuate",
+   "pos": "verb",
+   "meanings": [
+    "dalgalanmak"
+   ],
+   "patterns": [
+    [
+     "prices fluctuate",
+     "fiyatlar dalgalanır"
+    ],
+    [
+     "fluctuate widely",
+     "büyük dalgalanma göstermek"
+    ]
+   ],
+   "example": [
+    "Oil prices fluctuate from month to month.",
+    "Petrol fiyatları aydan aya dalgalanır."
+   ],
+   "synonyms": [
+    "vary"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "foster",
+   "pos": "verb",
+   "meanings": [
+    "teşvik etmek",
+    "geliştirmek"
+   ],
+   "patterns": [
+    [
+     "foster cooperation",
+     "iş birliğini teşvik etmek"
+    ],
+    [
+     "foster creativity",
+     "yaratıcılığı geliştirmek"
+    ]
+   ],
+   "example": [
+    "Teachers should foster curiosity in children.",
+    "Öğretmenler çocuklarda merakı geliştirmelidir."
+   ],
+   "synonyms": [
+    "encourage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fundamental",
+   "pos": "adjective",
+   "meanings": [
+    "temel",
+    "esaslı"
+   ],
+   "patterns": [
+    [
+     "a fundamental change",
+     "köklü bir değişiklik"
+    ],
+    [
+     "fundamental rights",
+     "temel haklar"
+    ]
+   ],
+   "example": [
+    "Education is a fundamental right.",
+    "Eğitim temel bir haktır."
+   ],
+   "synonyms": [
+    "basic",
+    "essential"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "furthermore",
+   "pos": "adverb",
+   "meanings": [
+    "ayrıca",
+    "üstelik"
+   ],
+   "patterns": [
+    [
+     "furthermore, ...",
+     "ayrıca, ..."
+    ],
+    [
+     "and furthermore",
+     "ve üstelik"
+    ]
+   ],
+   "example": [
+    "The house is too small. Furthermore, it is too expensive.",
+    "Ev çok küçük. Üstelik çok pahalı."
+   ],
+   "synonyms": [
+    "moreover"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "generate",
+   "pos": "verb",
+   "meanings": [
+    "üretmek",
+    "yaratmak"
+   ],
+   "patterns": [
+    [
+     "generate income",
+     "gelir yaratmak"
+    ],
+    [
+     "generate electricity",
+     "elektrik üretmek"
+    ]
+   ],
+   "example": [
+    "Wind turbines generate electricity.",
+    "Rüzgâr türbinleri elektrik üretir."
+   ],
+   "synonyms": [
+    "produce"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hence",
+   "pos": "adverb",
+   "meanings": [
+    "bu nedenle",
+    "dolayısıyla"
+   ],
+   "patterns": [
+    [
+     "and hence",
+     "ve dolayısıyla"
+    ],
+    [
+     "hence the name",
+     "adı da buradan gelir"
+    ]
+   ],
+   "example": [
+    "The road was closed, hence the delay.",
+    "Yol kapalıydı, gecikme bu yüzden."
+   ],
+   "synonyms": [
+    "therefore"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hinder",
+   "pos": "verb",
+   "meanings": [
+    "engellemek",
+    "sekteye uğratmak"
+   ],
+   "patterns": [
+    [
+     "hinder progress",
+     "ilerlemeyi engellemek"
+    ],
+    [
+     "hinder development",
+     "gelişmeyi sekteye uğratmak"
+    ]
+   ],
+   "example": [
+    "Bad weather hindered the rescue efforts.",
+    "Kötü hava kurtarma çalışmalarını engelledi."
+   ],
+   "synonyms": [
+    "obstruct",
+    "impede"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "identical",
+   "pos": "adjective",
+   "meanings": [
+    "aynı",
+    "özdeş"
+   ],
+   "patterns": [
+    [
+     "identical twins",
+     "tek yumurta ikizleri"
+    ],
+    [
+     "identical to",
+     "...ile aynı"
+    ]
+   ],
+   "example": [
+    "The two copies are identical.",
+    "İki kopya birbirinin aynısı."
+   ],
+   "synonyms": [
+    "same"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "illustrate",
+   "pos": "verb",
+   "meanings": [
+    "örneklerle göstermek",
+    "resimlemek"
+   ],
+   "patterns": [
+    [
+     "illustrate a point",
+     "bir noktayı örneklemek"
+    ],
+    [
+     "illustrated with",
+     "...ile resimlenmiş"
+    ]
+   ],
+   "example": [
+    "The example illustrates the problem clearly.",
+    "Örnek sorunu açıkça gösteriyor."
+   ],
+   "synonyms": [
+    "demonstrate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impose",
+   "pos": "verb",
+   "meanings": [
+    "dayatmak",
+    "uygulamak"
+   ],
+   "patterns": [
+    [
+     "impose a tax",
+     "vergi koymak"
+    ],
+    [
+     "impose restrictions",
+     "kısıtlama getirmek"
+    ]
+   ],
+   "example": [
+    "The government imposed a ban on smoking.",
+    "Hükümet sigara içme yasağı getirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "inadequate",
+   "pos": "adjective",
+   "meanings": [
+    "yetersiz"
+   ],
+   "patterns": [
+    [
+     "inadequate funding",
+     "yetersiz finansman"
+    ],
+    [
+     "inadequate housing",
+     "yetersiz konut"
+    ]
+   ],
+   "example": [
+    "The hospital has inadequate equipment.",
+    "Hastanenin ekipmanı yetersiz."
+   ],
+   "synonyms": [
+    "insufficient"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "incentive",
+   "pos": "noun",
+   "meanings": [
+    "teşvik"
+   ],
+   "patterns": [
+    [
+     "tax incentives",
+     "vergi teşvikleri"
+    ],
+    [
+     "an incentive to",
+     "...için bir teşvik"
+    ]
+   ],
+   "example": [
+    "Lower prices are an incentive to buy.",
+    "Düşük fiyatlar satın almaya bir teşviktir."
+   ],
+   "synonyms": [
+    "motivation"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inevitable",
+   "pos": "adjective",
+   "meanings": [
+    "kaçınılmaz"
+   ],
+   "patterns": [
+    [
+     "an inevitable consequence",
+     "kaçınılmaz bir sonuç"
+    ],
+    [
+     "it is inevitable that",
+     "...kaçınılmazdır"
+    ]
+   ],
+   "example": [
+    "Some mistakes are inevitable.",
+    "Bazı hatalar kaçınılmazdır."
+   ],
+   "synonyms": [
+    "unavoidable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inherent",
+   "pos": "adjective",
+   "meanings": [
+    "doğasında olan",
+    "içkin"
+   ],
+   "patterns": [
+    [
+     "inherent risks",
+     "doğasında olan riskler"
+    ],
+    [
+     "inherent in",
+     "...in özünde olan"
+    ]
+   ],
+   "example": [
+    "There are risks inherent in any investment.",
+    "Her yatırımın doğasında riskler vardır."
+   ],
+   "synonyms": [
+    "intrinsic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inhibit",
+   "pos": "verb",
+   "meanings": [
+    "engellemek",
+    "bastırmak"
+   ],
+   "patterns": [
+    [
+     "inhibit growth",
+     "büyümeyi engellemek"
+    ],
+    [
+     "inhibit learning",
+     "öğrenmeyi bastırmak"
+    ]
+   ],
+   "example": [
+    "Fear can inhibit learning.",
+    "Korku öğrenmeyi engelleyebilir."
+   ],
+   "synonyms": [
+    "restrain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "initiate",
+   "pos": "verb",
+   "meanings": [
+    "başlatmak"
+   ],
+   "patterns": [
+    [
+     "initiate talks",
+     "görüşmeleri başlatmak"
+    ],
+    [
+     "initiate a project",
+     "bir proje başlatmak"
+    ]
+   ],
+   "example": [
+    "The government initiated a new reform programme.",
+    "Hükümet yeni bir reform programı başlattı."
+   ],
+   "synonyms": [
+    "start",
+    "launch"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "innovative",
+   "pos": "adjective",
+   "meanings": [
+    "yenilikçi"
+   ],
+   "patterns": [
+    [
+     "an innovative approach",
+     "yenilikçi bir yaklaşım"
+    ],
+    [
+     "innovative ideas",
+     "yenilikçi fikirler"
+    ]
+   ],
+   "example": [
+    "The company is known for its innovative products.",
+    "Şirket yenilikçi ürünleriyle tanınır."
+   ],
+   "synonyms": [
+    "original"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "integral",
+   "pos": "adjective",
+   "meanings": [
+    "ayrılmaz",
+    "temel"
+   ],
+   "patterns": [
+    [
+     "an integral part",
+     "ayrılmaz bir parça"
+    ],
+    [
+     "integral to",
+     "...için vazgeçilmez"
+    ]
+   ],
+   "example": [
+    "Music is an integral part of the culture.",
+    "Müzik kültürün ayrılmaz bir parçasıdır."
+   ],
+   "synonyms": [
+    "essential"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "intense",
+   "pos": "adjective",
+   "meanings": [
+    "yoğun",
+    "şiddetli"
+   ],
+   "patterns": [
+    [
+     "intense pressure",
+     "yoğun baskı"
+    ],
+    [
+     "intense heat",
+     "şiddetli sıcak"
+    ]
+   ],
+   "example": [
+    "The players were under intense pressure.",
+    "Oyuncular yoğun baskı altındaydı."
+   ],
+   "synonyms": [
+    "strong"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "interpret",
+   "pos": "verb",
+   "meanings": [
+    "yorumlamak"
+   ],
+   "patterns": [
+    [
+     "interpret data",
+     "verileri yorumlamak"
+    ],
+    [
+     "interpret as",
+     "...olarak yorumlamak"
+    ]
+   ],
+   "example": [
+    "Scientists interpret the results differently.",
+    "Bilim insanları sonuçları farklı yorumluyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "intervene",
+   "pos": "verb",
+   "meanings": [
+    "müdahale etmek"
+   ],
+   "patterns": [
+    [
+     "intervene in",
+     "...e müdahale etmek"
+    ],
+    [
+     "refuse to intervene",
+     "müdahale etmeyi reddetmek"
+    ]
+   ],
+   "example": [
+    "The government intervened to stop the strike.",
+    "Hükümet grevi durdurmak için müdahale etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "intrinsic",
+   "pos": "adjective",
+   "meanings": [
+    "içsel",
+    "özünde olan"
+   ],
+   "patterns": [
+    [
+     "intrinsic value",
+     "içsel değer"
+    ],
+    [
+     "intrinsic motivation",
+     "içsel güdü"
+    ]
+   ],
+   "example": [
+    "Art has intrinsic value.",
+    "Sanatın içsel bir değeri vardır."
+   ],
+   "synonyms": [
+    "inherent"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "invariably",
+   "pos": "adverb",
+   "meanings": [
+    "her zaman",
+    "değişmez biçimde"
+   ],
+   "patterns": [
+    [
+     "almost invariably",
+     "neredeyse her zaman"
+    ],
+    [
+     "invariably lead to",
+     "her zaman ...e yol açmak"
+    ]
+   ],
+   "example": [
+    "He is invariably late.",
+    "O her zaman geç kalır."
+   ],
+   "synonyms": [
+    "always"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "justify",
+   "pos": "verb",
+   "meanings": [
+    "haklı çıkarmak",
+    "gerekçelendirmek"
+   ],
+   "patterns": [
+    [
+     "justify the cost",
+     "maliyeti haklı çıkarmak"
+    ],
+    [
+     "difficult to justify",
+     "savunulması zor"
+    ]
+   ],
+   "example": [
+    "The results justify the cost of the research.",
+    "Sonuçlar araştırmanın maliyetini haklı çıkarıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "likewise",
+   "pos": "adverb",
+   "meanings": [
+    "aynı şekilde"
+   ],
+   "patterns": [
+    [
+     "do likewise",
+     "aynısını yapmak"
+    ],
+    [
+     "likewise, ...",
+     "benzer biçimde, ..."
+    ]
+   ],
+   "example": [
+    "She stood up, and I did likewise.",
+    "O ayağa kalktı, ben de aynısını yaptım."
+   ],
+   "synonyms": [
+    "similarly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "magnitude",
+   "pos": "noun",
+   "meanings": [
+    "büyüklük",
+    "boyut"
+   ],
+   "patterns": [
+    [
+     "the magnitude of the problem",
+     "sorunun boyutu"
+    ],
+    [
+     "an earthquake of magnitude 6",
+     "6 büyüklüğünde bir deprem"
+    ]
+   ],
+   "example": [
+    "Few people understood the magnitude of the crisis.",
+    "Çok az kişi krizin boyutunu anladı."
+   ],
+   "synonyms": [
+    "size",
+    "scale"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mandatory",
+   "pos": "adjective",
+   "meanings": [
+    "zorunlu"
+   ],
+   "patterns": [
+    [
+     "mandatory testing",
+     "zorunlu test"
+    ],
+    [
+     "make mandatory",
+     "zorunlu kılmak"
+    ]
+   ],
+   "example": [
+    "Wearing a seat belt is mandatory.",
+    "Emniyet kemeri takmak zorunludur."
+   ],
+   "synonyms": [
+    "compulsory"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "manifest",
+   "pos": "verb",
+   "meanings": [
+    "göstermek",
+    "belirmek"
+   ],
+   "patterns": [
+    [
+     "manifest itself",
+     "kendini göstermek"
+    ],
+    [
+     "manifest in",
+     "...de belirmek"
+    ]
+   ],
+   "example": [
+    "The disease may manifest itself years later.",
+    "Hastalık yıllar sonra kendini gösterebilir."
+   ],
+   "synonyms": [
+    "show"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "marginal",
+   "pos": "adjective",
+   "meanings": [
+    "küçük",
+    "önemsiz",
+    "marjinal"
+   ],
+   "patterns": [
+    [
+     "a marginal increase",
+     "küçük bir artış"
+    ],
+    [
+     "marginal groups",
+     "marjinal gruplar"
+    ]
+   ],
+   "example": [
+    "The change will have only a marginal effect.",
+    "Değişikliğin yalnızca küçük bir etkisi olacak."
+   ],
+   "synonyms": [
+    "slight"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "merely",
+   "pos": "adverb",
+   "meanings": [
+    "yalnızca",
+    "sadece"
+   ],
+   "patterns": [
+    [
+     "merely a matter of",
+     "yalnızca bir ...meselesi"
+    ],
+    [
+     "not merely",
+     "yalnızca ... değil"
+    ]
+   ],
+   "example": [
+    "It was merely a suggestion.",
+    "Yalnızca bir öneriydi."
+   ],
+   "synonyms": [
+    "only",
+    "simply"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "modify",
+   "pos": "verb",
+   "meanings": [
+    "değiştirmek",
+    "düzenlemek"
+   ],
+   "patterns": [
+    [
+     "modify behaviour",
+     "davranışı değiştirmek"
+    ],
+    [
+     "genetically modified",
+     "genetiği değiştirilmiş"
+    ]
+   ],
+   "example": [
+    "Engineers had to modify the design after the tests.",
+    "Mühendisler testlerden sonra tasarımı değiştirmek zorunda kaldı."
+   ],
+   "synonyms": [
+    "alter"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "moreover",
+   "pos": "adverb",
+   "meanings": [
+    "üstelik",
+    "ayrıca"
+   ],
+   "patterns": [
+    [
+     "moreover, ...",
+     "üstelik, ..."
+    ],
+    [
+     "and moreover",
+     "ve ayrıca"
+    ]
+   ],
+   "example": [
+    "The plan is cheap. Moreover, it is easy to carry out.",
+    "Plan ucuz. Üstelik uygulaması kolay."
+   ],
+   "synonyms": [
+    "furthermore"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "namely",
+   "pos": "adverb",
+   "meanings": [
+    "yani",
+    "şöyle ki"
+   ],
+   "patterns": [
+    [
+     "namely that",
+     "yani ..."
+    ],
+    [
+     "two problems, namely",
+     "iki sorun, yani"
+    ]
+   ],
+   "example": [
+    "Two students were absent, namely Ali and Ayşe.",
+    "İki öğrenci yoktu: yani Ali ve Ayşe."
+   ],
+   "synonyms": [
+    "that is"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "negligible",
+   "pos": "adjective",
+   "meanings": [
+    "önemsiz",
+    "göz ardı edilebilir"
+   ],
+   "patterns": [
+    [
+     "a negligible amount",
+     "önemsiz bir miktar"
+    ],
+    [
+     "negligible risk",
+     "yok denecek kadar az risk"
+    ]
+   ],
+   "example": [
+    "The cost of the change is negligible.",
+    "Değişikliğin maliyeti önemsiz."
+   ],
+   "synonyms": [
+    "insignificant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "nevertheless",
+   "pos": "adverb",
+   "meanings": [
+    "yine de",
+    "buna rağmen"
+   ],
+   "patterns": [
+    [
+     "but nevertheless",
+     "ama yine de"
+    ],
+    [
+     "nevertheless, ...",
+     "buna rağmen, ..."
+    ]
+   ],
+   "example": [
+    "The task was difficult; nevertheless, they finished it.",
+    "İş zordu; yine de bitirdiler."
+   ],
+   "synonyms": [
+    "nonetheless"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "notion",
+   "pos": "noun",
+   "meanings": [
+    "kavram",
+    "düşünce"
+   ],
+   "patterns": [
+    [
+     "the notion that",
+     "...düşüncesi"
+    ],
+    [
+     "a vague notion",
+     "belirsiz bir fikir"
+    ]
+   ],
+   "example": [
+    "The notion of progress is central to modern thought.",
+    "İlerleme kavramı modern düşüncenin merkezindedir."
+   ],
+   "synonyms": [
+    "idea",
+    "concept"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "notwithstanding",
+   "pos": "preposition",
+   "meanings": [
+    "-e rağmen"
+   ],
+   "patterns": [
+    [
+     "notwithstanding the cost",
+     "maliyete rağmen"
+    ],
+    [
+     "notwithstanding this",
+     "buna rağmen"
+    ]
+   ],
+   "example": [
+    "Notwithstanding the bad weather, the event was a success.",
+    "Kötü havaya rağmen etkinlik başarılı oldu."
+   ],
+   "synonyms": [
+    "despite"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "obscure",
+   "pos": "adjective",
+   "meanings": [
+    "belirsiz",
+    "az bilinen"
+   ],
+   "patterns": [
+    [
+     "an obscure writer",
+     "az bilinen bir yazar"
+    ],
+    [
+     "for obscure reasons",
+     "belirsiz nedenlerle"
+    ]
+   ],
+   "example": [
+    "The origin of the word is obscure.",
+    "Kelimenin kökeni belirsiz."
+   ],
+   "synonyms": [
+    "unclear"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "obstacle",
+   "pos": "noun",
+   "meanings": [
+    "engel"
+   ],
+   "patterns": [
+    [
+     "overcome obstacles",
+     "engelleri aşmak"
+    ],
+    [
+     "a major obstacle",
+     "büyük bir engel"
+    ]
+   ],
+   "example": [
+    "Lack of money is the main obstacle.",
+    "Para eksikliği başlıca engeldir."
+   ],
+   "synonyms": [
+    "barrier"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "occur",
+   "pos": "verb",
+   "meanings": [
+    "meydana gelmek",
+    "olmak"
+   ],
+   "patterns": [
+    [
+     "occur naturally",
+     "doğal olarak oluşmak"
+    ],
+    [
+     "accidents occur",
+     "kazalar olur"
+    ]
+   ],
+   "example": [
+    "Most accidents occur at home.",
+    "Kazaların çoğu evde meydana gelir."
+   ],
+   "synonyms": [
+    "happen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "offset",
+   "pos": "verb",
+   "meanings": [
+    "dengelemek",
+    "telafi etmek"
+   ],
+   "patterns": [
+    [
+     "offset the cost",
+     "maliyeti dengelemek"
+    ],
+    [
+     "offset by",
+     "...ile dengelenmek"
+    ]
+   ],
+   "example": [
+    "Higher prices were offset by higher wages.",
+    "Yüksek fiyatlar daha yüksek ücretlerle dengelendi."
+   ],
+   "synonyms": [
+    "compensate for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ongoing",
+   "pos": "adjective",
+   "meanings": [
+    "süregelen",
+    "devam eden"
+   ],
+   "patterns": [
+    [
+     "ongoing research",
+     "süregelen araştırma"
+    ],
+    [
+     "an ongoing problem",
+     "devam eden bir sorun"
+    ]
+   ],
+   "example": [
+    "The investigation is ongoing.",
+    "Soruşturma devam ediyor."
+   ],
+   "synonyms": [
+    "continuing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "outweigh",
+   "pos": "verb",
+   "meanings": [
+    "ağır basmak"
+   ],
+   "patterns": [
+    [
+     "benefits outweigh the risks",
+     "yararlar risklerden ağır basar"
+    ],
+    [
+     "far outweigh",
+     "fazlasıyla ağır basmak"
+    ]
+   ],
+   "example": [
+    "The benefits outweigh the costs.",
+    "Yararlar maliyetlerden ağır basıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "overlook",
+   "pos": "verb",
+   "meanings": [
+    "gözden kaçırmak",
+    "göz ardı etmek"
+   ],
+   "patterns": [
+    [
+     "overlook a detail",
+     "bir ayrıntıyı gözden kaçırmak"
+    ],
+    [
+     "easily overlooked",
+     "kolayca gözden kaçan"
+    ]
+   ],
+   "example": [
+    "The report overlooks several important facts.",
+    "Rapor birkaç önemli gerçeği göz ardı ediyor."
+   ],
+   "synonyms": [
+    "ignore",
+    "miss"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "paradox",
+   "pos": "noun",
+   "meanings": [
+    "paradoks",
+    "çelişki"
+   ],
+   "patterns": [
+    [
+     "a strange paradox",
+     "tuhaf bir paradoks"
+    ],
+    [
+     "the paradox of",
+     "...paradoksu"
+    ]
+   ],
+   "example": [
+    "It is a paradox that the rich often save less.",
+    "Zenginlerin çoğu zaman daha az tasarruf etmesi bir paradokstur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "perceive",
+   "pos": "verb",
+   "meanings": [
+    "algılamak"
+   ],
+   "patterns": [
+    [
+     "perceive as",
+     "...olarak algılamak"
+    ],
+    [
+     "perceive a difference",
+     "bir fark algılamak"
+    ]
+   ],
+   "example": [
+    "Many people perceive the city as dangerous.",
+    "Birçok kişi kenti tehlikeli olarak algılıyor."
+   ],
+   "synonyms": [
+    "see"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "persistent",
+   "pos": "adjective",
+   "meanings": [
+    "inatçı",
+    "süregelen"
+   ],
+   "patterns": [
+    [
+     "persistent problems",
+     "süregelen sorunlar"
+    ],
+    [
+     "a persistent cough",
+     "geçmeyen öksürük"
+    ]
+   ],
+   "example": [
+    "The country faces persistent unemployment.",
+    "Ülke süregelen bir işsizlikle karşı karşıya."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pervasive",
+   "pos": "adjective",
+   "meanings": [
+    "yaygın",
+    "her yere sinmiş"
+   ],
+   "patterns": [
+    [
+     "a pervasive influence",
+     "yaygın bir etki"
+    ],
+    [
+     "pervasive corruption",
+     "her yere sinmiş yolsuzluk"
+    ]
+   ],
+   "example": [
+    "Technology has a pervasive influence on our lives.",
+    "Teknolojinin yaşamımız üzerinde yaygın bir etkisi var."
+   ],
+   "synonyms": [
+    "widespread"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "The placebo effect",
+   "sentences": [
+    [
+     "A placebo is a substance with no active ingredients, such as a sugar pill.",
+     "Plasebo, şeker hapı gibi etkin madde içermeyen bir maddedir."
+    ],
+    [
+     "Surprisingly, patients who receive one often report a genuine improvement in their symptoms, especially pain.",
+     "Şaşırtıcı biçimde, plasebo alan hastalar belirtilerinde, özellikle ağrıda, çoğu zaman gerçek bir iyileşme bildirir."
+    ],
+    [
+     "Researchers believe that the expectation of feeling better can trigger changes in the brain that affect the perception of pain.",
+     "Araştırmacılar daha iyi hissetme beklentisinin, ağrı algısını etkileyen beyin değişikliklerini tetikleyebileceğine inanıyor."
+    ],
+    [
+     "Conversely, patients who are warned about possible adverse effects sometimes experience them even when they have taken nothing.",
+     "Tersine, olası olumsuz etkiler konusunda uyarılan hastalar bazen hiçbir şey almamış olsalar bile bu etkileri yaşar."
+    ],
+    [
+     "For this reason, a new treatment must be tested in a trial that will compare it with a placebo.",
+     "Bu nedenle yeni bir tedavi, onu bir plaseboyla karşılaştıracak bir klinik çalışmada test edilmelidir."
+    ]
+   ],
+   "targets": [
+    [
+     "placebo",
+     "placebo"
+    ],
+    [
+     "substance",
+     "substance"
+    ],
+    [
+     "pill",
+     "pill"
+    ],
+    [
+     "genuine",
+     "genuine"
+    ],
+    [
+     "symptom",
+     "symptoms"
+    ],
+    [
+     "expectation",
+     "expectation"
+    ],
+    [
+     "trigger",
+     "trigger"
+    ],
+    [
+     "perception",
+     "perception"
+    ],
+    [
+     "conversely",
+     "Conversely"
+    ],
+    [
+     "warn",
+     "warned"
+    ],
+    [
+     "adverse",
+     "adverse"
+    ],
+    [
+     "treatment",
+     "treatment"
+    ],
+    [
+     "trial",
+     "trial"
+    ],
+    [
+     "compare",
+     "compare"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how expectations can change the way patients feel",
+      "why sugar pills are dangerous",
+      "how to reduce pain without medicine",
+      "why doctors should not warn patients",
+      "the history of medicine"
+     ],
+     "answer": 0,
+     "explanation": "Metin beklentilerin hastaların hissettiklerini nasıl değiştirebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that without a placebo group, researchers ___.",
+     "options": [
+      "could not be sure that a new drug really works",
+      "would get more accurate results",
+      "would not need any patients",
+      "could ignore patients' expectations",
+      "would find more adverse effects"
+     ],
+     "answer": 0,
+     "explanation": "Plasebo da iyileşme sağlayabildiğinden, karşılaştırma olmadan ilacın gerçekten işe yarayıp yaramadığı bilinemez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'trigger' in the passage is closest in meaning to ___.",
+     "options": [
+      "cause",
+      "prevent",
+      "measure",
+      "hide",
+      "reduce"
+     ],
+     "answer": 0,
+     "explanation": "'trigger changes in the brain' beyinde değişikliklere neden olmak demektir.",
+     "word": "trigger"
+    }
+   ]
+  },
+  {
+   "title": "The invention of writing",
+   "sentences": [
+    [
+     "Writing appears to have emerged independently in several ancient civilisations.",
+     "Yazı birkaç antik uygarlıkta birbirinden bağımsız olarak ortaya çıkmış görünüyor."
+    ],
+    [
+     "Initially, it was used not for literature but for practical purposes such as recording tax payments and trade.",
+     "Başlangıçta edebiyat için değil, vergi ödemelerini ve ticareti kaydetmek gibi pratik amaçlarla kullanıldı."
+    ],
+    [
+     "The earliest systems relied on pictures, with each symbol representing an object.",
+     "En eski sistemler resimlere dayanıyordu; her simge bir nesneyi temsil ediyordu."
+    ],
+    [
+     "Through a gradual process, symbols came to represent sounds, and alphabets eventually developed.",
+     "Kademeli bir süreçle simgeler sesleri temsil etmeye başladı ve sonunda alfabeler gelişti."
+    ],
+    [
+     "Because an alphabet requires far fewer signs, it made reading and writing considerably easier to learn, so literacy was no longer limited to trained scribes and a small elite.",
+     "Bir alfabe çok daha az işaret gerektirdiği için okuma yazmayı öğrenmeyi önemli ölçüde kolaylaştırdı; böylece okuryazarlık artık eğitimli kâtiplerle ve küçük bir seçkin zümreyle sınırlı kalmadı."
+    ]
+   ],
+   "targets": [
+    [
+     "emerge",
+     "emerged"
+    ],
+    [
+     "independently",
+     "independently"
+    ],
+    [
+     "ancient",
+     "ancient"
+    ],
+    [
+     "civilisation",
+     "civilisations"
+    ],
+    [
+     "initially",
+     "Initially"
+    ],
+    [
+     "tax",
+     "tax"
+    ],
+    [
+     "symbol",
+     "symbol"
+    ],
+    [
+     "object",
+     "object"
+    ],
+    [
+     "gradual",
+     "gradual"
+    ],
+    [
+     "sound",
+     "sounds"
+    ],
+    [
+     "alphabet",
+     "alphabets"
+    ],
+    [
+     "require",
+     "requires"
+    ],
+    [
+     "considerably",
+     "considerably"
+    ],
+    [
+     "scribe",
+     "scribes"
+    ],
+    [
+     "elite",
+     "elite"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how writing began and developed into alphabets",
+      "why ancient people did not need writing",
+      "how to learn a new alphabet",
+      "the life of ancient scribes",
+      "why literature is older than writing"
+     ],
+     "answer": 0,
+     "explanation": "Metin yazının nasıl başladığını ve alfabelere dönüştüğünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that picture-based writing systems ___.",
+     "options": [
+      "were harder to learn than alphabets",
+      "were used only for literature",
+      "had fewer signs than alphabets",
+      "were invented by a single civilisation",
+      "were easy for everyone to read"
+     ],
+     "answer": 0,
+     "explanation": "Alfabe çok daha az işaret gerektirir ve öğrenmeyi kolaylaştırdı; resim tabanlı sistemler öğrenmesi daha zordu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'initially' in the passage is closest in meaning to ___.",
+     "options": [
+      "at first",
+      "finally",
+      "rarely",
+      "officially",
+      "secretly"
+     ],
+     "answer": 0,
+     "explanation": "'Initially, it was used...' başlangıçta kullanıldı demektir.",
+     "word": "initially"
+    }
+   ]
+  },
+  {
+   "title": "Coral reefs under threat",
+   "sentences": [
+    [
+     "Although coral reefs cover only a tiny part of the ocean floor, they support a large share of all marine species.",
+     "Mercan resifleri okyanus tabanının yalnızca çok küçük bir bölümünü kaplasa da tüm deniz türlerinin büyük bir kısmını barındırır."
+    ],
+    [
+     "Corals live in partnership with algae, which provide them with food.",
+     "Mercanlar onlara besin sağlayan alglerle ortaklık içinde yaşar."
+    ],
+    [
+     "When the water becomes too warm, corals expel these algae and turn white, a process known as bleaching.",
+     "Su fazla ısındığında mercanlar bu algleri dışarı atar ve beyazlar; bu süreç beyazlaşma olarak bilinir."
+    ],
+    [
+     "Corals can recover if temperatures return to normal, but prolonged heat may kill them.",
+     "Sıcaklıklar normale dönerse mercanlar iyileşebilir, ancak uzun süreli sıcaklık onları öldürebilir."
+    ],
+    [
+     "The loss of reefs would threaten the livelihood of millions of people who depend on fishing and tourism, and it would leave many coastlines less protected from storms.",
+     "Resiflerin kaybı balıkçılığa ve turizme bağımlı milyonlarca insanın geçimini tehdit eder ve birçok kıyı şeridini fırtınalara karşı daha korumasız bırakır."
+    ]
+   ],
+   "targets": [
+    [
+     "coral reef",
+     "coral reefs"
+    ],
+    [
+     "cover",
+     "cover"
+    ],
+    [
+     "tiny",
+     "tiny"
+    ],
+    [
+     "ocean",
+     "ocean"
+    ],
+    [
+     "marine",
+     "marine"
+    ],
+    [
+     "species",
+     "species"
+    ],
+    [
+     "alga",
+     "algae"
+    ],
+    [
+     "warm",
+     "warm"
+    ],
+    [
+     "expel",
+     "expel"
+    ],
+    [
+     "bleaching",
+     "bleaching"
+    ],
+    [
+     "recover",
+     "recover"
+    ],
+    [
+     "prolonged",
+     "prolonged"
+    ],
+    [
+     "threaten",
+     "threaten"
+    ],
+    [
+     "livelihood",
+     "livelihood"
+    ],
+    [
+     "coastline",
+     "coastlines"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why coral reefs are important and how warming threatens them",
+      "how to catch fish near reefs",
+      "why algae are harmful to corals",
+      "the history of tourism",
+      "why storms are becoming rare"
+     ],
+     "answer": 0,
+     "explanation": "Metin mercan resiflerinin neden önemli olduğunu ve ısınmanın onları nasıl tehdit ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that bleaching is dangerous for corals because ___.",
+     "options": [
+      "they lose their main source of food",
+      "the water becomes too cold",
+      "algae start to grow too quickly",
+      "fishermen catch more fish",
+      "it attracts tourists"
+     ],
+     "answer": 0,
+     "explanation": "Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca besin kaynaklarını yitirirler."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'prolonged' in the passage is closest in meaning to ___.",
+     "options": [
+      "long-lasting",
+      "sudden",
+      "mild",
+      "rare",
+      "natural"
+     ],
+     "answer": 0,
+     "explanation": "'prolonged heat' uzun süren sıcaklık demektir.",
+     "word": "prolonged"
+    }
+   ]
+  },
+  {
+   "title": "Birds in noisy cities",
+   "sentences": [
+    [
+     "Birds sing to communicate, whether to attract a mate or to defend their territory.",
+     "Kuşlar ister eş çekmek ister bölgelerini savunmak için olsun, iletişim kurmak amacıyla öter."
+    ],
+    [
+     "In cities, however, loud traffic noise can drown out their songs.",
+     "Ancak kentlerde yüksek trafik gürültüsü ötüşlerini bastırabilir."
+    ],
+    [
+     "Studies have found that some urban birds adapt by singing at a higher pitch, since most traffic noise is concentrated at low frequencies.",
+     "Çalışmalar bazı kent kuşlarının, trafik gürültüsünün çoğu düşük frekanslarda yoğunlaştığı için daha tiz öterek uyum sağladığını buldu."
+    ],
+    [
+     "Others sing earlier in the morning, before the roads become busy.",
+     "Diğerleri yollar yoğunlaşmadan önce, sabah daha erken öter."
+    ],
+    [
+     "Nevertheless, noise is a source of stress and can make it harder for birds to breed, so quieter road surfaces and green spaces may be beneficial for wildlife as well as for people.",
+     "Yine de gürültü bir stres kaynağıdır ve kuşların üremesini zorlaştırabilir; bu nedenle daha sessiz yol yüzeyleri ve yeşil alanlar insanlar kadar yaban hayatı için de yararlı olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "bird",
+     "Birds"
+    ],
+    [
+     "communicate",
+     "communicate"
+    ],
+    [
+     "mate",
+     "mate"
+    ],
+    [
+     "territory",
+     "territory"
+    ],
+    [
+     "loud",
+     "loud"
+    ],
+    [
+     "noise",
+     "noise"
+    ],
+    [
+     "drown out",
+     "drown out"
+    ],
+    [
+     "adapt",
+     "adapt"
+    ],
+    [
+     "pitch",
+     "pitch"
+    ],
+    [
+     "frequency",
+     "frequencies"
+    ],
+    [
+     "stress",
+     "stress"
+    ],
+    [
+     "breed",
+     "breed"
+    ],
+    [
+     "quieter",
+     "quieter"
+    ],
+    [
+     "surface",
+     "surfaces"
+    ],
+    [
+     "beneficial",
+     "beneficial"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how city noise affects birds and how they respond",
+      "why birds prefer cities to forests",
+      "how to build quieter roads",
+      "why traffic is increasing",
+      "how birds find food"
+     ],
+     "answer": 0,
+     "explanation": "Metin kent gürültüsünün kuşları nasıl etkilediğini ve kuşların nasıl tepki verdiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that birds singing at a higher pitch ___.",
+     "options": [
+      "are easier to hear above traffic noise",
+      "are trying to attract more traffic",
+      "cannot attract a mate",
+      "sing only at night",
+      "are less stressed than forest birds"
+     ],
+     "answer": 0,
+     "explanation": "Trafik gürültüsü düşük frekanslarda; daha tiz ötüş gürültünün üstünde daha kolay duyulur."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'adapt' in the passage is closest in meaning to ___.",
+     "options": [
+      "adjust",
+      "escape",
+      "fight",
+      "disappear",
+      "complain"
+     ],
+     "answer": 0,
+     "explanation": "'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak demektir.",
+     "word": "adapt"
+    }
+   ]
+  },
+  {
+   "title": "A four-day working week?",
+   "sentences": [
+    [
+     "A number of companies and governments have decided to trial a four-day working week, in which employees work fewer hours for the same pay.",
+     "Bazı şirketler ve hükümetler, çalışanların aynı ücretle daha az saat çalıştığı dört günlük çalışma haftasını denemeye karar verdi."
+    ],
+    [
+     "Supporters claim that it is possible to reduce working time and still maintain productivity, because workers who are well rested and motivated are more efficient.",
+     "Destekleyenler, iyi dinlenmiş ve istekli çalışanlar daha verimli olduğu için çalışma süresini azaltıp verimliliği korumanın mümkün olduğunu ileri sürüyor."
+    ],
+    [
+     "Several trials have reported lower rates of burnout and absence, and similar output.",
+     "Birkaç deneme daha düşük tükenmişlik ve devamsızlık oranları ile benzer üretim bildirdi."
+    ],
+    [
+     "However, critics point out that in some sectors, such as health care, services must be continuous, so more staff would be needed.",
+     "Ancak eleştirmenler sağlık gibi bazı sektörlerde hizmetlerin kesintisiz olması gerektiğini, bu yüzden daha fazla personel gerekeceğini belirtiyor."
+    ],
+    [
+     "Thus the model may be feasible for many offices, but it is unlikely to become universal.",
+     "Dolayısıyla model birçok ofis için uygulanabilir olabilir, ancak evrensel hâle gelmesi olası değil."
+    ]
+   ],
+   "targets": [
+    [
+     "trial",
+     "trial"
+    ],
+    [
+     "week",
+     "week"
+    ],
+    [
+     "reduce",
+     "reduce"
+    ],
+    [
+     "maintain",
+     "maintain"
+    ],
+    [
+     "productivity",
+     "productivity"
+    ],
+    [
+     "motivated",
+     "motivated"
+    ],
+    [
+     "burnout",
+     "burnout"
+    ],
+    [
+     "absence",
+     "absence"
+    ],
+    [
+     "output",
+     "output"
+    ],
+    [
+     "sector",
+     "sectors"
+    ],
+    [
+     "continuous",
+     "continuous"
+    ],
+    [
+     "staff",
+     "staff"
+    ],
+    [
+     "thus",
+     "Thus"
+    ],
+    [
+     "feasible",
+     "feasible"
+    ],
+    [
+     "universal",
+     "universal"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the possible benefits and limits of a shorter working week",
+      "why people should work more hours",
+      "how hospitals are managed",
+      "the history of the weekend",
+      "why productivity always falls"
+     ],
+     "answer": 0,
+     "explanation": "Metin daha kısa bir çalışma haftasının olası yararlarını ve sınırlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a four-day week in a hospital would probably ___.",
+     "options": [
+      "require hiring more workers",
+      "reduce the number of staff",
+      "close the hospital one day a week",
+      "increase burnout",
+      "lower wages"
+     ],
+     "answer": 0,
+     "explanation": "Hizmetler kesintisiz olmalı, daha fazla personel gerekir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'feasible' in the passage is closest in meaning to ___.",
+     "options": [
+      "practical",
+      "illegal",
+      "expensive",
+      "popular",
+      "dangerous"
+     ],
+     "answer": 0,
+     "explanation": "'may be feasible' uygulanabilir olabilir demektir.",
+     "word": "feasible"
+    }
+   ]
+  },
+  {
+   "title": "Antibiotic resistance",
+   "sentences": [
+    [
+     "Antibiotics have saved millions of lives by killing the bacteria that cause infection.",
+     "Antibiyotikler enfeksiyona yol açan bakterileri öldürerek milyonlarca hayat kurtardı."
+    ],
+    [
+     "However, when they are used, a few bacteria that happen to be resistant may survive and multiply.",
+     "Ancak kullanıldıklarında, tesadüfen dirençli olan birkaç bakteri hayatta kalıp çoğalabilir."
+    ],
+    [
+     "Misuse makes this problem worse: doctors sometimes prescribe antibiotics unnecessarily, for example for a cold, which is caused by a virus, and in many countries they are routinely given to livestock.",
+     "Yanlış kullanım bu sorunu ağırlaştırıyor: doktorlar bazen, örneğin bir virüsün neden olduğu soğuk algınlığı için gereksiz yere antibiyotik yazıyor ve birçok ülkede antibiyotikler çiftlik hayvanlarına olağan biçimde veriliyor."
+    ],
+    [
+     "If resistance continues to spread, even routine surgery could become risky.",
+     "Direnç yayılmayı sürdürürse olağan ameliyatlar bile riskli hâle gelebilir."
+    ],
+    [
+     "Experts therefore stress the urgent need for new drugs and for better use of existing ones.",
+     "Bu nedenle uzmanlar yeni ilaçlara ve mevcut ilaçların daha iyi kullanılmasına acil ihtiyaç olduğunu vurguluyor."
+    ]
+   ],
+   "targets": [
+    [
+     "antibiotic",
+     "Antibiotics"
+    ],
+    [
+     "bacteria",
+     "bacteria"
+    ],
+    [
+     "infection",
+     "infection"
+    ],
+    [
+     "resistant",
+     "resistant"
+    ],
+    [
+     "survive",
+     "survive"
+    ],
+    [
+     "multiply",
+     "multiply"
+    ],
+    [
+     "misuse",
+     "Misuse"
+    ],
+    [
+     "prescribe",
+     "prescribe"
+    ],
+    [
+     "unnecessarily",
+     "unnecessarily"
+    ],
+    [
+     "cold",
+     "cold"
+    ],
+    [
+     "livestock",
+     "livestock"
+    ],
+    [
+     "routine",
+     "routine"
+    ],
+    [
+     "surgery",
+     "surgery"
+    ],
+    [
+     "stress",
+     "stress"
+    ],
+    [
+     "urgent",
+     "urgent"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how bacteria become resistant to antibiotics and why this is dangerous",
+      "how to treat a cold",
+      "why livestock farming should stop",
+      "the history of surgery",
+      "why antibiotics kill viruses"
+     ],
+     "answer": 0,
+     "explanation": "Metin bakterilerin antibiyotiklere nasıl direnç kazandığını ve bunun neden tehlikeli olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that taking antibiotics for a cold ___.",
+     "options": [
+      "does not help and may contribute to resistance",
+      "cures the virus quickly",
+      "is recommended by experts",
+      "prevents surgery",
+      "reduces the need for new drugs"
+     ],
+     "answer": 0,
+     "explanation": "Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve dirence katkıda bulunabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'multiply' in the passage is closest in meaning to ___.",
+     "options": [
+      "increase in number",
+      "die",
+      "change shape",
+      "move away",
+      "become weaker"
+     ],
+     "answer": 0,
+     "explanation": "'survive and multiply' hayatta kalıp sayıca artmak demektir.",
+     "word": "multiply"
+    }
+   ]
+  },
+  {
+   "title": "Stopping the desert",
+   "sentences": [
+    [
+     "Desertification is the process by which fertile land gradually becomes desert.",
+     "Çölleşme, verimli toprağın yavaş yavaş çöle dönüştüğü süreçtir."
+    ],
+    [
+     "Although drought plays a role, human activities such as overgrazing and the decision to cut down trees are often the main causes.",
+     "Kuraklık bir rol oynasa da aşırı otlatma ve ağaç kesme kararı gibi insan etkinlikleri çoğu zaman başlıca nedenlerdir."
+    ],
+    [
+     "Without plants, the soil is exposed and is easily eroded by wind and rain.",
+     "Bitkiler olmadan toprak açıkta kalır ve rüzgâr ve yağmurla kolayca aşınır."
+    ],
+    [
+     "In some dry regions, governments have launched initiatives to restore land by planting a barrier of trees.",
+     "Bazı kurak bölgelerde hükümetler bir ağaç seddi dikerek araziyi iyileştirmek için girişimler başlattı."
+    ],
+    [
+     "Experience suggests that such projects work best when local residents are involved and there is a long-term commitment to caring for the trees.",
+     "Deneyimler bu tür projelerin yerel sakinlerin katıldığı ve ağaçların bakımına uzun vadeli bir bağlılık bulunduğu durumlarda en iyi sonucu verdiğini gösteriyor."
+    ]
+   ],
+   "targets": [
+    [
+     "desertification",
+     "Desertification"
+    ],
+    [
+     "fertile",
+     "fertile"
+    ],
+    [
+     "desert",
+     "desert"
+    ],
+    [
+     "drought",
+     "drought"
+    ],
+    [
+     "overgrazing",
+     "overgrazing"
+    ],
+    [
+     "cut down",
+     "cut down"
+    ],
+    [
+     "soil",
+     "soil"
+    ],
+    [
+     "exposed",
+     "exposed"
+    ],
+    [
+     "erode",
+     "eroded"
+    ],
+    [
+     "initiative",
+     "initiatives"
+    ],
+    [
+     "restore",
+     "restore"
+    ],
+    [
+     "barrier",
+     "barrier"
+    ],
+    [
+     "resident",
+     "residents"
+    ],
+    [
+     "long-term",
+     "long-term"
+    ],
+    [
+     "commitment",
+     "commitment"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the causes of desertification and efforts to reverse it",
+      "why deserts are beautiful",
+      "how to grow vegetables in sand",
+      "the history of agriculture",
+      "why drought is the only cause of deserts"
+     ],
+     "answer": 0,
+     "explanation": "Metin çölleşmenin nedenlerini ve onu tersine çevirme çabalarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that tree-planting projects may fail when ___.",
+     "options": [
+      "local people are not involved",
+      "residents care for the trees",
+      "there is a long-term commitment",
+      "the soil is protected",
+      "rain falls regularly"
+     ],
+     "answer": 0,
+     "explanation": "Projeler yerel sakinler katıldığında en iyi sonucu verir; katılmadıklarında başarısız olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'restore' in the passage is closest in meaning to ___.",
+     "options": [
+      "bring back to a good condition",
+      "sell",
+      "divide",
+      "abandon",
+      "measure"
+     ],
+     "answer": 0,
+     "explanation": "'restore land' araziyi eski, iyi hâline getirmek demektir.",
+     "word": "restore"
+    }
+   ]
+  }
+ ]
+}
