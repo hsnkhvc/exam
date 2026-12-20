@@ -23,7 +23,9 @@ CI'daki UI testinin (iOS 26.2 simülatörü) çektiği görüntüler; içerik to
 | `App/Sources` | SwiftUI uygulaması: SwiftData (CloudKit) modelleri, `AppModel`, StoreKit 2, bildirim, Vision/NaturalLanguage/Translation, ekranlar. |
 | `Widget/Sources` | WidgetKit uzantısı (küçük ve orta boy). |
 | `Content` | Uygulamayla gelen salt okunur içerik: bölüm başına bir JSON (`saglik`, `fen`, `sosyal`, `yds`). |
-| `tools` | İçerik araçları (seviye testi taslak soru üretici). |
+| `tools` | İçerik araçları: parti ekleme ve onay listesi (`add_batch.py`), seviye testi taslak soruları. |
+| `icerik-partileri` | Yazıldığı haliyle içerik partileri (kayıt amaçlı; asıl içerik `Content/`). |
+| `docs/kontrol` | Kontrolcüler için parti onay listeleri. |
 | `project.yml` | XcodeGen proje tanımı (`.xcodeproj` depoda tutulmaz). |
 
 ## Mac olmadan derleme
@@ -60,10 +62,18 @@ Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` al
 - Seviye testi için her bölümde 7 temel, 7 akademik, 6 alan sorusu.
 - Her kayıtta `approved` alanı kontrolcü onayını tutar; yayın öncesi `ContentValidator.validate(_, requireApproval: true)` hatasız olmalı.
 
+İçerik partilerle eklenir:
+
+1. Parti `icerik-partileri/<bölüm>-<no>.json` dosyasına kimliksiz olarak yazılır (biçim `tools/add_batch.py` içinde).
+2. `python3 tools/add_batch.py icerik-partileri/<bölüm>-<no>.json` kalıcı kimlikleri ve sıklık sırasını verir, şıkları karıştırır,
+   kelime–paragraf bağlantılarını kurar ve kontrolcü için `docs/kontrol/<bölüm>-parti-<no>.md` onay listesini üretir.
+3. `swift test` (ya da CI) bütün kuralları denetler.
+4. Kontrolcünün onayladığı kayıtlar `"approved": true` yapılır.
+
 Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
 
-Depodaki içerik **tohum içeriktir** (bölüm başına 21–24 kelime, 2 paragraf, 6 anlama sorusu, 20 seviye sorusu); şemayı,
-kuralları ve uygulama akışını göstermek içindir. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
+Depodaki içerik: **YÖKDİL Sağlık** ilk partisi tamam (100 kelime, 7 paragraf, 21 anlama sorusu); diğer üç bölümde tohum
+içerik var (21–24 kelime, 2 paragraf). Her bölümde 20 seviye sorusu var. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
 ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 
 ## Yer tutucular (yayından önce değişmeli)

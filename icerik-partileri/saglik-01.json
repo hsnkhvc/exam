@@ -1,0 +1,2679 @@
+{
+ "section": "saglik",
+ "batch": "01",
+ "words": [
+  {
+   "band": "temel",
+   "word": "affect",
+   "pos": "verb",
+   "meanings": [
+    "etkilemek"
+   ],
+   "patterns": [
+    [
+     "affect health",
+     "sağlığı etkilemek"
+    ],
+    [
+     "be affected by",
+     "...den etkilenmek"
+    ]
+   ],
+   "example": [
+    "Air pollution can affect the lungs of young children.",
+    "Hava kirliliği küçük çocukların akciğerlerini etkileyebilir."
+   ],
+   "synonyms": [
+    "influence",
+    "alter"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "cause",
+   "pos": "verb",
+   "meanings": [
+    "neden olmak",
+    "yol açmak"
+   ],
+   "patterns": [
+    [
+     "cause damage to",
+     "...e zarar vermek"
+    ],
+    [
+     "be caused by",
+     "...den kaynaklanmak"
+    ]
+   ],
+   "example": [
+    "Some viruses cause severe damage to the liver.",
+    "Bazı virüsler karaciğerde ciddi hasara yol açar."
+   ],
+   "synonyms": [
+    "trigger",
+    "produce"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "disease",
+   "pos": "noun",
+   "meanings": [
+    "hastalık"
+   ],
+   "patterns": [
+    [
+     "heart disease",
+     "kalp hastalığı"
+    ],
+    [
+     "infectious disease",
+     "bulaşıcı hastalık"
+    ]
+   ],
+   "example": [
+    "Heart disease is more common in older adults.",
+    "Kalp hastalığı yaşlı yetişkinlerde daha yaygındır."
+   ],
+   "synonyms": [
+    "illness",
+    "disorder"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "patient",
+   "pos": "noun",
+   "meanings": [
+    "hasta"
+   ],
+   "patterns": [
+    [
+     "treat a patient",
+     "bir hastayı tedavi etmek"
+    ],
+    [
+     "patient care",
+     "hasta bakımı"
+    ]
+   ],
+   "example": [
+    "Each patient received a different dose of the drug.",
+    "Her hasta ilacın farklı bir dozunu aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "level",
+   "pos": "noun",
+   "meanings": [
+    "düzey",
+    "seviye"
+   ],
+   "patterns": [
+    [
+     "blood sugar level",
+     "kan şekeri düzeyi"
+    ],
+    [
+     "a high level of",
+     "yüksek düzeyde"
+    ]
+   ],
+   "example": [
+    "Stress can raise the level of certain hormones.",
+    "Stres bazı hormonların düzeyini yükseltebilir."
+   ],
+   "synonyms": [
+    "degree"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "suffer",
+   "pos": "verb",
+   "meanings": [
+    "acı çekmek",
+    "(bir hastalıktan) muzdarip olmak"
+   ],
+   "patterns": [
+    [
+     "suffer from",
+     "...den muzdarip olmak, ...çekmek"
+    ],
+    [
+     "suffer a stroke",
+     "felç geçirmek"
+    ]
+   ],
+   "example": [
+    "Many older people suffer from joint pain.",
+    "Birçok yaşlı insan eklem ağrısı çeker."
+   ],
+   "synonyms": [
+    "endure",
+    "experience"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "recover",
+   "pos": "verb",
+   "meanings": [
+    "iyileşmek",
+    "atlatmak"
+   ],
+   "patterns": [
+    [
+     "recover from",
+     "...den iyileşmek, ...i atlatmak"
+    ],
+    [
+     "fully recover",
+     "tamamen iyileşmek"
+    ]
+   ],
+   "example": [
+    "Most patients recover from the infection within a week.",
+    "Hastaların çoğu enfeksiyonu bir hafta içinde atlatır."
+   ],
+   "synonyms": [
+    "heal",
+    "recuperate"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "healthy",
+   "pos": "adjective",
+   "meanings": [
+    "sağlıklı"
+   ],
+   "patterns": [
+    [
+     "a healthy diet",
+     "sağlıklı beslenme"
+    ],
+    [
+     "healthy volunteers",
+     "sağlıklı gönüllüler"
+    ]
+   ],
+   "example": [
+    "A healthy diet includes plenty of vegetables.",
+    "Sağlıklı beslenme bol sebze içerir."
+   ],
+   "synonyms": [
+    "fit",
+    "well"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "condition",
+   "pos": "noun",
+   "meanings": [
+    "durum",
+    "rahatsızlık, hastalık"
+   ],
+   "patterns": [
+    [
+     "medical condition",
+     "tıbbi rahatsızlık"
+    ],
+    [
+     "in good condition",
+     "iyi durumda"
+    ]
+   ],
+   "example": [
+    "Asthma is a condition that affects the airways.",
+    "Astım, hava yollarını etkileyen bir rahatsızlıktır."
+   ],
+   "synonyms": [
+    "state",
+    "disorder"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "lack",
+   "pos": "noun",
+   "meanings": [
+    "eksiklik",
+    "yokluk"
+   ],
+   "patterns": [
+    [
+     "a lack of",
+     "...eksikliği"
+    ],
+    [
+     "lack of sleep",
+     "uykusuzluk"
+    ]
+   ],
+   "example": [
+    "A lack of vitamin D can weaken the bones.",
+    "D vitamini eksikliği kemikleri zayıflatabilir."
+   ],
+   "synonyms": [
+    "shortage",
+    "absence"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "rate",
+   "pos": "noun",
+   "meanings": [
+    "oran",
+    "hız"
+   ],
+   "patterns": [
+    [
+     "heart rate",
+     "kalp atış hızı"
+    ],
+    [
+     "at a high rate",
+     "yüksek bir hızla"
+    ]
+   ],
+   "example": [
+    "Exercise raises the heart rate for a short time.",
+    "Egzersiz kalp atış hızını kısa bir süre yükseltir."
+   ],
+   "synonyms": [
+    "pace",
+    "ratio"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "avoid",
+   "pos": "verb",
+   "meanings": [
+    "kaçınmak"
+   ],
+   "patterns": [
+    [
+     "avoid doing something",
+     "bir şeyi yapmaktan kaçınmak"
+    ],
+    [
+     "avoid contact with",
+     "...ile temastan kaçınmak"
+    ]
+   ],
+   "example": [
+    "Patients should avoid alcohol while taking this drug.",
+    "Hastalar bu ilacı kullanırken alkolden kaçınmalıdır."
+   ],
+   "synonyms": [
+    "evade",
+    "escape"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "amount",
+   "pos": "noun",
+   "meanings": [
+    "miktar"
+   ],
+   "patterns": [
+    [
+     "a large amount of",
+     "büyük miktarda"
+    ],
+    [
+     "the amount of",
+     "...miktarı"
+    ]
+   ],
+   "example": [
+    "The amount of salt in processed food is often high.",
+    "İşlenmiş gıdalardaki tuz miktarı çoğu zaman yüksektir."
+   ],
+   "synonyms": [
+    "quantity",
+    "volume"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "serious",
+   "pos": "adjective",
+   "meanings": [
+    "ciddi"
+   ],
+   "patterns": [
+    [
+     "a serious illness",
+     "ciddi bir hastalık"
+    ],
+    [
+     "serious side effects",
+     "ciddi yan etkiler"
+    ]
+   ],
+   "example": [
+    "Untreated infections can lead to serious problems.",
+    "Tedavi edilmeyen enfeksiyonlar ciddi sorunlara yol açabilir."
+   ],
+   "synonyms": [
+    "severe",
+    "grave"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "physical",
+   "pos": "adjective",
+   "meanings": [
+    "fiziksel",
+    "bedensel"
+   ],
+   "patterns": [
+    [
+     "physical activity",
+     "fiziksel etkinlik"
+    ],
+    [
+     "physical health",
+     "beden sağlığı"
+    ]
+   ],
+   "example": [
+    "Physical activity strengthens the muscles and bones.",
+    "Fiziksel etkinlik kasları ve kemikleri güçlendirir."
+   ],
+   "synonyms": [
+    "bodily"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "mental",
+   "pos": "adjective",
+   "meanings": [
+    "zihinsel",
+    "ruhsal"
+   ],
+   "patterns": [
+    [
+     "mental health",
+     "ruh sağlığı"
+    ],
+    [
+     "mental illness",
+     "ruhsal hastalık"
+    ]
+   ],
+   "example": [
+    "Mental health is as important as physical health.",
+    "Ruh sağlığı beden sağlığı kadar önemlidir."
+   ],
+   "synonyms": [
+    "psychological"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "weight",
+   "pos": "noun",
+   "meanings": [
+    "kilo",
+    "ağırlık"
+   ],
+   "patterns": [
+    [
+     "lose weight",
+     "kilo vermek"
+    ],
+    [
+     "body weight",
+     "vücut ağırlığı"
+    ]
+   ],
+   "example": [
+    "Losing weight can lower blood pressure.",
+    "Kilo vermek kan basıncını düşürebilir."
+   ],
+   "synonyms": [
+    "mass"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "diet",
+   "pos": "noun",
+   "meanings": [
+    "beslenme",
+    "diyet"
+   ],
+   "patterns": [
+    [
+     "a balanced diet",
+     "dengeli beslenme"
+    ],
+    [
+     "on a diet",
+     "diyette"
+    ]
+   ],
+   "example": [
+    "A balanced diet provides all the necessary nutrients.",
+    "Dengeli beslenme gerekli bütün besin öğelerini sağlar."
+   ],
+   "synonyms": [
+    "nutrition"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "habit",
+   "pos": "noun",
+   "meanings": [
+    "alışkanlık"
+   ],
+   "patterns": [
+    [
+     "eating habits",
+     "beslenme alışkanlıkları"
+    ],
+    [
+     "break a habit",
+     "bir alışkanlığı bırakmak"
+    ]
+   ],
+   "example": [
+    "Smoking is a difficult habit to break.",
+    "Sigara içmek bırakılması zor bir alışkanlıktır."
+   ],
+   "synonyms": [
+    "routine",
+    "practice"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "death",
+   "pos": "noun",
+   "meanings": [
+    "ölüm"
+   ],
+   "patterns": [
+    [
+     "cause of death",
+     "ölüm nedeni"
+    ],
+    [
+     "premature death",
+     "erken ölüm"
+    ]
+   ],
+   "example": [
+    "Smoking is a major cause of premature death.",
+    "Sigara içmek erken ölümün başlıca nedenlerindendir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "care",
+   "pos": "noun",
+   "meanings": [
+    "bakım",
+    "özen"
+   ],
+   "patterns": [
+    [
+     "health care",
+     "sağlık hizmeti"
+    ],
+    [
+     "intensive care",
+     "yoğun bakım"
+    ]
+   ],
+   "example": [
+    "The patient was moved to intensive care.",
+    "Hasta yoğun bakıma alındı."
+   ],
+   "synonyms": [
+    "attention"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "pain",
+   "pos": "noun",
+   "meanings": [
+    "ağrı",
+    "acı"
+   ],
+   "patterns": [
+    [
+     "relieve pain",
+     "ağrıyı hafifletmek"
+    ],
+    [
+     "back pain",
+     "sırt ağrısı"
+    ]
+   ],
+   "example": [
+    "The drug is used to relieve pain after surgery.",
+    "İlaç ameliyattan sonra ağrıyı hafifletmek için kullanılır."
+   ],
+   "synonyms": [
+    "ache",
+    "discomfort"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "decrease",
+   "pos": "verb",
+   "meanings": [
+    "azalmak",
+    "azaltmak"
+   ],
+   "patterns": [
+    [
+     "decrease the number of",
+     "...sayısını azaltmak"
+    ],
+    [
+     "decrease by",
+     "...oranında azalmak"
+    ]
+   ],
+   "example": [
+    "The number of new cases began to decrease in spring.",
+    "Yeni vaka sayısı ilkbaharda azalmaya başladı."
+   ],
+   "synonyms": [
+    "reduce",
+    "decline"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "survive",
+   "pos": "verb",
+   "meanings": [
+    "hayatta kalmak",
+    "sağ kurtulmak"
+   ],
+   "patterns": [
+    [
+     "survive an illness",
+     "bir hastalığı atlatmak"
+    ],
+    [
+     "survive into old age",
+     "yaşlılığa ulaşmak"
+    ]
+   ],
+   "example": [
+    "More babies now survive serious infections.",
+    "Artık daha çok bebek ciddi enfeksiyonlardan sağ kurtuluyor."
+   ],
+   "synonyms": [
+    "live",
+    "outlast"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "harmful",
+   "pos": "adjective",
+   "meanings": [
+    "zararlı"
+   ],
+   "patterns": [
+    [
+     "harmful to",
+     "...e zararlı"
+    ],
+    [
+     "harmful effects",
+     "zararlı etkiler"
+    ]
+   ],
+   "example": [
+    "Too much sugar is harmful to the teeth.",
+    "Fazla şeker dişlere zararlıdır."
+   ],
+   "synonyms": [
+    "damaging",
+    "dangerous"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "benefit",
+   "pos": "noun",
+   "meanings": [
+    "yarar",
+    "fayda"
+   ],
+   "patterns": [
+    [
+     "health benefits",
+     "sağlık yararları"
+    ],
+    [
+     "the benefit of",
+     "...in yararı"
+    ]
+   ],
+   "example": [
+    "The benefits of walking are well documented.",
+    "Yürümenin yararları iyi belgelenmiştir."
+   ],
+   "synonyms": [
+    "advantage",
+    "gain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "associated",
+   "pos": "adjective",
+   "meanings": [
+    "ilişkili",
+    "bağlantılı"
+   ],
+   "patterns": [
+    [
+     "associated with",
+     "...ile ilişkili"
+    ],
+    [
+     "closely associated",
+     "yakından ilişkili"
+    ]
+   ],
+   "example": [
+    "Smoking is associated with many types of cancer.",
+    "Sigara içmek birçok kanser türüyle ilişkilidir."
+   ],
+   "synonyms": [
+    "linked",
+    "related"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exhibit",
+   "pos": "verb",
+   "meanings": [
+    "göstermek",
+    "sergilemek"
+   ],
+   "patterns": [
+    [
+     "exhibit symptoms",
+     "belirti göstermek"
+    ],
+    [
+     "exhibit a response",
+     "tepki göstermek"
+    ]
+   ],
+   "example": [
+    "Some patients exhibit no symptoms at all.",
+    "Bazı hastalar hiç belirti göstermez."
+   ],
+   "synonyms": [
+    "display",
+    "show"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "identify",
+   "pos": "verb",
+   "meanings": [
+    "belirlemek",
+    "tanımlamak"
+   ],
+   "patterns": [
+    [
+     "identify the cause of",
+     "...nedenini belirlemek"
+    ],
+    [
+     "identify risk factors",
+     "risk etkenlerini belirlemek"
+    ]
+   ],
+   "example": [
+    "Blood tests can identify the cause of the fever.",
+    "Kan testleri ateşin nedenini belirleyebilir."
+   ],
+   "synonyms": [
+    "recognise",
+    "detect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "occur",
+   "pos": "verb",
+   "meanings": [
+    "meydana gelmek",
+    "görülmek"
+   ],
+   "patterns": [
+    [
+     "occur in",
+     "...de görülmek"
+    ],
+    [
+     "occur naturally",
+     "doğal olarak bulunmak"
+    ]
+   ],
+   "example": [
+    "Side effects occur in a small number of patients.",
+    "Yan etkiler hastaların küçük bir bölümünde görülür."
+   ],
+   "synonyms": [
+    "happen",
+    "arise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "nevertheless",
+   "pos": "adverb",
+   "meanings": [
+    "yine de",
+    "buna rağmen"
+   ],
+   "patterns": [
+    [
+     "but nevertheless",
+     "ama yine de"
+    ],
+    [
+     "nevertheless, it is",
+     "yine de ...dir"
+    ]
+   ],
+   "example": [
+    "The treatment is expensive; nevertheless, it is widely used.",
+    "Tedavi pahalıdır; yine de yaygın olarak kullanılır."
+   ],
+   "synonyms": [
+    "nonetheless",
+    "however"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adverse",
+   "pos": "adjective",
+   "meanings": [
+    "olumsuz",
+    "istenmeyen"
+   ],
+   "patterns": [
+    [
+     "adverse effects",
+     "istenmeyen etkiler"
+    ],
+    [
+     "an adverse reaction",
+     "olumsuz bir tepki"
+    ]
+   ],
+   "example": [
+    "The drug had no adverse effects on the kidneys.",
+    "İlacın böbrekler üzerinde olumsuz bir etkisi olmadı."
+   ],
+   "synonyms": [
+    "harmful",
+    "negative"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "consistent",
+   "pos": "adjective",
+   "meanings": [
+    "tutarlı",
+    "istikrarlı"
+   ],
+   "patterns": [
+    [
+     "consistent with",
+     "...ile tutarlı"
+    ],
+    [
+     "a consistent pattern",
+     "tutarlı bir örüntü"
+    ]
+   ],
+   "example": [
+    "The results are consistent with earlier findings.",
+    "Sonuçlar önceki bulgularla tutarlıdır."
+   ],
+   "synonyms": [
+    "compatible",
+    "steady"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "subsequent",
+   "pos": "adjective",
+   "meanings": [
+    "sonraki",
+    "izleyen"
+   ],
+   "patterns": [
+    [
+     "subsequent studies",
+     "sonraki çalışmalar"
+    ],
+    [
+     "subsequent to",
+     "...den sonra"
+    ]
+   ],
+   "example": [
+    "Subsequent tests confirmed the diagnosis.",
+    "Sonraki testler tanıyı doğruladı."
+   ],
+   "synonyms": [
+    "later",
+    "following"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "enhance",
+   "pos": "verb",
+   "meanings": [
+    "artırmak",
+    "güçlendirmek"
+   ],
+   "patterns": [
+    [
+     "enhance the effect of",
+     "...etkisini artırmak"
+    ],
+    [
+     "enhance quality of life",
+     "yaşam kalitesini artırmak"
+    ]
+   ],
+   "example": [
+    "Regular exercise can enhance quality of life in older adults.",
+    "Düzenli egzersiz yaşlılarda yaşam kalitesini artırabilir."
+   ],
+   "synonyms": [
+    "boost",
+    "strengthen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impair",
+   "pos": "verb",
+   "meanings": [
+    "bozmak",
+    "zayıflatmak"
+   ],
+   "patterns": [
+    [
+     "impair memory",
+     "belleği zayıflatmak"
+    ],
+    [
+     "visually impaired",
+     "görme engelli"
+    ]
+   ],
+   "example": [
+    "Alcohol can impair judgement and memory.",
+    "Alkol muhakemeyi ve belleği bozabilir."
+   ],
+   "synonyms": [
+    "damage",
+    "weaken"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "underlying",
+   "pos": "adjective",
+   "meanings": [
+    "altta yatan",
+    "temeldeki"
+   ],
+   "patterns": [
+    [
+     "underlying cause",
+     "altta yatan neden"
+    ],
+    [
+     "underlying condition",
+     "altta yatan hastalık"
+    ]
+   ],
+   "example": [
+    "Doctors searched for the underlying cause of the pain.",
+    "Doktorlar ağrının altta yatan nedenini aradı."
+   ],
+   "synonyms": [
+    "fundamental",
+    "basic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prevalence",
+   "pos": "noun",
+   "meanings": [
+    "yaygınlık"
+   ],
+   "patterns": [
+    [
+     "the prevalence of",
+     "...in yaygınlığı"
+    ],
+    [
+     "high prevalence",
+     "yüksek yaygınlık"
+    ]
+   ],
+   "example": [
+    "The prevalence of obesity has risen in many countries.",
+    "Birçok ülkede obezitenin yaygınlığı arttı."
+   ],
+   "synonyms": [
+    "frequency",
+    "extent"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "outcome",
+   "pos": "noun",
+   "meanings": [
+    "sonuç"
+   ],
+   "patterns": [
+    [
+     "treatment outcome",
+     "tedavi sonucu"
+    ],
+    [
+     "a positive outcome",
+     "olumlu bir sonuç"
+    ]
+   ],
+   "example": [
+    "Early care improves the outcome for most patients.",
+    "Erken bakım hastaların çoğu için sonucu iyileştirir."
+   ],
+   "synonyms": [
+    "consequence",
+    "result"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "respond",
+   "pos": "verb",
+   "meanings": [
+    "yanıt vermek",
+    "tepki vermek"
+   ],
+   "patterns": [
+    [
+     "respond to treatment",
+     "tedaviye yanıt vermek"
+    ],
+    [
+     "respond well",
+     "iyi yanıt vermek"
+    ]
+   ],
+   "example": [
+    "Not all patients respond to the same treatment.",
+    "Bütün hastalar aynı tedaviye yanıt vermez."
+   ],
+   "synonyms": [
+    "react",
+    "answer"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exposure",
+   "pos": "noun",
+   "meanings": [
+    "maruz kalma"
+   ],
+   "patterns": [
+    [
+     "exposure to",
+     "...e maruz kalma"
+    ],
+    [
+     "long-term exposure",
+     "uzun süreli maruz kalma"
+    ]
+   ],
+   "example": [
+    "Long-term exposure to noise can damage hearing.",
+    "Gürültüye uzun süre maruz kalmak işitmeye zarar verebilir."
+   ],
+   "synonyms": [
+    "contact"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vulnerable",
+   "pos": "adjective",
+   "meanings": [
+    "savunmasız",
+    "korunmasız"
+   ],
+   "patterns": [
+    [
+     "vulnerable to",
+     "...e karşı savunmasız"
+    ],
+    [
+     "vulnerable groups",
+     "korunmasız gruplar"
+    ]
+   ],
+   "example": [
+    "Older people are more vulnerable to heat.",
+    "Yaşlılar sıcağa karşı daha savunmasızdır."
+   ],
+   "synonyms": [
+    "exposed",
+    "defenceless"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "alleviate",
+   "pos": "verb",
+   "meanings": [
+    "hafifletmek"
+   ],
+   "patterns": [
+    [
+     "alleviate pain",
+     "ağrıyı hafifletmek"
+    ],
+    [
+     "alleviate symptoms",
+     "belirtileri hafifletmek"
+    ]
+   ],
+   "example": [
+    "Cold packs can alleviate swelling after an injury.",
+    "Soğuk kompres yaralanmadan sonra şişliği hafifletebilir."
+   ],
+   "synonyms": [
+    "relieve",
+    "ease"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "regulate",
+   "pos": "verb",
+   "meanings": [
+    "düzenlemek"
+   ],
+   "patterns": [
+    [
+     "regulate blood sugar",
+     "kan şekerini düzenlemek"
+    ],
+    [
+     "regulate body temperature",
+     "vücut sıcaklığını düzenlemek"
+    ]
+   ],
+   "example": [
+    "The liver helps regulate blood sugar.",
+    "Karaciğer kan şekerini düzenlemeye yardımcı olur."
+   ],
+   "synonyms": [
+    "control",
+    "adjust"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "determine",
+   "pos": "verb",
+   "meanings": [
+    "belirlemek",
+    "saptamak"
+   ],
+   "patterns": [
+    [
+     "determine whether",
+     "...olup olmadığını belirlemek"
+    ],
+    [
+     "determine the cause",
+     "nedeni saptamak"
+    ]
+   ],
+   "example": [
+    "Further tests will determine whether surgery is necessary.",
+    "İleri testler ameliyatın gerekli olup olmadığını belirleyecek."
+   ],
+   "synonyms": [
+    "establish",
+    "decide"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "essential",
+   "pos": "adjective",
+   "meanings": [
+    "gerekli",
+    "çok önemli"
+   ],
+   "patterns": [
+    [
+     "essential for",
+     "...için gerekli"
+    ],
+    [
+     "essential nutrients",
+     "temel besin öğeleri"
+    ]
+   ],
+   "example": [
+    "Water is essential for every cell in the body.",
+    "Su vücuttaki her hücre için gereklidir."
+   ],
+   "synonyms": [
+    "vital",
+    "necessary"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "likewise",
+   "pos": "adverb",
+   "meanings": [
+    "aynı şekilde",
+    "benzer biçimde"
+   ],
+   "patterns": [
+    [
+     "and likewise",
+     "ve aynı şekilde"
+    ],
+    [
+     "do likewise",
+     "aynısını yapmak"
+    ]
+   ],
+   "example": [
+    "Smoking harms the lungs; likewise, polluted air damages the airways.",
+    "Sigara akciğerlere zarar verir; aynı şekilde kirli hava da hava yollarına zarar verir."
+   ],
+   "synonyms": [
+    "similarly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "furthermore",
+   "pos": "adverb",
+   "meanings": [
+    "ayrıca",
+    "üstelik"
+   ],
+   "patterns": [
+    [
+     "furthermore, the study",
+     "ayrıca çalışma ..."
+    ],
+    [
+     "and furthermore",
+     "ve üstelik"
+    ]
+   ],
+   "example": [
+    "The drug is cheap; furthermore, it has few side effects.",
+    "İlaç ucuzdur; üstelik az yan etkisi vardır."
+   ],
+   "synonyms": [
+    "moreover",
+    "additionally"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "whereas",
+   "pos": "conjunction",
+   "meanings": [
+    "-iken",
+    "oysa"
+   ],
+   "patterns": [
+    [
+     "whereas others",
+     "oysa diğerleri"
+    ],
+    [
+     "whereas in adults",
+     "yetişkinlerde ise"
+    ]
+   ],
+   "example": [
+    "Some patients improved quickly, whereas others needed more time.",
+    "Bazı hastalar hızla iyileşti, oysa diğerlerinin daha fazla zamana ihtiyacı vardı."
+   ],
+   "synonyms": [
+    "while"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "moreover",
+   "pos": "adverb",
+   "meanings": [
+    "dahası",
+    "üstelik"
+   ],
+   "patterns": [
+    [
+     "moreover, it",
+     "dahası ..."
+    ],
+    [
+     "and moreover",
+     "ve dahası"
+    ]
+   ],
+   "example": [
+    "Walking is free; moreover, it can be done almost anywhere.",
+    "Yürümek ücretsizdir; dahası neredeyse her yerde yapılabilir."
+   ],
+   "synonyms": [
+    "furthermore",
+    "besides"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "attribute",
+   "pos": "verb",
+   "meanings": [
+    "-e bağlamak",
+    "-e atfetmek"
+   ],
+   "patterns": [
+    [
+     "attribute to",
+     "...e bağlamak"
+    ],
+    [
+     "be attributed to",
+     "...e bağlanmak"
+    ]
+   ],
+   "example": [
+    "Doctors attribute the improvement to the new diet.",
+    "Doktorlar iyileşmeyi yeni beslenme düzenine bağlıyor."
+   ],
+   "synonyms": [
+    "ascribe",
+    "credit"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deteriorate",
+   "pos": "verb",
+   "meanings": [
+    "kötüleşmek",
+    "bozulmak"
+   ],
+   "patterns": [
+    [
+     "deteriorate rapidly",
+     "hızla kötüleşmek"
+    ],
+    [
+     "deteriorating health",
+     "kötüleşen sağlık"
+    ]
+   ],
+   "example": [
+    "Without treatment, the patient's condition may deteriorate.",
+    "Tedavi olmazsa hastanın durumu kötüleşebilir."
+   ],
+   "synonyms": [
+    "worsen",
+    "decline"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "susceptible",
+   "pos": "adjective",
+   "meanings": [
+    "yatkın",
+    "duyarlı"
+   ],
+   "patterns": [
+    [
+     "susceptible to",
+     "...e yatkın"
+    ],
+    [
+     "highly susceptible",
+     "çok duyarlı"
+    ]
+   ],
+   "example": [
+    "Young children are more susceptible to ear infections.",
+    "Küçük çocuklar kulak enfeksiyonlarına daha yatkındır."
+   ],
+   "synonyms": [
+    "prone",
+    "vulnerable"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "infection",
+   "pos": "noun",
+   "meanings": [
+    "enfeksiyon"
+   ],
+   "patterns": [
+    [
+     "bacterial infection",
+     "bakteriyel enfeksiyon"
+    ],
+    [
+     "the risk of infection",
+     "enfeksiyon riski"
+    ]
+   ],
+   "example": [
+    "Washing hands lowers the risk of infection.",
+    "El yıkamak enfeksiyon riskini düşürür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vaccine",
+   "pos": "noun",
+   "meanings": [
+    "aşı"
+   ],
+   "patterns": [
+    [
+     "a vaccine against",
+     "...e karşı aşı"
+    ],
+    [
+     "develop a vaccine",
+     "aşı geliştirmek"
+    ]
+   ],
+   "example": [
+    "Scientists developed a vaccine against the disease.",
+    "Bilim insanları hastalığa karşı bir aşı geliştirdi."
+   ],
+   "synonyms": [
+    "immunisation"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "obesity",
+   "pos": "noun",
+   "meanings": [
+    "obezite",
+    "şişmanlık"
+   ],
+   "patterns": [
+    [
+     "childhood obesity",
+     "çocukluk çağı obezitesi"
+    ],
+    [
+     "rates of obesity",
+     "obezite oranları"
+    ]
+   ],
+   "example": [
+    "Childhood obesity has become a public health concern.",
+    "Çocukluk çağı obezitesi bir halk sağlığı sorunu haline geldi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "diabetes",
+   "pos": "noun",
+   "meanings": [
+    "diyabet",
+    "şeker hastalığı"
+   ],
+   "patterns": [
+    [
+     "type 2 diabetes",
+     "tip 2 diyabet"
+    ],
+    [
+     "manage diabetes",
+     "diyabeti kontrol altında tutmak"
+    ]
+   ],
+   "example": [
+    "Type 2 diabetes is often linked to lifestyle.",
+    "Tip 2 diyabet çoğu zaman yaşam tarzıyla bağlantılıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "hormone",
+   "pos": "noun",
+   "meanings": [
+    "hormon"
+   ],
+   "patterns": [
+    [
+     "growth hormone",
+     "büyüme hormonu"
+    ],
+    [
+     "hormone levels",
+     "hormon düzeyleri"
+    ]
+   ],
+   "example": [
+    "Insulin is a hormone produced by the pancreas.",
+    "İnsülin pankreasın ürettiği bir hormondur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "genetic",
+   "pos": "adjective",
+   "meanings": [
+    "genetik",
+    "kalıtsal"
+   ],
+   "patterns": [
+    [
+     "genetic factors",
+     "genetik etkenler"
+    ],
+    [
+     "a genetic disorder",
+     "kalıtsal bir bozukluk"
+    ]
+   ],
+   "example": [
+    "Some forms of the disease have a genetic cause.",
+    "Hastalığın bazı türlerinin genetik bir nedeni vardır."
+   ],
+   "synonyms": [
+    "hereditary",
+    "inherited"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "tissue",
+   "pos": "noun",
+   "meanings": [
+    "doku"
+   ],
+   "patterns": [
+    [
+     "muscle tissue",
+     "kas dokusu"
+    ],
+    [
+     "tissue damage",
+     "doku hasarı"
+    ]
+   ],
+   "example": [
+    "The injury caused damage to the surrounding tissue.",
+    "Yaralanma çevredeki dokuya zarar verdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "inflammation",
+   "pos": "noun",
+   "meanings": [
+    "iltihap",
+    "enflamasyon"
+   ],
+   "patterns": [
+    [
+     "chronic inflammation",
+     "kronik iltihap"
+    ],
+    [
+     "reduce inflammation",
+     "iltihabı azaltmak"
+    ]
+   ],
+   "example": [
+    "Some foods may help reduce inflammation.",
+    "Bazı besinler iltihabı azaltmaya yardımcı olabilir."
+   ],
+   "synonyms": [
+    "swelling"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "cell",
+   "pos": "noun",
+   "meanings": [
+    "hücre"
+   ],
+   "patterns": [
+    [
+     "blood cells",
+     "kan hücreleri"
+    ],
+    [
+     "cell division",
+     "hücre bölünmesi"
+    ]
+   ],
+   "example": [
+    "Red blood cells carry oxygen around the body.",
+    "Alyuvarlar oksijeni vücutta taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "dose",
+   "pos": "noun",
+   "meanings": [
+    "doz"
+   ],
+   "patterns": [
+    [
+     "a high dose of",
+     "yüksek dozda"
+    ],
+    [
+     "daily dose",
+     "günlük doz"
+    ]
+   ],
+   "example": [
+    "The doctor reduced the daily dose of the drug.",
+    "Doktor ilacın günlük dozunu azalttı."
+   ],
+   "synonyms": [
+    "quantity"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "therapy",
+   "pos": "noun",
+   "meanings": [
+    "terapi",
+    "tedavi"
+   ],
+   "patterns": [
+    [
+     "drug therapy",
+     "ilaç tedavisi"
+    ],
+    [
+     "undergo therapy",
+     "tedavi görmek"
+    ]
+   ],
+   "example": [
+    "She started physical therapy after the operation.",
+    "Ameliyattan sonra fizik tedaviye başladı."
+   ],
+   "synonyms": [
+    "treatment"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "surgery",
+   "pos": "noun",
+   "meanings": [
+    "ameliyat",
+    "cerrahi"
+   ],
+   "patterns": [
+    [
+     "undergo surgery",
+     "ameliyat olmak"
+    ],
+    [
+     "heart surgery",
+     "kalp ameliyatı"
+    ]
+   ],
+   "example": [
+    "He needed surgery to repair the damaged knee.",
+    "Zarar görmüş dizini onarmak için ameliyat olması gerekti."
+   ],
+   "synonyms": [
+    "operation"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "antibiotic",
+   "pos": "noun",
+   "meanings": [
+    "antibiyotik"
+   ],
+   "patterns": [
+    [
+     "prescribe antibiotics",
+     "antibiyotik reçete etmek"
+    ],
+    [
+     "antibiotic resistance",
+     "antibiyotik direnci"
+    ]
+   ],
+   "example": [
+    "Antibiotics do not work against viral infections.",
+    "Antibiyotikler viral enfeksiyonlara karşı etkili değildir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "bacteria",
+   "pos": "noun",
+   "meanings": [
+    "bakteriler"
+   ],
+   "patterns": [
+    [
+     "harmful bacteria",
+     "zararlı bakteriler"
+    ],
+    [
+     "bacteria in the gut",
+     "bağırsaktaki bakteriler"
+    ]
+   ],
+   "example": [
+    "Not all bacteria are harmful to humans.",
+    "Bütün bakteriler insanlar için zararlı değildir."
+   ],
+   "synonyms": [
+    "germs",
+    "microbes"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "virus",
+   "pos": "noun",
+   "meanings": [
+    "virüs"
+   ],
+   "patterns": [
+    [
+     "spread a virus",
+     "virüs yaymak"
+    ],
+    [
+     "a virus infection",
+     "virüs enfeksiyonu"
+    ]
+   ],
+   "example": [
+    "The virus spreads through coughing and sneezing.",
+    "Virüs öksürük ve hapşırıkla yayılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "metabolism",
+   "pos": "noun",
+   "meanings": [
+    "metabolizma"
+   ],
+   "patterns": [
+    [
+     "a slow metabolism",
+     "yavaş metabolizma"
+    ],
+    [
+     "energy metabolism",
+     "enerji metabolizması"
+    ]
+   ],
+   "example": [
+    "Metabolism tends to slow down with age.",
+    "Metabolizma yaşla birlikte yavaşlama eğilimindedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "nutrient",
+   "pos": "noun",
+   "meanings": [
+    "besin öğesi"
+   ],
+   "patterns": [
+    [
+     "essential nutrients",
+     "temel besin öğeleri"
+    ],
+    [
+     "absorb nutrients",
+     "besin öğelerini emmek"
+    ]
+   ],
+   "example": [
+    "Fruit is a rich source of nutrients.",
+    "Meyve zengin bir besin öğesi kaynağıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "clinical",
+   "pos": "adjective",
+   "meanings": [
+    "klinik"
+   ],
+   "patterns": [
+    [
+     "clinical trial",
+     "klinik deneme"
+    ],
+    [
+     "clinical practice",
+     "klinik uygulama"
+    ]
+   ],
+   "example": [
+    "The drug is still being tested in clinical trials.",
+    "İlaç hâlâ klinik denemelerde test ediliyor."
+   ],
+   "synonyms": [
+    "medical"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "dementia",
+   "pos": "noun",
+   "meanings": [
+    "demans",
+    "bunama"
+   ],
+   "patterns": [
+    [
+     "the risk of dementia",
+     "demans riski"
+    ],
+    [
+     "patients with dementia",
+     "demans hastaları"
+    ]
+   ],
+   "example": [
+    "Dementia affects memory and daily functioning.",
+    "Demans belleği ve günlük işlevleri etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mortality",
+   "pos": "noun",
+   "meanings": [
+    "ölüm oranı",
+    "ölümlülük"
+   ],
+   "patterns": [
+    [
+     "mortality rate",
+     "ölüm oranı"
+    ],
+    [
+     "infant mortality",
+     "bebek ölümleri"
+    ]
+   ],
+   "example": [
+    "Better care has lowered infant mortality.",
+    "Daha iyi bakım bebek ölümlerini azalttı."
+   ],
+   "synonyms": [
+    "death rate"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "insulin",
+   "pos": "noun",
+   "meanings": [
+    "insülin"
+   ],
+   "patterns": [
+    [
+     "insulin resistance",
+     "insülin direnci"
+    ],
+    [
+     "inject insulin",
+     "insülin enjekte etmek"
+    ]
+   ],
+   "example": [
+    "Some patients need to inject insulin every day.",
+    "Bazı hastaların her gün insülin enjekte etmesi gerekir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "placebo",
+   "pos": "noun",
+   "meanings": [
+    "plasebo"
+   ],
+   "patterns": [
+    [
+     "placebo effect",
+     "plasebo etkisi"
+    ],
+    [
+     "placebo group",
+     "plasebo grubu"
+    ]
+   ],
+   "example": [
+    "Half of the participants received a placebo.",
+    "Katılımcıların yarısı plasebo aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "cholesterol",
+   "pos": "noun",
+   "meanings": [
+    "kolesterol"
+   ],
+   "patterns": [
+    [
+     "high cholesterol",
+     "yüksek kolesterol"
+    ],
+    [
+     "cholesterol levels",
+     "kolesterol düzeyleri"
+    ]
+   ],
+   "example": [
+    "Fatty food can raise cholesterol levels.",
+    "Yağlı yiyecekler kolesterol düzeyini yükseltebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "respiratory",
+   "pos": "adjective",
+   "meanings": [
+    "solunumla ilgili",
+    "solunum"
+   ],
+   "patterns": [
+    [
+     "respiratory system",
+     "solunum sistemi"
+    ],
+    [
+     "respiratory infection",
+     "solunum yolu enfeksiyonu"
+    ]
+   ],
+   "example": [
+    "Smoke irritates the respiratory system.",
+    "Duman solunum sistemini tahriş eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "depression",
+   "pos": "noun",
+   "meanings": [
+    "depresyon"
+   ],
+   "patterns": [
+    [
+     "suffer from depression",
+     "depresyondan muzdarip olmak"
+    ],
+    [
+     "symptoms of depression",
+     "depresyon belirtileri"
+    ]
+   ],
+   "example": [
+    "Depression can make everyday tasks feel difficult.",
+    "Depresyon gündelik işleri zor hissettirebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "epidemic",
+   "pos": "noun",
+   "meanings": [
+    "salgın"
+   ],
+   "patterns": [
+    [
+     "an epidemic of",
+     "...salgını"
+    ],
+    [
+     "epidemic disease",
+     "salgın hastalık"
+    ]
+   ],
+   "example": [
+    "The city faced an epidemic of influenza.",
+    "Şehir bir grip salgınıyla karşılaştı."
+   ],
+   "synonyms": [
+    "outbreak"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Obesity and the risk of type 2 diabetes",
+   "sentences": [
+    [
+     "Obesity is now considered one of the most serious health problems in many countries.",
+     "Obezite artık birçok ülkede en ciddi sağlık sorunlarından biri olarak kabul ediliyor."
+    ],
+    [
+     "It is closely associated with type 2 diabetes, a condition in which the body cannot use insulin properly.",
+     "Obezite, vücudun insülini düzgün kullanamadığı bir hastalık olan tip 2 diyabetle yakından ilişkilidir."
+    ],
+    [
+     "Excess weight appears to impair the way cells respond to this hormone, so the level of sugar in the blood rises.",
+     "Fazla kilo, hücrelerin bu hormona yanıt verme biçimini bozuyor gibi görünür; bu yüzden kandaki şeker düzeyi yükselir."
+    ],
+    [
+     "Genetic factors also play a role; nevertheless, diet and physical activity remain the main targets of prevention.",
+     "Genetik etkenler de rol oynar; yine de beslenme ve fiziksel etkinlik önlemenin başlıca hedefleri olmayı sürdürür."
+    ],
+    [
+     "Studies have shown that even a modest decrease in weight can enhance the body's response to insulin.",
+     "Araştırmalar kilodaki küçük bir azalmanın bile vücudun insüline yanıtını güçlendirebildiğini göstermiştir."
+    ]
+   ],
+   "targets": [
+    [
+     "obesity",
+     "Obesity"
+    ],
+    [
+     "serious",
+     "serious"
+    ],
+    [
+     "associated",
+     "associated"
+    ],
+    [
+     "diabetes",
+     "diabetes"
+    ],
+    [
+     "insulin",
+     "insulin"
+    ],
+    [
+     "weight",
+     "weight"
+    ],
+    [
+     "impair",
+     "impair"
+    ],
+    [
+     "cell",
+     "cells"
+    ],
+    [
+     "respond",
+     "respond"
+    ],
+    [
+     "hormone",
+     "hormone"
+    ],
+    [
+     "genetic",
+     "Genetic"
+    ],
+    [
+     "factor",
+     "factors"
+    ],
+    [
+     "nevertheless",
+     "nevertheless"
+    ],
+    [
+     "diet",
+     "diet"
+    ],
+    [
+     "enhance",
+     "enhance"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Obesity is strongly linked to type 2 diabetes, but lifestyle changes can lower the risk.",
+      "Type 2 diabetes is caused only by genetic factors.",
+      "Insulin has no effect on the level of sugar in the blood.",
+      "Physical activity is less important than medication for diabetes.",
+      "Obesity is a rare problem in most countries."
+     ],
+     "answer": 0,
+     "explanation": "Metin obezitenin tip 2 diyabetle bağlantısını açıklar ve beslenme ile fiziksel etkinliğin riski azaltabileceğini vurgular."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that ___.",
+     "options": [
+      "losing even a small amount of weight may help the body control blood sugar",
+      "genetic factors make prevention impossible",
+      "people with type 2 diabetes produce no insulin at all",
+      "excess weight improves the way cells respond to insulin",
+      "diet has no influence on type 2 diabetes"
+     ],
+     "answer": 0,
+     "explanation": "Son cümleye göre küçük bir kilo kaybı bile vücudun insüline yanıtını güçlendirir; bu da kan şekerinin daha iyi kontrol edilmesi demektir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'impair' in the passage is closest in meaning to ___.",
+     "options": [
+      "weaken",
+      "enhance",
+      "measure",
+      "regulate",
+      "identify"
+     ],
+     "answer": 0,
+     "explanation": "'impair the way cells respond' hücrelerin yanıtını bozmak, zayıflatmak anlamındadır; en yakın seçenek 'weaken'.",
+     "word": "impair"
+    }
+   ]
+  },
+  {
+   "title": "How vaccines protect communities",
+   "sentences": [
+    [
+     "A vaccine trains the immune system to recognise a virus or bacteria before a real infection occurs.",
+     "Aşı, gerçek bir enfeksiyon oluşmadan önce bağışıklık sistemini bir virüsü ya da bakterileri tanımaya alıştırır."
+    ],
+    [
+     "As a result, a vaccinated person usually develops only a mild illness or none at all.",
+     "Bunun sonucunda aşılı bir kişi genellikle yalnızca hafif bir hastalık geçirir ya da hiç hastalanmaz."
+    ],
+    [
+     "Vaccines also protect people who cannot receive them, such as newborn babies or patients with weak immune systems.",
+     "Aşılar, yeni doğan bebekler ya da bağışıklık sistemi zayıf hastalar gibi aşı olamayan kişileri de korur."
+    ],
+    [
+     "When most members of a community are immune, the virus cannot spread easily, and an epidemic becomes less likely.",
+     "Bir topluluğun üyelerinin çoğu bağışık olduğunda virüs kolayca yayılamaz ve salgın olasılığı azalır."
+    ],
+    [
+     "However, this protection depends on high vaccination rates; if they fall, vulnerable groups are exposed again.",
+     "Ancak bu koruma yüksek aşılama oranlarına bağlıdır; oranlar düşerse korunmasız gruplar yeniden tehlikeyle karşı karşıya kalır."
+    ],
+    [
+     "Public health experts therefore stress that accurate information is essential to maintain trust.",
+     "Bu nedenle halk sağlığı uzmanları güveni korumak için doğru bilginin çok önemli olduğunu vurgular."
+    ]
+   ],
+   "targets": [
+    [
+     "vaccine",
+     "vaccine"
+    ],
+    [
+     "immune",
+     "immune"
+    ],
+    [
+     "virus",
+     "virus"
+    ],
+    [
+     "bacteria",
+     "bacteria"
+    ],
+    [
+     "infection",
+     "infection"
+    ],
+    [
+     "occur",
+     "occurs"
+    ],
+    [
+     "patient",
+     "patients"
+    ],
+    [
+     "epidemic",
+     "epidemic"
+    ],
+    [
+     "rate",
+     "rates"
+    ],
+    [
+     "vulnerable",
+     "vulnerable"
+    ],
+    [
+     "essential",
+     "essential"
+    ],
+    [
+     "maintain",
+     "maintain"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "Vaccines protect both individuals and communities, but only when enough people are vaccinated.",
+      "Vaccines are more dangerous than the diseases they prevent.",
+      "Newborn babies should receive every vaccine immediately.",
+      "Epidemics can no longer occur in modern societies.",
+      "Bacteria are not affected by the immune system."
+     ],
+     "answer": 0,
+     "explanation": "Metin aşının hem bireyi hem topluluğu koruduğunu, ancak bunun yüksek aşılama oranına bağlı olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that ___.",
+     "options": [
+      "a fall in vaccination rates could put newborn babies at greater risk",
+      "vaccinated people never become ill",
+      "trust in vaccines does not depend on information",
+      "patients with weak immune systems should receive extra doses",
+      "a virus spreads more easily when most people are immune"
+     ],
+     "answer": 0,
+     "explanation": "Aşılar aşı olamayan bebekleri de korur; oranlar düşerse korunmasız gruplar yeniden açıkta kalır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'vulnerable' in the passage is closest in meaning to ___.",
+     "options": [
+      "easily harmed",
+      "well protected",
+      "highly educated",
+      "fully recovered",
+      "widely known"
+     ],
+     "answer": 0,
+     "explanation": "'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar demektir.",
+     "word": "vulnerable"
+    }
+   ]
+  },
+  {
+   "title": "The growing problem of antibiotic resistance",
+   "sentences": [
+    [
+     "Antibiotics are among the most important medicines ever developed, because they kill bacteria that cause serious infections.",
+     "Antibiyotikler, ciddi enfeksiyonlara yol açan bakterileri öldürdükleri için bugüne kadar geliştirilmiş en önemli ilaçlar arasındadır."
+    ],
+    [
+     "However, when they are used too often or at the wrong dose, some bacteria survive and become resistant.",
+     "Ancak çok sık ya da yanlış dozda kullanıldıklarında bazı bakteriler hayatta kalır ve dirençli hale gelir."
+    ],
+    [
+     "These resistant strains can then spread from one patient to another, particularly in hospitals.",
+     "Bu dirençli türler daha sonra özellikle hastanelerde bir hastadan diğerine yayılabilir."
+    ],
+    [
+     "Consequently, infections that were once easy to treat may require longer therapy or even surgery.",
+     "Sonuç olarak, bir zamanlar kolayca tedavi edilen enfeksiyonlar daha uzun bir tedavi, hatta ameliyat gerektirebilir."
+    ],
+    [
+     "Experts identify several ways to slow this process: doctors should avoid prescribing antibiotics for viral illnesses, and patients should complete their treatment.",
+     "Uzmanlar bu süreci yavaşlatmanın birkaç yolunu belirtir: doktorlar viral hastalıklar için antibiyotik yazmaktan kaçınmalı, hastalar da tedavilerini tamamlamalıdır."
+    ],
+    [
+     "Furthermore, new drugs are needed, since few have been introduced in recent decades.",
+     "Ayrıca yeni ilaçlara ihtiyaç vardır, çünkü son on yıllarda çok az ilaç piyasaya sürülmüştür."
+    ]
+   ],
+   "targets": [
+    [
+     "antibiotic",
+     "Antibiotics"
+    ],
+    [
+     "bacteria",
+     "bacteria"
+    ],
+    [
+     "cause",
+     "cause"
+    ],
+    [
+     "serious",
+     "serious"
+    ],
+    [
+     "infection",
+     "infections"
+    ],
+    [
+     "dose",
+     "dose"
+    ],
+    [
+     "survive",
+     "survive"
+    ],
+    [
+     "patient",
+     "patient"
+    ],
+    [
+     "consequently",
+     "Consequently"
+    ],
+    [
+     "therapy",
+     "therapy"
+    ],
+    [
+     "surgery",
+     "surgery"
+    ],
+    [
+     "identify",
+     "identify"
+    ],
+    [
+     "avoid",
+     "avoid"
+    ],
+    [
+     "treatment",
+     "treatment"
+    ],
+    [
+     "furthermore",
+     "Furthermore"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "The misuse of antibiotics is creating resistant bacteria, and several measures are needed to deal with this.",
+      "Antibiotics are no longer useful in modern medicine.",
+      "Resistant bacteria can only be found in hospitals.",
+      "Surgery is the best treatment for every infection.",
+      "Viral illnesses should always be treated with antibiotics."
+     ],
+     "answer": 0,
+     "explanation": "Metin antibiyotiklerin yanlış kullanımının dirence yol açtığını ve bununla mücadele için önlemler gerektiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "The author suggests that ___.",
+     "options": [
+      "prescribing antibiotics for viral illnesses contributes to the problem of resistance",
+      "patients should stop their treatment as soon as they feel better",
+      "many new antibiotics have been introduced recently",
+      "resistant infections are easier to treat than ordinary ones",
+      "bacteria cannot spread between patients"
+     ],
+     "answer": 0,
+     "explanation": "Uzmanların önerisi viral hastalıklarda antibiyotikten kaçınmaktır; demek ki bu kullanım direnç sorununu büyütür."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'survive' in the passage is closest in meaning to ___.",
+     "options": [
+      "stay alive",
+      "multiply quickly",
+      "disappear completely",
+      "cause pain",
+      "become weaker"
+     ],
+     "answer": 0,
+     "explanation": "'some bacteria survive' bazı bakterilerin hayatta kaldığını anlatır; en yakın anlam 'stay alive'.",
+     "word": "survive"
+    }
+   ]
+  },
+  {
+   "title": "Sleep and mental health",
+   "sentences": [
+    [
+     "Sleep is often described as a basic need, yet many adults regularly get less than they require.",
+     "Uyku çoğu zaman temel bir ihtiyaç olarak tanımlanır; yine de birçok yetişkin düzenli olarak ihtiyacından daha az uyur."
+    ],
+    [
+     "A lack of sleep does not only cause tiredness; it can also affect mood, memory and concentration.",
+     "Uykusuzluk yalnızca yorgunluğa yol açmaz; ruh hâlini, belleği ve dikkati de etkileyebilir."
+    ],
+    [
+     "Researchers have found that poor sleep is common among people who suffer from depression, and the relationship appears to work in both directions.",
+     "Araştırmacılar depresyon yaşayan kişilerde kötü uykunun yaygın olduğunu ve ilişkinin iki yönlü işlediğini bulmuştur."
+    ],
+    [
+     "Mental health problems can disturb sleep, whereas disturbed sleep may in turn make symptoms worse.",
+     "Ruh sağlığı sorunları uykuyu bozabilir; bozulan uyku da karşılığında belirtileri kötüleştirebilir."
+    ],
+    [
+     "Likewise, sleep helps the brain regulate emotions and recover from daily stress.",
+     "Aynı şekilde uyku, beynin duyguları düzenlemesine ve gündelik stresten toparlanmasına yardım eder."
+    ],
+    [
+     "Improving sleep habits is therefore an essential part of many treatment plans.",
+     "Bu nedenle uyku alışkanlıklarını iyileştirmek birçok tedavi planının temel bir parçasıdır."
+    ]
+   ],
+   "targets": [
+    [
+     "lack",
+     "lack"
+    ],
+    [
+     "affect",
+     "affect"
+    ],
+    [
+     "suffer",
+     "suffer"
+    ],
+    [
+     "depression",
+     "depression"
+    ],
+    [
+     "mental",
+     "Mental"
+    ],
+    [
+     "whereas",
+     "whereas"
+    ],
+    [
+     "symptom",
+     "symptoms"
+    ],
+    [
+     "likewise",
+     "Likewise"
+    ],
+    [
+     "regulate",
+     "regulate"
+    ],
+    [
+     "recover",
+     "recover"
+    ],
+    [
+     "habit",
+     "habits"
+    ],
+    [
+     "essential",
+     "essential"
+    ],
+    [
+     "treatment",
+     "treatment"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Sleep and mental health influence each other, so improving sleep can support treatment.",
+      "Most adults sleep more than they need.",
+      "Depression has no effect on sleep.",
+      "Sleep is only important for physical health.",
+      "Memory problems are always caused by stress."
+     ],
+     "answer": 0,
+     "explanation": "Metin uyku ile ruh sağlığının birbirini etkilediğini ve uyku düzeninin tedavinin parçası olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that ___.",
+     "options": [
+      "treating sleep problems may help reduce symptoms of depression",
+      "people with depression usually sleep very well",
+      "sleep has no role in controlling emotions",
+      "tiredness is the only result of poor sleep",
+      "treatment plans rarely consider sleep"
+     ],
+     "answer": 0,
+     "explanation": "İlişki iki yönlü olduğuna göre uyku sorunlarını gidermek depresyon belirtilerini de hafifletebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'regulate' in the passage is closest in meaning to ___.",
+     "options": [
+      "control",
+      "ignore",
+      "increase",
+      "measure",
+      "avoid"
+     ],
+     "answer": 0,
+     "explanation": "'regulate emotions' duyguları düzenlemek, denetlemek demektir; en yakın anlam 'control'.",
+     "word": "regulate"
+    }
+   ]
+  },
+  {
+   "title": "Lifestyle and the risk of dementia",
+   "sentences": [
+    [
+     "Dementia is a group of conditions in which memory and thinking deteriorate over time.",
+     "Demans, belleğin ve düşünmenin zamanla kötüleştiği bir hastalıklar grubudur."
+    ],
+    [
+     "Age is the strongest risk factor, but researchers increasingly attribute part of the risk to lifestyle.",
+     "Yaş en güçlü risk etkenidir, ancak araştırmacılar riskin bir kısmını giderek daha çok yaşam tarzına bağlıyor."
+    ],
+    [
+     "For example, high cholesterol, smoking and a lack of exercise are associated with damage to blood vessels in the brain.",
+     "Örneğin yüksek kolesterol, sigara ve hareketsizlik beyindeki damarların zarar görmesiyle ilişkilidir."
+    ],
+    [
+     "Chronic inflammation may also be an underlying cause of the changes seen in brain tissue.",
+     "Kronik iltihap da beyin dokusunda görülen değişikliklerin altta yatan bir nedeni olabilir."
+    ],
+    [
+     "Although no treatment can yet reverse the disease, a healthy diet and regular mental activity might delay its onset.",
+     "Henüz hiçbir tedavi hastalığı geri çeviremese de sağlıklı beslenme ve düzenli zihinsel etkinlik başlangıcını geciktirebilir."
+    ],
+    [
+     "Moreover, such habits offer clear benefits for the heart and for general well-being.",
+     "Dahası bu tür alışkanlıkların kalp ve genel iyilik hâli için açık yararları vardır."
+    ]
+   ],
+   "targets": [
+    [
+     "dementia",
+     "Dementia"
+    ],
+    [
+     "deteriorate",
+     "deteriorate"
+    ],
+    [
+     "risk",
+     "risk"
+    ],
+    [
+     "factor",
+     "factor"
+    ],
+    [
+     "attribute",
+     "attribute"
+    ],
+    [
+     "cholesterol",
+     "cholesterol"
+    ],
+    [
+     "associated",
+     "associated"
+    ],
+    [
+     "chronic",
+     "Chronic"
+    ],
+    [
+     "inflammation",
+     "inflammation"
+    ],
+    [
+     "underlying",
+     "underlying"
+    ],
+    [
+     "tissue",
+     "tissue"
+    ],
+    [
+     "disease",
+     "disease"
+    ],
+    [
+     "healthy",
+     "healthy"
+    ],
+    [
+     "moreover",
+     "Moreover"
+    ],
+    [
+     "benefit",
+     "benefits"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "Although age is the main risk factor, lifestyle may also affect the risk of dementia.",
+      "Dementia can now be cured with a healthy diet.",
+      "Only older people with high cholesterol develop dementia.",
+      "Inflammation protects brain tissue from damage.",
+      "Mental activity has no effect on memory."
+     ],
+     "answer": 0,
+     "explanation": "Metin yaşın en güçlü etken olduğunu, ama yaşam tarzının da demans riskini etkileyebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that ___.",
+     "options": [
+      "a healthy lifestyle may lower the risk of dementia even though it cannot cure it",
+      "dementia always begins at a young age",
+      "smoking protects blood vessels in the brain",
+      "researchers no longer consider age important",
+      "treatments can already reverse dementia"
+     ],
+     "answer": 0,
+     "explanation": "Metne göre tedavi hastalığı geri çeviremez, ama sağlıklı alışkanlıklar başlangıcı geciktirebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'deteriorate' in the passage is closest in meaning to ___.",
+     "options": [
+      "become worse",
+      "improve slowly",
+      "stay the same",
+      "develop early",
+      "recover fully"
+     ],
+     "answer": 0,
+     "explanation": "'memory and thinking deteriorate' belleğin ve düşünmenin kötüleşmesi anlamındadır; en yakın seçenek 'become worse'.",
+     "word": "deteriorate"
+    }
+   ]
+  }
+ ]
+}

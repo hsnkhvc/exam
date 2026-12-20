@@ -160,7 +160,8 @@
       ],
       "paragraphs": [
         "sag-p001",
-        "sag-p002"
+        "sag-p002",
+        "sag-p007"
       ],
       "rank": 5,
       "approved": false
@@ -356,7 +357,8 @@
         "sustain"
       ],
       "paragraphs": [
-        "sag-p001"
+        "sag-p001",
+        "sag-p004"
       ],
       "rank": 11,
       "approved": false
@@ -390,7 +392,9 @@
       ],
       "paragraphs": [
         "sag-p001",
-        "sag-p002"
+        "sag-p002",
+        "sag-p003",
+        "sag-p007"
       ],
       "rank": 12,
       "approved": false
@@ -423,7 +427,8 @@
         "thus"
       ],
       "paragraphs": [
-        "sag-p001"
+        "sag-p001",
+        "sag-p005"
       ],
       "rank": 13,
       "approved": false
@@ -517,7 +522,8 @@
         "long-term"
       ],
       "paragraphs": [
-        "sag-p002"
+        "sag-p002",
+        "sag-p007"
       ],
       "rank": 16,
       "approved": false
@@ -549,7 +555,8 @@
         "indication"
       ],
       "paragraphs": [
-        "sag-p002"
+        "sag-p002",
+        "sag-p006"
       ],
       "rank": 17,
       "approved": false
@@ -643,7 +650,8 @@
         "resistant"
       ],
       "paragraphs": [
-        "sag-p002"
+        "sag-p002",
+        "sag-p004"
       ],
       "rank": 20,
       "approved": false
@@ -675,9 +683,2471 @@
         "cure"
       ],
       "paragraphs": [
-        "sag-p002"
+        "sag-p002",
+        "sag-p005",
+        "sag-p006"
       ],
       "rank": 21,
+      "approved": false
+    },
+    {
+      "id": "sag-0022",
+      "band": "temel",
+      "word": "affect",
+      "pos": "verb",
+      "meanings": [
+        "etkilemek"
+      ],
+      "patterns": [
+        {
+          "en": "affect health",
+          "tr": "sağlığı etkilemek"
+        },
+        {
+          "en": "be affected by",
+          "tr": "...den etkilenmek"
+        }
+      ],
+      "example": {
+        "en": "Air pollution can affect the lungs of young children.",
+        "tr": "Hava kirliliği küçük çocukların akciğerlerini etkileyebilir."
+      },
+      "synonyms": [
+        "influence",
+        "alter"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 22,
+      "approved": false
+    },
+    {
+      "id": "sag-0023",
+      "band": "temel",
+      "word": "cause",
+      "pos": "verb",
+      "meanings": [
+        "neden olmak",
+        "yol açmak"
+      ],
+      "patterns": [
+        {
+          "en": "cause damage to",
+          "tr": "...e zarar vermek"
+        },
+        {
+          "en": "be caused by",
+          "tr": "...den kaynaklanmak"
+        }
+      ],
+      "example": {
+        "en": "Some viruses cause severe damage to the liver.",
+        "tr": "Bazı virüsler karaciğerde ciddi hasara yol açar."
+      },
+      "synonyms": [
+        "trigger",
+        "produce"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 23,
+      "approved": false
+    },
+    {
+      "id": "sag-0024",
+      "band": "temel",
+      "word": "disease",
+      "pos": "noun",
+      "meanings": [
+        "hastalık"
+      ],
+      "patterns": [
+        {
+          "en": "heart disease",
+          "tr": "kalp hastalığı"
+        },
+        {
+          "en": "infectious disease",
+          "tr": "bulaşıcı hastalık"
+        }
+      ],
+      "example": {
+        "en": "Heart disease is more common in older adults.",
+        "tr": "Kalp hastalığı yaşlı yetişkinlerde daha yaygındır."
+      },
+      "synonyms": [
+        "illness",
+        "disorder"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 24,
+      "approved": false
+    },
+    {
+      "id": "sag-0025",
+      "band": "temel",
+      "word": "patient",
+      "pos": "noun",
+      "meanings": [
+        "hasta"
+      ],
+      "patterns": [
+        {
+          "en": "treat a patient",
+          "tr": "bir hastayı tedavi etmek"
+        },
+        {
+          "en": "patient care",
+          "tr": "hasta bakımı"
+        }
+      ],
+      "example": {
+        "en": "Each patient received a different dose of the drug.",
+        "tr": "Her hasta ilacın farklı bir dozunu aldı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p004",
+        "sag-p005"
+      ],
+      "rank": 25,
+      "approved": false
+    },
+    {
+      "id": "sag-0026",
+      "band": "temel",
+      "word": "level",
+      "pos": "noun",
+      "meanings": [
+        "düzey",
+        "seviye"
+      ],
+      "patterns": [
+        {
+          "en": "blood sugar level",
+          "tr": "kan şekeri düzeyi"
+        },
+        {
+          "en": "a high level of",
+          "tr": "yüksek düzeyde"
+        }
+      ],
+      "example": {
+        "en": "Stress can raise the level of certain hormones.",
+        "tr": "Stres bazı hormonların düzeyini yükseltebilir."
+      },
+      "synonyms": [
+        "degree"
+      ],
+      "paragraphs": [],
+      "rank": 26,
+      "approved": false
+    },
+    {
+      "id": "sag-0027",
+      "band": "temel",
+      "word": "suffer",
+      "pos": "verb",
+      "meanings": [
+        "acı çekmek",
+        "(bir hastalıktan) muzdarip olmak"
+      ],
+      "patterns": [
+        {
+          "en": "suffer from",
+          "tr": "...den muzdarip olmak, ...çekmek"
+        },
+        {
+          "en": "suffer a stroke",
+          "tr": "felç geçirmek"
+        }
+      ],
+      "example": {
+        "en": "Many older people suffer from joint pain.",
+        "tr": "Birçok yaşlı insan eklem ağrısı çeker."
+      },
+      "synonyms": [
+        "endure",
+        "experience"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 27,
+      "approved": false
+    },
+    {
+      "id": "sag-0028",
+      "band": "temel",
+      "word": "recover",
+      "pos": "verb",
+      "meanings": [
+        "iyileşmek",
+        "atlatmak"
+      ],
+      "patterns": [
+        {
+          "en": "recover from",
+          "tr": "...den iyileşmek, ...i atlatmak"
+        },
+        {
+          "en": "fully recover",
+          "tr": "tamamen iyileşmek"
+        }
+      ],
+      "example": {
+        "en": "Most patients recover from the infection within a week.",
+        "tr": "Hastaların çoğu enfeksiyonu bir hafta içinde atlatır."
+      },
+      "synonyms": [
+        "heal",
+        "recuperate"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 28,
+      "approved": false
+    },
+    {
+      "id": "sag-0029",
+      "band": "temel",
+      "word": "healthy",
+      "pos": "adjective",
+      "meanings": [
+        "sağlıklı"
+      ],
+      "patterns": [
+        {
+          "en": "a healthy diet",
+          "tr": "sağlıklı beslenme"
+        },
+        {
+          "en": "healthy volunteers",
+          "tr": "sağlıklı gönüllüler"
+        }
+      ],
+      "example": {
+        "en": "A healthy diet includes plenty of vegetables.",
+        "tr": "Sağlıklı beslenme bol sebze içerir."
+      },
+      "synonyms": [
+        "fit",
+        "well"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 29,
+      "approved": false
+    },
+    {
+      "id": "sag-0030",
+      "band": "temel",
+      "word": "condition",
+      "pos": "noun",
+      "meanings": [
+        "durum",
+        "rahatsızlık, hastalık"
+      ],
+      "patterns": [
+        {
+          "en": "medical condition",
+          "tr": "tıbbi rahatsızlık"
+        },
+        {
+          "en": "in good condition",
+          "tr": "iyi durumda"
+        }
+      ],
+      "example": {
+        "en": "Asthma is a condition that affects the airways.",
+        "tr": "Astım, hava yollarını etkileyen bir rahatsızlıktır."
+      },
+      "synonyms": [
+        "state",
+        "disorder"
+      ],
+      "paragraphs": [],
+      "rank": 30,
+      "approved": false
+    },
+    {
+      "id": "sag-0031",
+      "band": "temel",
+      "word": "lack",
+      "pos": "noun",
+      "meanings": [
+        "eksiklik",
+        "yokluk"
+      ],
+      "patterns": [
+        {
+          "en": "a lack of",
+          "tr": "...eksikliği"
+        },
+        {
+          "en": "lack of sleep",
+          "tr": "uykusuzluk"
+        }
+      ],
+      "example": {
+        "en": "A lack of vitamin D can weaken the bones.",
+        "tr": "D vitamini eksikliği kemikleri zayıflatabilir."
+      },
+      "synonyms": [
+        "shortage",
+        "absence"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 31,
+      "approved": false
+    },
+    {
+      "id": "sag-0032",
+      "band": "temel",
+      "word": "rate",
+      "pos": "noun",
+      "meanings": [
+        "oran",
+        "hız"
+      ],
+      "patterns": [
+        {
+          "en": "heart rate",
+          "tr": "kalp atış hızı"
+        },
+        {
+          "en": "at a high rate",
+          "tr": "yüksek bir hızla"
+        }
+      ],
+      "example": {
+        "en": "Exercise raises the heart rate for a short time.",
+        "tr": "Egzersiz kalp atış hızını kısa bir süre yükseltir."
+      },
+      "synonyms": [
+        "pace",
+        "ratio"
+      ],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 32,
+      "approved": false
+    },
+    {
+      "id": "sag-0033",
+      "band": "temel",
+      "word": "avoid",
+      "pos": "verb",
+      "meanings": [
+        "kaçınmak"
+      ],
+      "patterns": [
+        {
+          "en": "avoid doing something",
+          "tr": "bir şeyi yapmaktan kaçınmak"
+        },
+        {
+          "en": "avoid contact with",
+          "tr": "...ile temastan kaçınmak"
+        }
+      ],
+      "example": {
+        "en": "Patients should avoid alcohol while taking this drug.",
+        "tr": "Hastalar bu ilacı kullanırken alkolden kaçınmalıdır."
+      },
+      "synonyms": [
+        "evade",
+        "escape"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 33,
+      "approved": false
+    },
+    {
+      "id": "sag-0034",
+      "band": "temel",
+      "word": "amount",
+      "pos": "noun",
+      "meanings": [
+        "miktar"
+      ],
+      "patterns": [
+        {
+          "en": "a large amount of",
+          "tr": "büyük miktarda"
+        },
+        {
+          "en": "the amount of",
+          "tr": "...miktarı"
+        }
+      ],
+      "example": {
+        "en": "The amount of salt in processed food is often high.",
+        "tr": "İşlenmiş gıdalardaki tuz miktarı çoğu zaman yüksektir."
+      },
+      "synonyms": [
+        "quantity",
+        "volume"
+      ],
+      "paragraphs": [],
+      "rank": 34,
+      "approved": false
+    },
+    {
+      "id": "sag-0035",
+      "band": "temel",
+      "word": "serious",
+      "pos": "adjective",
+      "meanings": [
+        "ciddi"
+      ],
+      "patterns": [
+        {
+          "en": "a serious illness",
+          "tr": "ciddi bir hastalık"
+        },
+        {
+          "en": "serious side effects",
+          "tr": "ciddi yan etkiler"
+        }
+      ],
+      "example": {
+        "en": "Untreated infections can lead to serious problems.",
+        "tr": "Tedavi edilmeyen enfeksiyonlar ciddi sorunlara yol açabilir."
+      },
+      "synonyms": [
+        "severe",
+        "grave"
+      ],
+      "paragraphs": [
+        "sag-p003",
+        "sag-p005"
+      ],
+      "rank": 35,
+      "approved": false
+    },
+    {
+      "id": "sag-0036",
+      "band": "temel",
+      "word": "physical",
+      "pos": "adjective",
+      "meanings": [
+        "fiziksel",
+        "bedensel"
+      ],
+      "patterns": [
+        {
+          "en": "physical activity",
+          "tr": "fiziksel etkinlik"
+        },
+        {
+          "en": "physical health",
+          "tr": "beden sağlığı"
+        }
+      ],
+      "example": {
+        "en": "Physical activity strengthens the muscles and bones.",
+        "tr": "Fiziksel etkinlik kasları ve kemikleri güçlendirir."
+      },
+      "synonyms": [
+        "bodily"
+      ],
+      "paragraphs": [],
+      "rank": 36,
+      "approved": false
+    },
+    {
+      "id": "sag-0037",
+      "band": "temel",
+      "word": "mental",
+      "pos": "adjective",
+      "meanings": [
+        "zihinsel",
+        "ruhsal"
+      ],
+      "patterns": [
+        {
+          "en": "mental health",
+          "tr": "ruh sağlığı"
+        },
+        {
+          "en": "mental illness",
+          "tr": "ruhsal hastalık"
+        }
+      ],
+      "example": {
+        "en": "Mental health is as important as physical health.",
+        "tr": "Ruh sağlığı beden sağlığı kadar önemlidir."
+      },
+      "synonyms": [
+        "psychological"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 37,
+      "approved": false
+    },
+    {
+      "id": "sag-0038",
+      "band": "temel",
+      "word": "weight",
+      "pos": "noun",
+      "meanings": [
+        "kilo",
+        "ağırlık"
+      ],
+      "patterns": [
+        {
+          "en": "lose weight",
+          "tr": "kilo vermek"
+        },
+        {
+          "en": "body weight",
+          "tr": "vücut ağırlığı"
+        }
+      ],
+      "example": {
+        "en": "Losing weight can lower blood pressure.",
+        "tr": "Kilo vermek kan basıncını düşürebilir."
+      },
+      "synonyms": [
+        "mass"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 38,
+      "approved": false
+    },
+    {
+      "id": "sag-0039",
+      "band": "temel",
+      "word": "diet",
+      "pos": "noun",
+      "meanings": [
+        "beslenme",
+        "diyet"
+      ],
+      "patterns": [
+        {
+          "en": "a balanced diet",
+          "tr": "dengeli beslenme"
+        },
+        {
+          "en": "on a diet",
+          "tr": "diyette"
+        }
+      ],
+      "example": {
+        "en": "A balanced diet provides all the necessary nutrients.",
+        "tr": "Dengeli beslenme gerekli bütün besin öğelerini sağlar."
+      },
+      "synonyms": [
+        "nutrition"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 39,
+      "approved": false
+    },
+    {
+      "id": "sag-0040",
+      "band": "temel",
+      "word": "habit",
+      "pos": "noun",
+      "meanings": [
+        "alışkanlık"
+      ],
+      "patterns": [
+        {
+          "en": "eating habits",
+          "tr": "beslenme alışkanlıkları"
+        },
+        {
+          "en": "break a habit",
+          "tr": "bir alışkanlığı bırakmak"
+        }
+      ],
+      "example": {
+        "en": "Smoking is a difficult habit to break.",
+        "tr": "Sigara içmek bırakılması zor bir alışkanlıktır."
+      },
+      "synonyms": [
+        "routine",
+        "practice"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 40,
+      "approved": false
+    },
+    {
+      "id": "sag-0041",
+      "band": "temel",
+      "word": "death",
+      "pos": "noun",
+      "meanings": [
+        "ölüm"
+      ],
+      "patterns": [
+        {
+          "en": "cause of death",
+          "tr": "ölüm nedeni"
+        },
+        {
+          "en": "premature death",
+          "tr": "erken ölüm"
+        }
+      ],
+      "example": {
+        "en": "Smoking is a major cause of premature death.",
+        "tr": "Sigara içmek erken ölümün başlıca nedenlerindendir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 41,
+      "approved": false
+    },
+    {
+      "id": "sag-0042",
+      "band": "temel",
+      "word": "care",
+      "pos": "noun",
+      "meanings": [
+        "bakım",
+        "özen"
+      ],
+      "patterns": [
+        {
+          "en": "health care",
+          "tr": "sağlık hizmeti"
+        },
+        {
+          "en": "intensive care",
+          "tr": "yoğun bakım"
+        }
+      ],
+      "example": {
+        "en": "The patient was moved to intensive care.",
+        "tr": "Hasta yoğun bakıma alındı."
+      },
+      "synonyms": [
+        "attention"
+      ],
+      "paragraphs": [],
+      "rank": 42,
+      "approved": false
+    },
+    {
+      "id": "sag-0043",
+      "band": "temel",
+      "word": "pain",
+      "pos": "noun",
+      "meanings": [
+        "ağrı",
+        "acı"
+      ],
+      "patterns": [
+        {
+          "en": "relieve pain",
+          "tr": "ağrıyı hafifletmek"
+        },
+        {
+          "en": "back pain",
+          "tr": "sırt ağrısı"
+        }
+      ],
+      "example": {
+        "en": "The drug is used to relieve pain after surgery.",
+        "tr": "İlaç ameliyattan sonra ağrıyı hafifletmek için kullanılır."
+      },
+      "synonyms": [
+        "ache",
+        "discomfort"
+      ],
+      "paragraphs": [],
+      "rank": 43,
+      "approved": false
+    },
+    {
+      "id": "sag-0044",
+      "band": "temel",
+      "word": "decrease",
+      "pos": "verb",
+      "meanings": [
+        "azalmak",
+        "azaltmak"
+      ],
+      "patterns": [
+        {
+          "en": "decrease the number of",
+          "tr": "...sayısını azaltmak"
+        },
+        {
+          "en": "decrease by",
+          "tr": "...oranında azalmak"
+        }
+      ],
+      "example": {
+        "en": "The number of new cases began to decrease in spring.",
+        "tr": "Yeni vaka sayısı ilkbaharda azalmaya başladı."
+      },
+      "synonyms": [
+        "reduce",
+        "decline"
+      ],
+      "paragraphs": [],
+      "rank": 44,
+      "approved": false
+    },
+    {
+      "id": "sag-0045",
+      "band": "temel",
+      "word": "survive",
+      "pos": "verb",
+      "meanings": [
+        "hayatta kalmak",
+        "sağ kurtulmak"
+      ],
+      "patterns": [
+        {
+          "en": "survive an illness",
+          "tr": "bir hastalığı atlatmak"
+        },
+        {
+          "en": "survive into old age",
+          "tr": "yaşlılığa ulaşmak"
+        }
+      ],
+      "example": {
+        "en": "More babies now survive serious infections.",
+        "tr": "Artık daha çok bebek ciddi enfeksiyonlardan sağ kurtuluyor."
+      },
+      "synonyms": [
+        "live",
+        "outlast"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 45,
+      "approved": false
+    },
+    {
+      "id": "sag-0046",
+      "band": "temel",
+      "word": "harmful",
+      "pos": "adjective",
+      "meanings": [
+        "zararlı"
+      ],
+      "patterns": [
+        {
+          "en": "harmful to",
+          "tr": "...e zararlı"
+        },
+        {
+          "en": "harmful effects",
+          "tr": "zararlı etkiler"
+        }
+      ],
+      "example": {
+        "en": "Too much sugar is harmful to the teeth.",
+        "tr": "Fazla şeker dişlere zararlıdır."
+      },
+      "synonyms": [
+        "damaging",
+        "dangerous"
+      ],
+      "paragraphs": [],
+      "rank": 46,
+      "approved": false
+    },
+    {
+      "id": "sag-0047",
+      "band": "temel",
+      "word": "benefit",
+      "pos": "noun",
+      "meanings": [
+        "yarar",
+        "fayda"
+      ],
+      "patterns": [
+        {
+          "en": "health benefits",
+          "tr": "sağlık yararları"
+        },
+        {
+          "en": "the benefit of",
+          "tr": "...in yararı"
+        }
+      ],
+      "example": {
+        "en": "The benefits of walking are well documented.",
+        "tr": "Yürümenin yararları iyi belgelenmiştir."
+      },
+      "synonyms": [
+        "advantage",
+        "gain"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 47,
+      "approved": false
+    },
+    {
+      "id": "sag-0048",
+      "band": "akademik",
+      "word": "associated",
+      "pos": "adjective",
+      "meanings": [
+        "ilişkili",
+        "bağlantılı"
+      ],
+      "patterns": [
+        {
+          "en": "associated with",
+          "tr": "...ile ilişkili"
+        },
+        {
+          "en": "closely associated",
+          "tr": "yakından ilişkili"
+        }
+      ],
+      "example": {
+        "en": "Smoking is associated with many types of cancer.",
+        "tr": "Sigara içmek birçok kanser türüyle ilişkilidir."
+      },
+      "synonyms": [
+        "linked",
+        "related"
+      ],
+      "paragraphs": [
+        "sag-p003",
+        "sag-p007"
+      ],
+      "rank": 48,
+      "approved": false
+    },
+    {
+      "id": "sag-0049",
+      "band": "akademik",
+      "word": "exhibit",
+      "pos": "verb",
+      "meanings": [
+        "göstermek",
+        "sergilemek"
+      ],
+      "patterns": [
+        {
+          "en": "exhibit symptoms",
+          "tr": "belirti göstermek"
+        },
+        {
+          "en": "exhibit a response",
+          "tr": "tepki göstermek"
+        }
+      ],
+      "example": {
+        "en": "Some patients exhibit no symptoms at all.",
+        "tr": "Bazı hastalar hiç belirti göstermez."
+      },
+      "synonyms": [
+        "display",
+        "show"
+      ],
+      "paragraphs": [],
+      "rank": 49,
+      "approved": false
+    },
+    {
+      "id": "sag-0050",
+      "band": "akademik",
+      "word": "identify",
+      "pos": "verb",
+      "meanings": [
+        "belirlemek",
+        "tanımlamak"
+      ],
+      "patterns": [
+        {
+          "en": "identify the cause of",
+          "tr": "...nedenini belirlemek"
+        },
+        {
+          "en": "identify risk factors",
+          "tr": "risk etkenlerini belirlemek"
+        }
+      ],
+      "example": {
+        "en": "Blood tests can identify the cause of the fever.",
+        "tr": "Kan testleri ateşin nedenini belirleyebilir."
+      },
+      "synonyms": [
+        "recognise",
+        "detect"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 50,
+      "approved": false
+    },
+    {
+      "id": "sag-0051",
+      "band": "akademik",
+      "word": "occur",
+      "pos": "verb",
+      "meanings": [
+        "meydana gelmek",
+        "görülmek"
+      ],
+      "patterns": [
+        {
+          "en": "occur in",
+          "tr": "...de görülmek"
+        },
+        {
+          "en": "occur naturally",
+          "tr": "doğal olarak bulunmak"
+        }
+      ],
+      "example": {
+        "en": "Side effects occur in a small number of patients.",
+        "tr": "Yan etkiler hastaların küçük bir bölümünde görülür."
+      },
+      "synonyms": [
+        "happen",
+        "arise"
+      ],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 51,
+      "approved": false
+    },
+    {
+      "id": "sag-0052",
+      "band": "akademik",
+      "word": "nevertheless",
+      "pos": "adverb",
+      "meanings": [
+        "yine de",
+        "buna rağmen"
+      ],
+      "patterns": [
+        {
+          "en": "but nevertheless",
+          "tr": "ama yine de"
+        },
+        {
+          "en": "nevertheless, it is",
+          "tr": "yine de ...dir"
+        }
+      ],
+      "example": {
+        "en": "The treatment is expensive; nevertheless, it is widely used.",
+        "tr": "Tedavi pahalıdır; yine de yaygın olarak kullanılır."
+      },
+      "synonyms": [
+        "nonetheless",
+        "however"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 52,
+      "approved": false
+    },
+    {
+      "id": "sag-0053",
+      "band": "akademik",
+      "word": "adverse",
+      "pos": "adjective",
+      "meanings": [
+        "olumsuz",
+        "istenmeyen"
+      ],
+      "patterns": [
+        {
+          "en": "adverse effects",
+          "tr": "istenmeyen etkiler"
+        },
+        {
+          "en": "an adverse reaction",
+          "tr": "olumsuz bir tepki"
+        }
+      ],
+      "example": {
+        "en": "The drug had no adverse effects on the kidneys.",
+        "tr": "İlacın böbrekler üzerinde olumsuz bir etkisi olmadı."
+      },
+      "synonyms": [
+        "harmful",
+        "negative"
+      ],
+      "paragraphs": [],
+      "rank": 53,
+      "approved": false
+    },
+    {
+      "id": "sag-0054",
+      "band": "akademik",
+      "word": "consistent",
+      "pos": "adjective",
+      "meanings": [
+        "tutarlı",
+        "istikrarlı"
+      ],
+      "patterns": [
+        {
+          "en": "consistent with",
+          "tr": "...ile tutarlı"
+        },
+        {
+          "en": "a consistent pattern",
+          "tr": "tutarlı bir örüntü"
+        }
+      ],
+      "example": {
+        "en": "The results are consistent with earlier findings.",
+        "tr": "Sonuçlar önceki bulgularla tutarlıdır."
+      },
+      "synonyms": [
+        "compatible",
+        "steady"
+      ],
+      "paragraphs": [],
+      "rank": 54,
+      "approved": false
+    },
+    {
+      "id": "sag-0055",
+      "band": "akademik",
+      "word": "subsequent",
+      "pos": "adjective",
+      "meanings": [
+        "sonraki",
+        "izleyen"
+      ],
+      "patterns": [
+        {
+          "en": "subsequent studies",
+          "tr": "sonraki çalışmalar"
+        },
+        {
+          "en": "subsequent to",
+          "tr": "...den sonra"
+        }
+      ],
+      "example": {
+        "en": "Subsequent tests confirmed the diagnosis.",
+        "tr": "Sonraki testler tanıyı doğruladı."
+      },
+      "synonyms": [
+        "later",
+        "following"
+      ],
+      "paragraphs": [],
+      "rank": 55,
+      "approved": false
+    },
+    {
+      "id": "sag-0056",
+      "band": "akademik",
+      "word": "enhance",
+      "pos": "verb",
+      "meanings": [
+        "artırmak",
+        "güçlendirmek"
+      ],
+      "patterns": [
+        {
+          "en": "enhance the effect of",
+          "tr": "...etkisini artırmak"
+        },
+        {
+          "en": "enhance quality of life",
+          "tr": "yaşam kalitesini artırmak"
+        }
+      ],
+      "example": {
+        "en": "Regular exercise can enhance quality of life in older adults.",
+        "tr": "Düzenli egzersiz yaşlılarda yaşam kalitesini artırabilir."
+      },
+      "synonyms": [
+        "boost",
+        "strengthen"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 56,
+      "approved": false
+    },
+    {
+      "id": "sag-0057",
+      "band": "akademik",
+      "word": "impair",
+      "pos": "verb",
+      "meanings": [
+        "bozmak",
+        "zayıflatmak"
+      ],
+      "patterns": [
+        {
+          "en": "impair memory",
+          "tr": "belleği zayıflatmak"
+        },
+        {
+          "en": "visually impaired",
+          "tr": "görme engelli"
+        }
+      ],
+      "example": {
+        "en": "Alcohol can impair judgement and memory.",
+        "tr": "Alkol muhakemeyi ve belleği bozabilir."
+      },
+      "synonyms": [
+        "damage",
+        "weaken"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 57,
+      "approved": false
+    },
+    {
+      "id": "sag-0058",
+      "band": "akademik",
+      "word": "underlying",
+      "pos": "adjective",
+      "meanings": [
+        "altta yatan",
+        "temeldeki"
+      ],
+      "patterns": [
+        {
+          "en": "underlying cause",
+          "tr": "altta yatan neden"
+        },
+        {
+          "en": "underlying condition",
+          "tr": "altta yatan hastalık"
+        }
+      ],
+      "example": {
+        "en": "Doctors searched for the underlying cause of the pain.",
+        "tr": "Doktorlar ağrının altta yatan nedenini aradı."
+      },
+      "synonyms": [
+        "fundamental",
+        "basic"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 58,
+      "approved": false
+    },
+    {
+      "id": "sag-0059",
+      "band": "akademik",
+      "word": "prevalence",
+      "pos": "noun",
+      "meanings": [
+        "yaygınlık"
+      ],
+      "patterns": [
+        {
+          "en": "the prevalence of",
+          "tr": "...in yaygınlığı"
+        },
+        {
+          "en": "high prevalence",
+          "tr": "yüksek yaygınlık"
+        }
+      ],
+      "example": {
+        "en": "The prevalence of obesity has risen in many countries.",
+        "tr": "Birçok ülkede obezitenin yaygınlığı arttı."
+      },
+      "synonyms": [
+        "frequency",
+        "extent"
+      ],
+      "paragraphs": [],
+      "rank": 59,
+      "approved": false
+    },
+    {
+      "id": "sag-0060",
+      "band": "akademik",
+      "word": "outcome",
+      "pos": "noun",
+      "meanings": [
+        "sonuç"
+      ],
+      "patterns": [
+        {
+          "en": "treatment outcome",
+          "tr": "tedavi sonucu"
+        },
+        {
+          "en": "a positive outcome",
+          "tr": "olumlu bir sonuç"
+        }
+      ],
+      "example": {
+        "en": "Early care improves the outcome for most patients.",
+        "tr": "Erken bakım hastaların çoğu için sonucu iyileştirir."
+      },
+      "synonyms": [
+        "consequence",
+        "result"
+      ],
+      "paragraphs": [],
+      "rank": 60,
+      "approved": false
+    },
+    {
+      "id": "sag-0061",
+      "band": "akademik",
+      "word": "respond",
+      "pos": "verb",
+      "meanings": [
+        "yanıt vermek",
+        "tepki vermek"
+      ],
+      "patterns": [
+        {
+          "en": "respond to treatment",
+          "tr": "tedaviye yanıt vermek"
+        },
+        {
+          "en": "respond well",
+          "tr": "iyi yanıt vermek"
+        }
+      ],
+      "example": {
+        "en": "Not all patients respond to the same treatment.",
+        "tr": "Bütün hastalar aynı tedaviye yanıt vermez."
+      },
+      "synonyms": [
+        "react",
+        "answer"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 61,
+      "approved": false
+    },
+    {
+      "id": "sag-0062",
+      "band": "akademik",
+      "word": "exposure",
+      "pos": "noun",
+      "meanings": [
+        "maruz kalma"
+      ],
+      "patterns": [
+        {
+          "en": "exposure to",
+          "tr": "...e maruz kalma"
+        },
+        {
+          "en": "long-term exposure",
+          "tr": "uzun süreli maruz kalma"
+        }
+      ],
+      "example": {
+        "en": "Long-term exposure to noise can damage hearing.",
+        "tr": "Gürültüye uzun süre maruz kalmak işitmeye zarar verebilir."
+      },
+      "synonyms": [
+        "contact"
+      ],
+      "paragraphs": [],
+      "rank": 62,
+      "approved": false
+    },
+    {
+      "id": "sag-0063",
+      "band": "akademik",
+      "word": "vulnerable",
+      "pos": "adjective",
+      "meanings": [
+        "savunmasız",
+        "korunmasız"
+      ],
+      "patterns": [
+        {
+          "en": "vulnerable to",
+          "tr": "...e karşı savunmasız"
+        },
+        {
+          "en": "vulnerable groups",
+          "tr": "korunmasız gruplar"
+        }
+      ],
+      "example": {
+        "en": "Older people are more vulnerable to heat.",
+        "tr": "Yaşlılar sıcağa karşı daha savunmasızdır."
+      },
+      "synonyms": [
+        "exposed",
+        "defenceless"
+      ],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 63,
+      "approved": false
+    },
+    {
+      "id": "sag-0064",
+      "band": "akademik",
+      "word": "alleviate",
+      "pos": "verb",
+      "meanings": [
+        "hafifletmek"
+      ],
+      "patterns": [
+        {
+          "en": "alleviate pain",
+          "tr": "ağrıyı hafifletmek"
+        },
+        {
+          "en": "alleviate symptoms",
+          "tr": "belirtileri hafifletmek"
+        }
+      ],
+      "example": {
+        "en": "Cold packs can alleviate swelling after an injury.",
+        "tr": "Soğuk kompres yaralanmadan sonra şişliği hafifletebilir."
+      },
+      "synonyms": [
+        "relieve",
+        "ease"
+      ],
+      "paragraphs": [],
+      "rank": 64,
+      "approved": false
+    },
+    {
+      "id": "sag-0065",
+      "band": "akademik",
+      "word": "regulate",
+      "pos": "verb",
+      "meanings": [
+        "düzenlemek"
+      ],
+      "patterns": [
+        {
+          "en": "regulate blood sugar",
+          "tr": "kan şekerini düzenlemek"
+        },
+        {
+          "en": "regulate body temperature",
+          "tr": "vücut sıcaklığını düzenlemek"
+        }
+      ],
+      "example": {
+        "en": "The liver helps regulate blood sugar.",
+        "tr": "Karaciğer kan şekerini düzenlemeye yardımcı olur."
+      },
+      "synonyms": [
+        "control",
+        "adjust"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 65,
+      "approved": false
+    },
+    {
+      "id": "sag-0066",
+      "band": "akademik",
+      "word": "determine",
+      "pos": "verb",
+      "meanings": [
+        "belirlemek",
+        "saptamak"
+      ],
+      "patterns": [
+        {
+          "en": "determine whether",
+          "tr": "...olup olmadığını belirlemek"
+        },
+        {
+          "en": "determine the cause",
+          "tr": "nedeni saptamak"
+        }
+      ],
+      "example": {
+        "en": "Further tests will determine whether surgery is necessary.",
+        "tr": "İleri testler ameliyatın gerekli olup olmadığını belirleyecek."
+      },
+      "synonyms": [
+        "establish",
+        "decide"
+      ],
+      "paragraphs": [],
+      "rank": 66,
+      "approved": false
+    },
+    {
+      "id": "sag-0067",
+      "band": "akademik",
+      "word": "essential",
+      "pos": "adjective",
+      "meanings": [
+        "gerekli",
+        "çok önemli"
+      ],
+      "patterns": [
+        {
+          "en": "essential for",
+          "tr": "...için gerekli"
+        },
+        {
+          "en": "essential nutrients",
+          "tr": "temel besin öğeleri"
+        }
+      ],
+      "example": {
+        "en": "Water is essential for every cell in the body.",
+        "tr": "Su vücuttaki her hücre için gereklidir."
+      },
+      "synonyms": [
+        "vital",
+        "necessary"
+      ],
+      "paragraphs": [
+        "sag-p004",
+        "sag-p006"
+      ],
+      "rank": 67,
+      "approved": false
+    },
+    {
+      "id": "sag-0068",
+      "band": "akademik",
+      "word": "likewise",
+      "pos": "adverb",
+      "meanings": [
+        "aynı şekilde",
+        "benzer biçimde"
+      ],
+      "patterns": [
+        {
+          "en": "and likewise",
+          "tr": "ve aynı şekilde"
+        },
+        {
+          "en": "do likewise",
+          "tr": "aynısını yapmak"
+        }
+      ],
+      "example": {
+        "en": "Smoking harms the lungs; likewise, polluted air damages the airways.",
+        "tr": "Sigara akciğerlere zarar verir; aynı şekilde kirli hava da hava yollarına zarar verir."
+      },
+      "synonyms": [
+        "similarly"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 68,
+      "approved": false
+    },
+    {
+      "id": "sag-0069",
+      "band": "akademik",
+      "word": "furthermore",
+      "pos": "adverb",
+      "meanings": [
+        "ayrıca",
+        "üstelik"
+      ],
+      "patterns": [
+        {
+          "en": "furthermore, the study",
+          "tr": "ayrıca çalışma ..."
+        },
+        {
+          "en": "and furthermore",
+          "tr": "ve üstelik"
+        }
+      ],
+      "example": {
+        "en": "The drug is cheap; furthermore, it has few side effects.",
+        "tr": "İlaç ucuzdur; üstelik az yan etkisi vardır."
+      },
+      "synonyms": [
+        "moreover",
+        "additionally"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 69,
+      "approved": false
+    },
+    {
+      "id": "sag-0070",
+      "band": "akademik",
+      "word": "whereas",
+      "pos": "conjunction",
+      "meanings": [
+        "-iken",
+        "oysa"
+      ],
+      "patterns": [
+        {
+          "en": "whereas others",
+          "tr": "oysa diğerleri"
+        },
+        {
+          "en": "whereas in adults",
+          "tr": "yetişkinlerde ise"
+        }
+      ],
+      "example": {
+        "en": "Some patients improved quickly, whereas others needed more time.",
+        "tr": "Bazı hastalar hızla iyileşti, oysa diğerlerinin daha fazla zamana ihtiyacı vardı."
+      },
+      "synonyms": [
+        "while"
+      ],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 70,
+      "approved": false
+    },
+    {
+      "id": "sag-0071",
+      "band": "akademik",
+      "word": "moreover",
+      "pos": "adverb",
+      "meanings": [
+        "dahası",
+        "üstelik"
+      ],
+      "patterns": [
+        {
+          "en": "moreover, it",
+          "tr": "dahası ..."
+        },
+        {
+          "en": "and moreover",
+          "tr": "ve dahası"
+        }
+      ],
+      "example": {
+        "en": "Walking is free; moreover, it can be done almost anywhere.",
+        "tr": "Yürümek ücretsizdir; dahası neredeyse her yerde yapılabilir."
+      },
+      "synonyms": [
+        "furthermore",
+        "besides"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 71,
+      "approved": false
+    },
+    {
+      "id": "sag-0072",
+      "band": "akademik",
+      "word": "attribute",
+      "pos": "verb",
+      "meanings": [
+        "-e bağlamak",
+        "-e atfetmek"
+      ],
+      "patterns": [
+        {
+          "en": "attribute to",
+          "tr": "...e bağlamak"
+        },
+        {
+          "en": "be attributed to",
+          "tr": "...e bağlanmak"
+        }
+      ],
+      "example": {
+        "en": "Doctors attribute the improvement to the new diet.",
+        "tr": "Doktorlar iyileşmeyi yeni beslenme düzenine bağlıyor."
+      },
+      "synonyms": [
+        "ascribe",
+        "credit"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 72,
+      "approved": false
+    },
+    {
+      "id": "sag-0073",
+      "band": "akademik",
+      "word": "deteriorate",
+      "pos": "verb",
+      "meanings": [
+        "kötüleşmek",
+        "bozulmak"
+      ],
+      "patterns": [
+        {
+          "en": "deteriorate rapidly",
+          "tr": "hızla kötüleşmek"
+        },
+        {
+          "en": "deteriorating health",
+          "tr": "kötüleşen sağlık"
+        }
+      ],
+      "example": {
+        "en": "Without treatment, the patient's condition may deteriorate.",
+        "tr": "Tedavi olmazsa hastanın durumu kötüleşebilir."
+      },
+      "synonyms": [
+        "worsen",
+        "decline"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 73,
+      "approved": false
+    },
+    {
+      "id": "sag-0074",
+      "band": "akademik",
+      "word": "susceptible",
+      "pos": "adjective",
+      "meanings": [
+        "yatkın",
+        "duyarlı"
+      ],
+      "patterns": [
+        {
+          "en": "susceptible to",
+          "tr": "...e yatkın"
+        },
+        {
+          "en": "highly susceptible",
+          "tr": "çok duyarlı"
+        }
+      ],
+      "example": {
+        "en": "Young children are more susceptible to ear infections.",
+        "tr": "Küçük çocuklar kulak enfeksiyonlarına daha yatkındır."
+      },
+      "synonyms": [
+        "prone",
+        "vulnerable"
+      ],
+      "paragraphs": [],
+      "rank": 74,
+      "approved": false
+    },
+    {
+      "id": "sag-0075",
+      "band": "alan",
+      "word": "infection",
+      "pos": "noun",
+      "meanings": [
+        "enfeksiyon"
+      ],
+      "patterns": [
+        {
+          "en": "bacterial infection",
+          "tr": "bakteriyel enfeksiyon"
+        },
+        {
+          "en": "the risk of infection",
+          "tr": "enfeksiyon riski"
+        }
+      ],
+      "example": {
+        "en": "Washing hands lowers the risk of infection.",
+        "tr": "El yıkamak enfeksiyon riskini düşürür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p004",
+        "sag-p005"
+      ],
+      "rank": 75,
+      "approved": false
+    },
+    {
+      "id": "sag-0076",
+      "band": "alan",
+      "word": "vaccine",
+      "pos": "noun",
+      "meanings": [
+        "aşı"
+      ],
+      "patterns": [
+        {
+          "en": "a vaccine against",
+          "tr": "...e karşı aşı"
+        },
+        {
+          "en": "develop a vaccine",
+          "tr": "aşı geliştirmek"
+        }
+      ],
+      "example": {
+        "en": "Scientists developed a vaccine against the disease.",
+        "tr": "Bilim insanları hastalığa karşı bir aşı geliştirdi."
+      },
+      "synonyms": [
+        "immunisation"
+      ],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 76,
+      "approved": false
+    },
+    {
+      "id": "sag-0077",
+      "band": "alan",
+      "word": "obesity",
+      "pos": "noun",
+      "meanings": [
+        "obezite",
+        "şişmanlık"
+      ],
+      "patterns": [
+        {
+          "en": "childhood obesity",
+          "tr": "çocukluk çağı obezitesi"
+        },
+        {
+          "en": "rates of obesity",
+          "tr": "obezite oranları"
+        }
+      ],
+      "example": {
+        "en": "Childhood obesity has become a public health concern.",
+        "tr": "Çocukluk çağı obezitesi bir halk sağlığı sorunu haline geldi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 77,
+      "approved": false
+    },
+    {
+      "id": "sag-0078",
+      "band": "alan",
+      "word": "diabetes",
+      "pos": "noun",
+      "meanings": [
+        "diyabet",
+        "şeker hastalığı"
+      ],
+      "patterns": [
+        {
+          "en": "type 2 diabetes",
+          "tr": "tip 2 diyabet"
+        },
+        {
+          "en": "manage diabetes",
+          "tr": "diyabeti kontrol altında tutmak"
+        }
+      ],
+      "example": {
+        "en": "Type 2 diabetes is often linked to lifestyle.",
+        "tr": "Tip 2 diyabet çoğu zaman yaşam tarzıyla bağlantılıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 78,
+      "approved": false
+    },
+    {
+      "id": "sag-0079",
+      "band": "alan",
+      "word": "hormone",
+      "pos": "noun",
+      "meanings": [
+        "hormon"
+      ],
+      "patterns": [
+        {
+          "en": "growth hormone",
+          "tr": "büyüme hormonu"
+        },
+        {
+          "en": "hormone levels",
+          "tr": "hormon düzeyleri"
+        }
+      ],
+      "example": {
+        "en": "Insulin is a hormone produced by the pancreas.",
+        "tr": "İnsülin pankreasın ürettiği bir hormondur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 79,
+      "approved": false
+    },
+    {
+      "id": "sag-0080",
+      "band": "alan",
+      "word": "genetic",
+      "pos": "adjective",
+      "meanings": [
+        "genetik",
+        "kalıtsal"
+      ],
+      "patterns": [
+        {
+          "en": "genetic factors",
+          "tr": "genetik etkenler"
+        },
+        {
+          "en": "a genetic disorder",
+          "tr": "kalıtsal bir bozukluk"
+        }
+      ],
+      "example": {
+        "en": "Some forms of the disease have a genetic cause.",
+        "tr": "Hastalığın bazı türlerinin genetik bir nedeni vardır."
+      },
+      "synonyms": [
+        "hereditary",
+        "inherited"
+      ],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 80,
+      "approved": false
+    },
+    {
+      "id": "sag-0081",
+      "band": "alan",
+      "word": "tissue",
+      "pos": "noun",
+      "meanings": [
+        "doku"
+      ],
+      "patterns": [
+        {
+          "en": "muscle tissue",
+          "tr": "kas dokusu"
+        },
+        {
+          "en": "tissue damage",
+          "tr": "doku hasarı"
+        }
+      ],
+      "example": {
+        "en": "The injury caused damage to the surrounding tissue.",
+        "tr": "Yaralanma çevredeki dokuya zarar verdi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 81,
+      "approved": false
+    },
+    {
+      "id": "sag-0082",
+      "band": "alan",
+      "word": "inflammation",
+      "pos": "noun",
+      "meanings": [
+        "iltihap",
+        "enflamasyon"
+      ],
+      "patterns": [
+        {
+          "en": "chronic inflammation",
+          "tr": "kronik iltihap"
+        },
+        {
+          "en": "reduce inflammation",
+          "tr": "iltihabı azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Some foods may help reduce inflammation.",
+        "tr": "Bazı besinler iltihabı azaltmaya yardımcı olabilir."
+      },
+      "synonyms": [
+        "swelling"
+      ],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 82,
+      "approved": false
+    },
+    {
+      "id": "sag-0083",
+      "band": "alan",
+      "word": "cell",
+      "pos": "noun",
+      "meanings": [
+        "hücre"
+      ],
+      "patterns": [
+        {
+          "en": "blood cells",
+          "tr": "kan hücreleri"
+        },
+        {
+          "en": "cell division",
+          "tr": "hücre bölünmesi"
+        }
+      ],
+      "example": {
+        "en": "Red blood cells carry oxygen around the body.",
+        "tr": "Alyuvarlar oksijeni vücutta taşır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 83,
+      "approved": false
+    },
+    {
+      "id": "sag-0084",
+      "band": "alan",
+      "word": "dose",
+      "pos": "noun",
+      "meanings": [
+        "doz"
+      ],
+      "patterns": [
+        {
+          "en": "a high dose of",
+          "tr": "yüksek dozda"
+        },
+        {
+          "en": "daily dose",
+          "tr": "günlük doz"
+        }
+      ],
+      "example": {
+        "en": "The doctor reduced the daily dose of the drug.",
+        "tr": "Doktor ilacın günlük dozunu azalttı."
+      },
+      "synonyms": [
+        "quantity"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 84,
+      "approved": false
+    },
+    {
+      "id": "sag-0085",
+      "band": "alan",
+      "word": "therapy",
+      "pos": "noun",
+      "meanings": [
+        "terapi",
+        "tedavi"
+      ],
+      "patterns": [
+        {
+          "en": "drug therapy",
+          "tr": "ilaç tedavisi"
+        },
+        {
+          "en": "undergo therapy",
+          "tr": "tedavi görmek"
+        }
+      ],
+      "example": {
+        "en": "She started physical therapy after the operation.",
+        "tr": "Ameliyattan sonra fizik tedaviye başladı."
+      },
+      "synonyms": [
+        "treatment"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 85,
+      "approved": false
+    },
+    {
+      "id": "sag-0086",
+      "band": "alan",
+      "word": "surgery",
+      "pos": "noun",
+      "meanings": [
+        "ameliyat",
+        "cerrahi"
+      ],
+      "patterns": [
+        {
+          "en": "undergo surgery",
+          "tr": "ameliyat olmak"
+        },
+        {
+          "en": "heart surgery",
+          "tr": "kalp ameliyatı"
+        }
+      ],
+      "example": {
+        "en": "He needed surgery to repair the damaged knee.",
+        "tr": "Zarar görmüş dizini onarmak için ameliyat olması gerekti."
+      },
+      "synonyms": [
+        "operation"
+      ],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 86,
+      "approved": false
+    },
+    {
+      "id": "sag-0087",
+      "band": "alan",
+      "word": "antibiotic",
+      "pos": "noun",
+      "meanings": [
+        "antibiyotik"
+      ],
+      "patterns": [
+        {
+          "en": "prescribe antibiotics",
+          "tr": "antibiyotik reçete etmek"
+        },
+        {
+          "en": "antibiotic resistance",
+          "tr": "antibiyotik direnci"
+        }
+      ],
+      "example": {
+        "en": "Antibiotics do not work against viral infections.",
+        "tr": "Antibiyotikler viral enfeksiyonlara karşı etkili değildir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p005"
+      ],
+      "rank": 87,
+      "approved": false
+    },
+    {
+      "id": "sag-0088",
+      "band": "alan",
+      "word": "bacteria",
+      "pos": "noun",
+      "meanings": [
+        "bakteriler"
+      ],
+      "patterns": [
+        {
+          "en": "harmful bacteria",
+          "tr": "zararlı bakteriler"
+        },
+        {
+          "en": "bacteria in the gut",
+          "tr": "bağırsaktaki bakteriler"
+        }
+      ],
+      "example": {
+        "en": "Not all bacteria are harmful to humans.",
+        "tr": "Bütün bakteriler insanlar için zararlı değildir."
+      },
+      "synonyms": [
+        "germs",
+        "microbes"
+      ],
+      "paragraphs": [
+        "sag-p004",
+        "sag-p005"
+      ],
+      "rank": 88,
+      "approved": false
+    },
+    {
+      "id": "sag-0089",
+      "band": "alan",
+      "word": "virus",
+      "pos": "noun",
+      "meanings": [
+        "virüs"
+      ],
+      "patterns": [
+        {
+          "en": "spread a virus",
+          "tr": "virüs yaymak"
+        },
+        {
+          "en": "a virus infection",
+          "tr": "virüs enfeksiyonu"
+        }
+      ],
+      "example": {
+        "en": "The virus spreads through coughing and sneezing.",
+        "tr": "Virüs öksürük ve hapşırıkla yayılır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 89,
+      "approved": false
+    },
+    {
+      "id": "sag-0090",
+      "band": "alan",
+      "word": "metabolism",
+      "pos": "noun",
+      "meanings": [
+        "metabolizma"
+      ],
+      "patterns": [
+        {
+          "en": "a slow metabolism",
+          "tr": "yavaş metabolizma"
+        },
+        {
+          "en": "energy metabolism",
+          "tr": "enerji metabolizması"
+        }
+      ],
+      "example": {
+        "en": "Metabolism tends to slow down with age.",
+        "tr": "Metabolizma yaşla birlikte yavaşlama eğilimindedir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 90,
+      "approved": false
+    },
+    {
+      "id": "sag-0091",
+      "band": "alan",
+      "word": "nutrient",
+      "pos": "noun",
+      "meanings": [
+        "besin öğesi"
+      ],
+      "patterns": [
+        {
+          "en": "essential nutrients",
+          "tr": "temel besin öğeleri"
+        },
+        {
+          "en": "absorb nutrients",
+          "tr": "besin öğelerini emmek"
+        }
+      ],
+      "example": {
+        "en": "Fruit is a rich source of nutrients.",
+        "tr": "Meyve zengin bir besin öğesi kaynağıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 91,
+      "approved": false
+    },
+    {
+      "id": "sag-0092",
+      "band": "alan",
+      "word": "clinical",
+      "pos": "adjective",
+      "meanings": [
+        "klinik"
+      ],
+      "patterns": [
+        {
+          "en": "clinical trial",
+          "tr": "klinik deneme"
+        },
+        {
+          "en": "clinical practice",
+          "tr": "klinik uygulama"
+        }
+      ],
+      "example": {
+        "en": "The drug is still being tested in clinical trials.",
+        "tr": "İlaç hâlâ klinik denemelerde test ediliyor."
+      },
+      "synonyms": [
+        "medical"
+      ],
+      "paragraphs": [],
+      "rank": 92,
+      "approved": false
+    },
+    {
+      "id": "sag-0093",
+      "band": "alan",
+      "word": "dementia",
+      "pos": "noun",
+      "meanings": [
+        "demans",
+        "bunama"
+      ],
+      "patterns": [
+        {
+          "en": "the risk of dementia",
+          "tr": "demans riski"
+        },
+        {
+          "en": "patients with dementia",
+          "tr": "demans hastaları"
+        }
+      ],
+      "example": {
+        "en": "Dementia affects memory and daily functioning.",
+        "tr": "Demans belleği ve günlük işlevleri etkiler."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 93,
+      "approved": false
+    },
+    {
+      "id": "sag-0094",
+      "band": "alan",
+      "word": "mortality",
+      "pos": "noun",
+      "meanings": [
+        "ölüm oranı",
+        "ölümlülük"
+      ],
+      "patterns": [
+        {
+          "en": "mortality rate",
+          "tr": "ölüm oranı"
+        },
+        {
+          "en": "infant mortality",
+          "tr": "bebek ölümleri"
+        }
+      ],
+      "example": {
+        "en": "Better care has lowered infant mortality.",
+        "tr": "Daha iyi bakım bebek ölümlerini azalttı."
+      },
+      "synonyms": [
+        "death rate"
+      ],
+      "paragraphs": [],
+      "rank": 94,
+      "approved": false
+    },
+    {
+      "id": "sag-0095",
+      "band": "alan",
+      "word": "insulin",
+      "pos": "noun",
+      "meanings": [
+        "insülin"
+      ],
+      "patterns": [
+        {
+          "en": "insulin resistance",
+          "tr": "insülin direnci"
+        },
+        {
+          "en": "inject insulin",
+          "tr": "insülin enjekte etmek"
+        }
+      ],
+      "example": {
+        "en": "Some patients need to inject insulin every day.",
+        "tr": "Bazı hastaların her gün insülin enjekte etmesi gerekir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p003"
+      ],
+      "rank": 95,
+      "approved": false
+    },
+    {
+      "id": "sag-0096",
+      "band": "alan",
+      "word": "placebo",
+      "pos": "noun",
+      "meanings": [
+        "plasebo"
+      ],
+      "patterns": [
+        {
+          "en": "placebo effect",
+          "tr": "plasebo etkisi"
+        },
+        {
+          "en": "placebo group",
+          "tr": "plasebo grubu"
+        }
+      ],
+      "example": {
+        "en": "Half of the participants received a placebo.",
+        "tr": "Katılımcıların yarısı plasebo aldı."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 96,
+      "approved": false
+    },
+    {
+      "id": "sag-0097",
+      "band": "alan",
+      "word": "cholesterol",
+      "pos": "noun",
+      "meanings": [
+        "kolesterol"
+      ],
+      "patterns": [
+        {
+          "en": "high cholesterol",
+          "tr": "yüksek kolesterol"
+        },
+        {
+          "en": "cholesterol levels",
+          "tr": "kolesterol düzeyleri"
+        }
+      ],
+      "example": {
+        "en": "Fatty food can raise cholesterol levels.",
+        "tr": "Yağlı yiyecekler kolesterol düzeyini yükseltebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p007"
+      ],
+      "rank": 97,
+      "approved": false
+    },
+    {
+      "id": "sag-0098",
+      "band": "alan",
+      "word": "respiratory",
+      "pos": "adjective",
+      "meanings": [
+        "solunumla ilgili",
+        "solunum"
+      ],
+      "patterns": [
+        {
+          "en": "respiratory system",
+          "tr": "solunum sistemi"
+        },
+        {
+          "en": "respiratory infection",
+          "tr": "solunum yolu enfeksiyonu"
+        }
+      ],
+      "example": {
+        "en": "Smoke irritates the respiratory system.",
+        "tr": "Duman solunum sistemini tahriş eder."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 98,
+      "approved": false
+    },
+    {
+      "id": "sag-0099",
+      "band": "alan",
+      "word": "depression",
+      "pos": "noun",
+      "meanings": [
+        "depresyon"
+      ],
+      "patterns": [
+        {
+          "en": "suffer from depression",
+          "tr": "depresyondan muzdarip olmak"
+        },
+        {
+          "en": "symptoms of depression",
+          "tr": "depresyon belirtileri"
+        }
+      ],
+      "example": {
+        "en": "Depression can make everyday tasks feel difficult.",
+        "tr": "Depresyon gündelik işleri zor hissettirebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p006"
+      ],
+      "rank": 99,
+      "approved": false
+    },
+    {
+      "id": "sag-0100",
+      "band": "alan",
+      "word": "epidemic",
+      "pos": "noun",
+      "meanings": [
+        "salgın"
+      ],
+      "patterns": [
+        {
+          "en": "an epidemic of",
+          "tr": "...salgını"
+        },
+        {
+          "en": "epidemic disease",
+          "tr": "salgın hastalık"
+        }
+      ],
+      "example": {
+        "en": "The city faced an epidemic of influenza.",
+        "tr": "Şehir bir grip salgınıyla karşılaştı."
+      },
+      "synonyms": [
+        "outbreak"
+      ],
+      "paragraphs": [
+        "sag-p004"
+      ],
+      "rank": 100,
       "approved": false
     }
   ],
@@ -851,6 +3321,477 @@
         "sag-p002-q3"
       ],
       "approved": false
+    },
+    {
+      "id": "sag-p003",
+      "order": 3,
+      "title": "Obesity and the risk of type 2 diabetes",
+      "sentences": [
+        {
+          "en": "Obesity is now considered one of the most serious health problems in many countries.",
+          "tr": "Obezite artık birçok ülkede en ciddi sağlık sorunlarından biri olarak kabul ediliyor."
+        },
+        {
+          "en": "It is closely associated with type 2 diabetes, a condition in which the body cannot use insulin properly.",
+          "tr": "Obezite, vücudun insülini düzgün kullanamadığı bir hastalık olan tip 2 diyabetle yakından ilişkilidir."
+        },
+        {
+          "en": "Excess weight appears to impair the way cells respond to this hormone, so the level of sugar in the blood rises.",
+          "tr": "Fazla kilo, hücrelerin bu hormona yanıt verme biçimini bozuyor gibi görünür; bu yüzden kandaki şeker düzeyi yükselir."
+        },
+        {
+          "en": "Genetic factors also play a role; nevertheless, diet and physical activity remain the main targets of prevention.",
+          "tr": "Genetik etkenler de rol oynar; yine de beslenme ve fiziksel etkinlik önlemenin başlıca hedefleri olmayı sürdürür."
+        },
+        {
+          "en": "Studies have shown that even a modest decrease in weight can enhance the body's response to insulin.",
+          "tr": "Araştırmalar kilodaki küçük bir azalmanın bile vücudun insüline yanıtını güçlendirebildiğini göstermiştir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0077",
+          "form": "Obesity"
+        },
+        {
+          "word": "sag-0035",
+          "form": "serious"
+        },
+        {
+          "word": "sag-0048",
+          "form": "associated"
+        },
+        {
+          "word": "sag-0078",
+          "form": "diabetes"
+        },
+        {
+          "word": "sag-0095",
+          "form": "insulin"
+        },
+        {
+          "word": "sag-0038",
+          "form": "weight"
+        },
+        {
+          "word": "sag-0057",
+          "form": "impair"
+        },
+        {
+          "word": "sag-0083",
+          "form": "cells"
+        },
+        {
+          "word": "sag-0061",
+          "form": "respond"
+        },
+        {
+          "word": "sag-0079",
+          "form": "hormone"
+        },
+        {
+          "word": "sag-0080",
+          "form": "Genetic"
+        },
+        {
+          "word": "sag-0012",
+          "form": "factors"
+        },
+        {
+          "word": "sag-0052",
+          "form": "nevertheless"
+        },
+        {
+          "word": "sag-0039",
+          "form": "diet"
+        },
+        {
+          "word": "sag-0056",
+          "form": "enhance"
+        }
+      ],
+      "questions": [
+        "sag-p003-q1",
+        "sag-p003-q2",
+        "sag-p003-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p004",
+      "order": 4,
+      "title": "How vaccines protect communities",
+      "sentences": [
+        {
+          "en": "A vaccine trains the immune system to recognise a virus or bacteria before a real infection occurs.",
+          "tr": "Aşı, gerçek bir enfeksiyon oluşmadan önce bağışıklık sistemini bir virüsü ya da bakterileri tanımaya alıştırır."
+        },
+        {
+          "en": "As a result, a vaccinated person usually develops only a mild illness or none at all.",
+          "tr": "Bunun sonucunda aşılı bir kişi genellikle yalnızca hafif bir hastalık geçirir ya da hiç hastalanmaz."
+        },
+        {
+          "en": "Vaccines also protect people who cannot receive them, such as newborn babies or patients with weak immune systems.",
+          "tr": "Aşılar, yeni doğan bebekler ya da bağışıklık sistemi zayıf hastalar gibi aşı olamayan kişileri de korur."
+        },
+        {
+          "en": "When most members of a community are immune, the virus cannot spread easily, and an epidemic becomes less likely.",
+          "tr": "Bir topluluğun üyelerinin çoğu bağışık olduğunda virüs kolayca yayılamaz ve salgın olasılığı azalır."
+        },
+        {
+          "en": "However, this protection depends on high vaccination rates; if they fall, vulnerable groups are exposed again.",
+          "tr": "Ancak bu koruma yüksek aşılama oranlarına bağlıdır; oranlar düşerse korunmasız gruplar yeniden tehlikeyle karşı karşıya kalır."
+        },
+        {
+          "en": "Public health experts therefore stress that accurate information is essential to maintain trust.",
+          "tr": "Bu nedenle halk sağlığı uzmanları güveni korumak için doğru bilginin çok önemli olduğunu vurgular."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0076",
+          "form": "vaccine"
+        },
+        {
+          "word": "sag-0020",
+          "form": "immune"
+        },
+        {
+          "word": "sag-0089",
+          "form": "virus"
+        },
+        {
+          "word": "sag-0088",
+          "form": "bacteria"
+        },
+        {
+          "word": "sag-0075",
+          "form": "infection"
+        },
+        {
+          "word": "sag-0051",
+          "form": "occurs"
+        },
+        {
+          "word": "sag-0025",
+          "form": "patients"
+        },
+        {
+          "word": "sag-0100",
+          "form": "epidemic"
+        },
+        {
+          "word": "sag-0032",
+          "form": "rates"
+        },
+        {
+          "word": "sag-0063",
+          "form": "vulnerable"
+        },
+        {
+          "word": "sag-0067",
+          "form": "essential"
+        },
+        {
+          "word": "sag-0011",
+          "form": "maintain"
+        }
+      ],
+      "questions": [
+        "sag-p004-q1",
+        "sag-p004-q2",
+        "sag-p004-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p005",
+      "order": 5,
+      "title": "The growing problem of antibiotic resistance",
+      "sentences": [
+        {
+          "en": "Antibiotics are among the most important medicines ever developed, because they kill bacteria that cause serious infections.",
+          "tr": "Antibiyotikler, ciddi enfeksiyonlara yol açan bakterileri öldürdükleri için bugüne kadar geliştirilmiş en önemli ilaçlar arasındadır."
+        },
+        {
+          "en": "However, when they are used too often or at the wrong dose, some bacteria survive and become resistant.",
+          "tr": "Ancak çok sık ya da yanlış dozda kullanıldıklarında bazı bakteriler hayatta kalır ve dirençli hale gelir."
+        },
+        {
+          "en": "These resistant strains can then spread from one patient to another, particularly in hospitals.",
+          "tr": "Bu dirençli türler daha sonra özellikle hastanelerde bir hastadan diğerine yayılabilir."
+        },
+        {
+          "en": "Consequently, infections that were once easy to treat may require longer therapy or even surgery.",
+          "tr": "Sonuç olarak, bir zamanlar kolayca tedavi edilen enfeksiyonlar daha uzun bir tedavi, hatta ameliyat gerektirebilir."
+        },
+        {
+          "en": "Experts identify several ways to slow this process: doctors should avoid prescribing antibiotics for viral illnesses, and patients should complete their treatment.",
+          "tr": "Uzmanlar bu süreci yavaşlatmanın birkaç yolunu belirtir: doktorlar viral hastalıklar için antibiyotik yazmaktan kaçınmalı, hastalar da tedavilerini tamamlamalıdır."
+        },
+        {
+          "en": "Furthermore, new drugs are needed, since few have been introduced in recent decades.",
+          "tr": "Ayrıca yeni ilaçlara ihtiyaç vardır, çünkü son on yıllarda çok az ilaç piyasaya sürülmüştür."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0087",
+          "form": "Antibiotics"
+        },
+        {
+          "word": "sag-0088",
+          "form": "bacteria"
+        },
+        {
+          "word": "sag-0023",
+          "form": "cause"
+        },
+        {
+          "word": "sag-0035",
+          "form": "serious"
+        },
+        {
+          "word": "sag-0075",
+          "form": "infections"
+        },
+        {
+          "word": "sag-0084",
+          "form": "dose"
+        },
+        {
+          "word": "sag-0045",
+          "form": "survive"
+        },
+        {
+          "word": "sag-0025",
+          "form": "patient"
+        },
+        {
+          "word": "sag-0013",
+          "form": "Consequently"
+        },
+        {
+          "word": "sag-0085",
+          "form": "therapy"
+        },
+        {
+          "word": "sag-0086",
+          "form": "surgery"
+        },
+        {
+          "word": "sag-0050",
+          "form": "identify"
+        },
+        {
+          "word": "sag-0033",
+          "form": "avoid"
+        },
+        {
+          "word": "sag-0021",
+          "form": "treatment"
+        },
+        {
+          "word": "sag-0069",
+          "form": "Furthermore"
+        }
+      ],
+      "questions": [
+        "sag-p005-q1",
+        "sag-p005-q2",
+        "sag-p005-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p006",
+      "order": 6,
+      "title": "Sleep and mental health",
+      "sentences": [
+        {
+          "en": "Sleep is often described as a basic need, yet many adults regularly get less than they require.",
+          "tr": "Uyku çoğu zaman temel bir ihtiyaç olarak tanımlanır; yine de birçok yetişkin düzenli olarak ihtiyacından daha az uyur."
+        },
+        {
+          "en": "A lack of sleep does not only cause tiredness; it can also affect mood, memory and concentration.",
+          "tr": "Uykusuzluk yalnızca yorgunluğa yol açmaz; ruh hâlini, belleği ve dikkati de etkileyebilir."
+        },
+        {
+          "en": "Researchers have found that poor sleep is common among people who suffer from depression, and the relationship appears to work in both directions.",
+          "tr": "Araştırmacılar depresyon yaşayan kişilerde kötü uykunun yaygın olduğunu ve ilişkinin iki yönlü işlediğini bulmuştur."
+        },
+        {
+          "en": "Mental health problems can disturb sleep, whereas disturbed sleep may in turn make symptoms worse.",
+          "tr": "Ruh sağlığı sorunları uykuyu bozabilir; bozulan uyku da karşılığında belirtileri kötüleştirebilir."
+        },
+        {
+          "en": "Likewise, sleep helps the brain regulate emotions and recover from daily stress.",
+          "tr": "Aynı şekilde uyku, beynin duyguları düzenlemesine ve gündelik stresten toparlanmasına yardım eder."
+        },
+        {
+          "en": "Improving sleep habits is therefore an essential part of many treatment plans.",
+          "tr": "Bu nedenle uyku alışkanlıklarını iyileştirmek birçok tedavi planının temel bir parçasıdır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0031",
+          "form": "lack"
+        },
+        {
+          "word": "sag-0022",
+          "form": "affect"
+        },
+        {
+          "word": "sag-0027",
+          "form": "suffer"
+        },
+        {
+          "word": "sag-0099",
+          "form": "depression"
+        },
+        {
+          "word": "sag-0037",
+          "form": "Mental"
+        },
+        {
+          "word": "sag-0070",
+          "form": "whereas"
+        },
+        {
+          "word": "sag-0017",
+          "form": "symptoms"
+        },
+        {
+          "word": "sag-0068",
+          "form": "Likewise"
+        },
+        {
+          "word": "sag-0065",
+          "form": "regulate"
+        },
+        {
+          "word": "sag-0028",
+          "form": "recover"
+        },
+        {
+          "word": "sag-0040",
+          "form": "habits"
+        },
+        {
+          "word": "sag-0067",
+          "form": "essential"
+        },
+        {
+          "word": "sag-0021",
+          "form": "treatment"
+        }
+      ],
+      "questions": [
+        "sag-p006-q1",
+        "sag-p006-q2",
+        "sag-p006-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p007",
+      "order": 7,
+      "title": "Lifestyle and the risk of dementia",
+      "sentences": [
+        {
+          "en": "Dementia is a group of conditions in which memory and thinking deteriorate over time.",
+          "tr": "Demans, belleğin ve düşünmenin zamanla kötüleştiği bir hastalıklar grubudur."
+        },
+        {
+          "en": "Age is the strongest risk factor, but researchers increasingly attribute part of the risk to lifestyle.",
+          "tr": "Yaş en güçlü risk etkenidir, ancak araştırmacılar riskin bir kısmını giderek daha çok yaşam tarzına bağlıyor."
+        },
+        {
+          "en": "For example, high cholesterol, smoking and a lack of exercise are associated with damage to blood vessels in the brain.",
+          "tr": "Örneğin yüksek kolesterol, sigara ve hareketsizlik beyindeki damarların zarar görmesiyle ilişkilidir."
+        },
+        {
+          "en": "Chronic inflammation may also be an underlying cause of the changes seen in brain tissue.",
+          "tr": "Kronik iltihap da beyin dokusunda görülen değişikliklerin altta yatan bir nedeni olabilir."
+        },
+        {
+          "en": "Although no treatment can yet reverse the disease, a healthy diet and regular mental activity might delay its onset.",
+          "tr": "Henüz hiçbir tedavi hastalığı geri çeviremese de sağlıklı beslenme ve düzenli zihinsel etkinlik başlangıcını geciktirebilir."
+        },
+        {
+          "en": "Moreover, such habits offer clear benefits for the heart and for general well-being.",
+          "tr": "Dahası bu tür alışkanlıkların kalp ve genel iyilik hâli için açık yararları vardır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0093",
+          "form": "Dementia"
+        },
+        {
+          "word": "sag-0073",
+          "form": "deteriorate"
+        },
+        {
+          "word": "sag-0005",
+          "form": "risk"
+        },
+        {
+          "word": "sag-0012",
+          "form": "factor"
+        },
+        {
+          "word": "sag-0072",
+          "form": "attribute"
+        },
+        {
+          "word": "sag-0097",
+          "form": "cholesterol"
+        },
+        {
+          "word": "sag-0048",
+          "form": "associated"
+        },
+        {
+          "word": "sag-0016",
+          "form": "Chronic"
+        },
+        {
+          "word": "sag-0082",
+          "form": "inflammation"
+        },
+        {
+          "word": "sag-0058",
+          "form": "underlying"
+        },
+        {
+          "word": "sag-0081",
+          "form": "tissue"
+        },
+        {
+          "word": "sag-0024",
+          "form": "disease"
+        },
+        {
+          "word": "sag-0029",
+          "form": "healthy"
+        },
+        {
+          "word": "sag-0071",
+          "form": "Moreover"
+        },
+        {
+          "word": "sag-0047",
+          "form": "benefits"
+        }
+      ],
+      "questions": [
+        "sag-p007-q1",
+        "sag-p007-q2",
+        "sag-p007-q3"
+      ],
+      "approved": false
     }
   ],
   "questions": [
@@ -951,6 +3892,251 @@
       "explanation": "'assess risk factors' risk etkenlerini değerlendirmek demektir; en yakın anlam 'evaluate'.",
       "approved": false,
       "word": "sag-0014"
+    },
+    {
+      "id": "sag-p003-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p003",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Type 2 diabetes is caused only by genetic factors.",
+        "Obesity is a rare problem in most countries.",
+        "Physical activity is less important than medication for diabetes.",
+        "Obesity is strongly linked to type 2 diabetes, but lifestyle changes can lower the risk.",
+        "Insulin has no effect on the level of sugar in the blood."
+      ],
+      "answer": 3,
+      "explanation": "Metin obezitenin tip 2 diyabetle bağlantısını açıklar ve beslenme ile fiziksel etkinliğin riski azaltabileceğini vurgular.",
+      "approved": false
+    },
+    {
+      "id": "sag-p003-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p003",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "diet has no influence on type 2 diabetes",
+        "excess weight improves the way cells respond to insulin",
+        "losing even a small amount of weight may help the body control blood sugar",
+        "genetic factors make prevention impossible",
+        "people with type 2 diabetes produce no insulin at all"
+      ],
+      "answer": 2,
+      "explanation": "Son cümleye göre küçük bir kilo kaybı bile vücudun insüline yanıtını güçlendirir; bu da kan şekerinin daha iyi kontrol edilmesi demektir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p003-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p003",
+      "text": "The word 'impair' in the passage is closest in meaning to ___.",
+      "options": [
+        "regulate",
+        "weaken",
+        "identify",
+        "enhance",
+        "measure"
+      ],
+      "answer": 1,
+      "explanation": "'impair the way cells respond' hücrelerin yanıtını bozmak, zayıflatmak anlamındadır; en yakın seçenek 'weaken'.",
+      "approved": false,
+      "word": "sag-0057"
+    },
+    {
+      "id": "sag-p004-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p004",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "Vaccines protect both individuals and communities, but only when enough people are vaccinated.",
+        "Newborn babies should receive every vaccine immediately.",
+        "Epidemics can no longer occur in modern societies.",
+        "Bacteria are not affected by the immune system.",
+        "Vaccines are more dangerous than the diseases they prevent."
+      ],
+      "answer": 0,
+      "explanation": "Metin aşının hem bireyi hem topluluğu koruduğunu, ancak bunun yüksek aşılama oranına bağlı olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p004-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p004",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "vaccinated people never become ill",
+        "patients with weak immune systems should receive extra doses",
+        "a virus spreads more easily when most people are immune",
+        "a fall in vaccination rates could put newborn babies at greater risk",
+        "trust in vaccines does not depend on information"
+      ],
+      "answer": 3,
+      "explanation": "Aşılar aşı olamayan bebekleri de korur; oranlar düşerse korunmasız gruplar yeniden açıkta kalır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p004-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p004",
+      "text": "The word 'vulnerable' in the passage is closest in meaning to ___.",
+      "options": [
+        "widely known",
+        "fully recovered",
+        "easily harmed",
+        "highly educated",
+        "well protected"
+      ],
+      "answer": 2,
+      "explanation": "'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar demektir.",
+      "approved": false,
+      "word": "sag-0063"
+    },
+    {
+      "id": "sag-p005-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p005",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Antibiotics are no longer useful in modern medicine.",
+        "Surgery is the best treatment for every infection.",
+        "The misuse of antibiotics is creating resistant bacteria, and several measures are needed to deal with this.",
+        "Viral illnesses should always be treated with antibiotics.",
+        "Resistant bacteria can only be found in hospitals."
+      ],
+      "answer": 2,
+      "explanation": "Metin antibiyotiklerin yanlış kullanımının dirence yol açtığını ve bununla mücadele için önlemler gerektiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p005-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p005",
+      "text": "The author suggests that ___.",
+      "options": [
+        "bacteria cannot spread between patients",
+        "resistant infections are easier to treat than ordinary ones",
+        "many new antibiotics have been introduced recently",
+        "patients should stop their treatment as soon as they feel better",
+        "prescribing antibiotics for viral illnesses contributes to the problem of resistance"
+      ],
+      "answer": 4,
+      "explanation": "Uzmanların önerisi viral hastalıklarda antibiyotikten kaçınmaktır; demek ki bu kullanım direnç sorununu büyütür.",
+      "approved": false
+    },
+    {
+      "id": "sag-p005-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p005",
+      "text": "The word 'survive' in the passage is closest in meaning to ___.",
+      "options": [
+        "cause pain",
+        "multiply quickly",
+        "disappear completely",
+        "stay alive",
+        "become weaker"
+      ],
+      "answer": 3,
+      "explanation": "'some bacteria survive' bazı bakterilerin hayatta kaldığını anlatır; en yakın anlam 'stay alive'.",
+      "approved": false,
+      "word": "sag-0045"
+    },
+    {
+      "id": "sag-p006-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p006",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Memory problems are always caused by stress.",
+        "Depression has no effect on sleep.",
+        "Sleep is only important for physical health.",
+        "Most adults sleep more than they need.",
+        "Sleep and mental health influence each other, so improving sleep can support treatment."
+      ],
+      "answer": 4,
+      "explanation": "Metin uyku ile ruh sağlığının birbirini etkilediğini ve uyku düzeninin tedavinin parçası olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p006-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p006",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "tiredness is the only result of poor sleep",
+        "sleep has no role in controlling emotions",
+        "treatment plans rarely consider sleep",
+        "people with depression usually sleep very well",
+        "treating sleep problems may help reduce symptoms of depression"
+      ],
+      "answer": 4,
+      "explanation": "İlişki iki yönlü olduğuna göre uyku sorunlarını gidermek depresyon belirtilerini de hafifletebilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p006-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p006",
+      "text": "The word 'regulate' in the passage is closest in meaning to ___.",
+      "options": [
+        "ignore",
+        "control",
+        "avoid",
+        "increase",
+        "measure"
+      ],
+      "answer": 1,
+      "explanation": "'regulate emotions' duyguları düzenlemek, denetlemek demektir; en yakın anlam 'control'.",
+      "approved": false,
+      "word": "sag-0065"
+    },
+    {
+      "id": "sag-p007-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p007",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "Although age is the main risk factor, lifestyle may also affect the risk of dementia.",
+        "Mental activity has no effect on memory.",
+        "Dementia can now be cured with a healthy diet.",
+        "Only older people with high cholesterol develop dementia.",
+        "Inflammation protects brain tissue from damage."
+      ],
+      "answer": 0,
+      "explanation": "Metin yaşın en güçlü etken olduğunu, ama yaşam tarzının da demans riskini etkileyebileceğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p007-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p007",
+      "text": "It can be inferred from the passage that ___.",
+      "options": [
+        "smoking protects blood vessels in the brain",
+        "treatments can already reverse dementia",
+        "researchers no longer consider age important",
+        "dementia always begins at a young age",
+        "a healthy lifestyle may lower the risk of dementia even though it cannot cure it"
+      ],
+      "answer": 4,
+      "explanation": "Metne göre tedavi hastalığı geri çeviremez, ama sağlıklı alışkanlıklar başlangıcı geciktirebilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p007-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p007",
+      "text": "The word 'deteriorate' in the passage is closest in meaning to ___.",
+      "options": [
+        "develop early",
+        "recover fully",
+        "stay the same",
+        "improve slowly",
+        "become worse"
+      ],
+      "answer": 4,
+      "explanation": "'memory and thinking deteriorate' belleğin ve düşünmenin kötüleşmesi anlamındadır; en yakın seçenek 'become worse'.",
+      "approved": false,
+      "word": "sag-0073"
     },
     {
       "id": "sag-0001-lv",

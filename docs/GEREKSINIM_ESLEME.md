@@ -60,5 +60,6 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 - **Ücretsiz 100 kelime** sıklık sırasına göre ilk 100'dür; ücretsiz kullanıcının planı yalnızca açık kelimelerden hesaplanır.
 - **3 aylık paket** birden fazla alınırsa en geç biten esas alınır.
 - **Alıştırma şıkları** kök biçimindedir; cümlede çekimli biçim geçiyorsa soru altında belirtilir.
+- **Alıştırma çeldiricileri** hedef kelimenin eş anlamlısı olamaz ve onunla ortak bir Türkçe anlam taşıyamaz (iki doğru cevabı önlemek için). Otomatik üretim yine de anlamca yakın, dilbilgisi olarak uyan bir çeldirici seçebilir (ör. "can _____ quality of life" sorusunda "affect"); bu sınırlama bilinen bir risk.
 - **Liste çalışması** (favori, zor, kişisel) tekrar takvimini değiştirmez.
 - **Bölüm ilerlemesi yüzdesi** = (öğrenildi + tanıdık) ÷ bölümdeki kelime.

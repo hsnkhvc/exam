@@ -67,6 +67,24 @@ public enum ExerciseGenerator {
         return nil
     }
 
+    /// Biri diğerinin eş anlamlısıysa ya da Türkçe anlamlarından biri ortaksa ("increase" ve "enhance":
+    /// artırmak) iki kelime aynı soruda doğru cevap ve çeldirici olamaz; ikisi de doğru olabilir.
+    static func interchangeable(_ a: Word, _ b: Word) -> Bool {
+        let aw = a.word.lowercased(), bw = b.word.lowercased()
+        if aw == bw { return true }
+        if a.synonyms.contains(where: { $0.lowercased() == bw }) || b.synonyms.contains(where: { $0.lowercased() == aw }) {
+            return true
+        }
+        let am = Set(a.meanings.map(normalizedMeaning)), bm = Set(b.meanings.map(normalizedMeaning))
+        return !am.isDisjoint(with: bm)
+    }
+
+    static func normalizedMeaning(_ m: String) -> String {
+        m.lowercased(with: Locale(identifier: "tr_TR"))
+            .replacingOccurrences(of: #"\(.*?\)"#, with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespaces)
+    }
+
     static func fillBlank(for word: Word, pool: [Word], rng: inout SeededRandom) -> Exercise? {
         // Örnek cümle, yoksa kalıplardan biri.
         let sources: [Bilingual] = [word.example] + word.patterns
@@ -74,7 +92,7 @@ public enum ExerciseGenerator {
               let range = occurrence(of: word.word, in: source.en) else { return nil }
         let inflected = String(source.en[range]).lowercased() != word.word.lowercased()
         let distractors = pool
-            .filter { $0.id != word.id && $0.partOfSpeech == word.partOfSpeech && $0.word.lowercased() != word.word.lowercased() }
+            .filter { $0.id != word.id && $0.partOfSpeech == word.partOfSpeech && !interchangeable($0, word) }
             .shuffled(using: &rng)
             .prefix(4)
             .map(\.word)
@@ -93,7 +111,8 @@ public enum ExerciseGenerator {
         guard let synonym = word.synonyms.shuffled(using: &rng).first else { return nil }
         let excluded = Set(([word.word] + word.synonyms).map { $0.lowercased() })
         let distractors = pool
-            .filter { $0.id != word.id && $0.partOfSpeech == word.partOfSpeech && !excluded.contains($0.word.lowercased()) }
+            .filter { $0.id != word.id && $0.partOfSpeech == word.partOfSpeech && !excluded.contains($0.word.lowercased())
+                && !$0.synonyms.contains(where: { $0.lowercased() == synonym.lowercased() }) }
             .shuffled(using: &rng)
             .prefix(4)
             .map(\.word)
