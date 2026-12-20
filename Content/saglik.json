@@ -503,7 +503,7 @@
     },
     {
       "id": "sag-0016",
-      "band": "alan",
+      "band": "temel",
       "word": "chronic",
       "pos": "adjective",
       "meanings": [
@@ -3691,8 +3691,8 @@
         }
       ],
       "example": {
-        "en": "Adults need about seven hours of sleep every night.",
-        "tr": "Yetişkinlerin her gece yaklaşık yedi saat uykuya ihtiyacı vardır."
+        "en": "Most adults need at least seven hours of sleep every night.",
+        "tr": "Çoğu yetişkinin her gece en az yedi saat uykuya ihtiyacı vardır."
       },
       "synonyms": [
         "rest"
@@ -6282,7 +6282,7 @@
     },
     {
       "id": "sag-0197",
-      "band": "alan",
+      "band": "temel",
       "word": "fatal",
       "pos": "adjective",
       "meanings": [
@@ -7785,7 +7785,7 @@
     },
     {
       "id": "sag-0245",
-      "band": "akademik",
+      "band": "temel",
       "word": "frequent",
       "pos": "adjective",
       "meanings": [
@@ -8108,7 +8108,7 @@
     },
     {
       "id": "sag-0255",
-      "band": "akademik",
+      "band": "temel",
       "word": "prolonged",
       "pos": "adjective",
       "meanings": [
@@ -9718,8 +9718,8 @@
         }
       ],
       "example": {
-        "en": "Green vegetables are rich in iron.",
-        "tr": "Yeşil sebzeler demir açısından zengindir."
+        "en": "Green leafy vegetables contain iron and folic acid.",
+        "tr": "Yeşil yapraklı sebzeler demir ve folik asit içerir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -12751,8 +12751,8 @@
         }
       ],
       "example": {
-        "en": "Hand washing is the best way to stop germs spreading.",
-        "tr": "El yıkamak mikropların yayılmasını önlemenin en iyi yoludur."
+        "en": "Hand washing is one of the best ways to stop germs spreading.",
+        "tr": "El yıkamak mikropların yayılmasını önlemenin en iyi yollarından biridir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -13313,8 +13313,8 @@
         }
       ],
       "example": {
-        "en": "About one in three children is overweight.",
-        "tr": "Yaklaşık her üç çocuktan biri fazla kilolu."
+        "en": "In some countries, about one in three children is overweight.",
+        "tr": "Bazı ülkelerde yaklaşık her üç çocuktan biri fazla kilolu."
       },
       "synonyms": [
         "heavy"
@@ -14764,8 +14764,8 @@
         }
       ],
       "example": {
-        "en": "Chocolate can trigger a migraine in some people.",
-        "tr": "Çikolata bazı insanlarda migreni tetikleyebilir."
+        "en": "Lack of sleep can trigger a migraine in some people.",
+        "tr": "Uykusuzluk bazı insanlarda migreni tetikleyebilir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -16982,8 +16982,8 @@
         }
       ],
       "example": {
-        "en": "Social isolation is as harmful as smoking.",
-        "tr": "Toplumsal yalnızlık sigara içmek kadar zararlıdır."
+        "en": "Some studies suggest that social isolation is as harmful as smoking.",
+        "tr": "Bazı araştırmalar toplumsal yalnızlığın sigara içmek kadar zararlı olduğunu düşündürmektedir."
       },
       "synonyms": [
         "loneliness",
@@ -17278,8 +17278,8 @@
         }
       ],
       "example": {
-        "en": "A chemical imbalance in the brain may cause depression.",
-        "tr": "Beyindeki kimyasal bir dengesizlik depresyona yol açabilir."
+        "en": "Severe vomiting can cause an imbalance of salts in the blood.",
+        "tr": "Şiddetli kusma kandaki tuzlarda dengesizliğe yol açabilir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -17353,7 +17353,7 @@
     },
     {
       "id": "sag-0552",
-      "band": "akademik",
+      "band": "temel",
       "word": "mild",
       "pos": "adjective",
       "meanings": [
@@ -17384,7 +17384,7 @@
     },
     {
       "id": "sag-0553",
-      "band": "akademik",
+      "band": "temel",
       "word": "persistent",
       "pos": "adjective",
       "meanings": [
@@ -18873,8 +18873,8 @@
           "tr": "Sonuç olarak, hareketli bireyler kalp-damar riskinde anlamlı bir azalma yaşar."
         },
         {
-          "en": "However, the benefits disappear quickly if training stops, so experts argue that the key is not intensity but consistency.",
-          "tr": "Ancak antrenman bırakılırsa yararlar hızla kaybolur; bu nedenle uzmanlar asıl önemli olanın yoğunluk değil süreklilik olduğunu savunur."
+          "en": "However, the benefits gradually fade within months if training stops, so experts argue that the key is not intensity but consistency.",
+          "tr": "Ancak antrenman bırakılırsa yararlar birkaç ay içinde yavaş yavaş kaybolur; bu nedenle uzmanlar asıl önemli olanın yoğunluk değil süreklilik olduğunu savunur."
         },
         {
           "en": "Even moderate activity, such as a daily walk, can improve fitness when it becomes part of a person's routine.",
@@ -20100,8 +20100,8 @@
           "tr": "Doktorlar düzenli kontroller önerir; bu kontrollerde kan basıncını ve kiloyu ölçerler."
         },
         {
-          "en": "A large cohort study showed that mothers who did not get sufficient sleep or lived under constant stress were more likely to have small babies.",
-          "tr": "Büyük bir kohort araştırması, yeterli uyku almayan ya da sürekli stres altında yaşayan annelerin küçük bebek doğurma olasılığının daha yüksek olduğunu gösterdi."
+          "en": "Large cohort studies suggest that mothers who did not get sufficient sleep or lived under constant stress were more likely to have small babies.",
+          "tr": "Büyük kohort araştırmaları, yeterli uyku almayan ya da sürekli stres altında yaşayan annelerin küçük bebek doğurma olasılığının daha yüksek olduğunu düşündürmektedir."
         },
         {
           "en": "Any medication should be appropriate for pregnancy, as some drugs can harm the baby.",
@@ -20476,8 +20476,8 @@
           "tr": "İzleme istasyonları kirlilik düzeylerini her saat ölçer ve bu düzeyler güvenli sınırları aştığında uyarı yapılır."
         },
         {
-          "en": "Long-term exposure also does substantial damage to the heart, because it reduces the amount of oxygen that reaches the tissues.",
-          "tr": "Uzun süreli maruz kalma kalbe de ciddi zarar verir, çünkü dokulara ulaşan oksijen miktarını azaltır."
+          "en": "Long-term exposure also does substantial damage to the heart, because it inflames the blood vessels, while carbon monoxide from traffic reduces the amount of oxygen that the blood can carry.",
+          "tr": "Uzun süreli maruz kalma kalbe de ciddi zarar verir; çünkü kan damarlarını iltihaplandırır, trafikten çıkan karbon monoksit de kanın taşıyabildiği oksijen miktarını azaltır."
         }
       ],
       "targets": [
@@ -20563,8 +20563,8 @@
           "tr": "İnsan bağırsağı trilyonlarca mikroorganizma barındırır ve bunlar birlikte sindirim sisteminin önemli bir bileşenini oluşturur."
         },
         {
-          "en": "These organisms help to break down food that the stomach cannot digest, and they promote the development of immunity.",
-          "tr": "Bu canlılar midenin sindiremediği besinleri parçalamaya yardım eder ve bağışıklığın gelişimini destekler."
+          "en": "These organisms help to break down fibre that the stomach and small intestine cannot digest, and they promote the development of immunity.",
+          "tr": "Bu canlılar midenin ve ince bağırsağın sindiremediği lifleri parçalamaya yardım eder ve bağışıklığın gelişimini destekler."
         },
         {
           "en": "Some species inhibit the growth of harmful bacteria, although the exact mechanism is still not fully understood.",
@@ -20761,8 +20761,8 @@
           "tr": "Göğse güçlü bastırmayı içeren canlandırma, yardım gelene kadar kanın dolaşmasını sağlar."
         },
         {
-          "en": "Many public places now have a defibrillator, a device that can restart the heart and facilitate recovery.",
-          "tr": "Artık birçok halka açık yerde, kalbi yeniden çalıştırabilen ve iyileşmeyi kolaylaştıran bir cihaz olan defibrilatör bulunuyor."
+          "en": "Many public places now have a defibrillator, a device that can restore a normal heart rhythm and facilitate recovery.",
+          "tr": "Artık birçok halka açık yerde, normal kalp ritmini geri getirebilen ve iyileşmeyi kolaylaştıran bir cihaz olan defibrilatör bulunuyor."
         },
         {
           "en": "In contrast to a heart attack, cardiac arrest often occurs without warning, and many victims had hypertension that was asymptomatic.",
@@ -21398,8 +21398,8 @@
           "tr": "Ancak çocukluk hastalıklarının çoğu enfeksiyonlardan kaynaklanır; aşılama programlarının bu kadar önemli olmasının nedeni budur."
         },
         {
-          "en": "Vaccines against hepatitis B and measles, for instance, have greatly reduced the number of children who die young.",
-          "tr": "Örneğin hepatit B ve kızamık aşıları genç yaşta ölen çocukların sayısını büyük ölçüde azalttı."
+          "en": "Vaccines against measles and hepatitis B, for instance, have greatly reduced the number of people who die from these infections and from liver disease.",
+          "tr": "Örneğin kızamık ve hepatit B aşıları, bu enfeksiyonlardan ve karaciğer hastalığından ölen insanların sayısını büyük ölçüde azaltmıştır."
         },
         {
           "en": "Because children grow quickly, paediatric doctors must also modify the dose of every drug according to the child's weight.",
@@ -21849,8 +21849,8 @@
           "tr": "Metabolizma hızını, yani vücudun enerjiyi ne hızla kullandığını belirleyen hormonlar salgılar."
         },
         {
-          "en": "When it produces too little, people often feel tired and cold and may become overweight even though they eat less.",
-          "tr": "Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha az yeseler bile kilo alabilirler."
+          "en": "When it produces too little, people often feel tired and cold and may become overweight even though they do not eat more.",
+          "tr": "Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha fazla yemeseler bile kilo alabilirler."
         },
         {
           "en": "When it produces too much, they tend to feel nervous, sweat heavily and lose weight.",
@@ -22589,8 +22589,8 @@
           "tr": "Bel ağrısı insanların işe gidememesinin en yaygın nedenlerinden biridir."
         },
         {
-          "en": "The spine is made up of 33 bones, each called a vertebra, with a soft disc between them that absorbs shocks.",
-          "tr": "Omurga her biri omur olarak adlandırılan 33 kemikten oluşur ve aralarında darbeleri emen yumuşak bir disk bulunur."
+          "en": "The spine is made up of 33 bones, each called a vertebra, with a soft disc between most of them that absorbs shocks.",
+          "tr": "Omurga her biri omur olarak adlandırılan 33 kemikten oluşur ve çoğunun arasında darbeleri emen yumuşak bir disk bulunur."
         },
         {
           "en": "Poor posture, sitting for hours and lifting heavy objects all put a strain on these structures.",
@@ -23226,8 +23226,8 @@
           "tr": "Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir."
         },
         {
-          "en": "Newer combinations have contributed to dramatically better survival and enable doctors to lower doses, so side effects are readily managed and are sometimes negligible.",
-          "tr": "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş ve doktorların dozları düşürmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır."
+          "en": "Newer combinations have contributed to dramatically better survival and modern anti-sickness drugs enable doctors to control nausea, so side effects are readily managed and are sometimes negligible.",
+          "tr": "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş, modern bulantı önleyici ilaçlar da doktorların bulantıyı kontrol etmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır."
         }
       ],
       "targets": [
@@ -23448,7 +23448,7 @@
         "experts recommend training as hard as possible"
       ],
       "answer": 2,
-      "explanation": "Metne göre antrenman bırakılınca yararlar hızla kaybolur; dolayısıyla koruyucu etki de azalabilir.",
+      "explanation": "Metne göre antrenman bırakılınca yararlar birkaç ay içinde kaybolur; dolayısıyla koruyucu etki de azalabilir.",
       "approved": false
     },
     {
@@ -24085,7 +24085,7 @@
         "doctors do not check weight during pregnancy"
       ],
       "answer": 0,
-      "explanation": "Sürekli stres altındaki annelerin küçük bebek doğurma olasılığı yüksektir; stresi azaltmak bebeğin normal büyümesine yardım edebilir.",
+      "explanation": "Araştırmalar sürekli stres altındaki annelerin küçük bebek doğurma olasılığının yüksek olduğunu düşündürür; stresi azaltmak bebeğin normal büyümesine yardım edebilir.",
       "approved": false
     },
     {
@@ -25007,7 +25007,7 @@
       "id": "sag-p033-q2",
       "kind": "cikarim",
       "paragraph": "sag-p033",
-      "text": "It can be inferred from the passage that a person who gains weight despite eating less ___.",
+      "text": "It can be inferred from the passage that a person who gains weight without eating more ___.",
       "options": [
         "has a thyroid that produces too much hormone",
         "does not need a blood test",
@@ -25016,7 +25016,7 @@
         "has an ideal metabolic rate"
       ],
       "answer": 2,
-      "explanation": "Az hormon üretildiğinde kişi daha az yese bile kilo alabilir.",
+      "explanation": "Az hormon üretildiğinde kişi daha fazla yemese bile kilo alabilir.",
       "approved": false
     },
     {
@@ -26099,30 +26099,14 @@
       "word": "sag-0015",
       "text": "“cardiovascular” kelimesinin anlamı nedir?",
       "options": [
-        "belirti",
         "tanı",
         "kan basıncı",
-        "kronik",
+        "bağışık",
+        "belirti",
         "kalp-damar (ile ilgili)"
       ],
       "answer": 4,
       "explanation": "cardiovascular: kalp-damar (ile ilgili)",
-      "approved": false
-    },
-    {
-      "id": "sag-0016-lv",
-      "kind": "seviye",
-      "word": "sag-0016",
-      "text": "“chronic” kelimesinin anlamı nedir?",
-      "options": [
-        "kronik",
-        "kan basıncı",
-        "kalp-damar (ile ilgili)",
-        "tanı",
-        "belirti"
-      ],
-      "answer": 0,
-      "explanation": "chronic: kronik, süregen",
       "approved": false
     },
     {
@@ -26132,10 +26116,10 @@
       "text": "“symptom” kelimesinin anlamı nedir?",
       "options": [
         "belirti",
+        "kan basıncı",
         "tanı",
-        "kronik",
         "kalp-damar (ile ilgili)",
-        "kan basıncı"
+        "bağışık"
       ],
       "answer": 0,
       "explanation": "symptom: belirti",
@@ -26147,9 +26131,9 @@
       "word": "sag-0018",
       "text": "“diagnosis” kelimesinin anlamı nedir?",
       "options": [
-        "kronik",
         "belirti",
         "kan basıncı",
+        "bağışık",
         "kalp-damar (ile ilgili)",
         "tanı"
       ],
@@ -26163,10 +26147,10 @@
       "word": "sag-0019",
       "text": "“blood pressure” kelimesinin anlamı nedir?",
       "options": [
-        "kronik",
-        "kan basıncı",
         "belirti",
+        "kan basıncı",
         "tanı",
+        "bağışık",
         "kalp-damar (ile ilgili)"
       ],
       "answer": 1,
@@ -26181,12 +26165,28 @@
       "options": [
         "kalp-damar (ile ilgili)",
         "bağışık",
-        "tanı",
-        "kronik",
-        "belirti"
+        "kan basıncı",
+        "belirti",
+        "tanı"
       ],
       "answer": 1,
       "explanation": "immune: bağışık, bağışıklıkla ilgili",
+      "approved": false
+    },
+    {
+      "id": "sag-0021-lv",
+      "kind": "seviye",
+      "word": "sag-0021",
+      "text": "“treatment” kelimesinin anlamı nedir?",
+      "options": [
+        "belirti",
+        "kan basıncı",
+        "tanı",
+        "tedavi",
+        "kalp-damar (ile ilgili)"
+      ],
+      "answer": 3,
+      "explanation": "treatment: tedavi",
       "approved": false
     }
   ]
