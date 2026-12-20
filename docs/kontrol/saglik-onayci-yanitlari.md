@@ -20,6 +20,9 @@
 | cause / diabetic / patient | isim/sıfat anlamları eklendi; cause kalıbı: a common cause of |
 | Zayıf eş anlamlılar | food, inflammation, pressure, temperature, immune, urban, rural: silindi; avoid→keep away from, dose→dosage, income→earnings, treatment→therapy, evidence→proof, mild→slight |
 
+## Paragrafsız kelimeler (karar: bağlansın)
+Paragrafta geçmeyen 91 kelimenin tamamı parti 07'deki 8 yeni paragrafla bağlandı (sag-p043–p050, 24 soru). Onay listesi: `saglik-parti-07.md`.
+
 ## Uygulanmayanlar
 - **assume**: "assume responsibility" kalıbı zaten var.
 - **40/42 başlık uyuşmazlığı**: CSV'de 42 ayrı başlık var, paragraf sayısıyla aynı; tekrar üretilemedi.
@@ -27,7 +30,6 @@
 - **water / hand / hungry / job yerine yeni kelime**: Önerilen kelimelerin çoğu (fluid, hydration, malnutrition) listede zaten var. Kimlikler kalıcı olduğundan kelime değiştirmek karara bağlı.
 
 ## Karar bekleyenler
-- Paragrafta geçmeyen 91 kelime (19'u ilk 100'de): analiz bunu izin veriyor; isteniyorsa yeni paragraflarla bağlanabilir.
 - Çok alanlı onay sütunları (Dil/Anlam/Bilimsel/...): CSV'ye eklenebilir.
 - Bant tutarlılığı (chronic/persistent, mild, frequent).
 - Sağlık iddialarının bilimsel kontrolü: alan uzmanı gerekiyor.

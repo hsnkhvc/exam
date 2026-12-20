@@ -1351,7 +1351,9 @@
         "tr": "Sigara içmek erken ölümün başlıca nedenlerindendir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 41,
       "approved": false
     },
@@ -1381,7 +1383,9 @@
       "synonyms": [
         "attention"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 42,
       "approved": false
     },
@@ -1412,7 +1416,9 @@
         "ache",
         "discomfort"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 43,
       "approved": false
     },
@@ -1443,7 +1449,9 @@
         "reduce",
         "decline"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 44,
       "approved": false
     },
@@ -1506,7 +1514,9 @@
         "damaging",
         "dangerous"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 46,
       "approved": false
     },
@@ -1605,7 +1615,9 @@
         "display",
         "show"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 49,
       "approved": false
     },
@@ -1736,7 +1748,9 @@
         "harmful",
         "negative"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 53,
       "approved": false
     },
@@ -1767,7 +1781,9 @@
         "compatible",
         "steady"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 54,
       "approved": false
     },
@@ -1798,7 +1814,9 @@
         "later",
         "following"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 55,
       "approved": false
     },
@@ -1927,7 +1945,9 @@
         "frequency",
         "extent"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 59,
       "approved": false
     },
@@ -1957,7 +1977,9 @@
         "consequence",
         "result"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 60,
       "approved": false
     },
@@ -2085,7 +2107,9 @@
         "relieve",
         "ease"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 64,
       "approved": false
     },
@@ -2148,7 +2172,9 @@
         "establish",
         "decide"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 66,
       "approved": false
     },
@@ -2411,7 +2437,9 @@
         "prone",
         "vulnerable"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 74,
       "approved": false
     },
@@ -2905,7 +2933,9 @@
         "tr": "Metabolizma yaşla birlikte yavaşlama eğilimindedir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 90,
       "approved": false
     },
@@ -2932,7 +2962,9 @@
         "tr": "Meyve zengin bir besin öğesi kaynağıdır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 91,
       "approved": false
     },
@@ -2961,7 +2993,9 @@
       "synonyms": [
         "medical"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 92,
       "approved": false
     },
@@ -3021,7 +3055,9 @@
       "synonyms": [
         "death rate"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 94,
       "approved": false
     },
@@ -3138,7 +3174,9 @@
         "tr": "Duman solunum sistemini tahriş eder."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 98,
       "approved": false
     },
@@ -3344,7 +3382,9 @@
         "tr": "Düzenli antrenman kas gücünü artırır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 105,
       "approved": false
     },
@@ -3441,7 +3481,9 @@
         "sickness",
         "disease"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 108,
       "approved": false
     },
@@ -3502,7 +3544,9 @@
       "synonyms": [
         "mend"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 110,
       "approved": false
     },
@@ -3745,7 +3789,9 @@
         "tr": "Bir hemşire hastaları iki saatte bir kontrol eder."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 118,
       "approved": false
     },
@@ -4111,7 +4157,9 @@
         "frail",
         "feeble"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 130,
       "approved": false
     },
@@ -4142,7 +4190,9 @@
         "acute",
         "intense"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 131,
       "approved": false
     },
@@ -4238,7 +4288,9 @@
         "tr": "Kötü beslenmenin birçok kronik hastalıkta payı vardır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 134,
       "approved": false
     },
@@ -4501,7 +4553,9 @@
         "acquire",
         "gain"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 142,
       "approved": false
     },
@@ -4532,7 +4586,9 @@
         "method",
         "strategy"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 143,
       "approved": false
     },
@@ -4594,7 +4650,9 @@
         "prior",
         "earlier"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 145,
       "approved": false
     },
@@ -4625,7 +4683,9 @@
         "possible",
         "likely"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 146,
       "approved": false
     },
@@ -5144,7 +5204,9 @@
         "allow",
         "permit"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 162,
       "approved": false
     },
@@ -5398,7 +5460,9 @@
         "tr": "Kemoterapi sırasında saçları döküldü."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 170,
       "approved": false
     },
@@ -6145,7 +6209,9 @@
       "synonyms": [
         "sensitivity"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 194,
       "approved": false
     },
@@ -6671,7 +6737,9 @@
         "tr": "Kanama durana kadar kesiğin üstüne bastırın."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 211,
       "approved": false
     },
@@ -6698,7 +6766,9 @@
         "tr": "Bazı çocuklar tablet yutmakta zorlanır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 212,
       "approved": false
     },
@@ -6911,7 +6981,9 @@
         "tr": "Temiz suya erişim birçok hastalığı önler."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 219,
       "approved": false
     },
@@ -6969,7 +7041,9 @@
         "tr": "Kirli su koleranın yayılmasına yol açabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 221,
       "approved": false
     },
@@ -6996,7 +7070,9 @@
         "tr": "Ateşiniz olduğunda bol su için."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 222,
       "approved": false
     },
@@ -7058,7 +7134,9 @@
         "hazardous",
         "risky"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 224,
       "approved": false
     },
@@ -7183,7 +7261,9 @@
         "tr": "Doktorlar glokom kontrolü için göz içi basıncını ölçer."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 228,
       "approved": false
     },
@@ -7211,7 +7291,9 @@
         "tr": "Normal vücut ısısı yaklaşık 37 derecedir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 229,
       "approved": false
     },
@@ -8018,7 +8100,9 @@
         "tr": "Bazı bitkisel ürünler reçeteli ilaçlarla etkileşir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 254,
       "approved": false
     },
@@ -9550,7 +9634,9 @@
         "tr": "Diş çürüğünü önlemek için dişlerinizi günde iki kez fırçalayın."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 303,
       "approved": false
     },
@@ -9881,7 +9967,9 @@
         "ill",
         "unwell"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 314,
       "approved": false
     },
@@ -10161,7 +10249,9 @@
         "stop",
         "give up"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 323,
       "approved": false
     },
@@ -10191,7 +10281,9 @@
       "synonyms": [
         "wound"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 324,
       "approved": false
     },
@@ -10218,7 +10310,9 @@
         "tr": "Küçük bir yanığı akan suyun altında soğutun."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 325,
       "approved": false
     },
@@ -10248,7 +10342,9 @@
       "synonyms": [
         "relaxation"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 326,
       "approved": false
     },
@@ -10279,7 +10375,9 @@
         "guidance",
         "recommendation"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 327,
       "approved": false
     },
@@ -10339,7 +10437,9 @@
         "ache",
         "injure"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 329,
       "approved": false
     },
@@ -10366,7 +10466,9 @@
         "tr": "Düşme yaşlı biri için çok ciddi olabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 330,
       "approved": false
     },
@@ -10880,7 +10982,9 @@
         "obtain",
         "originate"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 346,
       "approved": false
     },
@@ -11140,7 +11244,9 @@
         "insignificant",
         "minor"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 354,
       "approved": false
     },
@@ -11430,7 +11536,9 @@
         "carry out",
         "conduct"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 363,
       "approved": false
     },
@@ -11492,7 +11600,9 @@
         "at the same time",
         "concurrently"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 365,
       "approved": false
     },
@@ -12345,7 +12455,9 @@
         "tr": "Sepsis enfeksiyona karşı gelişen, hayatı tehdit eden bir tepkidir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 393,
       "approved": false
     },
@@ -12402,7 +12514,9 @@
         "tr": "Ameliyat genel anestezi altında yapıldı."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 395,
       "approved": false
     },
@@ -12460,7 +12574,9 @@
       "synonyms": [
         "chemist"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 397,
       "approved": false
     },
@@ -12518,7 +12634,9 @@
         "tr": "Antiviral ilaçlar hastalığın süresini kısaltabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 399,
       "approved": false
     },
@@ -12579,7 +12697,9 @@
         "tr": "Başınızı korumak için kask takın."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 401,
       "approved": false
     },
@@ -12635,7 +12755,9 @@
         "tr": "El yıkamak mikropların yayılmasını önlemenin en iyi yoludur."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 403,
       "approved": false
     },
@@ -12721,7 +12843,9 @@
         "tr": "Diyabetli kişilerin özel ayak bakımına ihtiyacı vardır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 406,
       "approved": false
     },
@@ -13135,7 +13259,9 @@
         "tr": "Bazı ilaçlar hastaların sürekli acıkmasına yol açar."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 420,
       "approved": false
     },
@@ -13162,7 +13288,9 @@
         "tr": "Sürekli susamak diyabet belirtisi olabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 421,
       "approved": false
     },
@@ -13255,7 +13383,9 @@
       "synonyms": [
         "unhappy"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 424,
       "approved": false
     },
@@ -13318,7 +13448,9 @@
       "synonyms": [
         "pain"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 426,
       "approved": false
     },
@@ -13348,7 +13480,9 @@
       "synonyms": [
         "painful"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 427,
       "approved": false
     },
@@ -13496,7 +13630,9 @@
         "tr": "Tedavi edilmezse glokom insanları kör edebilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 432,
       "approved": false
     },
@@ -13524,7 +13660,9 @@
         "tr": "Bazı çocuklar işitme engelli doğar."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 433,
       "approved": false
     },
@@ -13882,7 +14020,9 @@
         "obtain",
         "gain"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 444,
       "approved": false
     },
@@ -14078,7 +14218,9 @@
         "interrupt",
         "upset"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 450,
       "approved": false
     },
@@ -14434,7 +14576,9 @@
         "previous",
         "earlier"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p045"
+      ],
       "rank": 461,
       "approved": false
     },
@@ -14530,7 +14674,9 @@
         "order",
         "series"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 464,
       "approved": false
     },
@@ -15407,7 +15553,9 @@
         "tr": "Omurilik yaralanması felce yol açabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 493,
       "approved": false
     },
@@ -15737,7 +15885,9 @@
         "tr": "Gıda zehirlenmesi vakaları yazın artar."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 504,
       "approved": false
     },
@@ -16163,7 +16313,9 @@
         "tr": "Telefona eğilerek bakmak boyun ağrısına yol açabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 518,
       "approved": false
     },
@@ -16190,7 +16342,9 @@
         "tr": "Yüzücüler sık sık omuz sakatlığı yaşar."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p044"
+      ],
       "rank": 519,
       "approved": false
     },
@@ -16217,7 +16371,9 @@
         "tr": "Sert zeminde koşmak dizlere zarar verebilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 520,
       "approved": false
     },
@@ -16336,7 +16492,9 @@
         "examine",
         "test"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 524,
       "approved": false
     },
@@ -16392,7 +16550,9 @@
         "tr": "Parmaktan bir damla kan alınır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p043"
+      ],
       "rank": 526,
       "approved": false
     },
@@ -16487,7 +16647,9 @@
         "slim",
         "underweight"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p050"
+      ],
       "rank": 529,
       "approved": false
     },
@@ -16515,7 +16677,9 @@
         "tr": "Soğuk havada bebeği sıcak tutun."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 530,
       "approved": false
     },
@@ -16542,7 +16706,9 @@
         "tr": "İlacı serin ve kuru bir yerde saklayın."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 531,
       "approved": false
     },
@@ -16922,7 +17088,9 @@
         "deter",
         "dissuade"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 543,
       "approved": false
     },
@@ -17114,7 +17282,9 @@
         "tr": "Beyindeki kimyasal bir dengesizlik depresyona yol açabilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 549,
       "approved": false
     },
@@ -17175,7 +17345,9 @@
       "synonyms": [
         "inadequate"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p046"
+      ],
       "rank": 551,
       "approved": false
     },
@@ -17369,7 +17541,9 @@
         "equal",
         "comparable"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 557,
       "approved": false
     },
@@ -17400,7 +17574,9 @@
         "tendency",
         "pattern"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p049"
+      ],
       "rank": 558,
       "approved": false
     },
@@ -17618,7 +17794,9 @@
         "sharply",
         "significantly"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 565,
       "approved": false
     },
@@ -17648,7 +17826,9 @@
       "synonyms": [
         "easily"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p048"
+      ],
       "rank": 566,
       "approved": false
     },
@@ -17949,7 +18129,9 @@
         "tr": "Her şırınga yalnızca bir kez kullanılmalıdır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p047"
+      ],
       "rank": 576,
       "approved": false
     },
@@ -22590,6 +22772,650 @@
         "sag-p042-q3"
       ],
       "approved": false
+    },
+    {
+      "id": "sag-p043",
+      "order": 43,
+      "title": "First aid for everyday injuries",
+      "sentences": [
+        {
+          "en": "Most injuries at home are minor, but knowing how to respond can prevent a small accident from becoming dangerous.",
+          "tr": "Evdeki yaralanmaların çoğu küçüktür; ancak nasıl müdahale edileceğini bilmek, küçük bir kazanın tehlikeli hâle gelmesini önleyebilir."
+        },
+        {
+          "en": "If a knife slips and you injure a finger, wash the cut, press on it until it stops bleeding and cover it with a sterile dressing.",
+          "tr": "Bıçak kayar ve parmağınızı yaralarsanız kesiği yıkayın, kanama durana kadar üzerine bastırın ve steril bir pansumanla kapatın."
+        },
+        {
+          "en": "A minor burn should be held under cool running water for twenty minutes; ice can damage the skin further.",
+          "tr": "Küçük bir yanık yirmi dakika boyunca serin, akan suyun altında tutulmalıdır; buz cilde daha fazla zarar verebilir."
+        },
+        {
+          "en": "Most small wounds heal within a week or two.",
+          "tr": "Küçük yaraların çoğu bir iki hafta içinde iyileşir."
+        },
+        {
+          "en": "However, a fall that hurts the head, or leaves a knee or hand badly swollen, needs a doctor or nurse to check it.",
+          "tr": "Ancak başı acıtan ya da bir dizi veya eli ciddi biçimde şişiren bir düşmenin bir doktor veya hemşire tarafından kontrol edilmesi gerekir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0224",
+          "form": "dangerous"
+        },
+        {
+          "word": "sag-0526",
+          "form": "finger"
+        },
+        {
+          "word": "sag-0324",
+          "form": "cut"
+        },
+        {
+          "word": "sag-0211",
+          "form": "bleeding"
+        },
+        {
+          "word": "sag-0325",
+          "form": "burn"
+        },
+        {
+          "word": "sag-0110",
+          "form": "heal"
+        },
+        {
+          "word": "sag-0330",
+          "form": "fall"
+        },
+        {
+          "word": "sag-0329",
+          "form": "hurts"
+        },
+        {
+          "word": "sag-0401",
+          "form": "head"
+        },
+        {
+          "word": "sag-0520",
+          "form": "knee"
+        },
+        {
+          "word": "sag-0403",
+          "form": "hand"
+        },
+        {
+          "word": "sag-0118",
+          "form": "nurse"
+        },
+        {
+          "word": "sag-0524",
+          "form": "check"
+        }
+      ],
+      "questions": [
+        "sag-p043-q1",
+        "sag-p043-q2",
+        "sag-p043-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p044",
+      "order": 44,
+      "title": "Neck and shoulder pain at the desk",
+      "sentences": [
+        {
+          "en": "Many office workers suffer from an ache in the neck or shoulder after long hours at a computer.",
+          "tr": "Pek çok ofis çalışanı bilgisayar başında geçen uzun saatlerin ardından boyun ya da omuz ağrısı çeker."
+        },
+        {
+          "en": "Poor posture places constant strain on the muscles, which gradually become weak and sore.",
+          "tr": "Kötü duruş kaslara sürekli yük bindirir; kaslar zamanla zayıflar ve ağrır."
+        },
+        {
+          "en": "In rare cases, the pain spreads down the arm or even reaches the foot, suggesting a spinal problem that needs medical attention.",
+          "tr": "Nadir durumlarda ağrı kola yayılır, hatta ayağa kadar ulaşır; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder."
+        },
+        {
+          "en": "For most people, however, a simple combined approach works best.",
+          "tr": "Ancak çoğu insan için basit, birleşik bir yaklaşım en iyi sonucu verir."
+        },
+        {
+          "en": "The advice of physiotherapists usually includes short periods of rest, regular stretching and a better chair, measures that often alleviate symptoms within a few weeks.",
+          "tr": "Fizyoterapistlerin tavsiyesi genellikle kısa dinlenme aralıklarını, düzenli esneme hareketlerini ve daha iyi bir sandalyeyi içerir; bu önlemler belirtileri çoğu zaman birkaç hafta içinde hafifletir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0426",
+          "form": "ache"
+        },
+        {
+          "word": "sag-0518",
+          "form": "neck"
+        },
+        {
+          "word": "sag-0519",
+          "form": "shoulder"
+        },
+        {
+          "word": "sag-0105",
+          "form": "muscles"
+        },
+        {
+          "word": "sag-0130",
+          "form": "weak"
+        },
+        {
+          "word": "sag-0427",
+          "form": "sore"
+        },
+        {
+          "word": "sag-0043",
+          "form": "pain"
+        },
+        {
+          "word": "sag-0406",
+          "form": "foot"
+        },
+        {
+          "word": "sag-0493",
+          "form": "spinal"
+        },
+        {
+          "word": "sag-0143",
+          "form": "approach"
+        },
+        {
+          "word": "sag-0327",
+          "form": "advice"
+        },
+        {
+          "word": "sag-0326",
+          "form": "rest"
+        },
+        {
+          "word": "sag-0064",
+          "form": "alleviate"
+        }
+      ],
+      "questions": [
+        "sag-p044-q1",
+        "sag-p044-q2",
+        "sag-p044-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p045",
+      "order": 45,
+      "title": "Sepsis: a hidden emergency",
+      "sentences": [
+        {
+          "en": "Sepsis occurs when the body's response to an infection starts to damage its own organs.",
+          "tr": "Sepsis, vücudun bir enfeksiyona verdiği yanıtın kendi organlarına zarar vermeye başlamasıyla ortaya çıkar."
+        },
+        {
+          "en": "It can follow almost any illness, from a respiratory infection to a urinary one, and its mortality remains high: it causes millions of deaths every year.",
+          "tr": "Solunum yolu enfeksiyonundan idrar yolu enfeksiyonuna kadar hemen her hastalığın ardından gelebilir ve ölüm oranı yüksek kalmaktadır: her yıl milyonlarca ölüme neden olur."
+        },
+        {
+          "en": "Older adults, babies and people with prior health problems are especially susceptible.",
+          "tr": "Yaşlı yetişkinler, bebekler ve önceden sağlık sorunları olan kişiler buna özellikle yatkındır."
+        },
+        {
+          "en": "Because a sick patient may develop fever, confusion and rapid breathing simultaneously, clinical teams use simple scoring tools to spot severe cases early.",
+          "tr": "Hasta bir kişide ateş, bilinç bulanıklığı ve hızlı solunum aynı anda gelişebileceğinden, klinik ekipler ağır vakaları erken fark etmek için basit puanlama araçları kullanır."
+        },
+        {
+          "en": "Treatment usually begins with antibiotics, although antiviral drugs are used when a virus is responsible.",
+          "tr": "Tedavi genellikle antibiyotiklerle başlar; ancak sorumlu bir virüs olduğunda antiviral ilaçlar kullanılır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0393",
+          "form": "Sepsis"
+        },
+        {
+          "word": "sag-0108",
+          "form": "illness"
+        },
+        {
+          "word": "sag-0098",
+          "form": "respiratory"
+        },
+        {
+          "word": "sag-0094",
+          "form": "mortality"
+        },
+        {
+          "word": "sag-0041",
+          "form": "deaths"
+        },
+        {
+          "word": "sag-0461",
+          "form": "prior"
+        },
+        {
+          "word": "sag-0074",
+          "form": "susceptible"
+        },
+        {
+          "word": "sag-0314",
+          "form": "sick"
+        },
+        {
+          "word": "sag-0365",
+          "form": "simultaneously"
+        },
+        {
+          "word": "sag-0092",
+          "form": "clinical"
+        },
+        {
+          "word": "sag-0131",
+          "form": "severe"
+        },
+        {
+          "word": "sag-0399",
+          "form": "antiviral"
+        }
+      ],
+      "questions": [
+        "sag-p045-q1",
+        "sag-p045-q2",
+        "sag-p045-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p046",
+      "order": 46,
+      "title": "Water, food and summer health",
+      "sentences": [
+        {
+          "en": "In summer, warm weather increases the risk of dehydration, so people should drink water before they feel thirsty.",
+          "tr": "Yazın ılık ve sıcak hava susuz kalma riskini artırır; bu yüzden insanlar susamadan önce su içmelidir."
+        },
+        {
+          "en": "Water must also be clean: dirty water can carry harmful bacteria that cause diarrhoea.",
+          "tr": "Su aynı zamanda temiz olmalıdır: kirli su ishale yol açan zararlı bakteriler taşıyabilir."
+        },
+        {
+          "en": "Food should be stored in a cool place, because bacteria multiply quickly at high temperatures.",
+          "tr": "Yiyecekler serin bir yerde saklanmalıdır, çünkü bakteriler yüksek sıcaklıklarda hızla çoğalır."
+        },
+        {
+          "en": "Some people skip meals in the heat and do not feel hungry, but an insufficient intake of nutrients can slow metabolism and leave them tired.",
+          "tr": "Bazı insanlar sıcakta öğün atlar ve acıkmaz; ancak besin öğelerinin yetersiz alınması metabolizmayı yavaşlatıp onları yorgun bırakabilir."
+        },
+        {
+          "en": "Heavy sweating can also cause an imbalance of salts in the blood, which is why sports drinks are sometimes recommended.",
+          "tr": "Yoğun terleme kandaki tuzlarda dengesizliğe de yol açabilir; spor içeceklerinin bazen önerilmesinin nedeni budur."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0504",
+          "form": "summer"
+        },
+        {
+          "word": "sag-0530",
+          "form": "warm"
+        },
+        {
+          "word": "sag-0222",
+          "form": "water"
+        },
+        {
+          "word": "sag-0421",
+          "form": "thirsty"
+        },
+        {
+          "word": "sag-0219",
+          "form": "clean"
+        },
+        {
+          "word": "sag-0221",
+          "form": "dirty"
+        },
+        {
+          "word": "sag-0046",
+          "form": "harmful"
+        },
+        {
+          "word": "sag-0531",
+          "form": "cool"
+        },
+        {
+          "word": "sag-0420",
+          "form": "hungry"
+        },
+        {
+          "word": "sag-0551",
+          "form": "insufficient"
+        },
+        {
+          "word": "sag-0091",
+          "form": "nutrients"
+        },
+        {
+          "word": "sag-0090",
+          "form": "metabolism"
+        },
+        {
+          "word": "sag-0549",
+          "form": "imbalance"
+        }
+      ],
+      "questions": [
+        "sag-p046-q1",
+        "sag-p046-q2",
+        "sag-p046-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p047",
+      "order": 47,
+      "title": "Preparing for surgery",
+      "sentences": [
+        {
+          "en": "Before an operation, the medical team follows a careful sequence of safety checks.",
+          "tr": "Bir ameliyattan önce tıbbi ekip dikkatli bir güvenlik kontrolleri sırası izler."
+        },
+        {
+          "en": "A nurse measures blood pressure and body temperature and asks whether the patient has any allergy, especially to antibiotics or latex.",
+          "tr": "Bir hemşire kan basıncını ve vücut sıcaklığını ölçer ve hastanın özellikle antibiyotiklere ya da latekse karşı herhangi bir alerjisi olup olmadığını sorar."
+        },
+        {
+          "en": "Patients are told not to eat or swallow anything for several hours, since food in the stomach is risky under general anaesthesia.",
+          "tr": "Hastalara birkaç saat boyunca hiçbir şey yememeleri ve yutmamaları söylenir, çünkü genel anestezi altında midede yiyecek bulunması risklidir."
+        },
+        {
+          "en": "A loose tooth is also noted, as it could be damaged when a breathing tube is inserted.",
+          "tr": "Sallanan bir diş de not edilir, çünkü solunum tüpü yerleştirilirken zarar görebilir."
+        },
+        {
+          "en": "After surgery, a pharmacist prepares the medicines, which are often given by syringe, and good care in the subsequent days helps to determine the final outcome.",
+          "tr": "Ameliyattan sonra bir eczacı ilaçları hazırlar; bunlar çoğunlukla şırıngayla verilir ve sonraki günlerdeki iyi bakım nihai sonucun belirlenmesine yardımcı olur."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0464",
+          "form": "sequence"
+        },
+        {
+          "word": "sag-0228",
+          "form": "pressure"
+        },
+        {
+          "word": "sag-0229",
+          "form": "temperature"
+        },
+        {
+          "word": "sag-0194",
+          "form": "allergy"
+        },
+        {
+          "word": "sag-0212",
+          "form": "swallow"
+        },
+        {
+          "word": "sag-0395",
+          "form": "anaesthesia"
+        },
+        {
+          "word": "sag-0303",
+          "form": "tooth"
+        },
+        {
+          "word": "sag-0397",
+          "form": "pharmacist"
+        },
+        {
+          "word": "sag-0576",
+          "form": "syringe"
+        },
+        {
+          "word": "sag-0042",
+          "form": "care"
+        },
+        {
+          "word": "sag-0055",
+          "form": "subsequent"
+        },
+        {
+          "word": "sag-0066",
+          "form": "determine"
+        },
+        {
+          "word": "sag-0060",
+          "form": "outcome"
+        }
+      ],
+      "questions": [
+        "sag-p047-q1",
+        "sag-p047-q2",
+        "sag-p047-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p048",
+      "order": 48,
+      "title": "Advances in chemotherapy",
+      "sentences": [
+        {
+          "en": "For decades, chemotherapy has been a central part of cancer treatment.",
+          "tr": "Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır."
+        },
+        {
+          "en": "Many of these drugs are derived from plants; for example, one widely used medicine was first obtained from the bark of the Pacific yew tree.",
+          "tr": "Bu ilaçların çoğu bitkilerden elde edilir; örneğin yaygın kullanılan bir ilaç ilk kez Pasifik porsuk ağacının kabuğundan elde edilmiştir."
+        },
+        {
+          "en": "The drugs disrupt the division of cancer cells, but they also damage healthy cells, which explains side effects such as hair loss.",
+          "tr": "Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu da saç dökülmesi gibi yan etkileri açıklar."
+        },
+        {
+          "en": "Tumours can also acquire resistance, so patients who undertake a second course may exhibit a weaker response than in the previous one.",
+          "tr": "Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir."
+        },
+        {
+          "en": "Newer combinations have contributed to dramatically better survival and enable doctors to lower doses, so side effects are readily managed and are sometimes negligible.",
+          "tr": "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş ve doktorların dozları düşürmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0170",
+          "form": "chemotherapy"
+        },
+        {
+          "word": "sag-0346",
+          "form": "derived"
+        },
+        {
+          "word": "sag-0142",
+          "form": "obtained"
+        },
+        {
+          "word": "sag-0450",
+          "form": "disrupt"
+        },
+        {
+          "word": "sag-0444",
+          "form": "acquire"
+        },
+        {
+          "word": "sag-0363",
+          "form": "undertake"
+        },
+        {
+          "word": "sag-0049",
+          "form": "exhibit"
+        },
+        {
+          "word": "sag-0145",
+          "form": "previous"
+        },
+        {
+          "word": "sag-0134",
+          "form": "contributed"
+        },
+        {
+          "word": "sag-0565",
+          "form": "dramatically"
+        },
+        {
+          "word": "sag-0162",
+          "form": "enable"
+        },
+        {
+          "word": "sag-0566",
+          "form": "readily"
+        },
+        {
+          "word": "sag-0354",
+          "form": "negligible"
+        }
+      ],
+      "questions": [
+        "sag-p048-q1",
+        "sag-p048-q2",
+        "sag-p048-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p049",
+      "order": 49,
+      "title": "Why fewer people smoke",
+      "sentences": [
+        {
+          "en": "Over the past thirty years, the prevalence of smoking has decreased in most high-income countries.",
+          "tr": "Son otuz yılda yüksek gelirli ülkelerin çoğunda sigara içme yaygınlığı azalmıştır."
+        },
+        {
+          "en": "This trend reflects a mix of policies designed to discourage young people from starting and to help smokers quit.",
+          "tr": "Bu eğilim, gençleri başlamaktan caydırmak ve sigara içenlerin bırakmasına yardımcı olmak için tasarlanmış politikaların bir bileşimini yansıtır."
+        },
+        {
+          "en": "Higher taxes, warning labels and bans in public places have all played a role, and their effects interact: each measure strengthens the others.",
+          "tr": "Daha yüksek vergiler, uyarı etiketleri ve kamusal alanlardaki yasakların hepsi rol oynamıştır ve etkileri birbiriyle etkileşir: her önlem diğerlerini güçlendirir."
+        },
+        {
+          "en": "Researchers have also linked smoking to many adverse effects beyond lung cancer, including heart disease and stroke.",
+          "tr": "Araştırmacılar sigarayı akciğer kanserinin ötesinde kalp hastalığı ve inme dahil pek çok olumsuz etkiyle de ilişkilendirmiştir."
+        },
+        {
+          "en": "For those trying to stop, nicotine patches deliver a dose equivalent to several cigarettes, but without the toxic smoke.",
+          "tr": "Bırakmaya çalışanlar için nikotin bantları birkaç sigaraya eşdeğer bir doz verir, ancak zehirli duman olmadan."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0059",
+          "form": "prevalence"
+        },
+        {
+          "word": "sag-0044",
+          "form": "decreased"
+        },
+        {
+          "word": "sag-0558",
+          "form": "trend"
+        },
+        {
+          "word": "sag-0543",
+          "form": "discourage"
+        },
+        {
+          "word": "sag-0323",
+          "form": "quit"
+        },
+        {
+          "word": "sag-0254",
+          "form": "interact"
+        },
+        {
+          "word": "sag-0053",
+          "form": "adverse"
+        },
+        {
+          "word": "sag-0557",
+          "form": "equivalent"
+        }
+      ],
+      "questions": [
+        "sag-p049-q1",
+        "sag-p049-q2",
+        "sag-p049-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p050",
+      "order": 50,
+      "title": "Living with sight and hearing loss",
+      "sentences": [
+        {
+          "en": "Losing sight or hearing in later life is common, yet its effects on mental health are often overlooked.",
+          "tr": "İleri yaşta görme ya da işitme kaybı yaygındır; ancak ruh sağlığı üzerindeki etkileri çoğu zaman gözden kaçırılır."
+        },
+        {
+          "en": "People who become blind or deaf may stop going out, lose contact with friends and feel sad or isolated.",
+          "tr": "Kör ya da sağır hâle gelen kişiler dışarı çıkmayı bırakabilir, arkadaşlarıyla bağlarını yitirebilir ve kendilerini üzgün ya da yalnız hissedebilir."
+        },
+        {
+          "en": "Some also eat less and become thin, which raises the potential for falls and infections.",
+          "tr": "Bazıları ayrıca daha az yer ve zayıflar; bu da düşme ve enfeksiyon olasılığını artırır."
+        },
+        {
+          "en": "Studies show a consistent link between untreated hearing loss and depression.",
+          "tr": "Araştırmalar tedavi edilmemiş işitme kaybı ile depresyon arasında tutarlı bir bağlantı olduğunu göstermektedir."
+        },
+        {
+          "en": "Fortunately, hearing aids, cataract surgery and training in new skills can restore independence and improve well-being, so regular eye and hearing tests are worthwhile for older adults.",
+          "tr": "Neyse ki işitme cihazları, katarakt ameliyatı ve yeni beceriler kazandıran eğitimler bağımsızlığı geri kazandırıp iyi oluşu artırabilir; bu nedenle düzenli göz ve işitme testleri yaşlı yetişkinler için değerlidir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0432",
+          "form": "blind"
+        },
+        {
+          "word": "sag-0433",
+          "form": "deaf"
+        },
+        {
+          "word": "sag-0424",
+          "form": "sad"
+        },
+        {
+          "word": "sag-0529",
+          "form": "thin"
+        },
+        {
+          "word": "sag-0146",
+          "form": "potential"
+        },
+        {
+          "word": "sag-0054",
+          "form": "consistent"
+        }
+      ],
+      "questions": [
+        "sag-p050-q1",
+        "sag-p050-q2",
+        "sag-p050-q3"
+      ],
+      "approved": false
     }
   ],
   "questions": [
@@ -24650,6 +25476,398 @@
       "explanation": "'a premature baby' vaktinden önce, erken doğmuş bebek demektir.",
       "approved": false,
       "word": "sag-0590"
+    },
+    {
+      "id": "sag-p043-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p043",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why ice is the best treatment for injuries",
+        "why knives are dangerous at home",
+        "how hospitals train nurses",
+        "the long-term effects of burns",
+        "how to deal with common minor injuries"
+      ],
+      "answer": 4,
+      "explanation": "Metin evde sık görülen küçük yaralanmalara nasıl müdahale edileceğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p043-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p043",
+      "text": "It can be inferred from the passage that putting ice on a burn ___.",
+      "options": [
+        "is not recommended",
+        "should be done by a nurse",
+        "stops the bleeding",
+        "is better than running water",
+        "heals it within a week"
+      ],
+      "answer": 0,
+      "explanation": "Metin buzun cilde daha fazla zarar verebileceğini söyler; yani önerilmez.",
+      "approved": false
+    },
+    {
+      "id": "sag-p043-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p043",
+      "text": "The word 'heal' in the passage is closest in meaning to ___.",
+      "options": [
+        "bleed",
+        "get worse",
+        "get better",
+        "hurt",
+        "spread"
+      ],
+      "answer": 2,
+      "explanation": "'wounds heal' yaraların iyileşmesi, kapanması demektir.",
+      "approved": false,
+      "word": "sag-0110"
+    },
+    {
+      "id": "sag-p044-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p044",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how physiotherapists are trained",
+        "surgery for spinal injuries",
+        "desk-related neck and shoulder pain and how it can be managed",
+        "why computers damage the spine",
+        "the advantages of office work"
+      ],
+      "answer": 2,
+      "explanation": "Metin masa başı çalışmaya bağlı boyun ve omuz ağrısını ve bununla nasıl başa çıkılacağını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p044-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p044",
+      "text": "According to the passage, pain that reaches the foot ___.",
+      "options": [
+        "may point to a more serious problem",
+        "always disappears with rest",
+        "is completely harmless",
+        "is common among all office workers",
+        "is caused only by a poor chair"
+      ],
+      "answer": 0,
+      "explanation": "Ayağa ulaşan ağrı tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p044-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p044",
+      "text": "The word 'alleviate' in the passage is closest in meaning to ___.",
+      "options": [
+        "relieve",
+        "worsen",
+        "ignore",
+        "cause",
+        "diagnose"
+      ],
+      "answer": 0,
+      "explanation": "'alleviate symptoms' belirtileri hafifletmek demektir.",
+      "approved": false,
+      "word": "sag-0064"
+    },
+    {
+      "id": "sag-p045-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p045",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how antibiotics were discovered",
+        "what sepsis is, who is at risk and how it is treated",
+        "why babies rarely become ill",
+        "the history of scoring tools",
+        "why respiratory infections are rare"
+      ],
+      "answer": 1,
+      "explanation": "Metin sepsisin ne olduğunu, kimlerin risk altında olduğunu ve nasıl tedavi edildiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p045-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p045",
+      "text": "It can be inferred from the passage that clinical scoring tools are useful because ___.",
+      "options": [
+        "they cure viral infections",
+        "sepsis has no symptoms",
+        "recognising sepsis early is important",
+        "only babies develop sepsis",
+        "they replace antibiotics"
+      ],
+      "answer": 2,
+      "explanation": "Araçlar ağır vakaları erken fark etmek için kullanılır; demek ki erken tanı önemlidir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p045-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p045",
+      "text": "The word 'susceptible' in the passage is closest in meaning to ___.",
+      "options": [
+        "resistant",
+        "indifferent",
+        "unaware",
+        "vulnerable",
+        "immune"
+      ],
+      "answer": 3,
+      "explanation": "'especially susceptible' hastalığa özellikle yatkın, savunmasız demektir.",
+      "approved": false,
+      "word": "sag-0074"
+    },
+    {
+      "id": "sag-p046-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p046",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the benefits of skipping meals",
+        "why people sweat more in winter",
+        "why sports drinks are unhealthy",
+        "how bacteria are studied in laboratories",
+        "how hot weather affects drinking, eating and food safety"
+      ],
+      "answer": 4,
+      "explanation": "Metin sıcak havanın su içme, beslenme ve gıda güvenliği üzerindeki etkilerini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p046-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p046",
+      "text": "It can be inferred from the passage that waiting until you feel thirsty ___.",
+      "options": [
+        "prevents diarrhoea",
+        "speeds up metabolism",
+        "is the best way to stay healthy",
+        "may be too late to avoid dehydration",
+        "keeps food cool"
+      ],
+      "answer": 3,
+      "explanation": "Metin susamadan önce su içilmesini önerir; susamayı beklemek geç kalmak olabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p046-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p046",
+      "text": "The word 'insufficient' in the passage is closest in meaning to ___.",
+      "options": [
+        "not enough",
+        "excessive",
+        "healthy",
+        "regular",
+        "balanced"
+      ],
+      "answer": 0,
+      "explanation": "'insufficient intake' yetersiz alım demektir.",
+      "approved": false,
+      "word": "sag-0551"
+    },
+    {
+      "id": "sag-p047-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p047",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the history of anaesthesia",
+        "why pharmacists are more important than surgeons",
+        "the steps taken to make surgery safe",
+        "how to treat dental problems",
+        "why latex allergies are increasing"
+      ],
+      "answer": 2,
+      "explanation": "Metin ameliyatı güvenli hâle getirmek için atılan adımları anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p047-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p047",
+      "text": "It can be inferred from the passage that patients are asked not to eat before surgery because ___.",
+      "options": [
+        "pharmacists require it",
+        "food causes allergies",
+        "eating lowers blood pressure",
+        "it prevents tooth damage",
+        "an empty stomach reduces the risks of anaesthesia"
+      ],
+      "answer": 4,
+      "explanation": "Genel anestezi altında midede yiyecek bulunması risklidir; mide boş olmalıdır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p047-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p047",
+      "text": "The word 'subsequent' in the passage is closest in meaning to ___.",
+      "options": [
+        "single",
+        "difficult",
+        "early",
+        "following",
+        "previous"
+      ],
+      "answer": 3,
+      "explanation": "'the subsequent days' ameliyatı izleyen, sonraki günler demektir.",
+      "approved": false,
+      "word": "sag-0055"
+    },
+    {
+      "id": "sag-p048-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p048",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why plants cause cancer",
+        "why hair loss is permanent",
+        "how chemotherapy works and how it has improved",
+        "the history of the Pacific yew tree",
+        "why chemotherapy is no longer used"
+      ],
+      "answer": 2,
+      "explanation": "Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p048-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p048",
+      "text": "It can be inferred from the passage that a second course of chemotherapy ___.",
+      "options": [
+        "uses only plant-based drugs",
+        "always cures the cancer",
+        "is never offered to patients",
+        "may be less effective than the first",
+        "has no side effects"
+      ],
+      "answer": 3,
+      "explanation": "Tümörler direnç kazanabildiği için ikinci kürde yanıt daha zayıf olabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p048-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p048",
+      "text": "The word 'negligible' in the passage is closest in meaning to ___.",
+      "options": [
+        "very small",
+        "serious",
+        "growing",
+        "unexpected",
+        "permanent"
+      ],
+      "answer": 0,
+      "explanation": "'sometimes negligible' bazen önemsiz, çok küçük demektir.",
+      "approved": false,
+      "word": "sag-0354"
+    },
+    {
+      "id": "sag-p049-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p049",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how tobacco is produced",
+        "the reasons for the decline in smoking",
+        "the history of lung cancer research",
+        "why taxes are unpopular",
+        "why nicotine patches are dangerous"
+      ],
+      "answer": 1,
+      "explanation": "Metin sigara içmenin azalmasının nedenlerini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p049-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p049",
+      "text": "It can be inferred from the passage that a single anti-smoking measure ___.",
+      "options": [
+        "increases smoking",
+        "can replace nicotine patches",
+        "works best on its own",
+        "is more effective when combined with others",
+        "has no effect at all"
+      ],
+      "answer": 3,
+      "explanation": "Önlemlerin etkileri birbirini güçlendirir; tek bir önlem diğerleriyle birlikte daha etkilidir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p049-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p049",
+      "text": "The word 'quit' in the passage is closest in meaning to ___.",
+      "options": [
+        "continue",
+        "reduce slightly",
+        "stop",
+        "start",
+        "hide"
+      ],
+      "answer": 2,
+      "explanation": "'help smokers quit' sigara içenlerin bırakmasına yardım etmek demektir.",
+      "approved": false,
+      "word": "sag-0323"
+    },
+    {
+      "id": "sag-p050-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p050",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the effects of sight and hearing loss and how they can be reduced",
+        "why older people eat less",
+        "how hearing aids are manufactured",
+        "why cataract surgery is dangerous",
+        "the causes of blindness in children"
+      ],
+      "answer": 0,
+      "explanation": "Metin görme ve işitme kaybının etkilerini ve bunların nasıl azaltılabileceğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p050-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p050",
+      "text": "It can be inferred from the passage that treating hearing loss ___.",
+      "options": [
+        "causes depression",
+        "may help to protect mental health",
+        "is impossible in later life",
+        "makes people thin",
+        "is unnecessary for older adults"
+      ],
+      "answer": 1,
+      "explanation": "İşitme kaybı ile depresyon arasında bağlantı olduğuna göre tedavisi ruh sağlığını koruyabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p050-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p050",
+      "text": "The word 'consistent' in the passage is closest in meaning to ___.",
+      "options": [
+        "repeatedly observed",
+        "temporary",
+        "unclear",
+        "accidental",
+        "occasional"
+      ],
+      "answer": 0,
+      "explanation": "'a consistent link' araştırmalarda tekrar tekrar görülen, tutarlı bir bağlantı demektir.",
+      "approved": false,
+      "word": "sag-0054"
     },
     {
       "id": "sag-0001-lv",

@@ -1,0 +1,923 @@
+{
+ "section": "saglik",
+ "batch": "07",
+ "words": [],
+ "paragraphs": [
+  {
+   "title": "First aid for everyday injuries",
+   "sentences": [
+    [
+     "Most injuries at home are minor, but knowing how to respond can prevent a small accident from becoming dangerous.",
+     "Evdeki yaralanmaların çoğu küçüktür; ancak nasıl müdahale edileceğini bilmek, küçük bir kazanın tehlikeli hâle gelmesini önleyebilir."
+    ],
+    [
+     "If a knife slips and you injure a finger, wash the cut, press on it until it stops bleeding and cover it with a sterile dressing.",
+     "Bıçak kayar ve parmağınızı yaralarsanız kesiği yıkayın, kanama durana kadar üzerine bastırın ve steril bir pansumanla kapatın."
+    ],
+    [
+     "A minor burn should be held under cool running water for twenty minutes; ice can damage the skin further.",
+     "Küçük bir yanık yirmi dakika boyunca serin, akan suyun altında tutulmalıdır; buz cilde daha fazla zarar verebilir."
+    ],
+    [
+     "Most small wounds heal within a week or two.",
+     "Küçük yaraların çoğu bir iki hafta içinde iyileşir."
+    ],
+    [
+     "However, a fall that hurts the head, or leaves a knee or hand badly swollen, needs a doctor or nurse to check it.",
+     "Ancak başı acıtan ya da bir dizi veya eli ciddi biçimde şişiren bir düşmenin bir doktor veya hemşire tarafından kontrol edilmesi gerekir."
+    ]
+   ],
+   "targets": [
+    [
+     "dangerous",
+     "dangerous"
+    ],
+    [
+     "finger",
+     "finger"
+    ],
+    [
+     "cut",
+     "cut"
+    ],
+    [
+     "bleed",
+     "bleeding"
+    ],
+    [
+     "burn",
+     "burn"
+    ],
+    [
+     "heal",
+     "heal"
+    ],
+    [
+     "fall",
+     "fall"
+    ],
+    [
+     "hurt",
+     "hurts"
+    ],
+    [
+     "head",
+     "head"
+    ],
+    [
+     "knee",
+     "knee"
+    ],
+    [
+     "hand",
+     "hand"
+    ],
+    [
+     "nurse",
+     "nurse"
+    ],
+    [
+     "check",
+     "check"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how to deal with common minor injuries",
+      "why knives are dangerous at home",
+      "how hospitals train nurses",
+      "the long-term effects of burns",
+      "why ice is the best treatment for injuries"
+     ],
+     "answer": 0,
+     "explanation": "Metin evde sık görülen küçük yaralanmalara nasıl müdahale edileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that putting ice on a burn ___.",
+     "options": [
+      "is not recommended",
+      "heals it within a week",
+      "stops the bleeding",
+      "is better than running water",
+      "should be done by a nurse"
+     ],
+     "answer": 0,
+     "explanation": "Metin buzun cilde daha fazla zarar verebileceğini söyler; yani önerilmez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'heal' in the passage is closest in meaning to ___.",
+     "options": [
+      "get better",
+      "get worse",
+      "bleed",
+      "spread",
+      "hurt"
+     ],
+     "answer": 0,
+     "explanation": "'wounds heal' yaraların iyileşmesi, kapanması demektir.",
+     "word": "heal"
+    }
+   ]
+  },
+  {
+   "title": "Neck and shoulder pain at the desk",
+   "sentences": [
+    [
+     "Many office workers suffer from an ache in the neck or shoulder after long hours at a computer.",
+     "Pek çok ofis çalışanı bilgisayar başında geçen uzun saatlerin ardından boyun ya da omuz ağrısı çeker."
+    ],
+    [
+     "Poor posture places constant strain on the muscles, which gradually become weak and sore.",
+     "Kötü duruş kaslara sürekli yük bindirir; kaslar zamanla zayıflar ve ağrır."
+    ],
+    [
+     "In rare cases, the pain spreads down the arm or even reaches the foot, suggesting a spinal problem that needs medical attention.",
+     "Nadir durumlarda ağrı kola yayılır, hatta ayağa kadar ulaşır; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder."
+    ],
+    [
+     "For most people, however, a simple combined approach works best.",
+     "Ancak çoğu insan için basit, birleşik bir yaklaşım en iyi sonucu verir."
+    ],
+    [
+     "The advice of physiotherapists usually includes short periods of rest, regular stretching and a better chair, measures that often alleviate symptoms within a few weeks.",
+     "Fizyoterapistlerin tavsiyesi genellikle kısa dinlenme aralıklarını, düzenli esneme hareketlerini ve daha iyi bir sandalyeyi içerir; bu önlemler belirtileri çoğu zaman birkaç hafta içinde hafifletir."
+    ]
+   ],
+   "targets": [
+    [
+     "ache",
+     "ache"
+    ],
+    [
+     "neck",
+     "neck"
+    ],
+    [
+     "shoulder",
+     "shoulder"
+    ],
+    [
+     "muscle",
+     "muscles"
+    ],
+    [
+     "weak",
+     "weak"
+    ],
+    [
+     "sore",
+     "sore"
+    ],
+    [
+     "pain",
+     "pain"
+    ],
+    [
+     "foot",
+     "foot"
+    ],
+    [
+     "spinal",
+     "spinal"
+    ],
+    [
+     "approach",
+     "approach"
+    ],
+    [
+     "advice",
+     "advice"
+    ],
+    [
+     "rest",
+     "rest"
+    ],
+    [
+     "alleviate",
+     "alleviate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "desk-related neck and shoulder pain and how it can be managed",
+      "why computers damage the spine",
+      "how physiotherapists are trained",
+      "the advantages of office work",
+      "surgery for spinal injuries"
+     ],
+     "answer": 0,
+     "explanation": "Metin masa başı çalışmaya bağlı boyun ve omuz ağrısını ve bununla nasıl başa çıkılacağını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "According to the passage, pain that reaches the foot ___.",
+     "options": [
+      "may point to a more serious problem",
+      "is common among all office workers",
+      "is caused only by a poor chair",
+      "always disappears with rest",
+      "is completely harmless"
+     ],
+     "answer": 0,
+     "explanation": "Ayağa ulaşan ağrı tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'alleviate' in the passage is closest in meaning to ___.",
+     "options": [
+      "relieve",
+      "worsen",
+      "ignore",
+      "diagnose",
+      "cause"
+     ],
+     "answer": 0,
+     "explanation": "'alleviate symptoms' belirtileri hafifletmek demektir.",
+     "word": "alleviate"
+    }
+   ]
+  },
+  {
+   "title": "Sepsis: a hidden emergency",
+   "sentences": [
+    [
+     "Sepsis occurs when the body's response to an infection starts to damage its own organs.",
+     "Sepsis, vücudun bir enfeksiyona verdiği yanıtın kendi organlarına zarar vermeye başlamasıyla ortaya çıkar."
+    ],
+    [
+     "It can follow almost any illness, from a respiratory infection to a urinary one, and its mortality remains high: it causes millions of deaths every year.",
+     "Solunum yolu enfeksiyonundan idrar yolu enfeksiyonuna kadar hemen her hastalığın ardından gelebilir ve ölüm oranı yüksek kalmaktadır: her yıl milyonlarca ölüme neden olur."
+    ],
+    [
+     "Older adults, babies and people with prior health problems are especially susceptible.",
+     "Yaşlı yetişkinler, bebekler ve önceden sağlık sorunları olan kişiler buna özellikle yatkındır."
+    ],
+    [
+     "Because a sick patient may develop fever, confusion and rapid breathing simultaneously, clinical teams use simple scoring tools to spot severe cases early.",
+     "Hasta bir kişide ateş, bilinç bulanıklığı ve hızlı solunum aynı anda gelişebileceğinden, klinik ekipler ağır vakaları erken fark etmek için basit puanlama araçları kullanır."
+    ],
+    [
+     "Treatment usually begins with antibiotics, although antiviral drugs are used when a virus is responsible.",
+     "Tedavi genellikle antibiyotiklerle başlar; ancak sorumlu bir virüs olduğunda antiviral ilaçlar kullanılır."
+    ]
+   ],
+   "targets": [
+    [
+     "sepsis",
+     "Sepsis"
+    ],
+    [
+     "illness",
+     "illness"
+    ],
+    [
+     "respiratory",
+     "respiratory"
+    ],
+    [
+     "mortality",
+     "mortality"
+    ],
+    [
+     "death",
+     "deaths"
+    ],
+    [
+     "prior",
+     "prior"
+    ],
+    [
+     "susceptible",
+     "susceptible"
+    ],
+    [
+     "sick",
+     "sick"
+    ],
+    [
+     "simultaneously",
+     "simultaneously"
+    ],
+    [
+     "clinical",
+     "clinical"
+    ],
+    [
+     "severe",
+     "severe"
+    ],
+    [
+     "antiviral",
+     "antiviral"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what sepsis is, who is at risk and how it is treated",
+      "how antibiotics were discovered",
+      "why respiratory infections are rare",
+      "the history of scoring tools",
+      "why babies rarely become ill"
+     ],
+     "answer": 0,
+     "explanation": "Metin sepsisin ne olduğunu, kimlerin risk altında olduğunu ve nasıl tedavi edildiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that clinical scoring tools are useful because ___.",
+     "options": [
+      "recognising sepsis early is important",
+      "they replace antibiotics",
+      "sepsis has no symptoms",
+      "only babies develop sepsis",
+      "they cure viral infections"
+     ],
+     "answer": 0,
+     "explanation": "Araçlar ağır vakaları erken fark etmek için kullanılır; demek ki erken tanı önemlidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'susceptible' in the passage is closest in meaning to ___.",
+     "options": [
+      "vulnerable",
+      "immune",
+      "resistant",
+      "indifferent",
+      "unaware"
+     ],
+     "answer": 0,
+     "explanation": "'especially susceptible' hastalığa özellikle yatkın, savunmasız demektir.",
+     "word": "susceptible"
+    }
+   ]
+  },
+  {
+   "title": "Water, food and summer health",
+   "sentences": [
+    [
+     "In summer, warm weather increases the risk of dehydration, so people should drink water before they feel thirsty.",
+     "Yazın ılık ve sıcak hava susuz kalma riskini artırır; bu yüzden insanlar susamadan önce su içmelidir."
+    ],
+    [
+     "Water must also be clean: dirty water can carry harmful bacteria that cause diarrhoea.",
+     "Su aynı zamanda temiz olmalıdır: kirli su ishale yol açan zararlı bakteriler taşıyabilir."
+    ],
+    [
+     "Food should be stored in a cool place, because bacteria multiply quickly at high temperatures.",
+     "Yiyecekler serin bir yerde saklanmalıdır, çünkü bakteriler yüksek sıcaklıklarda hızla çoğalır."
+    ],
+    [
+     "Some people skip meals in the heat and do not feel hungry, but an insufficient intake of nutrients can slow metabolism and leave them tired.",
+     "Bazı insanlar sıcakta öğün atlar ve acıkmaz; ancak besin öğelerinin yetersiz alınması metabolizmayı yavaşlatıp onları yorgun bırakabilir."
+    ],
+    [
+     "Heavy sweating can also cause an imbalance of salts in the blood, which is why sports drinks are sometimes recommended.",
+     "Yoğun terleme kandaki tuzlarda dengesizliğe de yol açabilir; spor içeceklerinin bazen önerilmesinin nedeni budur."
+    ]
+   ],
+   "targets": [
+    [
+     "summer",
+     "summer"
+    ],
+    [
+     "warm",
+     "warm"
+    ],
+    [
+     "water",
+     "water"
+    ],
+    [
+     "thirsty",
+     "thirsty"
+    ],
+    [
+     "clean",
+     "clean"
+    ],
+    [
+     "dirty",
+     "dirty"
+    ],
+    [
+     "harmful",
+     "harmful"
+    ],
+    [
+     "cool",
+     "cool"
+    ],
+    [
+     "hungry",
+     "hungry"
+    ],
+    [
+     "insufficient",
+     "insufficient"
+    ],
+    [
+     "nutrient",
+     "nutrients"
+    ],
+    [
+     "metabolism",
+     "metabolism"
+    ],
+    [
+     "imbalance",
+     "imbalance"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how hot weather affects drinking, eating and food safety",
+      "why sports drinks are unhealthy",
+      "how bacteria are studied in laboratories",
+      "the benefits of skipping meals",
+      "why people sweat more in winter"
+     ],
+     "answer": 0,
+     "explanation": "Metin sıcak havanın su içme, beslenme ve gıda güvenliği üzerindeki etkilerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that waiting until you feel thirsty ___.",
+     "options": [
+      "may be too late to avoid dehydration",
+      "is the best way to stay healthy",
+      "prevents diarrhoea",
+      "speeds up metabolism",
+      "keeps food cool"
+     ],
+     "answer": 0,
+     "explanation": "Metin susamadan önce su içilmesini önerir; susamayı beklemek geç kalmak olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'insufficient' in the passage is closest in meaning to ___.",
+     "options": [
+      "not enough",
+      "excessive",
+      "balanced",
+      "healthy",
+      "regular"
+     ],
+     "answer": 0,
+     "explanation": "'insufficient intake' yetersiz alım demektir.",
+     "word": "insufficient"
+    }
+   ]
+  },
+  {
+   "title": "Preparing for surgery",
+   "sentences": [
+    [
+     "Before an operation, the medical team follows a careful sequence of safety checks.",
+     "Bir ameliyattan önce tıbbi ekip dikkatli bir güvenlik kontrolleri sırası izler."
+    ],
+    [
+     "A nurse measures blood pressure and body temperature and asks whether the patient has any allergy, especially to antibiotics or latex.",
+     "Bir hemşire kan basıncını ve vücut sıcaklığını ölçer ve hastanın özellikle antibiyotiklere ya da latekse karşı herhangi bir alerjisi olup olmadığını sorar."
+    ],
+    [
+     "Patients are told not to eat or swallow anything for several hours, since food in the stomach is risky under general anaesthesia.",
+     "Hastalara birkaç saat boyunca hiçbir şey yememeleri ve yutmamaları söylenir, çünkü genel anestezi altında midede yiyecek bulunması risklidir."
+    ],
+    [
+     "A loose tooth is also noted, as it could be damaged when a breathing tube is inserted.",
+     "Sallanan bir diş de not edilir, çünkü solunum tüpü yerleştirilirken zarar görebilir."
+    ],
+    [
+     "After surgery, a pharmacist prepares the medicines, which are often given by syringe, and good care in the subsequent days helps to determine the final outcome.",
+     "Ameliyattan sonra bir eczacı ilaçları hazırlar; bunlar çoğunlukla şırıngayla verilir ve sonraki günlerdeki iyi bakım nihai sonucun belirlenmesine yardımcı olur."
+    ]
+   ],
+   "targets": [
+    [
+     "sequence",
+     "sequence"
+    ],
+    [
+     "pressure",
+     "pressure"
+    ],
+    [
+     "temperature",
+     "temperature"
+    ],
+    [
+     "allergy",
+     "allergy"
+    ],
+    [
+     "swallow",
+     "swallow"
+    ],
+    [
+     "anaesthesia",
+     "anaesthesia"
+    ],
+    [
+     "tooth",
+     "tooth"
+    ],
+    [
+     "pharmacist",
+     "pharmacist"
+    ],
+    [
+     "syringe",
+     "syringe"
+    ],
+    [
+     "care",
+     "care"
+    ],
+    [
+     "subsequent",
+     "subsequent"
+    ],
+    [
+     "determine",
+     "determine"
+    ],
+    [
+     "outcome",
+     "outcome"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the steps taken to make surgery safe",
+      "the history of anaesthesia",
+      "why pharmacists are more important than surgeons",
+      "how to treat dental problems",
+      "why latex allergies are increasing"
+     ],
+     "answer": 0,
+     "explanation": "Metin ameliyatı güvenli hâle getirmek için atılan adımları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that patients are asked not to eat before surgery because ___.",
+     "options": [
+      "an empty stomach reduces the risks of anaesthesia",
+      "food causes allergies",
+      "eating lowers blood pressure",
+      "pharmacists require it",
+      "it prevents tooth damage"
+     ],
+     "answer": 0,
+     "explanation": "Genel anestezi altında midede yiyecek bulunması risklidir; mide boş olmalıdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'subsequent' in the passage is closest in meaning to ___.",
+     "options": [
+      "following",
+      "previous",
+      "early",
+      "single",
+      "difficult"
+     ],
+     "answer": 0,
+     "explanation": "'the subsequent days' ameliyatı izleyen, sonraki günler demektir.",
+     "word": "subsequent"
+    }
+   ]
+  },
+  {
+   "title": "Advances in chemotherapy",
+   "sentences": [
+    [
+     "For decades, chemotherapy has been a central part of cancer treatment.",
+     "Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır."
+    ],
+    [
+     "Many of these drugs are derived from plants; for example, one widely used medicine was first obtained from the bark of the Pacific yew tree.",
+     "Bu ilaçların çoğu bitkilerden elde edilir; örneğin yaygın kullanılan bir ilaç ilk kez Pasifik porsuk ağacının kabuğundan elde edilmiştir."
+    ],
+    [
+     "The drugs disrupt the division of cancer cells, but they also damage healthy cells, which explains side effects such as hair loss.",
+     "Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu da saç dökülmesi gibi yan etkileri açıklar."
+    ],
+    [
+     "Tumours can also acquire resistance, so patients who undertake a second course may exhibit a weaker response than in the previous one.",
+     "Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir."
+    ],
+    [
+     "Newer combinations have contributed to dramatically better survival and enable doctors to lower doses, so side effects are readily managed and are sometimes negligible.",
+     "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş ve doktorların dozları düşürmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır."
+    ]
+   ],
+   "targets": [
+    [
+     "chemotherapy",
+     "chemotherapy"
+    ],
+    [
+     "derive",
+     "derived"
+    ],
+    [
+     "obtain",
+     "obtained"
+    ],
+    [
+     "disrupt",
+     "disrupt"
+    ],
+    [
+     "acquire",
+     "acquire"
+    ],
+    [
+     "undertake",
+     "undertake"
+    ],
+    [
+     "exhibit",
+     "exhibit"
+    ],
+    [
+     "previous",
+     "previous"
+    ],
+    [
+     "contribute",
+     "contributed"
+    ],
+    [
+     "dramatically",
+     "dramatically"
+    ],
+    [
+     "enable",
+     "enable"
+    ],
+    [
+     "readily",
+     "readily"
+    ],
+    [
+     "negligible",
+     "negligible"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how chemotherapy works and how it has improved",
+      "why plants cause cancer",
+      "the history of the Pacific yew tree",
+      "why hair loss is permanent",
+      "why chemotherapy is no longer used"
+     ],
+     "answer": 0,
+     "explanation": "Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a second course of chemotherapy ___.",
+     "options": [
+      "may be less effective than the first",
+      "always cures the cancer",
+      "has no side effects",
+      "uses only plant-based drugs",
+      "is never offered to patients"
+     ],
+     "answer": 0,
+     "explanation": "Tümörler direnç kazanabildiği için ikinci kürde yanıt daha zayıf olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'negligible' in the passage is closest in meaning to ___.",
+     "options": [
+      "very small",
+      "serious",
+      "growing",
+      "unexpected",
+      "permanent"
+     ],
+     "answer": 0,
+     "explanation": "'sometimes negligible' bazen önemsiz, çok küçük demektir.",
+     "word": "negligible"
+    }
+   ]
+  },
+  {
+   "title": "Why fewer people smoke",
+   "sentences": [
+    [
+     "Over the past thirty years, the prevalence of smoking has decreased in most high-income countries.",
+     "Son otuz yılda yüksek gelirli ülkelerin çoğunda sigara içme yaygınlığı azalmıştır."
+    ],
+    [
+     "This trend reflects a mix of policies designed to discourage young people from starting and to help smokers quit.",
+     "Bu eğilim, gençleri başlamaktan caydırmak ve sigara içenlerin bırakmasına yardımcı olmak için tasarlanmış politikaların bir bileşimini yansıtır."
+    ],
+    [
+     "Higher taxes, warning labels and bans in public places have all played a role, and their effects interact: each measure strengthens the others.",
+     "Daha yüksek vergiler, uyarı etiketleri ve kamusal alanlardaki yasakların hepsi rol oynamıştır ve etkileri birbiriyle etkileşir: her önlem diğerlerini güçlendirir."
+    ],
+    [
+     "Researchers have also linked smoking to many adverse effects beyond lung cancer, including heart disease and stroke.",
+     "Araştırmacılar sigarayı akciğer kanserinin ötesinde kalp hastalığı ve inme dahil pek çok olumsuz etkiyle de ilişkilendirmiştir."
+    ],
+    [
+     "For those trying to stop, nicotine patches deliver a dose equivalent to several cigarettes, but without the toxic smoke.",
+     "Bırakmaya çalışanlar için nikotin bantları birkaç sigaraya eşdeğer bir doz verir, ancak zehirli duman olmadan."
+    ]
+   ],
+   "targets": [
+    [
+     "prevalence",
+     "prevalence"
+    ],
+    [
+     "decrease",
+     "decreased"
+    ],
+    [
+     "trend",
+     "trend"
+    ],
+    [
+     "discourage",
+     "discourage"
+    ],
+    [
+     "quit",
+     "quit"
+    ],
+    [
+     "interact",
+     "interact"
+    ],
+    [
+     "adverse",
+     "adverse"
+    ],
+    [
+     "equivalent",
+     "equivalent"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the reasons for the decline in smoking",
+      "how tobacco is produced",
+      "why taxes are unpopular",
+      "the history of lung cancer research",
+      "why nicotine patches are dangerous"
+     ],
+     "answer": 0,
+     "explanation": "Metin sigara içmenin azalmasının nedenlerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a single anti-smoking measure ___.",
+     "options": [
+      "is more effective when combined with others",
+      "works best on its own",
+      "increases smoking",
+      "has no effect at all",
+      "can replace nicotine patches"
+     ],
+     "answer": 0,
+     "explanation": "Önlemlerin etkileri birbirini güçlendirir; tek bir önlem diğerleriyle birlikte daha etkilidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'quit' in the passage is closest in meaning to ___.",
+     "options": [
+      "stop",
+      "start",
+      "continue",
+      "hide",
+      "reduce slightly"
+     ],
+     "answer": 0,
+     "explanation": "'help smokers quit' sigara içenlerin bırakmasına yardım etmek demektir.",
+     "word": "quit"
+    }
+   ]
+  },
+  {
+   "title": "Living with sight and hearing loss",
+   "sentences": [
+    [
+     "Losing sight or hearing in later life is common, yet its effects on mental health are often overlooked.",
+     "İleri yaşta görme ya da işitme kaybı yaygındır; ancak ruh sağlığı üzerindeki etkileri çoğu zaman gözden kaçırılır."
+    ],
+    [
+     "People who become blind or deaf may stop going out, lose contact with friends and feel sad or isolated.",
+     "Kör ya da sağır hâle gelen kişiler dışarı çıkmayı bırakabilir, arkadaşlarıyla bağlarını yitirebilir ve kendilerini üzgün ya da yalnız hissedebilir."
+    ],
+    [
+     "Some also eat less and become thin, which raises the potential for falls and infections.",
+     "Bazıları ayrıca daha az yer ve zayıflar; bu da düşme ve enfeksiyon olasılığını artırır."
+    ],
+    [
+     "Studies show a consistent link between untreated hearing loss and depression.",
+     "Araştırmalar tedavi edilmemiş işitme kaybı ile depresyon arasında tutarlı bir bağlantı olduğunu göstermektedir."
+    ],
+    [
+     "Fortunately, hearing aids, cataract surgery and training in new skills can restore independence and improve well-being, so regular eye and hearing tests are worthwhile for older adults.",
+     "Neyse ki işitme cihazları, katarakt ameliyatı ve yeni beceriler kazandıran eğitimler bağımsızlığı geri kazandırıp iyi oluşu artırabilir; bu nedenle düzenli göz ve işitme testleri yaşlı yetişkinler için değerlidir."
+    ]
+   ],
+   "targets": [
+    [
+     "blind",
+     "blind"
+    ],
+    [
+     "deaf",
+     "deaf"
+    ],
+    [
+     "sad",
+     "sad"
+    ],
+    [
+     "thin",
+     "thin"
+    ],
+    [
+     "potential",
+     "potential"
+    ],
+    [
+     "consistent",
+     "consistent"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the effects of sight and hearing loss and how they can be reduced",
+      "why cataract surgery is dangerous",
+      "how hearing aids are manufactured",
+      "why older people eat less",
+      "the causes of blindness in children"
+     ],
+     "answer": 0,
+     "explanation": "Metin görme ve işitme kaybının etkilerini ve bunların nasıl azaltılabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that treating hearing loss ___.",
+     "options": [
+      "may help to protect mental health",
+      "causes depression",
+      "makes people thin",
+      "is impossible in later life",
+      "is unnecessary for older adults"
+     ],
+     "answer": 0,
+     "explanation": "İşitme kaybı ile depresyon arasında bağlantı olduğuna göre tedavisi ruh sağlığını koruyabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'consistent' in the passage is closest in meaning to ___.",
+     "options": [
+      "repeatedly observed",
+      "unclear",
+      "occasional",
+      "accidental",
+      "temporary"
+     ],
+     "answer": 0,
+     "explanation": "'a consistent link' araştırmalarda tekrar tekrar görülen, tutarlı bir bağlantı demektir.",
+     "word": "consistent"
+    }
+   ]
+  }
+ ]
+}
