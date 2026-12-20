@@ -2,7 +2,7 @@ import SwiftUI
 import VocabCore
 
 /// Okuma ekranı: hedef kelimeler işaretli; kelimeye dokununca alt panel, cümleye uzun basınca
-/// Türkçe çevirisi (FR-04, T-20).
+/// Türkçe çevirisi (FR-04, T-20). Hedef dışındaki bir kelimeye dokununca kişisel listeye eklenebilir.
 struct ReadingView: View {
     @Environment(AppModel.self) private var model
     let paragraph: Paragraph
@@ -10,9 +10,18 @@ struct ReadingView: View {
     var fromPlan: Bool = false
 
     @State private var peekWord: Word?
+    @State private var addCandidate: TappedWord?
     @State private var pinnedTranslations: Set<Int> = []
 
     static let wordScheme = "akademikkelime-word"
+    static let addScheme = "akademikkelime-add"
+
+    /// Hedef dışı, dokunulan kelime ve geçtiği cümle.
+    struct TappedWord: Identifiable {
+        let id = UUID()
+        let token: TextProcessing.Token
+        let sentence: Bilingual
+    }
 
     var body: some View {
         if model.isLocked(paragraph) {
@@ -30,7 +39,7 @@ struct ReadingView: View {
                     .foregroundStyle(.secondary)
                 Text(paragraph.title)
                     .font(.title2.bold())
-                Text("Kelimeye dokun: anlamı. Cümleye uzun bas: Türkçesi.")
+                Text("Renkli kelimeye dokun: anlamı. Başka bir kelimeye dokun: listene ekle. Cümleye uzun bas: Türkçesi.")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                 VStack(alignment: .leading, spacing: 10) {
@@ -57,6 +66,10 @@ struct ReadingView: View {
                 peekWord = word
                 return .handled
             }
+            if url.scheme == Self.addScheme {
+                openOtherWord(url)
+                return .handled
+            }
             return .systemAction
         })
         .sheet(item: $peekWord) { word in
@@ -65,6 +78,11 @@ struct ReadingView: View {
             }
             .presentationDetents([.medium, .large])
             .presentationDragIndicator(.visible)
+        }
+        .sheet(item: $addCandidate) { candidate in
+            AddWordSheet(token: candidate.token, sentence: candidate.sentence)
+                .presentationDetents([.medium, .large])
+                .presentationDragIndicator(.visible)
         }
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
@@ -121,7 +139,8 @@ struct ReadingView: View {
 
     private func sentenceView(index: Int, sentence: Bilingual) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(attributed(sentence.en))
+            Text(attributed(sentence.en, index: index, personalForms: model.personalWordForms()))
+                .tint(.primary)
                 .font(.body)
                 .lineSpacing(4)
                 .fixedSize(horizontal: false, vertical: true)
@@ -155,25 +174,62 @@ struct ReadingView: View {
         }
         .accessibilityElement(children: .combine)
         .accessibilityHint("Türkçesi için uzun bas")
+        .accessibilityIdentifier("sentence-\(index)")
     }
 
-    private func attributed(_ text: String) -> AttributedString {
+    /// Hedef kelimeler renkli, kalın ve altı çizili; öteki kelimeler düz görünür ama dokunulabilir.
+    /// Kişisel listeye eklenmiş kelimelerin altı noktalı çizilir.
+    private func attributed(_ text: String, index: Int, personalForms: Set<String>) -> AttributedString {
         var result = AttributedString(text)
-        for match in Highlighter.matches(in: text, targets: paragraph.targets) {
-            let startOffset = text.distance(from: text.startIndex, to: match.range.lowerBound)
-            let length = text.distance(from: match.range.lowerBound, to: match.range.upperBound)
+        func range(_ r: Range<String.Index>) -> Range<AttributedString.Index> {
+            let startOffset = text.distance(from: text.startIndex, to: r.lowerBound)
+            let length = text.distance(from: r.lowerBound, to: r.upperBound)
             let start = result.index(result.startIndex, offsetByCharacters: startOffset)
-            let end = result.index(start, offsetByCharacters: length)
-            let range = start..<end
-            result[range].link = URL(string: "\(Self.wordScheme)://\(match.wordID)")
-            result[range].foregroundColor = .accentColor
-            result[range].font = .body.weight(.semibold)
-            result[range].underlineStyle = Text.LineStyle(pattern: .solid)
-            if match.wordID == highlightWordID {
-                result[range].backgroundColor = .yellow.opacity(0.35)
+            return start..<result.index(start, offsetByCharacters: length)
+        }
+        let targets = Highlighter.matches(in: text, targets: paragraph.targets)
+        for match in targets {
+            let r = range(match.range)
+            result[r].link = URL(string: "\(Self.wordScheme)://\(match.wordID)")
+            result[r].foregroundColor = .accentColor
+            result[r].font = .body.weight(.semibold)
+            result[r].underlineStyle = Text.LineStyle(pattern: .solid, color: .accentColor)
+            result[r].backgroundColor = match.wordID == highlightWordID ? .yellow.opacity(0.35) : .accentColor.opacity(0.10)
+        }
+        for span in Highlighter.otherWords(in: text, excluding: targets) {
+            var components = URLComponents()
+            components.scheme = Self.addScheme
+            components.host = "word"
+            components.queryItems = [URLQueryItem(name: "t", value: span.text),
+                                     URLQueryItem(name: "s", value: String(index)),
+                                     URLQueryItem(name: "p", value: span.isProperNounLike ? "1" : "0")]
+            guard let url = components.url else { continue }
+            let r = range(span.range)
+            result[r].link = url
+            result[r].foregroundColor = .primary
+            if personalForms.contains(span.text.lowercased()) {
+                result[r].underlineStyle = Text.LineStyle(pattern: .dot, color: .secondary)
             }
         }
         return result
+    }
+
+    /// Hedef dışı kelime: listemizde varsa kendi kartımız, yoksa kişisel listeye ekleme penceresi.
+    private func openOtherWord(_ url: URL) {
+        guard let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems,
+              let text = items.first(where: { $0.name == "t" })?.value,
+              let index = items.first(where: { $0.name == "s" })?.value.flatMap(Int.init),
+              paragraph.sentences.indices.contains(index) else { return }
+        let properLike = items.first(where: { $0.name == "p" })?.value == "1"
+        if !properLike {
+            let lemma = TextRecognizer.lemma(for: text, known: model.content.knownLemmas)
+            if let word = model.content.word(matching: lemma, preferring: model.activeSection) {
+                peekWord = word
+                return
+            }
+        }
+        addCandidate = TappedWord(token: TextProcessing.Token(text: properLike ? text : text.lowercased(), isProperNounLike: properLike),
+                                  sentence: paragraph.sentences[index])
     }
 }
 

@@ -7,6 +7,10 @@ public enum TextProcessing {
         /// Kısaltma ya da özel ad olabilir ("WHO", "Pfizer"); çeviri zorlanmaz (T-04).
         public var isProperNounLike: Bool
         public var id: String { text }
+        public init(text: String, isProperNounLike: Bool) {
+            self.text = text
+            self.isProperNounLike = isProperNounLike
+        }
     }
 
     /// Satır sonunda tireyle bölünmüş kelimeleri birleştirir ("cardio-" + "vascular" → "cardiovascular") (T-02).

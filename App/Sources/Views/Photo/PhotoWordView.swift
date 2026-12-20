@@ -135,11 +135,13 @@ struct PhotoWordView: View {
     }
 }
 
-/// Seçilen kelimenin kökü, kartı ya da çevirisi.
+/// Seçilen kelimenin kökü, kartı ya da çevirisi. Fotoğraftan ve paragraftan ekleme ortak kullanır.
 struct AddWordSheet: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     let token: TextProcessing.Token
+    /// Paragraftan açıldıysa kelimenin geçtiği cümle (İngilizce ve Türkçe).
+    var sentence: Bilingual? = nil
 
     @State private var lemma = ""
     @State private var meaning = ""
@@ -170,7 +172,7 @@ struct AddWordSheet: View {
     private var form: some View {
         Form {
             Section {
-                LabeledContent("Fotoğraftaki biçim", value: token.text)
+                LabeledContent(sentence == nil ? "Fotoğraftaki biçim" : "Metindeki biçim", value: token.text)
                 TextField("Kök", text: $lemma)
                     .textInputAutocapitalization(.never)
                     .autocorrectionDisabled()
@@ -189,14 +191,30 @@ struct AddWordSheet: View {
                     Text("Kısaltma ya da özel ad olabilir; anlamı boş bırakabilirsin.")
                 }
             }
+            if let sentence {
+                Section {
+                    Text(sentence.en).italic()
+                    if !sentence.tr.isEmpty {
+                        Text(sentence.tr).foregroundStyle(.secondary)
+                    }
+                } header: {
+                    Text("Geçtiği cümle")
+                } footer: {
+                    Text("Tekrar kartında örnek olarak görünür.")
+                }
+            }
             Section {
-                Button(saved ? "Eklendi" : "Listeme ve tekrara ekle") {
+                let alreadyAdded = model.personalWord(lemma: lemma) != nil
+                Button(saved ? "Eklendi" : alreadyAdded ? "Listende zaten var" : "Listeme ve tekrara ekle") {
                     model.addPersonalWord(text: token.text, lemma: lemma.trimmingCharacters(in: .whitespaces),
-                                          meaning: meaning.trimmingCharacters(in: .whitespacesAndNewlines))
+                                          meaning: meaning.trimmingCharacters(in: .whitespacesAndNewlines),
+                                          source: sentence == nil ? "fotograf" : "paragraf",
+                                          sentence: sentence)
                     saved = true
                     dismiss()
                 }
-                .disabled(lemma.trimmingCharacters(in: .whitespaces).isEmpty || saved)
+                .disabled(lemma.trimmingCharacters(in: .whitespaces).isEmpty || saved || alreadyAdded)
+                .accessibilityIdentifier("add-personal-word")
             }
         }
         .navigationTitle(lemma)

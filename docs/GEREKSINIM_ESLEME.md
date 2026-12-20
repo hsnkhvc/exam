@@ -18,6 +18,7 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 | FR-09 Favori ve zor | `WordProgress.isFavorite/isHard`, iki Bilmiyorum → zor, `ListStudyView` | `SpacedRepetitionTests.testTwoAgainsMakeHard` |
 | FR-10 Telaffuz | `Speaker` (AVSpeechSynthesizer, en-US) | — |
 | FR-11 Fotoğraftan kelime | `TextRecognizer` (Vision, NaturalLanguage), `TextProcessing`, `Lemmatizer`, `PhotoWordView`, `AddWordSheet` (iOS 18 / 17.4 / eski) | `TextProcessingTests` |
+| FR-11b Paragraftan kelime | `ReadingView` (hedef dışı kelimeler dokunulabilir), `Highlighter.otherWords`, `AddWordSheet` (geçtiği cümleyle), `PersonalWord.context` | `TextProcessingTests.testOtherWordsSkipTargets`, UI testi 05b |
 | FR-12 Çevrimdışı | İçerik `Content/` klasöründe pakette; ağ yalnızca iCloud, StoreKit, çeviri dil paketi için | CI: paket içeriği kontrolü |
 | FR-13 Geri sayım | `Countdown`, `TodayView` (sınav geçti uyarısı) | `DayTests.testCountdown` |
 | FR-14 Widget | `Widget/Sources/PlanWidget.swift`, `WidgetSnapshot`, `WidgetBridge`, `DeepLink` | `AccessAndSyncTests` |

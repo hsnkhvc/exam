@@ -58,6 +58,7 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | FR-09 | Favori ve zor kelimeler | Her kartta yıldız düğmesi favoriye ekler. Tekrarda iki kez Bilmiyorum denen kelime zor kelimelere kendiliğinden eklenir. İki liste ayrı çalışılabilir. |
 | FR-10 | Telaffuz | Kelime, kalıp ve cümle İngilizce sesle, internet olmadan okunur (AVSpeechSynthesizer). |
 | FR-11 | Fotoğraftan kelime ekleme | Kamera ya da galeriden fotoğraf alınır; metin cihazda tanınır (Vision) ve kelimeler dokunulabilir olur. Seçilen kelime köküne indirilir (NaturalLanguage) ve kullanıcı kökü düzeltebilir. Kelime listemizdeyse kartı açılır. Değilse iOS 18’de cihaz içi çeviri, iOS 17.4–17.x’te Apple’ın çeviri penceresi açılır; daha eskide anlamı kullanıcı yazar. Kelime kişisel listeye ve tekrara girer. Fotoğraf saklanmaz. |
+| FR-11b | Paragraftan kelime ekleme (sonradan eklendi) | Okuma ekranında hedef dışındaki her kelimeye dokunulabilir. Kelime listemizdeyse kartı açılır; değilse FR-11’deki ekleme penceresi açılır. Kelimenin geçtiği cümle ve Türkçesi saklanır ve tekrar kartında örnek olarak görünür. Listeye eklenmiş kelimelerin altı paragrafta noktalı çizilir; aynı kök iki kez eklenmez. |
 | FR-12 | Çevrimdışı çalışma | Bütün içerik uygulama paketindedir. İnternet yokken iCloud eşitleme ve satın alma dışındaki bütün işlevler çalışır. |
 | FR-13 | Sınav geri sayımı | Bugün ekranında sınava kalan gün görünür. Sınav tarihi geçince yeni sınav seçmek önerilir. |
 | FR-14 | Ana ekran widget’ı | Küçük boy kalan günü ve bugünkü planın tamamlanma oranını, orta boy günün kelimesini, bir kalıbını ve bekleyen tekrar sayısını gösterir. Dokununca ilgili ekran açılır. |
@@ -77,7 +78,7 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | Paragraf | id, bölüm, başlık, cümleler (İngilizce + Türkçe), hedef kelimeler, sorular | Uygulama paketi |
 | Soru | id, tür (ana fikir / çıkarım / bağlam / seviye), paragraf ya da kelime, soru metni, 5 şık, doğru şık, Türkçe açıklama | Uygulama paketi |
 | Kelime ilerlemesi | kelime id, durum (yeni / tanıdık / öğreniliyor / öğrenildi), aralık basamağı, sonraki tekrar tarihi, yanlış sayısı, favori, zor, son güncelleme | Cihaz + iCloud |
-| Kişisel kelime | id, kelime, kök, Türkçe anlam, kaynak (fotoğraf), eklenme tarihi | Cihaz + iCloud |
+| Kişisel kelime | id, kelime, kök, Türkçe anlam, kaynak (fotoğraf ya da paragraf), geçtiği cümle ve Türkçesi, eklenme tarihi | Cihaz + iCloud |
 | Paragraf ilerlemesi | paragraf id, okundu tarihi, soru yanıtları ve doğru sayısı | Cihaz + iCloud |
 | Kullanıcı ayarları | aktif bölüm, sınav tarihi, seviye, seri, son tamamlanan gün, hatırlatma saati | Cihaz + iCloud |
 | Günlük plan | tarih, yeni kelime ve tekrar hedefi, seçilen paragraf ve sorular, tamamlanan maddeler | Yalnızca cihaz; her gün yeniden hesaplanır |

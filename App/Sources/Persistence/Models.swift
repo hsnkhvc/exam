@@ -43,15 +43,18 @@ final class WordProgress {
     var isPersonal: Bool { wordID.hasPrefix("p-") }
 }
 
-/// Fotoğraftan eklenen kişisel kelime (FR-11). Fotoğraf saklanmaz.
+/// Fotoğraftan ya da paragraftan eklenen kişisel kelime (FR-11). Fotoğraf saklanmaz.
 @Model
 final class PersonalWord {
     var uid: String = UUID().uuidString
     var text: String = ""
     var lemma: String = ""
     var meaning: String = ""
-    var source: String = "fotograf"
+    var source: String = "fotograf"   // "fotograf" ya da "paragraf"
     var section: String = ""
+    /// Paragraftan eklendiyse kelimenin geçtiği cümle ve Türkçesi; tekrar kartında örnek olarak gösterilir.
+    var context: String = ""
+    var contextTranslation: String = ""
     var addedAt: Date = Date()
     var updatedAt: Date = Date()
 

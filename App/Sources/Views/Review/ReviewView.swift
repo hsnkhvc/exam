@@ -65,7 +65,9 @@ struct ReviewView: View {
                     if let example = item.example {
                         VStack(spacing: 4) {
                             Text(example.en).italic()
-                            Text(example.tr).font(.callout).foregroundStyle(.secondary)
+                            if !example.tr.isEmpty {
+                                Text(example.tr).font(.callout).foregroundStyle(.secondary)
+                            }
                         }
                         .multilineTextAlignment(.center)
                         .padding(.top, 4)

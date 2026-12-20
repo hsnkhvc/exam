@@ -102,7 +102,7 @@ struct WordListsView: View {
         if words.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 Text("Henüz kişisel kelimen yok.")
-                Text("Kitaptan ya da makaleden bir sayfanın fotoğrafını çek, bilmediğin kelimeye dokun; kelime listene ve tekrara girsin.")
+                Text("Paragraf okurken bilmediğin kelimeye dokun ya da kitaptan bir sayfanın fotoğrafını çek; kelime listene ve tekrara girsin.")
                     .foregroundStyle(.secondary)
                 Button("Fotoğraftan ekle") { showPhoto = true }
             }

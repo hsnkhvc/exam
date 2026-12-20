@@ -51,4 +51,19 @@ final class TextProcessingTests: XCTestCase {
         XCTAssertEqual(m.map(\.wordID), ["bp", "r", "r"])
         XCTAssertEqual(String(s[m[0].range]), "blood pressure")
     }
+
+    func testOtherWordsSkipTargets() {
+        let s = "High blood pressure raises the WHO estimate of children's risk, as Pfizer's long-term data show."
+        let targets = [TargetWord(wordID: "bp", form: "blood pressure"), TargetWord(wordID: "r", form: "risk")]
+        let spans = Highlighter.otherWords(in: s, excluding: Highlighter.matches(in: s, targets: targets))
+        let texts = spans.map(\.text)
+        XCTAssertEqual(texts, ["High", "raises", "the", "WHO", "estimate", "of", "children", "as", "Pfizer", "long-term", "data", "show"])
+        XCTAssertFalse(texts.contains("blood") || texts.contains("pressure") || texts.contains("risk"))
+        XCTAssertEqual(spans.first?.isProperNounLike, false)       // cümle başı
+        XCTAssertEqual(spans.first { $0.text == "WHO" }?.isProperNounLike, true)
+        XCTAssertEqual(spans.first { $0.text == "Pfizer" }?.isProperNounLike, true)
+        XCTAssertEqual(spans.first { $0.text == "estimate" }?.isProperNounLike, false)
+        for span in spans { XCTAssertEqual(String(s[span.range]), span.text) }
+    }
 }
+

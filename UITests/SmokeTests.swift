@@ -63,6 +63,18 @@ final class SmokeTests: XCTestCase {
         tap(app.buttons.containing(NSPredicate(format: "label CONTAINS '1 paragraf oku'")).firstMatch, "Paragraf satırı")
         XCTAssertTrue(app.staticTexts["HEALTH SCIENCES · READING 01"].waitForExistence(timeout: 10))
         shot("05-paragraf")
+
+        // Hedef dışı kelimeye dokununca kişisel listeye ekleme penceresi (ilk kelime: "There").
+        let sentence = app.descendants(matching: .any)["sentence-0"]
+        if sentence.waitForExistence(timeout: 3) {
+            sentence.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: 0.15)).tap()
+            if app.buttons["add-personal-word"].waitForExistence(timeout: 5) {
+                shot("05b-kelime-ekle")
+                tap(app.buttons["Kapat"], "Ekleme penceresini kapat")
+            } else {
+                print("Paragraftan kelime ekleme penceresi açılmadı (dokunuş kelimeye denk gelmemiş olabilir).")
+            }
+        }
         let chip = app.buttons["peek-evidence"]
         if !chip.waitForExistence(timeout: 3) || !chip.isHittable { app.swipeUp() }
         let start = Date()

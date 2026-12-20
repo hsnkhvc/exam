@@ -232,7 +232,9 @@ final class AppModel {
             if let pw = try? context.fetch(FetchDescriptor<PersonalWord>(predicate: #Predicate { $0.uid == uid })).first {
                 return ReviewItem(id: progressID, front: pw.lemma, pattern: nil,
                                   meaning: pw.meaning.isEmpty ? "(anlam girilmedi)" : pw.meaning,
-                                  patternTranslation: nil, example: nil, wordID: nil)
+                                  patternTranslation: nil,
+                                  example: pw.context.isEmpty ? nil : Bilingual(en: pw.context, tr: pw.contextTranslation),
+                                  wordID: nil)
             }
         }
         return nil
@@ -266,9 +268,32 @@ final class AppModel {
         return (try? context.fetch(FetchDescriptor<PersonalWord>(sortBy: [SortDescriptor(\.addedAt, order: .reverse)]))) ?? []
     }
 
-    /// Fotoğraftan eklenen kelime kişisel listeye ve tekrara girer (FR-11).
-    func addPersonalWord(text: String, lemma: String, meaning: String) {
+    /// Kişisel listede bu kökte bir kelime var mı (aynı kelime iki kez eklenmesin).
+    func personalWord(lemma: String) -> PersonalWord? {
+        let key = lemma.lowercased().trimmingCharacters(in: .whitespaces)
+        guard !key.isEmpty else { return nil }
+        return personalWords().first { $0.lemma.lowercased() == key }
+    }
+
+    /// Kişisel listedeki kelimelerin metindeki biçimleri ve kökleri (paragrafta işaretlemek için).
+    func personalWordForms() -> Set<String> {
+        var forms = Set<String>()
+        for pw in personalWords() {
+            forms.insert(pw.lemma.lowercased())
+            forms.insert(pw.text.lowercased())
+        }
+        return forms
+    }
+
+    /// Fotoğraftan ya da paragraftan eklenen kelime kişisel listeye ve tekrara girer (FR-11).
+    func addPersonalWord(text: String, lemma: String, meaning: String,
+                         source: String = "fotograf", sentence: Bilingual? = nil) {
         let pw = PersonalWord(text: text, lemma: lemma, meaning: meaning, section: activeSection.rawValue)
+        pw.source = source
+        if let sentence {
+            pw.context = sentence.en
+            pw.contextTranslation = sentence.tr
+        }
         context.insert(pw)
         let progress = WordProgress(wordID: pw.progressID, section: "")
         progress.srs = SpacedRepetition.introduce(.new, today: today)
