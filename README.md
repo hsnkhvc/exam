@@ -73,8 +73,10 @@ Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` al
 
 Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
 
-Depodaki içerik: **YÖKDİL Sağlık** yedi partisi tamam (600 kelime, 50 paragraf, 150 anlama sorusu; her kelime en az bir paragrafta geçiyor); diğer üç bölümde tohum
-içerik var (21–24 kelime, 2 paragraf). Her bölümde 20 seviye sorusu var. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
+Depodaki içerik dört bölümde de hedef sayıya ulaştı: **YÖKDİL Sağlık** 600 kelime, 50 paragraf, 150 anlama sorusu (parti 01–07);
+**YÖKDİL Fen** 600 kelime, 43 paragraf, 129 anlama (parti 01–06); **YÖKDİL Sosyal** 600 kelime, 44 paragraf, 132 anlama (parti 01–07);
+**Genel YDS** 1.000 kelime, 40 paragraf, 120 anlama (parti 01–06; 554 kelime paragrafta geçiyor, kalanlar örnek cümle ve iki kalıpla).
+Her bölümde 20 seviye sorusu var. Toplam 2.800 kelime / 177 paragraf / 531 anlama / 80 seviye sorusu (hedef 2.800 / 160 / 480 / 80);
 ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 
 ## Yer tutucular (yayından önce değişmeli)

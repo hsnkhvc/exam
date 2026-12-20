@@ -1,0 +1,6304 @@
+{
+ "section": "yds",
+ "batch": "06",
+ "words": [
+  {
+   "band": "temel",
+   "word": "coffee",
+   "pos": "noun",
+   "meanings": [
+    "kahve"
+   ],
+   "patterns": [
+    [
+     "a cup of coffee",
+     "bir fincan kahve"
+    ],
+    [
+     "strong coffee",
+     "sert kahve"
+    ]
+   ],
+   "example": [
+    "He drinks two cups of coffee every morning.",
+    "Her sabah iki fincan kahve içiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "coffeehouse",
+   "pos": "noun",
+   "meanings": [
+    "kahvehane"
+   ],
+   "patterns": [
+    [
+     "a traditional coffeehouse",
+     "geleneksel bir kahvehane"
+    ],
+    [
+     "coffeehouse culture",
+     "kahvehane kültürü"
+    ]
+   ],
+   "example": [
+    "The old coffeehouse is still popular with locals.",
+    "Eski kahvehane yerli halk arasında hâlâ popüler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "gather",
+   "pos": "verb",
+   "meanings": [
+    "toplanmak",
+    "bir araya gelmek"
+   ],
+   "patterns": [
+    [
+     "gather together",
+     "bir araya gelmek"
+    ],
+    [
+     "gather information",
+     "bilgi toplamak"
+    ]
+   ],
+   "example": [
+    "Crowds gathered in the square.",
+    "Kalabalıklar meydanda toplandı."
+   ],
+   "synonyms": [
+    "assemble"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "discuss",
+   "pos": "verb",
+   "meanings": [
+    "tartışmak",
+    "görüşmek"
+   ],
+   "patterns": [
+    [
+     "discuss a problem",
+     "bir sorunu tartışmak"
+    ],
+    [
+     "discuss in detail",
+     "ayrıntılı görüşmek"
+    ]
+   ],
+   "example": [
+    "We need to discuss the plan.",
+    "Planı görüşmemiz gerekiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "politics",
+   "pos": "noun",
+   "meanings": [
+    "siyaset"
+   ],
+   "patterns": [
+    [
+     "local politics",
+     "yerel siyaset"
+    ],
+    [
+     "talk politics",
+     "siyaset konuşmak"
+    ]
+   ],
+   "example": [
+    "She is not interested in politics.",
+    "Siyasetle ilgilenmiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "gossip",
+   "pos": "noun",
+   "meanings": [
+    "dedikodu"
+   ],
+   "patterns": [
+    [
+     "spread gossip",
+     "dedikodu yaymak"
+    ],
+    [
+     "local gossip",
+     "mahalle dedikoduları"
+    ]
+   ],
+   "example": [
+    "The village was full of gossip.",
+    "Köy dedikodu doluydu."
+   ],
+   "synonyms": [
+    "rumour"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "authorities",
+   "pos": "noun",
+   "meanings": [
+    "yetkililer",
+    "makamlar"
+   ],
+   "patterns": [
+    [
+     "the local authorities",
+     "yerel yetkililer"
+    ],
+    [
+     "the authorities warned",
+     "yetkililer uyardı"
+    ]
+   ],
+   "example": [
+    "The authorities closed the road.",
+    "Yetkililer yolu kapattı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "suspicious",
+   "pos": "adjective",
+   "meanings": [
+    "kuşkulu",
+    "şüpheli"
+   ],
+   "patterns": [
+    [
+     "suspicious of",
+     "...den kuşkulanan"
+    ],
+    [
+     "suspicious behaviour",
+     "şüpheli davranış"
+    ]
+   ],
+   "example": [
+    "The police became suspicious.",
+    "Polis şüphelendi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "occasionally",
+   "pos": "adverb",
+   "meanings": [
+    "zaman zaman",
+    "ara sıra"
+   ],
+   "patterns": [
+    [
+     "occasionally visit",
+     "ara sıra ziyaret etmek"
+    ],
+    [
+     "only occasionally",
+     "yalnızca ara sıra"
+    ]
+   ],
+   "example": [
+    "We occasionally go to the cinema.",
+    "Ara sıra sinemaya gideriz."
+   ],
+   "synonyms": [
+    "sometimes"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "attempt",
+   "pos": "verb",
+   "meanings": [
+    "girişmek",
+    "denemek"
+   ],
+   "patterns": [
+    [
+     "attempt to",
+     "...meye girişmek"
+    ],
+    [
+     "attempt to escape",
+     "kaçmaya çalışmak"
+    ]
+   ],
+   "example": [
+    "The prisoners attempted to escape.",
+    "Mahkûmlar kaçmaya teşebbüs etti."
+   ],
+   "synonyms": [
+    "try"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "popularity",
+   "pos": "noun",
+   "meanings": [
+    "popülerlik",
+    "rağbet"
+   ],
+   "patterns": [
+    [
+     "gain popularity",
+     "popülerlik kazanmak"
+    ],
+    [
+     "growing popularity",
+     "artan rağbet"
+    ]
+   ],
+   "example": [
+    "The sport has grown in popularity.",
+    "Sporun popülerliği arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "public sphere",
+   "pos": "noun",
+   "meanings": [
+    "kamusal alan"
+   ],
+   "patterns": [
+    [
+     "the public sphere",
+     "kamusal alan"
+    ],
+    [
+     "debate in the public sphere",
+     "kamusal alanda tartışma"
+    ]
+   ],
+   "example": [
+    "Newspapers helped create a public sphere.",
+    "Gazeteler bir kamusal alan oluşturmaya yardım etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "stranger",
+   "pos": "noun",
+   "meanings": [
+    "yabancı",
+    "tanımadık kişi"
+   ],
+   "patterns": [
+    [
+     "a complete stranger",
+     "tamamen yabancı biri"
+    ],
+    [
+     "talk to strangers",
+     "yabancılarla konuşmak"
+    ]
+   ],
+   "example": [
+    "Children should not talk to strangers.",
+    "Çocuklar yabancılarla konuşmamalı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "equal",
+   "pos": "noun",
+   "meanings": [
+    "eşit"
+   ],
+   "patterns": [
+    [
+     "as equals",
+     "eşit olarak"
+    ],
+    [
+     "treat as equals",
+     "eşit muamele etmek"
+    ]
+   ],
+   "example": [
+    "In the club, members met as equals.",
+    "Kulüpte üyeler eşit olarak bir araya geliyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "gathering",
+   "pos": "noun",
+   "meanings": [
+    "toplantı",
+    "buluşma"
+   ],
+   "patterns": [
+    [
+     "a social gathering",
+     "sosyal bir buluşma"
+    ],
+    [
+     "family gatherings",
+     "aile toplantıları"
+    ]
+   ],
+   "example": [
+    "Weddings are important family gatherings.",
+    "Düğünler önemli aile buluşmalarıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "wind",
+   "pos": "noun",
+   "meanings": [
+    "rüzgâr"
+   ],
+   "patterns": [
+    [
+     "strong winds",
+     "kuvvetli rüzgârlar"
+    ],
+    [
+     "wind power",
+     "rüzgâr enerjisi"
+    ]
+   ],
+   "example": [
+    "Strong winds damaged the roof.",
+    "Kuvvetli rüzgârlar çatıya zarar verdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "turbine",
+   "pos": "noun",
+   "meanings": [
+    "türbin"
+   ],
+   "patterns": [
+    [
+     "wind turbine",
+     "rüzgâr türbini"
+    ],
+    [
+     "gas turbine",
+     "gaz türbini"
+    ]
+   ],
+   "example": [
+    "A wind turbine can power hundreds of homes.",
+    "Bir rüzgâr türbini yüzlerce eve enerji sağlayabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "renewable",
+   "pos": "adjective",
+   "meanings": [
+    "yenilenebilir"
+   ],
+   "patterns": [
+    [
+     "renewable energy",
+     "yenilenebilir enerji"
+    ],
+    [
+     "renewable sources",
+     "yenilenebilir kaynaklar"
+    ]
+   ],
+   "example": [
+    "The country wants to increase its use of renewable energy.",
+    "Ülke yenilenebilir enerji kullanımını artırmak istiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cost",
+   "pos": "noun",
+   "meanings": [
+    "maliyet"
+   ],
+   "patterns": [
+    [
+     "the cost of",
+     "...in maliyeti"
+    ],
+    [
+     "at low cost",
+     "düşük maliyetle"
+    ]
+   ],
+   "example": [
+    "The cost of living has risen.",
+    "Hayat pahalılığı arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fall",
+   "pos": "verb",
+   "meanings": [
+    "düşmek"
+   ],
+   "patterns": [
+    [
+     "fall sharply",
+     "keskin biçimde düşmek"
+    ],
+    [
+     "prices fall",
+     "fiyatlar düşer"
+    ]
+   ],
+   "example": [
+    "Prices may fall next year.",
+    "Fiyatlar gelecek yıl düşebilir."
+   ],
+   "synonyms": [
+    "decrease"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "competitive",
+   "pos": "adjective",
+   "meanings": [
+    "rekabetçi"
+   ],
+   "patterns": [
+    [
+     "competitive prices",
+     "rekabetçi fiyatlar"
+    ],
+    [
+     "highly competitive",
+     "son derece rekabetçi"
+    ]
+   ],
+   "example": [
+    "The market is highly competitive.",
+    "Pazar son derece rekabetçi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fossil fuel",
+   "pos": "noun",
+   "meanings": [
+    "fosil yakıt"
+   ],
+   "patterns": [
+    [
+     "burn fossil fuels",
+     "fosil yakıt yakmak"
+    ],
+    [
+     "dependence on fossil fuels",
+     "fosil yakıtlara bağımlılık"
+    ]
+   ],
+   "example": [
+    "Coal and oil are fossil fuels.",
+    "Kömür ve petrol fosil yakıtlardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "intermittent",
+   "pos": "adjective",
+   "meanings": [
+    "kesintili",
+    "aralıklı"
+   ],
+   "patterns": [
+    [
+     "intermittent rain",
+     "aralıklı yağmur"
+    ],
+    [
+     "intermittent supply",
+     "kesintili arz"
+    ]
+   ],
+   "example": [
+    "Solar power is intermittent.",
+    "Güneş enerjisi kesintilidir."
+   ],
+   "synonyms": [
+    "irregular"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "blow",
+   "pos": "verb",
+   "meanings": [
+    "esmek"
+   ],
+   "patterns": [
+    [
+     "the wind blows",
+     "rüzgâr eser"
+    ],
+    [
+     "blow hard",
+     "sert esmek"
+    ]
+   ],
+   "example": [
+    "A cold wind was blowing from the north.",
+    "Kuzeyden soğuk bir rüzgâr esiyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "grid",
+   "pos": "noun",
+   "meanings": [
+    "şebeke"
+   ],
+   "patterns": [
+    [
+     "the electricity grid",
+     "elektrik şebekesi"
+    ],
+    [
+     "off the grid",
+     "şebekeden bağımsız"
+    ]
+   ],
+   "example": [
+    "Solar farms are connected to the grid.",
+    "Güneş tarlaları şebekeye bağlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "store",
+   "pos": "verb",
+   "meanings": [
+    "depolamak",
+    "saklamak"
+   ],
+   "patterns": [
+    [
+     "store energy",
+     "enerji depolamak"
+    ],
+    [
+     "store data",
+     "veri saklamak"
+    ]
+   ],
+   "example": [
+    "Batteries store energy for later use.",
+    "Piller enerjiyi sonradan kullanmak üzere depolar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "surplus",
+   "pos": "noun",
+   "meanings": [
+    "fazla",
+    "artık"
+   ],
+   "patterns": [
+    [
+     "a trade surplus",
+     "dış ticaret fazlası"
+    ],
+    [
+     "surplus energy",
+     "fazla enerji"
+    ]
+   ],
+   "example": [
+    "Surplus food is given to charities.",
+    "Fazla yiyecek hayır kurumlarına veriliyor."
+   ],
+   "synonyms": [
+    "excess"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "landscape",
+   "pos": "noun",
+   "meanings": [
+    "manzara",
+    "peyzaj"
+   ],
+   "patterns": [
+    [
+     "a beautiful landscape",
+     "güzel bir manzara"
+    ],
+    [
+     "the rural landscape",
+     "kırsal manzara"
+    ]
+   ],
+   "example": [
+    "The landscape is dominated by mountains.",
+    "Manzaraya dağlar hâkim."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "offshore",
+   "pos": "adjective",
+   "meanings": [
+    "açık deniz"
+   ],
+   "patterns": [
+    [
+     "offshore wind farms",
+     "açık deniz rüzgâr santralleri"
+    ],
+    [
+     "offshore oil",
+     "açık deniz petrolü"
+    ]
+   ],
+   "example": [
+    "Offshore wind farms produce more electricity.",
+    "Açık deniz rüzgâr santralleri daha fazla elektrik üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dream",
+   "pos": "noun",
+   "meanings": [
+    "rüya",
+    "düş"
+   ],
+   "patterns": [
+    [
+     "have a dream",
+     "rüya görmek"
+    ],
+    [
+     "a bad dream",
+     "kötü bir rüya"
+    ]
+   ],
+   "example": [
+    "I had a strange dream last night.",
+    "Dün gece tuhaf bir rüya gördüm."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "vivid",
+   "pos": "adjective",
+   "meanings": [
+    "canlı",
+    "parlak"
+   ],
+   "patterns": [
+    [
+     "vivid dreams",
+     "canlı rüyalar"
+    ],
+    [
+     "a vivid memory",
+     "canlı bir anı"
+    ]
+   ],
+   "example": [
+    "She has vivid memories of her childhood.",
+    "Çocukluğuna dair canlı anıları var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "phase",
+   "pos": "noun",
+   "meanings": [
+    "evre",
+    "aşama"
+   ],
+   "patterns": [
+    [
+     "the first phase",
+     "ilk aşama"
+    ],
+    [
+     "a difficult phase",
+     "zor bir evre"
+    ]
+   ],
+   "example": [
+    "The project is in its final phase.",
+    "Proje son aşamasında."
+   ],
+   "synonyms": [
+    "stage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "rapid",
+   "pos": "adjective",
+   "meanings": [
+    "hızlı"
+   ],
+   "patterns": [
+    [
+     "rapid growth",
+     "hızlı büyüme"
+    ],
+    [
+     "rapid change",
+     "hızlı değişim"
+    ]
+   ],
+   "example": [
+    "The city has experienced rapid growth.",
+    "Kent hızlı bir büyüme yaşadı."
+   ],
+   "synonyms": [
+    "quick"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "eye movement",
+   "pos": "noun",
+   "meanings": [
+    "göz hareketi"
+   ],
+   "patterns": [
+    [
+     "rapid eye movement",
+     "hızlı göz hareketi"
+    ],
+    [
+     "track eye movements",
+     "göz hareketlerini izlemek"
+    ]
+   ],
+   "example": [
+    "Researchers recorded the eye movements of readers.",
+    "Araştırmacılar okuyucuların göz hareketlerini kaydetti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rehearse",
+   "pos": "verb",
+   "meanings": [
+    "prova etmek",
+    "tekrarlamak"
+   ],
+   "patterns": [
+    [
+     "rehearse a speech",
+     "bir konuşmayı prova etmek"
+    ],
+    [
+     "rehearse for",
+     "...için prova yapmak"
+    ]
+   ],
+   "example": [
+    "The actors rehearse every evening.",
+    "Oyuncular her akşam prova yapıyor."
+   ],
+   "synonyms": [
+    "practise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "threatening",
+   "pos": "adjective",
+   "meanings": [
+    "tehditkâr",
+    "tehlikeli"
+   ],
+   "patterns": [
+    [
+     "threatening situations",
+     "tehlikeli durumlar"
+    ],
+    [
+     "a threatening letter",
+     "tehdit mektubu"
+    ]
+   ],
+   "example": [
+    "Animals react quickly to threatening situations.",
+    "Hayvanlar tehlikeli durumlara hızla tepki verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "emotional",
+   "pos": "adjective",
+   "meanings": [
+    "duygusal"
+   ],
+   "patterns": [
+    [
+     "emotional memories",
+     "duygusal anılar"
+    ],
+    [
+     "emotional support",
+     "duygusal destek"
+    ]
+   ],
+   "example": [
+    "The film had a strong emotional effect on the audience.",
+    "Filmin izleyiciler üzerinde güçlü bir duygusal etkisi oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "meaningful",
+   "pos": "adjective",
+   "meanings": [
+    "anlamlı"
+   ],
+   "patterns": [
+    [
+     "a meaningful story",
+     "anlamlı bir öykü"
+    ],
+    [
+     "meaningful work",
+     "anlamlı iş"
+    ]
+   ],
+   "example": [
+    "Volunteering gives her a sense of meaningful work.",
+    "Gönüllülük ona anlamlı bir iş yaptığı duygusu veriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "interpretation",
+   "pos": "noun",
+   "meanings": [
+    "yorum"
+   ],
+   "patterns": [
+    [
+     "a different interpretation",
+     "farklı bir yorum"
+    ],
+    [
+     "open to interpretation",
+     "yoruma açık"
+    ]
+   ],
+   "example": [
+    "The poem is open to interpretation.",
+    "Şiir yoruma açıktır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "mystery",
+   "pos": "noun",
+   "meanings": [
+    "gizem",
+    "sır"
+   ],
+   "patterns": [
+    [
+     "remain a mystery",
+     "bir sır olarak kalmak"
+    ],
+    [
+     "solve a mystery",
+     "bir gizemi çözmek"
+    ]
+   ],
+   "example": [
+    "How the stones were moved remains a mystery.",
+    "Taşların nasıl taşındığı bir gizem olarak kalıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "imagery",
+   "pos": "noun",
+   "meanings": [
+    "imgelem",
+    "görüntüler"
+   ],
+   "patterns": [
+    [
+     "visual imagery",
+     "görsel imgeler"
+    ],
+    [
+     "strange imagery",
+     "tuhaf imgeler"
+    ]
+   ],
+   "example": [
+    "Dreams are full of strange imagery.",
+    "Rüyalar tuhaf imgelerle doludur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "elephant",
+   "pos": "noun",
+   "meanings": [
+    "fil"
+   ],
+   "patterns": [
+    [
+     "African elephants",
+     "Afrika filleri"
+    ],
+    [
+     "a herd of elephants",
+     "bir fil sürüsü"
+    ]
+   ],
+   "example": [
+    "Elephants live in family groups.",
+    "Filler aile gruplarıyla yaşar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "matriarch",
+   "pos": "noun",
+   "meanings": [
+    "sürünün dişi lideri",
+    "anaerkil lider"
+   ],
+   "patterns": [
+    [
+     "the herd's matriarch",
+     "sürünün dişi lideri"
+    ],
+    [
+     "an experienced matriarch",
+     "deneyimli bir dişi lider"
+    ]
+   ],
+   "example": [
+    "The matriarch leads the group to water.",
+    "Dişi lider grubu suya götürür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "experienced",
+   "pos": "adjective",
+   "meanings": [
+    "deneyimli"
+   ],
+   "patterns": [
+    [
+     "an experienced teacher",
+     "deneyimli bir öğretmen"
+    ],
+    [
+     "highly experienced",
+     "çok deneyimli"
+    ]
+   ],
+   "example": [
+    "We need an experienced manager.",
+    "Deneyimli bir yöneticiye ihtiyacımız var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "distant",
+   "pos": "adjective",
+   "meanings": [
+    "uzak"
+   ],
+   "patterns": [
+    [
+     "a distant place",
+     "uzak bir yer"
+    ],
+    [
+     "the distant past",
+     "uzak geçmiş"
+    ]
+   ],
+   "example": [
+    "They travelled to a distant country.",
+    "Uzak bir ülkeye seyahat ettiler."
+   ],
+   "synonyms": [
+    "far"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "waterhole",
+   "pos": "noun",
+   "meanings": [
+    "su birikintisi",
+    "suvat"
+   ],
+   "patterns": [
+    [
+     "a waterhole in the desert",
+     "çöldeki bir suvat"
+    ],
+    [
+     "animals at the waterhole",
+     "suvattaki hayvanlar"
+    ]
+   ],
+   "example": [
+    "Animals gather at the waterhole in the evening.",
+    "Hayvanlar akşamları suvatta toplanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rumble",
+   "pos": "noun",
+   "meanings": [
+    "gürleme",
+    "gümbürtü"
+   ],
+   "patterns": [
+    [
+     "a low rumble",
+     "alçak bir gürleme"
+    ],
+    [
+     "the rumble of thunder",
+     "gök gürültüsü"
+    ]
+   ],
+   "example": [
+    "We heard a low rumble in the distance.",
+    "Uzaktan alçak bir gürleme duyduk."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "inaudible",
+   "pos": "adjective",
+   "meanings": [
+    "duyulamaz"
+   ],
+   "patterns": [
+    [
+     "inaudible to humans",
+     "insanlarca duyulamayan"
+    ],
+    [
+     "almost inaudible",
+     "neredeyse duyulmaz"
+    ]
+   ],
+   "example": [
+    "His voice was almost inaudible.",
+    "Sesi neredeyse duyulmuyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "kilometre",
+   "pos": "noun",
+   "meanings": [
+    "kilometre"
+   ],
+   "patterns": [
+    [
+     "several kilometres",
+     "birkaç kilometre"
+    ],
+    [
+     "per kilometre",
+     "kilometre başına"
+    ]
+   ],
+   "example": [
+    "The village is five kilometres from the town.",
+    "Köy kasabaya beş kilometre uzaklıkta."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "grieve",
+   "pos": "verb",
+   "meanings": [
+    "yas tutmak"
+   ],
+   "patterns": [
+    [
+     "grieve for",
+     "...için yas tutmak"
+    ],
+    [
+     "grieve the loss of",
+     "...in kaybına üzülmek"
+    ]
+   ],
+   "example": [
+    "It is natural to grieve for a lost friend.",
+    "Kaybedilen bir arkadaş için yas tutmak doğaldır."
+   ],
+   "synonyms": [
+    "mourn"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "remains",
+   "pos": "noun",
+   "meanings": [
+    "kalıntılar",
+    "ceset"
+   ],
+   "patterns": [
+    [
+     "human remains",
+     "insan kalıntıları"
+    ],
+    [
+     "the remains of",
+     "...in kalıntıları"
+    ]
+   ],
+   "example": [
+    "Archaeologists found the remains of an ancient city.",
+    "Arkeologlar antik bir kentin kalıntılarını buldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "poaching",
+   "pos": "noun",
+   "meanings": [
+    "kaçak avcılık"
+   ],
+   "patterns": [
+    [
+     "illegal poaching",
+     "yasa dışı kaçak avcılık"
+    ],
+    [
+     "stop poaching",
+     "kaçak avcılığı durdurmak"
+    ]
+   ],
+   "example": [
+    "Poaching threatens many wild animals.",
+    "Kaçak avcılık birçok yaban hayvanını tehdit ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "knowledge",
+   "pos": "noun",
+   "meanings": [
+    "bilgi"
+   ],
+   "patterns": [
+    [
+     "local knowledge",
+     "yerel bilgi"
+    ],
+    [
+     "pass on knowledge",
+     "bilgi aktarmak"
+    ]
+   ],
+   "example": [
+    "Older people have valuable knowledge.",
+    "Yaşlıların değerli bilgileri vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "survival",
+   "pos": "noun",
+   "meanings": [
+    "hayatta kalma"
+   ],
+   "patterns": [
+    [
+     "chances of survival",
+     "hayatta kalma şansı"
+    ],
+    [
+     "the struggle for survival",
+     "yaşam mücadelesi"
+    ]
+   ],
+   "example": [
+    "Water is essential for survival.",
+    "Su hayatta kalmak için vazgeçilmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "online",
+   "pos": "adjective",
+   "meanings": [
+    "çevrimiçi"
+   ],
+   "patterns": [
+    [
+     "online courses",
+     "çevrimiçi kurslar"
+    ],
+    [
+     "online learning",
+     "çevrimiçi öğrenme"
+    ]
+   ],
+   "example": [
+    "She is taking an online course in design.",
+    "Tasarım üzerine çevrimiçi bir kursa katılıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "course",
+   "pos": "noun",
+   "meanings": [
+    "kurs",
+    "ders"
+   ],
+   "patterns": [
+    [
+     "a language course",
+     "dil kursu"
+    ],
+    [
+     "take a course",
+     "kursa katılmak"
+    ]
+   ],
+   "example": [
+    "He signed up for a cooking course.",
+    "Bir yemek kursuna kaydoldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "enrol",
+   "pos": "verb",
+   "meanings": [
+    "kaydolmak"
+   ],
+   "patterns": [
+    [
+     "enrol in a course",
+     "bir kursa kaydolmak"
+    ],
+    [
+     "enrol at university",
+     "üniversiteye kaydolmak"
+    ]
+   ],
+   "example": [
+    "Thousands of students enrol each year.",
+    "Her yıl binlerce öğrenci kaydoluyor."
+   ],
+   "synonyms": [
+    "register"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "university",
+   "pos": "noun",
+   "meanings": [
+    "üniversite"
+   ],
+   "patterns": [
+    [
+     "go to university",
+     "üniversiteye gitmek"
+    ],
+    [
+     "a university degree",
+     "üniversite diploması"
+    ]
+   ],
+   "example": [
+    "She studied biology at university.",
+    "Üniversitede biyoloji okudu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "democratise",
+   "pos": "verb",
+   "meanings": [
+    "demokratikleştirmek",
+    "herkese açmak"
+   ],
+   "patterns": [
+    [
+     "democratise education",
+     "eğitimi herkese açmak"
+    ],
+    [
+     "democratise access",
+     "erişimi demokratikleştirmek"
+    ]
+   ],
+   "example": [
+    "The internet has helped democratise information.",
+    "İnternet bilginin herkese açılmasına yardım etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "disproportionately",
+   "pos": "adverb",
+   "meanings": [
+    "orantısız biçimde"
+   ],
+   "patterns": [
+    [
+     "disproportionately affected",
+     "orantısız biçimde etkilenen"
+    ],
+    [
+     "disproportionately high",
+     "orantısız derecede yüksek"
+    ]
+   ],
+   "example": [
+    "Poor families are disproportionately affected.",
+    "Yoksul aileler orantısız biçimde etkileniyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "degree",
+   "pos": "noun",
+   "meanings": [
+    "diploma",
+    "derece"
+   ],
+   "patterns": [
+    [
+     "a university degree",
+     "üniversite diploması"
+    ],
+    [
+     "to some degree",
+     "bir dereceye kadar"
+    ]
+   ],
+   "example": [
+    "She has a degree in economics.",
+    "İktisat diploması var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "self-discipline",
+   "pos": "noun",
+   "meanings": [
+    "öz disiplin"
+   ],
+   "patterns": [
+    [
+     "require self-discipline",
+     "öz disiplin gerektirmek"
+    ],
+    [
+     "lack self-discipline",
+     "öz disiplinden yoksun olmak"
+    ]
+   ],
+   "example": [
+    "Studying at home requires self-discipline.",
+    "Evde çalışmak öz disiplin gerektirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "instructor",
+   "pos": "noun",
+   "meanings": [
+    "eğitmen"
+   ],
+   "patterns": [
+    [
+     "a driving instructor",
+     "sürücü eğitmeni"
+    ],
+    [
+     "online instructors",
+     "çevrimiçi eğitmenler"
+    ]
+   ],
+   "example": [
+    "The instructor answered all our questions.",
+    "Eğitmen bütün sorularımızı yanıtladı."
+   ],
+   "synonyms": [
+    "teacher"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "substitute",
+   "pos": "noun",
+   "meanings": [
+    "ikame",
+    "yerine geçen şey"
+   ],
+   "patterns": [
+    [
+     "a substitute for",
+     "...in yerine geçen"
+    ],
+    [
+     "no substitute for",
+     "...in yerini tutmaz"
+    ]
+   ],
+   "example": [
+    "There is no substitute for experience.",
+    "Deneyimin yerini hiçbir şey tutmaz."
+   ],
+   "synonyms": [
+    "replacement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "scope",
+   "pos": "noun",
+   "meanings": [
+    "kapsam"
+   ],
+   "patterns": [
+    [
+     "the scope of",
+     "...in kapsamı"
+    ],
+    [
+     "beyond the scope",
+     "kapsam dışında"
+    ]
+   ],
+   "example": [
+    "This question is beyond the scope of the study.",
+    "Bu soru çalışmanın kapsamı dışında."
+   ],
+   "synonyms": [
+    "range"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sequence",
+   "pos": "noun",
+   "meanings": [
+    "sıra",
+    "dizi"
+   ],
+   "patterns": [
+    [
+     "in sequence",
+     "sırayla"
+    ],
+    [
+     "a sequence of events",
+     "olaylar dizisi"
+    ]
+   ],
+   "example": [
+    "Put the pictures in the correct sequence.",
+    "Resimleri doğru sıraya koyun."
+   ],
+   "synonyms": [
+    "order"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "shift",
+   "pos": "noun",
+   "meanings": [
+    "değişim",
+    "kayma"
+   ],
+   "patterns": [
+    [
+     "a shift in",
+     "...de bir değişim"
+    ],
+    [
+     "a major shift",
+     "büyük bir kayma"
+    ]
+   ],
+   "example": [
+    "There has been a shift in public opinion.",
+    "Kamuoyunda bir kayma oldu."
+   ],
+   "synonyms": [
+    "change"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "significance",
+   "pos": "noun",
+   "meanings": [
+    "önem",
+    "anlam"
+   ],
+   "patterns": [
+    [
+     "of great significance",
+     "büyük öneme sahip"
+    ],
+    [
+     "historical significance",
+     "tarihsel önem"
+    ]
+   ],
+   "example": [
+    "The discovery is of great significance.",
+    "Keşif büyük öneme sahip."
+   ],
+   "synonyms": [
+    "importance"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "spontaneous",
+   "pos": "adjective",
+   "meanings": [
+    "kendiliğinden",
+    "doğaçlama"
+   ],
+   "patterns": [
+    [
+     "spontaneous reaction",
+     "kendiliğinden tepki"
+    ],
+    [
+     "a spontaneous decision",
+     "ani bir karar"
+    ]
+   ],
+   "example": [
+    "The crowd burst into spontaneous applause.",
+    "Kalabalık kendiliğinden alkışlamaya başladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "stable",
+   "pos": "adjective",
+   "meanings": [
+    "istikrarlı",
+    "dengeli"
+   ],
+   "patterns": [
+    [
+     "a stable economy",
+     "istikrarlı bir ekonomi"
+    ],
+    [
+     "remain stable",
+     "sabit kalmak"
+    ]
+   ],
+   "example": [
+    "Prices have remained stable.",
+    "Fiyatlar sabit kaldı."
+   ],
+   "synonyms": [
+    "steady"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "statistic",
+   "pos": "noun",
+   "meanings": [
+    "istatistik"
+   ],
+   "patterns": [
+    [
+     "official statistics",
+     "resmî istatistikler"
+    ],
+    [
+     "crime statistics",
+     "suç istatistikleri"
+    ]
+   ],
+   "example": [
+    "Official statistics show a fall in crime.",
+    "Resmî istatistikler suçta bir düşüş gösteriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "straightforward",
+   "pos": "adjective",
+   "meanings": [
+    "basit",
+    "dolaysız"
+   ],
+   "patterns": [
+    [
+     "a straightforward task",
+     "basit bir iş"
+    ],
+    [
+     "straightforward answer",
+     "dolaysız yanıt"
+    ]
+   ],
+   "example": [
+    "The instructions are quite straightforward.",
+    "Talimatlar oldukça basit."
+   ],
+   "synonyms": [
+    "simple"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "strive",
+   "pos": "verb",
+   "meanings": [
+    "çabalamak"
+   ],
+   "patterns": [
+    [
+     "strive for",
+     "...için çabalamak"
+    ],
+    [
+     "strive to improve",
+     "gelişmek için çabalamak"
+    ]
+   ],
+   "example": [
+    "We strive to improve our service.",
+    "Hizmetimizi geliştirmek için çabalıyoruz."
+   ],
+   "synonyms": [
+    "try hard"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "submit",
+   "pos": "verb",
+   "meanings": [
+    "sunmak",
+    "teslim etmek"
+   ],
+   "patterns": [
+    [
+     "submit an application",
+     "başvuru yapmak"
+    ],
+    [
+     "submit to",
+     "...e boyun eğmek"
+    ]
+   ],
+   "example": [
+    "Please submit your application by Friday.",
+    "Lütfen başvurunuzu cumaya kadar teslim edin."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "subsidy",
+   "pos": "noun",
+   "meanings": [
+    "sübvansiyon",
+    "destek"
+   ],
+   "patterns": [
+    [
+     "government subsidies",
+     "devlet destekleri"
+    ],
+    [
+     "farm subsidies",
+     "tarım sübvansiyonları"
+    ]
+   ],
+   "example": [
+    "The farm receives a subsidy from the government.",
+    "Çiftlik hükümetten destek alıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "successive",
+   "pos": "adjective",
+   "meanings": [
+    "art arda",
+    "ardışık"
+   ],
+   "patterns": [
+    [
+     "successive governments",
+     "art arda gelen hükümetler"
+    ],
+    [
+     "three successive years",
+     "üst üste üç yıl"
+    ]
+   ],
+   "example": [
+    "Successive governments have failed to solve the problem.",
+    "Art arda gelen hükümetler sorunu çözemedi."
+   ],
+   "synonyms": [
+    "consecutive"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "supersede",
+   "pos": "verb",
+   "meanings": [
+    "yerini almak"
+   ],
+   "patterns": [
+    [
+     "be superseded by",
+     "...tarafından yerine geçilmek"
+    ],
+    [
+     "supersede older models",
+     "eski modellerin yerini almak"
+    ]
+   ],
+   "example": [
+    "The old system was superseded by a new one.",
+    "Eski sistemin yerini yenisi aldı."
+   ],
+   "synonyms": [
+    "replace"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "surpass",
+   "pos": "verb",
+   "meanings": [
+    "aşmak",
+    "geçmek"
+   ],
+   "patterns": [
+    [
+     "surpass expectations",
+     "beklentileri aşmak"
+    ],
+    [
+     "surpass a record",
+     "bir rekoru geçmek"
+    ]
+   ],
+   "example": [
+    "Sales surpassed all expectations.",
+    "Satışlar tüm beklentileri aştı."
+   ],
+   "synonyms": [
+    "exceed"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "tangible",
+   "pos": "adjective",
+   "meanings": [
+    "somut",
+    "elle tutulur"
+   ],
+   "patterns": [
+    [
+     "tangible results",
+     "somut sonuçlar"
+    ],
+    [
+     "tangible benefits",
+     "elle tutulur yararlar"
+    ]
+   ],
+   "example": [
+    "The reforms have produced tangible results.",
+    "Reformlar somut sonuçlar verdi."
+   ],
+   "synonyms": [
+    "concrete"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "terminate",
+   "pos": "verb",
+   "meanings": [
+    "sona erdirmek",
+    "feshetmek"
+   ],
+   "patterns": [
+    [
+     "terminate a contract",
+     "sözleşmeyi feshetmek"
+    ],
+    [
+     "terminate employment",
+     "iş akdini sona erdirmek"
+    ]
+   ],
+   "example": [
+    "The company decided to terminate the contract.",
+    "Şirket sözleşmeyi feshetmeye karar verdi."
+   ],
+   "synonyms": [
+    "end"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "thrive",
+   "pos": "verb",
+   "meanings": [
+    "gelişmek",
+    "serpilmek"
+   ],
+   "patterns": [
+    [
+     "thrive on",
+     "...ile beslenmek, gelişmek"
+    ],
+    [
+     "businesses thrive",
+     "işletmeler gelişir"
+    ]
+   ],
+   "example": [
+    "These plants thrive in hot weather.",
+    "Bu bitkiler sıcak havada gelişir."
+   ],
+   "synonyms": [
+    "flourish"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "trait",
+   "pos": "noun",
+   "meanings": [
+    "özellik",
+    "nitelik"
+   ],
+   "patterns": [
+    [
+     "personality traits",
+     "kişilik özellikleri"
+    ],
+    [
+     "genetic traits",
+     "genetik özellikler"
+    ]
+   ],
+   "example": [
+    "Honesty is an important trait.",
+    "Dürüstlük önemli bir özelliktir."
+   ],
+   "synonyms": [
+    "characteristic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "transition",
+   "pos": "noun",
+   "meanings": [
+    "geçiş"
+   ],
+   "patterns": [
+    [
+     "a smooth transition",
+     "sorunsuz bir geçiş"
+    ],
+    [
+     "in transition",
+     "geçiş sürecinde"
+    ]
+   ],
+   "example": [
+    "The transition to democracy was peaceful.",
+    "Demokrasiye geçiş barışçıl oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ubiquitous",
+   "pos": "adjective",
+   "meanings": [
+    "her yerde bulunan"
+   ],
+   "patterns": [
+    [
+     "ubiquitous technology",
+     "her yerde bulunan teknoloji"
+    ],
+    [
+     "become ubiquitous",
+     "yaygınlaşmak"
+    ]
+   ],
+   "example": [
+    "Smartphones have become ubiquitous.",
+    "Akıllı telefonlar her yerde bulunur hâle geldi."
+   ],
+   "synonyms": [
+    "widespread"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "unanimous",
+   "pos": "adjective",
+   "meanings": [
+    "oybirliğiyle alınan"
+   ],
+   "patterns": [
+    [
+     "a unanimous decision",
+     "oybirliğiyle alınan karar"
+    ],
+    [
+     "unanimous support",
+     "oybirliğiyle destek"
+    ]
+   ],
+   "example": [
+    "The decision was unanimous.",
+    "Karar oybirliğiyle alındı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unify",
+   "pos": "verb",
+   "meanings": [
+    "birleştirmek"
+   ],
+   "patterns": [
+    [
+     "unify the country",
+     "ülkeyi birleştirmek"
+    ],
+    [
+     "a unified approach",
+     "birleşik bir yaklaşım"
+    ]
+   ],
+   "example": [
+    "The leader tried to unify the nation.",
+    "Lider ulusu birleştirmeye çalıştı."
+   ],
+   "synonyms": [
+    "unite"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "unveil",
+   "pos": "verb",
+   "meanings": [
+    "açıklamak",
+    "tanıtmak"
+   ],
+   "patterns": [
+    [
+     "unveil a plan",
+     "bir planı açıklamak"
+    ],
+    [
+     "unveil a new product",
+     "yeni bir ürün tanıtmak"
+    ]
+   ],
+   "example": [
+    "The company will unveil its new model next week.",
+    "Şirket yeni modelini gelecek hafta tanıtacak."
+   ],
+   "synonyms": [
+    "reveal"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "uphold",
+   "pos": "verb",
+   "meanings": [
+    "korumak",
+    "desteklemek"
+   ],
+   "patterns": [
+    [
+     "uphold the law",
+     "yasayı korumak"
+    ],
+    [
+     "uphold a decision",
+     "bir kararı onamak"
+    ]
+   ],
+   "example": [
+    "Courts must uphold the law.",
+    "Mahkemeler yasayı korumalıdır."
+   ],
+   "synonyms": [
+    "support"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vague",
+   "pos": "adjective",
+   "meanings": [
+    "belirsiz",
+    "muğlak"
+   ],
+   "patterns": [
+    [
+     "a vague answer",
+     "muğlak bir yanıt"
+    ],
+    [
+     "vague memories",
+     "belirsiz anılar"
+    ]
+   ],
+   "example": [
+    "He gave a vague answer.",
+    "Muğlak bir yanıt verdi."
+   ],
+   "synonyms": [
+    "unclear"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "venture",
+   "pos": "noun",
+   "meanings": [
+    "girişim"
+   ],
+   "patterns": [
+    [
+     "a business venture",
+     "bir iş girişimi"
+    ],
+    [
+     "a joint venture",
+     "ortak girişim"
+    ]
+   ],
+   "example": [
+    "The new venture was a great success.",
+    "Yeni girişim büyük bir başarıydı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "versatile",
+   "pos": "adjective",
+   "meanings": [
+    "çok yönlü"
+   ],
+   "patterns": [
+    [
+     "a versatile material",
+     "çok yönlü bir malzeme"
+    ],
+    [
+     "a versatile player",
+     "çok yönlü bir oyuncu"
+    ]
+   ],
+   "example": [
+    "Wood is a versatile material.",
+    "Ahşap çok yönlü bir malzemedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "vigorous",
+   "pos": "adjective",
+   "meanings": [
+    "güçlü",
+    "yoğun"
+   ],
+   "patterns": [
+    [
+     "vigorous exercise",
+     "yoğun egzersiz"
+    ],
+    [
+     "a vigorous debate",
+     "hararetli bir tartışma"
+    ]
+   ],
+   "example": [
+    "Vigorous exercise strengthens the heart.",
+    "Yoğun egzersiz kalbi güçlendirir."
+   ],
+   "synonyms": [
+    "energetic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "warrant",
+   "pos": "verb",
+   "meanings": [
+    "gerektirmek",
+    "haklı kılmak"
+   ],
+   "patterns": [
+    [
+     "warrant attention",
+     "ilgiyi hak etmek"
+    ],
+    [
+     "warrant further study",
+     "daha fazla çalışmayı gerektirmek"
+    ]
+   ],
+   "example": [
+    "The results warrant further investigation.",
+    "Sonuçlar daha fazla incelemeyi gerektiriyor."
+   ],
+   "synonyms": [
+    "justify"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "wholly",
+   "pos": "adverb",
+   "meanings": [
+    "tamamen"
+   ],
+   "patterns": [
+    [
+     "wholly owned",
+     "tamamen sahip olunan"
+    ],
+    [
+     "wholly unacceptable",
+     "tamamen kabul edilemez"
+    ]
+   ],
+   "example": [
+    "The plan is wholly unrealistic.",
+    "Plan tamamen gerçek dışı."
+   ],
+   "synonyms": [
+    "completely"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "yearn",
+   "pos": "verb",
+   "meanings": [
+    "özlemek",
+    "hasret çekmek"
+   ],
+   "patterns": [
+    [
+     "yearn for",
+     "...i özlemek"
+    ],
+    [
+     "yearn to return",
+     "dönmeyi özlemek"
+    ]
+   ],
+   "example": [
+    "Many migrants yearn for their homeland.",
+    "Birçok göçmen anavatanını özlüyor."
+   ],
+   "synonyms": [
+    "long for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "zeal",
+   "pos": "noun",
+   "meanings": [
+    "şevk",
+    "heves"
+   ],
+   "patterns": [
+    [
+     "religious zeal",
+     "dinî şevk"
+    ],
+    [
+     "with great zeal",
+     "büyük bir hevesle"
+    ]
+   ],
+   "example": [
+    "She worked with great zeal.",
+    "Büyük bir şevkle çalıştı."
+   ],
+   "synonyms": [
+    "enthusiasm"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "acclaim",
+   "pos": "noun",
+   "meanings": [
+    "beğeni",
+    "alkış"
+   ],
+   "patterns": [
+    [
+     "critical acclaim",
+     "eleştirmenlerin beğenisi"
+    ],
+    [
+     "international acclaim",
+     "uluslararası beğeni"
+    ]
+   ],
+   "example": [
+    "The film won critical acclaim.",
+    "Film eleştirmenlerin beğenisini kazandı."
+   ],
+   "synonyms": [
+    "praise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adhere",
+   "pos": "verb",
+   "meanings": [
+    "bağlı kalmak",
+    "uymak"
+   ],
+   "patterns": [
+    [
+     "adhere to rules",
+     "kurallara uymak"
+    ],
+    [
+     "strictly adhere",
+     "sıkı biçimde bağlı kalmak"
+    ]
+   ],
+   "example": [
+    "All members must adhere to the rules.",
+    "Bütün üyeler kurallara uymalıdır."
+   ],
+   "synonyms": [
+    "follow"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "aggravate",
+   "pos": "verb",
+   "meanings": [
+    "ağırlaştırmak",
+    "kötüleştirmek"
+   ],
+   "patterns": [
+    [
+     "aggravate a problem",
+     "bir sorunu ağırlaştırmak"
+    ],
+    [
+     "aggravate an injury",
+     "bir sakatlığı kötüleştirmek"
+    ]
+   ],
+   "example": [
+    "Stress can aggravate the condition.",
+    "Stres durumu ağırlaştırabilir."
+   ],
+   "synonyms": [
+    "worsen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "alleviate",
+   "pos": "verb",
+   "meanings": [
+    "hafifletmek"
+   ],
+   "patterns": [
+    [
+     "alleviate pain",
+     "ağrıyı hafifletmek"
+    ],
+    [
+     "alleviate poverty",
+     "yoksulluğu azaltmak"
+    ]
+   ],
+   "example": [
+    "The drug helps alleviate pain.",
+    "İlaç ağrıyı hafifletmeye yardım eder."
+   ],
+   "synonyms": [
+    "relieve"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "allegedly",
+   "pos": "adverb",
+   "meanings": [
+    "iddiaya göre"
+   ],
+   "patterns": [
+    [
+     "allegedly stolen",
+     "iddiaya göre çalınmış"
+    ],
+    [
+     "allegedly involved",
+     "iddiaya göre karışmış"
+    ]
+   ],
+   "example": [
+    "The money was allegedly stolen by an employee.",
+    "Paranın iddiaya göre bir çalışan tarafından çalındığı söyleniyor."
+   ],
+   "synonyms": [
+    "reportedly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ambiguity",
+   "pos": "noun",
+   "meanings": [
+    "belirsizlik",
+    "çok anlamlılık"
+   ],
+   "patterns": [
+    [
+     "avoid ambiguity",
+     "belirsizlikten kaçınmak"
+    ],
+    [
+     "legal ambiguity",
+     "hukuki belirsizlik"
+    ]
+   ],
+   "example": [
+    "There is some ambiguity in the wording.",
+    "İfadede bir miktar belirsizlik var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "amend",
+   "pos": "verb",
+   "meanings": [
+    "değiştirmek",
+    "düzeltmek"
+   ],
+   "patterns": [
+    [
+     "amend a law",
+     "bir yasayı değiştirmek"
+    ],
+    [
+     "amend the constitution",
+     "anayasayı değiştirmek"
+    ]
+   ],
+   "example": [
+    "Parliament voted to amend the law.",
+    "Meclis yasayı değiştirmek için oy verdi."
+   ],
+   "synonyms": [
+    "modify"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "appraise",
+   "pos": "verb",
+   "meanings": [
+    "değerlendirmek",
+    "değer biçmek"
+   ],
+   "patterns": [
+    [
+     "appraise performance",
+     "performansı değerlendirmek"
+    ],
+    [
+     "appraise a property",
+     "bir mülke değer biçmek"
+    ]
+   ],
+   "example": [
+    "Managers appraise staff once a year.",
+    "Yöneticiler personeli yılda bir değerlendiriyor."
+   ],
+   "synonyms": [
+    "assess"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "articulate",
+   "pos": "verb",
+   "meanings": [
+    "açıkça ifade etmek"
+   ],
+   "patterns": [
+    [
+     "articulate ideas",
+     "fikirleri açıkça ifade etmek"
+    ],
+    [
+     "articulate a vision",
+     "bir vizyonu dile getirmek"
+    ]
+   ],
+   "example": [
+    "She articulated her ideas clearly.",
+    "Fikirlerini açıkça ifade etti."
+   ],
+   "synonyms": [
+    "express"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "augment",
+   "pos": "verb",
+   "meanings": [
+    "artırmak",
+    "çoğaltmak"
+   ],
+   "patterns": [
+    [
+     "augment income",
+     "geliri artırmak"
+    ],
+    [
+     "augment resources",
+     "kaynakları çoğaltmak"
+    ]
+   ],
+   "example": [
+    "He augments his income by teaching.",
+    "Gelirini ders vererek artırıyor."
+   ],
+   "synonyms": [
+    "increase"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "benevolent",
+   "pos": "adjective",
+   "meanings": [
+    "iyiliksever"
+   ],
+   "patterns": [
+    [
+     "a benevolent ruler",
+     "iyiliksever bir hükümdar"
+    ],
+    [
+     "benevolent intentions",
+     "iyi niyetler"
+    ]
+   ],
+   "example": [
+    "The old king was a benevolent ruler.",
+    "Yaşlı kral iyiliksever bir hükümdardı."
+   ],
+   "synonyms": [
+    "kind"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "bolster",
+   "pos": "verb",
+   "meanings": [
+    "desteklemek",
+    "güçlendirmek"
+   ],
+   "patterns": [
+    [
+     "bolster confidence",
+     "güveni güçlendirmek"
+    ],
+    [
+     "bolster the economy",
+     "ekonomiyi desteklemek"
+    ]
+   ],
+   "example": [
+    "The new data bolster the theory.",
+    "Yeni veriler kuramı destekliyor."
+   ],
+   "synonyms": [
+    "strengthen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "breakthrough",
+   "pos": "noun",
+   "meanings": [
+    "çığır açan buluş",
+    "atılım"
+   ],
+   "patterns": [
+    [
+     "a major breakthrough",
+     "büyük bir atılım"
+    ],
+    [
+     "a scientific breakthrough",
+     "bilimsel bir buluş"
+    ]
+   ],
+   "example": [
+    "Scientists have made a breakthrough in cancer research.",
+    "Bilim insanları kanser araştırmalarında bir atılım yaptı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cautious",
+   "pos": "adjective",
+   "meanings": [
+    "temkinli"
+   ],
+   "patterns": [
+    [
+     "cautious optimism",
+     "temkinli iyimserlik"
+    ],
+    [
+     "cautious about",
+     "...konusunda temkinli"
+    ]
+   ],
+   "example": [
+    "Investors are cautious about the future.",
+    "Yatırımcılar gelecek konusunda temkinli."
+   ],
+   "synonyms": [
+    "careful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "circumstance",
+   "pos": "noun",
+   "meanings": [
+    "koşul",
+    "durum"
+   ],
+   "patterns": [
+    [
+     "under the circumstances",
+     "bu koşullar altında"
+    ],
+    [
+     "in certain circumstances",
+     "belirli durumlarda"
+    ]
+   ],
+   "example": [
+    "Under the circumstances, we did our best.",
+    "Bu koşullar altında elimizden geleni yaptık."
+   ],
+   "synonyms": [
+    "condition"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "coincide",
+   "pos": "verb",
+   "meanings": [
+    "denk gelmek",
+    "örtüşmek"
+   ],
+   "patterns": [
+    [
+     "coincide with",
+     "...ile denk gelmek"
+    ],
+    [
+     "views coincide",
+     "görüşler örtüşür"
+    ]
+   ],
+   "example": [
+    "The festival coincides with the holiday.",
+    "Festival tatile denk geliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "complacent",
+   "pos": "adjective",
+   "meanings": [
+    "rehavete kapılmış",
+    "kayıtsız"
+   ],
+   "patterns": [
+    [
+     "become complacent",
+     "rehavete kapılmak"
+    ],
+    [
+     "complacent about",
+     "...konusunda kayıtsız"
+    ]
+   ],
+   "example": [
+    "We must not become complacent.",
+    "Rehavete kapılmamalıyız."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "concur",
+   "pos": "verb",
+   "meanings": [
+    "aynı görüşte olmak"
+   ],
+   "patterns": [
+    [
+     "concur with",
+     "...ile hemfikir olmak"
+    ],
+    [
+     "experts concur",
+     "uzmanlar hemfikir"
+    ]
+   ],
+   "example": [
+    "Most experts concur with this view.",
+    "Çoğu uzman bu görüşe katılıyor."
+   ],
+   "synonyms": [
+    "agree"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "condemn",
+   "pos": "verb",
+   "meanings": [
+    "kınamak"
+   ],
+   "patterns": [
+    [
+     "condemn violence",
+     "şiddeti kınamak"
+    ],
+    [
+     "strongly condemn",
+     "şiddetle kınamak"
+    ]
+   ],
+   "example": [
+    "World leaders condemned the attack.",
+    "Dünya liderleri saldırıyı kınadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "conspicuous",
+   "pos": "adjective",
+   "meanings": [
+    "göze çarpan"
+   ],
+   "patterns": [
+    [
+     "conspicuous consumption",
+     "gösterişçi tüketim"
+    ],
+    [
+     "a conspicuous absence",
+     "göze çarpan bir yokluk"
+    ]
+   ],
+   "example": [
+    "He felt conspicuous in his bright suit.",
+    "Parlak takım elbisesiyle göze battığını hissetti."
+   ],
+   "synonyms": [
+    "noticeable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "curb",
+   "pos": "verb",
+   "meanings": [
+    "dizginlemek",
+    "sınırlamak"
+   ],
+   "patterns": [
+    [
+     "curb inflation",
+     "enflasyonu dizginlemek"
+    ],
+    [
+     "curb spending",
+     "harcamayı sınırlamak"
+    ]
+   ],
+   "example": [
+    "The government plans to curb inflation.",
+    "Hükümet enflasyonu dizginlemeyi planlıyor."
+   ],
+   "synonyms": [
+    "restrain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dedicate",
+   "pos": "verb",
+   "meanings": [
+    "adamak",
+    "ithaf etmek"
+   ],
+   "patterns": [
+    [
+     "dedicate to",
+     "...e adamak"
+    ],
+    [
+     "dedicated staff",
+     "kendini işine adamış personel"
+    ]
+   ],
+   "example": [
+    "She dedicated her life to science.",
+    "Hayatını bilime adadı."
+   ],
+   "synonyms": [
+    "devote"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deficit",
+   "pos": "noun",
+   "meanings": [
+    "açık"
+   ],
+   "patterns": [
+    [
+     "budget deficit",
+     "bütçe açığı"
+    ],
+    [
+     "trade deficit",
+     "dış ticaret açığı"
+    ]
+   ],
+   "example": [
+    "The government must reduce the budget deficit.",
+    "Hükümet bütçe açığını azaltmalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dilemma",
+   "pos": "noun",
+   "meanings": [
+    "ikilem"
+   ],
+   "patterns": [
+    [
+     "face a dilemma",
+     "bir ikilemle karşılaşmak"
+    ],
+    [
+     "a moral dilemma",
+     "ahlaki bir ikilem"
+    ]
+   ],
+   "example": [
+    "Doctors often face difficult moral dilemmas.",
+    "Doktorlar sık sık zor ahlaki ikilemlerle karşılaşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "discrepancy",
+   "pos": "noun",
+   "meanings": [
+    "tutarsızlık",
+    "fark"
+   ],
+   "patterns": [
+    [
+     "a discrepancy between",
+     "...arasında bir tutarsızlık"
+    ],
+    [
+     "explain the discrepancy",
+     "farkı açıklamak"
+    ]
+   ],
+   "example": [
+    "There is a discrepancy between the two reports.",
+    "İki rapor arasında bir tutarsızlık var."
+   ],
+   "synonyms": [
+    "inconsistency"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dispute",
+   "pos": "noun",
+   "meanings": [
+    "anlaşmazlık"
+   ],
+   "patterns": [
+    [
+     "a legal dispute",
+     "hukuki bir anlaşmazlık"
+    ],
+    [
+     "settle a dispute",
+     "anlaşmazlığı çözmek"
+    ]
+   ],
+   "example": [
+    "The two companies are in a dispute over money.",
+    "İki şirket para konusunda bir anlaşmazlık içinde."
+   ],
+   "synonyms": [
+    "disagreement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dissent",
+   "pos": "noun",
+   "meanings": [
+    "muhalefet",
+    "karşı görüş"
+   ],
+   "patterns": [
+    [
+     "political dissent",
+     "siyasi muhalefet"
+    ],
+    [
+     "voice dissent",
+     "karşı görüş bildirmek"
+    ]
+   ],
+   "example": [
+    "The government does not tolerate dissent.",
+    "Hükümet muhalefete tahammül etmiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "divert",
+   "pos": "verb",
+   "meanings": [
+    "yönünü değiştirmek",
+    "saptırmak"
+   ],
+   "patterns": [
+    [
+     "divert attention",
+     "dikkati dağıtmak"
+    ],
+    [
+     "divert resources",
+     "kaynakları başka yöne aktarmak"
+    ]
+   ],
+   "example": [
+    "Traffic was diverted because of the accident.",
+    "Kaza nedeniyle trafik başka yöne çevrildi."
+   ],
+   "synonyms": [
+    "redirect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dormant",
+   "pos": "adjective",
+   "meanings": [
+    "uykuda",
+    "etkin olmayan"
+   ],
+   "patterns": [
+    [
+     "a dormant volcano",
+     "sönmüş yanardağ"
+    ],
+    [
+     "lie dormant",
+     "uykuda kalmak"
+    ]
+   ],
+   "example": [
+    "The virus can remain dormant for years.",
+    "Virüs yıllarca uykuda kalabilir."
+   ],
+   "synonyms": [
+    "inactive"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "elicit",
+   "pos": "verb",
+   "meanings": [
+    "ortaya çıkarmak",
+    "almak (yanıt)"
+   ],
+   "patterns": [
+    [
+     "elicit a response",
+     "bir yanıt almak"
+    ],
+    [
+     "elicit information",
+     "bilgi almak"
+    ]
+   ],
+   "example": [
+    "The question elicited a strong reaction.",
+    "Soru güçlü bir tepkiye yol açtı."
+   ],
+   "synonyms": [
+    "draw out"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "eminent",
+   "pos": "adjective",
+   "meanings": [
+    "seçkin",
+    "ünlü"
+   ],
+   "patterns": [
+    [
+     "an eminent scientist",
+     "seçkin bir bilim insanı"
+    ],
+    [
+     "eminent scholars",
+     "ünlü akademisyenler"
+    ]
+   ],
+   "example": [
+    "An eminent scientist gave the opening lecture.",
+    "Açılış konuşmasını seçkin bir bilim insanı yaptı."
+   ],
+   "synonyms": [
+    "distinguished"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "emphasis",
+   "pos": "noun",
+   "meanings": [
+    "vurgu"
+   ],
+   "patterns": [
+    [
+     "place emphasis on",
+     "...e vurgu yapmak"
+    ],
+    [
+     "a strong emphasis",
+     "güçlü bir vurgu"
+    ]
+   ],
+   "example": [
+    "The school places great emphasis on reading.",
+    "Okul okumaya büyük vurgu yapıyor."
+   ],
+   "synonyms": [
+    "stress"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "endorse",
+   "pos": "verb",
+   "meanings": [
+    "desteklemek",
+    "onaylamak"
+   ],
+   "patterns": [
+    [
+     "endorse a candidate",
+     "bir adayı desteklemek"
+    ],
+    [
+     "endorse a plan",
+     "bir planı onaylamak"
+    ]
+   ],
+   "example": [
+    "The union endorsed the agreement.",
+    "Sendika anlaşmayı onayladı."
+   ],
+   "synonyms": [
+    "support"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "endure",
+   "pos": "verb",
+   "meanings": [
+    "dayanmak",
+    "sürmek"
+   ],
+   "patterns": [
+    [
+     "endure hardship",
+     "zorluğa katlanmak"
+    ],
+    [
+     "endure for centuries",
+     "yüzyıllarca sürmek"
+    ]
+   ],
+   "example": [
+    "They endured years of poverty.",
+    "Yıllarca yoksulluğa katlandılar."
+   ],
+   "synonyms": [
+    "bear"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "entity",
+   "pos": "noun",
+   "meanings": [
+    "varlık",
+    "kuruluş"
+   ],
+   "patterns": [
+    [
+     "a legal entity",
+     "tüzel kişilik"
+    ],
+    [
+     "a separate entity",
+     "ayrı bir varlık"
+    ]
+   ],
+   "example": [
+    "The company is a separate legal entity.",
+    "Şirket ayrı bir tüzel kişiliktir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "erratic",
+   "pos": "adjective",
+   "meanings": [
+    "düzensiz",
+    "tutarsız"
+   ],
+   "patterns": [
+    [
+     "erratic behaviour",
+     "tutarsız davranış"
+    ],
+    [
+     "erratic weather",
+     "düzensiz hava"
+    ]
+   ],
+   "example": [
+    "His behaviour has become erratic.",
+    "Davranışları tutarsız hâle geldi."
+   ],
+   "synonyms": [
+    "unpredictable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "escalate",
+   "pos": "verb",
+   "meanings": [
+    "tırmanmak",
+    "şiddetlenmek"
+   ],
+   "patterns": [
+    [
+     "escalate into",
+     "...e dönüşmek"
+    ],
+    [
+     "tensions escalate",
+     "gerginlik tırmanır"
+    ]
+   ],
+   "example": [
+    "The protest escalated into violence.",
+    "Protesto şiddete dönüştü."
+   ],
+   "synonyms": [
+    "intensify"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "excerpt",
+   "pos": "noun",
+   "meanings": [
+    "alıntı",
+    "bölüm"
+   ],
+   "patterns": [
+    [
+     "an excerpt from",
+     "...den bir alıntı"
+    ],
+    [
+     "short excerpts",
+     "kısa alıntılar"
+    ]
+   ],
+   "example": [
+    "Read the excerpt and answer the questions.",
+    "Alıntıyı okuyup soruları yanıtlayın."
+   ],
+   "synonyms": [
+    "extract"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exempt",
+   "pos": "adjective",
+   "meanings": [
+    "muaf"
+   ],
+   "patterns": [
+    [
+     "exempt from tax",
+     "vergiden muaf"
+    ],
+    [
+     "be exempt from",
+     "...den muaf olmak"
+    ]
+   ],
+   "example": [
+    "Children are exempt from the fee.",
+    "Çocuklar ücretten muaftır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "exert",
+   "pos": "verb",
+   "meanings": [
+    "uygulamak (güç, baskı)"
+   ],
+   "patterns": [
+    [
+     "exert pressure",
+     "baskı uygulamak"
+    ],
+    [
+     "exert influence",
+     "etki etmek"
+    ]
+   ],
+   "example": [
+    "The group exerts a strong influence on policy.",
+    "Grup politika üzerinde güçlü bir etki yapıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "explicitly",
+   "pos": "adverb",
+   "meanings": [
+    "açıkça"
+   ],
+   "patterns": [
+    [
+     "explicitly state",
+     "açıkça belirtmek"
+    ],
+    [
+     "explicitly forbidden",
+     "açıkça yasaklanmış"
+    ]
+   ],
+   "example": [
+    "The law explicitly forbids discrimination.",
+    "Yasa ayrımcılığı açıkça yasaklıyor."
+   ],
+   "synonyms": [
+    "clearly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fatigue",
+   "pos": "noun",
+   "meanings": [
+    "yorgunluk"
+   ],
+   "patterns": [
+    [
+     "mental fatigue",
+     "zihinsel yorgunluk"
+    ],
+    [
+     "suffer from fatigue",
+     "yorgunluk çekmek"
+    ]
+   ],
+   "example": [
+    "Fatigue is a common symptom of the disease.",
+    "Yorgunluk hastalığın yaygın bir belirtisidir."
+   ],
+   "synonyms": [
+    "tiredness"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "feeble",
+   "pos": "adjective",
+   "meanings": [
+    "zayıf",
+    "güçsüz"
+   ],
+   "patterns": [
+    [
+     "a feeble attempt",
+     "cılız bir girişim"
+    ],
+    [
+     "a feeble excuse",
+     "zayıf bir bahane"
+    ]
+   ],
+   "example": [
+    "He made a feeble excuse.",
+    "Zayıf bir bahane uydurdu."
+   ],
+   "synonyms": [
+    "weak"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "forthcoming",
+   "pos": "adjective",
+   "meanings": [
+    "yaklaşan",
+    "yakında çıkacak"
+   ],
+   "patterns": [
+    [
+     "the forthcoming election",
+     "yaklaşan seçim"
+    ],
+    [
+     "forthcoming book",
+     "yakında çıkacak kitap"
+    ]
+   ],
+   "example": [
+    "The forthcoming election will be important.",
+    "Yaklaşan seçim önemli olacak."
+   ],
+   "synonyms": [
+    "upcoming"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fragile",
+   "pos": "adjective",
+   "meanings": [
+    "kırılgan"
+   ],
+   "patterns": [
+    [
+     "a fragile peace",
+     "kırılgan bir barış"
+    ],
+    [
+     "fragile ecosystems",
+     "kırılgan ekosistemler"
+    ]
+   ],
+   "example": [
+    "The economy remains fragile.",
+    "Ekonomi kırılganlığını koruyor."
+   ],
+   "synonyms": [
+    "delicate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "gradient",
+   "pos": "noun",
+   "meanings": [
+    "eğim",
+    "gradyan"
+   ],
+   "patterns": [
+    [
+     "a steep gradient",
+     "dik bir eğim"
+    ],
+    [
+     "temperature gradient",
+     "sıcaklık gradyanı"
+    ]
+   ],
+   "example": [
+    "The road has a steep gradient.",
+    "Yolun dik bir eğimi var."
+   ],
+   "synonyms": [
+    "slope"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hazardous",
+   "pos": "adjective",
+   "meanings": [
+    "tehlikeli",
+    "zararlı"
+   ],
+   "patterns": [
+    [
+     "hazardous waste",
+     "tehlikeli atık"
+    ],
+    [
+     "hazardous conditions",
+     "tehlikeli koşullar"
+    ]
+   ],
+   "example": [
+    "Hazardous waste must be handled carefully.",
+    "Tehlikeli atıklar dikkatle işlenmelidir."
+   ],
+   "synonyms": [
+    "dangerous"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "heighten",
+   "pos": "verb",
+   "meanings": [
+    "artırmak",
+    "yoğunlaştırmak"
+   ],
+   "patterns": [
+    [
+     "heighten awareness",
+     "farkındalığı artırmak"
+    ],
+    [
+     "heighten tension",
+     "gerilimi yükseltmek"
+    ]
+   ],
+   "example": [
+    "The campaign aims to heighten awareness of the disease.",
+    "Kampanya hastalık konusunda farkındalığı artırmayı amaçlıyor."
+   ],
+   "synonyms": [
+    "increase"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hostile",
+   "pos": "adjective",
+   "meanings": [
+    "düşmanca",
+    "olumsuz"
+   ],
+   "patterns": [
+    [
+     "a hostile environment",
+     "düşmanca bir ortam"
+    ],
+    [
+     "hostile to",
+     "...e karşı düşmanca"
+    ]
+   ],
+   "example": [
+    "The crowd was hostile.",
+    "Kalabalık düşmanca davranıyordu."
+   ],
+   "synonyms": [
+    "unfriendly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ideology",
+   "pos": "noun",
+   "meanings": [
+    "ideoloji"
+   ],
+   "patterns": [
+    [
+     "political ideology",
+     "siyasi ideoloji"
+    ],
+    [
+     "a dominant ideology",
+     "egemen bir ideoloji"
+    ]
+   ],
+   "example": [
+    "The party's ideology has changed over time.",
+    "Partinin ideolojisi zamanla değişti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "immense",
+   "pos": "adjective",
+   "meanings": [
+    "muazzam",
+    "engin"
+   ],
+   "patterns": [
+    [
+     "immense pressure",
+     "muazzam baskı"
+    ],
+    [
+     "of immense value",
+     "çok büyük değerde"
+    ]
+   ],
+   "example": [
+    "The project requires immense effort.",
+    "Proje muazzam bir çaba gerektiriyor."
+   ],
+   "synonyms": [
+    "enormous"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impair",
+   "pos": "verb",
+   "meanings": [
+    "bozmak",
+    "zayıflatmak"
+   ],
+   "patterns": [
+    [
+     "impair judgement",
+     "muhakemeyi bozmak"
+    ],
+    [
+     "impaired vision",
+     "zayıflamış görme"
+    ]
+   ],
+   "example": [
+    "Alcohol impairs your ability to drive.",
+    "Alkol araç kullanma yeteneğinizi bozar."
+   ],
+   "synonyms": [
+    "damage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impartial",
+   "pos": "adjective",
+   "meanings": [
+    "tarafsız"
+   ],
+   "patterns": [
+    [
+     "an impartial judge",
+     "tarafsız bir yargıç"
+    ],
+    [
+     "impartial advice",
+     "tarafsız tavsiye"
+    ]
+   ],
+   "example": [
+    "Judges must be impartial.",
+    "Yargıçlar tarafsız olmalıdır."
+   ],
+   "synonyms": [
+    "neutral"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impede",
+   "pos": "verb",
+   "meanings": [
+    "engellemek"
+   ],
+   "patterns": [
+    [
+     "impede progress",
+     "ilerlemeyi engellemek"
+    ],
+    [
+     "impede growth",
+     "büyümeyi engellemek"
+    ]
+   ],
+   "example": [
+    "Bad roads impede economic development.",
+    "Kötü yollar ekonomik kalkınmayı engelliyor."
+   ],
+   "synonyms": [
+    "hinder"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "incompatible",
+   "pos": "adjective",
+   "meanings": [
+    "bağdaşmaz",
+    "uyumsuz"
+   ],
+   "patterns": [
+    [
+     "incompatible with",
+     "...ile bağdaşmaz"
+    ],
+    [
+     "incompatible systems",
+     "uyumsuz sistemler"
+    ]
+   ],
+   "example": [
+    "Their views are incompatible.",
+    "Görüşleri bağdaşmıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "indifferent",
+   "pos": "adjective",
+   "meanings": [
+    "kayıtsız",
+    "ilgisiz"
+   ],
+   "patterns": [
+    [
+     "indifferent to",
+     "...e kayıtsız"
+    ],
+    [
+     "remain indifferent",
+     "kayıtsız kalmak"
+    ]
+   ],
+   "example": [
+    "He seemed indifferent to the result.",
+    "Sonuca kayıtsız görünüyordu."
+   ],
+   "synonyms": [
+    "unconcerned"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inflict",
+   "pos": "verb",
+   "meanings": [
+    "vermek (zarar, acı)"
+   ],
+   "patterns": [
+    [
+     "inflict damage",
+     "zarar vermek"
+    ],
+    [
+     "inflict pain",
+     "acı çektirmek"
+    ]
+   ],
+   "example": [
+    "The storm inflicted serious damage.",
+    "Fırtına ciddi zarar verdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "intact",
+   "pos": "adjective",
+   "meanings": [
+    "sağlam",
+    "bozulmamış"
+   ],
+   "patterns": [
+    [
+     "remain intact",
+     "sağlam kalmak"
+    ],
+    [
+     "largely intact",
+     "büyük ölçüde bozulmamış"
+    ]
+   ],
+   "example": [
+    "The old walls are still intact.",
+    "Eski surlar hâlâ sağlam."
+   ],
+   "synonyms": [
+    "undamaged"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "interim",
+   "pos": "adjective",
+   "meanings": [
+    "geçici",
+    "ara"
+   ],
+   "patterns": [
+    [
+     "an interim report",
+     "ara rapor"
+    ],
+    [
+     "interim government",
+     "geçici hükümet"
+    ]
+   ],
+   "example": [
+    "An interim government was formed.",
+    "Geçici bir hükümet kuruldu."
+   ],
+   "synonyms": [
+    "temporary"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "jeopardise",
+   "pos": "verb",
+   "meanings": [
+    "tehlikeye atmak"
+   ],
+   "patterns": [
+    [
+     "jeopardise safety",
+     "güvenliği tehlikeye atmak"
+    ],
+    [
+     "jeopardise the future",
+     "geleceği tehlikeye atmak"
+    ]
+   ],
+   "example": [
+    "The strike could jeopardise the company's future.",
+    "Grev şirketin geleceğini tehlikeye atabilir."
+   ],
+   "synonyms": [
+    "endanger"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "lucrative",
+   "pos": "adjective",
+   "meanings": [
+    "kazançlı",
+    "kârlı"
+   ],
+   "patterns": [
+    [
+     "a lucrative business",
+     "kârlı bir iş"
+    ],
+    [
+     "a lucrative contract",
+     "kazançlı bir sözleşme"
+    ]
+   ],
+   "example": [
+    "Tourism is a lucrative industry.",
+    "Turizm kârlı bir sektördür."
+   ],
+   "synonyms": [
+    "profitable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "meticulous",
+   "pos": "adjective",
+   "meanings": [
+    "titiz"
+   ],
+   "patterns": [
+    [
+     "meticulous research",
+     "titiz araştırma"
+    ],
+    [
+     "meticulous attention to detail",
+     "ayrıntılara titizlikle dikkat"
+    ]
+   ],
+   "example": [
+    "She is meticulous in her work.",
+    "İşinde titizdir."
+   ],
+   "synonyms": [
+    "careful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mundane",
+   "pos": "adjective",
+   "meanings": [
+    "sıradan",
+    "gündelik"
+   ],
+   "patterns": [
+    [
+     "mundane tasks",
+     "sıradan işler"
+    ],
+    [
+     "mundane life",
+     "gündelik yaşam"
+    ]
+   ],
+   "example": [
+    "Robots can do mundane tasks.",
+    "Robotlar sıradan işleri yapabilir."
+   ],
+   "synonyms": [
+    "ordinary"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "oppress",
+   "pos": "verb",
+   "meanings": [
+    "ezmek",
+    "baskı altında tutmak"
+   ],
+   "patterns": [
+    [
+     "oppress minorities",
+     "azınlıkları ezmek"
+    ],
+    [
+     "oppressed people",
+     "ezilen halklar"
+    ]
+   ],
+   "example": [
+    "The regime oppressed its own people.",
+    "Rejim kendi halkını ezdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "outset",
+   "pos": "noun",
+   "meanings": [
+    "başlangıç"
+   ],
+   "patterns": [
+    [
+     "at the outset",
+     "başlangıçta"
+    ],
+    [
+     "from the outset",
+     "en baştan"
+    ]
+   ],
+   "example": [
+    "We made our position clear from the outset.",
+    "Tutumumuzu en baştan açıkça belirttik."
+   ],
+   "synonyms": [
+    "start"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "overwhelming",
+   "pos": "adjective",
+   "meanings": [
+    "ezici",
+    "karşı konulmaz"
+   ],
+   "patterns": [
+    [
+     "an overwhelming majority",
+     "ezici çoğunluk"
+    ],
+    [
+     "overwhelming evidence",
+     "ezici kanıt"
+    ]
+   ],
+   "example": [
+    "The plan won overwhelming support.",
+    "Plan ezici bir destek gördü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "plight",
+   "pos": "noun",
+   "meanings": [
+    "kötü durum",
+    "çile"
+   ],
+   "patterns": [
+    [
+     "the plight of refugees",
+     "mültecilerin durumu"
+    ],
+    [
+     "highlight the plight",
+     "zor duruma dikkat çekmek"
+    ]
+   ],
+   "example": [
+    "The film shows the plight of homeless people.",
+    "Film evsizlerin zor durumunu gösteriyor."
+   ],
+   "synonyms": [
+    "difficulty"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "precaution",
+   "pos": "noun",
+   "meanings": [
+    "önlem"
+   ],
+   "patterns": [
+    [
+     "take precautions",
+     "önlem almak"
+    ],
+    [
+     "as a precaution",
+     "önlem olarak"
+    ]
+   ],
+   "example": [
+    "As a precaution, the school was closed.",
+    "Önlem olarak okul kapatıldı."
+   ],
+   "synonyms": [
+    "safeguard"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "proliferation",
+   "pos": "noun",
+   "meanings": [
+    "yayılma",
+    "çoğalma"
+   ],
+   "patterns": [
+    [
+     "nuclear proliferation",
+     "nükleer silahların yayılması"
+    ],
+    [
+     "the proliferation of",
+     "...in çoğalması"
+    ]
+   ],
+   "example": [
+    "There has been a proliferation of online shops.",
+    "Çevrimiçi dükkânlarda bir çoğalma oldu."
+   ],
+   "synonyms": [
+    "spread"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prudent",
+   "pos": "adjective",
+   "meanings": [
+    "tedbirli",
+    "akıllıca"
+   ],
+   "patterns": [
+    [
+     "a prudent decision",
+     "akıllıca bir karar"
+    ],
+    [
+     "prudent use",
+     "tedbirli kullanım"
+    ]
+   ],
+   "example": [
+    "It would be prudent to save some money.",
+    "Biraz para biriktirmek akıllıca olur."
+   ],
+   "synonyms": [
+    "wise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "rampant",
+   "pos": "adjective",
+   "meanings": [
+    "kontrolsüz yayılan",
+    "yaygın"
+   ],
+   "patterns": [
+    [
+     "rampant inflation",
+     "kontrolsüz enflasyon"
+    ],
+    [
+     "rampant corruption",
+     "yaygın yolsuzluk"
+    ]
+   ],
+   "example": [
+    "Corruption was rampant.",
+    "Yolsuzluk kontrolsüzce yaygındı."
+   ],
+   "synonyms": [
+    "widespread"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reckless",
+   "pos": "adjective",
+   "meanings": [
+    "pervasız",
+    "dikkatsiz"
+   ],
+   "patterns": [
+    [
+     "reckless driving",
+     "dikkatsiz sürüş"
+    ],
+    [
+     "reckless spending",
+     "pervasız harcama"
+    ]
+   ],
+   "example": [
+    "He was fined for reckless driving.",
+    "Dikkatsiz sürüş nedeniyle para cezası aldı."
+   ],
+   "synonyms": [
+    "careless"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "remedy",
+   "pos": "noun",
+   "meanings": [
+    "çare"
+   ],
+   "patterns": [
+    [
+     "a remedy for",
+     "...e çare"
+    ],
+    [
+     "home remedies",
+     "evde uygulanan çareler"
+    ]
+   ],
+   "example": [
+    "There is no simple remedy for the problem.",
+    "Sorunun basit bir çaresi yok."
+   ],
+   "synonyms": [
+    "cure"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "resilient",
+   "pos": "adjective",
+   "meanings": [
+    "dirençli",
+    "çabuk toparlanan"
+   ],
+   "patterns": [
+    [
+     "a resilient economy",
+     "dirençli bir ekonomi"
+    ],
+    [
+     "resilient communities",
+     "dirençli topluluklar"
+    ]
+   ],
+   "example": [
+    "Children are often remarkably resilient.",
+    "Çocuklar çoğu zaman şaşırtıcı derecede dirençlidir."
+   ],
+   "synonyms": [
+    "tough"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "scrutinise",
+   "pos": "verb",
+   "meanings": [
+    "incelemek"
+   ],
+   "patterns": [
+    [
+     "scrutinise the data",
+     "verileri incelemek"
+    ],
+    [
+     "closely scrutinise",
+     "yakından incelemek"
+    ]
+   ],
+   "example": [
+    "Experts scrutinised the report carefully.",
+    "Uzmanlar raporu dikkatle inceledi."
+   ],
+   "synonyms": [
+    "examine"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "stagnant",
+   "pos": "adjective",
+   "meanings": [
+    "durgun"
+   ],
+   "patterns": [
+    [
+     "a stagnant economy",
+     "durgun bir ekonomi"
+    ],
+    [
+     "stagnant water",
+     "durgun su"
+    ]
+   ],
+   "example": [
+    "Wages have been stagnant for years.",
+    "Ücretler yıllardır yerinde sayıyor."
+   ],
+   "synonyms": [
+    "static"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "stringent",
+   "pos": "adjective",
+   "meanings": [
+    "sıkı",
+    "katı"
+   ],
+   "patterns": [
+    [
+     "stringent rules",
+     "sıkı kurallar"
+    ],
+    [
+     "stringent controls",
+     "katı denetimler"
+    ]
+   ],
+   "example": [
+    "The industry faces stringent regulations.",
+    "Sektör sıkı düzenlemelerle karşı karşıya."
+   ],
+   "synonyms": [
+    "strict"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "tranquil",
+   "pos": "adjective",
+   "meanings": [
+    "sakin",
+    "huzurlu"
+   ],
+   "patterns": [
+    [
+     "a tranquil place",
+     "huzurlu bir yer"
+    ],
+    [
+     "tranquil waters",
+     "sakin sular"
+    ]
+   ],
+   "example": [
+    "The village is tranquil and beautiful.",
+    "Köy sakin ve güzel."
+   ],
+   "synonyms": [
+    "calm",
+    "peaceful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adept",
+   "pos": "adjective",
+   "meanings": [
+    "usta",
+    "becerikli"
+   ],
+   "patterns": [
+    [
+     "adept at",
+     "...de usta"
+    ],
+    [
+     "highly adept",
+     "çok becerikli"
+    ]
+   ],
+   "example": [
+    "She is adept at solving problems.",
+    "Sorun çözmede ustadır."
+   ],
+   "synonyms": [
+    "skilled"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adjoining",
+   "pos": "adjective",
+   "meanings": [
+    "bitişik"
+   ],
+   "patterns": [
+    [
+     "adjoining rooms",
+     "bitişik odalar"
+    ],
+    [
+     "the adjoining building",
+     "yandaki bina"
+    ]
+   ],
+   "example": [
+    "The fire spread to the adjoining building.",
+    "Yangın yandaki binaya sıçradı."
+   ],
+   "synonyms": [
+    "adjacent"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "admittedly",
+   "pos": "adverb",
+   "meanings": [
+    "kabul etmek gerekir ki"
+   ],
+   "patterns": [
+    [
+     "admittedly, ...",
+     "kabul etmek gerekir ki, ..."
+    ],
+    [
+     "admittedly small",
+     "kuşkusuz küçük"
+    ]
+   ],
+   "example": [
+    "Admittedly, the plan has some weaknesses.",
+    "Kabul etmek gerekir ki planın bazı zayıflıkları var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "adversely",
+   "pos": "adverb",
+   "meanings": [
+    "olumsuz biçimde"
+   ],
+   "patterns": [
+    [
+     "adversely affect",
+     "olumsuz etkilemek"
+    ],
+    [
+     "adversely affected",
+     "olumsuz etkilenmiş"
+    ]
+   ],
+   "example": [
+    "Bad weather may adversely affect the harvest.",
+    "Kötü hava hasadı olumsuz etkileyebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "aftermath",
+   "pos": "noun",
+   "meanings": [
+    "sonrası",
+    "ardından gelen dönem"
+   ],
+   "patterns": [
+    [
+     "in the aftermath of",
+     "...in ardından"
+    ],
+    [
+     "the immediate aftermath",
+     "hemen sonrası"
+    ]
+   ],
+   "example": [
+    "In the aftermath of the war, food was scarce.",
+    "Savaşın ardından yiyecek kıttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "allegiance",
+   "pos": "noun",
+   "meanings": [
+    "bağlılık",
+    "sadakat"
+   ],
+   "patterns": [
+    [
+     "pledge allegiance",
+     "bağlılık yemini etmek"
+    ],
+    [
+     "allegiance to",
+     "...e bağlılık"
+    ]
+   ],
+   "example": [
+    "Soldiers swore allegiance to the new government.",
+    "Askerler yeni hükümete bağlılık yemini etti."
+   ],
+   "synonyms": [
+    "loyalty"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "anomaly",
+   "pos": "noun",
+   "meanings": [
+    "anormallik",
+    "sapma"
+   ],
+   "patterns": [
+    [
+     "a statistical anomaly",
+     "istatistiksel bir sapma"
+    ],
+    [
+     "an apparent anomaly",
+     "görünürde bir anormallik"
+    ]
+   ],
+   "example": [
+    "The result may be an anomaly.",
+    "Sonuç bir sapma olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "apprehensive",
+   "pos": "adjective",
+   "meanings": [
+    "endişeli",
+    "kaygılı"
+   ],
+   "patterns": [
+    [
+     "apprehensive about",
+     "...konusunda endişeli"
+    ],
+    [
+     "feel apprehensive",
+     "kaygılı hissetmek"
+    ]
+   ],
+   "example": [
+    "Many students feel apprehensive about exams.",
+    "Birçok öğrenci sınavlar konusunda kaygılı hisseder."
+   ],
+   "synonyms": [
+    "anxious"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "arduous",
+   "pos": "adjective",
+   "meanings": [
+    "zahmetli",
+    "çetin"
+   ],
+   "patterns": [
+    [
+     "an arduous journey",
+     "zahmetli bir yolculuk"
+    ],
+    [
+     "arduous work",
+     "çetin iş"
+    ]
+   ],
+   "example": [
+    "The climb was long and arduous.",
+    "Tırmanış uzun ve zahmetliydi."
+   ],
+   "synonyms": [
+    "difficult"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "assimilate",
+   "pos": "verb",
+   "meanings": [
+    "özümsemek",
+    "uyum sağlamak"
+   ],
+   "patterns": [
+    [
+     "assimilate information",
+     "bilgiyi özümsemek"
+    ],
+    [
+     "assimilate into",
+     "...e uyum sağlamak"
+    ]
+   ],
+   "example": [
+    "Children assimilate new languages quickly.",
+    "Çocuklar yeni dilleri hızla özümser."
+   ],
+   "synonyms": [
+    "absorb"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "astute",
+   "pos": "adjective",
+   "meanings": [
+    "zeki",
+    "kurnaz"
+   ],
+   "patterns": [
+    [
+     "an astute observer",
+     "keskin bir gözlemci"
+    ],
+    [
+     "astute decisions",
+     "akıllıca kararlar"
+    ]
+   ],
+   "example": [
+    "She is an astute businesswoman.",
+    "Zeki bir iş kadını."
+   ],
+   "synonyms": [
+    "shrewd"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "attest",
+   "pos": "verb",
+   "meanings": [
+    "tanıklık etmek",
+    "doğrulamak"
+   ],
+   "patterns": [
+    [
+     "attest to",
+     "...i doğrulamak"
+    ],
+    [
+     "can attest",
+     "tanıklık edebilmek"
+    ]
+   ],
+   "example": [
+    "Many visitors can attest to the beauty of the city.",
+    "Birçok ziyaretçi kentin güzelliğini doğrulayabilir."
+   ],
+   "synonyms": [
+    "confirm"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "bewildering",
+   "pos": "adjective",
+   "meanings": [
+    "şaşırtıcı",
+    "kafa karıştırıcı"
+   ],
+   "patterns": [
+    [
+     "a bewildering variety",
+     "şaşırtıcı bir çeşitlilik"
+    ],
+    [
+     "bewildering choice",
+     "kafa karıştırıcı seçenekler"
+    ]
+   ],
+   "example": [
+    "There is a bewildering variety of products.",
+    "Şaşırtıcı bir ürün çeşitliliği var."
+   ],
+   "synonyms": [
+    "confusing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cater",
+   "pos": "verb",
+   "meanings": [
+    "hitap etmek",
+    "karşılamak"
+   ],
+   "patterns": [
+    [
+     "cater for",
+     "...e hitap etmek"
+    ],
+    [
+     "cater to the needs",
+     "ihtiyaçları karşılamak"
+    ]
+   ],
+   "example": [
+    "The school caters for children with special needs.",
+    "Okul özel gereksinimli çocuklara hitap ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cohesive",
+   "pos": "adjective",
+   "meanings": [
+    "bütünleşik",
+    "uyumlu"
+   ],
+   "patterns": [
+    [
+     "a cohesive team",
+     "uyumlu bir takım"
+    ],
+    [
+     "cohesive society",
+     "bütünleşik toplum"
+    ]
+   ],
+   "example": [
+    "The team is small but cohesive.",
+    "Takım küçük ama uyumlu."
+   ],
+   "synonyms": [
+    "united"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "commensurate",
+   "pos": "adjective",
+   "meanings": [
+    "orantılı",
+    "denk"
+   ],
+   "patterns": [
+    [
+     "commensurate with",
+     "...ile orantılı"
+    ],
+    [
+     "salary commensurate with experience",
+     "deneyime göre maaş"
+    ]
+   ],
+   "example": [
+    "Pay should be commensurate with experience.",
+    "Ücret deneyimle orantılı olmalıdır."
+   ],
+   "synonyms": [
+    "proportionate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "compelling",
+   "pos": "adjective",
+   "meanings": [
+    "ikna edici",
+    "güçlü"
+   ],
+   "patterns": [
+    [
+     "compelling evidence",
+     "ikna edici kanıt"
+    ],
+    [
+     "a compelling argument",
+     "güçlü bir argüman"
+    ]
+   ],
+   "example": [
+    "There is compelling evidence that the drug works.",
+    "İlacın işe yaradığına dair ikna edici kanıtlar var."
+   ],
+   "synonyms": [
+    "convincing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "conducive",
+   "pos": "adjective",
+   "meanings": [
+    "elverişli"
+   ],
+   "patterns": [
+    [
+     "conducive to",
+     "...e elverişli"
+    ],
+    [
+     "conducive to learning",
+     "öğrenmeye elverişli"
+    ]
+   ],
+   "example": [
+    "A quiet room is conducive to study.",
+    "Sessiz bir oda çalışmaya elverişlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "contend",
+   "pos": "verb",
+   "meanings": [
+    "ileri sürmek",
+    "mücadele etmek"
+   ],
+   "patterns": [
+    [
+     "contend that",
+     "...i ileri sürmek"
+    ],
+    [
+     "contend with",
+     "...ile mücadele etmek"
+    ]
+   ],
+   "example": [
+    "Critics contend that the law is unfair.",
+    "Eleştirmenler yasanın adaletsiz olduğunu ileri sürüyor."
+   ],
+   "synonyms": [
+    "argue"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cumbersome",
+   "pos": "adjective",
+   "meanings": [
+    "hantal",
+    "külfetli"
+   ],
+   "patterns": [
+    [
+     "a cumbersome process",
+     "külfetli bir süreç"
+    ],
+    [
+     "cumbersome equipment",
+     "hantal ekipman"
+    ]
+   ],
+   "example": [
+    "The application process is cumbersome.",
+    "Başvuru süreci külfetli."
+   ],
+   "synonyms": [
+    "awkward"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "daunting",
+   "pos": "adjective",
+   "meanings": [
+    "göz korkutucu"
+   ],
+   "patterns": [
+    [
+     "a daunting task",
+     "göz korkutucu bir iş"
+    ],
+    [
+     "daunting challenges",
+     "yıldırıcı zorluklar"
+    ]
+   ],
+   "example": [
+    "Learning a new language can be daunting.",
+    "Yeni bir dil öğrenmek göz korkutucu olabilir."
+   ],
+   "synonyms": [
+    "intimidating"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "debris",
+   "pos": "noun",
+   "meanings": [
+    "enkaz",
+    "moloz"
+   ],
+   "patterns": [
+    [
+     "clear the debris",
+     "enkazı kaldırmak"
+    ],
+    [
+     "space debris",
+     "uzay çöpü"
+    ]
+   ],
+   "example": [
+    "Workers cleared the debris after the storm.",
+    "İşçiler fırtınadan sonra enkazı kaldırdı."
+   ],
+   "synonyms": [
+    "rubble"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deplete",
+   "pos": "verb",
+   "meanings": [
+    "tüketmek"
+   ],
+   "patterns": [
+    [
+     "deplete resources",
+     "kaynakları tüketmek"
+    ],
+    [
+     "ozone depletion",
+     "ozon tabakasının incelmesi"
+    ]
+   ],
+   "example": [
+    "Overfishing can deplete fish stocks.",
+    "Aşırı avlanma balık stoklarını tüketebilir."
+   ],
+   "synonyms": [
+    "exhaust"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deter",
+   "pos": "verb",
+   "meanings": [
+    "caydırmak"
+   ],
+   "patterns": [
+    [
+     "deter crime",
+     "suçu caydırmak"
+    ],
+    [
+     "deter someone from",
+     "birini ...den caydırmak"
+    ]
+   ],
+   "example": [
+    "High prices may deter tourists.",
+    "Yüksek fiyatlar turistleri caydırabilir."
+   ],
+   "synonyms": [
+    "discourage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "diligent",
+   "pos": "adjective",
+   "meanings": [
+    "çalışkan",
+    "özenli"
+   ],
+   "patterns": [
+    [
+     "a diligent student",
+     "çalışkan bir öğrenci"
+    ],
+    [
+     "diligent work",
+     "özenli çalışma"
+    ]
+   ],
+   "example": [
+    "She is a diligent worker.",
+    "Çalışkan bir işçidir."
+   ],
+   "synonyms": [
+    "hard-working"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "disparity",
+   "pos": "noun",
+   "meanings": [
+    "eşitsizlik",
+    "fark"
+   ],
+   "patterns": [
+    [
+     "income disparity",
+     "gelir eşitsizliği"
+    ],
+    [
+     "regional disparities",
+     "bölgesel farklılıklar"
+    ]
+   ],
+   "example": [
+    "There is a large disparity between rich and poor.",
+    "Zengin ile yoksul arasında büyük bir eşitsizlik var."
+   ],
+   "synonyms": [
+    "inequality"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dubious",
+   "pos": "adjective",
+   "meanings": [
+    "şüpheli",
+    "kuşkulu"
+   ],
+   "patterns": [
+    [
+     "dubious claims",
+     "şüpheli iddialar"
+    ],
+    [
+     "of dubious value",
+     "değeri kuşkulu"
+    ]
+   ],
+   "example": [
+    "The evidence is dubious.",
+    "Kanıt şüpheli."
+   ],
+   "synonyms": [
+    "doubtful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "embark",
+   "pos": "verb",
+   "meanings": [
+    "başlamak (bir işe)"
+   ],
+   "patterns": [
+    [
+     "embark on",
+     "...e girişmek"
+    ],
+    [
+     "embark on a career",
+     "bir kariyere başlamak"
+    ]
+   ],
+   "example": [
+    "The company is about to embark on a new project.",
+    "Şirket yeni bir projeye başlamak üzere."
+   ],
+   "synonyms": [
+    "begin"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "enact",
+   "pos": "verb",
+   "meanings": [
+    "yasalaştırmak"
+   ],
+   "patterns": [
+    [
+     "enact a law",
+     "yasa çıkarmak"
+    ],
+    [
+     "enact legislation",
+     "mevzuat yürürlüğe koymak"
+    ]
+   ],
+   "example": [
+    "Parliament enacted a new law.",
+    "Meclis yeni bir yasa çıkardı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "entrenched",
+   "pos": "adjective",
+   "meanings": [
+    "kökleşmiş"
+   ],
+   "patterns": [
+    [
+     "deeply entrenched",
+     "derinden kökleşmiş"
+    ],
+    [
+     "entrenched attitudes",
+     "kökleşmiş tutumlar"
+    ]
+   ],
+   "example": [
+    "Such attitudes are deeply entrenched.",
+    "Bu tür tutumlar derinden kökleşmiş."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "exacerbate",
+   "pos": "verb",
+   "meanings": [
+    "şiddetlendirmek",
+    "kötüleştirmek"
+   ],
+   "patterns": [
+    [
+     "exacerbate a problem",
+     "bir sorunu kötüleştirmek"
+    ],
+    [
+     "exacerbate tensions",
+     "gerginliği artırmak"
+    ]
+   ],
+   "example": [
+    "The drought exacerbated the food crisis.",
+    "Kuraklık gıda krizini şiddetlendirdi."
+   ],
+   "synonyms": [
+    "worsen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "feasibility",
+   "pos": "noun",
+   "meanings": [
+    "uygulanabilirlik"
+   ],
+   "patterns": [
+    [
+     "feasibility study",
+     "fizibilite çalışması"
+    ],
+    [
+     "assess feasibility",
+     "uygulanabilirliği değerlendirmek"
+    ]
+   ],
+   "example": [
+    "A feasibility study will be carried out.",
+    "Bir fizibilite çalışması yapılacak."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fervent",
+   "pos": "adjective",
+   "meanings": [
+    "ateşli",
+    "tutkulu"
+   ],
+   "patterns": [
+    [
+     "a fervent supporter",
+     "ateşli bir destekçi"
+    ],
+    [
+     "fervent hope",
+     "yürekten umut"
+    ]
+   ],
+   "example": [
+    "He is a fervent supporter of the team.",
+    "Takımın ateşli bir destekçisi."
+   ],
+   "synonyms": [
+    "passionate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "foresee",
+   "pos": "verb",
+   "meanings": [
+    "öngörmek"
+   ],
+   "patterns": [
+    [
+     "foresee problems",
+     "sorunları öngörmek"
+    ],
+    [
+     "difficult to foresee",
+     "öngörmesi zor"
+    ]
+   ],
+   "example": [
+    "Nobody could foresee the crisis.",
+    "Kimse krizi öngöremedi."
+   ],
+   "synonyms": [
+    "predict"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hamper",
+   "pos": "verb",
+   "meanings": [
+    "engellemek"
+   ],
+   "patterns": [
+    [
+     "hamper efforts",
+     "çabaları engellemek"
+    ],
+    [
+     "hamper progress",
+     "ilerlemeyi aksatmak"
+    ]
+   ],
+   "example": [
+    "Heavy snow hampered rescue efforts.",
+    "Yoğun kar kurtarma çalışmalarını engelledi."
+   ],
+   "synonyms": [
+    "hinder"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "imminent",
+   "pos": "adjective",
+   "meanings": [
+    "yakın",
+    "eli kulağında"
+   ],
+   "patterns": [
+    [
+     "imminent danger",
+     "yakın tehlike"
+    ],
+    [
+     "an imminent threat",
+     "yakın bir tehdit"
+    ]
+   ],
+   "example": [
+    "The storm is imminent.",
+    "Fırtına an meselesi."
+   ],
+   "synonyms": [
+    "impending"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "incessant",
+   "pos": "adjective",
+   "meanings": [
+    "durmak bilmeyen"
+   ],
+   "patterns": [
+    [
+     "incessant noise",
+     "bitmek bilmeyen gürültü"
+    ],
+    [
+     "incessant rain",
+     "dinmeyen yağmur"
+    ]
+   ],
+   "example": [
+    "The incessant noise kept us awake.",
+    "Durmak bilmeyen gürültü bizi uyutmadı."
+   ],
+   "synonyms": [
+    "constant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inclination",
+   "pos": "noun",
+   "meanings": [
+    "eğilim",
+    "istek"
+   ],
+   "patterns": [
+    [
+     "an inclination to",
+     "...e eğilim"
+    ],
+    [
+     "by inclination",
+     "yaradılış gereği"
+    ]
+   ],
+   "example": [
+    "She had no inclination to leave.",
+    "Ayrılmaya hiç niyeti yoktu."
+   ],
+   "synonyms": [
+    "tendency"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inextricably",
+   "pos": "adverb",
+   "meanings": [
+    "ayrılmaz biçimde"
+   ],
+   "patterns": [
+    [
+     "inextricably linked",
+     "ayrılmaz biçimde bağlı"
+    ],
+    [
+     "inextricably bound",
+     "birbirine sıkıca bağlı"
+    ]
+   ],
+   "example": [
+    "Health and wealth are inextricably linked.",
+    "Sağlık ve varlık ayrılmaz biçimde bağlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "innate",
+   "pos": "adjective",
+   "meanings": [
+    "doğuştan"
+   ],
+   "patterns": [
+    [
+     "an innate ability",
+     "doğuştan bir yetenek"
+    ],
+    [
+     "innate curiosity",
+     "doğuştan merak"
+    ]
+   ],
+   "example": [
+    "Humans have an innate capacity for language.",
+    "İnsanların doğuştan bir dil yetisi vardır."
+   ],
+   "synonyms": [
+    "inborn"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "intricate",
+   "pos": "adjective",
+   "meanings": [
+    "karmaşık",
+    "girift"
+   ],
+   "patterns": [
+    [
+     "intricate patterns",
+     "girift desenler"
+    ],
+    [
+     "an intricate system",
+     "karmaşık bir sistem"
+    ]
+   ],
+   "example": [
+    "The carpet has an intricate design.",
+    "Halının girift bir deseni var."
+   ],
+   "synonyms": [
+    "complex"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "lament",
+   "pos": "verb",
+   "meanings": [
+    "yakınmak",
+    "yasını tutmak"
+   ],
+   "patterns": [
+    [
+     "lament the loss",
+     "kaybın yasını tutmak"
+    ],
+    [
+     "lament the decline",
+     "gerilemeden yakınmak"
+    ]
+   ],
+   "example": [
+    "Many people lament the loss of local shops.",
+    "Birçok kişi yerel dükkânların kaybından yakınıyor."
+   ],
+   "synonyms": [
+    "mourn"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "lenient",
+   "pos": "adjective",
+   "meanings": [
+    "hoşgörülü",
+    "yumuşak"
+   ],
+   "patterns": [
+    [
+     "a lenient sentence",
+     "hafif bir ceza"
+    ],
+    [
+     "lenient towards",
+     "...e karşı hoşgörülü"
+    ]
+   ],
+   "example": [
+    "The judge was criticised for being too lenient.",
+    "Yargıç fazla yumuşak olmakla eleştirildi."
+   ],
+   "synonyms": [
+    "mild"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mitigation",
+   "pos": "noun",
+   "meanings": [
+    "hafifletme",
+    "azaltma"
+   ],
+   "patterns": [
+    [
+     "climate mitigation",
+     "iklim etkilerini azaltma"
+    ],
+    [
+     "risk mitigation",
+     "risk azaltma"
+    ]
+   ],
+   "example": [
+    "Mitigation measures are needed to reduce flood risk.",
+    "Sel riskini azaltmak için hafifletme önlemleri gerekiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "nominal",
+   "pos": "adjective",
+   "meanings": [
+    "göstermelik",
+    "sembolik"
+   ],
+   "patterns": [
+    [
+     "a nominal fee",
+     "sembolik bir ücret"
+    ],
+    [
+     "nominal leader",
+     "göstermelik lider"
+    ]
+   ],
+   "example": [
+    "Visitors pay a nominal fee.",
+    "Ziyaretçiler sembolik bir ücret ödüyor."
+   ],
+   "synonyms": [
+    "token"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "onset",
+   "pos": "noun",
+   "meanings": [
+    "başlangıç"
+   ],
+   "patterns": [
+    [
+     "the onset of winter",
+     "kışın başlangıcı"
+    ],
+    [
+     "the onset of the disease",
+     "hastalığın başlaması"
+    ]
+   ],
+   "example": [
+    "The onset of the disease is usually sudden.",
+    "Hastalığın başlangıcı genellikle anidir."
+   ],
+   "synonyms": [
+    "beginning"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "opaque",
+   "pos": "adjective",
+   "meanings": [
+    "anlaşılmaz",
+    "saydam olmayan"
+   ],
+   "patterns": [
+    [
+     "an opaque process",
+     "anlaşılmaz bir süreç"
+    ],
+    [
+     "opaque glass",
+     "buzlu cam"
+    ]
+   ],
+   "example": [
+    "The decision-making process is opaque.",
+    "Karar alma süreci anlaşılmaz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pertinent",
+   "pos": "adjective",
+   "meanings": [
+    "ilgili",
+    "yerinde"
+   ],
+   "patterns": [
+    [
+     "a pertinent question",
+     "yerinde bir soru"
+    ],
+    [
+     "pertinent to",
+     "...ile ilgili"
+    ]
+   ],
+   "example": [
+    "She asked a pertinent question.",
+    "Yerinde bir soru sordu."
+   ],
+   "synonyms": [
+    "relevant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "plummet",
+   "pos": "verb",
+   "meanings": [
+    "hızla düşmek"
+   ],
+   "patterns": [
+    [
+     "prices plummet",
+     "fiyatlar çakılır"
+    ],
+    [
+     "plummet to",
+     "...e düşmek"
+    ]
+   ],
+   "example": [
+    "Sales may plummet if prices rise.",
+    "Fiyatlar artarsa satışlar hızla düşebilir."
+   ],
+   "synonyms": [
+    "plunge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ponder",
+   "pos": "verb",
+   "meanings": [
+    "üzerinde düşünmek"
+   ],
+   "patterns": [
+    [
+     "ponder a question",
+     "bir soru üzerinde düşünmek"
+    ],
+    [
+     "ponder the future",
+     "geleceği düşünmek"
+    ]
+   ],
+   "example": [
+    "She paused to ponder the question.",
+    "Soru üzerinde düşünmek için durdu."
+   ],
+   "synonyms": [
+    "consider"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "proficiency",
+   "pos": "noun",
+   "meanings": [
+    "yeterlik",
+    "ustalık"
+   ],
+   "patterns": [
+    [
+     "language proficiency",
+     "dil yeterliği"
+    ],
+    [
+     "proficiency test",
+     "yeterlik sınavı"
+    ]
+   ],
+   "example": [
+    "The exam measures English proficiency.",
+    "Sınav İngilizce yeterliğini ölçer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "propensity",
+   "pos": "noun",
+   "meanings": [
+    "eğilim"
+   ],
+   "patterns": [
+    [
+     "a propensity to",
+     "...e eğilim"
+    ],
+    [
+     "propensity for violence",
+     "şiddete eğilim"
+    ]
+   ],
+   "example": [
+    "Some people have a propensity to take risks.",
+    "Bazı insanların risk alma eğilimi vardır."
+   ],
+   "synonyms": [
+    "tendency"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reciprocate",
+   "pos": "verb",
+   "meanings": [
+    "karşılık vermek"
+   ],
+   "patterns": [
+    [
+     "reciprocate kindness",
+     "iyiliğe karşılık vermek"
+    ],
+    [
+     "reciprocate a favour",
+     "bir iyiliğin karşılığını vermek"
+    ]
+   ],
+   "example": [
+    "If you help others, they are likely to reciprocate.",
+    "Başkalarına yardım ederseniz karşılık vermeleri olasıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rejuvenate",
+   "pos": "verb",
+   "meanings": [
+    "gençleştirmek",
+    "canlandırmak"
+   ],
+   "patterns": [
+    [
+     "rejuvenate a city",
+     "bir kenti canlandırmak"
+    ],
+    [
+     "feel rejuvenated",
+     "gençleşmiş hissetmek"
+    ]
+   ],
+   "example": [
+    "The project aims to rejuvenate the old town.",
+    "Proje eski kenti canlandırmayı amaçlıyor."
+   ],
+   "synonyms": [
+    "revitalise"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "The coffeehouse as a public space",
+   "sentences": [
+    [
+     "When coffee spread through the Middle East and later Europe, the coffeehouse became a new kind of public space.",
+     "Kahve Orta Doğu'ya ve daha sonra Avrupa'ya yayıldığında kahvehane yeni bir tür kamusal alan hâline geldi."
+    ],
+    [
+     "People gathered there to read newspapers, play games and discuss politics, and strangers could meet as equals.",
+     "İnsanlar orada gazete okumak, oyun oynamak ve siyaset tartışmak için toplanıyor, yabancılar da eşit olarak karşılaşabiliyordu."
+    ],
+    [
+     "Some historians argue that such gatherings helped to create a public sphere in which ordinary citizens could debate public affairs.",
+     "Bazı tarihçiler bu tür buluşmaların sıradan vatandaşların kamu meselelerini tartışabildiği bir kamusal alanın oluşmasına yardım ettiğini savunuyor."
+    ],
+    [
+     "For this reason, the authorities were occasionally suspicious of coffeehouses, which they saw as centres of gossip and dissent, and some even attempted to close them.",
+     "Bu nedenle yetkililer zaman zaman kahvehaneleri dedikodu ve muhalefet merkezleri olarak görüp onlardan kuşkulandı, hatta bazıları onları kapatmaya teşebbüs etti."
+    ],
+    [
+     "These attempts usually failed because of the popularity of the drink.",
+     "Bu girişimler içeceğin rağbeti nedeniyle genellikle başarısız oldu."
+    ]
+   ],
+   "targets": [
+    [
+     "coffee",
+     "coffee"
+    ],
+    [
+     "coffeehouse",
+     "coffeehouse"
+    ],
+    [
+     "gather",
+     "gathered"
+    ],
+    [
+     "discuss",
+     "discuss"
+    ],
+    [
+     "politics",
+     "politics"
+    ],
+    [
+     "stranger",
+     "strangers"
+    ],
+    [
+     "equal",
+     "equals"
+    ],
+    [
+     "gathering",
+     "gatherings"
+    ],
+    [
+     "public sphere",
+     "public sphere"
+    ],
+    [
+     "authorities",
+     "authorities"
+    ],
+    [
+     "occasionally",
+     "occasionally"
+    ],
+    [
+     "suspicious",
+     "suspicious"
+    ],
+    [
+     "gossip",
+     "gossip"
+    ],
+    [
+     "attempt",
+     "attempted"
+    ],
+    [
+     "popularity",
+     "popularity"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the social and political role of early coffeehouses",
+      "how coffee is grown",
+      "why authorities liked coffeehouses",
+      "the health effects of coffee",
+      "the history of newspapers"
+     ],
+     "answer": 0,
+     "explanation": "Metin ilk kahvehanelerin toplumsal ve siyasal rolünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the authorities feared coffeehouses mainly because ___.",
+     "options": [
+      "people discussed politics freely there",
+      "coffee was dangerous to health",
+      "they were too expensive",
+      "they sold alcohol",
+      "they were only for the rich"
+     ],
+     "answer": 0,
+     "explanation": "Yetkililer onları dedikodu ve muhalefet merkezi olarak görüyordu; insanlar orada siyaseti serbestçe tartışıyordu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'suspicious' in the passage is closest in meaning to ___.",
+     "options": [
+      "distrustful",
+      "proud",
+      "tired",
+      "careless",
+      "generous"
+     ],
+     "answer": 0,
+     "explanation": "'were occasionally suspicious of coffeehouses' zaman zaman kahvehanelere güvenmiyorlardı demektir.",
+     "word": "suspicious"
+    }
+   ]
+  },
+  {
+   "title": "The rise of wind power",
+   "sentences": [
+    [
+     "The cost of electricity from wind turbines has fallen sharply, and in many places wind power is now competitive with fossil fuels.",
+     "Rüzgâr türbinlerinden elde edilen elektriğin maliyeti keskin biçimde düştü ve birçok yerde rüzgâr enerjisi artık fosil yakıtlarla rekabet edebiliyor."
+    ],
+    [
+     "Like other renewable sources, however, it is intermittent: turbines produce electricity only when the wind blows.",
+     "Ancak diğer yenilenebilir kaynaklar gibi kesintilidir: türbinler yalnızca rüzgâr estiğinde elektrik üretir."
+    ],
+    [
+     "To keep the grid stable, energy companies need ways to store surplus power or to import it from other regions.",
+     "Şebekeyi dengede tutmak için enerji şirketlerinin fazla enerjiyi depolamanın ya da başka bölgelerden getirmenin yollarına ihtiyacı var."
+    ],
+    [
+     "Some residents also object to turbines because they change the landscape, which is one reason why more offshore wind farms are being built.",
+     "Bazı sakinler de türbinler manzarayı değiştirdiği için onlara itiraz ediyor; daha fazla açık deniz rüzgâr santrali kurulmasının bir nedeni de budur."
+    ]
+   ],
+   "targets": [
+    [
+     "cost",
+     "cost"
+    ],
+    [
+     "wind",
+     "wind"
+    ],
+    [
+     "turbine",
+     "turbines"
+    ],
+    [
+     "fall",
+     "fallen"
+    ],
+    [
+     "competitive",
+     "competitive"
+    ],
+    [
+     "fossil fuel",
+     "fossil fuels"
+    ],
+    [
+     "renewable",
+     "renewable"
+    ],
+    [
+     "intermittent",
+     "intermittent"
+    ],
+    [
+     "blow",
+     "blows"
+    ],
+    [
+     "grid",
+     "grid"
+    ],
+    [
+     "store",
+     "store"
+    ],
+    [
+     "surplus",
+     "surplus"
+    ],
+    [
+     "object",
+     "object"
+    ],
+    [
+     "landscape",
+     "landscape"
+    ],
+    [
+     "offshore",
+     "offshore"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the growth of wind power and the challenges it faces",
+      "why wind power is too expensive",
+      "how to build a turbine",
+      "why coal is better than wind",
+      "the history of electricity"
+     ],
+     "answer": 0,
+     "explanation": "Metin rüzgâr enerjisinin büyümesini ve karşılaştığı güçlükleri anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that offshore wind farms ___.",
+     "options": [
+      "cause fewer complaints about the landscape",
+      "produce no electricity",
+      "are cheaper than fossil fuels everywhere",
+      "do not need the grid",
+      "work even without wind"
+     ],
+     "answer": 0,
+     "explanation": "Sakinler manzara nedeniyle itiraz ediyor; açık deniz santralleri manzara konusunda daha az şikâyete yol açar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'intermittent' in the passage is closest in meaning to ___.",
+     "options": [
+      "not continuous",
+      "cheap",
+      "powerful",
+      "permanent",
+      "dangerous"
+     ],
+     "answer": 0,
+     "explanation": "'it is intermittent' kesintilidir, sürekli değildir demektir.",
+     "word": "intermittent"
+    }
+   ]
+  },
+  {
+   "title": "Why do we dream?",
+   "sentences": [
+    [
+     "Most vivid dreams occur during a phase of sleep marked by rapid eye movement, but their purpose has long puzzled scientists.",
+     "Canlı rüyaların çoğu hızlı göz hareketiyle belirginleşen bir uyku evresinde görülür, ancak işlevleri bilim insanlarının kafasını uzun süredir karıştırıyor."
+    ],
+    [
+     "One theory suggests that dreams allow the brain to rehearse responses to threatening situations.",
+     "Bir kurama göre rüyalar beynin tehlikeli durumlara verilecek tepkileri prova etmesini sağlar."
+    ],
+    [
+     "Another proposes that they help us process emotional memories.",
+     "Bir diğeri rüyaların duygusal anıları işlememize yardım ettiğini öne sürer."
+    ],
+    [
+     "A third view holds that dreams are simply the result of random brain activity, which the mind then turns into a meaningful story.",
+     "Üçüncü bir görüşe göre rüyalar yalnızca rastgele beyin etkinliğinin sonucudur ve zihin bunu anlamlı bir öyküye dönüştürür."
+    ],
+    [
+     "These theories are not necessarily incompatible, yet the strange imagery of dreams remains largely a mystery, and any interpretation of individual dreams should be treated with caution.",
+     "Bu kuramlar birbirini dışlamak zorunda değildir, yine de rüyaların tuhaf imgeleri büyük ölçüde bir gizem olarak kalıyor ve tek tek rüyaların her türlü yorumuna ihtiyatla yaklaşılmalıdır."
+    ]
+   ],
+   "targets": [
+    [
+     "vivid",
+     "vivid"
+    ],
+    [
+     "dream",
+     "dreams"
+    ],
+    [
+     "phase",
+     "phase"
+    ],
+    [
+     "rapid",
+     "rapid"
+    ],
+    [
+     "eye movement",
+     "eye movement"
+    ],
+    [
+     "purpose",
+     "purpose"
+    ],
+    [
+     "puzzle",
+     "puzzled"
+    ],
+    [
+     "rehearse",
+     "rehearse"
+    ],
+    [
+     "threatening",
+     "threatening"
+    ],
+    [
+     "emotional",
+     "emotional"
+    ],
+    [
+     "random",
+     "random"
+    ],
+    [
+     "meaningful",
+     "meaningful"
+    ],
+    [
+     "imagery",
+     "imagery"
+    ],
+    [
+     "mystery",
+     "mystery"
+    ],
+    [
+     "interpretation",
+     "interpretation"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "different theories about why we dream",
+      "how to remember your dreams",
+      "why dreams predict the future",
+      "how much sleep we need",
+      "why eye movements are dangerous"
+     ],
+     "answer": 0,
+     "explanation": "Metin neden rüya gördüğümüze ilişkin farklı kuramları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that books claiming to explain the meaning of every dream ___.",
+     "options": [
+      "should not be fully trusted",
+      "are based on strong evidence",
+      "are written by most scientists",
+      "prove the random activity theory",
+      "explain the purpose of sleep"
+     ],
+     "answer": 0,
+     "explanation": "Tek tek rüyaların yorumuna ihtiyatla yaklaşılmalı; bu tür kitaplara tam güvenilmemeli."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'rehearse' in the passage is closest in meaning to ___.",
+     "options": [
+      "practise",
+      "forget",
+      "avoid",
+      "record",
+      "describe"
+     ],
+     "answer": 0,
+     "explanation": "'rehearse responses' tepkileri prova etmek, alıştırma yapmak demektir.",
+     "word": "rehearse"
+    }
+   ]
+  },
+  {
+   "title": "The memory of elephants",
+   "sentences": [
+    [
+     "Elephants live in family groups led by an older female, known as the matriarch.",
+     "Filler matriarch olarak bilinen yaşlı bir dişinin önderlik ettiği aile gruplarında yaşar."
+    ],
+    [
+     "Studies suggest that herds with an experienced matriarch are better at surviving a drought, because she can remember the location of distant waterholes.",
+     "Çalışmalar, deneyimli bir dişi lideri olan sürülerin kuraklıktan daha iyi kurtulduğunu gösteriyor, çünkü lider uzak suvatların yerini hatırlayabiliyor."
+    ],
+    [
+     "Elephants also communicate using a low rumble that is largely inaudible to humans and can travel several kilometres.",
+     "Filler ayrıca insanlarca büyük ölçüde duyulamayan ve birkaç kilometre yol alabilen alçak bir gürlemeyle iletişim kurar."
+    ],
+    [
+     "They appear to grieve, often returning to the remains of dead relatives.",
+     "Yas tutuyor gibi görünürler; çoğu zaman ölmüş akrabalarının kalıntılarına geri dönerler."
+    ],
+    [
+     "When poaching removes older females, valuable knowledge is lost, and the survival of the whole herd may be threatened.",
+     "Kaçak avcılık yaşlı dişileri yok ettiğinde değerli bilgi kaybolur ve bütün sürünün hayatta kalması tehdit altına girebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "elephant",
+     "Elephants"
+    ],
+    [
+     "matriarch",
+     "matriarch"
+    ],
+    [
+     "herd",
+     "herds"
+    ],
+    [
+     "experienced",
+     "experienced"
+    ],
+    [
+     "drought",
+     "drought"
+    ],
+    [
+     "distant",
+     "distant"
+    ],
+    [
+     "waterhole",
+     "waterholes"
+    ],
+    [
+     "rumble",
+     "rumble"
+    ],
+    [
+     "inaudible",
+     "inaudible"
+    ],
+    [
+     "kilometre",
+     "kilometres"
+    ],
+    [
+     "grieve",
+     "grieve"
+    ],
+    [
+     "remains",
+     "remains"
+    ],
+    [
+     "poaching",
+     "poaching"
+    ],
+    [
+     "knowledge",
+     "knowledge"
+    ],
+    [
+     "survival",
+     "survival"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the role of memory and older females in elephant groups",
+      "why elephants are dangerous to humans",
+      "how elephants find food in forests",
+      "the history of poaching",
+      "why elephants live alone"
+     ],
+     "answer": 0,
+     "explanation": "Metin fil gruplarında bellek ve yaşlı dişilerin rolünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that hunting older female elephants is especially harmful because ___.",
+     "options": [
+      "it removes knowledge the herd needs to survive",
+      "older females are the fastest runners",
+      "young elephants cannot hear",
+      "it makes droughts more frequent",
+      "males cannot find water at all"
+     ],
+     "answer": 0,
+     "explanation": "Yaşlı dişilerle değerli bilgi kaybolur ve sürünün hayatta kalması tehlikeye girer."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'inaudible' in the passage is closest in meaning to ___.",
+     "options": [
+      "impossible to hear",
+      "very loud",
+      "frightening",
+      "pleasant",
+      "unclear in meaning"
+     ],
+     "answer": 0,
+     "explanation": "'largely inaudible to humans' insanlarca büyük ölçüde duyulamayan demektir.",
+     "word": "inaudible"
+    }
+   ]
+  },
+  {
+   "title": "Learning online",
+   "sentences": [
+    [
+     "Free online courses offered by universities were once expected to democratise higher education, since anyone with an internet connection could enrol.",
+     "Üniversitelerin sunduğu ücretsiz çevrimiçi kursların bir zamanlar yükseköğretimi herkese açacağı bekleniyordu, çünkü internet bağlantısı olan herkes kaydolabiliyordu."
+    ],
+    [
+     "In practice, only a small proportion of those who enrol complete a course, and the learners who finish are disproportionately people who already have a degree.",
+     "Uygulamada kaydolanların yalnızca küçük bir oranı kursu tamamlıyor ve bitirenler orantısız biçimde zaten diploması olan kişiler oluyor."
+    ],
+    [
+     "Studying alone requires considerable self-discipline, and without deadlines or an instructor many people lose interest.",
+     "Tek başına çalışmak hatırı sayılır bir öz disiplin gerektirir ve teslim tarihleri ya da bir eğitmen olmadan birçok kişi ilgisini kaybeder."
+    ],
+    [
+     "Online courses can be a valuable supplement for motivated learners, but they are not yet a substitute for traditional teaching.",
+     "Çevrimiçi kurslar istekli öğrenciler için değerli bir tamamlayıcı olabilir, ancak henüz geleneksel öğretimin yerini tutmuyor."
+    ]
+   ],
+   "targets": [
+    [
+     "online",
+     "online"
+    ],
+    [
+     "course",
+     "courses"
+    ],
+    [
+     "university",
+     "universities"
+    ],
+    [
+     "democratise",
+     "democratise"
+    ],
+    [
+     "enrol",
+     "enrol"
+    ],
+    [
+     "proportion",
+     "proportion"
+    ],
+    [
+     "complete",
+     "complete"
+    ],
+    [
+     "disproportionately",
+     "disproportionately"
+    ],
+    [
+     "degree",
+     "degree"
+    ],
+    [
+     "self-discipline",
+     "self-discipline"
+    ],
+    [
+     "deadline",
+     "deadlines"
+    ],
+    [
+     "instructor",
+     "instructor"
+    ],
+    [
+     "motivated",
+     "motivated"
+    ],
+    [
+     "supplement",
+     "supplement"
+    ],
+    [
+     "substitute",
+     "substitute"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the promise and limits of free online courses",
+      "why universities should close",
+      "how to get a degree quickly",
+      "why deadlines are unnecessary",
+      "the history of the internet"
+     ],
+     "answer": 0,
+     "explanation": "Metin ücretsiz çevrimiçi kursların vaadini ve sınırlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that online courses have so far mainly benefited ___.",
+     "options": [
+      "people who were already well educated",
+      "people without any education",
+      "instructors rather than learners",
+      "those who dislike studying alone",
+      "traditional universities only"
+     ],
+     "answer": 0,
+     "explanation": "Bitirenler orantısız biçimde zaten diploması olanlar; en çok iyi eğitimli kişilere yaradı."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'substitute' in the passage is closest in meaning to ___.",
+     "options": [
+      "replacement",
+      "addition",
+      "cause",
+      "example",
+      "improvement"
+     ],
+     "answer": 0,
+     "explanation": "'not yet a substitute for traditional teaching' henüz geleneksel öğretimin yerine geçecek bir şey değil demektir.",
+     "word": "substitute"
+    }
+   ]
+  }
+ ]
+}
