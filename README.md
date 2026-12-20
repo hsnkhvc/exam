@@ -67,12 +67,13 @@ Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` al
 1. Parti `icerik-partileri/<bölüm>-<no>.json` dosyasına kimliksiz olarak yazılır (biçim `tools/add_batch.py` içinde).
 2. `python3 tools/add_batch.py icerik-partileri/<bölüm>-<no>.json` kalıcı kimlikleri ve sıklık sırasını verir, şıkları karıştırır,
    kelime–paragraf bağlantılarını kurar ve kontrolcü için `docs/kontrol/<bölüm>-parti-<no>.md` onay listesini üretir.
-3. `swift test` (ya da CI) bütün kuralları denetler.
-4. Kontrolcünün onayladığı kayıtlar `"approved": true` yapılır.
+3. `python3 tools/link_top_words.py <bölüm>` en sık 40 kelimeyi metninde geçtikleri ikinci bir paragrafa bağlar.
+4. `swift test` (ya da CI) bütün kuralları denetler.
+5. Kontrolcünün onayladığı kayıtlar `"approved": true` yapılır.
 
 Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
 
-Depodaki içerik: **YÖKDİL Sağlık** beş partisi tamam (500 kelime, 36 paragraf, 108 anlama sorusu); diğer üç bölümde tohum
+Depodaki içerik: **YÖKDİL Sağlık** altı partisi tamam (600 kelime, 42 paragraf, 126 anlama sorusu; hedef sayıya ulaştı); diğer üç bölümde tohum
 içerik var (21–24 kelime, 2 paragraf). Her bölümde 20 seviye sorusu var. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
 ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 

@@ -1,0 +1,3271 @@
+{
+ "section": "saglik",
+ "batch": "06",
+ "words": [
+  {
+   "band": "temel",
+   "word": "dizzy",
+   "pos": "adjective",
+   "meanings": [
+    "başı dönen"
+   ],
+   "patterns": [
+    [
+     "feel dizzy",
+     "başı dönmek"
+    ],
+    [
+     "dizzy spells",
+     "baş dönmesi nöbetleri"
+    ]
+   ],
+   "example": [
+    "Standing up too quickly can make you feel dizzy.",
+    "Çok hızlı ayağa kalkmak başınızı döndürebilir."
+   ],
+   "synonyms": [
+    "light-headed"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "faint",
+   "pos": "verb",
+   "meanings": [
+    "bayılmak"
+   ],
+   "patterns": [
+    [
+     "faint from",
+     "...den bayılmak"
+    ],
+    [
+     "almost faint",
+     "neredeyse bayılmak"
+    ]
+   ],
+   "example": [
+    "She fainted because she had not eaten all day.",
+    "Bütün gün yemek yemediği için bayıldı."
+   ],
+   "synonyms": [
+    "pass out",
+    "collapse"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "heat",
+   "pos": "noun",
+   "meanings": [
+    "sıcak",
+    "ısı"
+   ],
+   "patterns": [
+    [
+     "extreme heat",
+     "aşırı sıcak"
+    ],
+    [
+     "heat exhaustion",
+     "sıcak bitkinliği"
+    ]
+   ],
+   "example": [
+    "Older people are vulnerable to extreme heat.",
+    "Yaşlılar aşırı sıcağa karşı korunmasızdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "summer",
+   "pos": "noun",
+   "meanings": [
+    "yaz"
+   ],
+   "patterns": [
+    [
+     "in summer",
+     "yazın"
+    ],
+    [
+     "summer months",
+     "yaz ayları"
+    ]
+   ],
+   "example": [
+    "Cases of food poisoning rise in summer.",
+    "Gıda zehirlenmesi vakaları yazın artar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "outdoor",
+   "pos": "adjective",
+   "meanings": [
+    "açık hava",
+    "dış mekân"
+   ],
+   "patterns": [
+    [
+     "outdoor activities",
+     "açık hava etkinlikleri"
+    ],
+    [
+     "outdoor workers",
+     "dışarıda çalışanlar"
+    ]
+   ],
+   "example": [
+    "Outdoor workers should drink water regularly.",
+    "Dışarıda çalışanlar düzenli olarak su içmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "shade",
+   "pos": "noun",
+   "meanings": [
+    "gölge"
+   ],
+   "patterns": [
+    [
+     "in the shade",
+     "gölgede"
+    ],
+    [
+     "seek shade",
+     "gölge aramak"
+    ]
+   ],
+   "example": [
+    "Stay in the shade during the hottest hours.",
+    "En sıcak saatlerde gölgede kalın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "income",
+   "pos": "noun",
+   "meanings": [
+    "gelir"
+   ],
+   "patterns": [
+    [
+     "low income",
+     "düşük gelir"
+    ],
+    [
+     "household income",
+     "hane geliri"
+    ]
+   ],
+   "example": [
+    "Families on a low income often eat less fresh food.",
+    "Düşük gelirli aileler çoğu zaman daha az taze gıda tüketir."
+   ],
+   "synonyms": [
+    "earnings",
+    "salary"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "job",
+   "pos": "noun",
+   "meanings": [
+    "iş"
+   ],
+   "patterns": [
+    [
+     "lose your job",
+     "işini kaybetmek"
+    ],
+    [
+     "a stressful job",
+     "stresli bir iş"
+    ]
+   ],
+   "example": [
+    "Losing a job can affect mental health.",
+    "İş kaybetmek ruh sağlığını etkileyebilir."
+   ],
+   "synonyms": [
+    "employment",
+    "work"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "city",
+   "pos": "noun",
+   "meanings": [
+    "şehir",
+    "kent"
+   ],
+   "patterns": [
+    [
+     "city centre",
+     "şehir merkezi"
+    ],
+    [
+     "large cities",
+     "büyük şehirler"
+    ]
+   ],
+   "example": [
+    "Air quality is often poor in a large city.",
+    "Büyük bir şehirde hava kalitesi çoğu zaman kötüdür."
+   ],
+   "synonyms": [
+    "town"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "village",
+   "pos": "noun",
+   "meanings": [
+    "köy"
+   ],
+   "patterns": [
+    [
+     "a small village",
+     "küçük bir köy"
+    ],
+    [
+     "village clinic",
+     "köy sağlık ocağı"
+    ]
+   ],
+   "example": [
+    "The nearest hospital is fifty kilometres from the village.",
+    "En yakın hastane köye elli kilometre uzaklıkta."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "lonely",
+   "pos": "adjective",
+   "meanings": [
+    "yalnız",
+    "kimsesiz"
+   ],
+   "patterns": [
+    [
+     "feel lonely",
+     "yalnız hissetmek"
+    ],
+    [
+     "lonely elderly people",
+     "yalnız yaşlılar"
+    ]
+   ],
+   "example": [
+    "Lonely people are more likely to become depressed.",
+    "Yalnız insanların depresyona girme olasılığı daha yüksektir."
+   ],
+   "synonyms": [
+    "isolated"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "friend",
+   "pos": "noun",
+   "meanings": [
+    "arkadaş"
+   ],
+   "patterns": [
+    [
+     "close friend",
+     "yakın arkadaş"
+    ],
+    [
+     "friends and family",
+     "dostlar ve aile"
+    ]
+   ],
+   "example": [
+    "Talking to a friend can reduce stress.",
+    "Bir arkadaşla konuşmak stresi azaltabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "talk",
+   "pos": "verb",
+   "meanings": [
+    "konuşmak"
+   ],
+   "patterns": [
+    [
+     "talk to",
+     "...ile konuşmak"
+    ],
+    [
+     "talk about",
+     "...hakkında konuşmak"
+    ]
+   ],
+   "example": [
+    "It helps to talk about your problems.",
+    "Sorunlarınız hakkında konuşmak işe yarar."
+   ],
+   "synonyms": [
+    "speak"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "support",
+   "pos": "noun",
+   "meanings": [
+    "destek"
+   ],
+   "patterns": [
+    [
+     "emotional support",
+     "duygusal destek"
+    ],
+    [
+     "support group",
+     "destek grubu"
+    ]
+   ],
+   "example": [
+    "Patients need emotional support after a diagnosis of cancer.",
+    "Hastaların kanser tanısından sonra duygusal desteğe ihtiyacı vardır."
+   ],
+   "synonyms": [
+    "help",
+    "assistance"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "bend",
+   "pos": "verb",
+   "meanings": [
+    "eğilmek",
+    "bükmek"
+   ],
+   "patterns": [
+    [
+     "bend down",
+     "eğilmek"
+    ],
+    [
+     "bend your knees",
+     "dizlerini bükmek"
+    ]
+   ],
+   "example": [
+    "Bend your knees when you pick something up.",
+    "Yerden bir şey alırken dizlerinizi bükün."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "lift",
+   "pos": "verb",
+   "meanings": [
+    "kaldırmak"
+   ],
+   "patterns": [
+    [
+     "lift heavy objects",
+     "ağır nesneler kaldırmak"
+    ],
+    [
+     "lift your arm",
+     "kolunu kaldırmak"
+    ]
+   ],
+   "example": [
+    "Do not lift heavy objects after surgery.",
+    "Ameliyattan sonra ağır nesneler kaldırmayın."
+   ],
+   "synonyms": [
+    "raise"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "carry",
+   "pos": "verb",
+   "meanings": [
+    "taşımak"
+   ],
+   "patterns": [
+    [
+     "carry a bag",
+     "çanta taşımak"
+    ],
+    [
+     "carry a disease",
+     "hastalık taşımak"
+    ]
+   ],
+   "example": [
+    "Mosquitoes carry malaria.",
+    "Sivrisinekler sıtma taşır."
+   ],
+   "synonyms": [
+    "transport"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "neck",
+   "pos": "noun",
+   "meanings": [
+    "boyun"
+   ],
+   "patterns": [
+    [
+     "neck pain",
+     "boyun ağrısı"
+    ],
+    [
+     "stiff neck",
+     "tutulmuş boyun"
+    ]
+   ],
+   "example": [
+    "Looking down at a phone can cause neck pain.",
+    "Telefona eğilerek bakmak boyun ağrısına yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "shoulder",
+   "pos": "noun",
+   "meanings": [
+    "omuz"
+   ],
+   "patterns": [
+    [
+     "shoulder pain",
+     "omuz ağrısı"
+    ],
+    [
+     "shoulder injury",
+     "omuz sakatlığı"
+    ]
+   ],
+   "example": [
+    "Swimmers often suffer shoulder injuries.",
+    "Yüzücüler sık sık omuz sakatlığı yaşar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "knee",
+   "pos": "noun",
+   "meanings": [
+    "diz"
+   ],
+   "patterns": [
+    [
+     "knee injury",
+     "diz sakatlığı"
+    ],
+    [
+     "knee replacement",
+     "diz protezi"
+    ]
+   ],
+   "example": [
+    "Running on hard surfaces can damage the knees.",
+    "Sert zeminde koşmak dizlere zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "early",
+   "pos": "adjective",
+   "meanings": [
+    "erken"
+   ],
+   "patterns": [
+    [
+     "early stage",
+     "erken evre"
+    ],
+    [
+     "early detection",
+     "erken tanı"
+    ]
+   ],
+   "example": [
+    "Early detection saves lives.",
+    "Erken tanı hayat kurtarır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "baby",
+   "pos": "noun",
+   "meanings": [
+    "bebek"
+   ],
+   "patterns": [
+    [
+     "newborn baby",
+     "yeni doğan bebek"
+    ],
+    [
+     "have a baby",
+     "bebek sahibi olmak"
+    ]
+   ],
+   "example": [
+    "The baby was born two weeks early.",
+    "Bebek iki hafta erken doğdu."
+   ],
+   "synonyms": [
+    "infant"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "mother",
+   "pos": "noun",
+   "meanings": [
+    "anne"
+   ],
+   "patterns": [
+    [
+     "expectant mother",
+     "anne adayı"
+    ],
+    [
+     "mother and baby",
+     "anne ve bebek"
+    ]
+   ],
+   "example": [
+    "Breastfeeding benefits both mother and baby.",
+    "Emzirmek hem anneye hem bebeğe yarar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "check",
+   "pos": "verb",
+   "meanings": [
+    "kontrol etmek"
+   ],
+   "patterns": [
+    [
+     "check regularly",
+     "düzenli kontrol etmek"
+    ],
+    [
+     "check your blood pressure",
+     "tansiyonunu kontrol etmek"
+    ]
+   ],
+   "example": [
+    "Check your blood sugar before every meal.",
+    "Her öğünden önce kan şekerinizi kontrol edin."
+   ],
+   "synonyms": [
+    "examine",
+    "test"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "needle",
+   "pos": "noun",
+   "meanings": [
+    "iğne"
+   ],
+   "patterns": [
+    [
+     "a sterile needle",
+     "steril iğne"
+    ],
+    [
+     "fear of needles",
+     "iğne korkusu"
+    ]
+   ],
+   "example": [
+    "Never share a needle with another person.",
+    "İğneyi asla başka biriyle paylaşmayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "finger",
+   "pos": "noun",
+   "meanings": [
+    "parmak"
+   ],
+   "patterns": [
+    [
+     "finger prick",
+     "parmaktan iğneyle kan alma"
+    ],
+    [
+     "index finger",
+     "işaret parmağı"
+    ]
+   ],
+   "example": [
+    "A drop of blood is taken from the finger.",
+    "Parmaktan bir damla kan alınır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "shame",
+   "pos": "noun",
+   "meanings": [
+    "utanç"
+   ],
+   "patterns": [
+    [
+     "a sense of shame",
+     "utanç duygusu"
+    ],
+    [
+     "feel shame",
+     "utanmak"
+    ]
+   ],
+   "example": [
+    "Shame stops many people from asking for help.",
+    "Utanç birçok insanın yardım istemesini engeller."
+   ],
+   "synonyms": [
+    "embarrassment"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "afraid",
+   "pos": "adjective",
+   "meanings": [
+    "korkmuş",
+    "korkan"
+   ],
+   "patterns": [
+    [
+     "afraid of",
+     "...den korkan"
+    ],
+    [
+     "afraid to",
+     "...mekten korkan"
+    ]
+   ],
+   "example": [
+    "Many children are afraid of injections.",
+    "Birçok çocuk iğneden korkar."
+   ],
+   "synonyms": [
+    "scared",
+    "frightened"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "thin",
+   "pos": "adjective",
+   "meanings": [
+    "zayıf",
+    "ince"
+   ],
+   "patterns": [
+    [
+     "very thin",
+     "çok zayıf"
+    ],
+    [
+     "thin skin",
+     "ince deri"
+    ]
+   ],
+   "example": [
+    "Very thin people may lack important nutrients.",
+    "Çok zayıf kişilerde önemli besin öğeleri eksik olabilir."
+   ],
+   "synonyms": [
+    "slim",
+    "underweight"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "warm",
+   "pos": "adjective",
+   "meanings": [
+    "ılık",
+    "sıcak"
+   ],
+   "patterns": [
+    [
+     "warm water",
+     "ılık su"
+    ],
+    [
+     "keep warm",
+     "sıcak tutmak"
+    ]
+   ],
+   "example": [
+    "Keep the baby warm in cold weather.",
+    "Soğuk havada bebeği sıcak tutun."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "cool",
+   "pos": "adjective",
+   "meanings": [
+    "serin"
+   ],
+   "patterns": [
+    [
+     "a cool place",
+     "serin bir yer"
+    ],
+    [
+     "keep cool",
+     "serin kalmak"
+    ]
+   ],
+   "example": [
+    "Store the medicine in a cool, dry place.",
+    "İlacı serin ve kuru bir yerde saklayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "heavy",
+   "pos": "adjective",
+   "meanings": [
+    "ağır",
+    "aşırı"
+   ],
+   "patterns": [
+    [
+     "heavy drinking",
+     "aşırı içki içme"
+    ],
+    [
+     "heavy bags",
+     "ağır çantalar"
+    ]
+   ],
+   "example": [
+    "Heavy drinking damages the liver.",
+    "Aşırı içki içmek karaciğere zarar verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "skip",
+   "pos": "verb",
+   "meanings": [
+    "atlamak"
+   ],
+   "patterns": [
+    [
+     "skip breakfast",
+     "kahvaltıyı atlamak"
+    ],
+    [
+     "skip a dose",
+     "bir dozu atlamak"
+    ]
+   ],
+   "example": [
+    "Do not skip a dose of your medicine.",
+    "İlacınızın bir dozunu atlamayın."
+   ],
+   "synonyms": [
+    "miss",
+    "omit"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inequality",
+   "pos": "noun",
+   "meanings": [
+    "eşitsizlik"
+   ],
+   "patterns": [
+    [
+     "health inequality",
+     "sağlıkta eşitsizlik"
+    ],
+    [
+     "reduce inequality",
+     "eşitsizliği azaltmak"
+    ]
+   ],
+   "example": [
+    "Health inequality between rich and poor areas is growing.",
+    "Zengin ve yoksul bölgeler arasındaki sağlık eşitsizliği büyüyor."
+   ],
+   "synonyms": [
+    "disparity"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "disparity",
+   "pos": "noun",
+   "meanings": [
+    "fark",
+    "eşitsizlik"
+   ],
+   "patterns": [
+    [
+     "a disparity between",
+     "...arasındaki fark"
+    ],
+    [
+     "regional disparities",
+     "bölgesel farklar"
+    ]
+   ],
+   "example": [
+    "There is a large disparity in life expectancy between regions.",
+    "Bölgeler arasında beklenen yaşam süresinde büyük bir fark var."
+   ],
+   "synonyms": [
+    "gap",
+    "inequality"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "affordable",
+   "pos": "adjective",
+   "meanings": [
+    "uygun fiyatlı",
+    "karşılanabilir"
+   ],
+   "patterns": [
+    [
+     "affordable care",
+     "karşılanabilir sağlık hizmeti"
+    ],
+    [
+     "affordable medicines",
+     "uygun fiyatlı ilaçlar"
+    ]
+   ],
+   "example": [
+    "Many families cannot find affordable health care.",
+    "Birçok aile karşılayabileceği bir sağlık hizmeti bulamıyor."
+   ],
+   "synonyms": [
+    "inexpensive",
+    "reasonable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "rural",
+   "pos": "adjective",
+   "meanings": [
+    "kırsal"
+   ],
+   "patterns": [
+    [
+     "rural areas",
+     "kırsal bölgeler"
+    ],
+    [
+     "rural population",
+     "kırsal nüfus"
+    ]
+   ],
+   "example": [
+    "Doctors are scarce in rural areas.",
+    "Kırsal bölgelerde doktor az."
+   ],
+   "synonyms": [
+    "country"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "urban",
+   "pos": "adjective",
+   "meanings": [
+    "kentsel"
+   ],
+   "patterns": [
+    [
+     "urban areas",
+     "kentsel alanlar"
+    ],
+    [
+     "urban population",
+     "kent nüfusu"
+    ]
+   ],
+   "example": [
+    "Urban air pollution is a major health risk.",
+    "Kentsel hava kirliliği önemli bir sağlık riskidir."
+   ],
+   "synonyms": [
+    "city"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "stigma",
+   "pos": "noun",
+   "meanings": [
+    "damgalama",
+    "toplumsal önyargı"
+   ],
+   "patterns": [
+    [
+     "stigma of mental illness",
+     "ruhsal hastalığa yönelik damgalama"
+    ],
+    [
+     "reduce stigma",
+     "damgalamayı azaltmak"
+    ]
+   ],
+   "example": [
+    "The stigma of mental illness prevents people from seeking help.",
+    "Ruhsal hastalığa yönelik damgalama insanların yardım aramasını engeller."
+   ],
+   "synonyms": [
+    "shame",
+    "disgrace"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "isolation",
+   "pos": "noun",
+   "meanings": [
+    "yalnızlık",
+    "yalıtım"
+   ],
+   "patterns": [
+    [
+     "social isolation",
+     "toplumsal yalnızlık"
+    ],
+    [
+     "in isolation",
+     "yalıtılmış halde"
+    ]
+   ],
+   "example": [
+    "Social isolation is as harmful as smoking.",
+    "Toplumsal yalnızlık sigara içmek kadar zararlıdır."
+   ],
+   "synonyms": [
+    "loneliness",
+    "seclusion"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "seek",
+   "pos": "verb",
+   "meanings": [
+    "aramak",
+    "başvurmak"
+   ],
+   "patterns": [
+    [
+     "seek help",
+     "yardım aramak"
+    ],
+    [
+     "seek medical advice",
+     "tıbbi yardıma başvurmak"
+    ]
+   ],
+   "example": [
+    "Seek medical advice if the symptoms continue.",
+    "Belirtiler sürerse tıbbi yardıma başvurun."
+   ],
+   "synonyms": [
+    "look for",
+    "pursue"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reluctant",
+   "pos": "adjective",
+   "meanings": [
+    "isteksiz",
+    "gönülsüz"
+   ],
+   "patterns": [
+    [
+     "reluctant to",
+     "...mekte isteksiz"
+    ],
+    [
+     "reluctant patients",
+     "isteksiz hastalar"
+    ]
+   ],
+   "example": [
+    "Men are often reluctant to see a doctor.",
+    "Erkekler çoğu zaman doktora gitmekte isteksizdir."
+   ],
+   "synonyms": [
+    "unwilling",
+    "hesitant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "discourage",
+   "pos": "verb",
+   "meanings": [
+    "caydırmak",
+    "vazgeçirmek"
+   ],
+   "patterns": [
+    [
+     "discourage from",
+     "...den caydırmak"
+    ],
+    [
+     "discourage smoking",
+     "sigarayı caydırmak"
+    ]
+   ],
+   "example": [
+    "High taxes discourage people from smoking.",
+    "Yüksek vergiler insanları sigaradan caydırır."
+   ],
+   "synonyms": [
+    "deter",
+    "dissuade"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "encourage",
+   "pos": "verb",
+   "meanings": [
+    "teşvik etmek",
+    "cesaretlendirmek"
+   ],
+   "patterns": [
+    [
+     "encourage someone to",
+     "birini ...meye teşvik etmek"
+    ],
+    [
+     "strongly encourage",
+     "şiddetle teşvik etmek"
+    ]
+   ],
+   "example": [
+    "Doctors encourage patients to stay active.",
+    "Doktorlar hastaları hareketli kalmaya teşvik eder."
+   ],
+   "synonyms": [
+    "promote",
+    "motivate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "consequence",
+   "pos": "noun",
+   "meanings": [
+    "sonuç",
+    "etki"
+   ],
+   "patterns": [
+    [
+     "as a consequence",
+     "bunun sonucunda"
+    ],
+    [
+     "serious consequences",
+     "ciddi sonuçlar"
+    ]
+   ],
+   "example": [
+    "Poor sleep has serious consequences for health.",
+    "Kötü uykunun sağlık açısından ciddi sonuçları vardır."
+   ],
+   "synonyms": [
+    "result",
+    "effect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adhere",
+   "pos": "verb",
+   "meanings": [
+    "uymak",
+    "bağlı kalmak"
+   ],
+   "patterns": [
+    [
+     "adhere to",
+     "...e uymak"
+    ],
+    [
+     "adhere to treatment",
+     "tedaviye uymak"
+    ]
+   ],
+   "example": [
+    "Patients who adhere to their treatment recover faster.",
+    "Tedavilerine uyan hastalar daha hızlı iyileşir."
+   ],
+   "synonyms": [
+    "follow",
+    "comply"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "monitor",
+   "pos": "verb",
+   "meanings": [
+    "izlemek",
+    "takip etmek"
+   ],
+   "patterns": [
+    [
+     "monitor closely",
+     "yakından izlemek"
+    ],
+    [
+     "monitor blood pressure",
+     "tansiyonu takip etmek"
+    ]
+   ],
+   "example": [
+    "Nurses monitor the patient's heart rate.",
+    "Hemşireler hastanın kalp atış hızını izler."
+   ],
+   "synonyms": [
+    "track",
+    "observe"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adjust",
+   "pos": "verb",
+   "meanings": [
+    "ayarlamak",
+    "uyum sağlamak"
+   ],
+   "patterns": [
+    [
+     "adjust the dose",
+     "dozu ayarlamak"
+    ],
+    [
+     "adjust to",
+     "...e uyum sağlamak"
+    ]
+   ],
+   "example": [
+    "The doctor adjusted the dose of insulin.",
+    "Doktor insülin dozunu ayarladı."
+   ],
+   "synonyms": [
+    "modify",
+    "adapt"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "imbalance",
+   "pos": "noun",
+   "meanings": [
+    "dengesizlik"
+   ],
+   "patterns": [
+    [
+     "hormonal imbalance",
+     "hormon dengesizliği"
+    ],
+    [
+     "an imbalance between",
+     "...arasındaki dengesizlik"
+    ]
+   ],
+   "example": [
+    "A chemical imbalance in the brain may cause depression.",
+    "Beyindeki kimyasal bir dengesizlik depresyona yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "excessive",
+   "pos": "adjective",
+   "meanings": [
+    "aşırı"
+   ],
+   "patterns": [
+    [
+     "excessive drinking",
+     "aşırı içki içme"
+    ],
+    [
+     "excessive use",
+     "aşırı kullanım"
+    ]
+   ],
+   "example": [
+    "Excessive use of painkillers can damage the kidneys.",
+    "Ağrı kesicilerin aşırı kullanımı böbreklere zarar verebilir."
+   ],
+   "synonyms": [
+    "too much",
+    "extreme"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "insufficient",
+   "pos": "adjective",
+   "meanings": [
+    "yetersiz"
+   ],
+   "patterns": [
+    [
+     "insufficient evidence",
+     "yetersiz kanıt"
+    ],
+    [
+     "insufficient sleep",
+     "yetersiz uyku"
+    ]
+   ],
+   "example": [
+    "Insufficient sleep affects concentration.",
+    "Yetersiz uyku dikkati etkiler."
+   ],
+   "synonyms": [
+    "inadequate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mild",
+   "pos": "adjective",
+   "meanings": [
+    "hafif"
+   ],
+   "patterns": [
+    [
+     "mild symptoms",
+     "hafif belirtiler"
+    ],
+    [
+     "a mild case",
+     "hafif bir vaka"
+    ]
+   ],
+   "example": [
+    "Most people with the virus have only mild symptoms.",
+    "Virüslü kişilerin çoğunda yalnızca hafif belirtiler görülür."
+   ],
+   "synonyms": [
+    "slight",
+    "moderate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "persistent",
+   "pos": "adjective",
+   "meanings": [
+    "sürekli",
+    "inatçı"
+   ],
+   "patterns": [
+    [
+     "persistent pain",
+     "geçmeyen ağrı"
+    ],
+    [
+     "persistent cough",
+     "inatçı öksürük"
+    ]
+   ],
+   "example": [
+    "Persistent back pain should be investigated.",
+    "Geçmeyen bel ağrısı araştırılmalıdır."
+   ],
+   "synonyms": [
+    "continuous",
+    "constant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prone",
+   "pos": "adjective",
+   "meanings": [
+    "yatkın",
+    "eğilimli"
+   ],
+   "patterns": [
+    [
+     "prone to",
+     "...e yatkın"
+    ],
+    [
+     "injury-prone",
+     "sakatlığa yatkın"
+    ]
+   ],
+   "example": [
+    "Older people are more prone to falls.",
+    "Yaşlılar düşmeye daha yatkındır."
+   ],
+   "synonyms": [
+    "susceptible",
+    "liable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "strain",
+   "pos": "noun",
+   "meanings": [
+    "zorlanma",
+    "gerilme"
+   ],
+   "patterns": [
+    [
+     "muscle strain",
+     "kas gerilmesi"
+    ],
+    [
+     "put a strain on",
+     "...e yük bindirmek"
+    ]
+   ],
+   "example": [
+    "Obesity puts a strain on the joints.",
+    "Obezite eklemlere yük bindirir."
+   ],
+   "synonyms": [
+    "pressure",
+    "stress"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "considerable",
+   "pos": "adjective",
+   "meanings": [
+    "kayda değer",
+    "hatırı sayılır"
+   ],
+   "patterns": [
+    [
+     "a considerable amount",
+     "kayda değer miktar"
+    ],
+    [
+     "considerable risk",
+     "hatırı sayılır risk"
+    ]
+   ],
+   "example": [
+    "The treatment caused considerable pain.",
+    "Tedavi kayda değer ağrıya yol açtı."
+   ],
+   "synonyms": [
+    "substantial",
+    "significant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "equivalent",
+   "pos": "adjective",
+   "meanings": [
+    "eşdeğer"
+   ],
+   "patterns": [
+    [
+     "equivalent to",
+     "...e eşdeğer"
+    ],
+    [
+     "roughly equivalent",
+     "aşağı yukarı eşdeğer"
+    ]
+   ],
+   "example": [
+    "One glass of wine is equivalent to about 100 calories.",
+    "Bir kadeh şarap yaklaşık 100 kaloriye eşdeğerdir."
+   ],
+   "synonyms": [
+    "equal",
+    "comparable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "trend",
+   "pos": "noun",
+   "meanings": [
+    "eğilim",
+    "gidişat"
+   ],
+   "patterns": [
+    [
+     "a growing trend",
+     "artan bir eğilim"
+    ],
+    [
+     "trend towards",
+     "...e doğru eğilim"
+    ]
+   ],
+   "example": [
+    "There is a worrying trend towards childhood obesity.",
+    "Çocukluk çağı obezitesine doğru endişe verici bir eğilim var."
+   ],
+   "synonyms": [
+    "tendency",
+    "pattern"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "correlate",
+   "pos": "verb",
+   "meanings": [
+    "ilişkili olmak",
+    "bağıntılı olmak"
+   ],
+   "patterns": [
+    [
+     "correlate with",
+     "...ile ilişkili olmak"
+    ],
+    [
+     "closely correlated",
+     "yakından ilişkili"
+    ]
+   ],
+   "example": [
+    "Income correlates with life expectancy.",
+    "Gelir beklenen yaşam süresiyle ilişkilidir."
+   ],
+   "synonyms": [
+    "relate",
+    "correspond"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "socioeconomic",
+   "pos": "adjective",
+   "meanings": [
+    "sosyoekonomik"
+   ],
+   "patterns": [
+    [
+     "socioeconomic status",
+     "sosyoekonomik durum"
+    ],
+    [
+     "socioeconomic factors",
+     "sosyoekonomik etkenler"
+    ]
+   ],
+   "example": [
+    "Socioeconomic status affects access to health care.",
+    "Sosyoekonomik durum sağlık hizmetine erişimi etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "disproportionately",
+   "pos": "adverb",
+   "meanings": [
+    "orantısız biçimde"
+   ],
+   "patterns": [
+    [
+     "disproportionately affect",
+     "orantısız biçimde etkilemek"
+    ],
+    [
+     "disproportionately high",
+     "orantısız derecede yüksek"
+    ]
+   ],
+   "example": [
+    "The disease disproportionately affects poor communities.",
+    "Hastalık yoksul toplulukları orantısız biçimde etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "barrier",
+   "pos": "noun",
+   "meanings": [
+    "engel"
+   ],
+   "patterns": [
+    [
+     "a barrier to",
+     "...önünde bir engel"
+    ],
+    [
+     "language barrier",
+     "dil engeli"
+    ]
+   ],
+   "example": [
+    "Cost is a major barrier to treatment.",
+    "Maliyet tedavinin önündeki büyük bir engeldir."
+   ],
+   "synonyms": [
+    "obstacle"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "gap",
+   "pos": "noun",
+   "meanings": [
+    "açık",
+    "fark"
+   ],
+   "patterns": [
+    [
+     "the gap between",
+     "...arasındaki fark"
+    ],
+    [
+     "close the gap",
+     "farkı kapatmak"
+    ]
+   ],
+   "example": [
+    "The gap between rich and poor is widening.",
+    "Zengin ile yoksul arasındaki fark açılıyor."
+   ],
+   "synonyms": [
+    "difference",
+    "divide"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prevalent",
+   "pos": "adjective",
+   "meanings": [
+    "yaygın"
+   ],
+   "patterns": [
+    [
+     "prevalent among",
+     "...arasında yaygın"
+    ],
+    [
+     "highly prevalent",
+     "çok yaygın"
+    ]
+   ],
+   "example": [
+    "Diabetes is more prevalent among older adults.",
+    "Diyabet yaşlı yetişkinler arasında daha yaygındır."
+   ],
+   "synonyms": [
+    "common",
+    "widespread"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dramatically",
+   "pos": "adverb",
+   "meanings": [
+    "büyük ölçüde",
+    "çarpıcı biçimde"
+   ],
+   "patterns": [
+    [
+     "rise dramatically",
+     "çarpıcı biçimde artmak"
+    ],
+    [
+     "dramatically improve",
+     "büyük ölçüde iyileşmek"
+    ]
+   ],
+   "example": [
+    "Survival rates have improved dramatically.",
+    "Hayatta kalma oranları çarpıcı biçimde iyileşti."
+   ],
+   "synonyms": [
+    "sharply",
+    "significantly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "readily",
+   "pos": "adverb",
+   "meanings": [
+    "kolayca",
+    "hazır biçimde"
+   ],
+   "patterns": [
+    [
+     "readily available",
+     "kolayca bulunabilen"
+    ],
+    [
+     "readily accept",
+     "kolayca kabul etmek"
+    ]
+   ],
+   "example": [
+    "Fresh fruit is not readily available in some areas.",
+    "Bazı bölgelerde taze meyve kolayca bulunamıyor."
+   ],
+   "synonyms": [
+    "easily"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "dehydration",
+   "pos": "noun",
+   "meanings": [
+    "susuz kalma",
+    "dehidrasyon"
+   ],
+   "patterns": [
+    [
+     "signs of dehydration",
+     "susuz kalma belirtileri"
+    ],
+    [
+     "severe dehydration",
+     "ağır dehidrasyon"
+    ]
+   ],
+   "example": [
+    "Diarrhoea can quickly lead to dehydration in children.",
+    "İshal çocuklarda hızla susuz kalmaya yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "heatstroke",
+   "pos": "noun",
+   "meanings": [
+    "sıcak çarpması"
+   ],
+   "patterns": [
+    [
+     "suffer heatstroke",
+     "sıcak çarpmasına uğramak"
+    ],
+    [
+     "risk of heatstroke",
+     "sıcak çarpması riski"
+    ]
+   ],
+   "example": [
+    "Heatstroke can be fatal if it is not treated quickly.",
+    "Sıcak çarpması hızla tedavi edilmezse ölümcül olabilir."
+   ],
+   "synonyms": [
+    "sunstroke"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "electrolyte",
+   "pos": "noun",
+   "meanings": [
+    "elektrolit"
+   ],
+   "patterns": [
+    [
+     "electrolyte balance",
+     "elektrolit dengesi"
+    ],
+    [
+     "electrolyte drinks",
+     "elektrolitli içecekler"
+    ]
+   ],
+   "example": [
+    "Sweating causes the body to lose electrolytes such as sodium.",
+    "Terleme vücudun sodyum gibi elektrolitleri kaybetmesine yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fluid",
+   "pos": "noun",
+   "meanings": [
+    "sıvı"
+   ],
+   "patterns": [
+    [
+     "fluid intake",
+     "sıvı alımı"
+    ],
+    [
+     "body fluids",
+     "vücut sıvıları"
+    ]
+   ],
+   "example": [
+    "Patients with a fever should increase their fluid intake.",
+    "Ateşi olan hastalar sıvı alımlarını artırmalıdır."
+   ],
+   "synonyms": [
+    "liquid"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hydration",
+   "pos": "noun",
+   "meanings": [
+    "sıvı dengesi",
+    "hidrasyon"
+   ],
+   "patterns": [
+    [
+     "good hydration",
+     "iyi sıvı dengesi"
+    ],
+    [
+     "maintain hydration",
+     "sıvı dengesini korumak"
+    ]
+   ],
+   "example": [
+    "Good hydration is important during exercise.",
+    "Egzersiz sırasında iyi sıvı dengesi önemlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "glucose",
+   "pos": "noun",
+   "meanings": [
+    "glikoz"
+   ],
+   "patterns": [
+    [
+     "blood glucose",
+     "kan şekeri"
+    ],
+    [
+     "glucose level",
+     "glikoz düzeyi"
+    ]
+   ],
+   "example": [
+    "The brain uses glucose as its main source of energy.",
+    "Beyin glikozu ana enerji kaynağı olarak kullanır."
+   ],
+   "synonyms": [
+    "blood sugar"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hypoglycaemia",
+   "pos": "noun",
+   "meanings": [
+    "kan şekeri düşüklüğü",
+    "hipoglisemi"
+   ],
+   "patterns": [
+    [
+     "an episode of hypoglycaemia",
+     "hipoglisemi atağı"
+    ],
+    [
+     "risk of hypoglycaemia",
+     "hipoglisemi riski"
+    ]
+   ],
+   "example": [
+    "Too much insulin can cause hypoglycaemia.",
+    "Fazla insülin kan şekeri düşüklüğüne yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "hyperglycaemia",
+   "pos": "noun",
+   "meanings": [
+    "kan şekeri yüksekliği",
+    "hiperglisemi"
+   ],
+   "patterns": [
+    [
+     "persistent hyperglycaemia",
+     "sürekli hiperglisemi"
+    ],
+    [
+     "symptoms of hyperglycaemia",
+     "hiperglisemi belirtileri"
+    ]
+   ],
+   "example": [
+    "Thirst is a common sign of hyperglycaemia.",
+    "Susama kan şekeri yüksekliğinin yaygın bir belirtisidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "injection",
+   "pos": "noun",
+   "meanings": [
+    "iğne",
+    "enjeksiyon"
+   ],
+   "patterns": [
+    [
+     "give an injection",
+     "iğne yapmak"
+    ],
+    [
+     "insulin injection",
+     "insülin iğnesi"
+    ]
+   ],
+   "example": [
+    "She needs an insulin injection before every meal.",
+    "Her öğünden önce insülin iğnesi olması gerekiyor."
+   ],
+   "synonyms": [
+    "shot"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "syringe",
+   "pos": "noun",
+   "meanings": [
+    "şırınga"
+   ],
+   "patterns": [
+    [
+     "disposable syringe",
+     "tek kullanımlık şırınga"
+    ],
+    [
+     "fill a syringe",
+     "şırınga doldurmak"
+    ]
+   ],
+   "example": [
+    "Each syringe should be used only once.",
+    "Her şırınga yalnızca bir kez kullanılmalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pancreas",
+   "pos": "noun",
+   "meanings": [
+    "pankreas"
+   ],
+   "patterns": [
+    [
+     "cancer of the pancreas",
+     "pankreas kanseri"
+    ],
+    [
+     "the pancreas produces",
+     "pankreas üretir"
+    ]
+   ],
+   "example": [
+    "In type 1 diabetes, the pancreas produces no insulin.",
+    "Tip 1 diyabette pankreas hiç insülin üretmez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "diabetic",
+   "pos": "adjective",
+   "meanings": [
+    "diyabetik",
+    "şeker hastası"
+   ],
+   "patterns": [
+    [
+     "diabetic patients",
+     "diyabet hastaları"
+    ],
+    [
+     "diabetic foot",
+     "diyabetik ayak"
+    ]
+   ],
+   "example": [
+    "Diabetic patients should check their feet every day.",
+    "Diyabet hastaları ayaklarını her gün kontrol etmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "hormonal",
+   "pos": "adjective",
+   "meanings": [
+    "hormonal"
+   ],
+   "patterns": [
+    [
+     "hormonal changes",
+     "hormonal değişiklikler"
+    ],
+    [
+     "hormonal treatment",
+     "hormon tedavisi"
+    ]
+   ],
+   "example": [
+    "Hormonal changes during pregnancy can affect mood.",
+    "Gebelikteki hormonal değişiklikler ruh halini etkileyebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "counselling",
+   "pos": "noun",
+   "meanings": [
+    "danışmanlık",
+    "psikolojik danışmanlık"
+   ],
+   "patterns": [
+    [
+     "receive counselling",
+     "danışmanlık almak"
+    ],
+    [
+     "counselling service",
+     "danışmanlık hizmeti"
+    ]
+   ],
+   "example": [
+    "The university offers free counselling to students.",
+    "Üniversite öğrencilere ücretsiz psikolojik danışmanlık sunuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "psychotherapy",
+   "pos": "noun",
+   "meanings": [
+    "psikoterapi"
+   ],
+   "patterns": [
+    [
+     "undergo psychotherapy",
+     "psikoterapi görmek"
+    ],
+    [
+     "short-term psychotherapy",
+     "kısa süreli psikoterapi"
+    ]
+   ],
+   "example": [
+    "Psychotherapy is effective for many types of depression.",
+    "Psikoterapi birçok depresyon türünde etkilidir."
+   ],
+   "synonyms": [
+    "therapy"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "psychologist",
+   "pos": "noun",
+   "meanings": [
+    "psikolog"
+   ],
+   "patterns": [
+    [
+     "clinical psychologist",
+     "klinik psikolog"
+    ],
+    [
+     "see a psychologist",
+     "psikoloğa görünmek"
+    ]
+   ],
+   "example": [
+    "A psychologist helped her cope with her fears.",
+    "Bir psikolog korkularıyla başa çıkmasına yardım etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "spine",
+   "pos": "noun",
+   "meanings": [
+    "omurga",
+    "belkemiği"
+   ],
+   "patterns": [
+    [
+     "the lower spine",
+     "omurganın alt kısmı"
+    ],
+    [
+     "curvature of the spine",
+     "omurga eğriliği"
+    ]
+   ],
+   "example": [
+    "The spine protects the spinal cord.",
+    "Omurga omuriliği korur."
+   ],
+   "synonyms": [
+    "backbone"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "vertebra",
+   "pos": "noun",
+   "meanings": [
+    "omur"
+   ],
+   "patterns": [
+    [
+     "a fractured vertebra",
+     "kırık omur"
+    ],
+    [
+     "cervical vertebra",
+     "boyun omuru"
+    ]
+   ],
+   "example": [
+    "Osteoporosis can cause a vertebra to collapse.",
+    "Kemik erimesi bir omurun çökmesine yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "disc",
+   "pos": "noun",
+   "meanings": [
+    "disk",
+    "omurlar arası disk"
+   ],
+   "patterns": [
+    [
+     "slipped disc",
+     "bel fıtığı"
+    ],
+    [
+     "disc problems",
+     "disk sorunları"
+    ]
+   ],
+   "example": [
+    "A slipped disc can press on a nerve.",
+    "Bel fıtığı bir sinire baskı yapabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sciatica",
+   "pos": "noun",
+   "meanings": [
+    "siyatik"
+   ],
+   "patterns": [
+    [
+     "suffer from sciatica",
+     "siyatiği olmak"
+    ],
+    [
+     "sciatica pain",
+     "siyatik ağrısı"
+    ]
+   ],
+   "example": [
+    "Sciatica causes pain that runs down the leg.",
+    "Siyatik bacağa doğru yayılan bir ağrıya yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "posture",
+   "pos": "noun",
+   "meanings": [
+    "duruş"
+   ],
+   "patterns": [
+    [
+     "good posture",
+     "doğru duruş"
+    ],
+    [
+     "poor posture",
+     "kötü duruş"
+    ]
+   ],
+   "example": [
+    "Poor posture can lead to back pain.",
+    "Kötü duruş bel ağrısına yol açabilir."
+   ],
+   "synonyms": [
+    "stance"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "orthopaedic",
+   "pos": "adjective",
+   "meanings": [
+    "ortopedik"
+   ],
+   "patterns": [
+    [
+     "orthopaedic surgeon",
+     "ortopedi cerrahı"
+    ],
+    [
+     "orthopaedic surgery",
+     "ortopedik cerrahi"
+    ]
+   ],
+   "example": [
+    "He was referred to an orthopaedic surgeon.",
+    "Bir ortopedi cerrahına yönlendirildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ergonomic",
+   "pos": "adjective",
+   "meanings": [
+    "ergonomik"
+   ],
+   "patterns": [
+    [
+     "ergonomic chair",
+     "ergonomik sandalye"
+    ],
+    [
+     "ergonomic design",
+     "ergonomik tasarım"
+    ]
+   ],
+   "example": [
+    "An ergonomic chair supports the lower back.",
+    "Ergonomik bir sandalye belin alt kısmını destekler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "premature",
+   "pos": "adjective",
+   "meanings": [
+    "erken doğmuş",
+    "vaktinden önce"
+   ],
+   "patterns": [
+    [
+     "premature birth",
+     "erken doğum"
+    ],
+    [
+     "premature death",
+     "erken ölüm"
+    ]
+   ],
+   "example": [
+    "Premature babies often need special care.",
+    "Erken doğan bebekler çoğu zaman özel bakıma ihtiyaç duyar."
+   ],
+   "synonyms": [
+    "early"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "gestational",
+   "pos": "adjective",
+   "meanings": [
+    "gebelikle ilgili",
+    "gestasyonel"
+   ],
+   "patterns": [
+    [
+     "gestational diabetes",
+     "gebelik diyabeti"
+    ],
+    [
+     "gestational age",
+     "gebelik haftası"
+    ]
+   ],
+   "example": [
+    "Gestational diabetes usually disappears after birth.",
+    "Gebelik diyabeti genellikle doğumdan sonra kaybolur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "caesarean",
+   "pos": "noun",
+   "meanings": [
+    "sezaryen"
+   ],
+   "patterns": [
+    [
+     "have a caesarean",
+     "sezaryenle doğum yapmak"
+    ],
+    [
+     "emergency caesarean",
+     "acil sezaryen"
+    ]
+   ],
+   "example": [
+    "The baby was delivered by caesarean.",
+    "Bebek sezaryenle doğurtuldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "miscarriage",
+   "pos": "noun",
+   "meanings": [
+    "düşük"
+   ],
+   "patterns": [
+    [
+     "have a miscarriage",
+     "düşük yapmak"
+    ],
+    [
+     "risk of miscarriage",
+     "düşük riski"
+    ]
+   ],
+   "example": [
+    "Smoking increases the risk of miscarriage.",
+    "Sigara içmek düşük riskini artırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "obstetrician",
+   "pos": "noun",
+   "meanings": [
+    "kadın doğum uzmanı"
+   ],
+   "patterns": [
+    [
+     "see an obstetrician",
+     "kadın doğum uzmanına görünmek"
+    ],
+    [
+     "consultant obstetrician",
+     "uzman kadın doğum hekimi"
+    ]
+   ],
+   "example": [
+    "The obstetrician recommended a caesarean.",
+    "Kadın doğum uzmanı sezaryen önerdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "midwife",
+   "pos": "noun",
+   "meanings": [
+    "ebe"
+   ],
+   "patterns": [
+    [
+     "community midwife",
+     "toplum ebesi"
+    ],
+    [
+     "a trained midwife",
+     "eğitimli ebe"
+    ]
+   ],
+   "example": [
+    "A midwife visited the mother at home after the birth.",
+    "Doğumdan sonra bir ebe anneyi evde ziyaret etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "prenatal",
+   "pos": "adjective",
+   "meanings": [
+    "doğum öncesi"
+   ],
+   "patterns": [
+    [
+     "prenatal care",
+     "doğum öncesi bakım"
+    ],
+    [
+     "prenatal tests",
+     "doğum öncesi testler"
+    ]
+   ],
+   "example": [
+    "Prenatal care reduces the risk of complications.",
+    "Doğum öncesi bakım komplikasyon riskini azaltır."
+   ],
+   "synonyms": [
+    "antenatal"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "neonatal",
+   "pos": "adjective",
+   "meanings": [
+    "yeni doğanla ilgili"
+   ],
+   "patterns": [
+    [
+     "neonatal unit",
+     "yeni doğan ünitesi"
+    ],
+    [
+     "neonatal care",
+     "yeni doğan bakımı"
+    ]
+   ],
+   "example": [
+    "The baby spent two weeks in the neonatal unit.",
+    "Bebek iki hafta yeni doğan ünitesinde kaldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "foetus",
+   "pos": "noun",
+   "meanings": [
+    "cenin",
+    "fetüs"
+   ],
+   "patterns": [
+    [
+     "the developing foetus",
+     "gelişmekte olan cenin"
+    ],
+    [
+     "harm the foetus",
+     "ceninin zarar görmesi"
+    ]
+   ],
+   "example": [
+    "Alcohol can harm the developing foetus.",
+    "Alkol gelişmekte olan cenine zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "placenta",
+   "pos": "noun",
+   "meanings": [
+    "plasenta",
+    "eş"
+   ],
+   "patterns": [
+    [
+     "through the placenta",
+     "plasenta yoluyla"
+    ],
+    [
+     "placenta problems",
+     "plasenta sorunları"
+    ]
+   ],
+   "example": [
+    "Nutrients reach the baby through the placenta.",
+    "Besinler bebeğe plasenta yoluyla ulaşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ultrasound",
+   "pos": "noun",
+   "meanings": [
+    "ultrason"
+   ],
+   "patterns": [
+    [
+     "ultrasound scan",
+     "ultrason taraması"
+    ],
+    [
+     "by ultrasound",
+     "ultrasonla"
+    ]
+   ],
+   "example": [
+    "An ultrasound scan shows how the baby is growing.",
+    "Ultrason taraması bebeğin nasıl büyüdüğünü gösterir."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Staying safe in extreme heat",
+   "sentences": [
+    [
+     "Heat waves are becoming longer and more frequent, and every summer they cause thousands of deaths.",
+     "Sıcak hava dalgaları giderek uzuyor ve sıklaşıyor; her yaz binlerce ölüme yol açıyor."
+    ],
+    [
+     "When we sweat heavily, the body loses fluid and electrolytes, and mild dehydration can make people feel dizzy or even faint.",
+     "Çok terlediğimizde vücut sıvı ve elektrolit kaybeder; hafif susuz kalma bile insanların başının dönmesine, hatta bayılmasına yol açabilir."
+    ],
+    [
+     "If the body cannot cool itself, heatstroke may follow, and this is a medical emergency.",
+     "Vücut kendini serinletemezse ardından sıcak çarpması gelebilir; bu tıbbi bir acil durumdur."
+    ],
+    [
+     "Elderly people and outdoor workers are particularly prone to these problems, and so are young children.",
+     "Yaşlılar ve dışarıda çalışanlar bu sorunlara özellikle yatkındır; küçük çocuklar da öyle."
+    ],
+    [
+     "Experts advise staying in the shade, avoiding excessive activity at midday and paying attention to hydration.",
+     "Uzmanlar gölgede kalmayı, öğle saatlerinde aşırı etkinlikten kaçınmayı ve sıvı dengesine dikkat etmeyi öneriyor."
+    ]
+   ],
+   "targets": [
+    [
+     "heat",
+     "Heat"
+    ],
+    [
+     "sweat",
+     "sweat"
+    ],
+    [
+     "fluid",
+     "fluid"
+    ],
+    [
+     "electrolyte",
+     "electrolytes"
+    ],
+    [
+     "mild",
+     "mild"
+    ],
+    [
+     "dehydration",
+     "dehydration"
+    ],
+    [
+     "dizzy",
+     "dizzy"
+    ],
+    [
+     "faint",
+     "faint"
+    ],
+    [
+     "heatstroke",
+     "heatstroke"
+    ],
+    [
+     "elderly",
+     "Elderly"
+    ],
+    [
+     "outdoor",
+     "outdoor"
+    ],
+    [
+     "prone",
+     "prone"
+    ],
+    [
+     "shade",
+     "shade"
+    ],
+    [
+     "excessive",
+     "excessive"
+    ],
+    [
+     "hydration",
+     "hydration"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the health risks of extreme heat and how to avoid them",
+      "why summer is the healthiest season",
+      "how electrolytes are produced",
+      "the treatment of heatstroke in hospital",
+      "why outdoor work should be banned"
+     ],
+     "answer": 0,
+     "explanation": "Metin aşırı sıcağın sağlık risklerini ve bunlardan korunma yollarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that drinking enough water on hot days ___.",
+     "options": [
+      "can help to prevent dizziness and fainting",
+      "causes heatstroke",
+      "is only important for young people",
+      "makes people sweat less",
+      "is not necessary in the shade"
+     ],
+     "answer": 0,
+     "explanation": "Susuz kalma baş dönmesi ve bayılmaya yol açar; yeterli su içmek bunu önleyebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'prone' in the passage is closest in meaning to ___.",
+     "options": [
+      "likely to suffer",
+      "protected",
+      "unaware",
+      "responsible",
+      "opposed"
+     ],
+     "answer": 0,
+     "explanation": "'prone to these problems' bu sorunlara yatkın, yakalanmaya eğilimli demektir.",
+     "word": "prone"
+    }
+   ]
+  },
+  {
+   "title": "Managing diabetes day by day",
+   "sentences": [
+    [
+     "In type 1 diabetes, the pancreas stops producing insulin, so patients must replace it by injection several times a day.",
+     "Tip 1 diyabette pankreas insülin üretmeyi bırakır; bu yüzden hastalar onu günde birkaç kez iğneyle yerine koymak zorundadır."
+    ],
+    [
+     "They also monitor their glucose levels, often with a small needle that takes a drop of blood from a finger.",
+     "Ayrıca glikoz düzeylerini genellikle parmaktan bir damla kan alan küçük bir iğneyle izlerler."
+    ],
+    [
+     "If they skip a meal after an injection, hypoglycaemia may occur, causing sweating and confusion.",
+     "İğneden sonra bir öğünü atlarlarsa hipoglisemi gelişebilir ve terleme ile bilinç bulanıklığına yol açabilir."
+    ],
+    [
+     "On the other hand, persistent hyperglycaemia damages the eyes, kidneys and nerves over many years.",
+     "Öte yandan sürekli hiperglisemi yıllar içinde gözlere, böbreklere ve sinirlere zarar verir."
+    ],
+    [
+     "Diabetic patients therefore learn to adjust their dose, and those who adhere to their plan avoid most serious consequences.",
+     "Bu nedenle diyabet hastaları dozlarını ayarlamayı öğrenir ve planlarına uyanlar ciddi sonuçların çoğundan kaçınır."
+    ]
+   ],
+   "targets": [
+    [
+     "diabetes",
+     "diabetes"
+    ],
+    [
+     "pancreas",
+     "pancreas"
+    ],
+    [
+     "insulin",
+     "insulin"
+    ],
+    [
+     "injection",
+     "injection"
+    ],
+    [
+     "monitor",
+     "monitor"
+    ],
+    [
+     "glucose",
+     "glucose"
+    ],
+    [
+     "needle",
+     "needle"
+    ],
+    [
+     "skip",
+     "skip"
+    ],
+    [
+     "hypoglycaemia",
+     "hypoglycaemia"
+    ],
+    [
+     "persistent",
+     "persistent"
+    ],
+    [
+     "hyperglycaemia",
+     "hyperglycaemia"
+    ],
+    [
+     "diabetic",
+     "Diabetic"
+    ],
+    [
+     "adjust",
+     "adjust"
+    ],
+    [
+     "adhere",
+     "adhere"
+    ],
+    [
+     "consequence",
+     "consequences"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly explains ___.",
+     "options": [
+      "how people with type 1 diabetes control their blood sugar every day",
+      "why diabetes can be cured with diet alone",
+      "how the pancreas is transplanted",
+      "the causes of type 2 diabetes",
+      "why injections are dangerous"
+     ],
+     "answer": 0,
+     "explanation": "Metin tip 1 diyabet hastalarının kan şekerini her gün nasıl kontrol ettiğini açıklar."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that both very low and very high blood sugar ___.",
+     "options": [
+      "can be harmful to patients",
+      "are signs of good control",
+      "are caused only by skipping meals",
+      "never occur in type 1 diabetes",
+      "can be ignored"
+     ],
+     "answer": 0,
+     "explanation": "Hipoglisemi bilinç bulanıklığına, hiperglisemi organ hasarına yol açar; ikisi de zararlıdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'adhere to' in the passage is closest in meaning to ___.",
+     "options": [
+      "follow",
+      "change",
+      "forget",
+      "criticise",
+      "avoid"
+     ],
+     "answer": 0,
+     "explanation": "'those who adhere to their plan' planlarına uyanlar demektir.",
+     "word": "adhere"
+    }
+   ]
+  },
+  {
+   "title": "Breaking the silence around mental illness",
+   "sentences": [
+    [
+     "Despite growing awareness, the stigma of mental illness remains a major barrier to treatment.",
+     "Artan farkındalığa rağmen ruhsal hastalığa yönelik damgalama tedavinin önünde büyük bir engel olmaya devam ediyor."
+    ],
+    [
+     "Many people feel a sense of shame and are afraid of being judged, so they are reluctant to seek help.",
+     "Birçok insan utanç duyar ve yargılanmaktan korkar; bu yüzden yardım aramakta isteksizdir."
+    ],
+    [
+     "Instead, they may withdraw from friends and family, and this isolation makes them feel even more lonely.",
+     "Bunun yerine dostlarından ve ailelerinden uzaklaşabilirler; bu yalnızlık da kendilerini daha da yalnız hissetmelerine yol açar."
+    ],
+    [
+     "Simply being able to talk openly is often the first step towards recovery.",
+     "Yalnızca açıkça konuşabilmek bile çoğu zaman iyileşmeye doğru atılan ilk adımdır."
+    ],
+    [
+     "Schools and workplaces now encourage people to use counselling services, and a psychologist can offer psychotherapy as well as practical support.",
+     "Okullar ve iş yerleri artık insanları danışmanlık hizmetlerinden yararlanmaya teşvik ediyor; bir psikolog da hem psikoterapi hem de pratik destek sunabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "stigma",
+     "stigma"
+    ],
+    [
+     "barrier",
+     "barrier"
+    ],
+    [
+     "shame",
+     "shame"
+    ],
+    [
+     "afraid",
+     "afraid"
+    ],
+    [
+     "reluctant",
+     "reluctant"
+    ],
+    [
+     "seek",
+     "seek"
+    ],
+    [
+     "friend",
+     "friends"
+    ],
+    [
+     "isolation",
+     "isolation"
+    ],
+    [
+     "lonely",
+     "lonely"
+    ],
+    [
+     "talk",
+     "talk"
+    ],
+    [
+     "encourage",
+     "encourage"
+    ],
+    [
+     "counselling",
+     "counselling"
+    ],
+    [
+     "psychologist",
+     "psychologist"
+    ],
+    [
+     "psychotherapy",
+     "psychotherapy"
+    ],
+    [
+     "support",
+     "support"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Stigma stops many people from getting help for mental illness, but support is available.",
+      "Mental illness is rare among young people.",
+      "Psychologists only work in hospitals.",
+      "Talking about problems makes mental illness worse.",
+      "Isolation helps people recover faster."
+     ],
+     "answer": 0,
+     "explanation": "Metin damgalamanın insanları yardım almaktan alıkoyduğunu ve desteğin mevcut olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that reducing stigma ___.",
+     "options": [
+      "would make more people willing to seek treatment",
+      "would increase loneliness",
+      "is impossible in schools",
+      "has no effect on recovery",
+      "would make counselling unnecessary"
+     ],
+     "answer": 0,
+     "explanation": "Utanç ve yargılanma korkusu insanları yardım aramaktan alıkoyar; damgalama azalırsa daha çok kişi tedaviye başvurur."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'reluctant' in the passage is closest in meaning to ___.",
+     "options": [
+      "unwilling",
+      "eager",
+      "able",
+      "afraid of others",
+      "lucky"
+     ],
+     "answer": 0,
+     "explanation": "'reluctant to seek help' yardım aramakta isteksiz demektir.",
+     "word": "reluctant"
+    }
+   ]
+  },
+  {
+   "title": "Health and wealth",
+   "sentences": [
+    [
+     "Across the world, income correlates closely with health.",
+     "Dünyanın her yerinde gelir sağlıkla yakından ilişkilidir."
+    ],
+    [
+     "People with a low socioeconomic status are more likely to smoke, eat poorly and have a dangerous job, and chronic diseases are more prevalent among them.",
+     "Sosyoekonomik durumu düşük olanların sigara içme, kötü beslenme ve tehlikeli bir işte çalışma olasılığı daha yüksektir ve kronik hastalıklar aralarında daha yaygındır."
+    ],
+    [
+     "There is also a considerable disparity between rural and urban areas: a village may be hours away from the nearest hospital, while a city offers many specialists.",
+     "Kırsal ve kentsel bölgeler arasında da kayda değer bir fark vardır: bir köy en yakın hastaneden saatlerce uzakta olabilirken bir şehir birçok uzman sunar."
+    ],
+    [
+     "As a result, health inequality disproportionately affects the poorest communities.",
+     "Sonuç olarak sağlıkta eşitsizlik en yoksul toplulukları orantısız biçimde etkiler."
+    ],
+    [
+     "Making care affordable is an important way to close this gap.",
+     "Sağlık hizmetini karşılanabilir hale getirmek bu açığı kapatmanın önemli bir yoludur."
+    ]
+   ],
+   "targets": [
+    [
+     "income",
+     "income"
+    ],
+    [
+     "correlate",
+     "correlates"
+    ],
+    [
+     "socioeconomic",
+     "socioeconomic"
+    ],
+    [
+     "job",
+     "job"
+    ],
+    [
+     "prevalent",
+     "prevalent"
+    ],
+    [
+     "considerable",
+     "considerable"
+    ],
+    [
+     "disparity",
+     "disparity"
+    ],
+    [
+     "rural",
+     "rural"
+    ],
+    [
+     "urban",
+     "urban"
+    ],
+    [
+     "village",
+     "village"
+    ],
+    [
+     "city",
+     "city"
+    ],
+    [
+     "inequality",
+     "inequality"
+    ],
+    [
+     "disproportionately",
+     "disproportionately"
+    ],
+    [
+     "affordable",
+     "affordable"
+    ],
+    [
+     "gap",
+     "gap"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage is mainly concerned with ___.",
+     "options": [
+      "the link between wealth, place of residence and health",
+      "why cities are unhealthy places to live",
+      "the cost of building hospitals in villages",
+      "why rich people smoke more",
+      "how specialists are trained"
+     ],
+     "answer": 0,
+     "explanation": "Metin gelir, yaşanılan yer ve sağlık arasındaki bağlantıyı anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that people living in remote villages ___.",
+     "options": [
+      "may find it harder to get specialist care",
+      "are healthier than people in cities",
+      "have higher incomes",
+      "never suffer from chronic diseases",
+      "do not need hospitals"
+     ],
+     "answer": 0,
+     "explanation": "Köyler en yakın hastaneden saatlerce uzakta olabilir; uzman hizmetine erişim zordur."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'disparity' in the passage is closest in meaning to ___.",
+     "options": [
+      "difference",
+      "similarity",
+      "agreement",
+      "connection",
+      "increase"
+     ],
+     "answer": 0,
+     "explanation": "'a considerable disparity between rural and urban areas' kırsal ve kentsel bölgeler arasındaki farkı anlatır.",
+     "word": "disparity"
+    }
+   ]
+  },
+  {
+   "title": "Looking after your back",
+   "sentences": [
+    [
+     "Back pain is one of the most common reasons people miss work.",
+     "Bel ağrısı insanların işe gidememesinin en yaygın nedenlerinden biridir."
+    ],
+    [
+     "The spine is made up of 33 bones, each called a vertebra, with a soft disc between them that absorbs shocks.",
+     "Omurga her biri omur olarak adlandırılan 33 kemikten oluşur ve aralarında darbeleri emen yumuşak bir disk bulunur."
+    ],
+    [
+     "Poor posture, sitting for hours and lifting heavy objects all put a strain on these structures.",
+     "Kötü duruş, saatlerce oturmak ve ağır nesneler kaldırmak bu yapılara yük bindirir."
+    ],
+    [
+     "If a disc presses on a nerve, the result may be sciatica, a sharp pain that runs down the leg.",
+     "Bir disk sinire baskı yaparsa sonuç, bacağa doğru yayılan keskin bir ağrı olan siyatik olabilir."
+    ],
+    [
+     "To protect the back, people should bend their knees when they lift or carry something and use an ergonomic chair at work.",
+     "Belini korumak için insanlar bir şey kaldırırken ya da taşırken dizlerini bükmeli ve işte ergonomik bir sandalye kullanmalıdır."
+    ],
+    [
+     "Persistent pain should be checked by an orthopaedic specialist.",
+     "Geçmeyen ağrı bir ortopedi uzmanınca kontrol edilmelidir."
+    ]
+   ],
+   "targets": [
+    [
+     "back",
+     "Back"
+    ],
+    [
+     "spine",
+     "spine"
+    ],
+    [
+     "vertebra",
+     "vertebra"
+    ],
+    [
+     "disc",
+     "disc"
+    ],
+    [
+     "posture",
+     "posture"
+    ],
+    [
+     "heavy",
+     "heavy"
+    ],
+    [
+     "strain",
+     "strain"
+    ],
+    [
+     "sciatica",
+     "sciatica"
+    ],
+    [
+     "leg",
+     "leg"
+    ],
+    [
+     "bend",
+     "bend"
+    ],
+    [
+     "lift",
+     "lift"
+    ],
+    [
+     "carry",
+     "carry"
+    ],
+    [
+     "ergonomic",
+     "ergonomic"
+    ],
+    [
+     "persistent",
+     "Persistent"
+    ],
+    [
+     "orthopaedic",
+     "orthopaedic"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the causes of back pain and ways to prevent it",
+      "why the spine has 33 bones",
+      "the history of orthopaedic surgery",
+      "how to design an office",
+      "why sciatica only affects the arms"
+     ],
+     "answer": 0,
+     "explanation": "Metin bel ağrısının nedenlerini ve önleme yollarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that someone who bends from the waist to lift heavy boxes ___.",
+     "options": [
+      "is putting extra strain on the back",
+      "is using the correct technique",
+      "will never develop sciatica",
+      "is improving their posture",
+      "does not need an ergonomic chair"
+     ],
+     "answer": 0,
+     "explanation": "Ağır nesne kaldırırken diz bükmek önerilir; belden eğilmek omurgaya ek yük bindirir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'strain' in the passage is closest in meaning to ___.",
+     "options": [
+      "pressure",
+      "support",
+      "balance",
+      "rest",
+      "shape"
+     ],
+     "answer": 0,
+     "explanation": "'put a strain on these structures' bu yapılara yük, baskı bindirmek demektir.",
+     "word": "strain"
+    }
+   ]
+  },
+  {
+   "title": "Caring for mother and baby",
+   "sentences": [
+    [
+     "Good prenatal care protects both the mother and the baby.",
+     "İyi bir doğum öncesi bakım hem anneyi hem bebeği korur."
+    ],
+    [
+     "During regular check-ups, a midwife or an obstetrician measures blood pressure and uses an ultrasound scan to see how the foetus is growing.",
+     "Düzenli kontrollerde bir ebe ya da kadın doğum uzmanı kan basıncını ölçer ve ceninin nasıl büyüdüğünü görmek için ultrason taraması yapar."
+    ],
+    [
+     "Problems with the placenta or gestational diabetes can be found early and treated.",
+     "Plasenta sorunları ya da gebelik diyabeti erkenden bulunup tedavi edilebilir."
+    ],
+    [
+     "Hormonal changes are normal, but heavy bleeding may be a sign of a miscarriage and needs urgent attention.",
+     "Hormonal değişiklikler normaldir, ancak şiddetli kanama düşük belirtisi olabilir ve acil ilgi gerektirir."
+    ],
+    [
+     "If labour starts too early, a premature baby may spend weeks in a neonatal unit, and sometimes a caesarean is the safest option.",
+     "Doğum çok erken başlarsa erken doğan bebek haftalarca yeni doğan ünitesinde kalabilir ve bazen sezaryen en güvenli seçenektir."
+    ]
+   ],
+   "targets": [
+    [
+     "prenatal",
+     "prenatal"
+    ],
+    [
+     "mother",
+     "mother"
+    ],
+    [
+     "baby",
+     "baby"
+    ],
+    [
+     "midwife",
+     "midwife"
+    ],
+    [
+     "obstetrician",
+     "obstetrician"
+    ],
+    [
+     "ultrasound",
+     "ultrasound"
+    ],
+    [
+     "foetus",
+     "foetus"
+    ],
+    [
+     "placenta",
+     "placenta"
+    ],
+    [
+     "gestational",
+     "gestational"
+    ],
+    [
+     "early",
+     "early"
+    ],
+    [
+     "hormonal",
+     "Hormonal"
+    ],
+    [
+     "miscarriage",
+     "miscarriage"
+    ],
+    [
+     "premature",
+     "premature"
+    ],
+    [
+     "neonatal",
+     "neonatal"
+    ],
+    [
+     "caesarean",
+     "caesarean"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Regular care during pregnancy helps to find and manage problems early.",
+      "Every baby should be born by caesarean.",
+      "Hormonal changes during pregnancy are dangerous.",
+      "Ultrasound scans harm the foetus.",
+      "Midwives cannot measure blood pressure."
+     ],
+     "answer": 0,
+     "explanation": "Metin gebelikte düzenli bakımın sorunları erken bulup yönetmeye yardım ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a woman who skips her prenatal check-ups ___.",
+     "options": [
+      "might not find out about gestational diabetes in time",
+      "will certainly have a premature baby",
+      "does not need an ultrasound",
+      "is protected from miscarriage",
+      "will have no hormonal changes"
+     ],
+     "answer": 0,
+     "explanation": "Gebelik diyabeti kontrollerde erken bulunur; kontrolleri atlayan biri bunu zamanında öğrenemeyebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'premature' in the passage is closest in meaning to ___.",
+     "options": [
+      "born too early",
+      "very large",
+      "unhealthy",
+      "late",
+      "adopted"
+     ],
+     "answer": 0,
+     "explanation": "'a premature baby' vaktinden önce, erken doğmuş bebek demektir.",
+     "word": "premature"
+    }
+   ]
+  }
+ ]
+}
