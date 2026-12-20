@@ -1,0 +1,3320 @@
+{
+ "section": "fen",
+ "batch": "03",
+ "words": [
+  {
+   "band": "akademik",
+   "word": "require",
+   "pos": "verb",
+   "meanings": [
+    "gerektirmek"
+   ],
+   "patterns": [
+    [
+     "require energy",
+     "enerji gerektirmek"
+    ],
+    [
+     "be required to",
+     "...mek zorunda olmak"
+    ]
+   ],
+   "example": [
+    "Plants require light, water and carbon dioxide to grow.",
+    "Bitkiler büyümek için ışık, su ve karbondioksite gereksinim duyar."
+   ],
+   "synonyms": [
+    "need"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "available",
+   "pos": "adjective",
+   "meanings": [
+    "mevcut",
+    "elde edilebilir"
+   ],
+   "patterns": [
+    [
+     "readily available",
+     "kolayca elde edilebilir"
+    ],
+    [
+     "available data",
+     "mevcut veriler"
+    ]
+   ],
+   "example": [
+    "Fresh water available for drinking is limited in many regions.",
+    "Birçok bölgede içilebilir tatlı su sınırlıdır."
+   ],
+   "synonyms": [
+    "accessible"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "involve",
+   "pos": "verb",
+   "meanings": [
+    "içermek",
+    "kapsamak"
+   ],
+   "patterns": [
+    [
+     "involve the use of",
+     "...in kullanımını içermek"
+    ],
+    [
+     "be involved in",
+     "...de yer almak"
+    ]
+   ],
+   "example": [
+    "The process involves heating the metal to a high temperature.",
+    "Süreç metalin yüksek bir sıcaklığa ısıtılmasını içerir."
+   ],
+   "synonyms": [
+    "include"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "establish",
+   "pos": "verb",
+   "meanings": [
+    "kanıtlamak",
+    "kurmak",
+    "belirlemek"
+   ],
+   "patterns": [
+    [
+     "establish a link",
+     "bir bağlantıyı kanıtlamak"
+    ],
+    [
+     "well established",
+     "iyice yerleşmiş"
+    ]
+   ],
+   "example": [
+    "Scientists have established that the universe is expanding.",
+    "Bilim insanları evrenin genişlediğini kanıtlamıştır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "achieve",
+   "pos": "verb",
+   "meanings": [
+    "başarmak",
+    "ulaşmak"
+   ],
+   "patterns": [
+    [
+     "achieve a goal",
+     "bir hedefe ulaşmak"
+    ],
+    [
+     "achieve high efficiency",
+     "yüksek verime ulaşmak"
+    ]
+   ],
+   "example": [
+    "The new engine achieves much higher efficiency.",
+    "Yeni motor çok daha yüksek bir verime ulaşıyor."
+   ],
+   "synonyms": [
+    "attain",
+    "reach"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "obtain",
+   "pos": "verb",
+   "meanings": [
+    "elde etmek"
+   ],
+   "patterns": [
+    [
+     "obtain results",
+     "sonuç elde etmek"
+    ],
+    [
+     "be obtained from",
+     "...den elde edilmek"
+    ]
+   ],
+   "example": [
+    "Salt can be obtained by evaporating sea water.",
+    "Tuz deniz suyunun buharlaştırılmasıyla elde edilebilir."
+   ],
+   "synonyms": [
+    "acquire",
+    "get"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "apply",
+   "pos": "verb",
+   "meanings": [
+    "uygulamak"
+   ],
+   "patterns": [
+    [
+     "apply a force",
+     "kuvvet uygulamak"
+    ],
+    [
+     "apply to",
+     "...e uygulanmak"
+    ]
+   ],
+   "example": [
+    "If you apply heat to ice, it melts.",
+    "Buza ısı uygularsanız erir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "coral",
+   "pos": "noun",
+   "meanings": [
+    "mercan"
+   ],
+   "patterns": [
+    [
+     "coral reef",
+     "mercan resifi"
+    ],
+    [
+     "coral bleaching",
+     "mercan beyazlaması"
+    ]
+   ],
+   "example": [
+    "Coral grows only a few centimetres a year.",
+    "Mercan yılda yalnızca birkaç santimetre büyür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "reef",
+   "pos": "noun",
+   "meanings": [
+    "resif"
+   ],
+   "patterns": [
+    [
+     "coral reef",
+     "mercan resifi"
+    ],
+    [
+     "the Great Barrier Reef",
+     "Büyük Set Resifi"
+    ]
+   ],
+   "example": [
+    "The reef provides shelter for thousands of fish.",
+    "Resif binlerce balığa barınak sağlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "marine",
+   "pos": "adjective",
+   "meanings": [
+    "denizel",
+    "deniz"
+   ],
+   "patterns": [
+    [
+     "marine life",
+     "deniz yaşamı"
+    ],
+    [
+     "marine biologist",
+     "deniz biyoloğu"
+    ]
+   ],
+   "example": [
+    "Oil spills are a serious threat to marine life.",
+    "Petrol sızıntıları deniz yaşamı için ciddi bir tehdittir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expel",
+   "pos": "verb",
+   "meanings": [
+    "dışarı atmak",
+    "kovmak"
+   ],
+   "patterns": [
+    [
+     "expel air",
+     "havayı dışarı atmak"
+    ],
+    [
+     "be expelled from",
+     "...den atılmak"
+    ]
+   ],
+   "example": [
+    "The lungs expel carbon dioxide when we breathe out.",
+    "Akciğerler soluk verdiğimizde karbondioksiti dışarı atar."
+   ],
+   "synonyms": [
+    "eject"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "algae",
+   "pos": "noun",
+   "meanings": [
+    "algler",
+    "su yosunları"
+   ],
+   "patterns": [
+    [
+     "green algae",
+     "yeşil algler"
+    ],
+    [
+     "algae bloom",
+     "alg patlaması"
+    ]
+   ],
+   "example": [
+    "Algae produce a large share of the oxygen in the atmosphere.",
+    "Algler atmosferdeki oksijenin büyük bir bölümünü üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "bleaching",
+   "pos": "noun",
+   "meanings": [
+    "ağarma",
+    "beyazlama"
+   ],
+   "patterns": [
+    [
+     "coral bleaching",
+     "mercan beyazlaması"
+    ],
+    [
+     "mass bleaching",
+     "kitlesel beyazlama"
+    ]
+   ],
+   "example": [
+    "Warm water caused widespread bleaching of the coral.",
+    "Ilık su mercanlarda yaygın beyazlamaya yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "skeleton",
+   "pos": "noun",
+   "meanings": [
+    "iskelet"
+   ],
+   "patterns": [
+    [
+     "external skeleton",
+     "dış iskelet"
+    ],
+    [
+     "fossil skeleton",
+     "fosil iskelet"
+    ]
+   ],
+   "example": [
+    "Insects have a hard skeleton on the outside of their bodies.",
+    "Böceklerin vücutlarının dışında sert bir iskelet vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "survey",
+   "pos": "noun",
+   "meanings": [
+    "araştırma",
+    "tarama",
+    "anket"
+   ],
+   "patterns": [
+    [
+     "carry out a survey",
+     "tarama yapmak"
+    ],
+    [
+     "a survey of",
+     "...in taranması"
+    ]
+   ],
+   "example": [
+    "A survey of the forest recorded over 200 bird species.",
+    "Ormanda yapılan tarama 200'den fazla kuş türü kaydetti."
+   ],
+   "synonyms": [
+    "study"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "volcano",
+   "pos": "noun",
+   "meanings": [
+    "yanardağ",
+    "volkan"
+   ],
+   "patterns": [
+    [
+     "active volcano",
+     "etkin yanardağ"
+    ],
+    [
+     "dormant volcano",
+     "uyuyan yanardağ"
+    ]
+   ],
+   "example": [
+    "Mount Etna is one of the most active volcanoes in Europe.",
+    "Etna Dağı Avrupa'nın en etkin yanardağlarından biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "molten",
+   "pos": "adjective",
+   "meanings": [
+    "erimiş"
+   ],
+   "patterns": [
+    [
+     "molten rock",
+     "erimiş kaya"
+    ],
+    [
+     "molten metal",
+     "erimiş metal"
+    ]
+   ],
+   "example": [
+    "Molten iron is poured into moulds to make tools.",
+    "Alet yapmak için erimiş demir kalıplara dökülür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "magma",
+   "pos": "noun",
+   "meanings": [
+    "magma"
+   ],
+   "patterns": [
+    [
+     "magma chamber",
+     "magma odası"
+    ],
+    [
+     "rising magma",
+     "yükselen magma"
+    ]
+   ],
+   "example": [
+    "Magma that cools slowly forms large crystals.",
+    "Yavaş soğuyan magma büyük kristaller oluşturur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "erupt",
+   "pos": "verb",
+   "meanings": [
+    "püskürmek",
+    "patlamak"
+   ],
+   "patterns": [
+    [
+     "erupt violently",
+     "şiddetle püskürmek"
+    ],
+    [
+     "be about to erupt",
+     "püskürmek üzere olmak"
+    ]
+   ],
+   "example": [
+    "The volcano last erupted more than a century ago.",
+    "Yanardağ en son yüz yılı aşkın bir süre önce püskürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "lava",
+   "pos": "noun",
+   "meanings": [
+    "lav"
+   ],
+   "patterns": [
+    [
+     "lava flow",
+     "lav akıntısı"
+    ],
+    [
+     "hot lava",
+     "sıcak lav"
+    ]
+   ],
+   "example": [
+    "Lava can reach temperatures of over 1,000 degrees.",
+    "Lav 1.000 dereceyi aşan sıcaklıklara ulaşabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "gentle",
+   "pos": "adjective",
+   "meanings": [
+    "hafif",
+    "yumuşak"
+   ],
+   "patterns": [
+    [
+     "gentle slope",
+     "hafif eğim"
+    ],
+    [
+     "gentle heat",
+     "hafif ısı"
+    ]
+   ],
+   "example": [
+    "The liquid was heated over a gentle flame.",
+    "Sıvı hafif bir alevde ısıtıldı."
+   ],
+   "synonyms": [
+    "mild"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "explode",
+   "pos": "verb",
+   "meanings": [
+    "patlamak"
+   ],
+   "patterns": [
+    [
+     "explode violently",
+     "şiddetle patlamak"
+    ],
+    [
+     "cause to explode",
+     "patlamasına yol açmak"
+    ]
+   ],
+   "example": [
+    "Some gases explode when they come into contact with a flame.",
+    "Bazı gazlar bir alevle temas ettiğinde patlar."
+   ],
+   "synonyms": [
+    "blow up"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "violently",
+   "pos": "adverb",
+   "meanings": [
+    "şiddetle"
+   ],
+   "patterns": [
+    [
+     "shake violently",
+     "şiddetle sarsılmak"
+    ],
+    [
+     "react violently",
+     "şiddetli tepkime vermek"
+    ]
+   ],
+   "example": [
+    "Sodium reacts violently with water.",
+    "Sodyum suyla şiddetle tepkimeye girer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "eruption",
+   "pos": "noun",
+   "meanings": [
+    "püskürme",
+    "patlama"
+   ],
+   "patterns": [
+    [
+     "volcanic eruption",
+     "volkanik püskürme"
+    ],
+    [
+     "a major eruption",
+     "büyük bir püskürme"
+    ]
+   ],
+   "example": [
+    "A large eruption can lower global temperatures for a year or more.",
+    "Büyük bir püskürme küresel sıcaklıkları bir yıl ya da daha uzun süre düşürebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "ash",
+   "pos": "noun",
+   "meanings": [
+    "kül"
+   ],
+   "patterns": [
+    [
+     "volcanic ash",
+     "volkanik kül"
+    ],
+    [
+     "a cloud of ash",
+     "kül bulutu"
+    ]
+   ],
+   "example": [
+    "Volcanic ash can damage aircraft engines.",
+    "Volkanik kül uçak motorlarına zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "disrupt",
+   "pos": "verb",
+   "meanings": [
+    "aksatmak",
+    "bozmak"
+   ],
+   "patterns": [
+    [
+     "disrupt the balance",
+     "dengeyi bozmak"
+    ],
+    [
+     "severely disrupt",
+     "ciddi biçimde aksatmak"
+    ]
+   ],
+   "example": [
+    "Solar storms can disrupt radio communication.",
+    "Güneş fırtınaları radyo iletişimini aksatabilir."
+   ],
+   "synonyms": [
+    "interrupt",
+    "upset"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "block",
+   "pos": "verb",
+   "meanings": [
+    "engellemek",
+    "kapatmak"
+   ],
+   "patterns": [
+    [
+     "block sunlight",
+     "güneş ışığını engellemek"
+    ],
+    [
+     "be blocked by",
+     "...tarafından tıkanmak"
+    ]
+   ],
+   "example": [
+    "Thick dust can block sunlight for weeks.",
+    "Kalın toz güneş ışığını haftalarca engelleyebilir."
+   ],
+   "synonyms": [
+    "obstruct"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mineral",
+   "pos": "noun",
+   "meanings": [
+    "mineral",
+    "maden"
+   ],
+   "patterns": [
+    [
+     "mineral resources",
+     "maden kaynakları"
+    ],
+    [
+     "rich in minerals",
+     "mineralce zengin"
+    ]
+   ],
+   "example": [
+    "Quartz is one of the most common minerals in the Earth's crust.",
+    "Kuvars yer kabuğundaki en yaygın minerallerden biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unit",
+   "pos": "noun",
+   "meanings": [
+    "birim"
+   ],
+   "patterns": [
+    [
+     "unit of measurement",
+     "ölçü birimi"
+    ],
+    [
+     "basic unit",
+     "temel birim"
+    ]
+   ],
+   "example": [
+    "The metre is the basic unit of length.",
+    "Metre temel uzunluk birimidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "matter",
+   "pos": "noun",
+   "meanings": [
+    "madde"
+   ],
+   "patterns": [
+    [
+     "states of matter",
+     "maddenin hâlleri"
+    ],
+    [
+     "organic matter",
+     "organik madde"
+    ]
+   ],
+   "example": [
+    "Solid, liquid and gas are the three common states of matter.",
+    "Katı, sıvı ve gaz maddenin üç yaygın hâlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "internal",
+   "pos": "adjective",
+   "meanings": [
+    "iç"
+   ],
+   "patterns": [
+    [
+     "internal structure",
+     "iç yapı"
+    ],
+    [
+     "internal energy",
+     "iç enerji"
+    ]
+   ],
+   "example": [
+    "X-rays allow doctors to see the internal structure of bones.",
+    "X ışınları doktorların kemiklerin iç yapısını görmesini sağlar."
+   ],
+   "synonyms": [
+    "inner"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "charge",
+   "pos": "noun",
+   "meanings": [
+    "yük"
+   ],
+   "patterns": [
+    [
+     "electric charge",
+     "elektrik yükü"
+    ],
+    [
+     "positive charge",
+     "pozitif yük"
+    ]
+   ],
+   "example": [
+    "Like charges repel each other.",
+    "Aynı yükler birbirini iter."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "proton",
+   "pos": "noun",
+   "meanings": [
+    "proton"
+   ],
+   "patterns": [
+    [
+     "number of protons",
+     "proton sayısı"
+    ],
+    [
+     "proton and neutron",
+     "proton ve nötron"
+    ]
+   ],
+   "example": [
+    "A proton carries a positive charge.",
+    "Proton pozitif yük taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "neutron",
+   "pos": "noun",
+   "meanings": [
+    "nötron"
+   ],
+   "patterns": [
+    [
+     "neutron star",
+     "nötron yıldızı"
+    ],
+    [
+     "free neutron",
+     "serbest nötron"
+    ]
+   ],
+   "example": [
+    "A neutron has almost the same mass as a proton.",
+    "Nötronun kütlesi protonunkiyle hemen hemen aynıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "negative",
+   "pos": "adjective",
+   "meanings": [
+    "negatif",
+    "eksi"
+   ],
+   "patterns": [
+    [
+     "negative charge",
+     "negatif yük"
+    ],
+    [
+     "negative effect",
+     "olumsuz etki"
+    ]
+   ],
+   "example": [
+    "Electrons have a negative charge.",
+    "Elektronların yükü negatiftir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "remarkably",
+   "pos": "adverb",
+   "meanings": [
+    "dikkat çekici biçimde"
+   ],
+   "patterns": [
+    [
+     "remarkably similar",
+     "dikkat çekici biçimde benzer"
+    ],
+    [
+     "remarkably stable",
+     "şaşırtıcı ölçüde kararlı"
+    ]
+   ],
+   "example": [
+    "The two samples were remarkably similar.",
+    "İki örnek dikkat çekici biçimde benzerdi."
+   ],
+   "synonyms": [
+    "surprisingly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "volume",
+   "pos": "noun",
+   "meanings": [
+    "hacim"
+   ],
+   "patterns": [
+    [
+     "the volume of",
+     "...in hacmi"
+    ],
+    [
+     "increase in volume",
+     "hacim artışı"
+    ]
+   ],
+   "example": [
+    "Water expands in volume when it freezes.",
+    "Su donduğunda hacmi genişler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "determine",
+   "pos": "verb",
+   "meanings": [
+    "belirlemek"
+   ],
+   "patterns": [
+    [
+     "determine the cause",
+     "nedeni belirlemek"
+    ],
+    [
+     "be determined by",
+     "...tarafından belirlenmek"
+    ]
+   ],
+   "example": [
+    "The shape of a molecule determines how it reacts.",
+    "Bir molekülün biçimi onun nasıl tepkimeye gireceğini belirler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "element",
+   "pos": "noun",
+   "meanings": [
+    "element"
+   ],
+   "patterns": [
+    [
+     "chemical element",
+     "kimyasal element"
+    ],
+    [
+     "the periodic table of elements",
+     "elementlerin periyodik tablosu"
+    ]
+   ],
+   "example": [
+    "Gold is a chemical element that does not rust.",
+    "Altın paslanmayan kimyasal bir elementtir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "isotope",
+   "pos": "noun",
+   "meanings": [
+    "izotop"
+   ],
+   "patterns": [
+    [
+     "radioactive isotope",
+     "radyoaktif izotop"
+    ],
+    [
+     "stable isotope",
+     "kararlı izotop"
+    ]
+   ],
+   "example": [
+    "Carbon-14 is an isotope used to date ancient objects.",
+    "Karbon-14, eski nesnelerin yaşını belirlemekte kullanılan bir izotoptur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "variant",
+   "pos": "noun",
+   "meanings": [
+    "tür",
+    "değişke",
+    "varyant"
+   ],
+   "patterns": [
+    [
+     "a new variant",
+     "yeni bir varyant"
+    ],
+    [
+     "variant of",
+     "...in bir türü"
+    ]
+   ],
+   "example": [
+    "Each variant of the gene produces a slightly different protein.",
+    "Genin her varyantı biraz farklı bir protein üretir."
+   ],
+   "synonyms": [
+    "version"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "straight",
+   "pos": "adjective",
+   "meanings": [
+    "düz"
+   ],
+   "patterns": [
+    [
+     "in a straight line",
+     "düz bir çizgide"
+    ],
+    [
+     "straight path",
+     "düz yol"
+    ]
+   ],
+   "example": [
+    "Light travels in a straight line.",
+    "Işık düz bir çizgide ilerler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "incredible",
+   "pos": "adjective",
+   "meanings": [
+    "inanılmaz"
+   ],
+   "patterns": [
+    [
+     "incredible speed",
+     "inanılmaz hız"
+    ],
+    [
+     "an incredible amount of",
+     "inanılmaz miktarda"
+    ]
+   ],
+   "example": [
+    "Hummingbirds beat their wings at an incredible speed.",
+    "Sinek kuşları kanatlarını inanılmaz bir hızla çırpar."
+   ],
+   "synonyms": [
+    "amazing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "strike",
+   "pos": "verb",
+   "meanings": [
+    "çarpmak",
+    "vurmak"
+   ],
+   "patterns": [
+    [
+     "strike a surface",
+     "bir yüzeye çarpmak"
+    ],
+    [
+     "be struck by lightning",
+     "yıldırım çarpmak"
+    ]
+   ],
+   "example": [
+    "Lightning can strike the same place twice.",
+    "Yıldırım aynı yere iki kez düşebilir."
+   ],
+   "synonyms": [
+    "hit"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "smooth",
+   "pos": "adjective",
+   "meanings": [
+    "pürüzsüz",
+    "düz"
+   ],
+   "patterns": [
+    [
+     "smooth surface",
+     "pürüzsüz yüzey"
+    ],
+    [
+     "smooth flow",
+     "düzgün akış"
+    ]
+   ],
+   "example": [
+    "Ice has a very smooth surface, so friction is low.",
+    "Buzun yüzeyi çok pürüzsüzdür, bu yüzden sürtünme düşüktür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "mirror",
+   "pos": "noun",
+   "meanings": [
+    "ayna"
+   ],
+   "patterns": [
+    [
+     "reflect in a mirror",
+     "aynada yansımak"
+    ],
+    [
+     "curved mirror",
+     "eğri ayna"
+    ]
+   ],
+   "example": [
+    "Telescopes often use a curved mirror to collect light.",
+    "Teleskoplar ışık toplamak için çoğu zaman eğri bir ayna kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "reflect",
+   "pos": "verb",
+   "meanings": [
+    "yansıtmak"
+   ],
+   "patterns": [
+    [
+     "reflect light",
+     "ışığı yansıtmak"
+    ],
+    [
+     "be reflected from",
+     "...den yansımak"
+    ]
+   ],
+   "example": [
+    "Snow reflects most of the sunlight that falls on it.",
+    "Kar üzerine düşen güneş ışığının çoğunu yansıtır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "angle",
+   "pos": "noun",
+   "meanings": [
+    "açı"
+   ],
+   "patterns": [
+    [
+     "at an angle of",
+     "...açıyla"
+    ],
+    [
+     "right angle",
+     "dik açı"
+    ]
+   ],
+   "example": [
+    "The ball hit the wall at an angle of 45 degrees.",
+    "Top duvara 45 derecelik bir açıyla çarptı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "substance",
+   "pos": "noun",
+   "meanings": [
+    "madde"
+   ],
+   "patterns": [
+    [
+     "chemical substance",
+     "kimyasal madde"
+    ],
+    [
+     "toxic substance",
+     "zehirli madde"
+    ]
+   ],
+   "example": [
+    "Water is the only common substance found naturally as a solid, a liquid and a gas.",
+    "Su, doğada katı, sıvı ve gaz olarak bulunan tek yaygın maddedir."
+   ],
+   "synonyms": [
+    "material"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "bend",
+   "pos": "verb",
+   "meanings": [
+    "bükmek",
+    "eğilmek"
+   ],
+   "patterns": [
+    [
+     "bend light",
+     "ışığı bükmek"
+    ],
+    [
+     "bend easily",
+     "kolayca bükülmek"
+    ]
+   ],
+   "example": [
+    "Copper wire is soft enough to bend by hand.",
+    "Bakır tel elle bükülebilecek kadar yumuşaktır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "refraction",
+   "pos": "noun",
+   "meanings": [
+    "kırılma"
+   ],
+   "patterns": [
+    [
+     "refraction of light",
+     "ışığın kırılması"
+    ],
+    [
+     "angle of refraction",
+     "kırılma açısı"
+    ]
+   ],
+   "example": [
+    "Refraction makes a straw look broken in a glass of water.",
+    "Kırılma, bir bardak sudaki pipetin kırık görünmesine yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "lens",
+   "pos": "noun",
+   "meanings": [
+    "mercek",
+    "lens"
+   ],
+   "patterns": [
+    [
+     "convex lens",
+     "ince kenarlı mercek"
+    ],
+    [
+     "camera lens",
+     "fotoğraf makinesi merceği"
+    ]
+   ],
+   "example": [
+    "A magnifying glass is a simple convex lens.",
+    "Büyüteç basit bir ince kenarlı mercektir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "focus",
+   "pos": "verb",
+   "meanings": [
+    "odaklamak"
+   ],
+   "patterns": [
+    [
+     "focus light",
+     "ışığı odaklamak"
+    ],
+    [
+     "focus on",
+     "...e odaklanmak"
+    ]
+   ],
+   "example": [
+    "The eye changes shape to focus on near objects.",
+    "Göz yakındaki nesnelere odaklanmak için biçim değiştirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "microscope",
+   "pos": "noun",
+   "meanings": [
+    "mikroskop"
+   ],
+   "patterns": [
+    [
+     "under a microscope",
+     "mikroskop altında"
+    ],
+    [
+     "electron microscope",
+     "elektron mikroskobu"
+    ]
+   ],
+   "example": [
+    "Bacteria can only be seen under a microscope.",
+    "Bakteriler ancak mikroskop altında görülebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "mixture",
+   "pos": "noun",
+   "meanings": [
+    "karışım"
+   ],
+   "patterns": [
+    [
+     "a mixture of",
+     "...karışımı"
+    ],
+    [
+     "separate a mixture",
+     "bir karışımı ayırmak"
+    ]
+   ],
+   "example": [
+    "Air is a mixture of several gases.",
+    "Hava birkaç gazın karışımıdır."
+   ],
+   "synonyms": [
+    "blend",
+    "combination"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "separate",
+   "pos": "verb",
+   "meanings": [
+    "ayırmak"
+   ],
+   "patterns": [
+    [
+     "separate from",
+     "...den ayırmak"
+    ],
+    [
+     "separate into",
+     "...e ayırmak"
+    ]
+   ],
+   "example": [
+    "Filtering can separate sand from water.",
+    "Süzme kumu sudan ayırabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "magnet",
+   "pos": "noun",
+   "meanings": [
+    "mıknatıs"
+   ],
+   "patterns": [
+    [
+     "permanent magnet",
+     "kalıcı mıknatıs"
+    ],
+    [
+     "the poles of a magnet",
+     "mıknatısın kutupları"
+    ]
+   ],
+   "example": [
+    "A magnet attracts iron and nickel.",
+    "Mıknatıs demir ve nikeli çeker."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pole",
+   "pos": "noun",
+   "meanings": [
+    "kutup"
+   ],
+   "patterns": [
+    [
+     "north pole",
+     "kuzey kutbu"
+    ],
+    [
+     "opposite poles",
+     "zıt kutuplar"
+    ]
+   ],
+   "example": [
+    "A compass needle points towards the magnetic north pole.",
+    "Pusula iğnesi manyetik kuzey kutbunu gösterir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "attract",
+   "pos": "verb",
+   "meanings": [
+    "çekmek"
+   ],
+   "patterns": [
+    [
+     "attract each other",
+     "birbirini çekmek"
+    ],
+    [
+     "attract attention",
+     "dikkat çekmek"
+    ]
+   ],
+   "example": [
+    "Opposite charges attract each other.",
+    "Zıt yükler birbirini çeker."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "repel",
+   "pos": "verb",
+   "meanings": [
+    "itmek"
+   ],
+   "patterns": [
+    [
+     "repel each other",
+     "birbirini itmek"
+    ],
+    [
+     "repel water",
+     "suyu itmek"
+    ]
+   ],
+   "example": [
+    "Two north poles repel each other.",
+    "İki kuzey kutbu birbirini iter."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "region",
+   "pos": "noun",
+   "meanings": [
+    "bölge"
+   ],
+   "patterns": [
+    [
+     "polar regions",
+     "kutup bölgeleri"
+    ],
+    [
+     "a region of space",
+     "uzayın bir bölgesi"
+    ]
+   ],
+   "example": [
+    "The polar regions are warming faster than the rest of the planet.",
+    "Kutup bölgeleri gezegenin geri kalanından daha hızlı ısınıyor."
+   ],
+   "synonyms": [
+    "area",
+    "zone"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "detect",
+   "pos": "verb",
+   "meanings": [
+    "saptamak",
+    "algılamak"
+   ],
+   "patterns": [
+    [
+     "detect radiation",
+     "radyasyonu saptamak"
+    ],
+    [
+     "difficult to detect",
+     "saptanması zor"
+    ]
+   ],
+   "example": [
+    "Bats detect insects by using echoes.",
+    "Yarasalar yankılardan yararlanarak böcekleri algılar."
+   ],
+   "synonyms": [
+    "sense",
+    "discover"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "magnetic",
+   "pos": "adjective",
+   "meanings": [
+    "manyetik"
+   ],
+   "patterns": [
+    [
+     "magnetic field",
+     "manyetik alan"
+    ],
+    [
+     "magnetic force",
+     "manyetik kuvvet"
+    ]
+   ],
+   "example": [
+    "The Earth's magnetic field protects us from solar wind.",
+    "Dünya'nın manyetik alanı bizi güneş rüzgârından korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "field",
+   "pos": "noun",
+   "meanings": [
+    "alan"
+   ],
+   "patterns": [
+    [
+     "magnetic field",
+     "manyetik alan"
+    ],
+    [
+     "field of research",
+     "araştırma alanı"
+    ]
+   ],
+   "example": [
+    "Physics is a broad field of research.",
+    "Fizik geniş bir araştırma alanıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "current",
+   "pos": "noun",
+   "meanings": [
+    "akım",
+    "akıntı"
+   ],
+   "patterns": [
+    [
+     "electric current",
+     "elektrik akımı"
+    ],
+    [
+     "ocean current",
+     "okyanus akıntısı"
+    ]
+   ],
+   "example": [
+    "An electric current is a flow of charged particles.",
+    "Elektrik akımı yüklü parçacıkların akışıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "wire",
+   "pos": "noun",
+   "meanings": [
+    "tel",
+    "kablo"
+   ],
+   "patterns": [
+    [
+     "copper wire",
+     "bakır tel"
+    ],
+    [
+     "a length of wire",
+     "bir parça tel"
+    ]
+   ],
+   "example": [
+    "The wire became hot when the current increased.",
+    "Akım arttığında tel ısındı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "discovery",
+   "pos": "noun",
+   "meanings": [
+    "keşif",
+    "buluş"
+   ],
+   "patterns": [
+    [
+     "make a discovery",
+     "keşif yapmak"
+    ],
+    [
+     "scientific discovery",
+     "bilimsel keşif"
+    ]
+   ],
+   "example": [
+    "The discovery of penicillin changed medicine.",
+    "Penisilinin keşfi tıbbı değiştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "interaction",
+   "pos": "noun",
+   "meanings": [
+    "etkileşim"
+   ],
+   "patterns": [
+    [
+     "interaction between",
+     "...arasındaki etkileşim"
+    ],
+    [
+     "chemical interaction",
+     "kimyasal etkileşim"
+    ]
+   ],
+   "example": [
+    "Weather results from the interaction between the oceans and the atmosphere.",
+    "Hava durumu okyanuslar ile atmosfer arasındaki etkileşimden doğar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "coil",
+   "pos": "noun",
+   "meanings": [
+    "bobin",
+    "sarmal"
+   ],
+   "patterns": [
+    [
+     "a coil of wire",
+     "tel bobini"
+    ],
+    [
+     "coil spring",
+     "sarmal yay"
+    ]
+   ],
+   "example": [
+    "Passing a magnet through a coil produces an electric current.",
+    "Bir mıknatısı bobinin içinden geçirmek elektrik akımı üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rotate",
+   "pos": "verb",
+   "meanings": [
+    "dönmek",
+    "döndürmek"
+   ],
+   "patterns": [
+    [
+     "rotate around",
+     "...çevresinde dönmek"
+    ],
+    [
+     "rotate slowly",
+     "yavaşça dönmek"
+    ]
+   ],
+   "example": [
+    "The Earth rotates once every 24 hours.",
+    "Dünya her 24 saatte bir kez kendi çevresinde döner."
+   ],
+   "synonyms": [
+    "spin",
+    "turn"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "plastic",
+   "pos": "noun",
+   "meanings": [
+    "plastik"
+   ],
+   "patterns": [
+    [
+     "plastic waste",
+     "plastik atık"
+    ],
+    [
+     "single-use plastic",
+     "tek kullanımlık plastik"
+    ]
+   ],
+   "example": [
+    "Most plastic is made from oil.",
+    "Plastiğin çoğu petrolden üretilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tonne",
+   "pos": "noun",
+   "meanings": [
+    "ton"
+   ],
+   "patterns": [
+    [
+     "a tonne of",
+     "bir ton ..."
+    ],
+    [
+     "millions of tonnes",
+     "milyonlarca ton"
+    ]
+   ],
+   "example": [
+    "A tonne is equal to 1,000 kilograms.",
+    "Bir ton 1.000 kilograma eşittir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "coastal",
+   "pos": "adjective",
+   "meanings": [
+    "kıyı"
+   ],
+   "patterns": [
+    [
+     "coastal areas",
+     "kıyı bölgeleri"
+    ],
+    [
+     "coastal erosion",
+     "kıyı aşınması"
+    ]
+   ],
+   "example": [
+    "Rising seas threaten many coastal cities.",
+    "Yükselen denizler birçok kıyı kentini tehdit ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "durable",
+   "pos": "adjective",
+   "meanings": [
+    "dayanıklı"
+   ],
+   "patterns": [
+    [
+     "durable material",
+     "dayanıklı malzeme"
+    ],
+    [
+     "highly durable",
+     "son derece dayanıklı"
+    ]
+   ],
+   "example": [
+    "Stone is a durable building material.",
+    "Taş dayanıklı bir yapı malzemesidir."
+   ],
+   "synonyms": [
+    "long-lasting",
+    "tough"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "decompose",
+   "pos": "verb",
+   "meanings": [
+    "ayrışmak",
+    "çürümek"
+   ],
+   "patterns": [
+    [
+     "decompose slowly",
+     "yavaşça ayrışmak"
+    ],
+    [
+     "be decomposed by",
+     "...tarafından ayrıştırılmak"
+    ]
+   ],
+   "example": [
+    "Fallen leaves decompose and enrich the soil.",
+    "Dökülen yapraklar ayrışarak toprağı zenginleştirir."
+   ],
+   "synonyms": [
+    "rot",
+    "break down"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "gradually",
+   "pos": "adverb",
+   "meanings": [
+    "yavaş yavaş",
+    "giderek"
+   ],
+   "patterns": [
+    [
+     "gradually increase",
+     "giderek artmak"
+    ],
+    [
+     "change gradually",
+     "yavaş yavaş değişmek"
+    ]
+   ],
+   "example": [
+    "The glacier is gradually shrinking.",
+    "Buzul yavaş yavaş küçülüyor."
+   ],
+   "synonyms": [
+    "slowly",
+    "steadily"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "microplastic",
+   "pos": "noun",
+   "meanings": [
+    "mikroplastik"
+   ],
+   "patterns": [
+    [
+     "microplastic pollution",
+     "mikroplastik kirliliği"
+    ],
+    [
+     "tiny microplastic particles",
+     "minik mikroplastik parçacıklar"
+    ]
+   ],
+   "example": [
+    "Each microplastic particle is smaller than five millimetres.",
+    "Her mikroplastik parçacık beş milimetreden küçüktür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sediment",
+   "pos": "noun",
+   "meanings": [
+    "tortu",
+    "çökelti"
+   ],
+   "patterns": [
+    [
+     "layers of sediment",
+     "tortu katmanları"
+    ],
+    [
+     "river sediment",
+     "nehir tortusu"
+    ]
+   ],
+   "example": [
+    "Fossils form when animals are buried in sediment.",
+    "Fosiller hayvanlar tortuya gömüldüğünde oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "eventually",
+   "pos": "adverb",
+   "meanings": [
+    "sonunda",
+    "eninde sonunda"
+   ],
+   "patterns": [
+    [
+     "eventually lead to",
+     "sonunda ...e yol açmak"
+    ],
+    [
+     "eventually become",
+     "sonunda ... olmak"
+    ]
+   ],
+   "example": [
+    "Stars like the Sun eventually become white dwarfs.",
+    "Güneş gibi yıldızlar sonunda beyaz cüce olur."
+   ],
+   "synonyms": [
+    "finally",
+    "ultimately"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "food chain",
+   "pos": "noun",
+   "meanings": [
+    "besin zinciri"
+   ],
+   "patterns": [
+    [
+     "at the top of the food chain",
+     "besin zincirinin tepesinde"
+    ],
+    [
+     "enter the food chain",
+     "besin zincirine girmek"
+    ]
+   ],
+   "example": [
+    "Sharks are at the top of the food chain.",
+    "Köpekbalıkları besin zincirinin tepesindedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unclear",
+   "pos": "adjective",
+   "meanings": [
+    "belirsiz"
+   ],
+   "patterns": [
+    [
+     "it is unclear whether",
+     "...olup olmadığı belirsiz"
+    ],
+    [
+     "remain unclear",
+     "belirsizliğini korumak"
+    ]
+   ],
+   "example": [
+    "It is still unclear how life first began.",
+    "Yaşamın ilk nasıl başladığı hâlâ belirsiz."
+   ],
+   "synonyms": [
+    "uncertain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "urgent",
+   "pos": "adjective",
+   "meanings": [
+    "acil"
+   ],
+   "patterns": [
+    [
+     "urgent need",
+     "acil gereksinim"
+    ],
+    [
+     "urgent action",
+     "acil eylem"
+    ]
+   ],
+   "example": [
+    "There is an urgent need to reduce emissions.",
+    "Salımı azaltmak için acil bir gereksinim var."
+   ],
+   "synonyms": [
+    "pressing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "priority",
+   "pos": "noun",
+   "meanings": [
+    "öncelik"
+   ],
+   "patterns": [
+    [
+     "top priority",
+     "en büyük öncelik"
+    ],
+    [
+     "give priority to",
+     "...e öncelik vermek"
+    ]
+   ],
+   "example": [
+    "Clean water is a top priority after a disaster.",
+    "Bir afetten sonra temiz su en büyük önceliktir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "metal",
+   "pos": "noun",
+   "meanings": [
+    "metal"
+   ],
+   "patterns": [
+    [
+     "precious metal",
+     "değerli metal"
+    ],
+    [
+     "heavy metals",
+     "ağır metaller"
+    ]
+   ],
+   "example": [
+    "Copper is a metal that conducts heat well.",
+    "Bakır ısıyı iyi ileten bir metaldir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "soft",
+   "pos": "adjective",
+   "meanings": [
+    "yumuşak"
+   ],
+   "patterns": [
+    [
+     "soft metal",
+     "yumuşak metal"
+    ],
+    [
+     "soft rock",
+     "yumuşak kaya"
+    ]
+   ],
+   "example": [
+    "Gold is a soft metal that can be shaped easily.",
+    "Altın kolayca biçimlendirilebilen yumuşak bir metaldir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "practical",
+   "pos": "adjective",
+   "meanings": [
+    "pratik",
+    "uygulamalı"
+   ],
+   "patterns": [
+    [
+     "practical use",
+     "pratik kullanım"
+    ],
+    [
+     "practical application",
+     "uygulamadaki kullanım"
+    ]
+   ],
+   "example": [
+    "The discovery had many practical applications.",
+    "Keşfin pek çok pratik uygulaması vardı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "alloy",
+   "pos": "noun",
+   "meanings": [
+    "alaşım"
+   ],
+   "patterns": [
+    [
+     "metal alloy",
+     "metal alaşımı"
+    ],
+    [
+     "light alloy",
+     "hafif alaşım"
+    ]
+   ],
+   "example": [
+    "Bronze is an alloy of copper and tin.",
+    "Bronz bakır ve kalay alaşımıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "steel",
+   "pos": "noun",
+   "meanings": [
+    "çelik"
+   ],
+   "patterns": [
+    [
+     "stainless steel",
+     "paslanmaz çelik"
+    ],
+    [
+     "steel production",
+     "çelik üretimi"
+    ]
+   ],
+   "example": [
+    "Steel is used to build bridges and skyscrapers.",
+    "Çelik köprü ve gökdelen yapımında kullanılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "iron",
+   "pos": "noun",
+   "meanings": [
+    "demir"
+   ],
+   "patterns": [
+    [
+     "iron ore",
+     "demir cevheri"
+    ],
+    [
+     "cast iron",
+     "dökme demir"
+    ]
+   ],
+   "example": [
+    "Iron rusts when it is exposed to water and air.",
+    "Demir suya ve havaya maruz kaldığında paslanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "corrosion",
+   "pos": "noun",
+   "meanings": [
+    "korozyon",
+    "aşınma"
+   ],
+   "patterns": [
+    [
+     "resist corrosion",
+     "korozyona dayanmak"
+    ],
+    [
+     "cause corrosion",
+     "korozyona yol açmak"
+    ]
+   ],
+   "example": [
+    "Salt water speeds up the corrosion of metal.",
+    "Tuzlu su metalin korozyonunu hızlandırır."
+   ],
+   "synonyms": [
+    "rust"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "composition",
+   "pos": "noun",
+   "meanings": [
+    "bileşim"
+   ],
+   "patterns": [
+    [
+     "chemical composition",
+     "kimyasal bileşim"
+    ],
+    [
+     "the composition of",
+     "...in bileşimi"
+    ]
+   ],
+   "example": [
+    "Scientists studied the chemical composition of the meteorite.",
+    "Bilim insanları göktaşının kimyasal bileşimini inceledi."
+   ],
+   "synonyms": [
+    "make-up"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "conductivity",
+   "pos": "noun",
+   "meanings": [
+    "iletkenlik"
+   ],
+   "patterns": [
+    [
+     "thermal conductivity",
+     "ısıl iletkenlik"
+    ],
+    [
+     "electrical conductivity",
+     "elektriksel iletkenlik"
+    ]
+   ],
+   "example": [
+    "Silver has the highest electrical conductivity of all metals.",
+    "Gümüş tüm metaller arasında en yüksek elektriksel iletkenliğe sahiptir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "recycle",
+   "pos": "verb",
+   "meanings": [
+    "geri dönüştürmek"
+   ],
+   "patterns": [
+    [
+     "recycle waste",
+     "atıkları geri dönüştürmek"
+    ],
+    [
+     "be recycled into",
+     "...e geri dönüştürülmek"
+    ]
+   ],
+   "example": [
+    "Glass can be recycled many times without losing quality.",
+    "Cam niteliğini yitirmeden pek çok kez geri dönüştürülebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "quality",
+   "pos": "noun",
+   "meanings": [
+    "nitelik",
+    "kalite"
+   ],
+   "patterns": [
+    [
+     "high quality",
+     "yüksek kalite"
+    ],
+    [
+     "air quality",
+     "hava kalitesi"
+    ]
+   ],
+   "example": [
+    "Air quality is monitored in most large cities.",
+    "Hava kalitesi büyük kentlerin çoğunda izlenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mining",
+   "pos": "noun",
+   "meanings": [
+    "madencilik"
+   ],
+   "patterns": [
+    [
+     "coal mining",
+     "kömür madenciliği"
+    ],
+    [
+     "mining industry",
+     "madencilik sektörü"
+    ]
+   ],
+   "example": [
+    "Mining can leave large scars on the landscape.",
+    "Madencilik doğada büyük izler bırakabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ore",
+   "pos": "noun",
+   "meanings": [
+    "cevher",
+    "maden filizi"
+   ],
+   "patterns": [
+    [
+     "iron ore",
+     "demir cevheri"
+    ],
+    [
+     "extract metal from ore",
+     "cevherden metal çıkarmak"
+    ]
+   ],
+   "example": [
+    "Copper ore is crushed before the metal is extracted.",
+    "Bakır cevheri, metal çıkarılmadan önce öğütülür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "engineer",
+   "pos": "noun",
+   "meanings": [
+    "mühendis"
+   ],
+   "patterns": [
+    [
+     "civil engineer",
+     "inşaat mühendisi"
+    ],
+    [
+     "engineers design",
+     "mühendisler tasarlar"
+    ]
+   ],
+   "example": [
+    "An engineer tested the strength of the bridge.",
+    "Bir mühendis köprünün sağlamlığını test etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "aircraft",
+   "pos": "noun",
+   "meanings": [
+    "uçak",
+    "hava taşıtı"
+   ],
+   "patterns": [
+    [
+     "aircraft engine",
+     "uçak motoru"
+    ],
+    [
+     "light aircraft",
+     "hafif uçak"
+    ]
+   ],
+   "example": [
+    "Modern aircraft are built from light but strong materials.",
+    "Modern uçaklar hafif ama sağlam malzemelerden yapılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "aluminium",
+   "pos": "noun",
+   "meanings": [
+    "alüminyum"
+   ],
+   "patterns": [
+    [
+     "aluminium cans",
+     "alüminyum kutular"
+    ],
+    [
+     "recycled aluminium",
+     "geri dönüştürülmüş alüminyum"
+    ]
+   ],
+   "example": [
+    "Aluminium is light and does not rust.",
+    "Alüminyum hafiftir ve paslanmaz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "prism",
+   "pos": "noun",
+   "meanings": [
+    "prizma"
+   ],
+   "patterns": [
+    [
+     "glass prism",
+     "cam prizma"
+    ],
+    [
+     "pass through a prism",
+     "prizmadan geçmek"
+    ]
+   ],
+   "example": [
+    "A glass prism splits light into a rainbow of colours.",
+    "Cam bir prizma ışığı gökkuşağı renklerine ayırır."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Coral reefs under threat",
+   "sentences": [
+    [
+     "Coral reefs cover less than one per cent of the ocean floor, yet they support roughly a quarter of all marine species.",
+     "Mercan resifleri okyanus tabanının yüzde birinden azını kaplar, ancak tüm deniz türlerinin yaklaşık dörtte birine ev sahipliği yapar."
+    ],
+    [
+     "Each reef is built by tiny animals that produce a hard structure of calcium carbonate.",
+     "Her resif, kalsiyum karbonattan sert bir yapı üreten minik hayvanlar tarafından inşa edilir."
+    ],
+    [
+     "When sea temperatures increase, corals expel the algae that live inside them and turn white, an effect known as bleaching.",
+     "Deniz sıcaklıkları arttığında mercanlar içlerinde yaşayan algleri dışarı atar ve beyazlar; bu etkiye beyazlama denir."
+    ],
+    [
+     "Moreover, as oceans absorb carbon dioxide, the water becomes more acidic, which can reduce the ability of corals to build their skeletons.",
+     "Ayrıca okyanuslar karbondioksit emdikçe su daha asidik hâle gelir; bu da mercanların iskeletlerini oluşturma yeteneğini azaltabilir."
+    ],
+    [
+     "Recent surveys indicate that many reefs have already been badly affected, and scientists are investigating which factors might help them recover.",
+     "Son taramalar birçok resifin şimdiden ağır biçimde etkilendiğini gösteriyor ve bilim insanları hangi etkenlerin onların toparlanmasına yardım edebileceğini araştırıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "coral",
+     "Coral"
+    ],
+    [
+     "reef",
+     "reefs"
+    ],
+    [
+     "marine",
+     "marine"
+    ],
+    [
+     "structure",
+     "structure"
+    ],
+    [
+     "increase",
+     "increase"
+    ],
+    [
+     "expel",
+     "expel"
+    ],
+    [
+     "algae",
+     "algae"
+    ],
+    [
+     "effect",
+     "effect"
+    ],
+    [
+     "bleaching",
+     "bleaching"
+    ],
+    [
+     "reduce",
+     "reduce"
+    ],
+    [
+     "skeleton",
+     "skeletons"
+    ],
+    [
+     "indicate",
+     "indicate"
+    ],
+    [
+     "affect",
+     "affected"
+    ],
+    [
+     "investigate",
+     "investigating"
+    ],
+    [
+     "factor",
+     "factors"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how warming and acidic water are damaging coral reefs",
+      "why corals are plants rather than animals",
+      "how algae produce calcium carbonate",
+      "why reefs cover most of the ocean floor",
+      "how to build artificial reefs"
+     ],
+     "answer": 0,
+     "explanation": "Metin ısınma ve asitleşen suyun mercan resiflerine nasıl zarar verdiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the loss of coral reefs would ___.",
+     "options": [
+      "threaten a large number of marine species",
+      "have little effect on ocean life",
+      "make the water less acidic",
+      "increase the number of algae in corals",
+      "cool the oceans"
+     ],
+     "answer": 0,
+     "explanation": "Resifler deniz türlerinin yaklaşık dörtte birine ev sahipliği yapar; kaybolmaları pek çok türü tehdit eder."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'expel' in the passage is closest in meaning to ___.",
+     "options": [
+      "force out",
+      "feed",
+      "protect",
+      "grow",
+      "attract"
+     ],
+     "answer": 0,
+     "explanation": "'expel the algae' algleri dışarı atmak demektir.",
+     "word": "expel"
+    }
+   ]
+  },
+  {
+   "title": "Inside a volcano",
+   "sentences": [
+    [
+     "A volcano forms where molten rock from deep inside the Earth rises to the surface.",
+     "Yanardağ, Dünya'nın derinliklerinden gelen erimiş kayanın yüzeye yükseldiği yerde oluşur."
+    ],
+    [
+     "Below ground, this molten rock is called magma; once it erupts, it is known as lava.",
+     "Yerin altında bu erimiş kayaya magma denir; püskürdükten sonra lav olarak adlandırılır."
+    ],
+    [
+     "Some volcanoes produce gentle flows of lava, while others explode violently because gas is trapped in thick, sticky magma.",
+     "Bazı yanardağlar sakin lav akıntıları üretirken, diğerleri gaz yoğun ve yapışkan magmanın içinde hapsolduğu için şiddetle patlar."
+    ],
+    [
+     "An eruption can also throw out clouds of ash that disrupt air travel and block sunlight for months.",
+     "Bir püskürme ayrıca hava yolculuğunu aksatan ve güneş ışığını aylarca engelleyen kül bulutları fırlatabilir."
+    ],
+    [
+     "Although volcanoes are dangerous, the minerals they bring to the surface create some of the most fertile soil on the planet, which is why many people still choose to live nearby.",
+     "Yanardağlar tehlikeli olsa da yüzeye taşıdıkları mineraller gezegendeki en verimli topraklardan bazılarını oluşturur; birçok insanın hâlâ yakınlarında yaşamayı seçmesinin nedeni budur."
+    ]
+   ],
+   "targets": [
+    [
+     "volcano",
+     "volcano"
+    ],
+    [
+     "molten",
+     "molten"
+    ],
+    [
+     "magma",
+     "magma"
+    ],
+    [
+     "erupt",
+     "erupts"
+    ],
+    [
+     "lava",
+     "lava"
+    ],
+    [
+     "gentle",
+     "gentle"
+    ],
+    [
+     "explode",
+     "explode"
+    ],
+    [
+     "violently",
+     "violently"
+    ],
+    [
+     "trap",
+     "trapped"
+    ],
+    [
+     "eruption",
+     "eruption"
+    ],
+    [
+     "ash",
+     "ash"
+    ],
+    [
+     "disrupt",
+     "disrupt"
+    ],
+    [
+     "block",
+     "block"
+    ],
+    [
+     "mineral",
+     "minerals"
+    ],
+    [
+     "fertile",
+     "fertile"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how volcanoes form and erupt, and why people live near them",
+      "why all volcanoes explode violently",
+      "how to predict volcanic eruptions",
+      "why lava is cooler than magma",
+      "the history of air travel"
+     ],
+     "answer": 0,
+     "explanation": "Metin yanardağların nasıl oluşup püskürdüğünü ve insanların neden yakınlarında yaşadığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a volcano with thin, runny magma ___.",
+     "options": [
+      "is less likely to explode violently",
+      "will always produce ash clouds",
+      "cannot produce lava",
+      "is found only under the sea",
+      "makes the soil less fertile"
+     ],
+     "answer": 0,
+     "explanation": "Patlamalar gaz yoğun ve yapışkan magmada hapsolduğunda olur; akışkan magmalı yanardağın şiddetle patlama olasılığı daha düşüktür."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'disrupt' in the passage is closest in meaning to ___.",
+     "options": [
+      "interrupt",
+      "improve",
+      "speed up",
+      "protect",
+      "measure"
+     ],
+     "answer": 0,
+     "explanation": "'disrupt air travel' hava yolculuğunu aksatmak demektir.",
+     "word": "disrupt"
+    }
+   ]
+  },
+  {
+   "title": "Inside the atom",
+   "sentences": [
+    [
+     "For centuries, the atom was thought to be the smallest possible unit of matter.",
+     "Yüzyıllar boyunca atomun maddenin olası en küçük birimi olduğu düşünüldü."
+    ],
+    [
+     "Experiments in the early twentieth century, however, revealed that it has an internal structure.",
+     "Ancak yirminci yüzyılın başlarındaki deneyler onun bir iç yapısı olduğunu ortaya koydu."
+    ],
+    [
+     "At its centre lies a tiny nucleus containing positively charged protons and neutrons with no charge, and around it move much lighter electrons with a negative charge.",
+     "Merkezinde pozitif yüklü protonları ve yüksüz nötronları içeren minik bir çekirdek bulunur; çevresinde ise negatif yüklü, çok daha hafif elektronlar hareket eder."
+    ],
+    [
+     "Remarkably, most of the volume of an atom is empty space.",
+     "Dikkat çekici biçimde, bir atomun hacminin büyük bölümü boşluktur."
+    ],
+    [
+     "The number of protons determines which element an atom belongs to, and atoms of the same element with different numbers of neutrons are known as isotopes, or variants of that element.",
+     "Proton sayısı bir atomun hangi elemente ait olduğunu belirler; aynı elementin farklı sayıda nötron içeren atomları izotop, yani o elementin varyantları olarak bilinir."
+    ]
+   ],
+   "targets": [
+    [
+     "atom",
+     "atom"
+    ],
+    [
+     "unit",
+     "unit"
+    ],
+    [
+     "matter",
+     "matter"
+    ],
+    [
+     "reveal",
+     "revealed"
+    ],
+    [
+     "internal",
+     "internal"
+    ],
+    [
+     "nucleus",
+     "nucleus"
+    ],
+    [
+     "proton",
+     "protons"
+    ],
+    [
+     "neutron",
+     "neutrons"
+    ],
+    [
+     "charge",
+     "charge"
+    ],
+    [
+     "negative",
+     "negative"
+    ],
+    [
+     "remarkably",
+     "Remarkably"
+    ],
+    [
+     "volume",
+     "volume"
+    ],
+    [
+     "determine",
+     "determines"
+    ],
+    [
+     "element",
+     "element"
+    ],
+    [
+     "isotope",
+     "isotopes"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the parts that make up an atom",
+      "why atoms cannot be divided",
+      "how electrons were discovered",
+      "why all atoms of an element are identical",
+      "the uses of radioactive isotopes"
+     ],
+     "answer": 0,
+     "explanation": "Metin atomu oluşturan parçaları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that two atoms with the same number of protons ___.",
+     "options": [
+      "belong to the same element",
+      "must have the same mass",
+      "are always isotopes",
+      "have no electrons",
+      "are different elements"
+     ],
+     "answer": 0,
+     "explanation": "Proton sayısı elementi belirler; aynı proton sayısına sahip atomlar aynı elemente aittir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'remarkably' in the passage is closest in meaning to ___.",
+     "options": [
+      "surprisingly",
+      "fortunately",
+      "slightly",
+      "rarely",
+      "obviously"
+     ],
+     "answer": 0,
+     "explanation": "'Remarkably' dikkat çekici, şaşırtıcı biçimde demektir.",
+     "word": "remarkably"
+    }
+   ]
+  },
+  {
+   "title": "How light behaves",
+   "sentences": [
+    [
+     "Light travels in straight lines at an incredible speed of nearly 300,000 kilometres per second.",
+     "Işık saniyede yaklaşık 300.000 kilometrelik inanılmaz bir hızla düz çizgiler hâlinde ilerler."
+    ],
+    [
+     "When it strikes a smooth surface such as a mirror, it is reflected at the same angle at which it arrived.",
+     "Ayna gibi pürüzsüz bir yüzeye çarptığında geldiği açıyla aynı açıda yansır."
+    ],
+    [
+     "When light passes from one substance into another, for example from air into water, it changes speed and bends; this is called refraction.",
+     "Işık bir maddeden diğerine, örneğin havadan suya geçtiğinde hız değiştirir ve kırılır; buna kırılma denir."
+    ],
+    [
+     "Lenses use refraction to focus light, which is why they are essential parts of cameras, microscopes and glasses.",
+     "Mercekler ışığı odaklamak için kırılmadan yararlanır; fotoğraf makinelerinin, mikroskopların ve gözlüklerin temel parçaları olmalarının nedeni budur."
+    ],
+    [
+     "White light is in fact a mixture of colours, and a prism can separate them because each colour bends by a slightly different amount.",
+     "Beyaz ışık aslında renklerin bir karışımıdır ve her renk biraz farklı miktarda kırıldığından bir prizma onları birbirinden ayırabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "straight",
+     "straight"
+    ],
+    [
+     "incredible",
+     "incredible"
+    ],
+    [
+     "strike",
+     "strikes"
+    ],
+    [
+     "smooth",
+     "smooth"
+    ],
+    [
+     "mirror",
+     "mirror"
+    ],
+    [
+     "reflect",
+     "reflected"
+    ],
+    [
+     "angle",
+     "angle"
+    ],
+    [
+     "substance",
+     "substance"
+    ],
+    [
+     "bend",
+     "bends"
+    ],
+    [
+     "refraction",
+     "refraction"
+    ],
+    [
+     "lens",
+     "Lenses"
+    ],
+    [
+     "focus",
+     "focus"
+    ],
+    [
+     "microscope",
+     "microscopes"
+    ],
+    [
+     "mixture",
+     "mixture"
+    ],
+    [
+     "separate",
+     "separate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how light is reflected, bent and split into colours",
+      "why mirrors are made of glass",
+      "how cameras were invented",
+      "why light travels more slowly in space",
+      "the dangers of looking at the sun"
+     ],
+     "answer": 0,
+     "explanation": "Metin ışığın nasıl yansıdığını, kırıldığını ve renklere ayrıldığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if light did not change speed in water, ___.",
+     "options": [
+      "it would not bend when entering water",
+      "mirrors would not work",
+      "white light would have no colours",
+      "lenses would focus light better",
+      "it would travel in curved lines"
+     ],
+     "answer": 0,
+     "explanation": "Işık hız değiştirdiği için kırılır; hız değişmeseydi suya girerken kırılmazdı."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'strikes' in the passage is closest in meaning to ___.",
+     "options": [
+      "hits",
+      "avoids",
+      "creates",
+      "follows",
+      "enters slowly"
+     ],
+     "answer": 0,
+     "explanation": "'When it strikes a smooth surface' pürüzsüz bir yüzeye çarptığında demektir.",
+     "word": "strike"
+    }
+   ]
+  },
+  {
+   "title": "Magnets and electric motors",
+   "sentences": [
+    [
+     "Every magnet has two poles, north and south; opposite poles attract, while similar poles repel each other.",
+     "Her mıknatısın kuzey ve güney olmak üzere iki kutbu vardır; zıt kutuplar birbirini çeker, benzer kutuplar ise iter."
+    ],
+    [
+     "The region around a magnet in which its force can be detected is called a magnetic field.",
+     "Bir mıknatısın çevresinde kuvvetinin algılanabildiği bölgeye manyetik alan denir."
+    ],
+    [
+     "In the nineteenth century, scientists discovered that an electric current flowing through a wire also produces a magnetic field.",
+     "On dokuzuncu yüzyılda bilim insanları bir telden geçen elektrik akımının da manyetik alan oluşturduğunu keşfetti."
+    ],
+    [
+     "This discovery made it possible to build electric motors, in which the interaction between magnets and a coil of wire causes a shaft to rotate.",
+     "Bu keşif, mıknatıslar ile bir tel bobini arasındaki etkileşimin bir mili döndürdüğü elektrik motorlarının yapılmasını mümkün kıldı."
+    ],
+    [
+     "Today such motors are found in almost every machine, from washing machines and fans to electric trains.",
+     "Bugün bu tür motorlar çamaşır makinelerinden vantilatörlere ve elektrikli trenlere kadar hemen her makinede bulunur."
+    ]
+   ],
+   "targets": [
+    [
+     "magnet",
+     "magnet"
+    ],
+    [
+     "pole",
+     "poles"
+    ],
+    [
+     "attract",
+     "attract"
+    ],
+    [
+     "repel",
+     "repel"
+    ],
+    [
+     "region",
+     "region"
+    ],
+    [
+     "detect",
+     "detected"
+    ],
+    [
+     "magnetic",
+     "magnetic"
+    ],
+    [
+     "field",
+     "field"
+    ],
+    [
+     "current",
+     "current"
+    ],
+    [
+     "wire",
+     "wire"
+    ],
+    [
+     "produce",
+     "produces"
+    ],
+    [
+     "discovery",
+     "discovery"
+    ],
+    [
+     "interaction",
+     "interaction"
+    ],
+    [
+     "coil",
+     "coil"
+    ],
+    [
+     "rotate",
+     "rotate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how magnetism and electricity work together in motors",
+      "why magnets lose their power",
+      "how washing machines were invented",
+      "why opposite poles repel each other",
+      "the history of electric trains"
+     ],
+     "answer": 0,
+     "explanation": "Metin manyetizma ve elektriğin motorlarda nasıl birlikte çalıştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that electric motors could not have been built ___.",
+     "options": [
+      "before it was known that a current produces a magnetic field",
+      "without washing machines",
+      "if magnets had only one pole",
+      "before trains were invented",
+      "without fans"
+     ],
+     "answer": 0,
+     "explanation": "Motorları mümkün kılan, akımın manyetik alan oluşturduğunun keşfidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'repel' in the passage is closest in meaning to ___.",
+     "options": [
+      "push away",
+      "pull together",
+      "connect",
+      "heat",
+      "break"
+     ],
+     "answer": 0,
+     "explanation": "'similar poles repel each other' benzer kutuplar birbirini iter demektir.",
+     "word": "repel"
+    }
+   ]
+  },
+  {
+   "title": "Plastic in the sea",
+   "sentences": [
+    [
+     "Every year, millions of tonnes of plastic enter the oceans, mainly from rivers and coastal cities.",
+     "Her yıl milyonlarca ton plastik, çoğunlukla nehirlerden ve kıyı kentlerinden okyanuslara karışır."
+    ],
+    [
+     "Because plastic is durable, it does not decompose like natural materials; instead, sunlight and waves gradually break it into smaller and smaller pieces.",
+     "Plastik dayanıklı olduğu için doğal malzemeler gibi ayrışmaz; bunun yerine güneş ışığı ve dalgalar onu yavaş yavaş daha da küçük parçalara böler."
+    ],
+    [
+     "These microplastics have been identified in sea water, sediments and even in the stomachs of fish and shellfish.",
+     "Bu mikroplastikler deniz suyunda, tortularda, hatta balıkların ve kabuklu deniz canlılarının midelerinde saptanmıştır."
+    ],
+    [
+     "Researchers estimate that some of them eventually enter the human food chain, although their effects on our health are still unclear.",
+     "Araştırmacılar bunların bir kısmının sonunda insanın besin zincirine girdiğini tahmin ediyor; ancak sağlığımız üzerindeki etkileri hâlâ belirsiz."
+    ],
+    [
+     "Reducing single-use plastic and improving waste management are therefore seen as urgent priorities.",
+     "Bu nedenle tek kullanımlık plastiği azaltmak ve atık yönetimini iyileştirmek acil öncelikler olarak görülüyor."
+    ]
+   ],
+   "targets": [
+    [
+     "tonne",
+     "tonnes"
+    ],
+    [
+     "plastic",
+     "plastic"
+    ],
+    [
+     "coastal",
+     "coastal"
+    ],
+    [
+     "durable",
+     "durable"
+    ],
+    [
+     "decompose",
+     "decompose"
+    ],
+    [
+     "gradually",
+     "gradually"
+    ],
+    [
+     "microplastic",
+     "microplastics"
+    ],
+    [
+     "identify",
+     "identified"
+    ],
+    [
+     "sediment",
+     "sediments"
+    ],
+    [
+     "estimate",
+     "estimate"
+    ],
+    [
+     "eventually",
+     "eventually"
+    ],
+    [
+     "food chain",
+     "food chain"
+    ],
+    [
+     "unclear",
+     "unclear"
+    ],
+    [
+     "urgent",
+     "urgent"
+    ],
+    [
+     "priority",
+     "priorities"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how plastic pollutes the oceans and why action is needed",
+      "how plastic is produced from oil",
+      "why fish prefer plastic to food",
+      "how waves are formed",
+      "why plastic decomposes quickly in sea water"
+     ],
+     "answer": 0,
+     "explanation": "Metin plastiğin okyanusları nasıl kirlettiğini ve neden önlem gerektiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the health effects of microplastics ___.",
+     "options": [
+      "need further research",
+      "are well understood",
+      "are entirely harmless",
+      "only affect fish",
+      "have been eliminated"
+     ],
+     "answer": 0,
+     "explanation": "Etkileri hâlâ belirsiz olduğuna göre daha fazla araştırma gerekir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'durable' in the passage is closest in meaning to ___.",
+     "options": [
+      "long-lasting",
+      "light",
+      "cheap",
+      "colourful",
+      "soft"
+     ],
+     "answer": 0,
+     "explanation": "'plastic is durable' plastik dayanıklıdır, uzun ömürlüdür demektir.",
+     "word": "durable"
+    }
+   ]
+  },
+  {
+   "title": "Metals and alloys",
+   "sentences": [
+    [
+     "Pure metals are often too soft for practical use, so engineers mix them with other elements to make alloys.",
+     "Saf metaller çoğu zaman pratik kullanım için fazla yumuşaktır, bu yüzden mühendisler onları başka elementlerle karıştırarak alaşım yapar."
+    ],
+    [
+     "Steel, for example, is iron combined with a small amount of carbon, and it is far stronger than iron alone.",
+     "Örneğin çelik, az miktarda karbonla birleştirilmiş demirdir ve tek başına demirden çok daha sağlamdır."
+    ],
+    [
+     "Adding chromium produces stainless steel, which resists corrosion, and in general the intended function of an alloy determines its composition: aircraft need light but strong materials, whereas electrical wires need high conductivity.",
+     "Krom eklemek korozyona dayanıklı paslanmaz çeliği verir; genel olarak bir alaşımın amaçlanan işlevi bileşimini belirler: uçaklar hafif ama sağlam malzemelere, elektrik telleri ise yüksek iletkenliğe gereksinim duyar."
+    ],
+    [
+     "Many metals can be recycled again and again without losing their quality, which saves energy and reduces the need for mining.",
+     "Birçok metal niteliğini yitirmeden tekrar tekrar geri dönüştürülebilir; bu da enerji tasarrufu sağlar ve madencilik gereksinimini azaltır."
+    ],
+    [
+     "As a result, recycling aluminium uses about 95 per cent less energy than producing it from ore.",
+     "Sonuç olarak alüminyumu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji harcar."
+    ]
+   ],
+   "targets": [
+    [
+     "metal",
+     "metals"
+    ],
+    [
+     "soft",
+     "soft"
+    ],
+    [
+     "practical",
+     "practical"
+    ],
+    [
+     "alloy",
+     "alloys"
+    ],
+    [
+     "steel",
+     "Steel"
+    ],
+    [
+     "iron",
+     "iron"
+    ],
+    [
+     "corrosion",
+     "corrosion"
+    ],
+    [
+     "function",
+     "function"
+    ],
+    [
+     "composition",
+     "composition"
+    ],
+    [
+     "conductivity",
+     "conductivity"
+    ],
+    [
+     "recycle",
+     "recycled"
+    ],
+    [
+     "quality",
+     "quality"
+    ],
+    [
+     "mining",
+     "mining"
+    ],
+    [
+     "result",
+     "result"
+    ],
+    [
+     "ore",
+     "ore"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why alloys are made and why recycling metals is useful",
+      "how iron is mined",
+      "why pure metals are the strongest materials",
+      "the history of stainless steel",
+      "why aircraft are made of iron"
+     ],
+     "answer": 0,
+     "explanation": "Metin alaşımların neden yapıldığını ve metallerin geri dönüştürülmesinin neden yararlı olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that recycled aluminium ___.",
+     "options": [
+      "is much cheaper in energy terms than new aluminium",
+      "is weaker than new aluminium",
+      "cannot be used in aircraft",
+      "requires more mining",
+      "contains a lot of iron"
+     ],
+     "answer": 0,
+     "explanation": "Geri dönüşüm yaklaşık yüzde 95 daha az enerji harcar; enerji açısından çok daha ucuzdur."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'composition' in the passage is closest in meaning to ___.",
+     "options": [
+      "make-up",
+      "weight",
+      "colour",
+      "price",
+      "shape"
+     ],
+     "answer": 0,
+     "explanation": "'determines its composition' bileşimini, neyden oluştuğunu belirler demektir.",
+     "word": "composition"
+    }
+   ]
+  }
+ ]
+}

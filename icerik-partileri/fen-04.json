@@ -1,0 +1,3374 @@
+{
+ "section": "fen",
+ "batch": "04",
+ "words": [
+  {
+   "band": "temel",
+   "word": "fuel",
+   "pos": "noun",
+   "meanings": [
+    "yakıt"
+   ],
+   "patterns": [
+    [
+     "fuel consumption",
+     "yakıt tüketimi"
+    ],
+    [
+     "run out of fuel",
+     "yakıtı bitmek"
+    ]
+   ],
+   "example": [
+    "Cars that use less fuel produce fewer emissions.",
+    "Daha az yakıt kullanan otomobiller daha az salım üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rarely",
+   "pos": "adverb",
+   "meanings": [
+    "nadiren"
+   ],
+   "patterns": [
+    [
+     "rarely found",
+     "nadiren bulunan"
+    ],
+    [
+     "only rarely",
+     "yalnızca nadiren"
+    ]
+   ],
+   "example": [
+    "Gold is rarely found in large pieces.",
+    "Altın nadiren büyük parçalar hâlinde bulunur."
+   ],
+   "synonyms": [
+    "seldom"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "currently",
+   "pos": "adverb",
+   "meanings": [
+    "şu anda",
+    "hâlen"
+   ],
+   "patterns": [
+    [
+     "currently available",
+     "şu anda mevcut"
+    ],
+    [
+     "currently used",
+     "hâlen kullanılan"
+    ]
+   ],
+   "example": [
+    "The telescope is currently the largest in the world.",
+    "Teleskop şu anda dünyanın en büyüğü."
+   ],
+   "synonyms": [
+    "at present"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "natural gas",
+   "pos": "noun",
+   "meanings": [
+    "doğal gaz"
+   ],
+   "patterns": [
+    [
+     "natural gas reserves",
+     "doğal gaz rezervleri"
+    ],
+    [
+     "burn natural gas",
+     "doğal gaz yakmak"
+    ]
+   ],
+   "example": [
+    "Natural gas is mostly made of methane.",
+    "Doğal gaz çoğunlukla metandan oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "expensive",
+   "pos": "adjective",
+   "meanings": [
+    "pahalı"
+   ],
+   "patterns": [
+    [
+     "expensive equipment",
+     "pahalı ekipman"
+    ],
+    [
+     "too expensive to",
+     "...mek için fazla pahalı"
+    ]
+   ],
+   "example": [
+    "Space missions are extremely expensive.",
+    "Uzay görevleri son derece pahalıdır."
+   ],
+   "synonyms": [
+    "costly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "pilot",
+   "pos": "adjective",
+   "meanings": [
+    "deneme",
+    "pilot"
+   ],
+   "patterns": [
+    [
+     "pilot project",
+     "pilot proje"
+    ],
+    [
+     "pilot study",
+     "ön çalışma"
+    ]
+   ],
+   "example": [
+    "A pilot study was carried out before the main experiment.",
+    "Asıl deneyden önce bir ön çalışma yapıldı."
+   ],
+   "synonyms": [
+    "trial"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "star",
+   "pos": "noun",
+   "meanings": [
+    "yıldız"
+   ],
+   "patterns": [
+    [
+     "a distant star",
+     "uzak bir yıldız"
+    ],
+    [
+     "star formation",
+     "yıldız oluşumu"
+    ]
+   ],
+   "example": [
+    "The Sun is a medium-sized star.",
+    "Güneş orta büyüklükte bir yıldızdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "nebula",
+   "pos": "noun",
+   "meanings": [
+    "bulutsu",
+    "nebula"
+   ],
+   "patterns": [
+    [
+     "a nebula of gas and dust",
+     "gaz ve toz bulutsusu"
+    ],
+    [
+     "planetary nebula",
+     "gezegenimsi bulutsu"
+    ]
+   ],
+   "example": [
+    "New stars are forming inside the nebula.",
+    "Bulutsunun içinde yeni yıldızlar oluşuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dust",
+   "pos": "noun",
+   "meanings": [
+    "toz"
+   ],
+   "patterns": [
+    [
+     "dust particles",
+     "toz parçacıkları"
+    ],
+    [
+     "a cloud of dust",
+     "toz bulutu"
+    ]
+   ],
+   "example": [
+    "Desert dust can travel thousands of kilometres in the wind.",
+    "Çöl tozu rüzgârla binlerce kilometre yol alabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "core",
+   "pos": "noun",
+   "meanings": [
+    "çekirdek",
+    "öz"
+   ],
+   "patterns": [
+    [
+     "the Earth's core",
+     "Dünya'nın çekirdeği"
+    ],
+    [
+     "core temperature",
+     "çekirdek sıcaklığı"
+    ]
+   ],
+   "example": [
+    "The core of the Sun reaches about 15 million degrees.",
+    "Güneş'in çekirdeği yaklaşık 15 milyon dereceye ulaşır."
+   ],
+   "synonyms": [
+    "centre"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dense",
+   "pos": "adjective",
+   "meanings": [
+    "yoğun",
+    "sık"
+   ],
+   "patterns": [
+    [
+     "dense material",
+     "yoğun madde"
+    ],
+    [
+     "dense forest",
+     "sık orman"
+    ]
+   ],
+   "example": [
+    "Lead is much denser than aluminium.",
+    "Kurşun alüminyumdan çok daha yoğundur."
+   ],
+   "synonyms": [
+    "compact",
+    "thick"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fuse",
+   "pos": "verb",
+   "meanings": [
+    "kaynaşmak",
+    "birleşmek"
+   ],
+   "patterns": [
+    [
+     "fuse together",
+     "birbirine kaynaşmak"
+    ],
+    [
+     "fuse into",
+     "...e kaynaşmak"
+    ]
+   ],
+   "example": [
+    "In the Sun, hydrogen nuclei fuse to form helium.",
+    "Güneş'te hidrojen çekirdekleri kaynaşarak helyum oluşturur."
+   ],
+   "synonyms": [
+    "merge"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "helium",
+   "pos": "noun",
+   "meanings": [
+    "helyum"
+   ],
+   "patterns": [
+    [
+     "helium balloon",
+     "helyum balonu"
+    ],
+    [
+     "liquid helium",
+     "sıvı helyum"
+    ]
+   ],
+   "example": [
+    "Helium is lighter than air.",
+    "Helyum havadan hafiftir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "stable",
+   "pos": "adjective",
+   "meanings": [
+    "kararlı",
+    "dengeli"
+   ],
+   "patterns": [
+    [
+     "stable compound",
+     "kararlı bileşik"
+    ],
+    [
+     "remain stable",
+     "kararlı kalmak"
+    ]
+   ],
+   "example": [
+    "Gold is a very stable metal that does not react with air.",
+    "Altın havayla tepkimeye girmeyen çok kararlı bir metaldir."
+   ],
+   "synonyms": [
+    "steady",
+    "constant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "phase",
+   "pos": "noun",
+   "meanings": [
+    "evre",
+    "faz"
+   ],
+   "patterns": [
+    [
+     "the first phase",
+     "ilk evre"
+    ],
+    [
+     "phase of the Moon",
+     "Ay'ın evresi"
+    ]
+   ],
+   "example": [
+    "The Moon goes through a full cycle of phases every 29.5 days.",
+    "Ay her 29,5 günde evrelerinin tam bir döngüsünü tamamlar."
+   ],
+   "synonyms": [
+    "stage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "expand",
+   "pos": "verb",
+   "meanings": [
+    "genleşmek",
+    "genişlemek"
+   ],
+   "patterns": [
+    [
+     "expand rapidly",
+     "hızla genişlemek"
+    ],
+    [
+     "expand when heated",
+     "ısıtılınca genleşmek"
+    ]
+   ],
+   "example": [
+    "Most materials expand when they are heated.",
+    "Çoğu madde ısıtıldığında genleşir."
+   ],
+   "synonyms": [
+    "grow",
+    "enlarge"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shrink",
+   "pos": "verb",
+   "meanings": [
+    "küçülmek",
+    "çekmek"
+   ],
+   "patterns": [
+    [
+     "shrink in size",
+     "boyutça küçülmek"
+    ],
+    [
+     "shrink rapidly",
+     "hızla küçülmek"
+    ]
+   ],
+   "example": [
+    "The glaciers in the Alps are shrinking every year.",
+    "Alplerdeki buzullar her yıl küçülüyor."
+   ],
+   "synonyms": [
+    "contract"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "massive",
+   "pos": "adjective",
+   "meanings": [
+    "çok büyük",
+    "kütleli"
+   ],
+   "patterns": [
+    [
+     "massive star",
+     "çok kütleli yıldız"
+    ],
+    [
+     "a massive amount of",
+     "çok büyük miktarda"
+    ]
+   ],
+   "example": [
+    "Jupiter is so massive that it affects the orbits of other planets.",
+    "Jüpiter o kadar kütlelidir ki diğer gezegenlerin yörüngelerini etkiler."
+   ],
+   "synonyms": [
+    "huge",
+    "enormous"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "supernova",
+   "pos": "noun",
+   "meanings": [
+    "süpernova"
+   ],
+   "patterns": [
+    [
+     "supernova explosion",
+     "süpernova patlaması"
+    ],
+    [
+     "become a supernova",
+     "süpernovaya dönüşmek"
+    ]
+   ],
+   "example": [
+    "A supernova can briefly outshine an entire galaxy.",
+    "Bir süpernova kısa bir süre için koca bir gökadadan daha parlak görünebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "collapse",
+   "pos": "verb",
+   "meanings": [
+    "çökmek"
+   ],
+   "patterns": [
+    [
+     "collapse under its own weight",
+     "kendi ağırlığı altında çökmek"
+    ],
+    [
+     "suddenly collapse",
+     "aniden çökmek"
+    ]
+   ],
+   "example": [
+    "The roof collapsed under the weight of the snow.",
+    "Çatı karın ağırlığı altında çöktü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "black hole",
+   "pos": "noun",
+   "meanings": [
+    "kara delik"
+   ],
+   "patterns": [
+    [
+     "supermassive black hole",
+     "süper kütleli kara delik"
+    ],
+    [
+     "fall into a black hole",
+     "kara deliğe düşmek"
+    ]
+   ],
+   "example": [
+    "There is a huge black hole at the centre of our galaxy.",
+    "Gökadamızın merkezinde dev bir kara delik vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "extremely",
+   "pos": "adverb",
+   "meanings": [
+    "son derece",
+    "aşırı"
+   ],
+   "patterns": [
+    [
+     "extremely high",
+     "son derece yüksek"
+    ],
+    [
+     "extremely slowly",
+     "son derece yavaş"
+    ]
+   ],
+   "example": [
+    "Diamonds are extremely hard.",
+    "Elmaslar son derece serttir."
+   ],
+   "synonyms": [
+    "very"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "thick",
+   "pos": "adjective",
+   "meanings": [
+    "kalın",
+    "yoğun"
+   ],
+   "patterns": [
+    [
+     "a thick layer of",
+     "kalın bir ... tabakası"
+    ],
+    [
+     "thick smoke",
+     "yoğun duman"
+    ]
+   ],
+   "example": [
+    "A thick layer of ice covers Antarctica.",
+    "Kalın bir buz tabakası Antarktika'yı kaplar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "bare",
+   "pos": "adjective",
+   "meanings": [
+    "çıplak",
+    "açık"
+   ],
+   "patterns": [
+    [
+     "bare soil",
+     "çıplak toprak"
+    ],
+    [
+     "bare rock",
+     "çıplak kaya"
+    ]
+   ],
+   "example": [
+    "Bare soil is easily washed away by heavy rain.",
+    "Çıplak toprak şiddetli yağmurla kolayca sürüklenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "erosion",
+   "pos": "noun",
+   "meanings": [
+    "aşınma",
+    "erozyon"
+   ],
+   "patterns": [
+    [
+     "soil erosion",
+     "toprak erozyonu"
+    ],
+    [
+     "coastal erosion",
+     "kıyı aşınması"
+    ]
+   ],
+   "example": [
+    "Trees help to prevent erosion on hillsides.",
+    "Ağaçlar yamaçlarda erozyonu önlemeye yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "deforestation",
+   "pos": "noun",
+   "meanings": [
+    "ormansızlaşma"
+   ],
+   "patterns": [
+    [
+     "tropical deforestation",
+     "tropikal ormansızlaşma"
+    ],
+    [
+     "the rate of deforestation",
+     "ormansızlaşma hızı"
+    ]
+   ],
+   "example": [
+    "Deforestation releases large amounts of carbon dioxide.",
+    "Ormansızlaşma büyük miktarda karbondioksit salar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "steep",
+   "pos": "adjective",
+   "meanings": [
+    "dik"
+   ],
+   "patterns": [
+    [
+     "a steep slope",
+     "dik bir yamaç"
+    ],
+    [
+     "steep rise",
+     "keskin artış"
+    ]
+   ],
+   "example": [
+    "Landslides are common on steep hills after heavy rain.",
+    "Şiddetli yağmurdan sonra dik tepelerde heyelanlar sık görülür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "slope",
+   "pos": "noun",
+   "meanings": [
+    "yamaç",
+    "eğim"
+   ],
+   "patterns": [
+    [
+     "a gentle slope",
+     "hafif bir eğim"
+    ],
+    [
+     "mountain slopes",
+     "dağ yamaçları"
+    ]
+   ],
+   "example": [
+    "Tea is grown on the slopes of the mountains.",
+    "Çay dağların yamaçlarında yetiştirilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "crop",
+   "pos": "noun",
+   "meanings": [
+    "ekin",
+    "ürün"
+   ],
+   "patterns": [
+    [
+     "crop production",
+     "bitkisel üretim"
+    ],
+    [
+     "grow crops",
+     "ürün yetiştirmek"
+    ]
+   ],
+   "example": [
+    "Wheat is the most widely grown crop in the world.",
+    "Buğday dünyada en yaygın yetiştirilen üründür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "yield",
+   "pos": "noun",
+   "meanings": [
+    "verim",
+    "rekolte"
+   ],
+   "patterns": [
+    [
+     "crop yield",
+     "ürün verimi"
+    ],
+    [
+     "high yield",
+     "yüksek verim"
+    ]
+   ],
+   "example": [
+    "New varieties of rice have a higher yield.",
+    "Yeni pirinç çeşitlerinin verimi daha yüksek."
+   ],
+   "synonyms": [
+    "output"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "decline",
+   "pos": "verb",
+   "meanings": [
+    "azalmak",
+    "düşmek"
+   ],
+   "patterns": [
+    [
+     "decline sharply",
+     "keskin biçimde azalmak"
+    ],
+    [
+     "decline steadily",
+     "istikrarlı biçimde azalmak"
+    ]
+   ],
+   "example": [
+    "Bee populations have declined in many countries.",
+    "Arı popülasyonları birçok ülkede azaldı."
+   ],
+   "synonyms": [
+    "decrease",
+    "fall"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fertiliser",
+   "pos": "noun",
+   "meanings": [
+    "gübre"
+   ],
+   "patterns": [
+    [
+     "chemical fertiliser",
+     "kimyasal gübre"
+    ],
+    [
+     "apply fertiliser",
+     "gübre uygulamak"
+    ]
+   ],
+   "example": [
+    "Too much fertiliser can harm rivers and lakes.",
+    "Fazla gübre nehir ve göllere zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "compensate",
+   "pos": "verb",
+   "meanings": [
+    "telafi etmek",
+    "dengelemek"
+   ],
+   "patterns": [
+    [
+     "compensate for",
+     "...i telafi etmek"
+    ],
+    [
+     "partly compensate",
+     "kısmen telafi etmek"
+    ]
+   ],
+   "example": [
+    "The plant grows longer roots to compensate for the lack of water.",
+    "Bitki su eksikliğini telafi etmek için daha uzun kökler geliştirir."
+   ],
+   "synonyms": [
+    "offset",
+    "make up for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "technique",
+   "pos": "noun",
+   "meanings": [
+    "teknik",
+    "yöntem"
+   ],
+   "patterns": [
+    [
+     "a new technique",
+     "yeni bir teknik"
+    ],
+    [
+     "farming techniques",
+     "tarım teknikleri"
+    ]
+   ],
+   "example": [
+    "This technique allows scientists to measure very small changes.",
+    "Bu teknik bilim insanlarının çok küçük değişiklikleri ölçmesini sağlar."
+   ],
+   "synonyms": [
+    "method"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "significantly",
+   "pos": "adverb",
+   "meanings": [
+    "önemli ölçüde",
+    "anlamlı biçimde"
+   ],
+   "patterns": [
+    [
+     "significantly reduce",
+     "önemli ölçüde azaltmak"
+    ],
+    [
+     "significantly higher",
+     "anlamlı biçimde daha yüksek"
+    ]
+   ],
+   "example": [
+    "Planting trees can significantly reduce noise.",
+    "Ağaç dikmek gürültüyü önemli ölçüde azaltabilir."
+   ],
+   "synonyms": [
+    "considerably"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "lifetime",
+   "pos": "noun",
+   "meanings": [
+    "ömür"
+   ],
+   "patterns": [
+    [
+     "over a lifetime",
+     "bir ömür boyunca"
+    ],
+    [
+     "battery lifetime",
+     "pil ömrü"
+    ]
+   ],
+   "example": [
+    "LED lamps have a much longer lifetime than ordinary bulbs.",
+    "LED lambaların ömrü sıradan ampullerden çok daha uzundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "shape",
+   "pos": "verb",
+   "meanings": [
+    "biçimlendirmek"
+   ],
+   "patterns": [
+    [
+     "shape metal",
+     "metale biçim vermek"
+    ],
+    [
+     "be shaped by",
+     "...tarafından biçimlendirilmek"
+    ]
+   ],
+   "example": [
+    "Valleys are shaped by rivers and glaciers.",
+    "Vadiler nehirler ve buzullar tarafından biçimlendirilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "increasingly",
+   "pos": "adverb",
+   "meanings": [
+    "giderek artan biçimde"
+   ],
+   "patterns": [
+    [
+     "increasingly common",
+     "giderek yaygınlaşan"
+    ],
+    [
+     "increasingly important",
+     "giderek önem kazanan"
+    ]
+   ],
+   "example": [
+    "Electric cars are becoming increasingly common.",
+    "Elektrikli otomobiller giderek yaygınlaşıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "composite",
+   "pos": "noun",
+   "meanings": [
+    "kompozit malzeme"
+   ],
+   "patterns": [
+    [
+     "carbon composite",
+     "karbon kompozit"
+    ],
+    [
+     "composite materials",
+     "kompozit malzemeler"
+    ]
+   ],
+   "example": [
+    "A composite combines two materials with different properties.",
+    "Kompozit malzeme farklı özelliklere sahip iki malzemeyi birleştirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fibre",
+   "pos": "noun",
+   "meanings": [
+    "lif",
+    "elyaf"
+   ],
+   "patterns": [
+    [
+     "carbon fibre",
+     "karbon lifi"
+    ],
+    [
+     "optical fibre",
+     "optik lif"
+    ]
+   ],
+   "example": [
+    "Optical fibre carries data as pulses of light.",
+    "Optik lif veriyi ışık atımları olarak taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "embed",
+   "pos": "verb",
+   "meanings": [
+    "gömmek",
+    "yerleştirmek"
+   ],
+   "patterns": [
+    [
+     "be embedded in",
+     "...e gömülü olmak"
+    ],
+    [
+     "firmly embedded",
+     "sıkıca yerleşmiş"
+    ]
+   ],
+   "example": [
+    "Fossils are often embedded in layers of rock.",
+    "Fosiller çoğu zaman kaya katmanlarına gömülüdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "resin",
+   "pos": "noun",
+   "meanings": [
+    "reçine"
+   ],
+   "patterns": [
+    [
+     "plastic resin",
+     "plastik reçine"
+    ],
+    [
+     "tree resin",
+     "ağaç reçinesi"
+    ]
+   ],
+   "example": [
+    "Amber is ancient tree resin that has hardened.",
+    "Kehribar, sertleşmiş eski ağaç reçinesidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "repair",
+   "pos": "verb",
+   "meanings": [
+    "onarmak"
+   ],
+   "patterns": [
+    [
+     "repair damage",
+     "hasarı onarmak"
+    ],
+    [
+     "difficult to repair",
+     "onarılması zor"
+    ]
+   ],
+   "example": [
+    "Cells can repair some types of DNA damage.",
+    "Hücreler bazı DNA hasarı türlerini onarabilir."
+   ],
+   "synonyms": [
+    "fix",
+    "mend"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ensure",
+   "pos": "verb",
+   "meanings": [
+    "sağlamak",
+    "güvence altına almak"
+   ],
+   "patterns": [
+    [
+     "ensure that",
+     "...i sağlamak"
+    ],
+    [
+     "ensure safety",
+     "güvenliği sağlamak"
+    ]
+   ],
+   "example": [
+    "Regular checks ensure that the equipment works properly.",
+    "Düzenli denetimler ekipmanın düzgün çalışmasını sağlar."
+   ],
+   "synonyms": [
+    "guarantee"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "withstand",
+   "pos": "verb",
+   "meanings": [
+    "dayanmak"
+   ],
+   "patterns": [
+    [
+     "withstand high temperatures",
+     "yüksek sıcaklıklara dayanmak"
+    ],
+    [
+     "withstand pressure",
+     "basınca dayanmak"
+    ]
+   ],
+   "example": [
+    "The building was designed to withstand strong earthquakes.",
+    "Bina güçlü depremlere dayanacak biçimde tasarlandı."
+   ],
+   "synonyms": [
+    "resist",
+    "endure"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "repeated",
+   "pos": "adjective",
+   "meanings": [
+    "tekrarlanan"
+   ],
+   "patterns": [
+    [
+     "repeated measurements",
+     "tekrarlanan ölçümler"
+    ],
+    [
+     "repeated exposure",
+     "tekrarlanan maruz kalma"
+    ]
+   ],
+   "example": [
+    "Repeated heating and cooling can crack the rock.",
+    "Tekrarlanan ısınma ve soğuma kayayı çatlatabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "stress",
+   "pos": "noun",
+   "meanings": [
+    "gerilme",
+    "zorlanma"
+   ],
+   "patterns": [
+    [
+     "mechanical stress",
+     "mekanik gerilme"
+    ],
+    [
+     "under stress",
+     "gerilme altında"
+    ]
+   ],
+   "example": [
+    "The metal cracked under repeated stress.",
+    "Metal tekrarlanan gerilme altında çatladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "contract",
+   "pos": "verb",
+   "meanings": [
+    "büzülmek"
+   ],
+   "patterns": [
+    [
+     "expand and contract",
+     "genleşip büzülmek"
+    ],
+    [
+     "contract when cooled",
+     "soğuyunca büzülmek"
+    ]
+   ],
+   "example": [
+    "Metals contract when they cool.",
+    "Metaller soğuduklarında büzülür."
+   ],
+   "synonyms": [
+    "shrink"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "appear",
+   "pos": "verb",
+   "meanings": [
+    "görünmek",
+    "ortaya çıkmak"
+   ],
+   "patterns": [
+    [
+     "appear to be",
+     "...gibi görünmek"
+    ],
+    [
+     "first appear",
+     "ilk kez ortaya çıkmak"
+    ]
+   ],
+   "example": [
+    "The first plants appeared on land about 470 million years ago.",
+    "İlk bitkiler karada yaklaşık 470 milyon yıl önce ortaya çıktı."
+   ],
+   "synonyms": [
+    "seem",
+    "emerge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "visible",
+   "pos": "adjective",
+   "meanings": [
+    "görünür"
+   ],
+   "patterns": [
+    [
+     "visible light",
+     "görünür ışık"
+    ],
+    [
+     "visible to the naked eye",
+     "çıplak gözle görülebilen"
+    ]
+   ],
+   "example": [
+    "Some comets are visible to the naked eye.",
+    "Bazı kuyruklu yıldızlar çıplak gözle görülebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "collide",
+   "pos": "verb",
+   "meanings": [
+    "çarpışmak"
+   ],
+   "patterns": [
+    [
+     "collide with",
+     "...ile çarpışmak"
+    ],
+    [
+     "particles collide",
+     "parçacıklar çarpışır"
+    ]
+   ],
+   "example": [
+    "Gas molecules constantly collide with each other.",
+    "Gaz molekülleri sürekli birbirleriyle çarpışır."
+   ],
+   "synonyms": [
+    "crash"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "scatter",
+   "pos": "verb",
+   "meanings": [
+    "saçmak",
+    "saçılmak"
+   ],
+   "patterns": [
+    [
+     "scatter light",
+     "ışığı saçmak"
+    ],
+    [
+     "be scattered by",
+     "...tarafından saçılmak"
+    ]
+   ],
+   "example": [
+    "Fog scatters the light from car headlights.",
+    "Sis araba farlarının ışığını saçar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "wavelength",
+   "pos": "noun",
+   "meanings": [
+    "dalga boyu"
+   ],
+   "patterns": [
+    [
+     "short wavelength",
+     "kısa dalga boyu"
+    ],
+    [
+     "a wavelength of",
+     "...dalga boyu"
+    ]
+   ],
+   "example": [
+    "Red light has a longer wavelength than blue light.",
+    "Kırmızı ışığın dalga boyu mavi ışığınkinden uzundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "direction",
+   "pos": "noun",
+   "meanings": [
+    "yön"
+   ],
+   "patterns": [
+    [
+     "in the opposite direction",
+     "ters yönde"
+    ],
+    [
+     "change direction",
+     "yön değiştirmek"
+    ]
+   ],
+   "example": [
+    "A compass shows the direction of north.",
+    "Pusula kuzeyin yönünü gösterir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sunset",
+   "pos": "noun",
+   "meanings": [
+    "gün batımı"
+   ],
+   "patterns": [
+    [
+     "at sunset",
+     "gün batımında"
+    ],
+    [
+     "after sunset",
+     "gün batımından sonra"
+    ]
+   ],
+   "example": [
+    "The sky often turns red at sunset.",
+    "Gün batımında gökyüzü çoğu zaman kızarır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "rainbow",
+   "pos": "noun",
+   "meanings": [
+    "gökkuşağı"
+   ],
+   "patterns": [
+    [
+     "the colours of the rainbow",
+     "gökkuşağının renkleri"
+    ],
+    [
+     "a double rainbow",
+     "çift gökkuşağı"
+    ]
+   ],
+   "example": [
+    "A rainbow appears when the sun shines through rain.",
+    "Güneş yağmurun içinden parladığında gökkuşağı belirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "similar",
+   "pos": "adjective",
+   "meanings": [
+    "benzer"
+   ],
+   "patterns": [
+    [
+     "similar to",
+     "...e benzer"
+    ],
+    [
+     "in a similar way",
+     "benzer biçimde"
+    ]
+   ],
+   "example": [
+    "Bats use echoes in a similar way to dolphins.",
+    "Yarasalar yankıları yunuslara benzer biçimde kullanır."
+   ],
+   "synonyms": [
+    "alike",
+    "comparable"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "raindrop",
+   "pos": "noun",
+   "meanings": [
+    "yağmur damlası"
+   ],
+   "patterns": [
+    [
+     "falling raindrops",
+     "düşen yağmur damlaları"
+    ],
+    [
+     "a single raindrop",
+     "tek bir yağmur damlası"
+    ]
+   ],
+   "example": [
+    "A raindrop forms around a tiny piece of dust.",
+    "Yağmur damlası minik bir toz parçasının çevresinde oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "engineering",
+   "pos": "noun",
+   "meanings": [
+    "mühendislik"
+   ],
+   "patterns": [
+    [
+     "genetic engineering",
+     "genetik mühendisliği"
+    ],
+    [
+     "civil engineering",
+     "inşaat mühendisliği"
+    ]
+   ],
+   "example": [
+    "The bridge is a remarkable piece of engineering.",
+    "Köprü dikkat çekici bir mühendislik eseridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "characteristic",
+   "pos": "noun",
+   "meanings": [
+    "özellik",
+    "nitelik"
+   ],
+   "patterns": [
+    [
+     "physical characteristics",
+     "fiziksel özellikler"
+    ],
+    [
+     "a key characteristic",
+     "temel bir özellik"
+    ]
+   ],
+   "example": [
+    "One characteristic of mammals is that they feed their young with milk.",
+    "Memelilerin bir özelliği yavrularını sütle beslemeleridir."
+   ],
+   "synonyms": [
+    "feature",
+    "trait"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "imprecise",
+   "pos": "adjective",
+   "meanings": [
+    "kesin olmayan",
+    "belirsiz"
+   ],
+   "patterns": [
+    [
+     "imprecise measurement",
+     "kesin olmayan ölçüm"
+    ],
+    [
+     "rather imprecise",
+     "oldukça belirsiz"
+    ]
+   ],
+   "example": [
+    "Early clocks were imprecise and lost several minutes a day.",
+    "İlk saatler kesin değildi ve günde birkaç dakika geri kalıyordu."
+   ],
+   "synonyms": [
+    "inaccurate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exact",
+   "pos": "adjective",
+   "meanings": [
+    "tam",
+    "kesin"
+   ],
+   "patterns": [
+    [
+     "the exact location",
+     "tam konum"
+    ],
+    [
+     "exact amount",
+     "tam miktar"
+    ]
+   ],
+   "example": [
+    "The exact age of the rock is still unknown.",
+    "Kayanın tam yaşı hâlâ bilinmiyor."
+   ],
+   "synonyms": [
+    "precise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "location",
+   "pos": "noun",
+   "meanings": [
+    "konum",
+    "yer"
+   ],
+   "patterns": [
+    [
+     "exact location",
+     "tam konum"
+    ],
+    [
+     "geographical location",
+     "coğrafi konum"
+    ]
+   ],
+   "example": [
+    "GPS satellites help us find our exact location.",
+    "GPS uyduları tam konumumuzu bulmamıza yardım eder."
+   ],
+   "synonyms": [
+    "position",
+    "site"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "insert",
+   "pos": "verb",
+   "meanings": [
+    "yerleştirmek",
+    "eklemek"
+   ],
+   "patterns": [
+    [
+     "insert into",
+     "...e yerleştirmek"
+    ],
+    [
+     "insert a gene",
+     "bir gen eklemek"
+    ]
+   ],
+   "example": [
+    "The sensor is inserted into the soil.",
+    "Algılayıcı toprağa yerleştirilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "specific",
+   "pos": "adjective",
+   "meanings": [
+    "belirli",
+    "özgül"
+   ],
+   "patterns": [
+    [
+     "specific conditions",
+     "belirli koşullar"
+    ],
+    [
+     "specific to",
+     "...e özgü"
+    ]
+   ],
+   "example": [
+    "Each enzyme works only under specific conditions.",
+    "Her enzim yalnızca belirli koşullar altında çalışır."
+   ],
+   "synonyms": [
+    "particular"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "sequence",
+   "pos": "noun",
+   "meanings": [
+    "dizi",
+    "dizilim"
+   ],
+   "patterns": [
+    [
+     "DNA sequence",
+     "DNA dizisi"
+    ],
+    [
+     "in sequence",
+     "sırayla"
+    ]
+   ],
+   "example": [
+    "The sequence of the human genome was completed in 2003.",
+    "İnsan genomunun dizilimi 2003'te tamamlandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "drought",
+   "pos": "noun",
+   "meanings": [
+    "kuraklık"
+   ],
+   "patterns": [
+    [
+     "severe drought",
+     "şiddetli kuraklık"
+    ],
+    [
+     "drought-resistant",
+     "kuraklığa dayanıklı"
+    ]
+   ],
+   "example": [
+    "The drought destroyed most of the harvest.",
+    "Kuraklık hasadın çoğunu yok etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "faulty",
+   "pos": "adjective",
+   "meanings": [
+    "kusurlu",
+    "arızalı"
+   ],
+   "patterns": [
+    [
+     "faulty gene",
+     "kusurlu gen"
+    ],
+    [
+     "faulty equipment",
+     "arızalı ekipman"
+    ]
+   ],
+   "example": [
+    "A faulty sensor gave the wrong readings.",
+    "Arızalı bir algılayıcı yanlış değerler verdi."
+   ],
+   "synonyms": [
+    "defective"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inherited",
+   "pos": "adjective",
+   "meanings": [
+    "kalıtsal",
+    "miras alınan"
+   ],
+   "patterns": [
+    [
+     "inherited traits",
+     "kalıtsal özellikler"
+    ],
+    [
+     "inherited disease",
+     "kalıtsal hastalık"
+    ]
+   ],
+   "example": [
+    "Eye colour is an inherited trait.",
+    "Göz rengi kalıtsal bir özelliktir."
+   ],
+   "synonyms": [
+    "hereditary"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ethical",
+   "pos": "adjective",
+   "meanings": [
+    "etik"
+   ],
+   "patterns": [
+    [
+     "ethical issues",
+     "etik sorunlar"
+    ],
+    [
+     "ethical approval",
+     "etik onay"
+    ]
+   ],
+   "example": [
+    "Animal research raises important ethical questions.",
+    "Hayvan araştırmaları önemli etik sorular doğurur."
+   ],
+   "synonyms": [
+    "moral"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "alter",
+   "pos": "verb",
+   "meanings": [
+    "değiştirmek"
+   ],
+   "patterns": [
+    [
+     "alter the structure",
+     "yapıyı değiştirmek"
+    ],
+    [
+     "genetically altered",
+     "genetiği değiştirilmiş"
+    ]
+   ],
+   "example": [
+    "Heat can alter the structure of proteins.",
+    "Isı proteinlerin yapısını değiştirebilir."
+   ],
+   "synonyms": [
+    "change",
+    "modify"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "embryo",
+   "pos": "noun",
+   "meanings": [
+    "embriyo"
+   ],
+   "patterns": [
+    [
+     "human embryo",
+     "insan embriyosu"
+    ],
+    [
+     "embryo development",
+     "embriyo gelişimi"
+    ]
+   ],
+   "example": [
+    "The heart is one of the first organs to form in an embryo.",
+    "Kalp bir embriyoda oluşan ilk organlardan biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "forecast",
+   "pos": "noun",
+   "meanings": [
+    "tahmin",
+    "hava tahmini"
+   ],
+   "patterns": [
+    [
+     "weather forecast",
+     "hava tahmini"
+    ],
+    [
+     "long-range forecast",
+     "uzun vadeli tahmin"
+    ]
+   ],
+   "example": [
+    "The forecast predicts heavy rain tomorrow.",
+    "Hava tahmini yarın şiddetli yağmur öngörüyor."
+   ],
+   "synonyms": [
+    "prediction"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "satellite",
+   "pos": "noun",
+   "meanings": [
+    "uydu"
+   ],
+   "patterns": [
+    [
+     "satellite image",
+     "uydu görüntüsü"
+    ],
+    [
+     "weather satellite",
+     "meteoroloji uydusu"
+    ]
+   ],
+   "example": [
+    "The Moon is the Earth's only natural satellite.",
+    "Ay, Dünya'nın tek doğal uydusudur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "entire",
+   "pos": "adjective",
+   "meanings": [
+    "bütün",
+    "tüm"
+   ],
+   "patterns": [
+    [
+     "the entire surface",
+     "tüm yüzey"
+    ],
+    [
+     "the entire process",
+     "sürecin tamamı"
+    ]
+   ],
+   "example": [
+    "The storm affected the entire region.",
+    "Fırtına bütün bölgeyi etkiledi."
+   ],
+   "synonyms": [
+    "whole"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "humidity",
+   "pos": "noun",
+   "meanings": [
+    "nem"
+   ],
+   "patterns": [
+    [
+     "high humidity",
+     "yüksek nem"
+    ],
+    [
+     "relative humidity",
+     "bağıl nem"
+    ]
+   ],
+   "example": [
+    "High humidity makes hot weather feel even hotter.",
+    "Yüksek nem sıcak havayı daha da sıcak hissettirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pressure",
+   "pos": "noun",
+   "meanings": [
+    "basınç"
+   ],
+   "patterns": [
+    [
+     "air pressure",
+     "hava basıncı"
+    ],
+    [
+     "under pressure",
+     "basınç altında"
+    ]
+   ],
+   "example": [
+    "Air pressure falls as you climb higher.",
+    "Yükseğe çıktıkça hava basıncı düşer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "observation",
+   "pos": "noun",
+   "meanings": [
+    "gözlem"
+   ],
+   "patterns": [
+    [
+     "careful observation",
+     "dikkatli gözlem"
+    ],
+    [
+     "observations show",
+     "gözlemler gösteriyor"
+    ]
+   ],
+   "example": [
+    "Galileo's observations supported the idea that the Earth moves around the Sun.",
+    "Galileo'nun gözlemleri Dünya'nın Güneş çevresinde döndüğü fikrini destekledi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "powerful",
+   "pos": "adjective",
+   "meanings": [
+    "güçlü"
+   ],
+   "patterns": [
+    [
+     "powerful telescope",
+     "güçlü teleskop"
+    ],
+    [
+     "powerful computer",
+     "güçlü bilgisayar"
+    ]
+   ],
+   "example": [
+    "A powerful telescope can see galaxies billions of light years away.",
+    "Güçlü bir teleskop milyarlarca ışık yılı uzaklıktaki gökadaları görebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "numerical",
+   "pos": "adjective",
+   "meanings": [
+    "sayısal"
+   ],
+   "patterns": [
+    [
+     "numerical data",
+     "sayısal veri"
+    ],
+    [
+     "numerical model",
+     "sayısal model"
+    ]
+   ],
+   "example": [
+    "The results are presented as numerical data.",
+    "Sonuçlar sayısal veri olarak sunuluyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "model",
+   "pos": "noun",
+   "meanings": [
+    "model"
+   ],
+   "patterns": [
+    [
+     "climate model",
+     "iklim modeli"
+    ],
+    [
+     "computer model",
+     "bilgisayar modeli"
+    ]
+   ],
+   "example": [
+    "Climate models predict further warming this century.",
+    "İklim modelleri bu yüzyılda daha fazla ısınma öngörüyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "chaotic",
+   "pos": "adjective",
+   "meanings": [
+    "kaotik",
+    "düzensiz"
+   ],
+   "patterns": [
+    [
+     "chaotic system",
+     "kaotik sistem"
+    ],
+    [
+     "chaotic behaviour",
+     "düzensiz davranış"
+    ]
+   ],
+   "example": [
+    "Weather is a chaotic system that is hard to predict far ahead.",
+    "Hava durumu uzun vadede tahmin edilmesi zor, kaotik bir sistemdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "error",
+   "pos": "noun",
+   "meanings": [
+    "hata"
+   ],
+   "patterns": [
+    [
+     "margin of error",
+     "hata payı"
+    ],
+    [
+     "measurement error",
+     "ölçüm hatası"
+    ]
+   ],
+   "example": [
+    "A small error in the measurement changed the result.",
+    "Ölçümdeki küçük bir hata sonucu değiştirdi."
+   ],
+   "synonyms": [
+    "mistake"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "initial",
+   "pos": "adjective",
+   "meanings": [
+    "ilk",
+    "başlangıç"
+   ],
+   "patterns": [
+    [
+     "initial conditions",
+     "başlangıç koşulları"
+    ],
+    [
+     "initial results",
+     "ilk sonuçlar"
+    ]
+   ],
+   "example": [
+    "The initial results were encouraging.",
+    "İlk sonuçlar umut vericiydi."
+   ],
+   "synonyms": [
+    "first",
+    "early"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reliable",
+   "pos": "adjective",
+   "meanings": [
+    "güvenilir"
+   ],
+   "patterns": [
+    [
+     "reliable data",
+     "güvenilir veri"
+    ],
+    [
+     "highly reliable",
+     "son derece güvenilir"
+    ]
+   ],
+   "example": [
+    "Atomic clocks are the most reliable way to measure time.",
+    "Atom saatleri zamanı ölçmenin en güvenilir yoludur."
+   ],
+   "synonyms": [
+    "dependable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "accuracy",
+   "pos": "noun",
+   "meanings": [
+    "doğruluk",
+    "kesinlik"
+   ],
+   "patterns": [
+    [
+     "high accuracy",
+     "yüksek doğruluk"
+    ],
+    [
+     "improve the accuracy of",
+     "...in doğruluğunu artırmak"
+    ]
+   ],
+   "example": [
+    "New instruments improved the accuracy of the measurements.",
+    "Yeni aletler ölçümlerin doğruluğunu artırdı."
+   ],
+   "synonyms": [
+    "precision"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "maintain",
+   "pos": "verb",
+   "meanings": [
+    "sürdürmek",
+    "korumak"
+   ],
+   "patterns": [
+    [
+     "maintain a temperature",
+     "bir sıcaklığı korumak"
+    ],
+    [
+     "maintain balance",
+     "dengeyi korumak"
+    ]
+   ],
+   "example": [
+    "Birds maintain a body temperature of about 40 degrees.",
+    "Kuşlar yaklaşık 40 derecelik vücut sıcaklığını korur."
+   ],
+   "synonyms": [
+    "keep",
+    "preserve"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "productivity",
+   "pos": "noun",
+   "meanings": [
+    "verimlilik"
+   ],
+   "patterns": [
+    [
+     "increase productivity",
+     "verimliliği artırmak"
+    ],
+    [
+     "agricultural productivity",
+     "tarımsal verimlilik"
+    ]
+   ],
+   "example": [
+    "Irrigation has greatly increased agricultural productivity.",
+    "Sulama tarımsal verimliliği büyük ölçüde artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "generation",
+   "pos": "noun",
+   "meanings": [
+    "kuşak",
+    "nesil",
+    "üretim"
+   ],
+   "patterns": [
+    [
+     "future generations",
+     "gelecek kuşaklar"
+    ],
+    [
+     "electricity generation",
+     "elektrik üretimi"
+    ]
+   ],
+   "example": [
+    "Bacteria can produce a new generation every twenty minutes.",
+    "Bakteriler her yirmi dakikada yeni bir kuşak üretebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "steadily",
+   "pos": "adverb",
+   "meanings": [
+    "düzenli olarak",
+    "istikrarlı biçimde"
+   ],
+   "patterns": [
+    [
+     "rise steadily",
+     "istikrarlı biçimde yükselmek"
+    ],
+    [
+     "steadily increase",
+     "düzenli olarak artmak"
+    ]
+   ],
+   "example": [
+    "Sea levels have risen steadily over the last century.",
+    "Deniz seviyeleri geçen yüzyıl boyunca istikrarlı biçimde yükseldi."
+   ],
+   "synonyms": [
+    "gradually"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "explosion",
+   "pos": "noun",
+   "meanings": [
+    "patlama"
+   ],
+   "patterns": [
+    [
+     "a powerful explosion",
+     "güçlü bir patlama"
+    ],
+    [
+     "gas explosion",
+     "gaz patlaması"
+    ]
+   ],
+   "example": [
+    "The explosion was heard several kilometres away.",
+    "Patlama birkaç kilometre öteden duyuldu."
+   ],
+   "synonyms": [
+    "blast"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "escape",
+   "pos": "verb",
+   "meanings": [
+    "kaçmak",
+    "sızmak"
+   ],
+   "patterns": [
+    [
+     "escape from",
+     "...den kaçmak"
+    ],
+    [
+     "allow heat to escape",
+     "ısının kaçmasına izin vermek"
+    ]
+   ],
+   "example": [
+    "Good insulation does not allow heat to escape through the walls.",
+    "İyi yalıtım ısının duvarlardan kaçmasına izin vermez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pollute",
+   "pos": "verb",
+   "meanings": [
+    "kirletmek"
+   ],
+   "patterns": [
+    [
+     "pollute the air",
+     "havayı kirletmek"
+    ],
+    [
+     "heavily polluted",
+     "çok kirli"
+    ]
+   ],
+   "example": [
+    "Factories that pollute rivers can be fined.",
+    "Nehirleri kirleten fabrikalara para cezası verilebilir."
+   ],
+   "synonyms": [
+    "contaminate"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "residue",
+   "pos": "noun",
+   "meanings": [
+    "kalıntı",
+    "artık"
+   ],
+   "patterns": [
+    [
+     "chemical residue",
+     "kimyasal kalıntı"
+    ],
+    [
+     "crop residue",
+     "hasat artığı"
+    ]
+   ],
+   "example": [
+    "A white residue was left after the water evaporated.",
+    "Su buharlaştıktan sonra beyaz bir kalıntı kaldı."
+   ],
+   "synonyms": [
+    "remains"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "disorder",
+   "pos": "noun",
+   "meanings": [
+    "bozukluk",
+    "düzensizlik"
+   ],
+   "patterns": [
+    [
+     "genetic disorder",
+     "genetik bozukluk"
+    ],
+    [
+     "a rare disorder",
+     "nadir bir bozukluk"
+    ]
+   ],
+   "example": [
+    "Colour blindness is a common genetic disorder.",
+    "Renk körlüğü yaygın bir genetik bozukluktur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "trial",
+   "pos": "noun",
+   "meanings": [
+    "deneme"
+   ],
+   "patterns": [
+    [
+     "field trial",
+     "arazi denemesi"
+    ],
+    [
+     "trial and error",
+     "deneme yanılma"
+    ]
+   ],
+   "example": [
+    "The new seeds were tested in field trials.",
+    "Yeni tohumlar arazi denemelerinde test edildi."
+   ],
+   "synonyms": [
+    "test"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "approach",
+   "pos": "noun",
+   "meanings": [
+    "yaklaşım"
+   ],
+   "patterns": [
+    [
+     "a new approach to",
+     "...e yeni bir yaklaşım"
+    ],
+    [
+     "scientific approach",
+     "bilimsel yaklaşım"
+    ]
+   ],
+   "example": [
+    "Scientists are trying a new approach to storing energy.",
+    "Bilim insanları enerji depolamaya yeni bir yaklaşım deniyor."
+   ],
+   "synonyms": [
+    "method"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "concept",
+   "pos": "noun",
+   "meanings": [
+    "kavram"
+   ],
+   "patterns": [
+    [
+     "basic concept",
+     "temel kavram"
+    ],
+    [
+     "the concept of",
+     "...kavramı"
+    ]
+   ],
+   "example": [
+    "Energy is one of the most important concepts in physics.",
+    "Enerji fiziğin en önemli kavramlarından biridir."
+   ],
+   "synonyms": [
+    "idea",
+    "notion"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "assume",
+   "pos": "verb",
+   "meanings": [
+    "varsaymak"
+   ],
+   "patterns": [
+    [
+     "assume that",
+     "...i varsaymak"
+    ],
+    [
+     "it is assumed that",
+     "...varsayılmaktadır"
+    ]
+   ],
+   "example": [
+    "The model assumes that the temperature remains constant.",
+    "Model sıcaklığın sabit kaldığını varsayıyor."
+   ],
+   "synonyms": [
+    "suppose"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "contrast",
+   "pos": "noun",
+   "meanings": [
+    "karşıtlık",
+    "zıtlık"
+   ],
+   "patterns": [
+    [
+     "in contrast to",
+     "...in aksine"
+    ],
+    [
+     "a sharp contrast",
+     "keskin bir karşıtlık"
+    ]
+   ],
+   "example": [
+    "In contrast to Earth, Mars has a very thin atmosphere.",
+    "Dünya'nın aksine Mars'ın çok ince bir atmosferi vardır."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Hydrogen as a clean fuel",
+   "sentences": [
+    [
+     "Hydrogen is often described as a fuel of the future, because when it is burned or used in a fuel cell, the only by-product is water.",
+     "Hidrojen çoğu zaman geleceğin yakıtı olarak tanımlanır, çünkü yakıldığında ya da yakıt hücresinde kullanıldığında tek yan ürünü sudur."
+    ],
+    [
+     "However, pure hydrogen is rarely available in nature, so it must be obtained from other substances.",
+     "Ancak saf hidrojen doğada nadiren bulunur, bu yüzden başka maddelerden elde edilmesi gerekir."
+    ],
+    [
+     "Most of it is currently produced from natural gas, a process that releases carbon dioxide.",
+     "Hidrojenin çoğu şu anda doğal gazdan üretilir ve bu süreç karbondioksit salar."
+    ],
+    [
+     "A cleaner method involves splitting water with electricity from renewable sources, but this requires large amounts of energy and remains expensive.",
+     "Daha temiz bir yöntem, suyu yenilenebilir kaynaklardan gelen elektrikle ayrıştırmayı içerir; ancak bu büyük miktarda enerji gerektirir ve pahalı olmayı sürdürür."
+    ],
+    [
+     "Engineers are working to achieve lower costs, and some countries have already established pilot projects to power buses and trucks.",
+     "Mühendisler maliyetleri düşürmeye çalışıyor ve bazı ülkeler otobüs ve kamyonları çalıştırmak için şimdiden pilot projeler kurdu."
+    ]
+   ],
+   "targets": [
+    [
+     "hydrogen",
+     "Hydrogen"
+    ],
+    [
+     "fuel",
+     "fuel"
+    ],
+    [
+     "by-product",
+     "by-product"
+    ],
+    [
+     "rarely",
+     "rarely"
+    ],
+    [
+     "available",
+     "available"
+    ],
+    [
+     "obtain",
+     "obtained"
+    ],
+    [
+     "currently",
+     "currently"
+    ],
+    [
+     "natural gas",
+     "natural gas"
+    ],
+    [
+     "involve",
+     "involves"
+    ],
+    [
+     "require",
+     "requires"
+    ],
+    [
+     "expensive",
+     "expensive"
+    ],
+    [
+     "engineer",
+     "Engineers"
+    ],
+    [
+     "achieve",
+     "achieve"
+    ],
+    [
+     "establish",
+     "established"
+    ],
+    [
+     "pilot",
+     "pilot"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the promise of hydrogen fuel and the problems of producing it cleanly",
+      "why hydrogen is dangerous to store",
+      "how natural gas is formed",
+      "why buses should not use hydrogen",
+      "the history of the fuel cell"
+     ],
+     "answer": 0,
+     "explanation": "Metin hidrojen yakıtının vaadini ve onu temiz biçimde üretmenin güçlüklerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that hydrogen made from natural gas ___.",
+     "options": [
+      "is not completely clean",
+      "produces no carbon dioxide",
+      "is the most expensive kind",
+      "is found pure in nature",
+      "cannot be used in fuel cells"
+     ],
+     "answer": 0,
+     "explanation": "Doğal gazdan üretim karbondioksit salar; bu yüzden tamamen temiz değildir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'obtained' in the passage is closest in meaning to ___.",
+     "options": [
+      "got",
+      "burned",
+      "stored",
+      "sold",
+      "wasted"
+     ],
+     "answer": 0,
+     "explanation": "'must be obtained from other substances' başka maddelerden elde edilmeli demektir.",
+     "word": "obtain"
+    }
+   ]
+  },
+  {
+   "title": "The life and death of stars",
+   "sentences": [
+    [
+     "Stars are born inside huge clouds of gas and dust called nebulae.",
+     "Yıldızlar bulutsu denen dev gaz ve toz bulutlarının içinde doğar."
+    ],
+    [
+     "As gravity pulls the material together, the core becomes hot and dense enough for hydrogen nuclei to fuse into helium, releasing vast amounts of light and heat.",
+     "Kütleçekimi maddeyi bir araya topladıkça çekirdek, hidrojen çekirdeklerinin helyuma kaynaşmasına yetecek kadar ısınır ve yoğunlaşır; bu sırada çok büyük miktarda ışık ve ısı açığa çıkar."
+    ],
+    [
+     "A star like the Sun spends billions of years in this stable phase.",
+     "Güneş gibi bir yıldız bu kararlı evrede milyarlarca yıl geçirir."
+    ],
+    [
+     "When its fuel runs out, it expands into a red giant and finally shrinks into a small, faint white dwarf.",
+     "Yakıtı tükendiğinde genişleyerek kırmızı deve dönüşür ve sonunda küçük, sönük bir beyaz cüceye büzülür."
+    ],
+    [
+     "Much more massive stars end their lives in a violent explosion called a supernova, and the remaining core may collapse to form a black hole, from which not even light can escape.",
+     "Çok daha kütleli yıldızlar yaşamlarını süpernova denen şiddetli bir patlamayla bitirir ve geride kalan çekirdek çökerek ışığın bile kaçamadığı bir kara delik oluşturabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "star",
+     "Stars"
+    ],
+    [
+     "nebula",
+     "nebulae"
+    ],
+    [
+     "dust",
+     "dust"
+    ],
+    [
+     "core",
+     "core"
+    ],
+    [
+     "dense",
+     "dense"
+    ],
+    [
+     "fuse",
+     "fuse"
+    ],
+    [
+     "helium",
+     "helium"
+    ],
+    [
+     "stable",
+     "stable"
+    ],
+    [
+     "phase",
+     "phase"
+    ],
+    [
+     "expand",
+     "expands"
+    ],
+    [
+     "shrink",
+     "shrinks"
+    ],
+    [
+     "massive",
+     "massive"
+    ],
+    [
+     "supernova",
+     "supernova"
+    ],
+    [
+     "collapse",
+     "collapse"
+    ],
+    [
+     "black hole",
+     "black hole"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how stars form, shine and eventually die",
+      "why the Sun will become a black hole",
+      "how astronomers measure the distance to stars",
+      "why nebulae are dangerous",
+      "the discovery of helium"
+     ],
+     "answer": 0,
+     "explanation": "Metin yıldızların nasıl oluştuğunu, parladığını ve sonunda öldüğünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the Sun ___.",
+     "options": [
+      "is not massive enough to become a black hole",
+      "will explode as a supernova",
+      "has already used up its fuel",
+      "is still a nebula",
+      "produces no helium"
+     ],
+     "answer": 0,
+     "explanation": "Güneş gibi yıldızlar beyaz cüce olur; süpernova ve kara delik çok daha kütleli yıldızlara özgüdür."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'collapse' in the passage is closest in meaning to ___.",
+     "options": [
+      "fall in on itself",
+      "grow larger",
+      "shine brightly",
+      "cool slowly",
+      "move away"
+     ],
+     "answer": 0,
+     "explanation": "'the core may collapse' çekirdek kendi üzerine çökebilir demektir.",
+     "word": "collapse"
+    }
+   ]
+  },
+  {
+   "title": "Soil erosion and farming",
+   "sentences": [
+    [
+     "Soil forms extremely slowly: a layer just a few centimetres thick can take hundreds of years to develop.",
+     "Toprak son derece yavaş oluşur: yalnızca birkaç santimetre kalınlığındaki bir katmanın gelişmesi yüzlerce yıl sürebilir."
+    ],
+    [
+     "Yet wind and rain can strip it away in a single season when the ground is left bare.",
+     "Oysa yer çıplak bırakıldığında rüzgâr ve yağmur onu tek bir mevsimde sürükleyip götürebilir."
+    ],
+    [
+     "This erosion is accelerated by deforestation, overgrazing and ploughing on steep slopes.",
+     "Bu erozyon ormansızlaşma, aşırı otlatma ve dik yamaçlarda sürüm yapılmasıyla hızlanır."
+    ],
+    [
+     "As the fertile top layer disappears, crop yields decline, and farmers often apply more fertiliser to compensate, which can pollute nearby rivers.",
+     "Verimli üst katman yok oldukça ürün verimi düşer ve çiftçiler bunu telafi etmek için çoğu zaman daha fazla gübre kullanır; bu da yakındaki nehirleri kirletebilir."
+    ],
+    [
+     "Simple techniques, such as planting rows of trees as windbreaks and leaving plant residue on the fields, can significantly reduce soil loss.",
+     "Rüzgâr kıran olarak ağaç sıraları dikmek ve bitki artıklarını tarlada bırakmak gibi basit teknikler toprak kaybını önemli ölçüde azaltabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "soil",
+     "Soil"
+    ],
+    [
+     "extremely",
+     "extremely"
+    ],
+    [
+     "thick",
+     "thick"
+    ],
+    [
+     "bare",
+     "bare"
+    ],
+    [
+     "erosion",
+     "erosion"
+    ],
+    [
+     "accelerate",
+     "accelerated"
+    ],
+    [
+     "deforestation",
+     "deforestation"
+    ],
+    [
+     "steep",
+     "steep"
+    ],
+    [
+     "slope",
+     "slopes"
+    ],
+    [
+     "crop",
+     "crop"
+    ],
+    [
+     "yield",
+     "yields"
+    ],
+    [
+     "decline",
+     "decline"
+    ],
+    [
+     "apply",
+     "apply"
+    ],
+    [
+     "fertiliser",
+     "fertiliser"
+    ],
+    [
+     "technique",
+     "techniques"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why soil is lost and how farmers can protect it",
+      "how fertiliser is manufactured",
+      "why trees grow better on steep slopes",
+      "how rivers are formed",
+      "the benefits of overgrazing"
+     ],
+     "answer": 0,
+     "explanation": "Metin toprağın neden kaybolduğunu ve çiftçilerin onu nasıl koruyabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that soil lost through erosion ___.",
+     "options": [
+      "cannot be replaced quickly",
+      "grows back within a year",
+      "makes crops grow faster",
+      "is good for rivers",
+      "is replaced by fertiliser"
+     ],
+     "answer": 0,
+     "explanation": "Toprak çok yavaş oluşur; erozyonla kaybedilen toprak hızla yerine konamaz."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'compensate' in the passage is closest in meaning to ___.",
+     "options": [
+      "make up for the loss",
+      "cause damage",
+      "save money",
+      "stop farming",
+      "measure the soil"
+     ],
+     "answer": 0,
+     "explanation": "'apply more fertiliser to compensate' kaybı telafi etmek için daha çok gübre kullanmak demektir."
+    }
+   ]
+  },
+  {
+   "title": "Building lighter aircraft",
+   "sentences": [
+    [
+     "Every kilogram removed from an aircraft reduces the fuel it burns over its lifetime.",
+     "Bir uçaktan çıkarılan her kilogram, uçağın ömrü boyunca yaktığı yakıtı azaltır."
+    ],
+    [
+     "For decades, engineers relied mainly on aluminium, which is light, strong and easy to shape.",
+     "Mühendisler onlarca yıl boyunca çoğunlukla hafif, sağlam ve kolay biçimlendirilebilen alüminyuma güvendi."
+    ],
+    [
+     "Modern airliners, however, increasingly use composite materials made of carbon fibres embedded in plastic resin.",
+     "Ancak modern yolcu uçaklarında giderek artan oranda plastik reçineye gömülü karbon liflerinden yapılmış kompozit malzemeler kullanılıyor."
+    ],
+    [
+     "These composites are lighter than aluminium and do not suffer from corrosion, although they are more difficult to repair when damaged.",
+     "Bu kompozitler alüminyumdan hafiftir ve korozyona uğramaz, ancak hasar gördüklerinde onarılmaları daha zordur."
+    ],
+    [
+     "Designers must also ensure that the structure can withstand repeated stress, since each flight causes the body of the plane to expand and contract slightly.",
+     "Tasarımcılar ayrıca yapının tekrarlanan gerilmeye dayanabilmesini sağlamak zorundadır, çünkü her uçuş uçağın gövdesinin hafifçe genleşip büzülmesine yol açar."
+    ]
+   ],
+   "targets": [
+    [
+     "aircraft",
+     "aircraft"
+    ],
+    [
+     "lifetime",
+     "lifetime"
+    ],
+    [
+     "aluminium",
+     "aluminium"
+    ],
+    [
+     "shape",
+     "shape"
+    ],
+    [
+     "increasingly",
+     "increasingly"
+    ],
+    [
+     "composite",
+     "composite"
+    ],
+    [
+     "fibre",
+     "fibres"
+    ],
+    [
+     "embed",
+     "embedded"
+    ],
+    [
+     "resin",
+     "resin"
+    ],
+    [
+     "repair",
+     "repair"
+    ],
+    [
+     "ensure",
+     "ensure"
+    ],
+    [
+     "withstand",
+     "withstand"
+    ],
+    [
+     "repeated",
+     "repeated"
+    ],
+    [
+     "stress",
+     "stress"
+    ],
+    [
+     "contract",
+     "contract"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the materials used to make aircraft lighter and their advantages and drawbacks",
+      "why aluminium is no longer used anywhere",
+      "how pilots save fuel",
+      "the history of the first aeroplane",
+      "why planes cannot withstand stress"
+     ],
+     "answer": 0,
+     "explanation": "Metin uçakları hafifletmek için kullanılan malzemeleri, yararlarını ve sakıncalarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a lighter aircraft ___.",
+     "options": [
+      "costs less to operate over time",
+      "is more likely to suffer from corrosion",
+      "needs more fuel",
+      "is easier to repair",
+      "cannot carry passengers"
+     ],
+     "answer": 0,
+     "explanation": "Her kilogram yakıt tüketimini azaltır; daha hafif uçak zamanla daha az yakıtla çalışır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'withstand' in the passage is closest in meaning to ___.",
+     "options": [
+      "resist",
+      "cause",
+      "avoid",
+      "measure",
+      "increase"
+     ],
+     "answer": 0,
+     "explanation": "'withstand repeated stress' tekrarlanan gerilmeye dayanmak demektir.",
+     "word": "withstand"
+    }
+   ]
+  },
+  {
+   "title": "Why the sky is blue",
+   "sentences": [
+    [
+     "Sunlight appears white, but it contains all the colours of the visible spectrum.",
+     "Güneş ışığı beyaz görünür, ancak görünür tayfın tüm renklerini içerir."
+    ],
+    [
+     "As it passes through the atmosphere, it collides with gas molecules, which scatter blue light much more strongly than red light because blue has a shorter wavelength.",
+     "Atmosferden geçerken gaz molekülleriyle çarpışır; bu moleküller mavi ışığı kırmızı ışıktan çok daha güçlü biçimde saçar, çünkü mavinin dalga boyu daha kısadır."
+    ],
+    [
+     "This scattered light reaches our eyes from every direction, so the sky looks blue.",
+     "Saçılan bu ışık gözümüze her yönden ulaşır, bu yüzden gökyüzü mavi görünür."
+    ],
+    [
+     "At sunset, light must travel through a much thicker layer of air, and most of the blue is scattered away, leaving the reds and oranges.",
+     "Gün batımında ışık çok daha kalın bir hava katmanından geçmek zorundadır; mavinin çoğu saçılıp gider ve geriye kırmızılar ile turuncular kalır."
+    ],
+    [
+     "Rainbows form in a similar way to the colours from a prism: each raindrop bends and reflects sunlight, splitting it into separate colours.",
+     "Gökkuşakları prizmadan çıkan renklere benzer biçimde oluşur: her yağmur damlası güneş ışığını kırar, yansıtır ve ayrı renklere böler."
+    ]
+   ],
+   "targets": [
+    [
+     "appear",
+     "appears"
+    ],
+    [
+     "visible",
+     "visible"
+    ],
+    [
+     "spectrum",
+     "spectrum"
+    ],
+    [
+     "collide",
+     "collides"
+    ],
+    [
+     "molecule",
+     "molecules"
+    ],
+    [
+     "scatter",
+     "scatter"
+    ],
+    [
+     "wavelength",
+     "wavelength"
+    ],
+    [
+     "direction",
+     "direction"
+    ],
+    [
+     "sunset",
+     "sunset"
+    ],
+    [
+     "rainbow",
+     "Rainbows"
+    ],
+    [
+     "similar",
+     "similar"
+    ],
+    [
+     "prism",
+     "prism"
+    ],
+    [
+     "raindrop",
+     "raindrop"
+    ],
+    [
+     "reflect",
+     "reflects"
+    ],
+    [
+     "split",
+     "splitting"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the scattering and bending of sunlight create the colours of the sky",
+      "why the Sun is actually blue",
+      "how prisms are made",
+      "why rain falls at sunset",
+      "the dangers of looking at a rainbow"
+     ],
+     "answer": 0,
+     "explanation": "Metin güneş ışığının saçılması ve kırılmasının gökyüzü renklerini nasıl oluşturduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that on a planet with no atmosphere, the sky during the day would ___.",
+     "options": [
+      "look dark rather than blue",
+      "be even bluer",
+      "be full of rainbows",
+      "turn red all day",
+      "look white"
+     ],
+     "answer": 0,
+     "explanation": "Mavi renk ışığın gaz molekülleriyle saçılmasından gelir; atmosfer olmasa gökyüzü mavi görünmez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'scatter' in the passage is closest in meaning to ___.",
+     "options": [
+      "spread in many directions",
+      "absorb completely",
+      "create",
+      "slow down",
+      "collect"
+     ],
+     "answer": 0,
+     "explanation": "'scatter blue light' mavi ışığı her yöne saçmak demektir.",
+     "word": "scatter"
+    }
+   ]
+  },
+  {
+   "title": "Editing genes",
+   "sentences": [
+    [
+     "Genetic engineering involves changing the DNA of an organism in order to give it new characteristics.",
+     "Genetik mühendisliği, bir organizmaya yeni özellikler kazandırmak amacıyla onun DNA'sını değiştirmeyi içerir."
+    ],
+    [
+     "Early methods were slow and imprecise, but a technique developed in the early 2010s allows scientists to cut DNA at an exact location and to insert or remove specific sequences.",
+     "İlk yöntemler yavaş ve kesinlikten uzaktı; ancak 2010'ların başında geliştirilen bir teknik, bilim insanlarının DNA'yı tam bir konumdan kesmesine ve belirli dizileri eklemesine ya da çıkarmasına olanak tanıyor."
+    ],
+    [
+     "Researchers have already used it to create crop variants that resist drought and disease.",
+     "Araştırmacılar bunu kuraklığa ve hastalığa dayanıklı ürün çeşitleri geliştirmek için şimdiden kullandı."
+    ],
+    [
+     "In medicine, trials are under way to correct the faulty genes that cause certain inherited disorders.",
+     "Tıpta, belirli kalıtsal bozukluklara yol açan kusurlu genleri düzeltmeye yönelik denemeler sürüyor."
+    ],
+    [
+     "Nevertheless, the technology raises ethical questions, especially about altering human embryos, because any changes could be passed on to future generations.",
+     "Bununla birlikte teknoloji, özellikle insan embriyolarını değiştirme konusunda etik sorular doğuruyor, çünkü her türlü değişiklik gelecek kuşaklara aktarılabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "engineering",
+     "engineering"
+    ],
+    [
+     "characteristic",
+     "characteristics"
+    ],
+    [
+     "imprecise",
+     "imprecise"
+    ],
+    [
+     "exact",
+     "exact"
+    ],
+    [
+     "location",
+     "location"
+    ],
+    [
+     "insert",
+     "insert"
+    ],
+    [
+     "specific",
+     "specific"
+    ],
+    [
+     "sequence",
+     "sequences"
+    ],
+    [
+     "variant",
+     "variants"
+    ],
+    [
+     "drought",
+     "drought"
+    ],
+    [
+     "faulty",
+     "faulty"
+    ],
+    [
+     "inherited",
+     "inherited"
+    ],
+    [
+     "ethical",
+     "ethical"
+    ],
+    [
+     "alter",
+     "altering"
+    ],
+    [
+     "embryo",
+     "embryos"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how modern gene editing works, how it is used and why it is controversial",
+      "why genetic engineering has been banned everywhere",
+      "how crops survive without water",
+      "the history of DNA research",
+      "why embryos cannot be studied"
+     ],
+     "answer": 0,
+     "explanation": "Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kullanıldığını ve neden tartışmalı olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that changes made to an adult's ordinary body cells, unlike changes to embryos, ___.",
+     "options": [
+      "would probably not be passed on to their children",
+      "would affect all future generations",
+      "are impossible to make",
+      "raise more ethical questions",
+      "always cause disease"
+     ],
+     "answer": 0,
+     "explanation": "Etik kaygı, embriyodaki değişikliklerin gelecek kuşaklara aktarılabilmesinden doğar; vücut hücrelerindeki değişiklikler aktarılmaz."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'imprecise' in the passage is closest in meaning to ___.",
+     "options": [
+      "not exact",
+      "very fast",
+      "dangerous",
+      "expensive",
+      "modern"
+     ],
+     "answer": 0,
+     "explanation": "'slow and imprecise' yavaş ve kesinlikten uzak demektir.",
+     "word": "imprecise"
+    }
+   ]
+  },
+  {
+   "title": "Forecasting the weather",
+   "sentences": [
+    [
+     "Modern weather forecasts depend on a huge amount of information collected every hour.",
+     "Modern hava tahminleri her saat toplanan çok büyük miktarda bilgiye dayanır."
+    ],
+    [
+     "Satellites survey the entire planet from space, while ground stations, balloons and ships record temperature, humidity, wind speed and air pressure.",
+     "Uydular uzaydan tüm gezegeni tararken yer istasyonları, balonlar ve gemiler sıcaklığı, nemi, rüzgâr hızını ve hava basıncını kaydeder."
+    ],
+    [
+     "These observations are fed into powerful computers that run numerical models of the atmosphere.",
+     "Bu gözlemler, atmosferin sayısal modellerini çalıştıran güçlü bilgisayarlara aktarılır."
+    ],
+    [
+     "Because the atmosphere is a chaotic system, tiny errors in the initial data grow over time, so forecasts become less reliable after about a week.",
+     "Atmosfer kaotik bir sistem olduğundan başlangıç verilerindeki küçük hatalar zamanla büyür; bu yüzden tahminler yaklaşık bir haftadan sonra daha az güvenilir hâle gelir."
+    ],
+    [
+     "Nevertheless, accuracy has improved steadily, and a five-day forecast today is more accurate than a two-day forecast was in the 1980s.",
+     "Yine de doğruluk istikrarlı biçimde arttı; bugün beş günlük bir tahmin, 1980'lerdeki iki günlük bir tahminden daha doğrudur."
+    ]
+   ],
+   "targets": [
+    [
+     "forecast",
+     "forecasts"
+    ],
+    [
+     "satellite",
+     "Satellites"
+    ],
+    [
+     "survey",
+     "survey"
+    ],
+    [
+     "entire",
+     "entire"
+    ],
+    [
+     "humidity",
+     "humidity"
+    ],
+    [
+     "pressure",
+     "pressure"
+    ],
+    [
+     "observation",
+     "observations"
+    ],
+    [
+     "powerful",
+     "powerful"
+    ],
+    [
+     "numerical",
+     "numerical"
+    ],
+    [
+     "model",
+     "models"
+    ],
+    [
+     "chaotic",
+     "chaotic"
+    ],
+    [
+     "error",
+     "errors"
+    ],
+    [
+     "initial",
+     "initial"
+    ],
+    [
+     "reliable",
+     "reliable"
+    ],
+    [
+     "accuracy",
+     "accuracy"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how weather forecasts are made and why they have limits",
+      "why satellites cause bad weather",
+      "how balloons measure humidity",
+      "why forecasts were better in the 1980s",
+      "how to become a meteorologist"
+     ],
+     "answer": 0,
+     "explanation": "Metin hava tahminlerinin nasıl yapıldığını ve neden sınırları olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a forecast for three weeks ahead ___.",
+     "options": [
+      "would be much less reliable than one for tomorrow",
+      "would be perfectly accurate",
+      "needs no initial data",
+      "is easier to make than a one-day forecast",
+      "does not depend on computers"
+     ],
+     "answer": 0,
+     "explanation": "Hatalar zamanla büyür ve bir haftadan sonra güvenilirlik düşer; üç hafta sonrası için tahmin çok daha az güvenilirdir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'initial' in the passage is closest in meaning to ___.",
+     "options": [
+      "starting",
+      "final",
+      "missing",
+      "accurate",
+      "numerical"
+     ],
+     "answer": 0,
+     "explanation": "'the initial data' başlangıçtaki veriler demektir.",
+     "word": "initial"
+    }
+   ]
+  }
+ ]
+}
