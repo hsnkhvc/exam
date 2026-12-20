@@ -6,7 +6,7 @@
 | --- | --- |
 | FR-01 – FR-19 kabul kriterleri | Kod yazıldı; mantık testleri geçiyor. Cihazda elle doğrulama bekliyor (bkz. `GEREKSINIM_ESLEME.md`). |
 | T-01 – T-20 iPhone ve iPad'de | Mantık kısmı otomatik; cihaz denemeleri bekliyor. |
-| 2.800 kelime, 160 paragraf, 480 anlama, 80 seviye sorusu onaylı | **Yazıldı, onay bekliyor.** Sağlık 600 kelime / 50 paragraf, Fen 600 / 43, Sosyal 600 / 44, YDS 1.000 / 70. Toplam 2.800 kelime, 207 paragraf, 621 anlama, 80 taslak seviye sorusu; hiçbiri henüz kontrolcü onaylı değil. |
+| 2.800 kelime, 160 paragraf, 480 anlama, 80 seviye sorusu onaylı | **Yazıldı, onay bekliyor.** Sağlık 600 kelime / 50 paragraf, Fen 600 / 45, Sosyal 600 / 45, YDS 1.000 / 70. Toplam 2.800 kelime, 210 paragraf, 630 anlama, 80 taslak seviye sorusu; hiçbiri henüz kontrolcü onaylı değil. |
 | Widget Mac olmadan derlendi ve cihazda çalıştı | CI'da cihaz hedefi için imzasız derleniyor. İmzalı derleme ve cihaz denemesi bekliyor. |
 | Satın alım ürünleri App Store Connect'te, sandbox testi | Ürün kimlikleri kodda yer tutucu. `App/Products.storekit` yerel test için hazır. |
 | Gizlilik politikası, kullanım şartları, NGSL/NAWL atfı | Atıf Hakkında ekranında. Politika ve şart sayfaları yazılıp `LegalLinks` güncellenmeli. |

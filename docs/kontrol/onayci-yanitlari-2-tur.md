@@ -54,6 +54,8 @@ Raporun 4. bölümündeki önerilerin hepsi uygulandı. Aşağıda yalnızca ön
 
 YDS'de 446 kelime hiçbir paragrafta geçmiyordu. Ürün sahibi bunların da bağlanmasını istedi. Bunun için 30 yeni paragraf (yds-p041–p070) ve 90 anlama sorusu yazıldı. Artık 1.000 kelimenin her biri en az bir paragrafta hedef. Yeni kayıtlar `yds-parti-07.md` … `yds-parti-10.md` listelerinde onay bekliyor.
 
+Aynı nedenle Fen'de bağsız kalan 16 kelime (çoğu bağlaç ve zarf) için 2 paragraf (fen-p044–p045, `fen-parti-07.md`), Sosyal'deki 8 kelime için 1 paragraf (sos-p045, `sosyal-parti-08.md`) yazıldı. Artık dört bölümde de paragrafsız kelime yok.
+
 ## Doğrulama
 
 - `swift test`: 42 testin tamamı geçti, içerik doğrulayıcı hata vermedi.

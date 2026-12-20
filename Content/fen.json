@@ -329,7 +329,8 @@
         "prospective"
       ],
       "paragraphs": [
-        "fen-p001"
+        "fen-p001",
+        "fen-p044"
       ],
       "rank": 10,
       "approved": false
@@ -712,7 +713,8 @@
       "synonyms": [],
       "paragraphs": [
         "fen-p002",
-        "fen-p003"
+        "fen-p003",
+        "fen-p045"
       ],
       "rank": 22,
       "approved": false
@@ -747,7 +749,8 @@
       "paragraphs": [
         "fen-p004",
         "fen-p011",
-        "fen-p038"
+        "fen-p038",
+        "fen-p044"
       ],
       "rank": 23,
       "approved": false
@@ -842,7 +845,8 @@
       "synonyms": [],
       "paragraphs": [
         "fen-p005",
-        "fen-p011"
+        "fen-p011",
+        "fen-p045"
       ],
       "rank": 26,
       "approved": false
@@ -1866,7 +1870,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "fen-p005"
+        "fen-p005",
+        "fen-p044"
       ],
       "rank": 59,
       "approved": false
@@ -2015,7 +2020,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "fen-p007"
+        "fen-p007",
+        "fen-p045"
       ],
       "rank": 64,
       "approved": false
@@ -2784,7 +2790,8 @@
         "lab"
       ],
       "paragraphs": [
-        "fen-p008"
+        "fen-p008",
+        "fen-p045"
       ],
       "rank": 90,
       "approved": false
@@ -6252,7 +6259,8 @@
         "include"
       ],
       "paragraphs": [
-        "fen-p022"
+        "fen-p022",
+        "fen-p045"
       ],
       "rank": 203,
       "approved": false
@@ -9442,7 +9450,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "fen-p023"
+        "fen-p023",
+        "fen-p044"
       ],
       "rank": 309,
       "approved": false
@@ -11959,7 +11968,9 @@
       "synonyms": [
         "blast"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 391,
       "approved": false
     },
@@ -13053,7 +13064,8 @@
         "portion"
       ],
       "paragraphs": [
-        "fen-p031"
+        "fen-p031",
+        "fen-p044"
       ],
       "rank": 427,
       "approved": false
@@ -16881,7 +16893,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "fen-p041"
+        "fen-p041",
+        "fen-p044"
       ],
       "rank": 554,
       "approved": false
@@ -17842,7 +17855,9 @@
       "synonyms": [
         "substantial"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 586,
       "approved": false
     },
@@ -17871,7 +17886,9 @@
       "synonyms": [
         "in spite of"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 587,
       "approved": false
     },
@@ -17898,7 +17915,9 @@
         "tr": "Bazı asteroitler Dünya için potansiyel olarak tehlikelidir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 588,
       "approved": false
     },
@@ -17928,7 +17947,9 @@
       "synonyms": [
         "while"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 589,
       "approved": false
     },
@@ -17959,7 +17980,9 @@
         "furthermore",
         "in addition"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 590,
       "approved": false
     },
@@ -17990,7 +18013,9 @@
         "therefore",
         "hence"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 591,
       "approved": false
     },
@@ -18021,7 +18046,9 @@
         "therefore",
         "thus"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p044"
+      ],
       "rank": 592,
       "approved": false
     },
@@ -18051,7 +18078,9 @@
       "synonyms": [
         "moreover"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 593,
       "approved": false
     },
@@ -18082,7 +18111,9 @@
         "nonetheless",
         "however"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 594,
       "approved": false
     },
@@ -18112,7 +18143,9 @@
         "thus",
         "consequently"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 595,
       "approved": false
     },
@@ -18142,7 +18175,9 @@
       "synonyms": [
         "though"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 596,
       "approved": false
     },
@@ -18170,7 +18205,9 @@
         "tr": "Su deniz seviyesinde 100 dereceye ulaşmadıkça kaynamaz."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 597,
       "approved": false
     },
@@ -18197,7 +18234,9 @@
         "tr": "Bilim insanları Mars'ta yaşam olup olmadığını bilmek istiyor."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 598,
       "approved": false
     },
@@ -18228,7 +18267,9 @@
         "chiefly",
         "primarily"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 599,
       "approved": false
     },
@@ -18257,7 +18298,9 @@
       "synonyms": [
         "especially"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "fen-p045"
+      ],
       "rank": 600,
       "approved": false
     }
@@ -22367,6 +22410,192 @@
         "fen-p043-q3"
       ],
       "approved": false
+    },
+    {
+      "id": "fen-p044",
+      "order": 44,
+      "title": "Why flour dust can be dangerous",
+      "sentences": [
+        {
+          "en": "Flour seems harmless, yet a cloud of fine flour dust in the air can cause an explosion.",
+          "tr": "Un zararsız görünür, ama havadaki ince un tozu bulutu bir patlamaya yol açabilir."
+        },
+        {
+          "en": "Each tiny grain has a large surface in contact with oxygen, so it burns very quickly, whereas a solid block of flour burns only slowly at its surface.",
+          "tr": "Her küçük tanenin oksijenle temas eden geniş bir yüzeyi vardır, bu yüzden çok hızlı yanar; katı bir un kütlesi ise yalnızca yüzeyinde yavaşça yanar."
+        },
+        {
+          "en": "A single spark can thus set off a chain reaction that releases a considerable amount of energy in a fraction of a second.",
+          "tr": "Bu nedenle tek bir kıvılcım, saniyenin çok küçük bir bölümünde önemli miktarda enerji açığa çıkaran bir zincirleme tepkime başlatabilir."
+        },
+        {
+          "en": "Despite modern safety rules, mills, sugar factories and grain stores remain potentially risky places.",
+          "tr": "Modern güvenlik kurallarına rağmen değirmenler, şeker fabrikaları ve tahıl depoları potansiyel olarak riskli yerler olmayı sürdürür."
+        },
+        {
+          "en": "Engineers hence install machines that remove dust from the air, and they keep electrical equipment sealed.",
+          "tr": "Mühendisler bu yüzden havadaki tozu temizleyen makineler kurar ve elektrikli donanımı kapalı tutar."
+        },
+        {
+          "en": "Moreover, workers are trained to clean surfaces regularly, because dust that settles on a shelf can rise again at any moment.",
+          "tr": "Ayrıca işçiler yüzeyleri düzenli temizlemek üzere eğitilir, çünkü bir rafa çöken toz her an yeniden havalanabilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "fen-0586",
+          "form": "considerable"
+        },
+        {
+          "word": "fen-0391",
+          "form": "explosion"
+        },
+        {
+          "word": "fen-0587",
+          "form": "Despite"
+        },
+        {
+          "word": "fen-0588",
+          "form": "potentially"
+        },
+        {
+          "word": "fen-0589",
+          "form": "whereas"
+        },
+        {
+          "word": "fen-0590",
+          "form": "Moreover"
+        },
+        {
+          "word": "fen-0591",
+          "form": "thus"
+        },
+        {
+          "word": "fen-0592",
+          "form": "hence"
+        },
+        {
+          "word": "fen-0554",
+          "form": "spark"
+        },
+        {
+          "word": "fen-0059",
+          "form": "oxygen"
+        },
+        {
+          "word": "fen-0023",
+          "form": "releases"
+        },
+        {
+          "word": "fen-0427",
+          "form": "fraction"
+        },
+        {
+          "word": "fen-0309",
+          "form": "dust"
+        },
+        {
+          "word": "fen-0010",
+          "form": "potentially"
+        }
+      ],
+      "questions": [
+        "fen-p044-q1",
+        "fen-p044-q2",
+        "fen-p044-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "fen-p045",
+      "order": 45,
+      "title": "Testing a new battery",
+      "sentences": [
+        {
+          "en": "Before a new battery reaches the market, engineers must find out whether it is safe and how long it will last.",
+          "tr": "Yeni bir pil piyasaya çıkmadan önce mühendisler güvenli olup olmadığını ve ne kadar dayanacağını öğrenmek zorundadır."
+        },
+        {
+          "en": "The tests mainly involve charging and emptying the battery thousands of times.",
+          "tr": "Testler esas olarak pilin binlerce kez şarj edilip boşaltılmasını kapsar."
+        },
+        {
+          "en": "Heat is particularly important, because high temperatures speed up the chemical reactions that wear the battery out.",
+          "tr": "Isı özellikle önemlidir, çünkü yüksek sıcaklıklar pili yıpratan kimyasal tepkimeleri hızlandırır."
+        },
+        {
+          "en": "Although laboratory tests are carefully planned, they cannot copy every situation a user will face.",
+          "tr": "Laboratuvar testleri dikkatle planlansa da bir kullanıcının karşılaşacağı her durumu taklit edemez."
+        },
+        {
+          "en": "Some designs pass every test and nevertheless fail after a year in hot cars.",
+          "tr": "Bazı tasarımlar her testi geçer ama yine de sıcak arabalarda bir yıl sonra bozulur."
+        },
+        {
+          "en": "Engineers therefore also follow batteries in real use; furthermore, a battery may not be sold unless it passes strict fire tests.",
+          "tr": "Bu yüzden mühendisler pilleri gerçek kullanımda da izler; üstelik bir pil, katı yangın testlerinden geçmedikçe satılamaz."
+        }
+      ],
+      "targets": [
+        {
+          "word": "fen-0594",
+          "form": "nevertheless"
+        },
+        {
+          "word": "fen-0593",
+          "form": "furthermore"
+        },
+        {
+          "word": "fen-0595",
+          "form": "therefore"
+        },
+        {
+          "word": "fen-0596",
+          "form": "Although"
+        },
+        {
+          "word": "fen-0597",
+          "form": "unless"
+        },
+        {
+          "word": "fen-0598",
+          "form": "whether"
+        },
+        {
+          "word": "fen-0599",
+          "form": "mainly"
+        },
+        {
+          "word": "fen-0600",
+          "form": "particularly"
+        },
+        {
+          "word": "fen-0022",
+          "form": "temperatures"
+        },
+        {
+          "word": "fen-0026",
+          "form": "chemical"
+        },
+        {
+          "word": "fen-0090",
+          "form": "laboratory"
+        },
+        {
+          "word": "fen-0203",
+          "form": "involve"
+        },
+        {
+          "word": "fen-0064",
+          "form": "battery"
+        }
+      ],
+      "questions": [
+        "fen-p045-q1",
+        "fen-p045-q2",
+        "fen-p045-q3"
+      ],
+      "approved": false
     }
   ],
   "questions": [
@@ -24476,6 +24705,104 @@
       "explanation": "'not merely academic' yalnızca kuramsal değil demektir.",
       "approved": false,
       "word": "fen-0583"
+    },
+    {
+      "id": "fen-p044-q1",
+      "kind": "anaFikir",
+      "paragraph": "fen-p044",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how sugar is turned into flour in grain stores and mills",
+        "why fine dust in the air can explode and how the risk is reduced",
+        "why flour is no longer produced in modern mills and factories",
+        "why solid blocks of flour are more dangerous than dust clouds",
+        "how electrical equipment is used to create useful explosions"
+      ],
+      "answer": 1,
+      "explanation": "Metin havadaki ince tozun neden patlayabildiğini ve riskin nasıl azaltıldığını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "fen-p044-q2",
+      "kind": "cikarim",
+      "paragraph": "fen-p044",
+      "text": "It can be inferred from the passage that the danger of a dust explosion ___.",
+      "options": [
+        "is greater for solid blocks than for fine powders",
+        "has completely disappeared thanks to modern rules",
+        "depends largely on how finely the material is divided",
+        "exists only in factories that produce sugar",
+        "cannot be reduced by cleaning or sealing equipment"
+      ],
+      "answer": 2,
+      "explanation": "Tanelerin küçük olması geniş yüzey ve hızlı yanma demektir; katı kütle yavaş yanar.",
+      "approved": false
+    },
+    {
+      "id": "fen-p044-q3",
+      "kind": "baglam",
+      "paragraph": "fen-p044",
+      "text": "The word 'considerable' in the passage is closest in meaning to ___.",
+      "options": [
+        "unknown",
+        "constant",
+        "large",
+        "measured",
+        "harmless"
+      ],
+      "answer": 2,
+      "explanation": "'considerable' önemli ölçüde, büyük demektir.",
+      "approved": false,
+      "word": "fen-0586"
+    },
+    {
+      "id": "fen-p045-q1",
+      "kind": "anaFikir",
+      "paragraph": "fen-p045",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how users charge batteries thousands of times every year",
+        "how chemical reactions make batteries stronger over time",
+        "why fire tests are no longer required for new batteries",
+        "why batteries last longer in hot cars than in laboratories",
+        "how new batteries are tested and why laboratory tests are not enough"
+      ],
+      "answer": 4,
+      "explanation": "Metin yeni pillerin nasıl test edildiğini ve laboratuvar testlerinin neden yetmediğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "fen-p045-q2",
+      "kind": "cikarim",
+      "paragraph": "fen-p045",
+      "text": "It can be inferred from the passage that a battery kept in a hot place ___.",
+      "options": [
+        "slows down its own chemical reactions",
+        "will last longer than laboratory tests predict",
+        "does not need to pass any fire tests",
+        "is likely to wear out faster than one kept cool",
+        "is charged and emptied fewer times"
+      ],
+      "answer": 3,
+      "explanation": "Yüksek sıcaklıklar pili yıpratan tepkimeleri hızlandırır.",
+      "approved": false
+    },
+    {
+      "id": "fen-p045-q3",
+      "kind": "baglam",
+      "paragraph": "fen-p045",
+      "text": "The word 'nevertheless' in the passage is closest in meaning to ___.",
+      "options": [
+        "even so",
+        "for example",
+        "as a result",
+        "in short",
+        "in addition"
+      ],
+      "answer": 0,
+      "explanation": "'nevertheless' yine de, buna rağmen demektir.",
+      "approved": false,
+      "word": "fen-0594"
     },
     {
       "id": "fen-0001-lv",

@@ -2115,7 +2115,9 @@
       "synonyms": [
         "basis"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 67,
       "approved": false
     },
@@ -3087,7 +3089,9 @@
         "tr": "Yeni politika çocuk yoksulluğunu azaltmayı amaçlıyor."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 99,
       "approved": false
     },
@@ -3180,7 +3184,9 @@
       "synonyms": [
         "examine"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 102,
       "approved": false
     },
@@ -3207,7 +3213,9 @@
         "tr": "Gelir eğitimde başarının önemli bir etkenidir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 103,
       "approved": false
     },
@@ -3608,7 +3616,9 @@
       "synonyms": [
         "overseas"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 116,
       "approved": false
     },
@@ -6453,7 +6463,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sos-p015"
+        "sos-p015",
+        "sos-p045"
       ],
       "rank": 209,
       "approved": false
@@ -6904,7 +6915,8 @@
         "allowance"
       ],
       "paragraphs": [
-        "sos-p016"
+        "sos-p016",
+        "sos-p045"
       ],
       "rank": 224,
       "approved": false
@@ -7449,7 +7461,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sos-p017"
+        "sos-p017",
+        "sos-p045"
       ],
       "rank": 242,
       "approved": false
@@ -13247,7 +13260,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sos-p032"
+        "sos-p032",
+        "sos-p045"
       ],
       "rank": 432,
       "approved": false
@@ -18231,7 +18245,9 @@
         "tr": "İnternet öğrenme için güçlü bir araçtır."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 597,
       "approved": false
     },
@@ -18293,7 +18309,9 @@
       "synonyms": [
         "careful"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 599,
       "approved": false
     },
@@ -18322,7 +18340,9 @@
       "synonyms": [
         "doubtful"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sos-p045"
+      ],
       "rank": 600,
       "approved": false
     }
@@ -22527,6 +22547,89 @@
         "sos-p044-q3"
       ],
       "approved": false
+    },
+    {
+      "id": "sos-p045",
+      "order": 45,
+      "title": "Why students study abroad",
+      "sentences": [
+        {
+          "en": "Every year, large numbers of young people leave their home countries to study abroad.",
+          "tr": "Her yıl çok sayıda genç, yurt dışında okumak için ülkesinden ayrılır."
+        },
+        {
+          "en": "Researchers who analyse their decisions find that cost is only one factor; the reputation of a university and the chance to learn a language also matter.",
+          "tr": "Bu kararları çözümleyen araştırmacılar maliyetin yalnızca bir etken olduğunu görür; üniversitenin ünü ve bir dil öğrenme fırsatı da önemlidir."
+        },
+        {
+          "en": "Many governments see international students as a useful tool for building links with other nations, and they design a policy to attract them.",
+          "tr": "Birçok hükûmet uluslararası öğrencileri öteki uluslarla bağ kurmak için yararlı bir araç olarak görür ve onları çekmek için bir politika tasarlar."
+        },
+        {
+          "en": "Some families, however, remain sceptical about the benefits and prefer to be cautious, because living far from home can be lonely and expensive.",
+          "tr": "Ancak bazı aileler yararları konusunda kuşkulu kalır ve temkinli olmayı yeğler, çünkü evden uzakta yaşamak yalnız ve pahalı olabilir."
+        },
+        {
+          "en": "Those who return often say that their years abroad laid the foundation for their careers.",
+          "tr": "Dönenler çoğu zaman yurt dışındaki yıllarının kariyerlerinin temelini attığını söyler."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0600",
+          "form": "sceptical"
+        },
+        {
+          "word": "sos-0067",
+          "form": "foundation"
+        },
+        {
+          "word": "sos-0099",
+          "form": "policy"
+        },
+        {
+          "word": "sos-0102",
+          "form": "analyse"
+        },
+        {
+          "word": "sos-0103",
+          "form": "factor"
+        },
+        {
+          "word": "sos-0116",
+          "form": "abroad"
+        },
+        {
+          "word": "sos-0597",
+          "form": "tool"
+        },
+        {
+          "word": "sos-0599",
+          "form": "cautious"
+        },
+        {
+          "word": "sos-0209",
+          "form": "attract"
+        },
+        {
+          "word": "sos-0224",
+          "form": "benefits"
+        },
+        {
+          "word": "sos-0432",
+          "form": "international"
+        },
+        {
+          "word": "sos-0242",
+          "form": "careers"
+        }
+      ],
+      "questions": [
+        "sos-p045-q1",
+        "sos-p045-q2",
+        "sos-p045-q3"
+      ],
+      "approved": false
     }
   ],
   "questions": [
@@ -24685,6 +24788,55 @@
       "explanation": "'rigorous studies' titiz, dikkatli çalışmalar demektir.",
       "approved": false,
       "word": "sos-0592"
+    },
+    {
+      "id": "sos-p045-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p045",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how families decide which language their children should learn",
+        "why studying abroad is always cheaper than studying at home",
+        "how universities choose students from other nations",
+        "why governments try to stop students from leaving the country",
+        "the reasons behind studying abroad and different views about it"
+      ],
+      "answer": 4,
+      "explanation": "Metin yurt dışında okumanın nedenlerini ve buna ilişkin farklı görüşleri anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p045-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p045",
+      "text": "It can be inferred from the passage that a student's decision to study abroad ___.",
+      "options": [
+        "is usually shaped by more than one consideration",
+        "is always supported by the student's family",
+        "rarely has any effect on the student's career",
+        "depends only on the cost of the programme",
+        "is made by the government on the student's behalf"
+      ],
+      "answer": 0,
+      "explanation": "Maliyet yalnızca bir etkendir; üniversitenin ünü ve dil öğrenme fırsatı da önemlidir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p045-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p045",
+      "text": "The word 'sceptical' in the passage is closest in meaning to ___.",
+      "options": [
+        "certain",
+        "grateful",
+        "careless",
+        "excited",
+        "doubtful"
+      ],
+      "answer": 4,
+      "explanation": "'sceptical' kuşkulu demektir.",
+      "approved": false,
+      "word": "sos-0600"
     },
     {
       "id": "sos-0001-lv",

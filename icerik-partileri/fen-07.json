@@ -1,0 +1,257 @@
+{
+  "section": "fen",
+  "batch": "07",
+  "words": [],
+  "paragraphs": [
+    {
+      "title": "Why flour dust can be dangerous",
+      "sentences": [
+        [
+          "Flour seems harmless, yet a cloud of fine flour dust in the air can cause an explosion.",
+          "Un zararsız görünür, ama havadaki ince un tozu bulutu bir patlamaya yol açabilir."
+        ],
+        [
+          "Each tiny grain has a large surface in contact with oxygen, so it burns very quickly, whereas a solid block of flour burns only slowly at its surface.",
+          "Her küçük tanenin oksijenle temas eden geniş bir yüzeyi vardır, bu yüzden çok hızlı yanar; katı bir un kütlesi ise yalnızca yüzeyinde yavaşça yanar."
+        ],
+        [
+          "A single spark can thus set off a chain reaction that releases a considerable amount of energy in a fraction of a second.",
+          "Bu nedenle tek bir kıvılcım, saniyenin çok küçük bir bölümünde önemli miktarda enerji açığa çıkaran bir zincirleme tepkime başlatabilir."
+        ],
+        [
+          "Despite modern safety rules, mills, sugar factories and grain stores remain potentially risky places.",
+          "Modern güvenlik kurallarına rağmen değirmenler, şeker fabrikaları ve tahıl depoları potansiyel olarak riskli yerler olmayı sürdürür."
+        ],
+        [
+          "Engineers hence install machines that remove dust from the air, and they keep electrical equipment sealed.",
+          "Mühendisler bu yüzden havadaki tozu temizleyen makineler kurar ve elektrikli donanımı kapalı tutar."
+        ],
+        [
+          "Moreover, workers are trained to clean surfaces regularly, because dust that settles on a shelf can rise again at any moment.",
+          "Ayrıca işçiler yüzeyleri düzenli temizlemek üzere eğitilir, çünkü bir rafa çöken toz her an yeniden havalanabilir."
+        ]
+      ],
+      "targets": [
+        [
+          "considerable",
+          "considerable"
+        ],
+        [
+          "explosion",
+          "explosion"
+        ],
+        [
+          "despite",
+          "Despite"
+        ],
+        [
+          "potentially",
+          "potentially"
+        ],
+        [
+          "whereas",
+          "whereas"
+        ],
+        [
+          "moreover",
+          "Moreover"
+        ],
+        [
+          "thus",
+          "thus"
+        ],
+        [
+          "hence",
+          "hence"
+        ],
+        [
+          "spark",
+          "spark"
+        ],
+        [
+          "oxygen",
+          "oxygen"
+        ],
+        [
+          "release",
+          "releases"
+        ],
+        [
+          "fraction",
+          "fraction"
+        ],
+        [
+          "dust",
+          "dust"
+        ]
+      ],
+      "questions": [
+        {
+          "kind": "anaFikir",
+          "text": "What is the passage mainly about?",
+          "options": [
+            "why fine dust in the air can explode and how the risk is reduced",
+            "why flour is no longer produced in modern mills and factories",
+            "how sugar is turned into flour in grain stores and mills",
+            "why solid blocks of flour are more dangerous than dust clouds",
+            "how electrical equipment is used to create useful explosions"
+          ],
+          "answer": 0,
+          "explanation": "Metin havadaki ince tozun neden patlayabildiğini ve riskin nasıl azaltıldığını anlatır."
+        },
+        {
+          "kind": "cikarim",
+          "text": "It can be inferred from the passage that the danger of a dust explosion ___.",
+          "options": [
+            "depends largely on how finely the material is divided",
+            "has completely disappeared thanks to modern rules",
+            "is greater for solid blocks than for fine powders",
+            "exists only in factories that produce sugar",
+            "cannot be reduced by cleaning or sealing equipment"
+          ],
+          "answer": 0,
+          "explanation": "Tanelerin küçük olması geniş yüzey ve hızlı yanma demektir; katı kütle yavaş yanar."
+        },
+        {
+          "kind": "baglam",
+          "text": "The word 'considerable' in the passage is closest in meaning to ___.",
+          "options": [
+            "large",
+            "harmless",
+            "constant",
+            "measured",
+            "unknown"
+          ],
+          "answer": 0,
+          "explanation": "'considerable' önemli ölçüde, büyük demektir.",
+          "word": "considerable"
+        }
+      ]
+    },
+    {
+      "title": "Testing a new battery",
+      "sentences": [
+        [
+          "Before a new battery reaches the market, engineers must find out whether it is safe and how long it will last.",
+          "Yeni bir pil piyasaya çıkmadan önce mühendisler güvenli olup olmadığını ve ne kadar dayanacağını öğrenmek zorundadır."
+        ],
+        [
+          "The tests mainly involve charging and emptying the battery thousands of times.",
+          "Testler esas olarak pilin binlerce kez şarj edilip boşaltılmasını kapsar."
+        ],
+        [
+          "Heat is particularly important, because high temperatures speed up the chemical reactions that wear the battery out.",
+          "Isı özellikle önemlidir, çünkü yüksek sıcaklıklar pili yıpratan kimyasal tepkimeleri hızlandırır."
+        ],
+        [
+          "Although laboratory tests are carefully planned, they cannot copy every situation a user will face.",
+          "Laboratuvar testleri dikkatle planlansa da bir kullanıcının karşılaşacağı her durumu taklit edemez."
+        ],
+        [
+          "Some designs pass every test and nevertheless fail after a year in hot cars.",
+          "Bazı tasarımlar her testi geçer ama yine de sıcak arabalarda bir yıl sonra bozulur."
+        ],
+        [
+          "Engineers therefore also follow batteries in real use; furthermore, a battery may not be sold unless it passes strict fire tests.",
+          "Bu yüzden mühendisler pilleri gerçek kullanımda da izler; üstelik bir pil, katı yangın testlerinden geçmedikçe satılamaz."
+        ]
+      ],
+      "targets": [
+        [
+          "nevertheless",
+          "nevertheless"
+        ],
+        [
+          "furthermore",
+          "furthermore"
+        ],
+        [
+          "therefore",
+          "therefore"
+        ],
+        [
+          "although",
+          "Although"
+        ],
+        [
+          "unless",
+          "unless"
+        ],
+        [
+          "whether",
+          "whether"
+        ],
+        [
+          "mainly",
+          "mainly"
+        ],
+        [
+          "particularly",
+          "particularly"
+        ],
+        [
+          "temperature",
+          "temperatures"
+        ],
+        [
+          "chemical",
+          "chemical"
+        ],
+        [
+          "laboratory",
+          "laboratory"
+        ],
+        [
+          "involve",
+          "involve"
+        ],
+        [
+          "battery",
+          "battery"
+        ]
+      ],
+      "questions": [
+        {
+          "kind": "anaFikir",
+          "text": "What is the passage mainly about?",
+          "options": [
+            "how new batteries are tested and why laboratory tests are not enough",
+            "why batteries last longer in hot cars than in laboratories",
+            "how users charge batteries thousands of times every year",
+            "why fire tests are no longer required for new batteries",
+            "how chemical reactions make batteries stronger over time"
+          ],
+          "answer": 0,
+          "explanation": "Metin yeni pillerin nasıl test edildiğini ve laboratuvar testlerinin neden yetmediğini anlatır."
+        },
+        {
+          "kind": "cikarim",
+          "text": "It can be inferred from the passage that a battery kept in a hot place ___.",
+          "options": [
+            "is likely to wear out faster than one kept cool",
+            "will last longer than laboratory tests predict",
+            "does not need to pass any fire tests",
+            "is charged and emptied fewer times",
+            "slows down its own chemical reactions"
+          ],
+          "answer": 0,
+          "explanation": "Yüksek sıcaklıklar pili yıpratan tepkimeleri hızlandırır."
+        },
+        {
+          "kind": "baglam",
+          "text": "The word 'nevertheless' in the passage is closest in meaning to ___.",
+          "options": [
+            "even so",
+            "as a result",
+            "for example",
+            "in addition",
+            "in short"
+          ],
+          "answer": 0,
+          "explanation": "'nevertheless' yine de, buna rağmen demektir.",
+          "word": "nevertheless"
+        }
+      ]
+    }
+  ]
+}
