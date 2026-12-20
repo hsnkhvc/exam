@@ -102,37 +102,43 @@ jobs:
             -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build | xcbeautify || \
           xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime -configuration Release \
             -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build -quiet
+      - name: Geçici imza (sertifika ve App Store profilleri)
+        if: steps.key.outputs.ready == 'true'
+        env:
+          ASC_KEY_PATH: ${{ runner.temp }}/asc/AuthKey.p8
+        run: python3 ci_scripts/asc_signing.py setup
       - name: Arşivle
         if: steps.key.outputs.ready == 'true'
         run: |
+          set -o pipefail
           xcodebuild archive -project AkademikKelime.xcodeproj -scheme AkademikKelime -configuration Release \
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/AkademikKelime.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey.p8" \
-            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
-            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic \
+            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" \
+            APP_PROFILE_NAME="$APP_PROFILE_NAME" WIDGET_PROFILE_NAME="$WIDGET_PROFILE_NAME" \
+            OTHER_CODE_SIGN_FLAGS="--keychain $RUNNER_TEMP/signing.keychain-db" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" -quiet
       - name: Dışa aktar ve yükle
         if: steps.key.outputs.ready == 'true'
         run: |
-          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0"><dict>
-            <key>method</key><string>app-store-connect</string>
-            <key>destination</key><string>upload</string>
-            <key>signingStyle</key><string>automatic</string>
-            <key>teamID</key><string>$TEAM_ID</string>
-            <key>manageAppVersionAndBuildNumber</key><false/>
-            <key>uploadSymbols</key><true/>
-          </dict></plist>
-          PLIST
+          python3 - <<'PY'
+          import json, os, plistlib
+          tmp = os.environ["RUNNER_TEMP"]
+          opts = {"method": "app-store-connect", "destination": "upload", "signingStyle": "manual",
+                  "teamID": os.environ["TEAM_ID"], "signingCertificate": "Apple Distribution",
+                  "provisioningProfiles": json.load(open(f"{tmp}/profiles.json")),
+                  "manageAppVersionAndBuildNumber": False, "uploadSymbols": True}
+          plistlib.dump(opts, open(f"{tmp}/ExportOptions.plist", "wb"))
+          PY
           xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/AkademikKelime.xcarchive" \
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" -exportPath "$RUNNER_TEMP/export" \
-            -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey.p8" \
             -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
           echo "Yüklendi: sürüm $(/usr/libexec/PlistBuddy -c 'Print :ApplicationProperties:CFBundleShortVersionString' "$RUNNER_TEMP/AkademikKelime.xcarchive/Info.plist") ($BUILD_NUMBER)"
+      - name: Geçici imzayı temizle
+        if: always() && steps.key.outputs.ready == 'true'
+        env:
+          ASC_KEY_PATH: ${{ runner.temp }}/asc/AuthKey.p8
+        run: python3 ci_scripts/asc_signing.py cleanup
       - name: Anahtarı sil
         if: always()
         run: rm -rf "$RUNNER_TEMP/asc"
