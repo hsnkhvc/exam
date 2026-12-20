@@ -217,7 +217,8 @@
         "conduct"
       ],
       "paragraphs": [
-        "sos-p002"
+        "sos-p002",
+        "sos-p004"
       ],
       "rank": 7,
       "approved": false
@@ -593,7 +594,8 @@
         "well-being"
       ],
       "paragraphs": [
-        "sos-p002"
+        "sos-p002",
+        "sos-p005"
       ],
       "rank": 19,
       "approved": false
@@ -662,6 +664,5581 @@
         "sos-p001"
       ],
       "rank": 21,
+      "approved": false
+    },
+    {
+      "id": "sos-0022",
+      "band": "temel",
+      "word": "price",
+      "pos": "noun",
+      "meanings": [
+        "fiyat"
+      ],
+      "patterns": [
+        {
+          "en": "rising prices",
+          "tr": "yükselen fiyatlar"
+        },
+        {
+          "en": "price increase",
+          "tr": "fiyat artışı"
+        }
+      ],
+      "example": {
+        "en": "The price of bread rose sharply last year.",
+        "tr": "Ekmeğin fiyatı geçen yıl keskin biçimde arttı."
+      },
+      "synonyms": [
+        "cost"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 22,
+      "approved": false
+    },
+    {
+      "id": "sos-0023",
+      "band": "temel",
+      "word": "goods",
+      "pos": "noun",
+      "meanings": [
+        "mallar",
+        "ürünler"
+      ],
+      "patterns": [
+        {
+          "en": "goods and services",
+          "tr": "mal ve hizmetler"
+        },
+        {
+          "en": "consumer goods",
+          "tr": "tüketim malları"
+        }
+      ],
+      "example": {
+        "en": "The country exports goods worth billions of dollars.",
+        "tr": "Ülke milyarlarca dolar değerinde mal ihraç ediyor."
+      },
+      "synonyms": [
+        "products"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 23,
+      "approved": false
+    },
+    {
+      "id": "sos-0024",
+      "band": "temel",
+      "word": "factory",
+      "pos": "noun",
+      "meanings": [
+        "fabrika"
+      ],
+      "patterns": [
+        {
+          "en": "factory workers",
+          "tr": "fabrika işçileri"
+        },
+        {
+          "en": "work in a factory",
+          "tr": "fabrikada çalışmak"
+        }
+      ],
+      "example": {
+        "en": "The factory employs over a thousand people.",
+        "tr": "Fabrika bin kişiden fazla insana iş veriyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 24,
+      "approved": false
+    },
+    {
+      "id": "sos-0025",
+      "band": "temel",
+      "word": "wage",
+      "pos": "noun",
+      "meanings": [
+        "ücret",
+        "maaş"
+      ],
+      "patterns": [
+        {
+          "en": "minimum wage",
+          "tr": "asgari ücret"
+        },
+        {
+          "en": "low wages",
+          "tr": "düşük ücretler"
+        }
+      ],
+      "example": {
+        "en": "The government raised the minimum wage.",
+        "tr": "Hükümet asgari ücreti artırdı."
+      },
+      "synonyms": [
+        "pay",
+        "salary"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 25,
+      "approved": false
+    },
+    {
+      "id": "sos-0026",
+      "band": "temel",
+      "word": "shift",
+      "pos": "noun",
+      "meanings": [
+        "vardiya"
+      ],
+      "patterns": [
+        {
+          "en": "night shift",
+          "tr": "gece vardiyası"
+        },
+        {
+          "en": "work long shifts",
+          "tr": "uzun vardiyalarda çalışmak"
+        }
+      ],
+      "example": {
+        "en": "Nurses often work twelve-hour shifts.",
+        "tr": "Hemşireler çoğu zaman on iki saatlik vardiyalarla çalışır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 26,
+      "approved": false
+    },
+    {
+      "id": "sos-0027",
+      "band": "temel",
+      "word": "employ",
+      "pos": "verb",
+      "meanings": [
+        "istihdam etmek",
+        "çalıştırmak"
+      ],
+      "patterns": [
+        {
+          "en": "employ workers",
+          "tr": "işçi çalıştırmak"
+        },
+        {
+          "en": "be employed in",
+          "tr": "...de çalışmak"
+        }
+      ],
+      "example": {
+        "en": "Small businesses employ most of the workforce.",
+        "tr": "İşgücünün çoğunu küçük işletmeler istihdam eder."
+      },
+      "synonyms": [
+        "hire"
+      ],
+      "paragraphs": [],
+      "rank": 27,
+      "approved": false
+    },
+    {
+      "id": "sos-0028",
+      "band": "temel",
+      "word": "length",
+      "pos": "noun",
+      "meanings": [
+        "uzunluk",
+        "süre"
+      ],
+      "patterns": [
+        {
+          "en": "the length of",
+          "tr": "...in uzunluğu"
+        },
+        {
+          "en": "at length",
+          "tr": "uzun uzun"
+        }
+      ],
+      "example": {
+        "en": "The length of the working week has fallen over the last century.",
+        "tr": "Haftalık çalışma süresi geçen yüzyılda azaldı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 28,
+      "approved": false
+    },
+    {
+      "id": "sos-0029",
+      "band": "temel",
+      "word": "incorrect",
+      "pos": "adjective",
+      "meanings": [
+        "yanlış"
+      ],
+      "patterns": [
+        {
+          "en": "incorrect answer",
+          "tr": "yanlış yanıt"
+        },
+        {
+          "en": "incorrect information",
+          "tr": "yanlış bilgi"
+        }
+      ],
+      "example": {
+        "en": "Many people repeat incorrect information they read online.",
+        "tr": "Birçok kişi internette okuduğu yanlış bilgileri tekrarlıyor."
+      },
+      "synonyms": [
+        "wrong"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 29,
+      "approved": false
+    },
+    {
+      "id": "sos-0030",
+      "band": "temel",
+      "word": "accept",
+      "pos": "verb",
+      "meanings": [
+        "kabul etmek"
+      ],
+      "patterns": [
+        {
+          "en": "be accepted by",
+          "tr": "...tarafından kabul edilmek"
+        },
+        {
+          "en": "widely accepted",
+          "tr": "yaygın kabul gören"
+        }
+      ],
+      "example": {
+        "en": "Children want to be accepted by their peers.",
+        "tr": "Çocuklar akranları tarafından kabul edilmek ister."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 30,
+      "approved": false
+    },
+    {
+      "id": "sos-0031",
+      "band": "temel",
+      "word": "disagree",
+      "pos": "verb",
+      "meanings": [
+        "katılmamak",
+        "aynı fikirde olmamak"
+      ],
+      "patterns": [
+        {
+          "en": "disagree with",
+          "tr": "...e katılmamak"
+        },
+        {
+          "en": "strongly disagree",
+          "tr": "kesinlikle katılmamak"
+        }
+      ],
+      "example": {
+        "en": "Historians disagree about the causes of the war.",
+        "tr": "Tarihçiler savaşın nedenleri konusunda aynı fikirde değil."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 31,
+      "approved": false
+    },
+    {
+      "id": "sos-0032",
+      "band": "temel",
+      "word": "citizen",
+      "pos": "noun",
+      "meanings": [
+        "vatandaş",
+        "yurttaş"
+      ],
+      "patterns": [
+        {
+          "en": "ordinary citizens",
+          "tr": "sıradan vatandaşlar"
+        },
+        {
+          "en": "citizen rights",
+          "tr": "yurttaşlık hakları"
+        }
+      ],
+      "example": {
+        "en": "Every citizen has the right to vote.",
+        "tr": "Her vatandaşın oy kullanma hakkı vardır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 32,
+      "approved": false
+    },
+    {
+      "id": "sos-0033",
+      "band": "temel",
+      "word": "election",
+      "pos": "noun",
+      "meanings": [
+        "seçim"
+      ],
+      "patterns": [
+        {
+          "en": "general election",
+          "tr": "genel seçim"
+        },
+        {
+          "en": "win an election",
+          "tr": "seçim kazanmak"
+        }
+      ],
+      "example": {
+        "en": "The election will be held in June.",
+        "tr": "Seçim haziranda yapılacak."
+      },
+      "synonyms": [
+        "vote",
+        "poll"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 33,
+      "approved": false
+    },
+    {
+      "id": "sos-0034",
+      "band": "temel",
+      "word": "voter",
+      "pos": "noun",
+      "meanings": [
+        "seçmen"
+      ],
+      "patterns": [
+        {
+          "en": "young voters",
+          "tr": "genç seçmenler"
+        },
+        {
+          "en": "voter turnout",
+          "tr": "seçmen katılımı"
+        }
+      ],
+      "example": {
+        "en": "Young voters are more likely to use social media for news.",
+        "tr": "Genç seçmenlerin haber için sosyal medyayı kullanma olasılığı daha yüksek."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 34,
+      "approved": false
+    },
+    {
+      "id": "sos-0035",
+      "band": "temel",
+      "word": "trust",
+      "pos": "noun",
+      "meanings": [
+        "güven"
+      ],
+      "patterns": [
+        {
+          "en": "trust in",
+          "tr": "...e güven"
+        },
+        {
+          "en": "lose trust",
+          "tr": "güveni yitirmek"
+        }
+      ],
+      "example": {
+        "en": "Public trust in the media has declined.",
+        "tr": "Medyaya duyulan kamu güveni azaldı."
+      },
+      "synonyms": [
+        "confidence"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 35,
+      "approved": false
+    },
+    {
+      "id": "sos-0036",
+      "band": "temel",
+      "word": "protest",
+      "pos": "noun",
+      "meanings": [
+        "protesto",
+        "gösteri"
+      ],
+      "patterns": [
+        {
+          "en": "peaceful protest",
+          "tr": "barışçıl protesto"
+        },
+        {
+          "en": "in protest against",
+          "tr": "...i protesto etmek için"
+        }
+      ],
+      "example": {
+        "en": "Thousands joined the protest against the new law.",
+        "tr": "Binlerce kişi yeni yasaya karşı düzenlenen protestoya katıldı."
+      },
+      "synonyms": [
+        "demonstration"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 36,
+      "approved": false
+    },
+    {
+      "id": "sos-0037",
+      "band": "temel",
+      "word": "confuse",
+      "pos": "verb",
+      "meanings": [
+        "kafasını karıştırmak",
+        "karıştırmak"
+      ],
+      "patterns": [
+        {
+          "en": "confuse A with B",
+          "tr": "A'yı B ile karıştırmak"
+        },
+        {
+          "en": "be confused by",
+          "tr": "...den kafası karışmak"
+        }
+      ],
+      "example": {
+        "en": "Too many choices can confuse consumers.",
+        "tr": "Çok fazla seçenek tüketicilerin kafasını karıştırabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 37,
+      "approved": false
+    },
+    {
+      "id": "sos-0038",
+      "band": "temel",
+      "word": "vocabulary",
+      "pos": "noun",
+      "meanings": [
+        "sözcük dağarcığı",
+        "kelime hazinesi"
+      ],
+      "patterns": [
+        {
+          "en": "a wide vocabulary",
+          "tr": "geniş bir sözcük dağarcığı"
+        },
+        {
+          "en": "vocabulary size",
+          "tr": "sözcük dağarcığı büyüklüğü"
+        }
+      ],
+      "example": {
+        "en": "Reading every day helps children build their vocabulary.",
+        "tr": "Her gün okumak çocukların sözcük dağarcığını geliştirmesine yardım eder."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 38,
+      "approved": false
+    },
+    {
+      "id": "sos-0039",
+      "band": "temel",
+      "word": "advantage",
+      "pos": "noun",
+      "meanings": [
+        "avantaj",
+        "üstünlük"
+      ],
+      "patterns": [
+        {
+          "en": "take advantage of",
+          "tr": "...den yararlanmak"
+        },
+        {
+          "en": "a clear advantage",
+          "tr": "açık bir üstünlük"
+        }
+      ],
+      "example": {
+        "en": "Speaking two languages can be an advantage in the job market.",
+        "tr": "İki dil konuşmak iş piyasasında bir avantaj olabilir."
+      },
+      "synonyms": [
+        "benefit"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 39,
+      "approved": false
+    },
+    {
+      "id": "sos-0040",
+      "band": "temel",
+      "word": "attention",
+      "pos": "noun",
+      "meanings": [
+        "dikkat"
+      ],
+      "patterns": [
+        {
+          "en": "pay attention to",
+          "tr": "...e dikkat etmek"
+        },
+        {
+          "en": "attention span",
+          "tr": "dikkat süresi"
+        }
+      ],
+      "example": {
+        "en": "Advertisers compete for our attention.",
+        "tr": "Reklamcılar dikkatimizi çekmek için yarışır."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 40,
+      "approved": false
+    },
+    {
+      "id": "sos-0041",
+      "band": "akademik",
+      "word": "economist",
+      "pos": "noun",
+      "meanings": [
+        "iktisatçı",
+        "ekonomist"
+      ],
+      "patterns": [
+        {
+          "en": "leading economists",
+          "tr": "önde gelen iktisatçılar"
+        },
+        {
+          "en": "economists predict",
+          "tr": "iktisatçılar öngörüyor"
+        }
+      ],
+      "example": {
+        "en": "Most economists expect growth to slow next year.",
+        "tr": "İktisatçıların çoğu gelecek yıl büyümenin yavaşlamasını bekliyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003",
+        "sos-p012"
+      ],
+      "rank": 41,
+      "approved": false
+    },
+    {
+      "id": "sos-0042",
+      "band": "akademik",
+      "word": "distinguish",
+      "pos": "verb",
+      "meanings": [
+        "ayırt etmek"
+      ],
+      "patterns": [
+        {
+          "en": "distinguish between",
+          "tr": "...arasında ayrım yapmak"
+        },
+        {
+          "en": "distinguish A from B",
+          "tr": "A'yı B'den ayırt etmek"
+        }
+      ],
+      "example": {
+        "en": "Young children cannot always distinguish fantasy from reality.",
+        "tr": "Küçük çocuklar hayal ile gerçeği her zaman ayırt edemez."
+      },
+      "synonyms": [
+        "differentiate"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 42,
+      "approved": false
+    },
+    {
+      "id": "sos-0043",
+      "band": "akademik",
+      "word": "consumer",
+      "pos": "noun",
+      "meanings": [
+        "tüketici"
+      ],
+      "patterns": [
+        {
+          "en": "consumer spending",
+          "tr": "tüketici harcaması"
+        },
+        {
+          "en": "consumer behaviour",
+          "tr": "tüketici davranışı"
+        }
+      ],
+      "example": {
+        "en": "Consumer spending fell during the crisis.",
+        "tr": "Kriz sırasında tüketici harcaması düştü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 43,
+      "approved": false
+    },
+    {
+      "id": "sos-0044",
+      "band": "akademik",
+      "word": "economy",
+      "pos": "noun",
+      "meanings": [
+        "ekonomi"
+      ],
+      "patterns": [
+        {
+          "en": "the global economy",
+          "tr": "küresel ekonomi"
+        },
+        {
+          "en": "a growing economy",
+          "tr": "büyüyen bir ekonomi"
+        }
+      ],
+      "example": {
+        "en": "Tourism is important for the local economy.",
+        "tr": "Turizm yerel ekonomi için önemlidir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 44,
+      "approved": false
+    },
+    {
+      "id": "sos-0045",
+      "band": "akademik",
+      "word": "arise",
+      "pos": "verb",
+      "meanings": [
+        "ortaya çıkmak",
+        "doğmak"
+      ],
+      "patterns": [
+        {
+          "en": "problems arise",
+          "tr": "sorunlar ortaya çıkar"
+        },
+        {
+          "en": "arise from",
+          "tr": "...den kaynaklanmak"
+        }
+      ],
+      "example": {
+        "en": "Conflicts often arise from competition for resources.",
+        "tr": "Çatışmalar çoğu zaman kaynaklar için rekabetten doğar."
+      },
+      "synonyms": [
+        "emerge"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 45,
+      "approved": false
+    },
+    {
+      "id": "sos-0046",
+      "band": "akademik",
+      "word": "borrowing",
+      "pos": "noun",
+      "meanings": [
+        "borçlanma"
+      ],
+      "patterns": [
+        {
+          "en": "government borrowing",
+          "tr": "kamu borçlanması"
+        },
+        {
+          "en": "the cost of borrowing",
+          "tr": "borçlanma maliyeti"
+        }
+      ],
+      "example": {
+        "en": "Low interest rates encourage borrowing.",
+        "tr": "Düşük faiz oranları borçlanmayı teşvik eder."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 46,
+      "approved": false
+    },
+    {
+      "id": "sos-0047",
+      "band": "akademik",
+      "word": "influence",
+      "pos": "verb",
+      "meanings": [
+        "etkilemek"
+      ],
+      "patterns": [
+        {
+          "en": "strongly influence",
+          "tr": "güçlü biçimde etkilemek"
+        },
+        {
+          "en": "be influenced by",
+          "tr": "...den etkilenmek"
+        }
+      ],
+      "example": {
+        "en": "Parents influence their children's attitudes to money.",
+        "tr": "Ebeveynler çocuklarının paraya karşı tutumlarını etkiler."
+      },
+      "synonyms": [
+        "affect",
+        "shape"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 47,
+      "approved": false
+    },
+    {
+      "id": "sos-0048",
+      "band": "akademik",
+      "word": "participant",
+      "pos": "noun",
+      "meanings": [
+        "katılımcı"
+      ],
+      "patterns": [
+        {
+          "en": "study participants",
+          "tr": "çalışma katılımcıları"
+        },
+        {
+          "en": "active participant",
+          "tr": "etkin katılımcı"
+        }
+      ],
+      "example": {
+        "en": "Each participant completed a short questionnaire.",
+        "tr": "Her katılımcı kısa bir anket doldurdu."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 48,
+      "approved": false
+    },
+    {
+      "id": "sos-0049",
+      "band": "akademik",
+      "word": "obviously",
+      "pos": "adverb",
+      "meanings": [
+        "açıkça",
+        "belli ki"
+      ],
+      "patterns": [
+        {
+          "en": "obviously wrong",
+          "tr": "açıkça yanlış"
+        },
+        {
+          "en": "quite obviously",
+          "tr": "apaçık"
+        }
+      ],
+      "example": {
+        "en": "The answer was obviously wrong, yet many people accepted it.",
+        "tr": "Yanıt açıkça yanlıştı, ama pek çok kişi onu kabul etti."
+      },
+      "synonyms": [
+        "clearly"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 49,
+      "approved": false
+    },
+    {
+      "id": "sos-0050",
+      "band": "akademik",
+      "word": "majority",
+      "pos": "noun",
+      "meanings": [
+        "çoğunluk"
+      ],
+      "patterns": [
+        {
+          "en": "the vast majority",
+          "tr": "büyük çoğunluk"
+        },
+        {
+          "en": "majority vote",
+          "tr": "oy çokluğu"
+        }
+      ],
+      "example": {
+        "en": "The majority of respondents supported the policy.",
+        "tr": "Yanıt verenlerin çoğunluğu politikayı destekledi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 50,
+      "approved": false
+    },
+    {
+      "id": "sos-0051",
+      "band": "akademik",
+      "word": "psychologist",
+      "pos": "noun",
+      "meanings": [
+        "psikolog"
+      ],
+      "patterns": [
+        {
+          "en": "social psychologist",
+          "tr": "sosyal psikolog"
+        },
+        {
+          "en": "child psychologist",
+          "tr": "çocuk psikoloğu"
+        }
+      ],
+      "example": {
+        "en": "A psychologist studied how stress affects decision-making.",
+        "tr": "Bir psikolog stresin karar vermeyi nasıl etkilediğini inceledi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 51,
+      "approved": false
+    },
+    {
+      "id": "sos-0052",
+      "band": "akademik",
+      "word": "tendency",
+      "pos": "noun",
+      "meanings": [
+        "eğilim"
+      ],
+      "patterns": [
+        {
+          "en": "a tendency to",
+          "tr": "...me eğilimi"
+        },
+        {
+          "en": "a growing tendency",
+          "tr": "artan bir eğilim"
+        }
+      ],
+      "example": {
+        "en": "There is a tendency to remember good news less than bad news.",
+        "tr": "İyi haberleri kötü haberlerden daha az hatırlama eğilimi vardır."
+      },
+      "synonyms": [
+        "inclination"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 52,
+      "approved": false
+    },
+    {
+      "id": "sos-0053",
+      "band": "akademik",
+      "word": "openly",
+      "pos": "adverb",
+      "meanings": [
+        "açıkça",
+        "açık açık"
+      ],
+      "patterns": [
+        {
+          "en": "openly criticise",
+          "tr": "açıkça eleştirmek"
+        },
+        {
+          "en": "speak openly",
+          "tr": "açık konuşmak"
+        }
+      ],
+      "example": {
+        "en": "Few employees were willing to speak openly about the problem.",
+        "tr": "Pek az çalışan sorun hakkında açıkça konuşmaya istekliydi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 53,
+      "approved": false
+    },
+    {
+      "id": "sos-0054",
+      "band": "akademik",
+      "word": "assume",
+      "pos": "verb",
+      "meanings": [
+        "varsaymak"
+      ],
+      "patterns": [
+        {
+          "en": "assume that",
+          "tr": "...i varsaymak"
+        },
+        {
+          "en": "it is assumed that",
+          "tr": "...varsayılır"
+        }
+      ],
+      "example": {
+        "en": "Economists often assume that people act rationally.",
+        "tr": "İktisatçılar çoğu zaman insanların akılcı davrandığını varsayar."
+      },
+      "synonyms": [
+        "suppose"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 54,
+      "approved": false
+    },
+    {
+      "id": "sos-0055",
+      "band": "akademik",
+      "word": "revolution",
+      "pos": "noun",
+      "meanings": [
+        "devrim"
+      ],
+      "patterns": [
+        {
+          "en": "the Industrial Revolution",
+          "tr": "Sanayi Devrimi"
+        },
+        {
+          "en": "a political revolution",
+          "tr": "siyasi bir devrim"
+        }
+      ],
+      "example": {
+        "en": "The internet caused a revolution in communication.",
+        "tr": "İnternet iletişimde bir devrime yol açtı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 55,
+      "approved": false
+    },
+    {
+      "id": "sos-0056",
+      "band": "akademik",
+      "word": "transform",
+      "pos": "verb",
+      "meanings": [
+        "dönüştürmek",
+        "köklü biçimde değiştirmek"
+      ],
+      "patterns": [
+        {
+          "en": "transform society",
+          "tr": "toplumu dönüştürmek"
+        },
+        {
+          "en": "be transformed into",
+          "tr": "...e dönüştürülmek"
+        }
+      ],
+      "example": {
+        "en": "Smartphones have transformed the way we shop.",
+        "tr": "Akıllı telefonlar alışveriş biçimimizi köklü biçimde değiştirdi."
+      },
+      "synonyms": [
+        "change",
+        "alter"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 56,
+      "approved": false
+    },
+    {
+      "id": "sos-0057",
+      "band": "akademik",
+      "word": "manufacture",
+      "pos": "verb",
+      "meanings": [
+        "üretmek",
+        "imal etmek"
+      ],
+      "patterns": [
+        {
+          "en": "manufacture goods",
+          "tr": "mal üretmek"
+        },
+        {
+          "en": "be manufactured in",
+          "tr": "...de üretilmek"
+        }
+      ],
+      "example": {
+        "en": "Most of the world's toys are manufactured in Asia.",
+        "tr": "Dünyadaki oyuncakların çoğu Asya'da üretiliyor."
+      },
+      "synonyms": [
+        "produce",
+        "make"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 57,
+      "approved": false
+    },
+    {
+      "id": "sos-0058",
+      "band": "akademik",
+      "word": "rural",
+      "pos": "adjective",
+      "meanings": [
+        "kırsal"
+      ],
+      "patterns": [
+        {
+          "en": "rural areas",
+          "tr": "kırsal bölgeler"
+        },
+        {
+          "en": "rural population",
+          "tr": "kırsal nüfus"
+        }
+      ],
+      "example": {
+        "en": "Many young people leave rural areas to find work.",
+        "tr": "Birçok genç iş bulmak için kırsal bölgelerden ayrılıyor."
+      },
+      "synonyms": [
+        "country"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 58,
+      "approved": false
+    },
+    {
+      "id": "sos-0059",
+      "band": "akademik",
+      "word": "migrate",
+      "pos": "verb",
+      "meanings": [
+        "göç etmek"
+      ],
+      "patterns": [
+        {
+          "en": "migrate to",
+          "tr": "...e göç etmek"
+        },
+        {
+          "en": "migrate in search of work",
+          "tr": "iş aramak için göç etmek"
+        }
+      ],
+      "example": {
+        "en": "Millions of people migrate to cities every year.",
+        "tr": "Her yıl milyonlarca insan kentlere göç ediyor."
+      },
+      "synonyms": [
+        "move"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 59,
+      "approved": false
+    },
+    {
+      "id": "sos-0060",
+      "band": "akademik",
+      "word": "employment",
+      "pos": "noun",
+      "meanings": [
+        "istihdam",
+        "iş"
+      ],
+      "patterns": [
+        {
+          "en": "full employment",
+          "tr": "tam istihdam"
+        },
+        {
+          "en": "employment rate",
+          "tr": "istihdam oranı"
+        }
+      ],
+      "example": {
+        "en": "The new factory will create employment for the region.",
+        "tr": "Yeni fabrika bölgeye istihdam yaratacak."
+      },
+      "synonyms": [
+        "work",
+        "jobs"
+      ],
+      "paragraphs": [
+        "sos-p005",
+        "sos-p012"
+      ],
+      "rank": 60,
+      "approved": false
+    },
+    {
+      "id": "sos-0061",
+      "band": "akademik",
+      "word": "harsh",
+      "pos": "adjective",
+      "meanings": [
+        "ağır",
+        "sert"
+      ],
+      "patterns": [
+        {
+          "en": "harsh conditions",
+          "tr": "ağır koşullar"
+        },
+        {
+          "en": "harsh criticism",
+          "tr": "sert eleştiri"
+        }
+      ],
+      "example": {
+        "en": "Miners worked in harsh conditions.",
+        "tr": "Madenciler ağır koşullarda çalıştı."
+      },
+      "synonyms": [
+        "severe",
+        "tough"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 61,
+      "approved": false
+    },
+    {
+      "id": "sos-0062",
+      "band": "alan",
+      "word": "trade union",
+      "pos": "noun",
+      "meanings": [
+        "sendika"
+      ],
+      "patterns": [
+        {
+          "en": "join a trade union",
+          "tr": "sendikaya katılmak"
+        },
+        {
+          "en": "trade union members",
+          "tr": "sendika üyeleri"
+        }
+      ],
+      "example": {
+        "en": "The trade union negotiated a pay rise for its members.",
+        "tr": "Sendika üyeleri için ücret artışı müzakere etti."
+      },
+      "synonyms": [
+        "labour union"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 62,
+      "approved": false
+    },
+    {
+      "id": "sos-0063",
+      "band": "akademik",
+      "word": "demand",
+      "pos": "verb",
+      "meanings": [
+        "talep etmek",
+        "istemek"
+      ],
+      "patterns": [
+        {
+          "en": "demand better pay",
+          "tr": "daha iyi ücret talep etmek"
+        },
+        {
+          "en": "demand that",
+          "tr": "...i talep etmek"
+        }
+      ],
+      "example": {
+        "en": "Students demanded lower tuition fees.",
+        "tr": "Öğrenciler daha düşük harç talep etti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 63,
+      "approved": false
+    },
+    {
+      "id": "sos-0064",
+      "band": "akademik",
+      "word": "regulate",
+      "pos": "verb",
+      "meanings": [
+        "düzenlemek",
+        "denetlemek"
+      ],
+      "patterns": [
+        {
+          "en": "regulate the market",
+          "tr": "piyasayı düzenlemek"
+        },
+        {
+          "en": "strictly regulated",
+          "tr": "sıkı denetlenen"
+        }
+      ],
+      "example": {
+        "en": "The government regulates the price of electricity.",
+        "tr": "Hükümet elektrik fiyatını düzenler."
+      },
+      "synonyms": [
+        "control"
+      ],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 64,
+      "approved": false
+    },
+    {
+      "id": "sos-0065",
+      "band": "alan",
+      "word": "labour",
+      "pos": "noun",
+      "meanings": [
+        "emek",
+        "işgücü"
+      ],
+      "patterns": [
+        {
+          "en": "child labour",
+          "tr": "çocuk işçiliği"
+        },
+        {
+          "en": "labour market",
+          "tr": "işgücü piyasası"
+        }
+      ],
+      "example": {
+        "en": "Child labour is still common in some countries.",
+        "tr": "Çocuk işçiliği bazı ülkelerde hâlâ yaygın."
+      },
+      "synonyms": [
+        "work"
+      ],
+      "paragraphs": [
+        "sos-p005",
+        "sos-p008"
+      ],
+      "rank": 65,
+      "approved": false
+    },
+    {
+      "id": "sos-0066",
+      "band": "akademik",
+      "word": "reform",
+      "pos": "noun",
+      "meanings": [
+        "reform",
+        "iyileştirme"
+      ],
+      "patterns": [
+        {
+          "en": "economic reform",
+          "tr": "ekonomik reform"
+        },
+        {
+          "en": "education reform",
+          "tr": "eğitim reformu"
+        }
+      ],
+      "example": {
+        "en": "The government announced a major reform of the tax system.",
+        "tr": "Hükümet vergi sisteminde büyük bir reform açıkladı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p005"
+      ],
+      "rank": 66,
+      "approved": false
+    },
+    {
+      "id": "sos-0067",
+      "band": "akademik",
+      "word": "foundation",
+      "pos": "noun",
+      "meanings": [
+        "temel",
+        "vakıf"
+      ],
+      "patterns": [
+        {
+          "en": "lay the foundations",
+          "tr": "temelleri atmak"
+        },
+        {
+          "en": "the foundation of",
+          "tr": "...in temeli"
+        }
+      ],
+      "example": {
+        "en": "Trust is the foundation of any healthy society.",
+        "tr": "Güven her sağlıklı toplumun temelidir."
+      },
+      "synonyms": [
+        "basis"
+      ],
+      "paragraphs": [],
+      "rank": 67,
+      "approved": false
+    },
+    {
+      "id": "sos-0068",
+      "band": "akademik",
+      "word": "democracy",
+      "pos": "noun",
+      "meanings": [
+        "demokrasi"
+      ],
+      "patterns": [
+        {
+          "en": "parliamentary democracy",
+          "tr": "parlamenter demokrasi"
+        },
+        {
+          "en": "a stable democracy",
+          "tr": "istikrarlı bir demokrasi"
+        }
+      ],
+      "example": {
+        "en": "A free press is essential to democracy.",
+        "tr": "Özgür basın demokrasi için vazgeçilmezdir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 68,
+      "approved": false
+    },
+    {
+      "id": "sos-0069",
+      "band": "akademik",
+      "word": "political",
+      "pos": "adjective",
+      "meanings": [
+        "siyasi",
+        "politik"
+      ],
+      "patterns": [
+        {
+          "en": "political party",
+          "tr": "siyasi parti"
+        },
+        {
+          "en": "political participation",
+          "tr": "siyasi katılım"
+        }
+      ],
+      "example": {
+        "en": "Political parties use social media to reach young people.",
+        "tr": "Siyasi partiler gençlere ulaşmak için sosyal medyayı kullanıyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 69,
+      "approved": false
+    },
+    {
+      "id": "sos-0070",
+      "band": "akademik",
+      "word": "propose",
+      "pos": "verb",
+      "meanings": [
+        "önermek",
+        "ileri sürmek"
+      ],
+      "patterns": [
+        {
+          "en": "propose a theory",
+          "tr": "bir kuram ileri sürmek"
+        },
+        {
+          "en": "proposed changes",
+          "tr": "önerilen değişiklikler"
+        }
+      ],
+      "example": {
+        "en": "The committee proposed several changes to the law.",
+        "tr": "Komite yasada birkaç değişiklik önerdi."
+      },
+      "synonyms": [
+        "suggest",
+        "put forward"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 70,
+      "approved": false
+    },
+    {
+      "id": "sos-0071",
+      "band": "akademik",
+      "word": "institution",
+      "pos": "noun",
+      "meanings": [
+        "kurum"
+      ],
+      "patterns": [
+        {
+          "en": "public institutions",
+          "tr": "kamu kurumları"
+        },
+        {
+          "en": "financial institutions",
+          "tr": "finans kurumları"
+        }
+      ],
+      "example": {
+        "en": "Universities are among the oldest institutions in Europe.",
+        "tr": "Üniversiteler Avrupa'nın en eski kurumları arasındadır."
+      },
+      "synonyms": [
+        "organisation"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 71,
+      "approved": false
+    },
+    {
+      "id": "sos-0072",
+      "band": "akademik",
+      "word": "participate",
+      "pos": "verb",
+      "meanings": [
+        "katılmak"
+      ],
+      "patterns": [
+        {
+          "en": "participate in",
+          "tr": "...e katılmak"
+        },
+        {
+          "en": "actively participate",
+          "tr": "etkin biçimde katılmak"
+        }
+      ],
+      "example": {
+        "en": "Women increasingly participate in the labour market.",
+        "tr": "Kadınlar giderek daha fazla işgücü piyasasına katılıyor."
+      },
+      "synonyms": [
+        "take part"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 72,
+      "approved": false
+    },
+    {
+      "id": "sos-0073",
+      "band": "akademik",
+      "word": "engagement",
+      "pos": "noun",
+      "meanings": [
+        "katılım",
+        "bağlılık"
+      ],
+      "patterns": [
+        {
+          "en": "civic engagement",
+          "tr": "toplumsal katılım"
+        },
+        {
+          "en": "political engagement",
+          "tr": "siyasi katılım"
+        }
+      ],
+      "example": {
+        "en": "Volunteering is one form of civic engagement.",
+        "tr": "Gönüllülük toplumsal katılımın bir biçimidir."
+      },
+      "synonyms": [
+        "involvement"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 73,
+      "approved": false
+    },
+    {
+      "id": "sos-0074",
+      "band": "akademik",
+      "word": "campaign",
+      "pos": "noun",
+      "meanings": [
+        "kampanya"
+      ],
+      "patterns": [
+        {
+          "en": "election campaign",
+          "tr": "seçim kampanyası"
+        },
+        {
+          "en": "launch a campaign",
+          "tr": "kampanya başlatmak"
+        }
+      ],
+      "example": {
+        "en": "The campaign aimed to reduce smoking among teenagers.",
+        "tr": "Kampanya gençler arasında sigara içmeyi azaltmayı amaçlıyordu."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 74,
+      "approved": false
+    },
+    {
+      "id": "sos-0075",
+      "band": "alan",
+      "word": "turnout",
+      "pos": "noun",
+      "meanings": [
+        "katılım oranı"
+      ],
+      "patterns": [
+        {
+          "en": "voter turnout",
+          "tr": "seçmen katılımı"
+        },
+        {
+          "en": "low turnout",
+          "tr": "düşük katılım"
+        }
+      ],
+      "example": {
+        "en": "Turnout was higher than in the previous election.",
+        "tr": "Katılım oranı önceki seçimdekinden yüksekti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 75,
+      "approved": false
+    },
+    {
+      "id": "sos-0076",
+      "band": "akademik",
+      "word": "compulsory",
+      "pos": "adjective",
+      "meanings": [
+        "zorunlu"
+      ],
+      "patterns": [
+        {
+          "en": "compulsory education",
+          "tr": "zorunlu eğitim"
+        },
+        {
+          "en": "make compulsory",
+          "tr": "zorunlu kılmak"
+        }
+      ],
+      "example": {
+        "en": "Education is compulsory until the age of eighteen.",
+        "tr": "Eğitim on sekiz yaşına kadar zorunludur."
+      },
+      "synonyms": [
+        "mandatory",
+        "obligatory"
+      ],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 76,
+      "approved": false
+    },
+    {
+      "id": "sos-0077",
+      "band": "akademik",
+      "word": "registration",
+      "pos": "noun",
+      "meanings": [
+        "kayıt"
+      ],
+      "patterns": [
+        {
+          "en": "voter registration",
+          "tr": "seçmen kaydı"
+        },
+        {
+          "en": "registration form",
+          "tr": "kayıt formu"
+        }
+      ],
+      "example": {
+        "en": "Online registration has made it easier to vote.",
+        "tr": "Çevrimiçi kayıt oy kullanmayı kolaylaştırdı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p006"
+      ],
+      "rank": 77,
+      "approved": false
+    },
+    {
+      "id": "sos-0078",
+      "band": "alan",
+      "word": "bilingualism",
+      "pos": "noun",
+      "meanings": [
+        "iki dillilik"
+      ],
+      "patterns": [
+        {
+          "en": "early bilingualism",
+          "tr": "erken iki dillilik"
+        },
+        {
+          "en": "the benefits of bilingualism",
+          "tr": "iki dilliliğin yararları"
+        }
+      ],
+      "example": {
+        "en": "Bilingualism is the norm in many parts of the world.",
+        "tr": "İki dillilik dünyanın birçok yerinde olağandır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 78,
+      "approved": false
+    },
+    {
+      "id": "sos-0079",
+      "band": "akademik",
+      "word": "delay",
+      "pos": "verb",
+      "meanings": [
+        "geciktirmek",
+        "ertelemek"
+      ],
+      "patterns": [
+        {
+          "en": "delay a decision",
+          "tr": "kararı ertelemek"
+        },
+        {
+          "en": "be delayed by",
+          "tr": "...yüzünden gecikmek"
+        }
+      ],
+      "example": {
+        "en": "Many couples delay having children for economic reasons.",
+        "tr": "Birçok çift ekonomik nedenlerle çocuk sahibi olmayı erteliyor."
+      },
+      "synonyms": [
+        "postpone"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 79,
+      "approved": false
+    },
+    {
+      "id": "sos-0080",
+      "band": "akademik",
+      "word": "development",
+      "pos": "noun",
+      "meanings": [
+        "gelişim",
+        "kalkınma"
+      ],
+      "patterns": [
+        {
+          "en": "child development",
+          "tr": "çocuk gelişimi"
+        },
+        {
+          "en": "economic development",
+          "tr": "ekonomik kalkınma"
+        }
+      ],
+      "example": {
+        "en": "Play is essential for child development.",
+        "tr": "Oyun çocuk gelişimi için vazgeçilmezdir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 80,
+      "approved": false
+    },
+    {
+      "id": "sos-0081",
+      "band": "akademik",
+      "word": "capable",
+      "pos": "adjective",
+      "meanings": [
+        "yetenekli",
+        "muktedir"
+      ],
+      "patterns": [
+        {
+          "en": "capable of",
+          "tr": "...e muktedir"
+        },
+        {
+          "en": "highly capable",
+          "tr": "son derece yetenekli"
+        }
+      ],
+      "example": {
+        "en": "Infants are capable of recognising their mother's voice.",
+        "tr": "Bebekler annelerinin sesini tanıyabilecek yetenektedir."
+      },
+      "synonyms": [
+        "able"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 81,
+      "approved": false
+    },
+    {
+      "id": "sos-0082",
+      "band": "akademik",
+      "word": "acquire",
+      "pos": "verb",
+      "meanings": [
+        "edinmek",
+        "kazanmak"
+      ],
+      "patterns": [
+        {
+          "en": "acquire a language",
+          "tr": "bir dil edinmek"
+        },
+        {
+          "en": "acquire skills",
+          "tr": "beceri kazanmak"
+        }
+      ],
+      "example": {
+        "en": "Children acquire their first language without formal teaching.",
+        "tr": "Çocuklar ana dillerini resmî öğretim olmadan edinir."
+      },
+      "synonyms": [
+        "gain",
+        "obtain"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 82,
+      "approved": false
+    },
+    {
+      "id": "sos-0083",
+      "band": "alan",
+      "word": "bilingual",
+      "pos": "adjective",
+      "meanings": [
+        "iki dilli"
+      ],
+      "patterns": [
+        {
+          "en": "bilingual children",
+          "tr": "iki dilli çocuklar"
+        },
+        {
+          "en": "bilingual education",
+          "tr": "iki dilli eğitim"
+        }
+      ],
+      "example": {
+        "en": "The school offers bilingual education in English and Turkish.",
+        "tr": "Okul İngilizce ve Türkçe iki dilli eğitim sunuyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 83,
+      "approved": false
+    },
+    {
+      "id": "sos-0084",
+      "band": "akademik",
+      "word": "initially",
+      "pos": "adverb",
+      "meanings": [
+        "başlangıçta"
+      ],
+      "patterns": [
+        {
+          "en": "initially planned",
+          "tr": "başlangıçta planlanan"
+        },
+        {
+          "en": "initially reluctant",
+          "tr": "başlangıçta isteksiz"
+        }
+      ],
+      "example": {
+        "en": "The policy was initially popular but later lost support.",
+        "tr": "Politika başlangıçta popülerdi ama sonra desteğini yitirdi."
+      },
+      "synonyms": [
+        "at first"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 84,
+      "approved": false
+    },
+    {
+      "id": "sos-0085",
+      "band": "alan",
+      "word": "monolingual",
+      "pos": "adjective",
+      "meanings": [
+        "tek dilli"
+      ],
+      "patterns": [
+        {
+          "en": "monolingual speakers",
+          "tr": "tek dilli konuşucular"
+        },
+        {
+          "en": "monolingual dictionary",
+          "tr": "tek dilli sözlük"
+        }
+      ],
+      "example": {
+        "en": "A monolingual dictionary explains words in the same language.",
+        "tr": "Tek dilli sözlük sözcükleri aynı dilde açıklar."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 85,
+      "approved": false
+    },
+    {
+      "id": "sos-0086",
+      "band": "akademik",
+      "word": "cognitive",
+      "pos": "adjective",
+      "meanings": [
+        "bilişsel"
+      ],
+      "patterns": [
+        {
+          "en": "cognitive development",
+          "tr": "bilişsel gelişim"
+        },
+        {
+          "en": "cognitive skills",
+          "tr": "bilişsel beceriler"
+        }
+      ],
+      "example": {
+        "en": "Sleep loss affects cognitive performance.",
+        "tr": "Uykusuzluk bilişsel performansı etkiler."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 86,
+      "approved": false
+    },
+    {
+      "id": "sos-0087",
+      "band": "akademik",
+      "word": "finding",
+      "pos": "noun",
+      "meanings": [
+        "bulgu"
+      ],
+      "patterns": [
+        {
+          "en": "research findings",
+          "tr": "araştırma bulguları"
+        },
+        {
+          "en": "the main finding",
+          "tr": "temel bulgu"
+        }
+      ],
+      "example": {
+        "en": "The main finding of the study was surprising.",
+        "tr": "Çalışmanın temel bulgusu şaşırtıcıydı."
+      },
+      "synonyms": [
+        "result"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 87,
+      "approved": false
+    },
+    {
+      "id": "sos-0088",
+      "band": "akademik",
+      "word": "controversial",
+      "pos": "adjective",
+      "meanings": [
+        "tartışmalı"
+      ],
+      "patterns": [
+        {
+          "en": "a controversial issue",
+          "tr": "tartışmalı bir konu"
+        },
+        {
+          "en": "highly controversial",
+          "tr": "son derece tartışmalı"
+        }
+      ],
+      "example": {
+        "en": "The new tax proved highly controversial.",
+        "tr": "Yeni vergi son derece tartışmalı oldu."
+      },
+      "synonyms": [
+        "disputed"
+      ],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 88,
+      "approved": false
+    },
+    {
+      "id": "sos-0089",
+      "band": "akademik",
+      "word": "exposure",
+      "pos": "noun",
+      "meanings": [
+        "maruz kalma",
+        "temas"
+      ],
+      "patterns": [
+        {
+          "en": "exposure to",
+          "tr": "...e maruz kalma"
+        },
+        {
+          "en": "media exposure",
+          "tr": "medyada yer alma"
+        }
+      ],
+      "example": {
+        "en": "Early exposure to books improves reading skills.",
+        "tr": "Kitaplarla erken temas okuma becerilerini geliştirir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p007"
+      ],
+      "rank": 89,
+      "approved": false
+    },
+    {
+      "id": "sos-0090",
+      "band": "alan",
+      "word": "inflation",
+      "pos": "noun",
+      "meanings": [
+        "enflasyon"
+      ],
+      "patterns": [
+        {
+          "en": "high inflation",
+          "tr": "yüksek enflasyon"
+        },
+        {
+          "en": "the rate of inflation",
+          "tr": "enflasyon oranı"
+        }
+      ],
+      "example": {
+        "en": "High inflation reduces the value of savings.",
+        "tr": "Yüksek enflasyon birikimlerin değerini düşürür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 90,
+      "approved": false
+    },
+    {
+      "id": "sos-0091",
+      "band": "alan",
+      "word": "purchasing power",
+      "pos": "noun",
+      "meanings": [
+        "satın alma gücü"
+      ],
+      "patterns": [
+        {
+          "en": "lose purchasing power",
+          "tr": "satın alma gücünü yitirmek"
+        },
+        {
+          "en": "consumer purchasing power",
+          "tr": "tüketici satın alma gücü"
+        }
+      ],
+      "example": {
+        "en": "Rising prices reduce the purchasing power of wages.",
+        "tr": "Yükselen fiyatlar ücretlerin satın alma gücünü azaltır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 91,
+      "approved": false
+    },
+    {
+      "id": "sos-0092",
+      "band": "alan",
+      "word": "central bank",
+      "pos": "noun",
+      "meanings": [
+        "merkez bankası"
+      ],
+      "patterns": [
+        {
+          "en": "central bank governor",
+          "tr": "merkez bankası başkanı"
+        },
+        {
+          "en": "the central bank raised rates",
+          "tr": "merkez bankası faizi artırdı"
+        }
+      ],
+      "example": {
+        "en": "The central bank controls the supply of money.",
+        "tr": "Merkez bankası para arzını denetler."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 92,
+      "approved": false
+    },
+    {
+      "id": "sos-0093",
+      "band": "alan",
+      "word": "interest rate",
+      "pos": "noun",
+      "meanings": [
+        "faiz oranı"
+      ],
+      "patterns": [
+        {
+          "en": "raise interest rates",
+          "tr": "faiz oranlarını artırmak"
+        },
+        {
+          "en": "low interest rates",
+          "tr": "düşük faiz oranları"
+        }
+      ],
+      "example": {
+        "en": "Higher interest rates make loans more expensive.",
+        "tr": "Daha yüksek faiz oranları kredileri pahalılaştırır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 93,
+      "approved": false
+    },
+    {
+      "id": "sos-0094",
+      "band": "alan",
+      "word": "recession",
+      "pos": "noun",
+      "meanings": [
+        "durgunluk",
+        "resesyon"
+      ],
+      "patterns": [
+        {
+          "en": "enter a recession",
+          "tr": "durgunluğa girmek"
+        },
+        {
+          "en": "deep recession",
+          "tr": "derin durgunluk"
+        }
+      ],
+      "example": {
+        "en": "Unemployment usually rises during a recession.",
+        "tr": "İşsizlik durgunluk döneminde genellikle artar."
+      },
+      "synonyms": [
+        "downturn"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 94,
+      "approved": false
+    },
+    {
+      "id": "sos-0095",
+      "band": "alan",
+      "word": "unemployment",
+      "pos": "noun",
+      "meanings": [
+        "işsizlik"
+      ],
+      "patterns": [
+        {
+          "en": "high unemployment",
+          "tr": "yüksek işsizlik"
+        },
+        {
+          "en": "unemployment rate",
+          "tr": "işsizlik oranı"
+        }
+      ],
+      "example": {
+        "en": "Youth unemployment is a serious problem in many countries.",
+        "tr": "Genç işsizliği birçok ülkede ciddi bir sorundur."
+      },
+      "synonyms": [
+        "joblessness"
+      ],
+      "paragraphs": [
+        "sos-p003"
+      ],
+      "rank": 95,
+      "approved": false
+    },
+    {
+      "id": "sos-0096",
+      "band": "alan",
+      "word": "conformity",
+      "pos": "noun",
+      "meanings": [
+        "uyma",
+        "uyum"
+      ],
+      "patterns": [
+        {
+          "en": "social conformity",
+          "tr": "toplumsal uyma"
+        },
+        {
+          "en": "pressure towards conformity",
+          "tr": "uyma baskısı"
+        }
+      ],
+      "example": {
+        "en": "Conformity can help groups work together smoothly.",
+        "tr": "Uyma, grupların sorunsuz birlikte çalışmasına yardım edebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 96,
+      "approved": false
+    },
+    {
+      "id": "sos-0097",
+      "band": "alan",
+      "word": "conform",
+      "pos": "verb",
+      "meanings": [
+        "uymak",
+        "uyum sağlamak"
+      ],
+      "patterns": [
+        {
+          "en": "conform to",
+          "tr": "...e uymak"
+        },
+        {
+          "en": "pressure to conform",
+          "tr": "uyma baskısı"
+        }
+      ],
+      "example": {
+        "en": "Teenagers often feel pressure to conform to their friends.",
+        "tr": "Gençler çoğu zaman arkadaşlarına uyma baskısı hisseder."
+      },
+      "synonyms": [
+        "comply"
+      ],
+      "paragraphs": [
+        "sos-p004"
+      ],
+      "rank": 97,
+      "approved": false
+    },
+    {
+      "id": "sos-0098",
+      "band": "temel",
+      "word": "service",
+      "pos": "noun",
+      "meanings": [
+        "hizmet"
+      ],
+      "patterns": [
+        {
+          "en": "public services",
+          "tr": "kamu hizmetleri"
+        },
+        {
+          "en": "health service",
+          "tr": "sağlık hizmeti"
+        }
+      ],
+      "example": {
+        "en": "Cuts to public services affect the poorest families most.",
+        "tr": "Kamu hizmetlerindeki kesintiler en çok yoksul aileleri etkiler."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 98,
+      "approved": false
+    },
+    {
+      "id": "sos-0099",
+      "band": "akademik",
+      "word": "policy",
+      "pos": "noun",
+      "meanings": [
+        "politika",
+        "izlence"
+      ],
+      "patterns": [
+        {
+          "en": "public policy",
+          "tr": "kamu politikası"
+        },
+        {
+          "en": "economic policy",
+          "tr": "ekonomi politikası"
+        }
+      ],
+      "example": {
+        "en": "The new policy aims to reduce child poverty.",
+        "tr": "Yeni politika çocuk yoksulluğunu azaltmayı amaçlıyor."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 99,
+      "approved": false
+    },
+    {
+      "id": "sos-0100",
+      "band": "akademik",
+      "word": "evidence",
+      "pos": "noun",
+      "meanings": [
+        "kanıt"
+      ],
+      "patterns": [
+        {
+          "en": "empirical evidence",
+          "tr": "görgül kanıt"
+        },
+        {
+          "en": "evidence suggests",
+          "tr": "kanıtlar düşündürüyor"
+        }
+      ],
+      "example": {
+        "en": "There is little evidence that the programme reduced crime.",
+        "tr": "Programın suçu azalttığına dair çok az kanıt var."
+      },
+      "synonyms": [
+        "proof"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 100,
+      "approved": false
+    },
+    {
+      "id": "sos-0101",
+      "band": "akademik",
+      "word": "significant",
+      "pos": "adjective",
+      "meanings": [
+        "önemli",
+        "anlamlı"
+      ],
+      "patterns": [
+        {
+          "en": "a significant increase",
+          "tr": "önemli bir artış"
+        },
+        {
+          "en": "statistically significant",
+          "tr": "istatistiksel olarak anlamlı"
+        }
+      ],
+      "example": {
+        "en": "The survey found significant differences between men and women.",
+        "tr": "Anket kadınlar ile erkekler arasında önemli farklar buldu."
+      },
+      "synonyms": [
+        "considerable"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 101,
+      "approved": false
+    },
+    {
+      "id": "sos-0102",
+      "band": "akademik",
+      "word": "analyse",
+      "pos": "verb",
+      "meanings": [
+        "çözümlemek",
+        "analiz etmek"
+      ],
+      "patterns": [
+        {
+          "en": "analyse data",
+          "tr": "veri analiz etmek"
+        },
+        {
+          "en": "carefully analyse",
+          "tr": "dikkatle çözümlemek"
+        }
+      ],
+      "example": {
+        "en": "Researchers analysed the responses of 2,000 adults.",
+        "tr": "Araştırmacılar 2.000 yetişkinin yanıtlarını analiz etti."
+      },
+      "synonyms": [
+        "examine"
+      ],
+      "paragraphs": [],
+      "rank": 102,
+      "approved": false
+    },
+    {
+      "id": "sos-0103",
+      "band": "akademik",
+      "word": "factor",
+      "pos": "noun",
+      "meanings": [
+        "etken"
+      ],
+      "patterns": [
+        {
+          "en": "a key factor",
+          "tr": "temel bir etken"
+        },
+        {
+          "en": "social factors",
+          "tr": "toplumsal etkenler"
+        }
+      ],
+      "example": {
+        "en": "Income is an important factor in educational success.",
+        "tr": "Gelir eğitimde başarının önemli bir etkenidir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 103,
+      "approved": false
+    },
+    {
+      "id": "sos-0104",
+      "band": "akademik",
+      "word": "integrated",
+      "pos": "adjective",
+      "meanings": [
+        "bütünleşmiş",
+        "entegre"
+      ],
+      "patterns": [
+        {
+          "en": "fully integrated",
+          "tr": "tamamen bütünleşmiş"
+        },
+        {
+          "en": "an integrated approach",
+          "tr": "bütüncül bir yaklaşım"
+        }
+      ],
+      "example": {
+        "en": "Europe has become a more integrated market.",
+        "tr": "Avrupa daha bütünleşmiş bir pazar hâline geldi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 104,
+      "approved": false
+    },
+    {
+      "id": "sos-0105",
+      "band": "temel",
+      "word": "transport",
+      "pos": "noun",
+      "meanings": [
+        "ulaşım",
+        "taşımacılık"
+      ],
+      "patterns": [
+        {
+          "en": "public transport",
+          "tr": "toplu taşıma"
+        },
+        {
+          "en": "transport costs",
+          "tr": "taşıma maliyetleri"
+        }
+      ],
+      "example": {
+        "en": "Good public transport reduces traffic in cities.",
+        "tr": "İyi bir toplu taşıma kentlerdeki trafiği azaltır."
+      },
+      "synonyms": [
+        "transportation"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 105,
+      "approved": false
+    },
+    {
+      "id": "sos-0106",
+      "band": "alan",
+      "word": "tariff",
+      "pos": "noun",
+      "meanings": [
+        "gümrük vergisi",
+        "tarife"
+      ],
+      "patterns": [
+        {
+          "en": "impose tariffs",
+          "tr": "gümrük vergisi koymak"
+        },
+        {
+          "en": "tariff on imports",
+          "tr": "ithalat vergisi"
+        }
+      ],
+      "example": {
+        "en": "The government raised the tariff on imported steel.",
+        "tr": "Hükümet ithal çeliğe uygulanan gümrük vergisini artırdı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 106,
+      "approved": false
+    },
+    {
+      "id": "sos-0107",
+      "band": "temel",
+      "word": "company",
+      "pos": "noun",
+      "meanings": [
+        "şirket"
+      ],
+      "patterns": [
+        {
+          "en": "a multinational company",
+          "tr": "çok uluslu bir şirket"
+        },
+        {
+          "en": "company profits",
+          "tr": "şirket kârları"
+        }
+      ],
+      "example": {
+        "en": "The company opened a new office in Istanbul.",
+        "tr": "Şirket İstanbul'da yeni bir ofis açtı."
+      },
+      "synonyms": [
+        "firm",
+        "business"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 107,
+      "approved": false
+    },
+    {
+      "id": "sos-0108",
+      "band": "akademik",
+      "word": "locate",
+      "pos": "verb",
+      "meanings": [
+        "konumlandırmak",
+        "yerini bulmak"
+      ],
+      "patterns": [
+        {
+          "en": "be located in",
+          "tr": "...de bulunmak"
+        },
+        {
+          "en": "locate production",
+          "tr": "üretimi bir yere kaydırmak"
+        }
+      ],
+      "example": {
+        "en": "The headquarters is located in the capital.",
+        "tr": "Genel merkez başkentte bulunuyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 108,
+      "approved": false
+    },
+    {
+      "id": "sos-0109",
+      "band": "alan",
+      "word": "globalisation",
+      "pos": "noun",
+      "meanings": [
+        "küreselleşme"
+      ],
+      "patterns": [
+        {
+          "en": "economic globalisation",
+          "tr": "ekonomik küreselleşme"
+        },
+        {
+          "en": "the effects of globalisation",
+          "tr": "küreselleşmenin etkileri"
+        }
+      ],
+      "example": {
+        "en": "Globalisation has increased trade between distant countries.",
+        "tr": "Küreselleşme uzak ülkeler arasındaki ticareti artırdı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 109,
+      "approved": false
+    },
+    {
+      "id": "sos-0110",
+      "band": "akademik",
+      "word": "argue",
+      "pos": "verb",
+      "meanings": [
+        "savunmak",
+        "ileri sürmek"
+      ],
+      "patterns": [
+        {
+          "en": "argue that",
+          "tr": "...i savunmak"
+        },
+        {
+          "en": "it can be argued that",
+          "tr": "...ileri sürülebilir"
+        }
+      ],
+      "example": {
+        "en": "Some economists argue that free trade benefits everyone.",
+        "tr": "Bazı iktisatçılar serbest ticaretin herkese yarar sağladığını savunur."
+      },
+      "synonyms": [
+        "claim",
+        "maintain"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 110,
+      "approved": false
+    },
+    {
+      "id": "sos-0111",
+      "band": "temel",
+      "word": "poverty",
+      "pos": "noun",
+      "meanings": [
+        "yoksulluk"
+      ],
+      "patterns": [
+        {
+          "en": "live in poverty",
+          "tr": "yoksulluk içinde yaşamak"
+        },
+        {
+          "en": "reduce poverty",
+          "tr": "yoksulluğu azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Education is one of the best ways to escape poverty.",
+        "tr": "Eğitim yoksulluktan kurtulmanın en iyi yollarından biridir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 111,
+      "approved": false
+    },
+    {
+      "id": "sos-0112",
+      "band": "akademik",
+      "word": "critic",
+      "pos": "noun",
+      "meanings": [
+        "eleştirmen",
+        "karşı çıkan"
+      ],
+      "patterns": [
+        {
+          "en": "critics argue",
+          "tr": "eleştirmenler savunuyor"
+        },
+        {
+          "en": "a fierce critic of",
+          "tr": "...in sert bir eleştirmeni"
+        }
+      ],
+      "example": {
+        "en": "Critics say the policy helps only the rich.",
+        "tr": "Eleştirmenler politikanın yalnızca zenginlere yardım ettiğini söylüyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 112,
+      "approved": false
+    },
+    {
+      "id": "sos-0113",
+      "band": "akademik",
+      "word": "unevenly",
+      "pos": "adverb",
+      "meanings": [
+        "eşitsiz biçimde"
+      ],
+      "patterns": [
+        {
+          "en": "unevenly distributed",
+          "tr": "eşitsiz dağılmış"
+        },
+        {
+          "en": "develop unevenly",
+          "tr": "dengesiz gelişmek"
+        }
+      ],
+      "example": {
+        "en": "Wealth is unevenly distributed across the regions.",
+        "tr": "Servet bölgeler arasında eşitsiz biçimde dağılmıştır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 113,
+      "approved": false
+    },
+    {
+      "id": "sos-0114",
+      "band": "akademik",
+      "word": "distribute",
+      "pos": "verb",
+      "meanings": [
+        "dağıtmak",
+        "bölüştürmek"
+      ],
+      "patterns": [
+        {
+          "en": "distribute resources",
+          "tr": "kaynakları dağıtmak"
+        },
+        {
+          "en": "evenly distributed",
+          "tr": "eşit dağılmış"
+        }
+      ],
+      "example": {
+        "en": "Charities distribute food to families in need.",
+        "tr": "Hayır kurumları muhtaç ailelere yiyecek dağıtır."
+      },
+      "synonyms": [
+        "share out"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 114,
+      "approved": false
+    },
+    {
+      "id": "sos-0115",
+      "band": "temel",
+      "word": "wealthy",
+      "pos": "adjective",
+      "meanings": [
+        "varlıklı",
+        "zengin"
+      ],
+      "patterns": [
+        {
+          "en": "wealthy countries",
+          "tr": "zengin ülkeler"
+        },
+        {
+          "en": "a wealthy family",
+          "tr": "varlıklı bir aile"
+        }
+      ],
+      "example": {
+        "en": "Wealthy households spend less of their income on food.",
+        "tr": "Varlıklı haneler gelirlerinin daha azını yiyeceğe harcar."
+      },
+      "synonyms": [
+        "rich",
+        "affluent"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 115,
+      "approved": false
+    },
+    {
+      "id": "sos-0116",
+      "band": "temel",
+      "word": "abroad",
+      "pos": "adverb",
+      "meanings": [
+        "yurt dışında",
+        "yurt dışına"
+      ],
+      "patterns": [
+        {
+          "en": "study abroad",
+          "tr": "yurt dışında okumak"
+        },
+        {
+          "en": "move abroad",
+          "tr": "yurt dışına taşınmak"
+        }
+      ],
+      "example": {
+        "en": "More students now choose to study abroad.",
+        "tr": "Artık daha fazla öğrenci yurt dışında okumayı seçiyor."
+      },
+      "synonyms": [
+        "overseas"
+      ],
+      "paragraphs": [],
+      "rank": 116,
+      "approved": false
+    },
+    {
+      "id": "sos-0117",
+      "band": "alan",
+      "word": "supply chain",
+      "pos": "noun",
+      "meanings": [
+        "tedarik zinciri"
+      ],
+      "patterns": [
+        {
+          "en": "global supply chain",
+          "tr": "küresel tedarik zinciri"
+        },
+        {
+          "en": "supply chain disruption",
+          "tr": "tedarik zinciri aksaması"
+        }
+      ],
+      "example": {
+        "en": "A long supply chain is vulnerable to disruption.",
+        "tr": "Uzun bir tedarik zinciri aksamalara karşı kırılgandır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 117,
+      "approved": false
+    },
+    {
+      "id": "sos-0118",
+      "band": "akademik",
+      "word": "dependence",
+      "pos": "noun",
+      "meanings": [
+        "bağımlılık"
+      ],
+      "patterns": [
+        {
+          "en": "dependence on",
+          "tr": "...e bağımlılık"
+        },
+        {
+          "en": "reduce dependence",
+          "tr": "bağımlılığı azaltmak"
+        }
+      ],
+      "example": {
+        "en": "The country wants to reduce its dependence on imported energy.",
+        "tr": "Ülke ithal enerjiye bağımlılığını azaltmak istiyor."
+      },
+      "synonyms": [
+        "reliance"
+      ],
+      "paragraphs": [
+        "sos-p008"
+      ],
+      "rank": 118,
+      "approved": false
+    },
+    {
+      "id": "sos-0119",
+      "band": "temel",
+      "word": "court",
+      "pos": "noun",
+      "meanings": [
+        "mahkeme"
+      ],
+      "patterns": [
+        {
+          "en": "in court",
+          "tr": "mahkemede"
+        },
+        {
+          "en": "court case",
+          "tr": "dava"
+        }
+      ],
+      "example": {
+        "en": "The case was heard in a criminal court.",
+        "tr": "Dava bir ceza mahkemesinde görüldü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 119,
+      "approved": false
+    },
+    {
+      "id": "sos-0120",
+      "band": "temel",
+      "word": "weight",
+      "pos": "noun",
+      "meanings": [
+        "ağırlık",
+        "önem"
+      ],
+      "patterns": [
+        {
+          "en": "give weight to",
+          "tr": "...e önem vermek"
+        },
+        {
+          "en": "carry weight",
+          "tr": "ağırlığı olmak"
+        }
+      ],
+      "example": {
+        "en": "Judges give great weight to written evidence.",
+        "tr": "Yargıçlar yazılı kanıtlara büyük önem verir."
+      },
+      "synonyms": [
+        "importance"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 120,
+      "approved": false
+    },
+    {
+      "id": "sos-0121",
+      "band": "alan",
+      "word": "testimony",
+      "pos": "noun",
+      "meanings": [
+        "tanıklık",
+        "ifade"
+      ],
+      "patterns": [
+        {
+          "en": "give testimony",
+          "tr": "ifade vermek"
+        },
+        {
+          "en": "witness testimony",
+          "tr": "tanık ifadesi"
+        }
+      ],
+      "example": {
+        "en": "Her testimony was crucial to the case.",
+        "tr": "Onun tanıklığı dava için çok önemliydi."
+      },
+      "synonyms": [
+        "evidence",
+        "statement"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 121,
+      "approved": false
+    },
+    {
+      "id": "sos-0122",
+      "band": "alan",
+      "word": "eyewitness",
+      "pos": "noun",
+      "meanings": [
+        "görgü tanığı"
+      ],
+      "patterns": [
+        {
+          "en": "eyewitness account",
+          "tr": "görgü tanığı anlatımı"
+        },
+        {
+          "en": "reliable eyewitness",
+          "tr": "güvenilir görgü tanığı"
+        }
+      ],
+      "example": {
+        "en": "An eyewitness described the man to the police.",
+        "tr": "Bir görgü tanığı adamı polise tarif etti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 122,
+      "approved": false
+    },
+    {
+      "id": "sos-0123",
+      "band": "akademik",
+      "word": "psychological",
+      "pos": "adjective",
+      "meanings": [
+        "psikolojik"
+      ],
+      "patterns": [
+        {
+          "en": "psychological research",
+          "tr": "psikolojik araştırma"
+        },
+        {
+          "en": "psychological effects",
+          "tr": "psikolojik etkiler"
+        }
+      ],
+      "example": {
+        "en": "Unemployment can have serious psychological effects.",
+        "tr": "İşsizliğin ciddi psikolojik etkileri olabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 123,
+      "approved": false
+    },
+    {
+      "id": "sos-0124",
+      "band": "temel",
+      "word": "perfect",
+      "pos": "adjective",
+      "meanings": [
+        "kusursuz",
+        "mükemmel"
+      ],
+      "patterns": [
+        {
+          "en": "a perfect record",
+          "tr": "kusursuz bir kayıt"
+        },
+        {
+          "en": "far from perfect",
+          "tr": "kusursuz olmaktan uzak"
+        }
+      ],
+      "example": {
+        "en": "No system of government is perfect.",
+        "tr": "Hiçbir yönetim sistemi kusursuz değildir."
+      },
+      "synonyms": [
+        "flawless"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 124,
+      "approved": false
+    },
+    {
+      "id": "sos-0125",
+      "band": "akademik",
+      "word": "reconstruct",
+      "pos": "verb",
+      "meanings": [
+        "yeniden oluşturmak",
+        "yeniden kurmak"
+      ],
+      "patterns": [
+        {
+          "en": "reconstruct events",
+          "tr": "olayları yeniden kurgulamak"
+        },
+        {
+          "en": "reconstruct the past",
+          "tr": "geçmişi yeniden oluşturmak"
+        }
+      ],
+      "example": {
+        "en": "Historians try to reconstruct daily life in ancient cities.",
+        "tr": "Tarihçiler eski kentlerdeki gündelik yaşamı yeniden oluşturmaya çalışır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 125,
+      "approved": false
+    },
+    {
+      "id": "sos-0126",
+      "band": "akademik",
+      "word": "recall",
+      "pos": "verb",
+      "meanings": [
+        "hatırlamak"
+      ],
+      "patterns": [
+        {
+          "en": "recall details",
+          "tr": "ayrıntıları hatırlamak"
+        },
+        {
+          "en": "accurately recall",
+          "tr": "doğru hatırlamak"
+        }
+      ],
+      "example": {
+        "en": "Witnesses often recall events differently.",
+        "tr": "Tanıklar olayları çoğu zaman farklı hatırlar."
+      },
+      "synonyms": [
+        "remember"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 126,
+      "approved": false
+    },
+    {
+      "id": "sos-0127",
+      "band": "temel",
+      "word": "accident",
+      "pos": "noun",
+      "meanings": [
+        "kaza"
+      ],
+      "patterns": [
+        {
+          "en": "car accident",
+          "tr": "trafik kazası"
+        },
+        {
+          "en": "by accident",
+          "tr": "tesadüfen"
+        }
+      ],
+      "example": {
+        "en": "Most road accidents are caused by human error.",
+        "tr": "Trafik kazalarının çoğu insan hatasından kaynaklanır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 127,
+      "approved": false
+    },
+    {
+      "id": "sos-0128",
+      "band": "akademik",
+      "word": "estimate",
+      "pos": "noun",
+      "meanings": [
+        "tahmin",
+        "kestirim"
+      ],
+      "patterns": [
+        {
+          "en": "a rough estimate",
+          "tr": "kaba bir tahmin"
+        },
+        {
+          "en": "official estimates",
+          "tr": "resmî tahminler"
+        }
+      ],
+      "example": {
+        "en": "According to official estimates, the population will reach 90 million.",
+        "tr": "Resmî tahminlere göre nüfus 90 milyona ulaşacak."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 128,
+      "approved": false
+    },
+    {
+      "id": "sos-0129",
+      "band": "akademik",
+      "word": "report",
+      "pos": "verb",
+      "meanings": [
+        "bildirmek",
+        "rapor etmek"
+      ],
+      "patterns": [
+        {
+          "en": "report that",
+          "tr": "...i bildirmek"
+        },
+        {
+          "en": "be reported to",
+          "tr": "...e bildirilmek"
+        }
+      ],
+      "example": {
+        "en": "Many victims do not report crimes to the police.",
+        "tr": "Birçok mağdur suçları polise bildirmez."
+      },
+      "synonyms": [
+        "state"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 129,
+      "approved": false
+    },
+    {
+      "id": "sos-0130",
+      "band": "temel",
+      "word": "interview",
+      "pos": "verb",
+      "meanings": [
+        "görüşme yapmak",
+        "sorgulamak"
+      ],
+      "patterns": [
+        {
+          "en": "interview witnesses",
+          "tr": "tanıklarla görüşmek"
+        },
+        {
+          "en": "be interviewed by",
+          "tr": "...tarafından görüşülmek"
+        }
+      ],
+      "example": {
+        "en": "Researchers interviewed fifty families about their spending.",
+        "tr": "Araştırmacılar harcamaları hakkında elli aileyle görüştü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 130,
+      "approved": false
+    },
+    {
+      "id": "sos-0131",
+      "band": "alan",
+      "word": "witness",
+      "pos": "noun",
+      "meanings": [
+        "tanık"
+      ],
+      "patterns": [
+        {
+          "en": "key witness",
+          "tr": "kilit tanık"
+        },
+        {
+          "en": "witness statement",
+          "tr": "tanık ifadesi"
+        }
+      ],
+      "example": {
+        "en": "The police are looking for a witness to the robbery.",
+        "tr": "Polis soygunun bir tanığını arıyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 131,
+      "approved": false
+    },
+    {
+      "id": "sos-0132",
+      "band": "akademik",
+      "word": "aim",
+      "pos": "noun",
+      "meanings": [
+        "amaç",
+        "hedef"
+      ],
+      "patterns": [
+        {
+          "en": "with the aim of",
+          "tr": "...amacıyla"
+        },
+        {
+          "en": "the main aim",
+          "tr": "temel amaç"
+        }
+      ],
+      "example": {
+        "en": "The main aim of the reform is to reduce poverty.",
+        "tr": "Reformun temel amacı yoksulluğu azaltmaktır."
+      },
+      "synonyms": [
+        "goal",
+        "objective"
+      ],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 132,
+      "approved": false
+    },
+    {
+      "id": "sos-0133",
+      "band": "alan",
+      "word": "leading question",
+      "pos": "noun",
+      "meanings": [
+        "yönlendirici soru"
+      ],
+      "patterns": [
+        {
+          "en": "ask a leading question",
+          "tr": "yönlendirici soru sormak"
+        },
+        {
+          "en": "avoid leading questions",
+          "tr": "yönlendirici sorulardan kaçınmak"
+        }
+      ],
+      "example": {
+        "en": "The lawyer objected to the leading question.",
+        "tr": "Avukat yönlendirici soruya itiraz etti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p009"
+      ],
+      "rank": 133,
+      "approved": false
+    },
+    {
+      "id": "sos-0134",
+      "band": "temel",
+      "word": "century",
+      "pos": "noun",
+      "meanings": [
+        "yüzyıl"
+      ],
+      "patterns": [
+        {
+          "en": "the twentieth century",
+          "tr": "yirminci yüzyıl"
+        },
+        {
+          "en": "for centuries",
+          "tr": "yüzyıllarca"
+        }
+      ],
+      "example": {
+        "en": "The city grew rapidly in the nineteenth century.",
+        "tr": "Kent on dokuzuncu yüzyılda hızla büyüdü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 134,
+      "approved": false
+    },
+    {
+      "id": "sos-0135",
+      "band": "temel",
+      "word": "copy",
+      "pos": "verb",
+      "meanings": [
+        "kopyalamak",
+        "çoğaltmak"
+      ],
+      "patterns": [
+        {
+          "en": "copy by hand",
+          "tr": "elle kopyalamak"
+        },
+        {
+          "en": "copy the behaviour of",
+          "tr": "...in davranışını taklit etmek"
+        }
+      ],
+      "example": {
+        "en": "Young children copy the behaviour of adults.",
+        "tr": "Küçük çocuklar yetişkinlerin davranışlarını taklit eder."
+      },
+      "synonyms": [
+        "imitate"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 135,
+      "approved": false
+    },
+    {
+      "id": "sos-0136",
+      "band": "temel",
+      "word": "rare",
+      "pos": "adjective",
+      "meanings": [
+        "nadir",
+        "seyrek"
+      ],
+      "patterns": [
+        {
+          "en": "a rare event",
+          "tr": "nadir bir olay"
+        },
+        {
+          "en": "extremely rare",
+          "tr": "son derece nadir"
+        }
+      ],
+      "example": {
+        "en": "Such political changes are rare.",
+        "tr": "Bu tür siyasi değişiklikler nadirdir."
+      },
+      "synonyms": [
+        "uncommon"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 136,
+      "approved": false
+    },
+    {
+      "id": "sos-0137",
+      "band": "akademik",
+      "word": "introduction",
+      "pos": "noun",
+      "meanings": [
+        "tanıtma",
+        "başlatma",
+        "giriş"
+      ],
+      "patterns": [
+        {
+          "en": "the introduction of",
+          "tr": "...in getirilmesi"
+        },
+        {
+          "en": "since its introduction",
+          "tr": "getirildiğinden beri"
+        }
+      ],
+      "example": {
+        "en": "The introduction of the euro made travel easier.",
+        "tr": "Avronun kullanıma girmesi seyahati kolaylaştırdı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 137,
+      "approved": false
+    },
+    {
+      "id": "sos-0138",
+      "band": "akademik",
+      "word": "dramatically",
+      "pos": "adverb",
+      "meanings": [
+        "büyük ölçüde",
+        "çarpıcı biçimde"
+      ],
+      "patterns": [
+        {
+          "en": "change dramatically",
+          "tr": "çarpıcı biçimde değişmek"
+        },
+        {
+          "en": "fall dramatically",
+          "tr": "büyük ölçüde düşmek"
+        }
+      ],
+      "example": {
+        "en": "Birth rates have fallen dramatically.",
+        "tr": "Doğum oranları çarpıcı biçimde düştü."
+      },
+      "synonyms": [
+        "sharply"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 138,
+      "approved": false
+    },
+    {
+      "id": "sos-0139",
+      "band": "temel",
+      "word": "dozen",
+      "pos": "noun",
+      "meanings": [
+        "düzine"
+      ],
+      "patterns": [
+        {
+          "en": "dozens of",
+          "tr": "onlarca"
+        },
+        {
+          "en": "a dozen times",
+          "tr": "bir düzine kez"
+        }
+      ],
+      "example": {
+        "en": "Dozens of people were interviewed for the study.",
+        "tr": "Çalışma için onlarca kişiyle görüşüldü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 139,
+      "approved": false
+    },
+    {
+      "id": "sos-0140",
+      "band": "alan",
+      "word": "literacy",
+      "pos": "noun",
+      "meanings": [
+        "okuryazarlık"
+      ],
+      "patterns": [
+        {
+          "en": "literacy rate",
+          "tr": "okuryazarlık oranı"
+        },
+        {
+          "en": "adult literacy",
+          "tr": "yetişkin okuryazarlığı"
+        }
+      ],
+      "example": {
+        "en": "Literacy rates have risen sharply in the last fifty years.",
+        "tr": "Okuryazarlık oranları son elli yılda keskin biçimde arttı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 140,
+      "approved": false
+    },
+    {
+      "id": "sos-0141",
+      "band": "akademik",
+      "word": "circulate",
+      "pos": "verb",
+      "meanings": [
+        "yayılmak",
+        "dolaşmak"
+      ],
+      "patterns": [
+        {
+          "en": "circulate rapidly",
+          "tr": "hızla yayılmak"
+        },
+        {
+          "en": "rumours circulate",
+          "tr": "söylentiler dolaşır"
+        }
+      ],
+      "example": {
+        "en": "False rumours circulate quickly online.",
+        "tr": "Yanlış söylentiler internette hızla yayılır."
+      },
+      "synonyms": [
+        "spread"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 141,
+      "approved": false
+    },
+    {
+      "id": "sos-0142",
+      "band": "akademik",
+      "word": "historian",
+      "pos": "noun",
+      "meanings": [
+        "tarihçi"
+      ],
+      "patterns": [
+        {
+          "en": "economic historian",
+          "tr": "iktisat tarihçisi"
+        },
+        {
+          "en": "historians agree",
+          "tr": "tarihçiler hemfikir"
+        }
+      ],
+      "example": {
+        "en": "Historians disagree about the causes of the war.",
+        "tr": "Tarihçiler savaşın nedenleri konusunda aynı görüşte değil."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 142,
+      "approved": false
+    },
+    {
+      "id": "sos-0143",
+      "band": "akademik",
+      "word": "religious",
+      "pos": "adjective",
+      "meanings": [
+        "dinî",
+        "dinsel"
+      ],
+      "patterns": [
+        {
+          "en": "religious beliefs",
+          "tr": "dinî inançlar"
+        },
+        {
+          "en": "religious freedom",
+          "tr": "din özgürlüğü"
+        }
+      ],
+      "example": {
+        "en": "The constitution protects religious freedom.",
+        "tr": "Anayasa din özgürlüğünü korur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 143,
+      "approved": false
+    },
+    {
+      "id": "sos-0144",
+      "band": "akademik",
+      "word": "debate",
+      "pos": "noun",
+      "meanings": [
+        "tartışma"
+      ],
+      "patterns": [
+        {
+          "en": "public debate",
+          "tr": "kamusal tartışma"
+        },
+        {
+          "en": "a heated debate",
+          "tr": "hararetli bir tartışma"
+        }
+      ],
+      "example": {
+        "en": "The proposal sparked a lively public debate.",
+        "tr": "Öneri canlı bir kamusal tartışma başlattı."
+      },
+      "synonyms": [
+        "discussion"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 144,
+      "approved": false
+    },
+    {
+      "id": "sos-0145",
+      "band": "temel",
+      "word": "author",
+      "pos": "noun",
+      "meanings": [
+        "yazar"
+      ],
+      "patterns": [
+        {
+          "en": "the author of",
+          "tr": "...in yazarı"
+        },
+        {
+          "en": "a well-known author",
+          "tr": "tanınmış bir yazar"
+        }
+      ],
+      "example": {
+        "en": "The author spent ten years writing the book.",
+        "tr": "Yazar kitabı yazmak için on yıl harcadı."
+      },
+      "synonyms": [
+        "writer"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 145,
+      "approved": false
+    },
+    {
+      "id": "sos-0146",
+      "band": "akademik",
+      "word": "audience",
+      "pos": "noun",
+      "meanings": [
+        "izleyici",
+        "okur kitlesi"
+      ],
+      "patterns": [
+        {
+          "en": "a wide audience",
+          "tr": "geniş bir kitle"
+        },
+        {
+          "en": "target audience",
+          "tr": "hedef kitle"
+        }
+      ],
+      "example": {
+        "en": "The programme reached an audience of millions.",
+        "tr": "Program milyonlarca kişilik bir kitleye ulaştı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 146,
+      "approved": false
+    },
+    {
+      "id": "sos-0147",
+      "band": "akademik",
+      "word": "approval",
+      "pos": "noun",
+      "meanings": [
+        "onay"
+      ],
+      "patterns": [
+        {
+          "en": "official approval",
+          "tr": "resmî onay"
+        },
+        {
+          "en": "without approval",
+          "tr": "onaysız"
+        }
+      ],
+      "example": {
+        "en": "The plan needs the approval of parliament.",
+        "tr": "Planın meclis onayına ihtiyacı var."
+      },
+      "synonyms": [
+        "consent"
+      ],
+      "paragraphs": [
+        "sos-p010"
+      ],
+      "rank": 147,
+      "approved": false
+    },
+    {
+      "id": "sos-0148",
+      "band": "akademik",
+      "word": "platform",
+      "pos": "noun",
+      "meanings": [
+        "platform"
+      ],
+      "patterns": [
+        {
+          "en": "social media platform",
+          "tr": "sosyal medya platformu"
+        },
+        {
+          "en": "online platform",
+          "tr": "çevrimiçi platform"
+        }
+      ],
+      "example": {
+        "en": "The platform has over a billion users.",
+        "tr": "Platformun bir milyardan fazla kullanıcısı var."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 148,
+      "approved": false
+    },
+    {
+      "id": "sos-0149",
+      "band": "temel",
+      "word": "opinion",
+      "pos": "noun",
+      "meanings": [
+        "görüş",
+        "fikir"
+      ],
+      "patterns": [
+        {
+          "en": "public opinion",
+          "tr": "kamuoyu"
+        },
+        {
+          "en": "in my opinion",
+          "tr": "bence"
+        }
+      ],
+      "example": {
+        "en": "Public opinion on the issue is divided.",
+        "tr": "Konuyla ilgili kamuoyu bölünmüş durumda."
+      },
+      "synonyms": [
+        "view"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 149,
+      "approved": false
+    },
+    {
+      "id": "sos-0150",
+      "band": "akademik",
+      "word": "instantly",
+      "pos": "adverb",
+      "meanings": [
+        "anında"
+      ],
+      "patterns": [
+        {
+          "en": "instantly available",
+          "tr": "anında erişilebilir"
+        },
+        {
+          "en": "react instantly",
+          "tr": "anında tepki vermek"
+        }
+      ],
+      "example": {
+        "en": "News now spreads instantly around the world.",
+        "tr": "Haberler artık dünyaya anında yayılıyor."
+      },
+      "synonyms": [
+        "immediately"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 150,
+      "approved": false
+    },
+    {
+      "id": "sos-0151",
+      "band": "akademik",
+      "word": "observer",
+      "pos": "noun",
+      "meanings": [
+        "gözlemci"
+      ],
+      "patterns": [
+        {
+          "en": "political observers",
+          "tr": "siyasi gözlemciler"
+        },
+        {
+          "en": "independent observer",
+          "tr": "bağımsız gözlemci"
+        }
+      ],
+      "example": {
+        "en": "International observers monitored the election.",
+        "tr": "Uluslararası gözlemciler seçimi izledi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 151,
+      "approved": false
+    },
+    {
+      "id": "sos-0152",
+      "band": "akademik",
+      "word": "division",
+      "pos": "noun",
+      "meanings": [
+        "bölünme",
+        "ayrılık"
+      ],
+      "patterns": [
+        {
+          "en": "social divisions",
+          "tr": "toplumsal ayrılıklar"
+        },
+        {
+          "en": "division of labour",
+          "tr": "iş bölümü"
+        }
+      ],
+      "example": {
+        "en": "The debate revealed deep divisions within the party.",
+        "tr": "Tartışma parti içindeki derin ayrılıkları ortaya çıkardı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 152,
+      "approved": false
+    },
+    {
+      "id": "sos-0153",
+      "band": "alan",
+      "word": "algorithm",
+      "pos": "noun",
+      "meanings": [
+        "algoritma"
+      ],
+      "patterns": [
+        {
+          "en": "search algorithm",
+          "tr": "arama algoritması"
+        },
+        {
+          "en": "algorithms decide",
+          "tr": "algoritmalar karar verir"
+        }
+      ],
+      "example": {
+        "en": "An algorithm decides which posts appear first.",
+        "tr": "Hangi gönderilerin önce görüneceğine bir algoritma karar verir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 153,
+      "approved": false
+    },
+    {
+      "id": "sos-0154",
+      "band": "akademik",
+      "word": "content",
+      "pos": "noun",
+      "meanings": [
+        "içerik"
+      ],
+      "patterns": [
+        {
+          "en": "online content",
+          "tr": "çevrimiçi içerik"
+        },
+        {
+          "en": "harmful content",
+          "tr": "zararlı içerik"
+        }
+      ],
+      "example": {
+        "en": "Platforms are under pressure to remove harmful content.",
+        "tr": "Platformlar zararlı içeriği kaldırmaları için baskı altında."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 154,
+      "approved": false
+    },
+    {
+      "id": "sos-0155",
+      "band": "akademik",
+      "word": "confirm",
+      "pos": "verb",
+      "meanings": [
+        "doğrulamak",
+        "pekiştirmek"
+      ],
+      "patterns": [
+        {
+          "en": "confirm a belief",
+          "tr": "bir inancı pekiştirmek"
+        },
+        {
+          "en": "confirm that",
+          "tr": "...i doğrulamak"
+        }
+      ],
+      "example": {
+        "en": "The survey confirmed that young people read less news.",
+        "tr": "Anket gençlerin daha az haber okuduğunu doğruladı."
+      },
+      "synonyms": [
+        "verify"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 155,
+      "approved": false
+    },
+    {
+      "id": "sos-0156",
+      "band": "temel",
+      "word": "belief",
+      "pos": "noun",
+      "meanings": [
+        "inanç",
+        "kanı"
+      ],
+      "patterns": [
+        {
+          "en": "religious beliefs",
+          "tr": "dinî inançlar"
+        },
+        {
+          "en": "a widely held belief",
+          "tr": "yaygın bir kanı"
+        }
+      ],
+      "example": {
+        "en": "There is a widespread belief that crime is rising.",
+        "tr": "Suçun arttığına dair yaygın bir kanı var."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 156,
+      "approved": false
+    },
+    {
+      "id": "sos-0157",
+      "band": "alan",
+      "word": "echo chamber",
+      "pos": "noun",
+      "meanings": [
+        "yankı odası"
+      ],
+      "patterns": [
+        {
+          "en": "online echo chamber",
+          "tr": "çevrimiçi yankı odası"
+        },
+        {
+          "en": "trapped in an echo chamber",
+          "tr": "yankı odasına hapsolmuş"
+        }
+      ],
+      "example": {
+        "en": "An echo chamber can make extreme views seem normal.",
+        "tr": "Bir yankı odası aşırı görüşleri olağan gösterebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 157,
+      "approved": false
+    },
+    {
+      "id": "sos-0158",
+      "band": "akademik",
+      "word": "opposing",
+      "pos": "adjective",
+      "meanings": [
+        "karşıt"
+      ],
+      "patterns": [
+        {
+          "en": "opposing views",
+          "tr": "karşıt görüşler"
+        },
+        {
+          "en": "opposing sides",
+          "tr": "karşıt taraflar"
+        }
+      ],
+      "example": {
+        "en": "A good debate presents opposing arguments fairly.",
+        "tr": "İyi bir tartışma karşıt argümanları adil biçimde sunar."
+      },
+      "synonyms": [
+        "contrary"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 158,
+      "approved": false
+    },
+    {
+      "id": "sos-0159",
+      "band": "temel",
+      "word": "emotional",
+      "pos": "adjective",
+      "meanings": [
+        "duygusal"
+      ],
+      "patterns": [
+        {
+          "en": "emotional support",
+          "tr": "duygusal destek"
+        },
+        {
+          "en": "emotional reaction",
+          "tr": "duygusal tepki"
+        }
+      ],
+      "example": {
+        "en": "Children need emotional support as well as food and shelter.",
+        "tr": "Çocukların yiyecek ve barınağın yanı sıra duygusal desteğe de ihtiyacı vardır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 159,
+      "approved": false
+    },
+    {
+      "id": "sos-0160",
+      "band": "akademik",
+      "word": "provocative",
+      "pos": "adjective",
+      "meanings": [
+        "kışkırtıcı"
+      ],
+      "patterns": [
+        {
+          "en": "provocative statement",
+          "tr": "kışkırtıcı açıklama"
+        },
+        {
+          "en": "deliberately provocative",
+          "tr": "kasıtlı olarak kışkırtıcı"
+        }
+      ],
+      "example": {
+        "en": "His provocative comments caused anger.",
+        "tr": "Onun kışkırtıcı yorumları öfkeye yol açtı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 160,
+      "approved": false
+    },
+    {
+      "id": "sos-0161",
+      "band": "akademik",
+      "word": "encounter",
+      "pos": "verb",
+      "meanings": [
+        "karşılaşmak"
+      ],
+      "patterns": [
+        {
+          "en": "encounter problems",
+          "tr": "sorunlarla karşılaşmak"
+        },
+        {
+          "en": "encounter resistance",
+          "tr": "dirençle karşılaşmak"
+        }
+      ],
+      "example": {
+        "en": "Migrants often encounter difficulties finding housing.",
+        "tr": "Göçmenler konut bulmakta çoğu zaman güçlüklerle karşılaşır."
+      },
+      "synonyms": [
+        "meet",
+        "face"
+      ],
+      "paragraphs": [
+        "sos-p011"
+      ],
+      "rank": 161,
+      "approved": false
+    },
+    {
+      "id": "sos-0162",
+      "band": "akademik",
+      "word": "stage",
+      "pos": "noun",
+      "meanings": [
+        "evre",
+        "aşama"
+      ],
+      "patterns": [
+        {
+          "en": "at an early stage",
+          "tr": "erken bir aşamada"
+        },
+        {
+          "en": "stages of development",
+          "tr": "gelişim evreleri"
+        }
+      ],
+      "example": {
+        "en": "Adolescence is a critical stage of development.",
+        "tr": "Ergenlik gelişimin kritik bir evresidir."
+      },
+      "synonyms": [
+        "phase"
+      ],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 162,
+      "approved": false
+    },
+    {
+      "id": "sos-0163",
+      "band": "temel",
+      "word": "experience",
+      "pos": "noun",
+      "meanings": [
+        "deneyim",
+        "yaşantı"
+      ],
+      "patterns": [
+        {
+          "en": "work experience",
+          "tr": "iş deneyimi"
+        },
+        {
+          "en": "childhood experiences",
+          "tr": "çocukluk yaşantıları"
+        }
+      ],
+      "example": {
+        "en": "Childhood experiences shape adult behaviour.",
+        "tr": "Çocukluk yaşantıları yetişkin davranışlarını biçimlendirir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 163,
+      "approved": false
+    },
+    {
+      "id": "sos-0164",
+      "band": "temel",
+      "word": "relationship",
+      "pos": "noun",
+      "meanings": [
+        "ilişki"
+      ],
+      "patterns": [
+        {
+          "en": "a close relationship",
+          "tr": "yakın bir ilişki"
+        },
+        {
+          "en": "the relationship between",
+          "tr": "...arasındaki ilişki"
+        }
+      ],
+      "example": {
+        "en": "There is a strong relationship between education and income.",
+        "tr": "Eğitim ile gelir arasında güçlü bir ilişki vardır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 164,
+      "approved": false
+    },
+    {
+      "id": "sos-0165",
+      "band": "alan",
+      "word": "caregiver",
+      "pos": "noun",
+      "meanings": [
+        "bakım veren"
+      ],
+      "patterns": [
+        {
+          "en": "primary caregiver",
+          "tr": "birincil bakım veren"
+        },
+        {
+          "en": "family caregivers",
+          "tr": "aile içi bakım verenler"
+        }
+      ],
+      "example": {
+        "en": "The mother is usually the primary caregiver.",
+        "tr": "Anne genellikle birincil bakım verendir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 165,
+      "approved": false
+    },
+    {
+      "id": "sos-0166",
+      "band": "akademik",
+      "word": "lasting",
+      "pos": "adjective",
+      "meanings": [
+        "kalıcı",
+        "uzun süreli"
+      ],
+      "patterns": [
+        {
+          "en": "lasting effects",
+          "tr": "kalıcı etkiler"
+        },
+        {
+          "en": "a lasting impression",
+          "tr": "kalıcı bir izlenim"
+        }
+      ],
+      "example": {
+        "en": "War can have lasting effects on a society.",
+        "tr": "Savaşın bir toplum üzerinde kalıcı etkileri olabilir."
+      },
+      "synonyms": [
+        "permanent",
+        "enduring"
+      ],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 166,
+      "approved": false
+    },
+    {
+      "id": "sos-0167",
+      "band": "akademik",
+      "word": "peer",
+      "pos": "noun",
+      "meanings": [
+        "akran"
+      ],
+      "patterns": [
+        {
+          "en": "peer pressure",
+          "tr": "akran baskısı"
+        },
+        {
+          "en": "peer group",
+          "tr": "akran grubu"
+        }
+      ],
+      "example": {
+        "en": "Teenagers are strongly influenced by their peers.",
+        "tr": "Gençler akranlarından güçlü biçimde etkilenir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 167,
+      "approved": false
+    },
+    {
+      "id": "sos-0168",
+      "band": "temel",
+      "word": "gap",
+      "pos": "noun",
+      "meanings": [
+        "uçurum",
+        "açık",
+        "fark"
+      ],
+      "patterns": [
+        {
+          "en": "the gender gap",
+          "tr": "cinsiyet farkı"
+        },
+        {
+          "en": "close the gap",
+          "tr": "farkı kapatmak"
+        }
+      ],
+      "example": {
+        "en": "The gap between rich and poor has widened.",
+        "tr": "Zengin ile yoksul arasındaki uçurum genişledi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 168,
+      "approved": false
+    },
+    {
+      "id": "sos-0169",
+      "band": "akademik",
+      "word": "widen",
+      "pos": "verb",
+      "meanings": [
+        "genişlemek",
+        "açılmak"
+      ],
+      "patterns": [
+        {
+          "en": "widen the gap",
+          "tr": "uçurumu genişletmek"
+        },
+        {
+          "en": "widen access",
+          "tr": "erişimi genişletmek"
+        }
+      ],
+      "example": {
+        "en": "The income gap continued to widen.",
+        "tr": "Gelir farkı genişlemeyi sürdürdü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 169,
+      "approved": false
+    },
+    {
+      "id": "sos-0170",
+      "band": "akademik",
+      "word": "effective",
+      "pos": "adjective",
+      "meanings": [
+        "etkili"
+      ],
+      "patterns": [
+        {
+          "en": "highly effective",
+          "tr": "son derece etkili"
+        },
+        {
+          "en": "cost-effective",
+          "tr": "maliyet etkin"
+        }
+      ],
+      "example": {
+        "en": "Early intervention is the most effective way to help struggling pupils.",
+        "tr": "Erken müdahale zorlanan öğrencilere yardım etmenin en etkili yoludur."
+      },
+      "synonyms": [
+        "successful"
+      ],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 170,
+      "approved": false
+    },
+    {
+      "id": "sos-0171",
+      "band": "akademik",
+      "word": "spending",
+      "pos": "noun",
+      "meanings": [
+        "harcama"
+      ],
+      "patterns": [
+        {
+          "en": "public spending",
+          "tr": "kamu harcaması"
+        },
+        {
+          "en": "consumer spending",
+          "tr": "tüketici harcaması"
+        }
+      ],
+      "example": {
+        "en": "Public spending on health has increased.",
+        "tr": "Sağlığa yönelik kamu harcaması arttı."
+      },
+      "synonyms": [
+        "expenditure"
+      ],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 171,
+      "approved": false
+    },
+    {
+      "id": "sos-0172",
+      "band": "akademik",
+      "word": "programme",
+      "pos": "noun",
+      "meanings": [
+        "program"
+      ],
+      "patterns": [
+        {
+          "en": "training programme",
+          "tr": "eğitim programı"
+        },
+        {
+          "en": "a government programme",
+          "tr": "bir hükümet programı"
+        }
+      ],
+      "example": {
+        "en": "The programme helps unemployed people find work.",
+        "tr": "Program işsizlerin iş bulmasına yardım ediyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 172,
+      "approved": false
+    },
+    {
+      "id": "sos-0173",
+      "band": "alan",
+      "word": "preschool",
+      "pos": "noun",
+      "meanings": [
+        "okul öncesi"
+      ],
+      "patterns": [
+        {
+          "en": "attend preschool",
+          "tr": "okul öncesine gitmek"
+        },
+        {
+          "en": "preschool education",
+          "tr": "okul öncesi eğitim"
+        }
+      ],
+      "example": {
+        "en": "Children who attend preschool often do better at school.",
+        "tr": "Okul öncesine giden çocuklar okulda çoğu zaman daha başarılı olur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 173,
+      "approved": false
+    },
+    {
+      "id": "sos-0174",
+      "band": "akademik",
+      "word": "outcome",
+      "pos": "noun",
+      "meanings": [
+        "sonuç"
+      ],
+      "patterns": [
+        {
+          "en": "educational outcomes",
+          "tr": "eğitim çıktıları"
+        },
+        {
+          "en": "the outcome of",
+          "tr": "...in sonucu"
+        }
+      ],
+      "example": {
+        "en": "The outcome of the election surprised many observers.",
+        "tr": "Seçimin sonucu birçok gözlemciyi şaşırttı."
+      },
+      "synonyms": [
+        "result"
+      ],
+      "paragraphs": [
+        "sos-p012"
+      ],
+      "rank": 174,
+      "approved": false
+    },
+    {
+      "id": "sos-0175",
+      "band": "akademik",
+      "word": "punishment",
+      "pos": "noun",
+      "meanings": [
+        "ceza",
+        "cezalandırma"
+      ],
+      "patterns": [
+        {
+          "en": "capital punishment",
+          "tr": "idam cezası"
+        },
+        {
+          "en": "physical punishment",
+          "tr": "fiziksel ceza"
+        }
+      ],
+      "example": {
+        "en": "Physical punishment of children is banned in many countries.",
+        "tr": "Çocuklara fiziksel ceza birçok ülkede yasaktır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 175,
+      "approved": false
+    },
+    {
+      "id": "sos-0176",
+      "band": "temel",
+      "word": "prison",
+      "pos": "noun",
+      "meanings": [
+        "cezaevi",
+        "hapishane"
+      ],
+      "patterns": [
+        {
+          "en": "go to prison",
+          "tr": "hapse girmek"
+        },
+        {
+          "en": "prison sentence",
+          "tr": "hapis cezası"
+        }
+      ],
+      "example": {
+        "en": "He was sentenced to five years in prison.",
+        "tr": "Beş yıl hapis cezasına çarptırıldı."
+      },
+      "synonyms": [
+        "jail"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 176,
+      "approved": false
+    },
+    {
+      "id": "sos-0177",
+      "band": "akademik",
+      "word": "deter",
+      "pos": "verb",
+      "meanings": [
+        "caydırmak"
+      ],
+      "patterns": [
+        {
+          "en": "deter crime",
+          "tr": "suçu caydırmak"
+        },
+        {
+          "en": "be deterred by",
+          "tr": "...den caymak"
+        }
+      ],
+      "example": {
+        "en": "High fines are meant to deter dangerous driving.",
+        "tr": "Yüksek para cezalarının amacı tehlikeli sürüşü caydırmaktır."
+      },
+      "synonyms": [
+        "discourage"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 177,
+      "approved": false
+    },
+    {
+      "id": "sos-0178",
+      "band": "temel",
+      "word": "crime",
+      "pos": "noun",
+      "meanings": [
+        "suç"
+      ],
+      "patterns": [
+        {
+          "en": "commit a crime",
+          "tr": "suç işlemek"
+        },
+        {
+          "en": "crime rate",
+          "tr": "suç oranı"
+        }
+      ],
+      "example": {
+        "en": "The crime rate has fallen in most cities.",
+        "tr": "Suç oranı çoğu kentte düştü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 178,
+      "approved": false
+    },
+    {
+      "id": "sos-0179",
+      "band": "alan",
+      "word": "offender",
+      "pos": "noun",
+      "meanings": [
+        "suçlu",
+        "fail"
+      ],
+      "patterns": [
+        {
+          "en": "young offenders",
+          "tr": "genç suçlular"
+        },
+        {
+          "en": "repeat offender",
+          "tr": "mükerrer suçlu"
+        }
+      ],
+      "example": {
+        "en": "Young offenders are usually treated differently from adults.",
+        "tr": "Genç suçlulara genellikle yetişkinlerden farklı davranılır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 179,
+      "approved": false
+    },
+    {
+      "id": "sos-0180",
+      "band": "akademik",
+      "word": "consequence",
+      "pos": "noun",
+      "meanings": [
+        "sonuç"
+      ],
+      "patterns": [
+        {
+          "en": "face the consequences",
+          "tr": "sonuçlarına katlanmak"
+        },
+        {
+          "en": "as a consequence",
+          "tr": "bunun sonucunda"
+        }
+      ],
+      "example": {
+        "en": "The decision had serious economic consequences.",
+        "tr": "Kararın ciddi ekonomik sonuçları oldu."
+      },
+      "synonyms": [
+        "result"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 180,
+      "approved": false
+    },
+    {
+      "id": "sos-0181",
+      "band": "akademik",
+      "word": "emphasise",
+      "pos": "verb",
+      "meanings": [
+        "vurgulamak"
+      ],
+      "patterns": [
+        {
+          "en": "emphasise the importance of",
+          "tr": "...in önemini vurgulamak"
+        },
+        {
+          "en": "strongly emphasise",
+          "tr": "güçlü biçimde vurgulamak"
+        }
+      ],
+      "example": {
+        "en": "The report emphasises the need for better data.",
+        "tr": "Rapor daha iyi verilere duyulan ihtiyacı vurguluyor."
+      },
+      "synonyms": [
+        "stress",
+        "highlight"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 181,
+      "approved": false
+    },
+    {
+      "id": "sos-0182",
+      "band": "alan",
+      "word": "rehabilitation",
+      "pos": "noun",
+      "meanings": [
+        "rehabilitasyon",
+        "topluma kazandırma"
+      ],
+      "patterns": [
+        {
+          "en": "rehabilitation of offenders",
+          "tr": "suçluların topluma kazandırılması"
+        },
+        {
+          "en": "rehabilitation programme",
+          "tr": "rehabilitasyon programı"
+        }
+      ],
+      "example": {
+        "en": "The prison offers rehabilitation programmes for drug users.",
+        "tr": "Cezaevi uyuşturucu kullananlar için rehabilitasyon programları sunuyor."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 182,
+      "approved": false
+    },
+    {
+      "id": "sos-0183",
+      "band": "temel",
+      "word": "goal",
+      "pos": "noun",
+      "meanings": [
+        "hedef",
+        "amaç"
+      ],
+      "patterns": [
+        {
+          "en": "achieve a goal",
+          "tr": "bir hedefe ulaşmak"
+        },
+        {
+          "en": "the main goal",
+          "tr": "temel amaç"
+        }
+      ],
+      "example": {
+        "en": "The main goal of the policy is to create jobs.",
+        "tr": "Politikanın temel amacı iş yaratmaktır."
+      },
+      "synonyms": [
+        "aim"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 183,
+      "approved": false
+    },
+    {
+      "id": "sos-0184",
+      "band": "alan",
+      "word": "reoffending",
+      "pos": "noun",
+      "meanings": [
+        "yeniden suç işleme"
+      ],
+      "patterns": [
+        {
+          "en": "rates of reoffending",
+          "tr": "yeniden suç işleme oranları"
+        },
+        {
+          "en": "reduce reoffending",
+          "tr": "yeniden suç işlemeyi azaltmak"
+        }
+      ],
+      "example": {
+        "en": "Education in prison can reduce reoffending.",
+        "tr": "Cezaevinde eğitim yeniden suç işlemeyi azaltabilir."
+      },
+      "synonyms": [
+        "recidivism"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 184,
+      "approved": false
+    },
+    {
+      "id": "sos-0185",
+      "band": "akademik",
+      "word": "commit",
+      "pos": "verb",
+      "meanings": [
+        "işlemek (suç)",
+        "adamak"
+      ],
+      "patterns": [
+        {
+          "en": "commit a crime",
+          "tr": "suç işlemek"
+        },
+        {
+          "en": "commit to",
+          "tr": "...e kendini adamak"
+        }
+      ],
+      "example": {
+        "en": "Most crimes are committed by a small number of people.",
+        "tr": "Suçların çoğu az sayıda kişi tarafından işlenir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 185,
+      "approved": false
+    },
+    {
+      "id": "sos-0186",
+      "band": "akademik",
+      "word": "release",
+      "pos": "noun",
+      "meanings": [
+        "tahliye",
+        "salıverilme"
+      ],
+      "patterns": [
+        {
+          "en": "release from prison",
+          "tr": "cezaevinden tahliye"
+        },
+        {
+          "en": "early release",
+          "tr": "erken tahliye"
+        }
+      ],
+      "example": {
+        "en": "Many prisoners struggle to find work after their release.",
+        "tr": "Birçok mahkûm tahliyesinden sonra iş bulmakta zorlanır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 186,
+      "approved": false
+    },
+    {
+      "id": "sos-0187",
+      "band": "akademik",
+      "word": "addiction",
+      "pos": "noun",
+      "meanings": [
+        "bağımlılık"
+      ],
+      "patterns": [
+        {
+          "en": "drug addiction",
+          "tr": "uyuşturucu bağımlılığı"
+        },
+        {
+          "en": "internet addiction",
+          "tr": "internet bağımlılığı"
+        }
+      ],
+      "example": {
+        "en": "Gambling addiction can destroy families.",
+        "tr": "Kumar bağımlılığı aileleri yıkabilir."
+      },
+      "synonyms": [
+        "dependence"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 187,
+      "approved": false
+    },
+    {
+      "id": "sos-0188",
+      "band": "akademik",
+      "word": "lenient",
+      "pos": "adjective",
+      "meanings": [
+        "hoşgörülü",
+        "yumuşak"
+      ],
+      "patterns": [
+        {
+          "en": "lenient sentence",
+          "tr": "hafif ceza"
+        },
+        {
+          "en": "too lenient",
+          "tr": "fazla yumuşak"
+        }
+      ],
+      "example": {
+        "en": "Critics said the sentence was too lenient.",
+        "tr": "Eleştirmenler cezanın fazla hafif olduğunu söyledi."
+      },
+      "synonyms": [
+        "mild",
+        "soft"
+      ],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 188,
+      "approved": false
+    },
+    {
+      "id": "sos-0189",
+      "band": "temel",
+      "word": "victim",
+      "pos": "noun",
+      "meanings": [
+        "mağdur",
+        "kurban"
+      ],
+      "patterns": [
+        {
+          "en": "crime victims",
+          "tr": "suç mağdurları"
+        },
+        {
+          "en": "fall victim to",
+          "tr": "...in kurbanı olmak"
+        }
+      ],
+      "example": {
+        "en": "Victims of crime need support and information.",
+        "tr": "Suç mağdurlarının desteğe ve bilgiye ihtiyacı vardır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p013"
+      ],
+      "rank": 189,
+      "approved": false
+    },
+    {
+      "id": "sos-0190",
+      "band": "temel",
+      "word": "ceremony",
+      "pos": "noun",
+      "meanings": [
+        "tören"
+      ],
+      "patterns": [
+        {
+          "en": "wedding ceremony",
+          "tr": "düğün töreni"
+        },
+        {
+          "en": "graduation ceremony",
+          "tr": "mezuniyet töreni"
+        }
+      ],
+      "example": {
+        "en": "The graduation ceremony took place in June.",
+        "tr": "Mezuniyet töreni haziranda yapıldı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 190,
+      "approved": false
+    },
+    {
+      "id": "sos-0191",
+      "band": "akademik",
+      "word": "transition",
+      "pos": "noun",
+      "meanings": [
+        "geçiş"
+      ],
+      "patterns": [
+        {
+          "en": "the transition to",
+          "tr": "...e geçiş"
+        },
+        {
+          "en": "a period of transition",
+          "tr": "geçiş dönemi"
+        }
+      ],
+      "example": {
+        "en": "The transition from school to work can be difficult.",
+        "tr": "Okuldan işe geçiş zor olabilir."
+      },
+      "synonyms": [
+        "change",
+        "shift"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 191,
+      "approved": false
+    },
+    {
+      "id": "sos-0192",
+      "band": "alan",
+      "word": "anthropologist",
+      "pos": "noun",
+      "meanings": [
+        "antropolog"
+      ],
+      "patterns": [
+        {
+          "en": "social anthropologist",
+          "tr": "sosyal antropolog"
+        },
+        {
+          "en": "anthropologists study",
+          "tr": "antropologlar inceler"
+        }
+      ],
+      "example": {
+        "en": "An anthropologist lived with the community for two years.",
+        "tr": "Bir antropolog toplulukla iki yıl birlikte yaşadı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 192,
+      "approved": false
+    },
+    {
+      "id": "sos-0193",
+      "band": "alan",
+      "word": "rite",
+      "pos": "noun",
+      "meanings": [
+        "ayin",
+        "tören"
+      ],
+      "patterns": [
+        {
+          "en": "rite of passage",
+          "tr": "geçiş ayini"
+        },
+        {
+          "en": "religious rites",
+          "tr": "dinî ayinler"
+        }
+      ],
+      "example": {
+        "en": "Military service was once a rite of passage for young men.",
+        "tr": "Askerlik bir zamanlar genç erkekler için bir geçiş ayiniydi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 193,
+      "approved": false
+    },
+    {
+      "id": "sos-0194",
+      "band": "alan",
+      "word": "initiation",
+      "pos": "noun",
+      "meanings": [
+        "erginlenme",
+        "kabul töreni"
+      ],
+      "patterns": [
+        {
+          "en": "initiation ceremony",
+          "tr": "erginlenme töreni"
+        },
+        {
+          "en": "initiation into",
+          "tr": "...e kabul"
+        }
+      ],
+      "example": {
+        "en": "The initiation ceremony marked the end of childhood.",
+        "tr": "Erginlenme töreni çocukluğun sonunu simgeliyordu."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 194,
+      "approved": false
+    },
+    {
+      "id": "sos-0195",
+      "band": "alan",
+      "word": "ritual",
+      "pos": "noun",
+      "meanings": [
+        "ritüel",
+        "ayin"
+      ],
+      "patterns": [
+        {
+          "en": "religious ritual",
+          "tr": "dinî ritüel"
+        },
+        {
+          "en": "daily rituals",
+          "tr": "günlük ritüeller"
+        }
+      ],
+      "example": {
+        "en": "Sharing a meal is an important ritual in many cultures.",
+        "tr": "Birlikte yemek yemek birçok kültürde önemli bir ritüeldir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 195,
+      "approved": false
+    },
+    {
+      "id": "sos-0196",
+      "band": "alan",
+      "word": "adolescence",
+      "pos": "noun",
+      "meanings": [
+        "ergenlik"
+      ],
+      "patterns": [
+        {
+          "en": "during adolescence",
+          "tr": "ergenlik döneminde"
+        },
+        {
+          "en": "early adolescence",
+          "tr": "erken ergenlik"
+        }
+      ],
+      "example": {
+        "en": "Adolescence is a time of rapid physical and emotional change.",
+        "tr": "Ergenlik hızlı fiziksel ve duygusal değişimlerin yaşandığı bir dönemdir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 196,
+      "approved": false
+    },
+    {
+      "id": "sos-0197",
+      "band": "temel",
+      "word": "wedding",
+      "pos": "noun",
+      "meanings": [
+        "düğün"
+      ],
+      "patterns": [
+        {
+          "en": "wedding ceremony",
+          "tr": "nikâh töreni"
+        },
+        {
+          "en": "wedding guests",
+          "tr": "düğün konukları"
+        }
+      ],
+      "example": {
+        "en": "The wedding lasted three days.",
+        "tr": "Düğün üç gün sürdü."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 197,
+      "approved": false
+    },
+    {
+      "id": "sos-0198",
+      "band": "temel",
+      "word": "funeral",
+      "pos": "noun",
+      "meanings": [
+        "cenaze töreni"
+      ],
+      "patterns": [
+        {
+          "en": "attend a funeral",
+          "tr": "cenazeye katılmak"
+        },
+        {
+          "en": "funeral customs",
+          "tr": "cenaze gelenekleri"
+        }
+      ],
+      "example": {
+        "en": "Funeral customs vary greatly between cultures.",
+        "tr": "Cenaze gelenekleri kültürden kültüre büyük farklılık gösterir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 198,
+      "approved": false
+    },
+    {
+      "id": "sos-0199",
+      "band": "akademik",
+      "word": "enormously",
+      "pos": "adverb",
+      "meanings": [
+        "son derece",
+        "muazzam ölçüde"
+      ],
+      "patterns": [
+        {
+          "en": "vary enormously",
+          "tr": "büyük farklılık göstermek"
+        },
+        {
+          "en": "enormously popular",
+          "tr": "son derece popüler"
+        }
+      ],
+      "example": {
+        "en": "Living standards vary enormously across the world.",
+        "tr": "Yaşam standartları dünya genelinde büyük farklılık gösterir."
+      },
+      "synonyms": [
+        "hugely"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 199,
+      "approved": false
+    },
+    {
+      "id": "sos-0200",
+      "band": "akademik",
+      "word": "typically",
+      "pos": "adverb",
+      "meanings": [
+        "genellikle",
+        "tipik olarak"
+      ],
+      "patterns": [
+        {
+          "en": "typically include",
+          "tr": "genellikle içermek"
+        },
+        {
+          "en": "typically found",
+          "tr": "genellikle bulunan"
+        }
+      ],
+      "example": {
+        "en": "Families in rural areas are typically larger.",
+        "tr": "Kırsal bölgelerdeki aileler genellikle daha kalabalıktır."
+      },
+      "synonyms": [
+        "usually"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 200,
+      "approved": false
+    },
+    {
+      "id": "sos-0201",
+      "band": "akademik",
+      "word": "individual",
+      "pos": "noun",
+      "meanings": [
+        "birey"
+      ],
+      "patterns": [
+        {
+          "en": "the rights of the individual",
+          "tr": "bireyin hakları"
+        },
+        {
+          "en": "individuals and groups",
+          "tr": "bireyler ve gruplar"
+        }
+      ],
+      "example": {
+        "en": "Every individual has the right to education.",
+        "tr": "Her bireyin eğitim hakkı vardır."
+      },
+      "synonyms": [
+        "person"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 201,
+      "approved": false
+    },
+    {
+      "id": "sos-0202",
+      "band": "akademik",
+      "word": "status",
+      "pos": "noun",
+      "meanings": [
+        "statü",
+        "konum"
+      ],
+      "patterns": [
+        {
+          "en": "social status",
+          "tr": "toplumsal statü"
+        },
+        {
+          "en": "legal status",
+          "tr": "hukuki durum"
+        }
+      ],
+      "example": {
+        "en": "Education is often linked to social status.",
+        "tr": "Eğitim çoğu zaman toplumsal statüyle bağlantılıdır."
+      },
+      "synonyms": [
+        "position",
+        "rank"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 202,
+      "approved": false
+    },
+    {
+      "id": "sos-0203",
+      "band": "akademik",
+      "word": "uncertainty",
+      "pos": "noun",
+      "meanings": [
+        "belirsizlik"
+      ],
+      "patterns": [
+        {
+          "en": "economic uncertainty",
+          "tr": "ekonomik belirsizlik"
+        },
+        {
+          "en": "a period of uncertainty",
+          "tr": "belirsizlik dönemi"
+        }
+      ],
+      "example": {
+        "en": "Economic uncertainty makes families save more.",
+        "tr": "Ekonomik belirsizlik ailelerin daha çok tasarruf etmesine yol açar."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 203,
+      "approved": false
+    },
+    {
+      "id": "sos-0204",
+      "band": "akademik",
+      "word": "reinforce",
+      "pos": "verb",
+      "meanings": [
+        "pekiştirmek",
+        "güçlendirmek"
+      ],
+      "patterns": [
+        {
+          "en": "reinforce stereotypes",
+          "tr": "kalıp yargıları pekiştirmek"
+        },
+        {
+          "en": "reinforce the idea that",
+          "tr": "...fikrini güçlendirmek"
+        }
+      ],
+      "example": {
+        "en": "Some advertisements reinforce gender stereotypes.",
+        "tr": "Bazı reklamlar cinsiyet kalıp yargılarını pekiştirir."
+      },
+      "synonyms": [
+        "strengthen"
+      ],
+      "paragraphs": [
+        "sos-p014"
+      ],
+      "rank": 204,
       "approved": false
     }
   ],
@@ -825,6 +6402,1146 @@
         "sos-p002-q1",
         "sos-p002-q2",
         "sos-p002-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p003",
+      "order": 3,
+      "title": "What causes inflation?",
+      "sentences": [
+        {
+          "en": "Inflation refers to a general rise in the prices of goods and services over time, which reduces the purchasing power of money.",
+          "tr": "Enflasyon, mal ve hizmet fiyatlarının zaman içinde genel olarak yükselmesini ifade eder ve paranın satın alma gücünü azaltır."
+        },
+        {
+          "en": "Economists distinguish between two main causes.",
+          "tr": "İktisatçılar iki temel neden arasında ayrım yapar."
+        },
+        {
+          "en": "Demand-pull inflation occurs when consumers and businesses want to buy more than the economy can produce, whereas cost-push inflation arises when production costs, such as wages or energy, increase.",
+          "tr": "Talep enflasyonu, tüketiciler ve işletmeler ekonominin üretebileceğinden fazlasını satın almak istediğinde ortaya çıkar; maliyet enflasyonu ise ücretler ya da enerji gibi üretim maliyetleri arttığında doğar."
+        },
+        {
+          "en": "Central banks usually respond by raising interest rates, which makes borrowing more expensive and slows spending.",
+          "tr": "Merkez bankaları genellikle faiz oranlarını artırarak karşılık verir; bu da borçlanmayı pahalılaştırır ve harcamaları yavaşlatır."
+        },
+        {
+          "en": "However, if rates rise too sharply, the economy may enter a recession, with falling output and rising unemployment.",
+          "tr": "Ancak faizler çok keskin biçimde yükselirse ekonomi, üretimin düştüğü ve işsizliğin arttığı bir durgunluğa girebilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0090",
+          "form": "Inflation"
+        },
+        {
+          "word": "sos-0022",
+          "form": "prices"
+        },
+        {
+          "word": "sos-0023",
+          "form": "goods"
+        },
+        {
+          "word": "sos-0091",
+          "form": "purchasing power"
+        },
+        {
+          "word": "sos-0041",
+          "form": "Economists"
+        },
+        {
+          "word": "sos-0042",
+          "form": "distinguish"
+        },
+        {
+          "word": "sos-0043",
+          "form": "consumers"
+        },
+        {
+          "word": "sos-0044",
+          "form": "economy"
+        },
+        {
+          "word": "sos-0045",
+          "form": "arises"
+        },
+        {
+          "word": "sos-0025",
+          "form": "wages"
+        },
+        {
+          "word": "sos-0092",
+          "form": "Central banks"
+        },
+        {
+          "word": "sos-0093",
+          "form": "interest rates"
+        },
+        {
+          "word": "sos-0046",
+          "form": "borrowing"
+        },
+        {
+          "word": "sos-0094",
+          "form": "recession"
+        },
+        {
+          "word": "sos-0095",
+          "form": "unemployment"
+        }
+      ],
+      "questions": [
+        "sos-p003-q1",
+        "sos-p003-q2",
+        "sos-p003-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p004",
+      "order": 4,
+      "title": "The pressure to conform",
+      "sentences": [
+        {
+          "en": "Human beings are social animals, and our behaviour is strongly influenced by the people around us.",
+          "tr": "İnsanlar toplumsal varlıklardır ve davranışlarımız çevremizdeki insanlardan güçlü biçimde etkilenir."
+        },
+        {
+          "en": "In a series of classic experiments, participants were asked to compare the length of lines after hearing other group members give an obviously wrong answer.",
+          "tr": "Bir dizi klasik deneyde katılımcılardan, diğer grup üyelerinin açıkça yanlış bir yanıt verdiğini duyduktan sonra çizgilerin uzunluğunu karşılaştırmaları istendi."
+        },
+        {
+          "en": "A surprising number went along with the majority, even though they could see that its answer was incorrect.",
+          "tr": "Şaşırtıcı sayıda kişi, yanıtın yanlış olduğunu görebildikleri hâlde çoğunluğa uydu."
+        },
+        {
+          "en": "Psychologists call this tendency conformity, and people conform partly because they want to be accepted and partly because they assume that others have better information.",
+          "tr": "Psikologlar bu eğilime uyma der; insanlar kısmen kabul görmek istedikleri, kısmen de başkalarının daha iyi bilgiye sahip olduğunu varsaydıkları için uyarlar."
+        },
+        {
+          "en": "The pressure becomes much weaker, however, when even one other person openly disagrees with the group.",
+          "tr": "Ancak başka tek bir kişi bile gruba açıkça karşı çıktığında baskı çok zayıflar."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0007",
+          "form": "behaviour"
+        },
+        {
+          "word": "sos-0047",
+          "form": "influenced"
+        },
+        {
+          "word": "sos-0048",
+          "form": "participants"
+        },
+        {
+          "word": "sos-0028",
+          "form": "length"
+        },
+        {
+          "word": "sos-0049",
+          "form": "obviously"
+        },
+        {
+          "word": "sos-0050",
+          "form": "majority"
+        },
+        {
+          "word": "sos-0029",
+          "form": "incorrect"
+        },
+        {
+          "word": "sos-0051",
+          "form": "Psychologists"
+        },
+        {
+          "word": "sos-0052",
+          "form": "tendency"
+        },
+        {
+          "word": "sos-0096",
+          "form": "conformity"
+        },
+        {
+          "word": "sos-0097",
+          "form": "conform"
+        },
+        {
+          "word": "sos-0030",
+          "form": "accepted"
+        },
+        {
+          "word": "sos-0054",
+          "form": "assume"
+        },
+        {
+          "word": "sos-0053",
+          "form": "openly"
+        },
+        {
+          "word": "sos-0031",
+          "form": "disagrees"
+        }
+      ],
+      "questions": [
+        "sos-p004-q1",
+        "sos-p004-q2",
+        "sos-p004-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p005",
+      "order": 5,
+      "title": "Work and the Industrial Revolution",
+      "sentences": [
+        {
+          "en": "The Industrial Revolution, which began in Britain in the late eighteenth century, transformed the way people lived and worked.",
+          "tr": "On sekizinci yüzyılın sonlarında İngiltere'de başlayan Sanayi Devrimi, insanların yaşama ve çalışma biçimini köklü biçimde değiştirdi."
+        },
+        {
+          "en": "New machines powered by steam allowed goods to be manufactured in factories on a scale never seen before.",
+          "tr": "Buharla çalışan yeni makineler malların fabrikalarda daha önce görülmemiş bir ölçekte üretilmesini sağladı."
+        },
+        {
+          "en": "Millions of rural families migrated to rapidly growing towns in search of employment, but working conditions were often harsh: shifts could last fourteen hours, and children were widely employed.",
+          "tr": "Milyonlarca kırsal aile iş bulmak için hızla büyüyen kasabalara göç etti; ancak çalışma koşulları çoğu zaman ağırdı: vardiyalar on dört saat sürebiliyordu ve çocuklar yaygın biçimde çalıştırılıyordu."
+        },
+        {
+          "en": "Over time, workers organised trade unions to demand better pay and shorter hours, and governments gradually introduced laws to regulate labour.",
+          "tr": "Zamanla işçiler daha iyi ücret ve daha kısa çalışma saatleri talep etmek için sendikalar kurdu; hükümetler de emeği düzenleyen yasaları yavaş yavaş çıkardı."
+        },
+        {
+          "en": "These reforms laid the foundations of the modern welfare state.",
+          "tr": "Bu reformlar modern sosyal devletin temellerini attı."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0055",
+          "form": "Revolution"
+        },
+        {
+          "word": "sos-0056",
+          "form": "transformed"
+        },
+        {
+          "word": "sos-0057",
+          "form": "manufactured"
+        },
+        {
+          "word": "sos-0024",
+          "form": "factories"
+        },
+        {
+          "word": "sos-0058",
+          "form": "rural"
+        },
+        {
+          "word": "sos-0059",
+          "form": "migrated"
+        },
+        {
+          "word": "sos-0060",
+          "form": "employment"
+        },
+        {
+          "word": "sos-0061",
+          "form": "harsh"
+        },
+        {
+          "word": "sos-0026",
+          "form": "shifts"
+        },
+        {
+          "word": "sos-0062",
+          "form": "trade unions"
+        },
+        {
+          "word": "sos-0063",
+          "form": "demand"
+        },
+        {
+          "word": "sos-0064",
+          "form": "regulate"
+        },
+        {
+          "word": "sos-0065",
+          "form": "labour"
+        },
+        {
+          "word": "sos-0066",
+          "form": "reforms"
+        },
+        {
+          "word": "sos-0019",
+          "form": "welfare"
+        }
+      ],
+      "questions": [
+        "sos-p005-q1",
+        "sos-p005-q2",
+        "sos-p005-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p006",
+      "order": 6,
+      "title": "Why fewer people vote",
+      "sentences": [
+        {
+          "en": "In many democracies, the proportion of citizens who vote in elections has declined over recent decades.",
+          "tr": "Birçok demokraside seçimlerde oy kullanan vatandaşların oranı son on yıllarda azaldı."
+        },
+        {
+          "en": "Political scientists have proposed several explanations for this trend.",
+          "tr": "Siyaset bilimciler bu eğilim için çeşitli açıklamalar ileri sürmüştür."
+        },
+        {
+          "en": "Some voters feel that a single vote is unlikely to change the result, while others have lost trust in politicians and institutions.",
+          "tr": "Bazı seçmenler tek bir oyun sonucu değiştirmesinin olası olmadığını düşünürken, bazıları siyasetçilere ve kurumlara olan güvenini yitirmiştir."
+        },
+        {
+          "en": "Young people participate less than older generations, although they are often active in other forms of political engagement, such as protests and online campaigns.",
+          "tr": "Gençler yaşlı kuşaklardan daha az katılır, ancak çoğu zaman protestolar ve çevrimiçi kampanyalar gibi başka siyasi katılım biçimlerinde etkindirler."
+        },
+        {
+          "en": "To increase turnout, some countries have made voting compulsory, whereas others have made registration easier or allowed citizens to vote by post.",
+          "tr": "Katılım oranını artırmak için bazı ülkeler oy kullanmayı zorunlu kılmış, bazıları ise kaydı kolaylaştırmış ya da vatandaşlara posta yoluyla oy kullanma olanağı tanımıştır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0068",
+          "form": "democracies"
+        },
+        {
+          "word": "sos-0032",
+          "form": "citizens"
+        },
+        {
+          "word": "sos-0033",
+          "form": "elections"
+        },
+        {
+          "word": "sos-0069",
+          "form": "Political"
+        },
+        {
+          "word": "sos-0070",
+          "form": "proposed"
+        },
+        {
+          "word": "sos-0034",
+          "form": "voters"
+        },
+        {
+          "word": "sos-0035",
+          "form": "trust"
+        },
+        {
+          "word": "sos-0071",
+          "form": "institutions"
+        },
+        {
+          "word": "sos-0072",
+          "form": "participate"
+        },
+        {
+          "word": "sos-0073",
+          "form": "engagement"
+        },
+        {
+          "word": "sos-0036",
+          "form": "protests"
+        },
+        {
+          "word": "sos-0074",
+          "form": "campaigns"
+        },
+        {
+          "word": "sos-0075",
+          "form": "turnout"
+        },
+        {
+          "word": "sos-0076",
+          "form": "compulsory"
+        },
+        {
+          "word": "sos-0077",
+          "form": "registration"
+        }
+      ],
+      "questions": [
+        "sos-p006-q1",
+        "sos-p006-q2",
+        "sos-p006-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p007",
+      "order": 7,
+      "title": "Growing up with two languages",
+      "sentences": [
+        {
+          "en": "In much of the world, children grow up speaking more than one language, yet parents sometimes worry that bilingualism will confuse their children or delay their development.",
+          "tr": "Dünyanın büyük bölümünde çocuklar birden fazla dil konuşarak büyür; yine de ebeveynler bazen iki dilliliğin çocuklarının kafasını karıştıracağından ya da gelişimlerini geciktireceğinden kaygılanır."
+        },
+        {
+          "en": "Research, however, suggests that young children are remarkably capable of acquiring two languages at once.",
+          "tr": "Ancak araştırmalar küçük çocukların aynı anda iki dil edinme konusunda dikkat çekici ölçüde yetenekli olduğunu düşündürüyor."
+        },
+        {
+          "en": "Although bilingual children may initially have a smaller vocabulary in each language, their total vocabulary is usually similar to that of monolingual children.",
+          "tr": "İki dilli çocukların başlangıçta her dildeki sözcük dağarcığı daha küçük olabilir, ancak toplam sözcük dağarcıkları genellikle tek dilli çocuklarınkine benzer."
+        },
+        {
+          "en": "Some studies have also reported cognitive advantages, such as better control of attention, although these findings remain controversial.",
+          "tr": "Bazı çalışmalar daha iyi dikkat denetimi gibi bilişsel avantajlar da bildirmiştir, ancak bu bulgular tartışmalı olmayı sürdürüyor."
+        },
+        {
+          "en": "What matters most is regular exposure to both languages in meaningful situations.",
+          "tr": "En önemli olan, iki dille de anlamlı durumlarda düzenli olarak karşılaşmaktır."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0078",
+          "form": "bilingualism"
+        },
+        {
+          "word": "sos-0037",
+          "form": "confuse"
+        },
+        {
+          "word": "sos-0079",
+          "form": "delay"
+        },
+        {
+          "word": "sos-0080",
+          "form": "development"
+        },
+        {
+          "word": "sos-0081",
+          "form": "capable"
+        },
+        {
+          "word": "sos-0082",
+          "form": "acquiring"
+        },
+        {
+          "word": "sos-0083",
+          "form": "bilingual"
+        },
+        {
+          "word": "sos-0084",
+          "form": "initially"
+        },
+        {
+          "word": "sos-0038",
+          "form": "vocabulary"
+        },
+        {
+          "word": "sos-0085",
+          "form": "monolingual"
+        },
+        {
+          "word": "sos-0086",
+          "form": "cognitive"
+        },
+        {
+          "word": "sos-0039",
+          "form": "advantages"
+        },
+        {
+          "word": "sos-0087",
+          "form": "findings"
+        },
+        {
+          "word": "sos-0088",
+          "form": "controversial"
+        },
+        {
+          "word": "sos-0089",
+          "form": "exposure"
+        }
+      ],
+      "questions": [
+        "sos-p007-q1",
+        "sos-p007-q2",
+        "sos-p007-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p008",
+      "order": 8,
+      "title": "Globalisation and its critics",
+      "sentences": [
+        {
+          "en": "Over the past half century, the world economy has become far more integrated.",
+          "tr": "Son yarım yüzyılda dünya ekonomisi çok daha bütünleşik hâle geldi."
+        },
+        {
+          "en": "Falling transport costs and lower tariffs have allowed companies to locate production wherever labour and materials are cheapest.",
+          "tr": "Düşen taşıma maliyetleri ve daha düşük gümrük vergileri şirketlerin üretimi emeğin ve hammaddenin en ucuz olduğu yere kaydırmasına olanak tanıdı."
+        },
+        {
+          "en": "Supporters of globalisation argue that it has lifted hundreds of millions of people out of poverty, particularly in Asia.",
+          "tr": "Küreselleşmeyi destekleyenler onun özellikle Asya'da yüz milyonlarca insanı yoksulluktan kurtardığını savunur."
+        },
+        {
+          "en": "Critics, however, point out that the benefits have been unevenly distributed, as some industrial regions in wealthy countries lost jobs when factories moved abroad.",
+          "tr": "Ancak eleştirenler, fabrikalar yurt dışına taşınınca zengin ülkelerdeki bazı sanayi bölgelerinin iş kaybettiğini belirterek yararların eşitsiz dağıldığına dikkat çeker."
+        },
+        {
+          "en": "Recent disruptions to supply chains have also led many governments to reconsider their dependence on distant suppliers for essential goods.",
+          "tr": "Tedarik zincirlerindeki son aksamalar da birçok hükümetin temel mallar için uzak tedarikçilere olan bağımlılığını yeniden gözden geçirmesine yol açtı."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0104",
+          "form": "integrated"
+        },
+        {
+          "word": "sos-0105",
+          "form": "transport"
+        },
+        {
+          "word": "sos-0106",
+          "form": "tariffs"
+        },
+        {
+          "word": "sos-0107",
+          "form": "companies"
+        },
+        {
+          "word": "sos-0108",
+          "form": "locate"
+        },
+        {
+          "word": "sos-0065",
+          "form": "labour"
+        },
+        {
+          "word": "sos-0109",
+          "form": "globalisation"
+        },
+        {
+          "word": "sos-0110",
+          "form": "argue"
+        },
+        {
+          "word": "sos-0111",
+          "form": "poverty"
+        },
+        {
+          "word": "sos-0112",
+          "form": "Critics"
+        },
+        {
+          "word": "sos-0113",
+          "form": "unevenly"
+        },
+        {
+          "word": "sos-0114",
+          "form": "distributed"
+        },
+        {
+          "word": "sos-0115",
+          "form": "wealthy"
+        },
+        {
+          "word": "sos-0117",
+          "form": "supply chains"
+        },
+        {
+          "word": "sos-0118",
+          "form": "dependence"
+        }
+      ],
+      "questions": [
+        "sos-p008-q1",
+        "sos-p008-q2",
+        "sos-p008-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p009",
+      "order": 9,
+      "title": "How reliable are eyewitnesses?",
+      "sentences": [
+        {
+          "en": "Courts have traditionally given great weight to the testimony of eyewitnesses.",
+          "tr": "Mahkemeler geleneksel olarak görgü tanıklarının ifadelerine büyük önem vermiştir."
+        },
+        {
+          "en": "Psychological research, however, shows that memory is not a perfect recording of events but is reconstructed each time it is recalled.",
+          "tr": "Ancak psikolojik araştırmalar belleğin olayların kusursuz bir kaydı olmadığını, her hatırlandığında yeniden kurulduğunu gösteriyor."
+        },
+        {
+          "en": "In one well-known type of study, participants watched a film of a car accident and were then asked how fast the cars were going when they \"smashed\" or \"hit\" each other.",
+          "tr": "İyi bilinen bir çalışma türünde katılımcılar bir trafik kazasının filmini izledi, ardından araçların birbirine \"çarpıp parçaladığında\" ya da \"çarptığında\" ne kadar hızlı gittikleri soruldu."
+        },
+        {
+          "en": "Those who heard the word \"smashed\" gave higher estimates of speed and were more likely to report seeing broken glass, although there was none.",
+          "tr": "\"Çarpıp parçaladı\" sözcüğünü duyanlar hız için daha yüksek tahminlerde bulundu ve hiç olmamasına rağmen kırık cam gördüklerini bildirme olasılıkları daha yüksekti."
+        },
+        {
+          "en": "Such findings have changed how police interview witnesses, with the aim of avoiding leading questions.",
+          "tr": "Bu tür bulgular, yönlendirici sorulardan kaçınma amacıyla polisin tanıklarla görüşme biçimini değiştirdi."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0119",
+          "form": "Courts"
+        },
+        {
+          "word": "sos-0120",
+          "form": "weight"
+        },
+        {
+          "word": "sos-0121",
+          "form": "testimony"
+        },
+        {
+          "word": "sos-0122",
+          "form": "eyewitnesses"
+        },
+        {
+          "word": "sos-0123",
+          "form": "Psychological"
+        },
+        {
+          "word": "sos-0124",
+          "form": "perfect"
+        },
+        {
+          "word": "sos-0125",
+          "form": "reconstructed"
+        },
+        {
+          "word": "sos-0126",
+          "form": "recalled"
+        },
+        {
+          "word": "sos-0127",
+          "form": "accident"
+        },
+        {
+          "word": "sos-0128",
+          "form": "estimates"
+        },
+        {
+          "word": "sos-0129",
+          "form": "report"
+        },
+        {
+          "word": "sos-0130",
+          "form": "interview"
+        },
+        {
+          "word": "sos-0131",
+          "form": "witnesses"
+        },
+        {
+          "word": "sos-0132",
+          "form": "aim"
+        },
+        {
+          "word": "sos-0133",
+          "form": "leading questions"
+        }
+      ],
+      "questions": [
+        "sos-p009-q1",
+        "sos-p009-q2",
+        "sos-p009-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p010",
+      "order": 10,
+      "title": "The printing press and the spread of ideas",
+      "sentences": [
+        {
+          "en": "Before the middle of the fifteenth century, books in Europe were copied by hand, which made them rare and expensive.",
+          "tr": "On beşinci yüzyılın ortasından önce Avrupa'da kitaplar elle çoğaltılıyordu; bu da onları nadir ve pahalı kılıyordu."
+        },
+        {
+          "en": "The introduction of the printing press with movable type changed this dramatically.",
+          "tr": "Hareketli harfli matbaanın kullanıma girmesi bunu çarpıcı biçimde değiştirdi."
+        },
+        {
+          "en": "Within a few decades, printers in dozens of cities were producing books in large numbers and at a much lower cost.",
+          "tr": "Birkaç on yıl içinde onlarca kentteki matbaacılar çok sayıda kitabı çok daha düşük maliyetle basıyordu."
+        },
+        {
+          "en": "As a result, literacy gradually increased, and new ideas could circulate far more quickly than before.",
+          "tr": "Bunun sonucunda okuryazarlık yavaş yavaş arttı ve yeni fikirler eskisinden çok daha hızlı yayılabildi."
+        },
+        {
+          "en": "Historians argue that printing played a significant role in the religious and scientific debates of the following centuries, because it allowed authors to reach a wide audience without the approval of the authorities.",
+          "tr": "Tarihçiler, matbaanın sonraki yüzyılların dinî ve bilimsel tartışmalarında önemli bir rol oynadığını savunur, çünkü yazarların yetkililerin onayı olmadan geniş bir kitleye ulaşmasını sağladı."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0134",
+          "form": "century"
+        },
+        {
+          "word": "sos-0135",
+          "form": "copied"
+        },
+        {
+          "word": "sos-0136",
+          "form": "rare"
+        },
+        {
+          "word": "sos-0137",
+          "form": "introduction"
+        },
+        {
+          "word": "sos-0138",
+          "form": "dramatically"
+        },
+        {
+          "word": "sos-0139",
+          "form": "dozens"
+        },
+        {
+          "word": "sos-0140",
+          "form": "literacy"
+        },
+        {
+          "word": "sos-0141",
+          "form": "circulate"
+        },
+        {
+          "word": "sos-0142",
+          "form": "Historians"
+        },
+        {
+          "word": "sos-0101",
+          "form": "significant"
+        },
+        {
+          "word": "sos-0143",
+          "form": "religious"
+        },
+        {
+          "word": "sos-0144",
+          "form": "debates"
+        },
+        {
+          "word": "sos-0145",
+          "form": "authors"
+        },
+        {
+          "word": "sos-0146",
+          "form": "audience"
+        },
+        {
+          "word": "sos-0147",
+          "form": "approval"
+        }
+      ],
+      "questions": [
+        "sos-p010-q1",
+        "sos-p010-q2",
+        "sos-p010-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p011",
+      "order": 11,
+      "title": "Social media and political division",
+      "sentences": [
+        {
+          "en": "Social media platforms allow people to share news and opinions instantly with millions of others, yet many observers fear that they also deepen political divisions.",
+          "tr": "Sosyal medya platformları insanların haberleri ve görüşleri milyonlarca kişiyle anında paylaşmasına olanak tanır; yine de birçok gözlemci bunların siyasi ayrılıkları da derinleştirdiğinden korkuyor."
+        },
+        {
+          "en": "Because algorithms tend to show users content similar to what they have already engaged with, people may mainly see views that confirm their existing beliefs.",
+          "tr": "Algoritmalar kullanıcılara daha önce ilgilendikleri içeriğe benzer içerik gösterme eğiliminde olduğundan, insanlar çoğunlukla var olan inançlarını pekiştiren görüşleri görebilir."
+        },
+        {
+          "en": "Over time, this can create so-called echo chambers in which opposing arguments are rarely heard.",
+          "tr": "Zamanla bu, karşıt argümanların nadiren duyulduğu yankı odaları denen ortamlar yaratabilir."
+        },
+        {
+          "en": "Emotional and provocative posts also spread faster than calm ones.",
+          "tr": "Duygusal ve kışkırtıcı gönderiler de sakin olanlardan daha hızlı yayılır."
+        },
+        {
+          "en": "Nevertheless, the evidence is mixed: some studies find that social media users actually encounter a wider range of opinions than people who rely only on traditional news sources.",
+          "tr": "Yine de kanıtlar karışık: bazı çalışmalar sosyal medya kullanıcılarının aslında yalnızca geleneksel haber kaynaklarına güvenenlerden daha geniş bir görüş yelpazesiyle karşılaştığını buluyor."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0148",
+          "form": "platforms"
+        },
+        {
+          "word": "sos-0149",
+          "form": "opinions"
+        },
+        {
+          "word": "sos-0150",
+          "form": "instantly"
+        },
+        {
+          "word": "sos-0151",
+          "form": "observers"
+        },
+        {
+          "word": "sos-0152",
+          "form": "divisions"
+        },
+        {
+          "word": "sos-0153",
+          "form": "algorithms"
+        },
+        {
+          "word": "sos-0154",
+          "form": "content"
+        },
+        {
+          "word": "sos-0155",
+          "form": "confirm"
+        },
+        {
+          "word": "sos-0156",
+          "form": "beliefs"
+        },
+        {
+          "word": "sos-0157",
+          "form": "echo chambers"
+        },
+        {
+          "word": "sos-0158",
+          "form": "opposing"
+        },
+        {
+          "word": "sos-0159",
+          "form": "Emotional"
+        },
+        {
+          "word": "sos-0160",
+          "form": "provocative"
+        },
+        {
+          "word": "sos-0100",
+          "form": "evidence"
+        },
+        {
+          "word": "sos-0161",
+          "form": "encounter"
+        }
+      ],
+      "questions": [
+        "sos-p011-q1",
+        "sos-p011-q2",
+        "sos-p011-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p012",
+      "order": 12,
+      "title": "Investing in the early years",
+      "sentences": [
+        {
+          "en": "A child's brain develops faster in the first five years of life than at any later stage.",
+          "tr": "Bir çocuğun beyni yaşamın ilk beş yılında sonraki herhangi bir evreden daha hızlı gelişir."
+        },
+        {
+          "en": "Experiences during this period, including the amount of language children hear and the quality of their relationships with caregivers, have lasting effects on their development.",
+          "tr": "Bu dönemdeki yaşantıların, çocukların duyduğu dil miktarı ve bakım verenlerle ilişkilerinin niteliği dahil, gelişimleri üzerinde kalıcı etkileri vardır."
+        },
+        {
+          "en": "Children from low-income families are more likely to start school behind their peers, and this gap often widens over time.",
+          "tr": "Düşük gelirli ailelerden gelen çocukların okula akranlarının gerisinde başlama olasılığı daha yüksektir ve bu fark çoğu zaman zamanla açılır."
+        },
+        {
+          "en": "For this reason, many economists consider high-quality early education one of the most effective forms of public spending.",
+          "tr": "Bu nedenle birçok iktisatçı nitelikli erken eğitimi kamu harcamasının en etkili biçimlerinden biri olarak görür."
+        },
+        {
+          "en": "Programmes that combine preschool with support for parents have been shown to improve later outcomes in education, employment and health.",
+          "tr": "Okul öncesi eğitimi ebeveyn desteğiyle birleştiren programların eğitim, istihdam ve sağlıkta sonraki sonuçları iyileştirdiği gösterilmiştir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0162",
+          "form": "stage"
+        },
+        {
+          "word": "sos-0163",
+          "form": "Experiences"
+        },
+        {
+          "word": "sos-0164",
+          "form": "relationships"
+        },
+        {
+          "word": "sos-0165",
+          "form": "caregivers"
+        },
+        {
+          "word": "sos-0166",
+          "form": "lasting"
+        },
+        {
+          "word": "sos-0167",
+          "form": "peers"
+        },
+        {
+          "word": "sos-0168",
+          "form": "gap"
+        },
+        {
+          "word": "sos-0169",
+          "form": "widens"
+        },
+        {
+          "word": "sos-0041",
+          "form": "economists"
+        },
+        {
+          "word": "sos-0170",
+          "form": "effective"
+        },
+        {
+          "word": "sos-0171",
+          "form": "spending"
+        },
+        {
+          "word": "sos-0172",
+          "form": "Programmes"
+        },
+        {
+          "word": "sos-0173",
+          "form": "preschool"
+        },
+        {
+          "word": "sos-0174",
+          "form": "outcomes"
+        },
+        {
+          "word": "sos-0060",
+          "form": "employment"
+        }
+      ],
+      "questions": [
+        "sos-p012-q1",
+        "sos-p012-q2",
+        "sos-p012-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p013",
+      "order": 13,
+      "title": "Prison or rehabilitation?",
+      "sentences": [
+        {
+          "en": "Societies have long debated the purpose of punishment.",
+          "tr": "Toplumlar uzun süredir cezanın amacını tartışıyor."
+        },
+        {
+          "en": "One view holds that prison should deter crime by making offenders face the consequences of their actions, while another emphasises rehabilitation, arguing that the main goal should be to help offenders return to society as law-abiding citizens.",
+          "tr": "Bir görüşe göre cezaevi, suçluları eylemlerinin sonuçlarıyla yüzleştirerek suçu caydırmalıdır; diğeri ise temel hedefin suçluların topluma yasalara saygılı vatandaşlar olarak dönmesine yardım etmek olması gerektiğini savunarak rehabilitasyonu vurgular."
+        },
+        {
+          "en": "Evidence suggests that harsh conditions alone do little to reduce reoffending, since many former prisoners commit new crimes within a few years of their release.",
+          "tr": "Kanıtlar tek başına ağır koşulların yeniden suç işlemeyi azaltmakta pek işe yaramadığını düşündürüyor, çünkü birçok eski mahkûm tahliyesinden sonraki birkaç yıl içinde yeni suçlar işliyor."
+        },
+        {
+          "en": "By contrast, education, job training and treatment for addiction appear to lower the risk.",
+          "tr": "Buna karşılık eğitim, meslek edindirme ve bağımlılık tedavisi riski düşürüyor görünüyor."
+        },
+        {
+          "en": "Critics nevertheless worry that such programmes are expensive and may seem too lenient to victims of crime.",
+          "tr": "Eleştirmenler yine de bu tür programların pahalı olduğundan ve suç mağdurlarına fazla yumuşak görünebileceğinden kaygılanıyor."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0175",
+          "form": "punishment"
+        },
+        {
+          "word": "sos-0176",
+          "form": "prison"
+        },
+        {
+          "word": "sos-0177",
+          "form": "deter"
+        },
+        {
+          "word": "sos-0178",
+          "form": "crime"
+        },
+        {
+          "word": "sos-0179",
+          "form": "offenders"
+        },
+        {
+          "word": "sos-0180",
+          "form": "consequences"
+        },
+        {
+          "word": "sos-0181",
+          "form": "emphasises"
+        },
+        {
+          "word": "sos-0182",
+          "form": "rehabilitation"
+        },
+        {
+          "word": "sos-0183",
+          "form": "goal"
+        },
+        {
+          "word": "sos-0184",
+          "form": "reoffending"
+        },
+        {
+          "word": "sos-0185",
+          "form": "commit"
+        },
+        {
+          "word": "sos-0186",
+          "form": "release"
+        },
+        {
+          "word": "sos-0187",
+          "form": "addiction"
+        },
+        {
+          "word": "sos-0188",
+          "form": "lenient"
+        },
+        {
+          "word": "sos-0189",
+          "form": "victims"
+        }
+      ],
+      "questions": [
+        "sos-p013-q1",
+        "sos-p013-q2",
+        "sos-p013-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sos-p014",
+      "order": 14,
+      "title": "Rites of passage",
+      "sentences": [
+        {
+          "en": "In every culture, certain ceremonies mark the transition from one stage of life to another, and anthropologists call these events rites of passage.",
+          "tr": "Her kültürde belirli törenler yaşamın bir evresinden diğerine geçişi simgeler; antropologlar bu olaylara geçiş ayinleri der."
+        },
+        {
+          "en": "Examples include naming ceremonies after birth, initiation rituals during adolescence, weddings and funerals.",
+          "tr": "Doğumdan sonraki ad koyma törenleri, ergenlikteki erginlenme ritüelleri, düğünler ve cenaze törenleri bunlara örnektir."
+        },
+        {
+          "en": "Although their forms vary enormously, such rites typically follow a similar structure.",
+          "tr": "Biçimleri büyük farklılık gösterse de bu ayinler genellikle benzer bir yapı izler."
+        },
+        {
+          "en": "The individual is first separated from their previous status, then passes through a period of uncertainty, and finally returns to the community in a new role.",
+          "tr": "Birey önce önceki statüsünden ayrılır, ardından bir belirsizlik döneminden geçer ve sonunda topluluğa yeni bir rolle döner."
+        },
+        {
+          "en": "These rituals help both individuals and groups to cope with change, and they reinforce shared values.",
+          "tr": "Bu ritüeller hem bireylerin hem de grupların değişimle başa çıkmasına yardım eder ve ortak değerleri pekiştirir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sos-0190",
+          "form": "ceremonies"
+        },
+        {
+          "word": "sos-0191",
+          "form": "transition"
+        },
+        {
+          "word": "sos-0192",
+          "form": "anthropologists"
+        },
+        {
+          "word": "sos-0193",
+          "form": "rites"
+        },
+        {
+          "word": "sos-0194",
+          "form": "initiation"
+        },
+        {
+          "word": "sos-0195",
+          "form": "rituals"
+        },
+        {
+          "word": "sos-0196",
+          "form": "adolescence"
+        },
+        {
+          "word": "sos-0197",
+          "form": "weddings"
+        },
+        {
+          "word": "sos-0198",
+          "form": "funerals"
+        },
+        {
+          "word": "sos-0199",
+          "form": "enormously"
+        },
+        {
+          "word": "sos-0200",
+          "form": "typically"
+        },
+        {
+          "word": "sos-0201",
+          "form": "individual"
+        },
+        {
+          "word": "sos-0202",
+          "form": "status"
+        },
+        {
+          "word": "sos-0203",
+          "form": "uncertainty"
+        },
+        {
+          "word": "sos-0204",
+          "form": "reinforce"
+        }
+      ],
+      "questions": [
+        "sos-p014-q1",
+        "sos-p014-q2",
+        "sos-p014-q3"
       ],
       "approved": false
     }
@@ -1247,6 +7964,594 @@
       "answer": 4,
       "explanation": "survey: anket, araştırma",
       "approved": false
+    },
+    {
+      "id": "sos-p003-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p003",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why unemployment always causes inflation",
+        "how to become an economist",
+        "the history of central banks",
+        "why prices never change in a healthy economy",
+        "the causes of inflation and how central banks try to control it"
+      ],
+      "answer": 4,
+      "explanation": "Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p003-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p003",
+      "text": "It can be inferred from the passage that raising interest rates ___.",
+      "options": [
+        "has no effect on the economy",
+        "increases consumer spending",
+        "makes borrowing cheaper",
+        "always ends a recession",
+        "involves a risk as well as a benefit"
+      ],
+      "answer": 4,
+      "explanation": "Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunluğa yol açabilir; yarar kadar risk de taşır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p003-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p003",
+      "text": "The word 'distinguish' in the passage is closest in meaning to ___.",
+      "options": [
+        "measure",
+        "tell the difference",
+        "ignore",
+        "reduce",
+        "combine"
+      ],
+      "answer": 1,
+      "explanation": "'distinguish between two main causes' iki temel neden arasında ayrım yapmak demektir.",
+      "approved": false,
+      "word": "sos-0042"
+    },
+    {
+      "id": "sos-p004-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p004",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why people tend to go along with a group, even when it is wrong",
+        "how psychologists design questionnaires",
+        "how to win an argument",
+        "why majorities are always right",
+        "why people cannot judge the length of lines"
+      ],
+      "answer": 0,
+      "explanation": "Metin insanların grup yanılsa bile neden gruba uyma eğiliminde olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p004-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p004",
+      "text": "It can be inferred from the passage that a person in a group is more likely to give an honest answer if ___.",
+      "options": [
+        "they want to be accepted",
+        "they assume the group knows better",
+        "someone else also disagrees with the group",
+        "the answer is very difficult",
+        "everyone else agrees"
+      ],
+      "answer": 2,
+      "explanation": "Tek bir kişinin bile açıkça karşı çıkması baskıyı zayıflatır; böylece dürüst yanıt olasılığı artar.",
+      "approved": false
+    },
+    {
+      "id": "sos-p004-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p004",
+      "text": "The word 'tendency' in the passage is closest in meaning to ___.",
+      "options": [
+        "rule",
+        "mistake",
+        "inclination",
+        "experiment",
+        "ability"
+      ],
+      "answer": 2,
+      "explanation": "'this tendency' bu eğilim demektir.",
+      "approved": false,
+      "word": "sos-0052"
+    },
+    {
+      "id": "sos-p005-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p005",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the history of British agriculture",
+        "why rural life was better than city life",
+        "how industrialisation changed work and led to social reforms",
+        "how children were educated in the eighteenth century",
+        "why steam engines were invented"
+      ],
+      "answer": 2,
+      "explanation": "Metin sanayileşmenin çalışma hayatını nasıl değiştirdiğini ve toplumsal reformlara nasıl yol açtığını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p005-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p005",
+      "text": "It can be inferred from the passage that the first laws regulating labour ___.",
+      "options": [
+        "made working hours longer",
+        "applied only to rural areas",
+        "were partly a response to pressure from workers",
+        "were introduced before the Industrial Revolution",
+        "were opposed by trade unions"
+      ],
+      "answer": 2,
+      "explanation": "İşçiler sendikalarla talepte bulunduktan sonra yasalar çıkarıldı; yasalar kısmen bu baskıya yanıttı.",
+      "approved": false
+    },
+    {
+      "id": "sos-p005-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p005",
+      "text": "The word 'harsh' in the passage is closest in meaning to ___.",
+      "options": [
+        "modern",
+        "flexible",
+        "severe",
+        "pleasant",
+        "safe"
+      ],
+      "answer": 2,
+      "explanation": "'working conditions were often harsh' çalışma koşulları çoğu zaman ağırdı demektir.",
+      "approved": false,
+      "word": "sos-0061"
+    },
+    {
+      "id": "sos-p006-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p006",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how elections are organised",
+        "why compulsory voting is unfair",
+        "the history of democracy",
+        "why young people are not interested in politics at all",
+        "why voting has declined and how countries try to increase it"
+      ],
+      "answer": 4,
+      "explanation": "Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p006-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p006",
+      "text": "It can be inferred from the passage that low turnout among young people ___.",
+      "options": [
+        "is the same in every country",
+        "is caused by compulsory voting",
+        "does not necessarily mean they have no interest in politics",
+        "proves that they do not care about society",
+        "has increased trust in institutions"
+      ],
+      "answer": 2,
+      "explanation": "Gençler başka siyasi katılım biçimlerinde etkindir; düşük katılım siyasete ilgisiz oldukları anlamına gelmez.",
+      "approved": false
+    },
+    {
+      "id": "sos-p006-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p006",
+      "text": "The word 'compulsory' in the passage is closest in meaning to ___.",
+      "options": [
+        "expensive",
+        "popular",
+        "optional",
+        "unusual",
+        "required by law"
+      ],
+      "answer": 4,
+      "explanation": "'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.",
+      "approved": false,
+      "word": "sos-0076"
+    },
+    {
+      "id": "sos-p007-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p007",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the history of language teaching",
+        "why bilingual children have learning difficulties",
+        "why monolingual children are more intelligent",
+        "what research says about children who learn two languages",
+        "how to teach grammar to young children"
+      ],
+      "answer": 3,
+      "explanation": "Metin iki dil öğrenen çocuklar hakkında araştırmaların ne söylediğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p007-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p007",
+      "text": "It can be inferred from the passage that parents who fear bilingualism will harm their child ___.",
+      "options": [
+        "should avoid exposure to both languages",
+        "are supported by all studies",
+        "are not supported by most research",
+        "should stop speaking one of the languages",
+        "are completely right"
+      ],
+      "answer": 2,
+      "explanation": "Araştırmalar çocukların iki dili rahatça edinebildiğini gösteriyor; bu korkular çoğu araştırmayla desteklenmiyor.",
+      "approved": false
+    },
+    {
+      "id": "sos-p007-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p007",
+      "text": "The word 'controversial' in the passage is closest in meaning to ___.",
+      "options": [
+        "recent",
+        "popular",
+        "disputed",
+        "proven",
+        "harmful"
+      ],
+      "answer": 2,
+      "explanation": "'these findings remain controversial' bu bulgular hâlâ tartışmalı demektir.",
+      "approved": false,
+      "word": "sos-0088"
+    },
+    {
+      "id": "sos-p008-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p008",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why tariffs should be raised everywhere",
+        "the history of shipping",
+        "how factories are built in Asia",
+        "why poverty has increased worldwide",
+        "the benefits and costs of a more connected world economy"
+      ],
+      "answer": 4,
+      "explanation": "Metin daha bağlantılı bir dünya ekonomisinin yararlarını ve bedellerini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p008-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p008",
+      "text": "It can be inferred from the passage that a worker in an old industrial town in a rich country ___.",
+      "options": [
+        "may have lost out from globalisation",
+        "has certainly gained from it",
+        "was unaffected by factories moving",
+        "pays higher tariffs than before",
+        "moved to Asia to find work"
+      ],
+      "answer": 0,
+      "explanation": "Bazı zengin ülke sanayi bölgeleri iş kaybetti; oradaki bir işçi küreselleşmeden zarar görmüş olabilir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p008-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p008",
+      "text": "The word 'unevenly' in the passage is closest in meaning to ___.",
+      "options": [
+        "fairly",
+        "rapidly",
+        "unequally",
+        "widely",
+        "secretly"
+      ],
+      "answer": 2,
+      "explanation": "'unevenly distributed' eşitsiz dağılmış demektir.",
+      "approved": false,
+      "word": "sos-0113"
+    },
+    {
+      "id": "sos-p009-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p009",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "how car accidents are investigated",
+        "why police officers make mistakes",
+        "how to improve your memory",
+        "why eyewitness memories can be unreliable",
+        "why courts should ignore all witnesses"
+      ],
+      "answer": 3,
+      "explanation": "Metin görgü tanığı anılarının neden güvenilmez olabileceğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p009-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p009",
+      "text": "It can be inferred from the passage that the way a question is worded ___.",
+      "options": [
+        "makes witnesses more accurate",
+        "only matters in written tests",
+        "is decided by the court",
+        "has no effect on memory",
+        "can change what a witness remembers"
+      ],
+      "answer": 4,
+      "explanation": "\"Smashed\" sözcüğü tahminleri ve anıları değiştirdi; sorunun ifadesi tanığın hatırladığını değiştirebilir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p009-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p009",
+      "text": "The word 'reconstructed' in the passage is closest in meaning to ___.",
+      "options": [
+        "forgotten",
+        "copied exactly",
+        "deleted",
+        "recorded",
+        "rebuilt"
+      ],
+      "answer": 4,
+      "explanation": "'is reconstructed each time it is recalled' her hatırlandığında yeniden kurulur demektir.",
+      "approved": false,
+      "word": "sos-0125"
+    },
+    {
+      "id": "sos-p010-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p010",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the life of a famous printer",
+        "how paper is made",
+        "why handwritten books were better than printed ones",
+        "how printing made books cheaper and helped ideas spread",
+        "why literacy fell after printing"
+      ],
+      "answer": 3,
+      "explanation": "Metin matbaanın kitapları nasıl ucuzlattığını ve fikirlerin yayılmasına nasıl yardım ettiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p010-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p010",
+      "text": "It can be inferred from the passage that before printing, the authorities ___.",
+      "options": [
+        "had no interest in books",
+        "printed most books themselves",
+        "encouraged everyone to read",
+        "made books cheaper",
+        "found it easier to control which ideas spread"
+      ],
+      "answer": 4,
+      "explanation": "Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağladı; öncesinde yetkililer fikirlerin yayılmasını daha kolay denetliyordu.",
+      "approved": false
+    },
+    {
+      "id": "sos-p010-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p010",
+      "text": "The word 'circulate' in the passage is closest in meaning to ___.",
+      "options": [
+        "disappear",
+        "be printed",
+        "be banned",
+        "spread",
+        "change"
+      ],
+      "answer": 3,
+      "explanation": "'new ideas could circulate' yeni fikirler yayılabilirdi demektir.",
+      "approved": false,
+      "word": "sos-0141"
+    },
+    {
+      "id": "sos-p011-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p011",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why traditional news is always reliable",
+        "how to write a popular post",
+        "the history of the internet",
+        "why algorithms are illegal",
+        "the debate over whether social media increases political division"
+      ],
+      "answer": 4,
+      "explanation": "Metin sosyal medyanın siyasi ayrılıkları artırıp artırmadığına ilişkin tartışmayı anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p011-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p011",
+      "text": "It can be inferred from the passage that the effect of social media on political division ___.",
+      "options": [
+        "has nothing to do with algorithms",
+        "is not yet clearly established",
+        "only affects older users",
+        "is always positive",
+        "has been fully proven"
+      ],
+      "answer": 1,
+      "explanation": "Kanıtların karışık olduğu belirtiliyor; etki henüz kesin olarak ortaya konmamıştır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p011-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p011",
+      "text": "The word 'confirm' in the passage is closest in meaning to ___.",
+      "options": [
+        "hide",
+        "question",
+        "support",
+        "replace",
+        "challenge"
+      ],
+      "answer": 2,
+      "explanation": "'views that confirm their existing beliefs' var olan inançlarını destekleyen görüşler demektir.",
+      "approved": false,
+      "word": "sos-0155"
+    },
+    {
+      "id": "sos-p012-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p012",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the cost of university education",
+        "how the brain develops in adults",
+        "why the first years of life matter and why early education is a good investment",
+        "why parents should not work",
+        "why children should start school at three"
+      ],
+      "answer": 2,
+      "explanation": "Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken eğitimin neden iyi bir yatırım olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p012-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p012",
+      "text": "It can be inferred from the passage that waiting until children start school to help them ___.",
+      "options": [
+        "is recommended by most economists",
+        "is the most effective approach",
+        "may be less effective than helping earlier",
+        "closes the gap completely",
+        "costs more than preschool programmes"
+      ],
+      "answer": 2,
+      "explanation": "Fark zamanla açılır ve erken eğitim en etkili harcamalardan sayılır; beklemek daha az etkili olabilir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p012-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p012",
+      "text": "The word 'lasting' in the passage is closest in meaning to ___.",
+      "options": [
+        "temporary",
+        "small",
+        "long-term",
+        "surprising",
+        "negative"
+      ],
+      "answer": 2,
+      "explanation": "'lasting effects' kalıcı, uzun süreli etkiler demektir.",
+      "approved": false,
+      "word": "sos-0166"
+    },
+    {
+      "id": "sos-p013-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p013",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the history of prisons",
+        "the debate between punishment and rehabilitation in dealing with crime",
+        "how crimes are investigated",
+        "why victims prefer rehabilitation",
+        "why prisons should be closed"
+      ],
+      "answer": 1,
+      "explanation": "Metin suçla mücadelede cezalandırma ile rehabilitasyon arasındaki tartışmayı anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p013-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p013",
+      "text": "It can be inferred from the passage that offering education in prison ___.",
+      "options": [
+        "is a form of harsh punishment",
+        "makes reoffending more likely",
+        "is supported by all victims",
+        "is cheaper than doing nothing",
+        "may reduce the number of future crimes"
+      ],
+      "answer": 4,
+      "explanation": "Eğitim ve meslek edindirmenin riski düşürdüğü belirtiliyor; gelecekteki suçları azaltabilir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p013-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p013",
+      "text": "The word 'deter' in the passage is closest in meaning to ___.",
+      "options": [
+        "punish",
+        "report",
+        "discourage",
+        "forgive",
+        "cause"
+      ],
+      "answer": 2,
+      "explanation": "'deter crime' suçu caydırmak demektir.",
+      "approved": false,
+      "word": "sos-0177"
+    },
+    {
+      "id": "sos-p014-q1",
+      "kind": "anaFikir",
+      "paragraph": "sos-p014",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the history of naming ceremonies",
+        "why weddings are more important than funerals",
+        "why rituals are disappearing",
+        "how anthropologists choose communities to study",
+        "the common structure and purpose of ceremonies that mark life changes"
+      ],
+      "answer": 4,
+      "explanation": "Metin yaşamdaki değişimleri simgeleyen törenlerin ortak yapısını ve amacını anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sos-p014-q2",
+      "kind": "cikarim",
+      "paragraph": "sos-p014",
+      "text": "It can be inferred from the passage that a graduation ceremony ___.",
+      "options": [
+        "has no social function",
+        "separates individuals from the community permanently",
+        "creates uncertainty that never ends",
+        "could be seen as a modern rite of passage",
+        "is found only in traditional societies"
+      ],
+      "answer": 3,
+      "explanation": "Mezuniyet bir evreden diğerine geçişi simgeleyen bir tören; modern bir geçiş ayini olarak görülebilir.",
+      "approved": false
+    },
+    {
+      "id": "sos-p014-q3",
+      "kind": "baglam",
+      "paragraph": "sos-p014",
+      "text": "The word 'reinforce' in the passage is closest in meaning to ___.",
+      "options": [
+        "change",
+        "forget",
+        "question",
+        "replace",
+        "strengthen"
+      ],
+      "answer": 4,
+      "explanation": "'reinforce shared values' ortak değerleri güçlendirmek demektir.",
+      "approved": false,
+      "word": "sos-0204"
     }
   ]
 }

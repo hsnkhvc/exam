@@ -1,0 +1,2670 @@
+{
+ "section": "sosyal",
+ "batch": "01",
+ "words": [
+  {
+   "band": "temel",
+   "word": "price",
+   "pos": "noun",
+   "meanings": [
+    "fiyat"
+   ],
+   "patterns": [
+    [
+     "rising prices",
+     "yükselen fiyatlar"
+    ],
+    [
+     "price increase",
+     "fiyat artışı"
+    ]
+   ],
+   "example": [
+    "The price of bread rose sharply last year.",
+    "Ekmeğin fiyatı geçen yıl keskin biçimde arttı."
+   ],
+   "synonyms": [
+    "cost"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "goods",
+   "pos": "noun",
+   "meanings": [
+    "mallar",
+    "ürünler"
+   ],
+   "patterns": [
+    [
+     "goods and services",
+     "mal ve hizmetler"
+    ],
+    [
+     "consumer goods",
+     "tüketim malları"
+    ]
+   ],
+   "example": [
+    "The country exports goods worth billions of dollars.",
+    "Ülke milyarlarca dolar değerinde mal ihraç ediyor."
+   ],
+   "synonyms": [
+    "products"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "factory",
+   "pos": "noun",
+   "meanings": [
+    "fabrika"
+   ],
+   "patterns": [
+    [
+     "factory workers",
+     "fabrika işçileri"
+    ],
+    [
+     "work in a factory",
+     "fabrikada çalışmak"
+    ]
+   ],
+   "example": [
+    "The factory employs over a thousand people.",
+    "Fabrika bin kişiden fazla insana iş veriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "wage",
+   "pos": "noun",
+   "meanings": [
+    "ücret",
+    "maaş"
+   ],
+   "patterns": [
+    [
+     "minimum wage",
+     "asgari ücret"
+    ],
+    [
+     "low wages",
+     "düşük ücretler"
+    ]
+   ],
+   "example": [
+    "The government raised the minimum wage.",
+    "Hükümet asgari ücreti artırdı."
+   ],
+   "synonyms": [
+    "pay",
+    "salary"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shift",
+   "pos": "noun",
+   "meanings": [
+    "vardiya"
+   ],
+   "patterns": [
+    [
+     "night shift",
+     "gece vardiyası"
+    ],
+    [
+     "work long shifts",
+     "uzun vardiyalarda çalışmak"
+    ]
+   ],
+   "example": [
+    "Nurses often work twelve-hour shifts.",
+    "Hemşireler çoğu zaman on iki saatlik vardiyalarla çalışır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "employ",
+   "pos": "verb",
+   "meanings": [
+    "istihdam etmek",
+    "çalıştırmak"
+   ],
+   "patterns": [
+    [
+     "employ workers",
+     "işçi çalıştırmak"
+    ],
+    [
+     "be employed in",
+     "...de çalışmak"
+    ]
+   ],
+   "example": [
+    "Small businesses employ most of the workforce.",
+    "İşgücünün çoğunu küçük işletmeler istihdam eder."
+   ],
+   "synonyms": [
+    "hire"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "length",
+   "pos": "noun",
+   "meanings": [
+    "uzunluk",
+    "süre"
+   ],
+   "patterns": [
+    [
+     "the length of",
+     "...in uzunluğu"
+    ],
+    [
+     "at length",
+     "uzun uzun"
+    ]
+   ],
+   "example": [
+    "The length of the working week has fallen over the last century.",
+    "Haftalık çalışma süresi geçen yüzyılda azaldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "incorrect",
+   "pos": "adjective",
+   "meanings": [
+    "yanlış"
+   ],
+   "patterns": [
+    [
+     "incorrect answer",
+     "yanlış yanıt"
+    ],
+    [
+     "incorrect information",
+     "yanlış bilgi"
+    ]
+   ],
+   "example": [
+    "Many people repeat incorrect information they read online.",
+    "Birçok kişi internette okuduğu yanlış bilgileri tekrarlıyor."
+   ],
+   "synonyms": [
+    "wrong"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "accept",
+   "pos": "verb",
+   "meanings": [
+    "kabul etmek"
+   ],
+   "patterns": [
+    [
+     "be accepted by",
+     "...tarafından kabul edilmek"
+    ],
+    [
+     "widely accepted",
+     "yaygın kabul gören"
+    ]
+   ],
+   "example": [
+    "Children want to be accepted by their peers.",
+    "Çocuklar akranları tarafından kabul edilmek ister."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "disagree",
+   "pos": "verb",
+   "meanings": [
+    "katılmamak",
+    "aynı fikirde olmamak"
+   ],
+   "patterns": [
+    [
+     "disagree with",
+     "...e katılmamak"
+    ],
+    [
+     "strongly disagree",
+     "kesinlikle katılmamak"
+    ]
+   ],
+   "example": [
+    "Historians disagree about the causes of the war.",
+    "Tarihçiler savaşın nedenleri konusunda aynı fikirde değil."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "citizen",
+   "pos": "noun",
+   "meanings": [
+    "vatandaş",
+    "yurttaş"
+   ],
+   "patterns": [
+    [
+     "ordinary citizens",
+     "sıradan vatandaşlar"
+    ],
+    [
+     "citizen rights",
+     "yurttaşlık hakları"
+    ]
+   ],
+   "example": [
+    "Every citizen has the right to vote.",
+    "Her vatandaşın oy kullanma hakkı vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "election",
+   "pos": "noun",
+   "meanings": [
+    "seçim"
+   ],
+   "patterns": [
+    [
+     "general election",
+     "genel seçim"
+    ],
+    [
+     "win an election",
+     "seçim kazanmak"
+    ]
+   ],
+   "example": [
+    "The election will be held in June.",
+    "Seçim haziranda yapılacak."
+   ],
+   "synonyms": [
+    "vote",
+    "poll"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "voter",
+   "pos": "noun",
+   "meanings": [
+    "seçmen"
+   ],
+   "patterns": [
+    [
+     "young voters",
+     "genç seçmenler"
+    ],
+    [
+     "voter turnout",
+     "seçmen katılımı"
+    ]
+   ],
+   "example": [
+    "Young voters are more likely to use social media for news.",
+    "Genç seçmenlerin haber için sosyal medyayı kullanma olasılığı daha yüksek."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "trust",
+   "pos": "noun",
+   "meanings": [
+    "güven"
+   ],
+   "patterns": [
+    [
+     "trust in",
+     "...e güven"
+    ],
+    [
+     "lose trust",
+     "güveni yitirmek"
+    ]
+   ],
+   "example": [
+    "Public trust in the media has declined.",
+    "Medyaya duyulan kamu güveni azaldı."
+   ],
+   "synonyms": [
+    "confidence"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "protest",
+   "pos": "noun",
+   "meanings": [
+    "protesto",
+    "gösteri"
+   ],
+   "patterns": [
+    [
+     "peaceful protest",
+     "barışçıl protesto"
+    ],
+    [
+     "in protest against",
+     "...i protesto etmek için"
+    ]
+   ],
+   "example": [
+    "Thousands joined the protest against the new law.",
+    "Binlerce kişi yeni yasaya karşı düzenlenen protestoya katıldı."
+   ],
+   "synonyms": [
+    "demonstration"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "confuse",
+   "pos": "verb",
+   "meanings": [
+    "kafasını karıştırmak",
+    "karıştırmak"
+   ],
+   "patterns": [
+    [
+     "confuse A with B",
+     "A'yı B ile karıştırmak"
+    ],
+    [
+     "be confused by",
+     "...den kafası karışmak"
+    ]
+   ],
+   "example": [
+    "Too many choices can confuse consumers.",
+    "Çok fazla seçenek tüketicilerin kafasını karıştırabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "vocabulary",
+   "pos": "noun",
+   "meanings": [
+    "sözcük dağarcığı",
+    "kelime hazinesi"
+   ],
+   "patterns": [
+    [
+     "a wide vocabulary",
+     "geniş bir sözcük dağarcığı"
+    ],
+    [
+     "vocabulary size",
+     "sözcük dağarcığı büyüklüğü"
+    ]
+   ],
+   "example": [
+    "Reading every day helps children build their vocabulary.",
+    "Her gün okumak çocukların sözcük dağarcığını geliştirmesine yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "advantage",
+   "pos": "noun",
+   "meanings": [
+    "avantaj",
+    "üstünlük"
+   ],
+   "patterns": [
+    [
+     "take advantage of",
+     "...den yararlanmak"
+    ],
+    [
+     "a clear advantage",
+     "açık bir üstünlük"
+    ]
+   ],
+   "example": [
+    "Speaking two languages can be an advantage in the job market.",
+    "İki dil konuşmak iş piyasasında bir avantaj olabilir."
+   ],
+   "synonyms": [
+    "benefit"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "attention",
+   "pos": "noun",
+   "meanings": [
+    "dikkat"
+   ],
+   "patterns": [
+    [
+     "pay attention to",
+     "...e dikkat etmek"
+    ],
+    [
+     "attention span",
+     "dikkat süresi"
+    ]
+   ],
+   "example": [
+    "Advertisers compete for our attention.",
+    "Reklamcılar dikkatimizi çekmek için yarışır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "economist",
+   "pos": "noun",
+   "meanings": [
+    "iktisatçı",
+    "ekonomist"
+   ],
+   "patterns": [
+    [
+     "leading economists",
+     "önde gelen iktisatçılar"
+    ],
+    [
+     "economists predict",
+     "iktisatçılar öngörüyor"
+    ]
+   ],
+   "example": [
+    "Most economists expect growth to slow next year.",
+    "İktisatçıların çoğu gelecek yıl büyümenin yavaşlamasını bekliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "distinguish",
+   "pos": "verb",
+   "meanings": [
+    "ayırt etmek"
+   ],
+   "patterns": [
+    [
+     "distinguish between",
+     "...arasında ayrım yapmak"
+    ],
+    [
+     "distinguish A from B",
+     "A'yı B'den ayırt etmek"
+    ]
+   ],
+   "example": [
+    "Young children cannot always distinguish fantasy from reality.",
+    "Küçük çocuklar hayal ile gerçeği her zaman ayırt edemez."
+   ],
+   "synonyms": [
+    "differentiate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "consumer",
+   "pos": "noun",
+   "meanings": [
+    "tüketici"
+   ],
+   "patterns": [
+    [
+     "consumer spending",
+     "tüketici harcaması"
+    ],
+    [
+     "consumer behaviour",
+     "tüketici davranışı"
+    ]
+   ],
+   "example": [
+    "Consumer spending fell during the crisis.",
+    "Kriz sırasında tüketici harcaması düştü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "economy",
+   "pos": "noun",
+   "meanings": [
+    "ekonomi"
+   ],
+   "patterns": [
+    [
+     "the global economy",
+     "küresel ekonomi"
+    ],
+    [
+     "a growing economy",
+     "büyüyen bir ekonomi"
+    ]
+   ],
+   "example": [
+    "Tourism is important for the local economy.",
+    "Turizm yerel ekonomi için önemlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "arise",
+   "pos": "verb",
+   "meanings": [
+    "ortaya çıkmak",
+    "doğmak"
+   ],
+   "patterns": [
+    [
+     "problems arise",
+     "sorunlar ortaya çıkar"
+    ],
+    [
+     "arise from",
+     "...den kaynaklanmak"
+    ]
+   ],
+   "example": [
+    "Conflicts often arise from competition for resources.",
+    "Çatışmalar çoğu zaman kaynaklar için rekabetten doğar."
+   ],
+   "synonyms": [
+    "emerge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "borrowing",
+   "pos": "noun",
+   "meanings": [
+    "borçlanma"
+   ],
+   "patterns": [
+    [
+     "government borrowing",
+     "kamu borçlanması"
+    ],
+    [
+     "the cost of borrowing",
+     "borçlanma maliyeti"
+    ]
+   ],
+   "example": [
+    "Low interest rates encourage borrowing.",
+    "Düşük faiz oranları borçlanmayı teşvik eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "influence",
+   "pos": "verb",
+   "meanings": [
+    "etkilemek"
+   ],
+   "patterns": [
+    [
+     "strongly influence",
+     "güçlü biçimde etkilemek"
+    ],
+    [
+     "be influenced by",
+     "...den etkilenmek"
+    ]
+   ],
+   "example": [
+    "Parents influence their children's attitudes to money.",
+    "Ebeveynler çocuklarının paraya karşı tutumlarını etkiler."
+   ],
+   "synonyms": [
+    "affect",
+    "shape"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "participant",
+   "pos": "noun",
+   "meanings": [
+    "katılımcı"
+   ],
+   "patterns": [
+    [
+     "study participants",
+     "çalışma katılımcıları"
+    ],
+    [
+     "active participant",
+     "etkin katılımcı"
+    ]
+   ],
+   "example": [
+    "Each participant completed a short questionnaire.",
+    "Her katılımcı kısa bir anket doldurdu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "obviously",
+   "pos": "adverb",
+   "meanings": [
+    "açıkça",
+    "belli ki"
+   ],
+   "patterns": [
+    [
+     "obviously wrong",
+     "açıkça yanlış"
+    ],
+    [
+     "quite obviously",
+     "apaçık"
+    ]
+   ],
+   "example": [
+    "The answer was obviously wrong, yet many people accepted it.",
+    "Yanıt açıkça yanlıştı, ama pek çok kişi onu kabul etti."
+   ],
+   "synonyms": [
+    "clearly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "majority",
+   "pos": "noun",
+   "meanings": [
+    "çoğunluk"
+   ],
+   "patterns": [
+    [
+     "the vast majority",
+     "büyük çoğunluk"
+    ],
+    [
+     "majority vote",
+     "oy çokluğu"
+    ]
+   ],
+   "example": [
+    "The majority of respondents supported the policy.",
+    "Yanıt verenlerin çoğunluğu politikayı destekledi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "psychologist",
+   "pos": "noun",
+   "meanings": [
+    "psikolog"
+   ],
+   "patterns": [
+    [
+     "social psychologist",
+     "sosyal psikolog"
+    ],
+    [
+     "child psychologist",
+     "çocuk psikoloğu"
+    ]
+   ],
+   "example": [
+    "A psychologist studied how stress affects decision-making.",
+    "Bir psikolog stresin karar vermeyi nasıl etkilediğini inceledi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "tendency",
+   "pos": "noun",
+   "meanings": [
+    "eğilim"
+   ],
+   "patterns": [
+    [
+     "a tendency to",
+     "...me eğilimi"
+    ],
+    [
+     "a growing tendency",
+     "artan bir eğilim"
+    ]
+   ],
+   "example": [
+    "There is a tendency to remember good news less than bad news.",
+    "İyi haberleri kötü haberlerden daha az hatırlama eğilimi vardır."
+   ],
+   "synonyms": [
+    "inclination"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "openly",
+   "pos": "adverb",
+   "meanings": [
+    "açıkça",
+    "açık açık"
+   ],
+   "patterns": [
+    [
+     "openly criticise",
+     "açıkça eleştirmek"
+    ],
+    [
+     "speak openly",
+     "açık konuşmak"
+    ]
+   ],
+   "example": [
+    "Few employees were willing to speak openly about the problem.",
+    "Pek az çalışan sorun hakkında açıkça konuşmaya istekliydi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "assume",
+   "pos": "verb",
+   "meanings": [
+    "varsaymak"
+   ],
+   "patterns": [
+    [
+     "assume that",
+     "...i varsaymak"
+    ],
+    [
+     "it is assumed that",
+     "...varsayılır"
+    ]
+   ],
+   "example": [
+    "Economists often assume that people act rationally.",
+    "İktisatçılar çoğu zaman insanların akılcı davrandığını varsayar."
+   ],
+   "synonyms": [
+    "suppose"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "revolution",
+   "pos": "noun",
+   "meanings": [
+    "devrim"
+   ],
+   "patterns": [
+    [
+     "the Industrial Revolution",
+     "Sanayi Devrimi"
+    ],
+    [
+     "a political revolution",
+     "siyasi bir devrim"
+    ]
+   ],
+   "example": [
+    "The internet caused a revolution in communication.",
+    "İnternet iletişimde bir devrime yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "transform",
+   "pos": "verb",
+   "meanings": [
+    "dönüştürmek",
+    "köklü biçimde değiştirmek"
+   ],
+   "patterns": [
+    [
+     "transform society",
+     "toplumu dönüştürmek"
+    ],
+    [
+     "be transformed into",
+     "...e dönüştürülmek"
+    ]
+   ],
+   "example": [
+    "Smartphones have transformed the way we shop.",
+    "Akıllı telefonlar alışveriş biçimimizi köklü biçimde değiştirdi."
+   ],
+   "synonyms": [
+    "change",
+    "alter"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "manufacture",
+   "pos": "verb",
+   "meanings": [
+    "üretmek",
+    "imal etmek"
+   ],
+   "patterns": [
+    [
+     "manufacture goods",
+     "mal üretmek"
+    ],
+    [
+     "be manufactured in",
+     "...de üretilmek"
+    ]
+   ],
+   "example": [
+    "Most of the world's toys are manufactured in Asia.",
+    "Dünyadaki oyuncakların çoğu Asya'da üretiliyor."
+   ],
+   "synonyms": [
+    "produce",
+    "make"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "rural",
+   "pos": "adjective",
+   "meanings": [
+    "kırsal"
+   ],
+   "patterns": [
+    [
+     "rural areas",
+     "kırsal bölgeler"
+    ],
+    [
+     "rural population",
+     "kırsal nüfus"
+    ]
+   ],
+   "example": [
+    "Many young people leave rural areas to find work.",
+    "Birçok genç iş bulmak için kırsal bölgelerden ayrılıyor."
+   ],
+   "synonyms": [
+    "country"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "migrate",
+   "pos": "verb",
+   "meanings": [
+    "göç etmek"
+   ],
+   "patterns": [
+    [
+     "migrate to",
+     "...e göç etmek"
+    ],
+    [
+     "migrate in search of work",
+     "iş aramak için göç etmek"
+    ]
+   ],
+   "example": [
+    "Millions of people migrate to cities every year.",
+    "Her yıl milyonlarca insan kentlere göç ediyor."
+   ],
+   "synonyms": [
+    "move"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "employment",
+   "pos": "noun",
+   "meanings": [
+    "istihdam",
+    "iş"
+   ],
+   "patterns": [
+    [
+     "full employment",
+     "tam istihdam"
+    ],
+    [
+     "employment rate",
+     "istihdam oranı"
+    ]
+   ],
+   "example": [
+    "The new factory will create employment for the region.",
+    "Yeni fabrika bölgeye istihdam yaratacak."
+   ],
+   "synonyms": [
+    "work",
+    "jobs"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "harsh",
+   "pos": "adjective",
+   "meanings": [
+    "ağır",
+    "sert"
+   ],
+   "patterns": [
+    [
+     "harsh conditions",
+     "ağır koşullar"
+    ],
+    [
+     "harsh criticism",
+     "sert eleştiri"
+    ]
+   ],
+   "example": [
+    "Miners worked in harsh conditions.",
+    "Madenciler ağır koşullarda çalıştı."
+   ],
+   "synonyms": [
+    "severe",
+    "tough"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "trade union",
+   "pos": "noun",
+   "meanings": [
+    "sendika"
+   ],
+   "patterns": [
+    [
+     "join a trade union",
+     "sendikaya katılmak"
+    ],
+    [
+     "trade union members",
+     "sendika üyeleri"
+    ]
+   ],
+   "example": [
+    "The trade union negotiated a pay rise for its members.",
+    "Sendika üyeleri için ücret artışı müzakere etti."
+   ],
+   "synonyms": [
+    "labour union"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "demand",
+   "pos": "verb",
+   "meanings": [
+    "talep etmek",
+    "istemek"
+   ],
+   "patterns": [
+    [
+     "demand better pay",
+     "daha iyi ücret talep etmek"
+    ],
+    [
+     "demand that",
+     "...i talep etmek"
+    ]
+   ],
+   "example": [
+    "Students demanded lower tuition fees.",
+    "Öğrenciler daha düşük harç talep etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "regulate",
+   "pos": "verb",
+   "meanings": [
+    "düzenlemek",
+    "denetlemek"
+   ],
+   "patterns": [
+    [
+     "regulate the market",
+     "piyasayı düzenlemek"
+    ],
+    [
+     "strictly regulated",
+     "sıkı denetlenen"
+    ]
+   ],
+   "example": [
+    "The government regulates the price of electricity.",
+    "Hükümet elektrik fiyatını düzenler."
+   ],
+   "synonyms": [
+    "control"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "labour",
+   "pos": "noun",
+   "meanings": [
+    "emek",
+    "işgücü"
+   ],
+   "patterns": [
+    [
+     "child labour",
+     "çocuk işçiliği"
+    ],
+    [
+     "labour market",
+     "işgücü piyasası"
+    ]
+   ],
+   "example": [
+    "Child labour is still common in some countries.",
+    "Çocuk işçiliği bazı ülkelerde hâlâ yaygın."
+   ],
+   "synonyms": [
+    "work"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reform",
+   "pos": "noun",
+   "meanings": [
+    "reform",
+    "iyileştirme"
+   ],
+   "patterns": [
+    [
+     "economic reform",
+     "ekonomik reform"
+    ],
+    [
+     "education reform",
+     "eğitim reformu"
+    ]
+   ],
+   "example": [
+    "The government announced a major reform of the tax system.",
+    "Hükümet vergi sisteminde büyük bir reform açıkladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "foundation",
+   "pos": "noun",
+   "meanings": [
+    "temel",
+    "vakıf"
+   ],
+   "patterns": [
+    [
+     "lay the foundations",
+     "temelleri atmak"
+    ],
+    [
+     "the foundation of",
+     "...in temeli"
+    ]
+   ],
+   "example": [
+    "Trust is the foundation of any healthy society.",
+    "Güven her sağlıklı toplumun temelidir."
+   ],
+   "synonyms": [
+    "basis"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "democracy",
+   "pos": "noun",
+   "meanings": [
+    "demokrasi"
+   ],
+   "patterns": [
+    [
+     "parliamentary democracy",
+     "parlamenter demokrasi"
+    ],
+    [
+     "a stable democracy",
+     "istikrarlı bir demokrasi"
+    ]
+   ],
+   "example": [
+    "A free press is essential to democracy.",
+    "Özgür basın demokrasi için vazgeçilmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "political",
+   "pos": "adjective",
+   "meanings": [
+    "siyasi",
+    "politik"
+   ],
+   "patterns": [
+    [
+     "political party",
+     "siyasi parti"
+    ],
+    [
+     "political participation",
+     "siyasi katılım"
+    ]
+   ],
+   "example": [
+    "Political parties use social media to reach young people.",
+    "Siyasi partiler gençlere ulaşmak için sosyal medyayı kullanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "propose",
+   "pos": "verb",
+   "meanings": [
+    "önermek",
+    "ileri sürmek"
+   ],
+   "patterns": [
+    [
+     "propose a theory",
+     "bir kuram ileri sürmek"
+    ],
+    [
+     "proposed changes",
+     "önerilen değişiklikler"
+    ]
+   ],
+   "example": [
+    "The committee proposed several changes to the law.",
+    "Komite yasada birkaç değişiklik önerdi."
+   ],
+   "synonyms": [
+    "suggest",
+    "put forward"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "institution",
+   "pos": "noun",
+   "meanings": [
+    "kurum"
+   ],
+   "patterns": [
+    [
+     "public institutions",
+     "kamu kurumları"
+    ],
+    [
+     "financial institutions",
+     "finans kurumları"
+    ]
+   ],
+   "example": [
+    "Universities are among the oldest institutions in Europe.",
+    "Üniversiteler Avrupa'nın en eski kurumları arasındadır."
+   ],
+   "synonyms": [
+    "organisation"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "participate",
+   "pos": "verb",
+   "meanings": [
+    "katılmak"
+   ],
+   "patterns": [
+    [
+     "participate in",
+     "...e katılmak"
+    ],
+    [
+     "actively participate",
+     "etkin biçimde katılmak"
+    ]
+   ],
+   "example": [
+    "Women increasingly participate in the labour market.",
+    "Kadınlar giderek daha fazla işgücü piyasasına katılıyor."
+   ],
+   "synonyms": [
+    "take part"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "engagement",
+   "pos": "noun",
+   "meanings": [
+    "katılım",
+    "bağlılık"
+   ],
+   "patterns": [
+    [
+     "civic engagement",
+     "toplumsal katılım"
+    ],
+    [
+     "political engagement",
+     "siyasi katılım"
+    ]
+   ],
+   "example": [
+    "Volunteering is one form of civic engagement.",
+    "Gönüllülük toplumsal katılımın bir biçimidir."
+   ],
+   "synonyms": [
+    "involvement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "campaign",
+   "pos": "noun",
+   "meanings": [
+    "kampanya"
+   ],
+   "patterns": [
+    [
+     "election campaign",
+     "seçim kampanyası"
+    ],
+    [
+     "launch a campaign",
+     "kampanya başlatmak"
+    ]
+   ],
+   "example": [
+    "The campaign aimed to reduce smoking among teenagers.",
+    "Kampanya gençler arasında sigara içmeyi azaltmayı amaçlıyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "turnout",
+   "pos": "noun",
+   "meanings": [
+    "katılım oranı"
+   ],
+   "patterns": [
+    [
+     "voter turnout",
+     "seçmen katılımı"
+    ],
+    [
+     "low turnout",
+     "düşük katılım"
+    ]
+   ],
+   "example": [
+    "Turnout was higher than in the previous election.",
+    "Katılım oranı önceki seçimdekinden yüksekti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "compulsory",
+   "pos": "adjective",
+   "meanings": [
+    "zorunlu"
+   ],
+   "patterns": [
+    [
+     "compulsory education",
+     "zorunlu eğitim"
+    ],
+    [
+     "make compulsory",
+     "zorunlu kılmak"
+    ]
+   ],
+   "example": [
+    "Education is compulsory until the age of eighteen.",
+    "Eğitim on sekiz yaşına kadar zorunludur."
+   ],
+   "synonyms": [
+    "mandatory",
+    "obligatory"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "registration",
+   "pos": "noun",
+   "meanings": [
+    "kayıt"
+   ],
+   "patterns": [
+    [
+     "voter registration",
+     "seçmen kaydı"
+    ],
+    [
+     "registration form",
+     "kayıt formu"
+    ]
+   ],
+   "example": [
+    "Online registration has made it easier to vote.",
+    "Çevrimiçi kayıt oy kullanmayı kolaylaştırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "bilingualism",
+   "pos": "noun",
+   "meanings": [
+    "iki dillilik"
+   ],
+   "patterns": [
+    [
+     "early bilingualism",
+     "erken iki dillilik"
+    ],
+    [
+     "the benefits of bilingualism",
+     "iki dilliliğin yararları"
+    ]
+   ],
+   "example": [
+    "Bilingualism is the norm in many parts of the world.",
+    "İki dillilik dünyanın birçok yerinde olağandır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "delay",
+   "pos": "verb",
+   "meanings": [
+    "geciktirmek",
+    "ertelemek"
+   ],
+   "patterns": [
+    [
+     "delay a decision",
+     "kararı ertelemek"
+    ],
+    [
+     "be delayed by",
+     "...yüzünden gecikmek"
+    ]
+   ],
+   "example": [
+    "Many couples delay having children for economic reasons.",
+    "Birçok çift ekonomik nedenlerle çocuk sahibi olmayı erteliyor."
+   ],
+   "synonyms": [
+    "postpone"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "development",
+   "pos": "noun",
+   "meanings": [
+    "gelişim",
+    "kalkınma"
+   ],
+   "patterns": [
+    [
+     "child development",
+     "çocuk gelişimi"
+    ],
+    [
+     "economic development",
+     "ekonomik kalkınma"
+    ]
+   ],
+   "example": [
+    "Play is essential for child development.",
+    "Oyun çocuk gelişimi için vazgeçilmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "capable",
+   "pos": "adjective",
+   "meanings": [
+    "yetenekli",
+    "muktedir"
+   ],
+   "patterns": [
+    [
+     "capable of",
+     "...e muktedir"
+    ],
+    [
+     "highly capable",
+     "son derece yetenekli"
+    ]
+   ],
+   "example": [
+    "Infants are capable of recognising their mother's voice.",
+    "Bebekler annelerinin sesini tanıyabilecek yetenektedir."
+   ],
+   "synonyms": [
+    "able"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "acquire",
+   "pos": "verb",
+   "meanings": [
+    "edinmek",
+    "kazanmak"
+   ],
+   "patterns": [
+    [
+     "acquire a language",
+     "bir dil edinmek"
+    ],
+    [
+     "acquire skills",
+     "beceri kazanmak"
+    ]
+   ],
+   "example": [
+    "Children acquire their first language without formal teaching.",
+    "Çocuklar ana dillerini resmî öğretim olmadan edinir."
+   ],
+   "synonyms": [
+    "gain",
+    "obtain"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "bilingual",
+   "pos": "adjective",
+   "meanings": [
+    "iki dilli"
+   ],
+   "patterns": [
+    [
+     "bilingual children",
+     "iki dilli çocuklar"
+    ],
+    [
+     "bilingual education",
+     "iki dilli eğitim"
+    ]
+   ],
+   "example": [
+    "The school offers bilingual education in English and Turkish.",
+    "Okul İngilizce ve Türkçe iki dilli eğitim sunuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "initially",
+   "pos": "adverb",
+   "meanings": [
+    "başlangıçta"
+   ],
+   "patterns": [
+    [
+     "initially planned",
+     "başlangıçta planlanan"
+    ],
+    [
+     "initially reluctant",
+     "başlangıçta isteksiz"
+    ]
+   ],
+   "example": [
+    "The policy was initially popular but later lost support.",
+    "Politika başlangıçta popülerdi ama sonra desteğini yitirdi."
+   ],
+   "synonyms": [
+    "at first"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "monolingual",
+   "pos": "adjective",
+   "meanings": [
+    "tek dilli"
+   ],
+   "patterns": [
+    [
+     "monolingual speakers",
+     "tek dilli konuşucular"
+    ],
+    [
+     "monolingual dictionary",
+     "tek dilli sözlük"
+    ]
+   ],
+   "example": [
+    "A monolingual dictionary explains words in the same language.",
+    "Tek dilli sözlük sözcükleri aynı dilde açıklar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cognitive",
+   "pos": "adjective",
+   "meanings": [
+    "bilişsel"
+   ],
+   "patterns": [
+    [
+     "cognitive development",
+     "bilişsel gelişim"
+    ],
+    [
+     "cognitive skills",
+     "bilişsel beceriler"
+    ]
+   ],
+   "example": [
+    "Sleep loss affects cognitive performance.",
+    "Uykusuzluk bilişsel performansı etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "finding",
+   "pos": "noun",
+   "meanings": [
+    "bulgu"
+   ],
+   "patterns": [
+    [
+     "research findings",
+     "araştırma bulguları"
+    ],
+    [
+     "the main finding",
+     "temel bulgu"
+    ]
+   ],
+   "example": [
+    "The main finding of the study was surprising.",
+    "Çalışmanın temel bulgusu şaşırtıcıydı."
+   ],
+   "synonyms": [
+    "result"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "controversial",
+   "pos": "adjective",
+   "meanings": [
+    "tartışmalı"
+   ],
+   "patterns": [
+    [
+     "a controversial issue",
+     "tartışmalı bir konu"
+    ],
+    [
+     "highly controversial",
+     "son derece tartışmalı"
+    ]
+   ],
+   "example": [
+    "The new tax proved highly controversial.",
+    "Yeni vergi son derece tartışmalı oldu."
+   ],
+   "synonyms": [
+    "disputed"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exposure",
+   "pos": "noun",
+   "meanings": [
+    "maruz kalma",
+    "temas"
+   ],
+   "patterns": [
+    [
+     "exposure to",
+     "...e maruz kalma"
+    ],
+    [
+     "media exposure",
+     "medyada yer alma"
+    ]
+   ],
+   "example": [
+    "Early exposure to books improves reading skills.",
+    "Kitaplarla erken temas okuma becerilerini geliştirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "inflation",
+   "pos": "noun",
+   "meanings": [
+    "enflasyon"
+   ],
+   "patterns": [
+    [
+     "high inflation",
+     "yüksek enflasyon"
+    ],
+    [
+     "the rate of inflation",
+     "enflasyon oranı"
+    ]
+   ],
+   "example": [
+    "High inflation reduces the value of savings.",
+    "Yüksek enflasyon birikimlerin değerini düşürür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "purchasing power",
+   "pos": "noun",
+   "meanings": [
+    "satın alma gücü"
+   ],
+   "patterns": [
+    [
+     "lose purchasing power",
+     "satın alma gücünü yitirmek"
+    ],
+    [
+     "consumer purchasing power",
+     "tüketici satın alma gücü"
+    ]
+   ],
+   "example": [
+    "Rising prices reduce the purchasing power of wages.",
+    "Yükselen fiyatlar ücretlerin satın alma gücünü azaltır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "central bank",
+   "pos": "noun",
+   "meanings": [
+    "merkez bankası"
+   ],
+   "patterns": [
+    [
+     "central bank governor",
+     "merkez bankası başkanı"
+    ],
+    [
+     "the central bank raised rates",
+     "merkez bankası faizi artırdı"
+    ]
+   ],
+   "example": [
+    "The central bank controls the supply of money.",
+    "Merkez bankası para arzını denetler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "interest rate",
+   "pos": "noun",
+   "meanings": [
+    "faiz oranı"
+   ],
+   "patterns": [
+    [
+     "raise interest rates",
+     "faiz oranlarını artırmak"
+    ],
+    [
+     "low interest rates",
+     "düşük faiz oranları"
+    ]
+   ],
+   "example": [
+    "Higher interest rates make loans more expensive.",
+    "Daha yüksek faiz oranları kredileri pahalılaştırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "recession",
+   "pos": "noun",
+   "meanings": [
+    "durgunluk",
+    "resesyon"
+   ],
+   "patterns": [
+    [
+     "enter a recession",
+     "durgunluğa girmek"
+    ],
+    [
+     "deep recession",
+     "derin durgunluk"
+    ]
+   ],
+   "example": [
+    "Unemployment usually rises during a recession.",
+    "İşsizlik durgunluk döneminde genellikle artar."
+   ],
+   "synonyms": [
+    "downturn"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "unemployment",
+   "pos": "noun",
+   "meanings": [
+    "işsizlik"
+   ],
+   "patterns": [
+    [
+     "high unemployment",
+     "yüksek işsizlik"
+    ],
+    [
+     "unemployment rate",
+     "işsizlik oranı"
+    ]
+   ],
+   "example": [
+    "Youth unemployment is a serious problem in many countries.",
+    "Genç işsizliği birçok ülkede ciddi bir sorundur."
+   ],
+   "synonyms": [
+    "joblessness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "conformity",
+   "pos": "noun",
+   "meanings": [
+    "uyma",
+    "uyum"
+   ],
+   "patterns": [
+    [
+     "social conformity",
+     "toplumsal uyma"
+    ],
+    [
+     "pressure towards conformity",
+     "uyma baskısı"
+    ]
+   ],
+   "example": [
+    "Conformity can help groups work together smoothly.",
+    "Uyma, grupların sorunsuz birlikte çalışmasına yardım edebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "conform",
+   "pos": "verb",
+   "meanings": [
+    "uymak",
+    "uyum sağlamak"
+   ],
+   "patterns": [
+    [
+     "conform to",
+     "...e uymak"
+    ],
+    [
+     "pressure to conform",
+     "uyma baskısı"
+    ]
+   ],
+   "example": [
+    "Teenagers often feel pressure to conform to their friends.",
+    "Gençler çoğu zaman arkadaşlarına uyma baskısı hisseder."
+   ],
+   "synonyms": [
+    "comply"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "service",
+   "pos": "noun",
+   "meanings": [
+    "hizmet"
+   ],
+   "patterns": [
+    [
+     "public services",
+     "kamu hizmetleri"
+    ],
+    [
+     "health service",
+     "sağlık hizmeti"
+    ]
+   ],
+   "example": [
+    "Cuts to public services affect the poorest families most.",
+    "Kamu hizmetlerindeki kesintiler en çok yoksul aileleri etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "policy",
+   "pos": "noun",
+   "meanings": [
+    "politika",
+    "izlence"
+   ],
+   "patterns": [
+    [
+     "public policy",
+     "kamu politikası"
+    ],
+    [
+     "economic policy",
+     "ekonomi politikası"
+    ]
+   ],
+   "example": [
+    "The new policy aims to reduce child poverty.",
+    "Yeni politika çocuk yoksulluğunu azaltmayı amaçlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "evidence",
+   "pos": "noun",
+   "meanings": [
+    "kanıt"
+   ],
+   "patterns": [
+    [
+     "empirical evidence",
+     "görgül kanıt"
+    ],
+    [
+     "evidence suggests",
+     "kanıtlar düşündürüyor"
+    ]
+   ],
+   "example": [
+    "There is little evidence that the programme reduced crime.",
+    "Programın suçu azalttığına dair çok az kanıt var."
+   ],
+   "synonyms": [
+    "proof"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "significant",
+   "pos": "adjective",
+   "meanings": [
+    "önemli",
+    "anlamlı"
+   ],
+   "patterns": [
+    [
+     "a significant increase",
+     "önemli bir artış"
+    ],
+    [
+     "statistically significant",
+     "istatistiksel olarak anlamlı"
+    ]
+   ],
+   "example": [
+    "The survey found significant differences between men and women.",
+    "Anket kadınlar ile erkekler arasında önemli farklar buldu."
+   ],
+   "synonyms": [
+    "considerable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "analyse",
+   "pos": "verb",
+   "meanings": [
+    "çözümlemek",
+    "analiz etmek"
+   ],
+   "patterns": [
+    [
+     "analyse data",
+     "veri analiz etmek"
+    ],
+    [
+     "carefully analyse",
+     "dikkatle çözümlemek"
+    ]
+   ],
+   "example": [
+    "Researchers analysed the responses of 2,000 adults.",
+    "Araştırmacılar 2.000 yetişkinin yanıtlarını analiz etti."
+   ],
+   "synonyms": [
+    "examine"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "factor",
+   "pos": "noun",
+   "meanings": [
+    "etken"
+   ],
+   "patterns": [
+    [
+     "a key factor",
+     "temel bir etken"
+    ],
+    [
+     "social factors",
+     "toplumsal etkenler"
+    ]
+   ],
+   "example": [
+    "Income is an important factor in educational success.",
+    "Gelir eğitimde başarının önemli bir etkenidir."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "What causes inflation?",
+   "sentences": [
+    [
+     "Inflation refers to a general rise in the prices of goods and services over time, which reduces the purchasing power of money.",
+     "Enflasyon, mal ve hizmet fiyatlarının zaman içinde genel olarak yükselmesini ifade eder ve paranın satın alma gücünü azaltır."
+    ],
+    [
+     "Economists distinguish between two main causes.",
+     "İktisatçılar iki temel neden arasında ayrım yapar."
+    ],
+    [
+     "Demand-pull inflation occurs when consumers and businesses want to buy more than the economy can produce, whereas cost-push inflation arises when production costs, such as wages or energy, increase.",
+     "Talep enflasyonu, tüketiciler ve işletmeler ekonominin üretebileceğinden fazlasını satın almak istediğinde ortaya çıkar; maliyet enflasyonu ise ücretler ya da enerji gibi üretim maliyetleri arttığında doğar."
+    ],
+    [
+     "Central banks usually respond by raising interest rates, which makes borrowing more expensive and slows spending.",
+     "Merkez bankaları genellikle faiz oranlarını artırarak karşılık verir; bu da borçlanmayı pahalılaştırır ve harcamaları yavaşlatır."
+    ],
+    [
+     "However, if rates rise too sharply, the economy may enter a recession, with falling output and rising unemployment.",
+     "Ancak faizler çok keskin biçimde yükselirse ekonomi, üretimin düştüğü ve işsizliğin arttığı bir durgunluğa girebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "inflation",
+     "Inflation"
+    ],
+    [
+     "price",
+     "prices"
+    ],
+    [
+     "goods",
+     "goods"
+    ],
+    [
+     "purchasing power",
+     "purchasing power"
+    ],
+    [
+     "economist",
+     "Economists"
+    ],
+    [
+     "distinguish",
+     "distinguish"
+    ],
+    [
+     "consumer",
+     "consumers"
+    ],
+    [
+     "economy",
+     "economy"
+    ],
+    [
+     "arise",
+     "arises"
+    ],
+    [
+     "wage",
+     "wages"
+    ],
+    [
+     "central bank",
+     "Central banks"
+    ],
+    [
+     "interest rate",
+     "interest rates"
+    ],
+    [
+     "borrowing",
+     "borrowing"
+    ],
+    [
+     "recession",
+     "recession"
+    ],
+    [
+     "unemployment",
+     "unemployment"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the causes of inflation and how central banks try to control it",
+      "why prices never change in a healthy economy",
+      "how to become an economist",
+      "the history of central banks",
+      "why unemployment always causes inflation"
+     ],
+     "answer": 0,
+     "explanation": "Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that raising interest rates ___.",
+     "options": [
+      "involves a risk as well as a benefit",
+      "always ends a recession",
+      "makes borrowing cheaper",
+      "increases consumer spending",
+      "has no effect on the economy"
+     ],
+     "answer": 0,
+     "explanation": "Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunluğa yol açabilir; yarar kadar risk de taşır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'distinguish' in the passage is closest in meaning to ___.",
+     "options": [
+      "tell the difference",
+      "combine",
+      "ignore",
+      "measure",
+      "reduce"
+     ],
+     "answer": 0,
+     "explanation": "'distinguish between two main causes' iki temel neden arasında ayrım yapmak demektir.",
+     "word": "distinguish"
+    }
+   ]
+  },
+  {
+   "title": "The pressure to conform",
+   "sentences": [
+    [
+     "Human beings are social animals, and our behaviour is strongly influenced by the people around us.",
+     "İnsanlar toplumsal varlıklardır ve davranışlarımız çevremizdeki insanlardan güçlü biçimde etkilenir."
+    ],
+    [
+     "In a series of classic experiments, participants were asked to compare the length of lines after hearing other group members give an obviously wrong answer.",
+     "Bir dizi klasik deneyde katılımcılardan, diğer grup üyelerinin açıkça yanlış bir yanıt verdiğini duyduktan sonra çizgilerin uzunluğunu karşılaştırmaları istendi."
+    ],
+    [
+     "A surprising number went along with the majority, even though they could see that its answer was incorrect.",
+     "Şaşırtıcı sayıda kişi, yanıtın yanlış olduğunu görebildikleri hâlde çoğunluğa uydu."
+    ],
+    [
+     "Psychologists call this tendency conformity, and people conform partly because they want to be accepted and partly because they assume that others have better information.",
+     "Psikologlar bu eğilime uyma der; insanlar kısmen kabul görmek istedikleri, kısmen de başkalarının daha iyi bilgiye sahip olduğunu varsaydıkları için uyarlar."
+    ],
+    [
+     "The pressure becomes much weaker, however, when even one other person openly disagrees with the group.",
+     "Ancak başka tek bir kişi bile gruba açıkça karşı çıktığında baskı çok zayıflar."
+    ]
+   ],
+   "targets": [
+    [
+     "behaviour",
+     "behaviour"
+    ],
+    [
+     "influence",
+     "influenced"
+    ],
+    [
+     "participant",
+     "participants"
+    ],
+    [
+     "length",
+     "length"
+    ],
+    [
+     "obviously",
+     "obviously"
+    ],
+    [
+     "majority",
+     "majority"
+    ],
+    [
+     "incorrect",
+     "incorrect"
+    ],
+    [
+     "psychologist",
+     "Psychologists"
+    ],
+    [
+     "tendency",
+     "tendency"
+    ],
+    [
+     "conformity",
+     "conformity"
+    ],
+    [
+     "conform",
+     "conform"
+    ],
+    [
+     "accept",
+     "accepted"
+    ],
+    [
+     "assume",
+     "assume"
+    ],
+    [
+     "openly",
+     "openly"
+    ],
+    [
+     "disagree",
+     "disagrees"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why people tend to go along with a group, even when it is wrong",
+      "why people cannot judge the length of lines",
+      "how psychologists design questionnaires",
+      "why majorities are always right",
+      "how to win an argument"
+     ],
+     "answer": 0,
+     "explanation": "Metin insanların grup yanılsa bile neden gruba uyma eğiliminde olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person in a group is more likely to give an honest answer if ___.",
+     "options": [
+      "someone else also disagrees with the group",
+      "everyone else agrees",
+      "the answer is very difficult",
+      "they want to be accepted",
+      "they assume the group knows better"
+     ],
+     "answer": 0,
+     "explanation": "Tek bir kişinin bile açıkça karşı çıkması baskıyı zayıflatır; böylece dürüst yanıt olasılığı artar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'tendency' in the passage is closest in meaning to ___.",
+     "options": [
+      "inclination",
+      "rule",
+      "mistake",
+      "experiment",
+      "ability"
+     ],
+     "answer": 0,
+     "explanation": "'this tendency' bu eğilim demektir.",
+     "word": "tendency"
+    }
+   ]
+  },
+  {
+   "title": "Work and the Industrial Revolution",
+   "sentences": [
+    [
+     "The Industrial Revolution, which began in Britain in the late eighteenth century, transformed the way people lived and worked.",
+     "On sekizinci yüzyılın sonlarında İngiltere'de başlayan Sanayi Devrimi, insanların yaşama ve çalışma biçimini köklü biçimde değiştirdi."
+    ],
+    [
+     "New machines powered by steam allowed goods to be manufactured in factories on a scale never seen before.",
+     "Buharla çalışan yeni makineler malların fabrikalarda daha önce görülmemiş bir ölçekte üretilmesini sağladı."
+    ],
+    [
+     "Millions of rural families migrated to rapidly growing towns in search of employment, but working conditions were often harsh: shifts could last fourteen hours, and children were widely employed.",
+     "Milyonlarca kırsal aile iş bulmak için hızla büyüyen kasabalara göç etti; ancak çalışma koşulları çoğu zaman ağırdı: vardiyalar on dört saat sürebiliyordu ve çocuklar yaygın biçimde çalıştırılıyordu."
+    ],
+    [
+     "Over time, workers organised trade unions to demand better pay and shorter hours, and governments gradually introduced laws to regulate labour.",
+     "Zamanla işçiler daha iyi ücret ve daha kısa çalışma saatleri talep etmek için sendikalar kurdu; hükümetler de emeği düzenleyen yasaları yavaş yavaş çıkardı."
+    ],
+    [
+     "These reforms laid the foundations of the modern welfare state.",
+     "Bu reformlar modern sosyal devletin temellerini attı."
+    ]
+   ],
+   "targets": [
+    [
+     "revolution",
+     "Revolution"
+    ],
+    [
+     "transform",
+     "transformed"
+    ],
+    [
+     "manufacture",
+     "manufactured"
+    ],
+    [
+     "factory",
+     "factories"
+    ],
+    [
+     "rural",
+     "rural"
+    ],
+    [
+     "migrate",
+     "migrated"
+    ],
+    [
+     "employment",
+     "employment"
+    ],
+    [
+     "harsh",
+     "harsh"
+    ],
+    [
+     "shift",
+     "shifts"
+    ],
+    [
+     "trade union",
+     "trade unions"
+    ],
+    [
+     "demand",
+     "demand"
+    ],
+    [
+     "regulate",
+     "regulate"
+    ],
+    [
+     "labour",
+     "labour"
+    ],
+    [
+     "reform",
+     "reforms"
+    ],
+    [
+     "welfare",
+     "welfare"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how industrialisation changed work and led to social reforms",
+      "why steam engines were invented",
+      "how children were educated in the eighteenth century",
+      "why rural life was better than city life",
+      "the history of British agriculture"
+     ],
+     "answer": 0,
+     "explanation": "Metin sanayileşmenin çalışma hayatını nasıl değiştirdiğini ve toplumsal reformlara nasıl yol açtığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the first laws regulating labour ___.",
+     "options": [
+      "were partly a response to pressure from workers",
+      "were introduced before the Industrial Revolution",
+      "made working hours longer",
+      "were opposed by trade unions",
+      "applied only to rural areas"
+     ],
+     "answer": 0,
+     "explanation": "İşçiler sendikalarla talepte bulunduktan sonra yasalar çıkarıldı; yasalar kısmen bu baskıya yanıttı."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'harsh' in the passage is closest in meaning to ___.",
+     "options": [
+      "severe",
+      "pleasant",
+      "modern",
+      "safe",
+      "flexible"
+     ],
+     "answer": 0,
+     "explanation": "'working conditions were often harsh' çalışma koşulları çoğu zaman ağırdı demektir.",
+     "word": "harsh"
+    }
+   ]
+  },
+  {
+   "title": "Why fewer people vote",
+   "sentences": [
+    [
+     "In many democracies, the proportion of citizens who vote in elections has declined over recent decades.",
+     "Birçok demokraside seçimlerde oy kullanan vatandaşların oranı son on yıllarda azaldı."
+    ],
+    [
+     "Political scientists have proposed several explanations for this trend.",
+     "Siyaset bilimciler bu eğilim için çeşitli açıklamalar ileri sürmüştür."
+    ],
+    [
+     "Some voters feel that a single vote is unlikely to change the result, while others have lost trust in politicians and institutions.",
+     "Bazı seçmenler tek bir oyun sonucu değiştirmesinin olası olmadığını düşünürken, bazıları siyasetçilere ve kurumlara olan güvenini yitirmiştir."
+    ],
+    [
+     "Young people participate less than older generations, although they are often active in other forms of political engagement, such as protests and online campaigns.",
+     "Gençler yaşlı kuşaklardan daha az katılır, ancak çoğu zaman protestolar ve çevrimiçi kampanyalar gibi başka siyasi katılım biçimlerinde etkindirler."
+    ],
+    [
+     "To increase turnout, some countries have made voting compulsory, whereas others have made registration easier or allowed citizens to vote by post.",
+     "Katılım oranını artırmak için bazı ülkeler oy kullanmayı zorunlu kılmış, bazıları ise kaydı kolaylaştırmış ya da vatandaşlara posta yoluyla oy kullanma olanağı tanımıştır."
+    ]
+   ],
+   "targets": [
+    [
+     "democracy",
+     "democracies"
+    ],
+    [
+     "citizen",
+     "citizens"
+    ],
+    [
+     "election",
+     "elections"
+    ],
+    [
+     "political",
+     "Political"
+    ],
+    [
+     "propose",
+     "proposed"
+    ],
+    [
+     "voter",
+     "voters"
+    ],
+    [
+     "trust",
+     "trust"
+    ],
+    [
+     "institution",
+     "institutions"
+    ],
+    [
+     "participate",
+     "participate"
+    ],
+    [
+     "engagement",
+     "engagement"
+    ],
+    [
+     "protest",
+     "protests"
+    ],
+    [
+     "campaign",
+     "campaigns"
+    ],
+    [
+     "turnout",
+     "turnout"
+    ],
+    [
+     "compulsory",
+     "compulsory"
+    ],
+    [
+     "registration",
+     "registration"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why voting has declined and how countries try to increase it",
+      "why young people are not interested in politics at all",
+      "how elections are organised",
+      "why compulsory voting is unfair",
+      "the history of democracy"
+     ],
+     "answer": 0,
+     "explanation": "Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that low turnout among young people ___.",
+     "options": [
+      "does not necessarily mean they have no interest in politics",
+      "proves that they do not care about society",
+      "is caused by compulsory voting",
+      "has increased trust in institutions",
+      "is the same in every country"
+     ],
+     "answer": 0,
+     "explanation": "Gençler başka siyasi katılım biçimlerinde etkindir; düşük katılım siyasete ilgisiz oldukları anlamına gelmez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'compulsory' in the passage is closest in meaning to ___.",
+     "options": [
+      "required by law",
+      "optional",
+      "popular",
+      "unusual",
+      "expensive"
+     ],
+     "answer": 0,
+     "explanation": "'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.",
+     "word": "compulsory"
+    }
+   ]
+  },
+  {
+   "title": "Growing up with two languages",
+   "sentences": [
+    [
+     "In much of the world, children grow up speaking more than one language, yet parents sometimes worry that bilingualism will confuse their children or delay their development.",
+     "Dünyanın büyük bölümünde çocuklar birden fazla dil konuşarak büyür; yine de ebeveynler bazen iki dilliliğin çocuklarının kafasını karıştıracağından ya da gelişimlerini geciktireceğinden kaygılanır."
+    ],
+    [
+     "Research, however, suggests that young children are remarkably capable of acquiring two languages at once.",
+     "Ancak araştırmalar küçük çocukların aynı anda iki dil edinme konusunda dikkat çekici ölçüde yetenekli olduğunu düşündürüyor."
+    ],
+    [
+     "Although bilingual children may initially have a smaller vocabulary in each language, their total vocabulary is usually similar to that of monolingual children.",
+     "İki dilli çocukların başlangıçta her dildeki sözcük dağarcığı daha küçük olabilir, ancak toplam sözcük dağarcıkları genellikle tek dilli çocuklarınkine benzer."
+    ],
+    [
+     "Some studies have also reported cognitive advantages, such as better control of attention, although these findings remain controversial.",
+     "Bazı çalışmalar daha iyi dikkat denetimi gibi bilişsel avantajlar da bildirmiştir, ancak bu bulgular tartışmalı olmayı sürdürüyor."
+    ],
+    [
+     "What matters most is regular exposure to both languages in meaningful situations.",
+     "En önemli olan, iki dille de anlamlı durumlarda düzenli olarak karşılaşmaktır."
+    ]
+   ],
+   "targets": [
+    [
+     "bilingualism",
+     "bilingualism"
+    ],
+    [
+     "confuse",
+     "confuse"
+    ],
+    [
+     "delay",
+     "delay"
+    ],
+    [
+     "development",
+     "development"
+    ],
+    [
+     "capable",
+     "capable"
+    ],
+    [
+     "acquire",
+     "acquiring"
+    ],
+    [
+     "bilingual",
+     "bilingual"
+    ],
+    [
+     "initially",
+     "initially"
+    ],
+    [
+     "vocabulary",
+     "vocabulary"
+    ],
+    [
+     "monolingual",
+     "monolingual"
+    ],
+    [
+     "cognitive",
+     "cognitive"
+    ],
+    [
+     "advantage",
+     "advantages"
+    ],
+    [
+     "finding",
+     "findings"
+    ],
+    [
+     "controversial",
+     "controversial"
+    ],
+    [
+     "exposure",
+     "exposure"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what research says about children who learn two languages",
+      "why bilingual children have learning difficulties",
+      "how to teach grammar to young children",
+      "why monolingual children are more intelligent",
+      "the history of language teaching"
+     ],
+     "answer": 0,
+     "explanation": "Metin iki dil öğrenen çocuklar hakkında araştırmaların ne söylediğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that parents who fear bilingualism will harm their child ___.",
+     "options": [
+      "are not supported by most research",
+      "are completely right",
+      "should stop speaking one of the languages",
+      "should avoid exposure to both languages",
+      "are supported by all studies"
+     ],
+     "answer": 0,
+     "explanation": "Araştırmalar çocukların iki dili rahatça edinebildiğini gösteriyor; bu korkular çoğu araştırmayla desteklenmiyor."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'controversial' in the passage is closest in meaning to ___.",
+     "options": [
+      "disputed",
+      "proven",
+      "popular",
+      "recent",
+      "harmful"
+     ],
+     "answer": 0,
+     "explanation": "'these findings remain controversial' bu bulgular hâlâ tartışmalı demektir.",
+     "word": "controversial"
+    }
+   ]
+  }
+ ]
+}
