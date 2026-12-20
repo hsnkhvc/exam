@@ -65,14 +65,20 @@ def setup():
     state["certificate"] = cert["id"]
     STATE.write_text(json.dumps(state))
     der = base64.b64decode(cert["attributes"]["certificateContent"])
-    print(f"Dağıtım sertifikası oluşturuldu: {cert['attributes'].get('name')} ({cert['id']})")
+    ou = x509.load_der_x509_certificate(der).subject.get_attributes_for_oid(NameOID.ORGANIZATIONAL_UNIT_NAME)
+    print(f"Dağıtım sertifikası oluşturuldu: {cert['attributes'].get('name')} (ekip {ou[0].value if ou else '?'})")
 
     # Geçici anahtarlık ve p12
     password = base64.urlsafe_b64encode(os.urandom(18)).decode()
     p12 = TMP / "dist.p12"
     p12.write_bytes(pkcs12.serialize_key_and_certificates(
         b"ci", key, x509.load_der_x509_certificate(der), None,
-        serialization.BestAvailableEncryption(password.encode())))
+        # macOS `security` yalnızca eski PKCS12 şifrelemesini (3DES + SHA1 MAC) okuyabiliyor.
+        serialization.PrivateFormat.PKCS12.encryption_builder()
+        .kdf_rounds(50000)
+        .key_cert_algorithm(pkcs12.PBES.PBESv1SHA1And3KeyTripleDESCBC)
+        .hmac_hash(hashes.SHA1())
+        .build(password.encode())))
     sh("security", "create-keychain", "-p", password, str(KEYCHAIN))
     sh("security", "set-keychain-settings", "-lut", "21600", str(KEYCHAIN))
     sh("security", "unlock-keychain", "-p", password, str(KEYCHAIN))
