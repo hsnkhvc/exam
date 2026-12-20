@@ -1,0 +1,2579 @@
+{
+ "section": "fen",
+ "batch": "01",
+ "words": [
+  {
+   "band": "temel",
+   "word": "temperature",
+   "pos": "noun",
+   "meanings": [
+    "sıcaklık"
+   ],
+   "patterns": [
+    [
+     "room temperature",
+     "oda sıcaklığı"
+    ],
+    [
+     "a rise in temperature",
+     "sıcaklık artışı"
+    ]
+   ],
+   "example": [
+    "Water boils at a temperature of 100 degrees Celsius at sea level.",
+    "Su, deniz seviyesinde 100 santigrat derece sıcaklıkta kaynar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "release",
+   "pos": "verb",
+   "meanings": [
+    "salmak",
+    "açığa çıkarmak"
+   ],
+   "patterns": [
+    [
+     "release energy",
+     "enerji açığa çıkarmak"
+    ],
+    [
+     "be released into",
+     "...e salınmak"
+    ]
+   ],
+   "example": [
+    "Burning wood releases heat and carbon dioxide.",
+    "Odun yakmak ısı ve karbondioksit açığa çıkarır."
+   ],
+   "synonyms": [
+    "emit",
+    "give off"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "store",
+   "pos": "verb",
+   "meanings": [
+    "depolamak",
+    "saklamak"
+   ],
+   "patterns": [
+    [
+     "store energy",
+     "enerji depolamak"
+    ],
+    [
+     "be stored as",
+     "...olarak depolanmak"
+    ]
+   ],
+   "example": [
+    "Plants store energy in their roots and seeds.",
+    "Bitkiler enerjiyi köklerinde ve tohumlarında depolar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "occur",
+   "pos": "verb",
+   "meanings": [
+    "meydana gelmek",
+    "oluşmak"
+   ],
+   "patterns": [
+    [
+     "occur naturally",
+     "doğal olarak oluşmak"
+    ],
+    [
+     "occur when",
+     "...dığında meydana gelmek"
+    ]
+   ],
+   "example": [
+    "Most earthquakes occur along the edges of tectonic plates.",
+    "Depremlerin çoğu tektonik levhaların kenarları boyunca meydana gelir."
+   ],
+   "synonyms": [
+    "happen",
+    "take place"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "chemical",
+   "pos": "adjective",
+   "meanings": [
+    "kimyasal"
+   ],
+   "patterns": [
+    [
+     "chemical reaction",
+     "kimyasal tepkime"
+    ],
+    [
+     "chemical energy",
+     "kimyasal enerji"
+    ]
+   ],
+   "example": [
+    "Rust is the result of a chemical reaction between iron and oxygen.",
+    "Pas, demir ile oksijen arasındaki kimyasal bir tepkimenin sonucudur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cycle",
+   "pos": "noun",
+   "meanings": [
+    "döngü"
+   ],
+   "patterns": [
+    [
+     "the water cycle",
+     "su döngüsü"
+    ],
+    [
+     "life cycle",
+     "yaşam döngüsü"
+    ]
+   ],
+   "example": [
+    "The carbon cycle moves carbon between living things, the oceans and the air.",
+    "Karbon döngüsü karbonu canlılar, okyanuslar ve hava arasında taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "predict",
+   "pos": "verb",
+   "meanings": [
+    "öngörmek",
+    "tahmin etmek"
+   ],
+   "patterns": [
+    [
+     "predict accurately",
+     "doğru tahmin etmek"
+    ],
+    [
+     "be difficult to predict",
+     "tahmin edilmesi zor olmak"
+    ]
+   ],
+   "example": [
+    "Computer models help scientists predict the weather.",
+    "Bilgisayar modelleri bilim insanlarının hava durumunu tahmin etmesine yardım eder."
+   ],
+   "synonyms": [
+    "forecast"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "convert",
+   "pos": "verb",
+   "meanings": [
+    "dönüştürmek"
+   ],
+   "patterns": [
+    [
+     "convert into",
+     "...e dönüştürmek"
+    ],
+    [
+     "convert energy",
+     "enerji dönüştürmek"
+    ]
+   ],
+   "example": [
+    "Solar panels convert sunlight into electricity.",
+    "Güneş panelleri güneş ışığını elektriğe dönüştürür."
+   ],
+   "synonyms": [
+    "transform",
+    "turn into"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "average",
+   "pos": "adjective",
+   "meanings": [
+    "ortalama"
+   ],
+   "patterns": [
+    [
+     "average temperature",
+     "ortalama sıcaklık"
+    ],
+    [
+     "on average",
+     "ortalama olarak"
+    ]
+   ],
+   "example": [
+    "The average depth of the ocean is about 3,700 metres.",
+    "Okyanusun ortalama derinliği yaklaşık 3.700 metredir."
+   ],
+   "synonyms": [
+    "mean"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "global",
+   "pos": "adjective",
+   "meanings": [
+    "küresel"
+   ],
+   "patterns": [
+    [
+     "global warming",
+     "küresel ısınma"
+    ],
+    [
+     "on a global scale",
+     "küresel ölçekte"
+    ]
+   ],
+   "example": [
+    "Global warming is changing the habitats of many species.",
+    "Küresel ısınma birçok türün yaşam alanını değiştiriyor."
+   ],
+   "synonyms": [
+    "worldwide"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "layer",
+   "pos": "noun",
+   "meanings": [
+    "katman",
+    "tabaka"
+   ],
+   "patterns": [
+    [
+     "a thin layer of",
+     "ince bir ... tabakası"
+    ],
+    [
+     "the ozone layer",
+     "ozon tabakası"
+    ]
+   ],
+   "example": [
+    "The ozone layer protects the Earth from ultraviolet radiation.",
+    "Ozon tabakası Dünya'yı morötesi ışınlardan korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "flow",
+   "pos": "verb",
+   "meanings": [
+    "akmak"
+   ],
+   "patterns": [
+    [
+     "flow into",
+     "...e akmak"
+    ],
+    [
+     "flow through",
+     "...den akmak"
+    ]
+   ],
+   "example": [
+    "Rivers flow from high ground towards the sea.",
+    "Nehirler yüksek yerlerden denize doğru akar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "combine",
+   "pos": "verb",
+   "meanings": [
+    "birleştirmek",
+    "birleşmek"
+   ],
+   "patterns": [
+    [
+     "combine with",
+     "...ile birleşmek"
+    ],
+    [
+     "combined effect",
+     "birleşik etki"
+    ]
+   ],
+   "example": [
+    "Hydrogen and oxygen combine to form water.",
+    "Hidrojen ve oksijen birleşerek su oluşturur."
+   ],
+   "synonyms": [
+    "join",
+    "merge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reaction",
+   "pos": "noun",
+   "meanings": [
+    "tepkime",
+    "reaksiyon"
+   ],
+   "patterns": [
+    [
+     "chemical reaction",
+     "kimyasal tepkime"
+    ],
+    [
+     "a reaction between",
+     "...arasındaki tepkime"
+    ]
+   ],
+   "example": [
+    "Fire is a fast reaction between fuel and oxygen.",
+    "Ateş, yakıt ile oksijen arasındaki hızlı bir tepkimedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "capacity",
+   "pos": "noun",
+   "meanings": [
+    "kapasite",
+    "sığa"
+   ],
+   "patterns": [
+    [
+     "storage capacity",
+     "depolama kapasitesi"
+    ],
+    [
+     "have the capacity to",
+     "...me kapasitesine sahip olmak"
+    ]
+   ],
+   "example": [
+    "The new battery has twice the capacity of the old one.",
+    "Yeni pilin kapasitesi eskisinin iki katı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "concentration",
+   "pos": "noun",
+   "meanings": [
+    "yoğunluk",
+    "derişim"
+   ],
+   "patterns": [
+    [
+     "high concentration of",
+     "yüksek ... derişimi"
+    ],
+    [
+     "concentration in the air",
+     "havadaki yoğunluk"
+    ]
+   ],
+   "example": [
+    "The concentration of salt is higher in the Dead Sea than in the ocean.",
+    "Ölü Deniz'deki tuz derişimi okyanustakinden daha yüksektir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "device",
+   "pos": "noun",
+   "meanings": [
+    "cihaz",
+    "aygıt"
+   ],
+   "patterns": [
+    [
+     "electronic device",
+     "elektronik cihaz"
+    ],
+    [
+     "a device for",
+     "...için bir cihaz"
+    ]
+   ],
+   "example": [
+    "A thermometer is a device for measuring temperature.",
+    "Termometre sıcaklığı ölçmeye yarayan bir cihazdır."
+   ],
+   "synonyms": [
+    "instrument",
+    "appliance"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "environment",
+   "pos": "noun",
+   "meanings": [
+    "çevre",
+    "ortam"
+   ],
+   "patterns": [
+    [
+     "protect the environment",
+     "çevreyi korumak"
+    ],
+    [
+     "natural environment",
+     "doğal çevre"
+    ]
+   ],
+   "example": [
+    "Plastic waste can remain in the environment for hundreds of years.",
+    "Plastik atıklar çevrede yüzlerce yıl kalabilir."
+   ],
+   "synonyms": [
+    "surroundings"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "alternative",
+   "pos": "noun",
+   "meanings": [
+    "alternatif",
+    "seçenek"
+   ],
+   "patterns": [
+    [
+     "an alternative to",
+     "...e bir alternatif"
+    ],
+    [
+     "cheaper alternative",
+     "daha ucuz alternatif"
+    ]
+   ],
+   "example": [
+    "Wind power is a clean alternative to coal.",
+    "Rüzgâr enerjisi kömüre temiz bir alternatiftir."
+   ],
+   "synonyms": [
+    "option",
+    "substitute"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "represent",
+   "pos": "verb",
+   "meanings": [
+    "temsil etmek",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "represent a change",
+     "bir değişikliği göstermek"
+    ],
+    [
+     "be represented by",
+     "...ile gösterilmek"
+    ]
+   ],
+   "example": [
+    "Each line on the graph represents a different gas.",
+    "Grafikteki her çizgi farklı bir gazı gösterir."
+   ],
+   "synonyms": [
+    "stand for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "resist",
+   "pos": "verb",
+   "meanings": [
+    "dayanmak",
+    "direnmek"
+   ],
+   "patterns": [
+    [
+     "resist heat",
+     "ısıya dayanmak"
+    ],
+    [
+     "resist corrosion",
+     "korozyona dayanmak"
+    ]
+   ],
+   "example": [
+    "Stainless steel resists rust much better than iron.",
+    "Paslanmaz çelik pasa demirden çok daha iyi dayanır."
+   ],
+   "synonyms": [
+    "withstand"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "enormous",
+   "pos": "adjective",
+   "meanings": [
+    "muazzam",
+    "devasa"
+   ],
+   "patterns": [
+    [
+     "an enormous amount of",
+     "muazzam miktarda"
+    ],
+    [
+     "enormous pressure",
+     "muazzam basınç"
+    ]
+   ],
+   "example": [
+    "Stars produce an enormous amount of energy.",
+    "Yıldızlar muazzam miktarda enerji üretir."
+   ],
+   "synonyms": [
+    "huge",
+    "vast"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "scale",
+   "pos": "noun",
+   "meanings": [
+    "ölçek",
+    "cetvel"
+   ],
+   "patterns": [
+    [
+     "on a large scale",
+     "büyük ölçekte"
+    ],
+    [
+     "the Richter scale",
+     "Richter ölçeği"
+    ]
+   ],
+   "example": [
+    "Temperature can be measured on the Celsius or Kelvin scale.",
+    "Sıcaklık Celsius ya da Kelvin ölçeğinde ölçülebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "magnitude",
+   "pos": "noun",
+   "meanings": [
+    "büyüklük",
+    "şiddet"
+   ],
+   "patterns": [
+    [
+     "earthquake magnitude",
+     "deprem büyüklüğü"
+    ],
+    [
+     "of this magnitude",
+     "bu büyüklükte"
+    ]
+   ],
+   "example": [
+    "The earthquake had a magnitude of 7.2.",
+    "Deprem 7,2 büyüklüğündeydi."
+   ],
+   "synonyms": [
+    "size"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "constantly",
+   "pos": "adverb",
+   "meanings": [
+    "sürekli olarak"
+   ],
+   "patterns": [
+    [
+     "constantly changing",
+     "sürekli değişen"
+    ],
+    [
+     "move constantly",
+     "sürekli hareket etmek"
+    ]
+   ],
+   "example": [
+    "The Earth's surface is constantly changing.",
+    "Dünya'nın yüzeyi sürekli değişmektedir."
+   ],
+   "synonyms": [
+    "continually"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "abundant",
+   "pos": "adjective",
+   "meanings": [
+    "bol",
+    "bolca bulunan"
+   ],
+   "patterns": [
+    [
+     "abundant resources",
+     "bol kaynaklar"
+    ],
+    [
+     "the most abundant element",
+     "en bol bulunan element"
+    ]
+   ],
+   "example": [
+    "Hydrogen is the most abundant element in the universe.",
+    "Hidrojen evrende en bol bulunan elementtir."
+   ],
+   "synonyms": [
+    "plentiful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "extraction",
+   "pos": "noun",
+   "meanings": [
+    "çıkarma",
+    "çıkarım"
+   ],
+   "patterns": [
+    [
+     "extraction of minerals",
+     "madenlerin çıkarılması"
+    ],
+    [
+     "oil extraction",
+     "petrol çıkarma"
+    ]
+   ],
+   "example": [
+    "The extraction of metals from ore requires a lot of energy.",
+    "Metallerin cevherden çıkarılması çok enerji gerektirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "by-product",
+   "pos": "noun",
+   "meanings": [
+    "yan ürün"
+   ],
+   "patterns": [
+    [
+     "a by-product of",
+     "...in yan ürünü"
+    ],
+    [
+     "harmful by-products",
+     "zararlı yan ürünler"
+    ]
+   ],
+   "example": [
+    "Oxygen is a by-product of photosynthesis.",
+    "Oksijen fotosentezin bir yan ürünüdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "spectrum",
+   "pos": "noun",
+   "meanings": [
+    "tayf",
+    "spektrum"
+   ],
+   "patterns": [
+    [
+     "the visible spectrum",
+     "görünür tayf"
+    ],
+    [
+     "across the spectrum",
+     "tüm yelpazede"
+    ]
+   ],
+   "example": [
+    "A prism splits white light into a spectrum of colours.",
+    "Prizma beyaz ışığı renklerden oluşan bir tayfa ayırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "weather",
+   "pos": "noun",
+   "meanings": [
+    "hava",
+    "hava durumu"
+   ],
+   "patterns": [
+    [
+     "extreme weather",
+     "aşırı hava olayları"
+    ],
+    [
+     "weather forecast",
+     "hava tahmini"
+    ]
+   ],
+   "example": [
+    "Satellites collect data about the weather every few minutes.",
+    "Uydular birkaç dakikada bir hava durumu hakkında veri toplar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "extreme",
+   "pos": "adjective",
+   "meanings": [
+    "aşırı",
+    "uç"
+   ],
+   "patterns": [
+    [
+     "extreme conditions",
+     "aşırı koşullar"
+    ],
+    [
+     "extreme cold",
+     "aşırı soğuk"
+    ]
+   ],
+   "example": [
+    "Some bacteria can survive extreme heat.",
+    "Bazı bakteriler aşırı sıcağa dayanabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "trap",
+   "pos": "verb",
+   "meanings": [
+    "hapsetmek",
+    "tutmak"
+   ],
+   "patterns": [
+    [
+     "trap heat",
+     "ısıyı hapsetmek"
+    ],
+    [
+     "be trapped in",
+     "...de hapsolmak"
+    ]
+   ],
+   "example": [
+    "Thick clouds can trap heat near the ground at night.",
+    "Kalın bulutlar geceleri ısıyı yere yakın tutabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "rock",
+   "pos": "noun",
+   "meanings": [
+    "kaya"
+   ],
+   "patterns": [
+    [
+     "volcanic rock",
+     "volkanik kaya"
+    ],
+    [
+     "layers of rock",
+     "kaya katmanları"
+    ]
+   ],
+   "example": [
+    "Fossils are often found in layers of rock.",
+    "Fosiller çoğu zaman kaya katmanlarında bulunur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "wave",
+   "pos": "noun",
+   "meanings": [
+    "dalga"
+   ],
+   "patterns": [
+    [
+     "sound wave",
+     "ses dalgası"
+    ],
+    [
+     "light waves",
+     "ışık dalgaları"
+    ]
+   ],
+   "example": [
+    "Sound waves cannot travel through empty space.",
+    "Ses dalgaları boşlukta yayılamaz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "earthquake",
+   "pos": "noun",
+   "meanings": [
+    "deprem"
+   ],
+   "patterns": [
+    [
+     "a major earthquake",
+     "büyük bir deprem"
+    ],
+    [
+     "earthquake zone",
+     "deprem bölgesi"
+    ]
+   ],
+   "example": [
+    "Turkey lies in an active earthquake zone.",
+    "Türkiye etkin bir deprem kuşağında yer alır."
+   ],
+   "synonyms": [
+    "quake"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "leaf",
+   "pos": "noun",
+   "meanings": [
+    "yaprak"
+   ],
+   "patterns": [
+    [
+     "green leaf",
+     "yeşil yaprak"
+    ],
+    [
+     "fallen leaves",
+     "dökülmüş yapraklar"
+    ]
+   ],
+   "example": [
+    "Each leaf has tiny openings that let gases in and out.",
+    "Her yaprakta gazların girip çıkmasını sağlayan minik açıklıklar vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "root",
+   "pos": "noun",
+   "meanings": [
+    "kök"
+   ],
+   "patterns": [
+    [
+     "take root",
+     "kök salmak"
+    ],
+    [
+     "root system",
+     "kök sistemi"
+    ]
+   ],
+   "example": [
+    "A plant absorbs water through its root system.",
+    "Bitki suyu kök sistemi aracılığıyla emer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "oxygen",
+   "pos": "noun",
+   "meanings": [
+    "oksijen"
+   ],
+   "patterns": [
+    [
+     "oxygen level",
+     "oksijen düzeyi"
+    ],
+    [
+     "produce oxygen",
+     "oksijen üretmek"
+    ]
+   ],
+   "example": [
+    "Fish take oxygen from the water through their gills.",
+    "Balıklar oksijeni solungaçlarıyla sudan alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "ocean",
+   "pos": "noun",
+   "meanings": [
+    "okyanus"
+   ],
+   "patterns": [
+    [
+     "ocean floor",
+     "okyanus tabanı"
+    ],
+    [
+     "ocean currents",
+     "okyanus akıntıları"
+    ]
+   ],
+   "example": [
+    "The ocean absorbs a large part of the heat in the atmosphere.",
+    "Okyanus atmosferdeki ısının büyük bir kısmını emer."
+   ],
+   "synonyms": [
+    "sea"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "cloud",
+   "pos": "noun",
+   "meanings": [
+    "bulut"
+   ],
+   "patterns": [
+    [
+     "cloud cover",
+     "bulut örtüsü"
+    ],
+    [
+     "rain clouds",
+     "yağmur bulutları"
+    ]
+   ],
+   "example": [
+    "A cloud is made of tiny drops of water or ice.",
+    "Bulut minik su ya da buz damlacıklarından oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "river",
+   "pos": "noun",
+   "meanings": [
+    "nehir",
+    "ırmak"
+   ],
+   "patterns": [
+    [
+     "river bank",
+     "nehir kıyısı"
+    ],
+    [
+     "river basin",
+     "nehir havzası"
+    ]
+   ],
+   "example": [
+    "The river carries sand and mud to the sea.",
+    "Nehir kumu ve çamuru denize taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "underground",
+   "pos": "adjective",
+   "meanings": [
+    "yeraltı"
+   ],
+   "patterns": [
+    [
+     "underground water",
+     "yeraltı suyu"
+    ],
+    [
+     "underground layers",
+     "yeraltı katmanları"
+    ]
+   ],
+   "example": [
+    "Many cities depend on underground water supplies.",
+    "Birçok şehir yeraltı su kaynaklarına bağımlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "battery",
+   "pos": "noun",
+   "meanings": [
+    "pil",
+    "batarya"
+   ],
+   "patterns": [
+    [
+     "rechargeable battery",
+     "şarj edilebilir pil"
+    ],
+    [
+     "battery life",
+     "pil ömrü"
+    ]
+   ],
+   "example": [
+    "The battery in an electric car can be charged at home.",
+    "Elektrikli bir otomobilin bataryası evde şarj edilebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "electricity",
+   "pos": "noun",
+   "meanings": [
+    "elektrik"
+   ],
+   "patterns": [
+    [
+     "generate electricity",
+     "elektrik üretmek"
+    ],
+    [
+     "electricity supply",
+     "elektrik arzı"
+    ]
+   ],
+   "example": [
+    "Copper is widely used because it conducts electricity well.",
+    "Bakır elektriği iyi ilettiği için yaygın olarak kullanılır."
+   ],
+   "synonyms": [
+    "power"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "climate",
+   "pos": "noun",
+   "meanings": [
+    "iklim"
+   ],
+   "patterns": [
+    [
+     "climate change",
+     "iklim değişikliği"
+    ],
+    [
+     "a dry climate",
+     "kurak bir iklim"
+    ]
+   ],
+   "example": [
+    "Climate change is affecting rainfall patterns around the world.",
+    "İklim değişikliği dünyanın her yerinde yağış düzenini etkiliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "atmosphere",
+   "pos": "noun",
+   "meanings": [
+    "atmosfer"
+   ],
+   "patterns": [
+    [
+     "in the atmosphere",
+     "atmosferde"
+    ],
+    [
+     "upper atmosphere",
+     "üst atmosfer"
+    ]
+   ],
+   "example": [
+    "Nitrogen makes up about 78 per cent of the atmosphere.",
+    "Azot atmosferin yaklaşık yüzde 78'ini oluşturur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "carbon dioxide",
+   "pos": "noun",
+   "meanings": [
+    "karbondioksit"
+   ],
+   "patterns": [
+    [
+     "carbon dioxide emissions",
+     "karbondioksit salımı"
+    ],
+    [
+     "absorb carbon dioxide",
+     "karbondioksit emmek"
+    ]
+   ],
+   "example": [
+    "Forests absorb carbon dioxide from the air.",
+    "Ormanlar havadaki karbondioksiti emer."
+   ],
+   "synonyms": [
+    "CO2"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "methane",
+   "pos": "noun",
+   "meanings": [
+    "metan"
+   ],
+   "patterns": [
+    [
+     "methane emissions",
+     "metan salımı"
+    ],
+    [
+     "release methane",
+     "metan salmak"
+    ]
+   ],
+   "example": [
+    "Methane traps far more heat than carbon dioxide over a short period.",
+    "Metan kısa vadede karbondioksitten çok daha fazla ısı hapseder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "greenhouse",
+   "pos": "noun",
+   "meanings": [
+    "sera"
+   ],
+   "patterns": [
+    [
+     "greenhouse effect",
+     "sera etkisi"
+    ],
+    [
+     "greenhouse gases",
+     "sera gazları"
+    ]
+   ],
+   "example": [
+    "Water vapour is the most common greenhouse gas.",
+    "Su buharı en yaygın sera gazıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fossil fuel",
+   "pos": "noun",
+   "meanings": [
+    "fosil yakıt"
+   ],
+   "patterns": [
+    [
+     "burn fossil fuels",
+     "fosil yakıt yakmak"
+    ],
+    [
+     "dependence on fossil fuels",
+     "fosil yakıtlara bağımlılık"
+    ]
+   ],
+   "example": [
+    "Coal is a fossil fuel formed from ancient plants.",
+    "Kömür, eski bitkilerden oluşmuş bir fosil yakıttır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "tectonic",
+   "pos": "adjective",
+   "meanings": [
+    "tektonik"
+   ],
+   "patterns": [
+    [
+     "tectonic plates",
+     "tektonik levhalar"
+    ],
+    [
+     "tectonic activity",
+     "tektonik hareketlilik"
+    ]
+   ],
+   "example": [
+    "Mountains form where tectonic plates push against each other.",
+    "Dağlar tektonik levhaların birbirine itildiği yerlerde oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mantle",
+   "pos": "noun",
+   "meanings": [
+    "manto",
+    "yer katmanı"
+   ],
+   "patterns": [
+    [
+     "the Earth's mantle",
+     "Dünya'nın mantosu"
+    ],
+    [
+     "upper mantle",
+     "üst manto"
+    ]
+   ],
+   "example": [
+    "The mantle lies between the Earth's crust and its core.",
+    "Manto, yer kabuğu ile çekirdek arasında yer alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fault",
+   "pos": "noun",
+   "meanings": [
+    "fay"
+   ],
+   "patterns": [
+    [
+     "fault line",
+     "fay hattı"
+    ],
+    [
+     "an active fault",
+     "etkin bir fay"
+    ]
+   ],
+   "example": [
+    "The North Anatolian Fault is one of the most active faults in the world.",
+    "Kuzey Anadolu Fayı dünyanın en etkin faylarından biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "seismic",
+   "pos": "adjective",
+   "meanings": [
+    "sismik",
+    "depremsel"
+   ],
+   "patterns": [
+    [
+     "seismic waves",
+     "sismik dalgalar"
+    ],
+    [
+     "seismic activity",
+     "sismik hareketlilik"
+    ]
+   ],
+   "example": [
+    "Seismic activity is monitored by stations around the world.",
+    "Sismik hareketlilik dünyanın dört bir yanındaki istasyonlarca izlenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "photosynthesis",
+   "pos": "noun",
+   "meanings": [
+    "fotosentez"
+   ],
+   "patterns": [
+    [
+     "carry out photosynthesis",
+     "fotosentez yapmak"
+    ],
+    [
+     "the rate of photosynthesis",
+     "fotosentez hızı"
+    ]
+   ],
+   "example": [
+    "Photosynthesis takes place mainly in the leaves.",
+    "Fotosentez çoğunlukla yapraklarda gerçekleşir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "chlorophyll",
+   "pos": "noun",
+   "meanings": [
+    "klorofil"
+   ],
+   "patterns": [
+    [
+     "contain chlorophyll",
+     "klorofil içermek"
+    ],
+    [
+     "chlorophyll molecules",
+     "klorofil molekülleri"
+    ]
+   ],
+   "example": [
+    "Chlorophyll gives plants their green colour.",
+    "Klorofil bitkilere yeşil rengini verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "glucose",
+   "pos": "noun",
+   "meanings": [
+    "glikoz"
+   ],
+   "patterns": [
+    [
+     "produce glucose",
+     "glikoz üretmek"
+    ],
+    [
+     "glucose molecule",
+     "glikoz molekülü"
+    ]
+   ],
+   "example": [
+    "Cells break down glucose to release energy.",
+    "Hücreler enerji açığa çıkarmak için glikozu parçalar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "starch",
+   "pos": "noun",
+   "meanings": [
+    "nişasta"
+   ],
+   "patterns": [
+    [
+     "be stored as starch",
+     "nişasta olarak depolanmak"
+    ],
+    [
+     "rich in starch",
+     "nişastaca zengin"
+    ]
+   ],
+   "example": [
+    "Potatoes contain a lot of starch.",
+    "Patates çok miktarda nişasta içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "evaporate",
+   "pos": "verb",
+   "meanings": [
+    "buharlaşmak"
+   ],
+   "patterns": [
+    [
+     "evaporate quickly",
+     "hızla buharlaşmak"
+    ],
+    [
+     "allow to evaporate",
+     "buharlaşmaya bırakmak"
+    ]
+   ],
+   "example": [
+    "Sea water evaporates and leaves salt behind.",
+    "Deniz suyu buharlaşır ve geride tuz bırakır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vapour",
+   "pos": "noun",
+   "meanings": [
+    "buhar"
+   ],
+   "patterns": [
+    [
+     "water vapour",
+     "su buharı"
+    ],
+    [
+     "turn into vapour",
+     "buhara dönüşmek"
+    ]
+   ],
+   "example": [
+    "Water vapour is invisible, unlike steam from a kettle.",
+    "Su buharı, çaydanlıktan çıkan buğunun aksine görünmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "condense",
+   "pos": "verb",
+   "meanings": [
+    "yoğuşmak"
+   ],
+   "patterns": [
+    [
+     "condense into",
+     "...e yoğuşmak"
+    ],
+    [
+     "condense on",
+     "...üzerinde yoğuşmak"
+    ]
+   ],
+   "example": [
+    "Steam condenses on a cold window.",
+    "Buhar soğuk bir pencerede yoğuşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "droplet",
+   "pos": "noun",
+   "meanings": [
+    "damlacık"
+   ],
+   "patterns": [
+    [
+     "water droplets",
+     "su damlacıkları"
+    ],
+    [
+     "tiny droplets",
+     "minik damlacıklar"
+    ]
+   ],
+   "example": [
+    "Fog consists of tiny water droplets in the air.",
+    "Sis havadaki minik su damlacıklarından oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "precipitation",
+   "pos": "noun",
+   "meanings": [
+    "yağış"
+   ],
+   "patterns": [
+    [
+     "annual precipitation",
+     "yıllık yağış"
+    ],
+    [
+     "heavy precipitation",
+     "şiddetli yağış"
+    ]
+   ],
+   "example": [
+    "Deserts receive very little precipitation.",
+    "Çöller çok az yağış alır."
+   ],
+   "synonyms": [
+    "rainfall"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "electrode",
+   "pos": "noun",
+   "meanings": [
+    "elektrot"
+   ],
+   "patterns": [
+    [
+     "positive electrode",
+     "pozitif elektrot"
+    ],
+    [
+     "negative electrode",
+     "negatif elektrot"
+    ]
+   ],
+   "example": [
+    "Each battery has a positive and a negative electrode.",
+    "Her pilin bir pozitif ve bir negatif elektrodu vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "electron",
+   "pos": "noun",
+   "meanings": [
+    "elektron"
+   ],
+   "patterns": [
+    [
+     "flow of electrons",
+     "elektron akışı"
+    ],
+    [
+     "lose an electron",
+     "bir elektron kaybetmek"
+    ]
+   ],
+   "example": [
+    "An electron carries a negative charge.",
+    "Elektron negatif yük taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "circuit",
+   "pos": "noun",
+   "meanings": [
+    "devre"
+   ],
+   "patterns": [
+    [
+     "electric circuit",
+     "elektrik devresi"
+    ],
+    [
+     "complete the circuit",
+     "devreyi tamamlamak"
+    ]
+   ],
+   "example": [
+    "Current flows only when the circuit is complete.",
+    "Akım yalnızca devre tamamlandığında akar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "recharge",
+   "pos": "verb",
+   "meanings": [
+    "yeniden şarj etmek"
+   ],
+   "patterns": [
+    [
+     "recharge a battery",
+     "pili yeniden şarj etmek"
+    ],
+    [
+     "be recharged",
+     "yeniden şarj edilmek"
+    ]
+   ],
+   "example": [
+    "You can recharge this battery about a thousand times.",
+    "Bu pili yaklaşık bin kez yeniden şarj edebilirsiniz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "experiment",
+   "pos": "noun",
+   "meanings": [
+    "deney"
+   ],
+   "patterns": [
+    [
+     "carry out an experiment",
+     "deney yapmak"
+    ],
+    [
+     "laboratory experiment",
+     "laboratuvar deneyi"
+    ]
+   ],
+   "example": [
+    "The students carried out an experiment to measure the speed of sound.",
+    "Öğrenciler sesin hızını ölçmek için bir deney yaptı."
+   ],
+   "synonyms": [
+    "test",
+    "trial"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "laboratory",
+   "pos": "noun",
+   "meanings": [
+    "laboratuvar"
+   ],
+   "patterns": [
+    [
+     "in the laboratory",
+     "laboratuvarda"
+    ],
+    [
+     "laboratory conditions",
+     "laboratuvar koşulları"
+    ]
+   ],
+   "example": [
+    "The samples were analysed in a laboratory.",
+    "Örnekler bir laboratuvarda incelendi."
+   ],
+   "synonyms": [
+    "lab"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "observe",
+   "pos": "verb",
+   "meanings": [
+    "gözlemlemek"
+   ],
+   "patterns": [
+    [
+     "observe closely",
+     "yakından gözlemlemek"
+    ],
+    [
+     "be observed in",
+     "...de gözlemlenmek"
+    ]
+   ],
+   "example": [
+    "Astronomers observe distant galaxies with powerful telescopes.",
+    "Gökbilimciler uzak gökadaları güçlü teleskoplarla gözlemler."
+   ],
+   "synonyms": [
+    "watch",
+    "monitor"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "sample",
+   "pos": "noun",
+   "meanings": [
+    "örnek",
+    "numune"
+   ],
+   "patterns": [
+    [
+     "soil sample",
+     "toprak örneği"
+    ],
+    [
+     "take a sample",
+     "örnek almak"
+    ]
+   ],
+   "example": [
+    "Scientists took a sample of ice from the glacier.",
+    "Bilim insanları buzuldan bir buz örneği aldı."
+   ],
+   "synonyms": [
+    "specimen"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "data",
+   "pos": "noun",
+   "meanings": [
+    "veri"
+   ],
+   "patterns": [
+    [
+     "collect data",
+     "veri toplamak"
+    ],
+    [
+     "data analysis",
+     "veri analizi"
+    ]
+   ],
+   "example": [
+    "The data show that sea levels are rising.",
+    "Veriler deniz seviyesinin yükseldiğini gösteriyor."
+   ],
+   "synonyms": [
+    "information"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "analysis",
+   "pos": "noun",
+   "meanings": [
+    "analiz",
+    "çözümleme"
+   ],
+   "patterns": [
+    [
+     "chemical analysis",
+     "kimyasal analiz"
+    ],
+    [
+     "detailed analysis",
+     "ayrıntılı analiz"
+    ]
+   ],
+   "example": [
+    "A chemical analysis revealed traces of lead in the water.",
+    "Kimyasal analiz suda kurşun izleri ortaya çıkardı."
+   ],
+   "synonyms": [
+    "examination"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "variable",
+   "pos": "noun",
+   "meanings": [
+    "değişken"
+   ],
+   "patterns": [
+    [
+     "control the variables",
+     "değişkenleri kontrol etmek"
+    ],
+    [
+     "dependent variable",
+     "bağımlı değişken"
+    ]
+   ],
+   "example": [
+    "Temperature was the only variable that changed during the experiment.",
+    "Deney sırasında değişen tek değişken sıcaklıktı."
+   ],
+   "synonyms": [
+    "factor"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hypothesis",
+   "pos": "noun",
+   "meanings": [
+    "hipotez",
+    "varsayım"
+   ],
+   "patterns": [
+    [
+     "test a hypothesis",
+     "bir hipotezi sınamak"
+    ],
+    [
+     "support the hypothesis",
+     "hipotezi desteklemek"
+    ]
+   ],
+   "example": [
+    "The results did not support the original hypothesis.",
+    "Sonuçlar ilk hipotezi desteklemedi."
+   ],
+   "synonyms": [
+    "theory",
+    "assumption"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "evidence",
+   "pos": "noun",
+   "meanings": [
+    "kanıt"
+   ],
+   "patterns": [
+    [
+     "scientific evidence",
+     "bilimsel kanıt"
+    ],
+    [
+     "evidence for",
+     "...e dair kanıt"
+    ]
+   ],
+   "example": [
+    "Fossils provide evidence for evolution.",
+    "Fosiller evrime dair kanıt sağlar."
+   ],
+   "synonyms": [
+    "proof"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "theory",
+   "pos": "noun",
+   "meanings": [
+    "kuram",
+    "teori"
+   ],
+   "patterns": [
+    [
+     "the theory of relativity",
+     "görelilik kuramı"
+    ],
+    [
+     "in theory",
+     "teoride"
+    ]
+   ],
+   "example": [
+    "The theory explains why the continents move.",
+    "Bu kuram kıtaların neden hareket ettiğini açıklar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "accurate",
+   "pos": "adjective",
+   "meanings": [
+    "doğru",
+    "kesin"
+   ],
+   "patterns": [
+    [
+     "accurate measurement",
+     "kesin ölçüm"
+    ],
+    [
+     "highly accurate",
+     "son derece doğru"
+    ]
+   ],
+   "example": [
+    "Atomic clocks are extremely accurate.",
+    "Atom saatleri son derece kesindir."
+   ],
+   "synonyms": [
+    "precise",
+    "exact"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "significant",
+   "pos": "adjective",
+   "meanings": [
+    "önemli",
+    "anlamlı"
+   ],
+   "patterns": [
+    [
+     "a significant increase",
+     "önemli bir artış"
+    ],
+    [
+     "statistically significant",
+     "istatistiksel olarak anlamlı"
+    ]
+   ],
+   "example": [
+    "The study found a significant increase in ocean temperatures.",
+    "Çalışma okyanus sıcaklıklarında önemli bir artış buldu."
+   ],
+   "synonyms": [
+    "considerable",
+    "notable"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Greenhouse gases and a warming planet",
+   "sentences": [
+    [
+     "The Earth's climate depends on a natural balance between the energy it receives from the sun and the energy it sends back into space.",
+     "Dünya'nın iklimi, güneşten aldığı enerji ile uzaya geri gönderdiği enerji arasındaki doğal bir dengeye bağlıdır."
+    ],
+    [
+     "Certain gases in the atmosphere, such as carbon dioxide and methane, trap part of this heat, and this greenhouse effect keeps the planet warm enough for life.",
+     "Atmosferdeki karbondioksit ve metan gibi bazı gazlar bu ısının bir kısmını hapseder; bu sera etkisi gezegeni yaşam için yeterince sıcak tutar."
+    ],
+    [
+     "Since the industrial revolution, however, the burning of fossil fuels has raised the concentration of carbon dioxide considerably.",
+     "Ancak sanayi devriminden bu yana fosil yakıtların yakılması karbondioksit derişimini önemli ölçüde artırmıştır."
+    ],
+    [
+     "As a result, the average global temperature has risen by more than one degree Celsius.",
+     "Bunun sonucunda küresel ortalama sıcaklık bir santigrat dereceden fazla yükselmiştir."
+    ],
+    [
+     "Scientists predict that further warming will cause sea levels to rise and make extreme weather events more frequent.",
+     "Bilim insanları daha fazla ısınmanın deniz seviyesinin yükselmesine yol açacağını ve aşırı hava olaylarını sıklaştıracağını öngörüyor."
+    ]
+   ],
+   "targets": [
+    [
+     "climate",
+     "climate"
+    ],
+    [
+     "atmosphere",
+     "atmosphere"
+    ],
+    [
+     "carbon dioxide",
+     "carbon dioxide"
+    ],
+    [
+     "methane",
+     "methane"
+    ],
+    [
+     "trap",
+     "trap"
+    ],
+    [
+     "heat",
+     "heat"
+    ],
+    [
+     "greenhouse",
+     "greenhouse"
+    ],
+    [
+     "fossil fuel",
+     "fossil fuels"
+    ],
+    [
+     "concentration",
+     "concentration"
+    ],
+    [
+     "average",
+     "average"
+    ],
+    [
+     "global",
+     "global"
+    ],
+    [
+     "temperature",
+     "temperature"
+    ],
+    [
+     "predict",
+     "predict"
+    ],
+    [
+     "extreme",
+     "extreme"
+    ],
+    [
+     "weather",
+     "weather"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how greenhouse gases are warming the Earth",
+      "why the sun is becoming hotter",
+      "how methane is produced in factories",
+      "why sea levels have always been stable",
+      "the history of the industrial revolution"
+     ],
+     "answer": 0,
+     "explanation": "Metin sera gazlarının Dünya'yı nasıl ısıttığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that without any greenhouse effect, the Earth ___.",
+     "options": [
+      "would be too cold for most life",
+      "would be much warmer",
+      "would have no sea",
+      "would receive no energy from the sun",
+      "would have more extreme weather"
+     ],
+     "answer": 0,
+     "explanation": "Sera etkisi gezegeni yaşam için yeterince sıcak tutar; o olmasa Dünya çok soğuk olurdu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'trap' in the passage is closest in meaning to ___.",
+     "options": [
+      "hold in",
+      "reflect",
+      "produce",
+      "destroy",
+      "measure"
+     ],
+     "answer": 0,
+     "explanation": "'trap part of this heat' ısının bir kısmını tutmak, hapsetmek demektir.",
+     "word": "trap"
+    }
+   ]
+  },
+  {
+   "title": "Why earthquakes happen",
+   "sentences": [
+    [
+     "The outer layer of the Earth is divided into large pieces called tectonic plates, which move very slowly over the hot mantle beneath them.",
+     "Dünya'nın dış katmanı tektonik levha denen büyük parçalara ayrılmıştır; bu levhalar altlarındaki sıcak manto üzerinde çok yavaş hareket eder."
+    ],
+    [
+     "Where two plates meet, enormous pressure can build up along a fault over many years.",
+     "İki levhanın buluştuğu yerde, bir fay boyunca yıllar içinde muazzam bir basınç birikebilir."
+    ],
+    [
+     "When the rock finally breaks, the stored energy is suddenly released as seismic waves, and the ground shakes.",
+     "Kaya sonunda kırıldığında depolanan enerji aniden sismik dalgalar hâlinde açığa çıkar ve yer sarsılır."
+    ],
+    [
+     "The strength of an earthquake is measured on a magnitude scale, and each step on this scale represents roughly 32 times more energy.",
+     "Bir depremin gücü bir büyüklük ölçeğinde ölçülür ve bu ölçekteki her basamak yaklaşık 32 kat daha fazla enerjiyi gösterir."
+    ],
+    [
+     "Although scientists cannot yet predict exactly when an earthquake will occur, buildings designed to resist shaking can save many lives.",
+     "Bilim insanları bir depremin tam olarak ne zaman olacağını henüz öngöremese de sarsıntıya dayanacak biçimde tasarlanmış binalar pek çok hayat kurtarabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "layer",
+     "layer"
+    ],
+    [
+     "tectonic",
+     "tectonic"
+    ],
+    [
+     "mantle",
+     "mantle"
+    ],
+    [
+     "enormous",
+     "enormous"
+    ],
+    [
+     "fault",
+     "fault"
+    ],
+    [
+     "rock",
+     "rock"
+    ],
+    [
+     "store",
+     "stored"
+    ],
+    [
+     "release",
+     "released"
+    ],
+    [
+     "seismic",
+     "seismic"
+    ],
+    [
+     "wave",
+     "waves"
+    ],
+    [
+     "earthquake",
+     "earthquake"
+    ],
+    [
+     "measure",
+     "measured"
+    ],
+    [
+     "magnitude",
+     "magnitude"
+    ],
+    [
+     "scale",
+     "scale"
+    ],
+    [
+     "represent",
+     "represents"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what causes earthquakes and how their effects can be reduced",
+      "how mountains are formed",
+      "why the mantle is hot",
+      "how to predict the exact time of an earthquake",
+      "why buildings collapse in storms"
+     ],
+     "answer": 0,
+     "explanation": "Metin depremlerin nedenini ve etkilerinin nasıl azaltılabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that an earthquake of magnitude 7 ___.",
+     "options": [
+      "releases much more energy than one of magnitude 6",
+      "is slightly weaker than one of magnitude 6",
+      "can be predicted to the minute",
+      "does not produce seismic waves",
+      "only occurs far from faults"
+     ],
+     "answer": 0,
+     "explanation": "Ölçekteki her basamak yaklaşık 32 kat fazla enerji demektir; 7 büyüklüğündeki deprem çok daha fazla enerji açığa çıkarır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'enormous' in the passage is closest in meaning to ___.",
+     "options": [
+      "very large",
+      "sudden",
+      "constant",
+      "hidden",
+      "limited"
+     ],
+     "answer": 0,
+     "explanation": "'enormous pressure' muazzam, çok büyük basınç demektir.",
+     "word": "enormous"
+    }
+   ]
+  },
+  {
+   "title": "How plants make their own food",
+   "sentences": [
+    [
+     "Photosynthesis is the process by which green plants convert light energy into chemical energy.",
+     "Fotosentez, yeşil bitkilerin ışık enerjisini kimyasal enerjiye dönüştürdüğü süreçtir."
+    ],
+    [
+     "Inside the leaves, a pigment called chlorophyll absorbs sunlight, mainly in the red and blue parts of the spectrum.",
+     "Yaprakların içinde klorofil adlı bir pigment, çoğunlukla tayfın kırmızı ve mavi bölümlerindeki güneş ışığını emer."
+    ],
+    [
+     "The plant uses this energy to combine carbon dioxide from the air with water taken up by its roots, producing glucose and releasing oxygen as a by-product.",
+     "Bitki bu enerjiyi havadaki karbondioksiti kökleriyle aldığı suyla birleştirmek için kullanır; böylece glikoz üretir ve yan ürün olarak oksijen açığa çıkarır."
+    ],
+    [
+     "The glucose provides fuel for growth, and some of it is stored as starch.",
+     "Glikoz büyüme için yakıt sağlar ve bir kısmı nişasta olarak depolanır."
+    ],
+    [
+     "Because almost every food chain begins with plants, photosynthesis is essential for nearly all life on Earth, and it also removes carbon dioxide from the atmosphere.",
+     "Hemen her besin zinciri bitkilerle başladığı için fotosentez Dünya'daki neredeyse tüm yaşam için vazgeçilmezdir; ayrıca atmosferden karbondioksit uzaklaştırır."
+    ]
+   ],
+   "targets": [
+    [
+     "photosynthesis",
+     "Photosynthesis"
+    ],
+    [
+     "process",
+     "process"
+    ],
+    [
+     "convert",
+     "convert"
+    ],
+    [
+     "chemical",
+     "chemical"
+    ],
+    [
+     "leaf",
+     "leaves"
+    ],
+    [
+     "chlorophyll",
+     "chlorophyll"
+    ],
+    [
+     "absorb",
+     "absorbs"
+    ],
+    [
+     "spectrum",
+     "spectrum"
+    ],
+    [
+     "combine",
+     "combine"
+    ],
+    [
+     "root",
+     "roots"
+    ],
+    [
+     "produce",
+     "producing"
+    ],
+    [
+     "glucose",
+     "glucose"
+    ],
+    [
+     "oxygen",
+     "oxygen"
+    ],
+    [
+     "by-product",
+     "by-product"
+    ],
+    [
+     "starch",
+     "starch"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how plants use sunlight to make food",
+      "why leaves change colour in autumn",
+      "how animals digest starch",
+      "the structure of plant roots",
+      "why oxygen is harmful to plants"
+     ],
+     "answer": 0,
+     "explanation": "Metin bitkilerin güneş ışığını kullanarak nasıl besin ürettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a plant kept in complete darkness ___.",
+     "options": [
+      "could not carry out photosynthesis",
+      "would produce more oxygen",
+      "would store more starch",
+      "would absorb more sunlight",
+      "would grow faster"
+     ],
+     "answer": 0,
+     "explanation": "Fotosentez ışık enerjisine dayanır; karanlıkta gerçekleşemez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'convert' in the passage is closest in meaning to ___.",
+     "options": [
+      "change",
+      "store",
+      "waste",
+      "measure",
+      "reflect"
+     ],
+     "answer": 0,
+     "explanation": "'convert light energy into chemical energy' ışık enerjisini kimyasal enerjiye dönüştürmek demektir.",
+     "word": "convert"
+    }
+   ]
+  },
+  {
+   "title": "The journey of water",
+   "sentences": [
+    [
+     "Water on Earth moves constantly between the oceans, the air and the land in a cycle that has no beginning or end.",
+     "Dünya'daki su, başı ve sonu olmayan bir döngü içinde okyanuslar, hava ve kara arasında sürekli hareket eder."
+    ],
+    [
+     "Heat from the sun causes water at the surface of oceans and lakes to evaporate, and the vapour rises into the atmosphere.",
+     "Güneşten gelen ısı okyanusların ve göllerin yüzeyindeki suyun buharlaşmasına yol açar ve buhar atmosfere yükselir."
+    ],
+    [
+     "As the air cools, the vapour condenses into tiny droplets that form clouds.",
+     "Hava soğudukça buhar, bulutları oluşturan minik damlacıklara yoğuşur."
+    ],
+    [
+     "When the droplets become heavy enough, they fall as rain or snow, a process known as precipitation.",
+     "Damlacıklar yeterince ağırlaştığında yağmur ya da kar olarak düşer; bu sürece yağış denir."
+    ],
+    [
+     "Some of this water flows into rivers, while some soaks into the ground and is stored for long periods in underground layers of rock.",
+     "Bu suyun bir kısmı nehirlere akar, bir kısmı ise toprağa sızar ve yeraltındaki kaya katmanlarında uzun süre depolanır."
+    ]
+   ],
+   "targets": [
+    [
+     "constantly",
+     "constantly"
+    ],
+    [
+     "ocean",
+     "oceans"
+    ],
+    [
+     "cycle",
+     "cycle"
+    ],
+    [
+     "heat",
+     "Heat"
+    ],
+    [
+     "surface",
+     "surface"
+    ],
+    [
+     "evaporate",
+     "evaporate"
+    ],
+    [
+     "vapour",
+     "vapour"
+    ],
+    [
+     "condense",
+     "condenses"
+    ],
+    [
+     "droplet",
+     "droplets"
+    ],
+    [
+     "cloud",
+     "clouds"
+    ],
+    [
+     "precipitation",
+     "precipitation"
+    ],
+    [
+     "flow",
+     "flows"
+    ],
+    [
+     "river",
+     "rivers"
+    ],
+    [
+     "underground",
+     "underground"
+    ],
+    [
+     "layer",
+     "layers"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how water moves around the Earth in a continuous cycle",
+      "why oceans are salty",
+      "how clouds produce electricity",
+      "why rivers flow towards the sea",
+      "how to store rainwater at home"
+     ],
+     "answer": 0,
+     "explanation": "Metin suyun Dünya üzerinde sürekli bir döngü içinde nasıl hareket ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if the air did not cool, ___.",
+     "options": [
+      "clouds would not form easily",
+      "rivers would flow faster",
+      "more water would be stored underground",
+      "the oceans would freeze",
+      "precipitation would increase"
+     ],
+     "answer": 0,
+     "explanation": "Buhar hava soğudukça yoğuşur ve bulut oluşturur; hava soğumasa bulut kolay oluşmaz."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'constantly' in the passage is closest in meaning to ___.",
+     "options": [
+      "all the time",
+      "rarely",
+      "slowly",
+      "suddenly",
+      "once"
+     ],
+     "answer": 0,
+     "explanation": "'moves constantly' sürekli, durmadan hareket eder demektir.",
+     "word": "constantly"
+    }
+   ]
+  },
+  {
+   "title": "Storing energy in batteries",
+   "sentences": [
+    [
+     "A battery stores energy in chemical form and releases it as electricity when a device is switched on.",
+     "Bir pil enerjiyi kimyasal biçimde depolar ve bir cihaz açıldığında onu elektrik olarak açığa çıkarır."
+    ],
+    [
+     "Inside each cell, a reaction between two electrodes causes electrons to flow through an external circuit.",
+     "Her hücrenin içinde iki elektrot arasındaki bir tepkime, elektronların dış bir devre boyunca akmasına yol açar."
+    ],
+    [
+     "Lithium-ion batteries are widely used in phones and electric cars because they are light and can be recharged hundreds of times.",
+     "Lityum iyon piller hafif oldukları ve yüzlerce kez yeniden şarj edilebildikleri için telefonlarda ve elektrikli otomobillerde yaygın olarak kullanılır."
+    ],
+    [
+     "However, their capacity gradually decreases, and the extraction of lithium can damage the environment.",
+     "Ancak kapasiteleri zamanla azalır ve lityumun çıkarılması çevreye zarar verebilir."
+    ],
+    [
+     "Engineers are therefore developing alternatives based on cheaper and more abundant materials, which could make it easier to store renewable power.",
+     "Bu nedenle mühendisler daha ucuz ve daha bol bulunan malzemelere dayanan alternatifler geliştiriyor; bunlar yenilenebilir enerjiyi depolamayı kolaylaştırabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "battery",
+     "battery"
+    ],
+    [
+     "device",
+     "device"
+    ],
+    [
+     "electricity",
+     "electricity"
+    ],
+    [
+     "reaction",
+     "reaction"
+    ],
+    [
+     "electrode",
+     "electrodes"
+    ],
+    [
+     "electron",
+     "electrons"
+    ],
+    [
+     "circuit",
+     "circuit"
+    ],
+    [
+     "recharge",
+     "recharged"
+    ],
+    [
+     "capacity",
+     "capacity"
+    ],
+    [
+     "extraction",
+     "extraction"
+    ],
+    [
+     "environment",
+     "environment"
+    ],
+    [
+     "alternative",
+     "alternatives"
+    ],
+    [
+     "abundant",
+     "abundant"
+    ],
+    [
+     "material",
+     "materials"
+    ],
+    [
+     "renewable",
+     "renewable"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how batteries store energy and how they might be improved",
+      "why electric cars are expensive",
+      "how lithium is formed in nature",
+      "why phones need to be switched off",
+      "the history of electricity"
+     ],
+     "answer": 0,
+     "explanation": "Metin pillerin enerjiyi nasıl depoladığını ve nasıl geliştirilebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that an old lithium-ion battery ___.",
+     "options": [
+      "holds less energy than a new one",
+      "cannot be recharged at all",
+      "damages the phone",
+      "contains no electrodes",
+      "produces more electricity"
+     ],
+     "answer": 0,
+     "explanation": "Pillerin kapasitesi zamanla azalır; eski bir pil yeni bir pilden daha az enerji tutar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'abundant' in the passage is closest in meaning to ___.",
+     "options": [
+      "plentiful",
+      "expensive",
+      "rare",
+      "dangerous",
+      "heavy"
+     ],
+     "answer": 0,
+     "explanation": "'more abundant materials' daha bol bulunan malzemeler demektir.",
+     "word": "abundant"
+    }
+   ]
+  }
+ ]
+}

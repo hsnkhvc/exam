@@ -1,0 +1,3352 @@
+{
+ "section": "fen",
+ "batch": "02",
+ "words": [
+  {
+   "band": "temel",
+   "word": "increase",
+   "pos": "verb",
+   "meanings": [
+    "artmak",
+    "artırmak"
+   ],
+   "patterns": [
+    [
+     "increase sharply",
+     "keskin biçimde artmak"
+    ],
+    [
+     "increase the rate of",
+     "...hızını artırmak"
+    ]
+   ],
+   "example": [
+    "Heating a gas increases the speed of its molecules.",
+    "Bir gazı ısıtmak moleküllerinin hızını artırır."
+   ],
+   "synonyms": [
+    "rise",
+    "grow"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "reduce",
+   "pos": "verb",
+   "meanings": [
+    "azaltmak"
+   ],
+   "patterns": [
+    [
+     "reduce emissions",
+     "salımı azaltmak"
+    ],
+    [
+     "reduce by half",
+     "yarıya indirmek"
+    ]
+   ],
+   "example": [
+    "Insulation reduces heat loss from buildings.",
+    "Yalıtım binalardaki ısı kaybını azaltır."
+   ],
+   "synonyms": [
+    "decrease",
+    "lower"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "effect",
+   "pos": "noun",
+   "meanings": [
+    "etki"
+   ],
+   "patterns": [
+    [
+     "have an effect on",
+     "...üzerinde etkisi olmak"
+    ],
+    [
+     "side effect",
+     "yan etki"
+    ]
+   ],
+   "example": [
+    "The Moon has a strong effect on ocean tides.",
+    "Ay'ın okyanus gelgitleri üzerinde güçlü bir etkisi vardır."
+   ],
+   "synonyms": [
+    "impact",
+    "influence"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "result",
+   "pos": "noun",
+   "meanings": [
+    "sonuç"
+   ],
+   "patterns": [
+    [
+     "as a result",
+     "sonuç olarak"
+    ],
+    [
+     "experimental results",
+     "deney sonuçları"
+    ]
+   ],
+   "example": [
+    "The results of the experiment were published last year.",
+    "Deneyin sonuçları geçen yıl yayımlandı."
+   ],
+   "synonyms": [
+    "outcome"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "cause",
+   "pos": "verb",
+   "meanings": [
+    "neden olmak",
+    "yol açmak"
+   ],
+   "patterns": [
+    [
+     "cause damage",
+     "hasara yol açmak"
+    ],
+    [
+     "be caused by",
+     "...den kaynaklanmak"
+    ]
+   ],
+   "example": [
+    "Strong winds can cause serious damage to crops.",
+    "Şiddetli rüzgârlar ekinlere ciddi zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "affect",
+   "pos": "verb",
+   "meanings": [
+    "etkilemek"
+   ],
+   "patterns": [
+    [
+     "directly affect",
+     "doğrudan etkilemek"
+    ],
+    [
+     "be affected by",
+     "...den etkilenmek"
+    ]
+   ],
+   "example": [
+    "Altitude affects the boiling point of water.",
+    "Yükselti suyun kaynama noktasını etkiler."
+   ],
+   "synonyms": [
+    "influence"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "structure",
+   "pos": "noun",
+   "meanings": [
+    "yapı"
+   ],
+   "patterns": [
+    [
+     "molecular structure",
+     "moleküler yapı"
+    ],
+    [
+     "the structure of",
+     "...in yapısı"
+    ]
+   ],
+   "example": [
+    "Scientists studied the structure of the crystal under a microscope.",
+    "Bilim insanları kristalin yapısını mikroskop altında inceledi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "function",
+   "pos": "noun",
+   "meanings": [
+    "işlev"
+   ],
+   "patterns": [
+    [
+     "perform a function",
+     "bir işlev yerine getirmek"
+    ],
+    [
+     "the main function of",
+     "...in temel işlevi"
+    ]
+   ],
+   "example": [
+    "The main function of the roots is to absorb water.",
+    "Köklerin temel işlevi suyu emmektir."
+   ],
+   "synonyms": [
+    "role",
+    "purpose"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "factor",
+   "pos": "noun",
+   "meanings": [
+    "etken",
+    "faktör"
+   ],
+   "patterns": [
+    [
+     "a key factor",
+     "temel bir etken"
+    ],
+    [
+     "environmental factors",
+     "çevresel etkenler"
+    ]
+   ],
+   "example": [
+    "Temperature is an important factor in the rate of a reaction.",
+    "Sıcaklık bir tepkimenin hızında önemli bir etkendir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "indicate",
+   "pos": "verb",
+   "meanings": [
+    "göstermek",
+    "işaret etmek"
+   ],
+   "patterns": [
+    [
+     "results indicate that",
+     "sonuçlar ...i gösteriyor"
+    ],
+    [
+     "clearly indicate",
+     "açıkça göstermek"
+    ]
+   ],
+   "example": [
+    "Ice cores indicate that the climate has changed many times.",
+    "Buz karotları iklimin pek çok kez değiştiğini gösteriyor."
+   ],
+   "synonyms": [
+    "show",
+    "suggest"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "investigate",
+   "pos": "verb",
+   "meanings": [
+    "araştırmak",
+    "incelemek"
+   ],
+   "patterns": [
+    [
+     "investigate the cause of",
+     "...in nedenini araştırmak"
+    ],
+    [
+     "be investigated",
+     "incelenmek"
+    ]
+   ],
+   "example": [
+    "Engineers investigated the cause of the bridge collapse.",
+    "Mühendisler köprünün çökme nedenini araştırdı."
+   ],
+   "synonyms": [
+    "examine",
+    "study"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "estimate",
+   "pos": "verb",
+   "meanings": [
+    "tahmin etmek",
+    "kestirmek"
+   ],
+   "patterns": [
+    [
+     "it is estimated that",
+     "...tahmin edilmektedir"
+    ],
+    [
+     "roughly estimate",
+     "kabaca tahmin etmek"
+    ]
+   ],
+   "example": [
+    "Scientists estimate that the universe is about 13.8 billion years old.",
+    "Bilim insanları evrenin yaklaşık 13,8 milyar yaşında olduğunu tahmin ediyor."
+   ],
+   "synonyms": [
+    "calculate",
+    "assess"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "identify",
+   "pos": "verb",
+   "meanings": [
+    "belirlemek",
+    "tanımlamak"
+   ],
+   "patterns": [
+    [
+     "identify the cause",
+     "nedeni belirlemek"
+    ],
+    [
+     "be identified as",
+     "...olarak tanımlanmak"
+    ]
+   ],
+   "example": [
+    "DNA tests can identify the species of an animal from a single hair.",
+    "DNA testleri tek bir kıldan bir hayvanın türünü belirleyebilir."
+   ],
+   "synonyms": [
+    "recognise"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "method",
+   "pos": "noun",
+   "meanings": [
+    "yöntem"
+   ],
+   "patterns": [
+    [
+     "scientific method",
+     "bilimsel yöntem"
+    ],
+    [
+     "a reliable method",
+     "güvenilir bir yöntem"
+    ]
+   ],
+   "example": [
+    "This method gives more accurate results than the old one.",
+    "Bu yöntem eskisinden daha doğru sonuçlar verir."
+   ],
+   "synonyms": [
+    "technique",
+    "procedure"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "phenomenon",
+   "pos": "noun",
+   "meanings": [
+    "olgu",
+    "fenomen"
+   ],
+   "patterns": [
+    [
+     "a natural phenomenon",
+     "doğal bir olgu"
+    ],
+    [
+     "explain a phenomenon",
+     "bir olguyu açıklamak"
+    ]
+   ],
+   "example": [
+    "A rainbow is a natural phenomenon caused by light passing through raindrops.",
+    "Gökkuşağı, ışığın yağmur damlalarından geçmesiyle oluşan doğal bir olgudur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "control",
+   "pos": "noun",
+   "meanings": [
+    "denetim",
+    "kontrol"
+   ],
+   "patterns": [
+    [
+     "under control",
+     "denetim altında"
+    ],
+    [
+     "control group",
+     "kontrol grubu"
+    ]
+   ],
+   "example": [
+    "Half of the plants were kept as a control group.",
+    "Bitkilerin yarısı kontrol grubu olarak tutuldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "reproduce",
+   "pos": "verb",
+   "meanings": [
+    "yinelemek",
+    "tekrar elde etmek",
+    "üremek"
+   ],
+   "patterns": [
+    [
+     "reproduce the results",
+     "sonuçları yinelemek"
+    ],
+    [
+     "reproduce sexually",
+     "eşeyli üremek"
+    ]
+   ],
+   "example": [
+    "Other laboratories were unable to reproduce the results.",
+    "Diğer laboratuvarlar sonuçları yineleyemedi."
+   ],
+   "synonyms": [
+    "replicate"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "cell",
+   "pos": "noun",
+   "meanings": [
+    "hücre"
+   ],
+   "patterns": [
+    [
+     "cell division",
+     "hücre bölünmesi"
+    ],
+    [
+     "living cells",
+     "canlı hücreler"
+    ]
+   ],
+   "example": [
+    "The human body contains trillions of cells.",
+    "İnsan vücudu trilyonlarca hücre içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "DNA",
+   "pos": "noun",
+   "meanings": [
+    "DNA"
+   ],
+   "patterns": [
+    [
+     "DNA sequence",
+     "DNA dizisi"
+    ],
+    [
+     "DNA sample",
+     "DNA örneği"
+    ]
+   ],
+   "example": [
+    "DNA carries the instructions for building living things.",
+    "DNA canlıları oluşturmaya yönelik talimatları taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "genetic",
+   "pos": "adjective",
+   "meanings": [
+    "genetik",
+    "kalıtsal"
+   ],
+   "patterns": [
+    [
+     "genetic information",
+     "genetik bilgi"
+    ],
+    [
+     "genetic code",
+     "genetik kod"
+    ]
+   ],
+   "example": [
+    "Identical twins share the same genetic information.",
+    "Tek yumurta ikizleri aynı genetik bilgiyi paylaşır."
+   ],
+   "synonyms": [
+    "hereditary"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "organism",
+   "pos": "noun",
+   "meanings": [
+    "organizma",
+    "canlı"
+   ],
+   "patterns": [
+    [
+     "living organism",
+     "canlı organizma"
+    ],
+    [
+     "single-celled organism",
+     "tek hücreli organizma"
+    ]
+   ],
+   "example": [
+    "Bacteria are single-celled organisms.",
+    "Bakteriler tek hücreli organizmalardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "strand",
+   "pos": "noun",
+   "meanings": [
+    "iplik",
+    "sarmal zincir"
+   ],
+   "patterns": [
+    [
+     "a strand of DNA",
+     "bir DNA ipliği"
+    ],
+    [
+     "double strand",
+     "çift iplik"
+    ]
+   ],
+   "example": [
+    "Each strand of DNA is a long chain of smaller units.",
+    "Her DNA ipliği daha küçük birimlerden oluşan uzun bir zincirdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "gene",
+   "pos": "noun",
+   "meanings": [
+    "gen"
+   ],
+   "patterns": [
+    [
+     "a gene for",
+     "...geni"
+    ],
+    [
+     "gene expression",
+     "gen ifadesi"
+    ]
+   ],
+   "example": [
+    "Eye colour is controlled by more than one gene.",
+    "Göz rengi birden fazla gen tarafından belirlenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "protein",
+   "pos": "noun",
+   "meanings": [
+    "protein"
+   ],
+   "patterns": [
+    [
+     "make proteins",
+     "protein yapmak"
+    ],
+    [
+     "protein structure",
+     "protein yapısı"
+    ]
+   ],
+   "example": [
+    "Enzymes are proteins that speed up chemical reactions.",
+    "Enzimler kimyasal tepkimeleri hızlandıran proteinlerdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "divide",
+   "pos": "verb",
+   "meanings": [
+    "bölünmek",
+    "bölmek"
+   ],
+   "patterns": [
+    [
+     "divide into",
+     "...e bölünmek"
+    ],
+    [
+     "cells divide",
+     "hücreler bölünür"
+    ]
+   ],
+   "example": [
+    "Bacteria can divide every twenty minutes in good conditions.",
+    "Bakteriler uygun koşullarda her yirmi dakikada bir bölünebilir."
+   ],
+   "synonyms": [
+    "split"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "copy",
+   "pos": "verb",
+   "meanings": [
+    "kopyalamak",
+    "eşlemek"
+   ],
+   "patterns": [
+    [
+     "copy exactly",
+     "tam olarak kopyalamak"
+    ],
+    [
+     "copy information",
+     "bilgiyi kopyalamak"
+    ]
+   ],
+   "example": [
+    "A cell must copy its DNA before it divides.",
+    "Bir hücre bölünmeden önce DNA'sını eşlemek zorundadır."
+   ],
+   "synonyms": [
+    "duplicate"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "mutation",
+   "pos": "noun",
+   "meanings": [
+    "mutasyon"
+   ],
+   "patterns": [
+    [
+     "genetic mutation",
+     "genetik mutasyon"
+    ],
+    [
+     "cause a mutation",
+     "mutasyona yol açmak"
+    ]
+   ],
+   "example": [
+    "Ultraviolet light can cause a mutation in skin cells.",
+    "Morötesi ışık deri hücrelerinde mutasyona yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "variation",
+   "pos": "noun",
+   "meanings": [
+    "çeşitlilik",
+    "değişim"
+   ],
+   "patterns": [
+    [
+     "genetic variation",
+     "genetik çeşitlilik"
+    ],
+    [
+     "seasonal variation",
+     "mevsimsel değişim"
+    ]
+   ],
+   "example": [
+    "There is a lot of variation in the size of these birds.",
+    "Bu kuşların büyüklüğünde çok fazla çeşitlilik vardır."
+   ],
+   "synonyms": [
+    "difference",
+    "diversity"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "species",
+   "pos": "noun",
+   "meanings": [
+    "tür"
+   ],
+   "patterns": [
+    [
+     "endangered species",
+     "nesli tükenmekte olan tür"
+    ],
+    [
+     "a new species",
+     "yeni bir tür"
+    ]
+   ],
+   "example": [
+    "Scientists discover thousands of new species every year.",
+    "Bilim insanları her yıl binlerce yeni tür keşfeder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "evolve",
+   "pos": "verb",
+   "meanings": [
+    "evrimleşmek",
+    "gelişmek"
+   ],
+   "patterns": [
+    [
+     "evolve from",
+     "...den evrimleşmek"
+    ],
+    [
+     "evolve over time",
+     "zamanla evrimleşmek"
+    ]
+   ],
+   "example": [
+    "Whales evolved from land mammals.",
+    "Balinalar kara memelilerinden evrimleşti."
+   ],
+   "synonyms": [
+    "develop"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "gravity",
+   "pos": "noun",
+   "meanings": [
+    "yerçekimi",
+    "kütleçekimi"
+   ],
+   "patterns": [
+    [
+     "the force of gravity",
+     "kütleçekim kuvveti"
+    ],
+    [
+     "zero gravity",
+     "sıfır yerçekimi"
+    ]
+   ],
+   "example": [
+    "Gravity on the Moon is about one sixth of that on Earth.",
+    "Ay'daki yerçekimi Dünya'dakinin yaklaşık altıda biridir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "force",
+   "pos": "noun",
+   "meanings": [
+    "kuvvet"
+   ],
+   "patterns": [
+    [
+     "apply a force",
+     "kuvvet uygulamak"
+    ],
+    [
+     "magnetic force",
+     "manyetik kuvvet"
+    ]
+   ],
+   "example": [
+    "Friction is a force that slows moving objects.",
+    "Sürtünme hareket eden cisimleri yavaşlatan bir kuvvettir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "attraction",
+   "pos": "noun",
+   "meanings": [
+    "çekim"
+   ],
+   "patterns": [
+    [
+     "gravitational attraction",
+     "kütleçekimsel çekim"
+    ],
+    [
+     "attraction between",
+     "...arasındaki çekim"
+    ]
+   ],
+   "example": [
+    "There is an attraction between opposite electric charges.",
+    "Zıt elektrik yükleri arasında bir çekim vardır."
+   ],
+   "synonyms": [
+    "pull"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "object",
+   "pos": "noun",
+   "meanings": [
+    "cisim",
+    "nesne"
+   ],
+   "patterns": [
+    [
+     "a moving object",
+     "hareket eden bir cisim"
+    ],
+    [
+     "solid objects",
+     "katı cisimler"
+    ]
+   ],
+   "example": [
+    "Light objects fall as fast as heavy ones in a vacuum.",
+    "Boşlukta hafif cisimler ağır cisimler kadar hızlı düşer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mass",
+   "pos": "noun",
+   "meanings": [
+    "kütle"
+   ],
+   "patterns": [
+    [
+     "mass of",
+     "...in kütlesi"
+    ],
+    [
+     "body mass",
+     "vücut kütlesi"
+    ]
+   ],
+   "example": [
+    "Mass is the amount of matter in an object.",
+    "Kütle, bir cisimdeki madde miktarıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "accelerate",
+   "pos": "verb",
+   "meanings": [
+    "hızlanmak",
+    "hızlandırmak"
+   ],
+   "patterns": [
+    [
+     "accelerate rapidly",
+     "hızla ivmelenmek"
+    ],
+    [
+     "accelerate a process",
+     "bir süreci hızlandırmak"
+    ]
+   ],
+   "example": [
+    "A car accelerates when the driver presses the pedal.",
+    "Sürücü pedala bastığında otomobil hızlanır."
+   ],
+   "synonyms": [
+    "speed up"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "motion",
+   "pos": "noun",
+   "meanings": [
+    "hareket"
+   ],
+   "patterns": [
+    [
+     "laws of motion",
+     "hareket yasaları"
+    ],
+    [
+     "in motion",
+     "hareket hâlinde"
+    ]
+   ],
+   "example": [
+    "The motion of the planets follows predictable laws.",
+    "Gezegenlerin hareketi öngörülebilir yasalara uyar."
+   ],
+   "synonyms": [
+    "movement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "constant",
+   "pos": "adjective",
+   "meanings": [
+    "sabit",
+    "değişmeyen"
+   ],
+   "patterns": [
+    [
+     "constant speed",
+     "sabit hız"
+    ],
+    [
+     "remain constant",
+     "sabit kalmak"
+    ]
+   ],
+   "example": [
+    "The temperature was kept constant throughout the test.",
+    "Sıcaklık test boyunca sabit tutuldu."
+   ],
+   "synonyms": [
+    "steady",
+    "stable"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "speed",
+   "pos": "noun",
+   "meanings": [
+    "hız"
+   ],
+   "patterns": [
+    [
+     "the speed of light",
+     "ışık hızı"
+    ],
+    [
+     "at high speed",
+     "yüksek hızda"
+    ]
+   ],
+   "example": [
+    "Nothing can travel faster than the speed of light.",
+    "Hiçbir şey ışık hızından daha hızlı hareket edemez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "external",
+   "pos": "adjective",
+   "meanings": [
+    "dış",
+    "harici"
+   ],
+   "patterns": [
+    [
+     "external force",
+     "dış kuvvet"
+    ],
+    [
+     "external factors",
+     "dış etkenler"
+    ]
+   ],
+   "example": [
+    "The device needs an external power supply.",
+    "Cihazın harici bir güç kaynağına ihtiyacı vardır."
+   ],
+   "synonyms": [
+    "outside"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "resistance",
+   "pos": "noun",
+   "meanings": [
+    "direnç"
+   ],
+   "patterns": [
+    [
+     "air resistance",
+     "hava direnci"
+    ],
+    [
+     "electrical resistance",
+     "elektriksel direnç"
+    ]
+   ],
+   "example": [
+    "Thin wires have a higher electrical resistance than thick ones.",
+    "İnce teller kalın tellerden daha yüksek elektriksel dirence sahiptir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "vast",
+   "pos": "adjective",
+   "meanings": [
+    "uçsuz bucaksız",
+    "çok büyük"
+   ],
+   "patterns": [
+    [
+     "vast distances",
+     "çok büyük mesafeler"
+    ],
+    [
+     "a vast amount of",
+     "çok büyük miktarda"
+    ]
+   ],
+   "example": [
+    "Light from distant stars travels vast distances to reach us.",
+    "Uzak yıldızlardan gelen ışık bize ulaşmak için çok büyük mesafeler kat eder."
+   ],
+   "synonyms": [
+    "huge",
+    "immense"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "velocity",
+   "pos": "noun",
+   "meanings": [
+    "hız (yönlü)"
+   ],
+   "patterns": [
+    [
+     "escape velocity",
+     "kurtulma hızı"
+    ],
+    [
+     "constant velocity",
+     "sabit hız"
+    ]
+   ],
+   "example": [
+    "Velocity describes both the speed and the direction of motion.",
+    "Hız vektörü hareketin hem süratini hem yönünü tanımlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "orbit",
+   "pos": "noun",
+   "meanings": [
+    "yörünge"
+   ],
+   "patterns": [
+    [
+     "in orbit around",
+     "...in çevresinde yörüngede"
+    ],
+    [
+     "enter orbit",
+     "yörüngeye girmek"
+    ]
+   ],
+   "example": [
+    "The International Space Station completes an orbit every 90 minutes.",
+    "Uluslararası Uzay İstasyonu her 90 dakikada bir yörüngeyi tamamlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "continuously",
+   "pos": "adverb",
+   "meanings": [
+    "kesintisiz olarak"
+   ],
+   "patterns": [
+    [
+     "operate continuously",
+     "kesintisiz çalışmak"
+    ],
+    [
+     "continuously monitor",
+     "sürekli izlemek"
+    ]
+   ],
+   "example": [
+    "The sensor records the temperature continuously.",
+    "Algılayıcı sıcaklığı kesintisiz olarak kaydeder."
+   ],
+   "synonyms": [
+    "constantly"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "acid",
+   "pos": "noun",
+   "meanings": [
+    "asit"
+   ],
+   "patterns": [
+    [
+     "strong acid",
+     "güçlü asit"
+    ],
+    [
+     "acid rain",
+     "asit yağmuru"
+    ]
+   ],
+   "example": [
+    "Lemon juice contains citric acid.",
+    "Limon suyu sitrik asit içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "base",
+   "pos": "noun",
+   "meanings": [
+    "baz"
+   ],
+   "patterns": [
+    [
+     "acids and bases",
+     "asitler ve bazlar"
+    ],
+    [
+     "a strong base",
+     "güçlü bir baz"
+    ]
+   ],
+   "example": [
+    "A base can neutralise an acid.",
+    "Bir baz bir asidi nötrleştirebilir."
+   ],
+   "synonyms": [
+    "alkali"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "property",
+   "pos": "noun",
+   "meanings": [
+    "özellik"
+   ],
+   "patterns": [
+    [
+     "physical properties",
+     "fiziksel özellikler"
+    ],
+    [
+     "chemical property",
+     "kimyasal özellik"
+    ]
+   ],
+   "example": [
+    "One property of metals is that they conduct heat well.",
+    "Metallerin bir özelliği ısıyı iyi iletmeleridir."
+   ],
+   "synonyms": [
+    "characteristic"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hydrogen",
+   "pos": "noun",
+   "meanings": [
+    "hidrojen"
+   ],
+   "patterns": [
+    [
+     "hydrogen atom",
+     "hidrojen atomu"
+    ],
+    [
+     "hydrogen fuel",
+     "hidrojen yakıtı"
+    ]
+   ],
+   "example": [
+    "Water is made of hydrogen and oxygen.",
+    "Su hidrojen ve oksijenden oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ion",
+   "pos": "noun",
+   "meanings": [
+    "iyon"
+   ],
+   "patterns": [
+    [
+     "positive ion",
+     "pozitif iyon"
+    ],
+    [
+     "hydrogen ions",
+     "hidrojen iyonları"
+    ]
+   ],
+   "example": [
+    "An ion is an atom that has gained or lost electrons.",
+    "İyon, elektron kazanmış ya da kaybetmiş bir atomdur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dissolve",
+   "pos": "verb",
+   "meanings": [
+    "çözünmek",
+    "çözmek"
+   ],
+   "patterns": [
+    [
+     "dissolve in water",
+     "suda çözünmek"
+    ],
+    [
+     "completely dissolve",
+     "tamamen çözünmek"
+    ]
+   ],
+   "example": [
+    "Sugar dissolves faster in hot water.",
+    "Şeker sıcak suda daha hızlı çözünür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "neutralise",
+   "pos": "verb",
+   "meanings": [
+    "nötrleştirmek"
+   ],
+   "patterns": [
+    [
+     "neutralise an acid",
+     "bir asidi nötrleştirmek"
+    ],
+    [
+     "be neutralised by",
+     "...tarafından nötrleştirilmek"
+    ]
+   ],
+   "example": [
+    "Farmers add lime to neutralise acidic soil.",
+    "Çiftçiler asitli toprağı nötrleştirmek için kireç ekler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "solution",
+   "pos": "noun",
+   "meanings": [
+    "çözelti",
+    "çözüm"
+   ],
+   "patterns": [
+    [
+     "salt solution",
+     "tuz çözeltisi"
+    ],
+    [
+     "a solution to the problem",
+     "soruna bir çözüm"
+    ]
+   ],
+   "example": [
+    "The nurse cleaned the wound with a salt solution.",
+    "Hemşire yarayı tuzlu bir çözeltiyle temizledi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "range",
+   "pos": "verb",
+   "meanings": [
+    "arasında değişmek"
+   ],
+   "patterns": [
+    [
+     "range from ... to",
+     "...den ...e kadar değişmek"
+    ],
+    [
+     "range widely",
+     "geniş ölçüde değişmek"
+    ]
+   ],
+   "example": [
+    "Temperatures in the desert range from below zero to over 40 degrees.",
+    "Çölde sıcaklıklar sıfırın altından 40 derecenin üstüne kadar değişir."
+   ],
+   "synonyms": [
+    "vary"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "pure",
+   "pos": "adjective",
+   "meanings": [
+    "saf",
+    "arı"
+   ],
+   "patterns": [
+    [
+     "pure water",
+     "saf su"
+    ],
+    [
+     "pure gold",
+     "saf altın"
+    ]
+   ],
+   "example": [
+    "Pure water does not conduct electricity well.",
+    "Saf su elektriği iyi iletmez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "neutral",
+   "pos": "adjective",
+   "meanings": [
+    "nötr",
+    "yansız"
+   ],
+   "patterns": [
+    [
+     "chemically neutral",
+     "kimyasal olarak nötr"
+    ],
+    [
+     "neutral charge",
+     "nötr yük"
+    ]
+   ],
+   "example": [
+    "A neutron has a neutral charge.",
+    "Nötronun yükü nötrdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "acidic",
+   "pos": "adjective",
+   "meanings": [
+    "asitli",
+    "asidik"
+   ],
+   "patterns": [
+    [
+     "acidic soil",
+     "asitli toprak"
+    ],
+    [
+     "highly acidic",
+     "çok asidik"
+    ]
+   ],
+   "example": [
+    "Oceans are becoming more acidic as they absorb carbon dioxide.",
+    "Okyanuslar karbondioksit emdikçe daha asidik hâle geliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "corrosive",
+   "pos": "adjective",
+   "meanings": [
+    "aşındırıcı"
+   ],
+   "patterns": [
+    [
+     "corrosive substance",
+     "aşındırıcı madde"
+    ],
+    [
+     "highly corrosive",
+     "son derece aşındırıcı"
+    ]
+   ],
+   "example": [
+    "Sulphuric acid is highly corrosive.",
+    "Sülfürik asit son derece aşındırıcıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "consist",
+   "pos": "verb",
+   "meanings": [
+    "oluşmak"
+   ],
+   "patterns": [
+    [
+     "consist of",
+     "...den oluşmak"
+    ],
+    [
+     "consist mainly of",
+     "çoğunlukla ...den oluşmak"
+    ]
+   ],
+   "example": [
+    "Air consists mainly of nitrogen and oxygen.",
+    "Hava çoğunlukla azot ve oksijenden oluşur."
+   ],
+   "synonyms": [
+    "be made up of"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "planet",
+   "pos": "noun",
+   "meanings": [
+    "gezegen"
+   ],
+   "patterns": [
+    [
+     "the planet Earth",
+     "Dünya gezegeni"
+    ],
+    [
+     "outer planets",
+     "dış gezegenler"
+    ]
+   ],
+   "example": [
+    "Jupiter is the largest planet in the Solar System.",
+    "Jüpiter Güneş Sistemi'ndeki en büyük gezegendir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "countless",
+   "pos": "adjective",
+   "meanings": [
+    "sayısız"
+   ],
+   "patterns": [
+    [
+     "countless times",
+     "sayısız kez"
+    ],
+    [
+     "countless stars",
+     "sayısız yıldız"
+    ]
+   ],
+   "example": [
+    "On a clear night, countless stars are visible.",
+    "Açık bir gecede sayısız yıldız görülebilir."
+   ],
+   "synonyms": [
+    "innumerable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inner",
+   "pos": "adjective",
+   "meanings": [
+    "iç"
+   ],
+   "patterns": [
+    [
+     "inner planets",
+     "iç gezegenler"
+    ],
+    [
+     "inner core",
+     "iç çekirdek"
+    ]
+   ],
+   "example": [
+    "The Earth's inner core is made of solid iron and nickel.",
+    "Dünya'nın iç çekirdeği katı demir ve nikelden oluşur."
+   ],
+   "synonyms": [
+    "internal"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "outer",
+   "pos": "adjective",
+   "meanings": [
+    "dış"
+   ],
+   "patterns": [
+    [
+     "outer layer",
+     "dış katman"
+    ],
+    [
+     "outer space",
+     "uzay boşluğu"
+    ]
+   ],
+   "example": [
+    "The outer layer of the Sun is extremely hot.",
+    "Güneş'in dış katmanı son derece sıcaktır."
+   ],
+   "synonyms": [
+    "external"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "asteroid",
+   "pos": "noun",
+   "meanings": [
+    "asteroit",
+    "göktaşı"
+   ],
+   "patterns": [
+    [
+     "asteroid belt",
+     "asteroit kuşağı"
+    ],
+    [
+     "asteroid impact",
+     "asteroit çarpması"
+    ]
+   ],
+   "example": [
+    "An asteroid impact may have caused the extinction of the dinosaurs.",
+    "Dinozorların neslinin tükenmesine bir asteroit çarpması yol açmış olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fragment",
+   "pos": "noun",
+   "meanings": [
+    "parça",
+    "kırıntı"
+   ],
+   "patterns": [
+    [
+     "small fragments",
+     "küçük parçalar"
+    ],
+    [
+     "fragments of rock",
+     "kaya parçaları"
+    ]
+   ],
+   "example": [
+    "Archaeologists found fragments of ancient pottery.",
+    "Arkeologlar eski çömlek parçaları buldu."
+   ],
+   "synonyms": [
+    "piece"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "formation",
+   "pos": "noun",
+   "meanings": [
+    "oluşum"
+   ],
+   "patterns": [
+    [
+     "the formation of",
+     "...in oluşumu"
+    ],
+    [
+     "rock formation",
+     "kaya oluşumu"
+    ]
+   ],
+   "example": [
+    "The formation of a cave can take thousands of years.",
+    "Bir mağaranın oluşumu binlerce yıl sürebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "comet",
+   "pos": "noun",
+   "meanings": [
+    "kuyruklu yıldız"
+   ],
+   "patterns": [
+    [
+     "the tail of a comet",
+     "kuyruklu yıldızın kuyruğu"
+    ],
+    [
+     "comet impact",
+     "kuyruklu yıldız çarpması"
+    ]
+   ],
+   "example": [
+    "A comet becomes visible when it comes close to the Sun.",
+    "Kuyruklu yıldız Güneş'e yaklaştığında görünür hâle gelir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "compose",
+   "pos": "verb",
+   "meanings": [
+    "oluşturmak"
+   ],
+   "patterns": [
+    [
+     "be composed of",
+     "...den oluşmak"
+    ],
+    [
+     "composed mainly of",
+     "başlıca ...den oluşan"
+    ]
+   ],
+   "example": [
+    "The rings of Saturn are composed mostly of ice.",
+    "Satürn'ün halkaları çoğunlukla buzdan oluşur."
+   ],
+   "synonyms": [
+    "make up"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "probe",
+   "pos": "noun",
+   "meanings": [
+    "uzay sondası",
+    "sonda"
+   ],
+   "patterns": [
+    [
+     "space probe",
+     "uzay sondası"
+    ],
+    [
+     "launch a probe",
+     "sonda fırlatmak"
+    ]
+   ],
+   "example": [
+    "The probe sent back images of the surface of Mars.",
+    "Sonda Mars yüzeyinin görüntülerini geri gönderdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "reveal",
+   "pos": "verb",
+   "meanings": [
+    "ortaya çıkarmak",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "reveal that",
+     "...i ortaya koymak"
+    ],
+    [
+     "be revealed by",
+     "...ile ortaya çıkmak"
+    ]
+   ],
+   "example": [
+    "Satellite images reveal how quickly the glaciers are melting.",
+    "Uydu görüntüleri buzulların ne kadar hızlı eridiğini ortaya koyuyor."
+   ],
+   "synonyms": [
+    "show",
+    "disclose"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "liquid",
+   "pos": "noun",
+   "meanings": [
+    "sıvı"
+   ],
+   "patterns": [
+    [
+     "liquid water",
+     "sıvı su"
+    ],
+    [
+     "turn into a liquid",
+     "sıvıya dönüşmek"
+    ]
+   ],
+   "example": [
+    "Mercury is a metal that is liquid at room temperature.",
+    "Cıva, oda sıcaklığında sıvı olan bir metaldir."
+   ],
+   "synonyms": [
+    "fluid"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "nuclear",
+   "pos": "adjective",
+   "meanings": [
+    "nükleer"
+   ],
+   "patterns": [
+    [
+     "nuclear energy",
+     "nükleer enerji"
+    ],
+    [
+     "nuclear power station",
+     "nükleer santral"
+    ]
+   ],
+   "example": [
+    "France produces most of its electricity from nuclear energy.",
+    "Fransa elektriğinin çoğunu nükleer enerjiden üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "generate",
+   "pos": "verb",
+   "meanings": [
+    "üretmek"
+   ],
+   "patterns": [
+    [
+     "generate electricity",
+     "elektrik üretmek"
+    ],
+    [
+     "generate heat",
+     "ısı üretmek"
+    ]
+   ],
+   "example": [
+    "Wind turbines generate electricity without burning fuel.",
+    "Rüzgâr türbinleri yakıt yakmadan elektrik üretir."
+   ],
+   "synonyms": [
+    "produce"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "nucleus",
+   "pos": "noun",
+   "meanings": [
+    "çekirdek"
+   ],
+   "patterns": [
+    [
+     "atomic nucleus",
+     "atom çekirdeği"
+    ],
+    [
+     "cell nucleus",
+     "hücre çekirdeği"
+    ]
+   ],
+   "example": [
+    "The nucleus of an atom contains protons and neutrons.",
+    "Atomun çekirdeği proton ve nötronları içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "atom",
+   "pos": "noun",
+   "meanings": [
+    "atom"
+   ],
+   "patterns": [
+    [
+     "carbon atom",
+     "karbon atomu"
+    ],
+    [
+     "split the atom",
+     "atomu parçalamak"
+    ]
+   ],
+   "example": [
+    "A water molecule contains three atoms.",
+    "Bir su molekülü üç atom içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "reactor",
+   "pos": "noun",
+   "meanings": [
+    "reaktör"
+   ],
+   "patterns": [
+    [
+     "nuclear reactor",
+     "nükleer reaktör"
+    ],
+    [
+     "reactor core",
+     "reaktör çekirdeği"
+    ]
+   ],
+   "example": [
+    "The reactor was shut down for safety checks.",
+    "Reaktör güvenlik denetimleri için kapatıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "split",
+   "pos": "verb",
+   "meanings": [
+    "bölmek",
+    "ayırmak"
+   ],
+   "patterns": [
+    [
+     "split into",
+     "...e ayırmak"
+    ],
+    [
+     "split the atom",
+     "atomu parçalamak"
+    ]
+   ],
+   "example": [
+    "A prism can split white light into different colours.",
+    "Prizma beyaz ışığı farklı renklere ayırabilir."
+   ],
+   "synonyms": [
+    "divide"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fission",
+   "pos": "noun",
+   "meanings": [
+    "fisyon",
+    "çekirdek bölünmesi"
+   ],
+   "patterns": [
+    [
+     "nuclear fission",
+     "nükleer fisyon"
+    ],
+    [
+     "fission reaction",
+     "fisyon tepkimesi"
+    ]
+   ],
+   "example": [
+    "Fission releases energy by splitting heavy atoms.",
+    "Fisyon ağır atomları bölerek enerji açığa çıkarır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "steam",
+   "pos": "noun",
+   "meanings": [
+    "buhar",
+    "buğu"
+   ],
+   "patterns": [
+    [
+     "steam engine",
+     "buhar makinesi"
+    ],
+    [
+     "turn into steam",
+     "buhara dönüşmek"
+    ]
+   ],
+   "example": [
+    "Early trains were powered by steam.",
+    "İlk trenler buharla çalışıyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "turbine",
+   "pos": "noun",
+   "meanings": [
+    "türbin"
+   ],
+   "patterns": [
+    [
+     "wind turbine",
+     "rüzgâr türbini"
+    ],
+    [
+     "steam turbine",
+     "buhar türbini"
+    ]
+   ],
+   "example": [
+    "The wind turns the blades of the turbine.",
+    "Rüzgâr türbinin kanatlarını döndürür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "radioactive",
+   "pos": "adjective",
+   "meanings": [
+    "radyoaktif"
+   ],
+   "patterns": [
+    [
+     "radioactive waste",
+     "radyoaktif atık"
+    ],
+    [
+     "radioactive material",
+     "radyoaktif madde"
+    ]
+   ],
+   "example": [
+    "Radioactive waste must be stored deep underground.",
+    "Radyoaktif atıklar yerin derinliklerinde depolanmalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "waste",
+   "pos": "noun",
+   "meanings": [
+    "atık"
+   ],
+   "patterns": [
+    [
+     "industrial waste",
+     "endüstriyel atık"
+    ],
+    [
+     "waste disposal",
+     "atık bertarafı"
+    ]
+   ],
+   "example": [
+    "Factories must treat their waste before releasing it into rivers.",
+    "Fabrikalar atıklarını nehirlere bırakmadan önce arıtmak zorundadır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "radiation",
+   "pos": "noun",
+   "meanings": [
+    "radyasyon",
+    "ışınım"
+   ],
+   "patterns": [
+    [
+     "ultraviolet radiation",
+     "morötesi ışınım"
+    ],
+    [
+     "exposure to radiation",
+     "radyasyona maruz kalma"
+    ]
+   ],
+   "example": [
+    "Lead walls protect workers from radiation.",
+    "Kurşun duvarlar çalışanları radyasyondan korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "contaminate",
+   "pos": "verb",
+   "meanings": [
+    "kirletmek",
+    "bulaştırmak"
+   ],
+   "patterns": [
+    [
+     "contaminate water",
+     "suyu kirletmek"
+    ],
+    [
+     "be contaminated with",
+     "...ile kirlenmek"
+    ]
+   ],
+   "example": [
+    "Chemicals from the mine contaminated the river.",
+    "Madenden gelen kimyasallar nehri kirletti."
+   ],
+   "synonyms": [
+    "pollute"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fusion",
+   "pos": "noun",
+   "meanings": [
+    "füzyon",
+    "kaynaşma"
+   ],
+   "patterns": [
+    [
+     "nuclear fusion",
+     "nükleer füzyon"
+    ],
+    [
+     "fusion reactor",
+     "füzyon reaktörü"
+    ]
+   ],
+   "example": [
+    "The Sun produces energy through nuclear fusion.",
+    "Güneş enerjisini nükleer füzyonla üretir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "source",
+   "pos": "noun",
+   "meanings": [
+    "kaynak"
+   ],
+   "patterns": [
+    [
+     "energy source",
+     "enerji kaynağı"
+    ],
+    [
+     "a source of",
+     "...kaynağı"
+    ]
+   ],
+   "example": [
+    "The Sun is the main source of energy for life on Earth.",
+    "Güneş, Dünya'daki yaşamın başlıca enerji kaynağıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "biodiversity",
+   "pos": "noun",
+   "meanings": [
+    "biyoçeşitlilik"
+   ],
+   "patterns": [
+    [
+     "loss of biodiversity",
+     "biyoçeşitlilik kaybı"
+    ],
+    [
+     "rich biodiversity",
+     "zengin biyoçeşitlilik"
+    ]
+   ],
+   "example": [
+    "Tropical forests have the highest biodiversity on land.",
+    "Tropikal ormanlar karadaki en yüksek biyoçeşitliliğe sahiptir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "variety",
+   "pos": "noun",
+   "meanings": [
+    "çeşitlilik",
+    "çeşit"
+   ],
+   "patterns": [
+    [
+     "a wide variety of",
+     "çok çeşitli"
+    ],
+    [
+     "variety of species",
+     "tür çeşitliliği"
+    ]
+   ],
+   "example": [
+    "Coral reefs support a wide variety of fish.",
+    "Mercan resifleri çok çeşitli balıklara ev sahipliği yapar."
+   ],
+   "synonyms": [
+    "diversity",
+    "range"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "mammal",
+   "pos": "noun",
+   "meanings": [
+    "memeli"
+   ],
+   "patterns": [
+    [
+     "marine mammal",
+     "deniz memelisi"
+    ],
+    [
+     "small mammals",
+     "küçük memeliler"
+    ]
+   ],
+   "example": [
+    "Bats are the only mammals that can fly.",
+    "Yarasalar uçabilen tek memelilerdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ecosystem",
+   "pos": "noun",
+   "meanings": [
+    "ekosistem"
+   ],
+   "patterns": [
+    [
+     "marine ecosystem",
+     "deniz ekosistemi"
+    ],
+    [
+     "fragile ecosystem",
+     "kırılgan ekosistem"
+    ]
+   ],
+   "example": [
+    "A pond is a small but complex ecosystem.",
+    "Bir gölet küçük ama karmaşık bir ekosistemdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "insect",
+   "pos": "noun",
+   "meanings": [
+    "böcek"
+   ],
+   "patterns": [
+    [
+     "insect species",
+     "böcek türleri"
+    ],
+    [
+     "insect bite",
+     "böcek ısırığı"
+    ]
+   ],
+   "example": [
+    "Bees are among the most important insects for farming.",
+    "Arılar tarım için en önemli böcekler arasındadır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pollinate",
+   "pos": "verb",
+   "meanings": [
+    "tozlaştırmak"
+   ],
+   "patterns": [
+    [
+     "pollinate flowers",
+     "çiçekleri tozlaştırmak"
+    ],
+    [
+     "be pollinated by",
+     "...tarafından tozlaşmak"
+    ]
+   ],
+   "example": [
+    "Many fruit trees are pollinated by bees.",
+    "Birçok meyve ağacı arılar tarafından tozlaştırılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "predator",
+   "pos": "noun",
+   "meanings": [
+    "yırtıcı",
+    "avcı"
+   ],
+   "patterns": [
+    [
+     "top predator",
+     "en üst yırtıcı"
+    ],
+    [
+     "natural predators",
+     "doğal düşmanlar"
+    ]
+   ],
+   "example": [
+    "Wolves are predators that hunt in groups.",
+    "Kurtlar sürü hâlinde avlanan yırtıcılardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "prey",
+   "pos": "noun",
+   "meanings": [
+    "av"
+   ],
+   "patterns": [
+    [
+     "predator and prey",
+     "avcı ve av"
+    ],
+    [
+     "hunt prey",
+     "av avlamak"
+    ]
+   ],
+   "example": [
+    "Owls catch their prey at night.",
+    "Baykuşlar avlarını geceleri yakalar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "habitat",
+   "pos": "noun",
+   "meanings": [
+    "yaşam alanı",
+    "habitat"
+   ],
+   "patterns": [
+    [
+     "natural habitat",
+     "doğal yaşam alanı"
+    ],
+    [
+     "habitat loss",
+     "yaşam alanı kaybı"
+    ]
+   ],
+   "example": [
+    "The panda's natural habitat is the bamboo forest.",
+    "Pandanın doğal yaşam alanı bambu ormanıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pollution",
+   "pos": "noun",
+   "meanings": [
+    "kirlilik"
+   ],
+   "patterns": [
+    [
+     "air pollution",
+     "hava kirliliği"
+    ],
+    [
+     "reduce pollution",
+     "kirliliği azaltmak"
+    ]
+   ],
+   "example": [
+    "Plastic pollution is a serious threat to sea birds.",
+    "Plastik kirliliği deniz kuşları için ciddi bir tehdittir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "extinction",
+   "pos": "noun",
+   "meanings": [
+    "tükenme",
+    "yok olma"
+   ],
+   "patterns": [
+    [
+     "mass extinction",
+     "kitlesel yok oluş"
+    ],
+    [
+     "face extinction",
+     "tükenme tehlikesiyle karşı karşıya olmak"
+    ]
+   ],
+   "example": [
+    "Many frog species are threatened with extinction.",
+    "Birçok kurbağa türünün nesli tükenme tehdidi altında."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "preserve",
+   "pos": "verb",
+   "meanings": [
+    "korumak",
+    "muhafaza etmek"
+   ],
+   "patterns": [
+    [
+     "preserve the environment",
+     "çevreyi korumak"
+    ],
+    [
+     "well preserved",
+     "iyi korunmuş"
+    ]
+   ],
+   "example": [
+    "The fossil was preserved in ice for thousands of years.",
+    "Fosil binlerce yıl buz içinde korundu."
+   ],
+   "synonyms": [
+    "protect",
+    "conserve"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fertile",
+   "pos": "adjective",
+   "meanings": [
+    "verimli",
+    "bereketli"
+   ],
+   "patterns": [
+    [
+     "fertile soil",
+     "verimli toprak"
+    ],
+    [
+     "fertile land",
+     "verimli arazi"
+    ]
+   ],
+   "example": [
+    "Volcanic ash makes the soil very fertile.",
+    "Volkanik kül toprağı çok verimli hâle getirir."
+   ],
+   "synonyms": [
+    "productive"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "soil",
+   "pos": "noun",
+   "meanings": [
+    "toprak"
+   ],
+   "patterns": [
+    [
+     "soil erosion",
+     "toprak erozyonu"
+    ],
+    [
+     "soil quality",
+     "toprak kalitesi"
+    ]
+   ],
+   "example": [
+    "Earthworms improve the quality of the soil.",
+    "Solucanlar toprağın kalitesini artırır."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "How science tests ideas",
+   "sentences": [
+    [
+     "Science advances through a careful method rather than guesswork.",
+     "Bilim tahminle değil, özenli bir yöntemle ilerler."
+    ],
+    [
+     "A researcher first observes a phenomenon and then proposes a hypothesis that could explain it.",
+     "Araştırmacı önce bir olguyu gözlemler, ardından onu açıklayabilecek bir hipotez önerir."
+    ],
+    [
+     "The hypothesis is tested in an experiment, often in a laboratory, where only one variable is changed at a time while the others are kept under control.",
+     "Hipotez, çoğu zaman bir laboratuvarda yapılan bir deneyle sınanır; burada aynı anda yalnızca bir değişken değiştirilir, diğerleri denetim altında tutulur."
+    ],
+    [
+     "Accurate measurements are recorded, and the data are examined with statistical analysis to decide whether any difference is significant.",
+     "Kesin ölçümler kaydedilir ve herhangi bir farkın anlamlı olup olmadığına karar vermek için veriler istatistiksel analizle incelenir."
+    ],
+    [
+     "If other teams can reproduce the results, the evidence grows stronger, and the idea may eventually become part of a widely accepted theory.",
+     "Başka ekipler sonuçları yineleyebilirse kanıt güçlenir ve fikir zamanla yaygın kabul gören bir kuramın parçası olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "method",
+     "method"
+    ],
+    [
+     "observe",
+     "observes"
+    ],
+    [
+     "phenomenon",
+     "phenomenon"
+    ],
+    [
+     "hypothesis",
+     "hypothesis"
+    ],
+    [
+     "experiment",
+     "experiment"
+    ],
+    [
+     "laboratory",
+     "laboratory"
+    ],
+    [
+     "variable",
+     "variable"
+    ],
+    [
+     "control",
+     "control"
+    ],
+    [
+     "accurate",
+     "Accurate"
+    ],
+    [
+     "data",
+     "data"
+    ],
+    [
+     "analysis",
+     "analysis"
+    ],
+    [
+     "significant",
+     "significant"
+    ],
+    [
+     "reproduce",
+     "reproduce"
+    ],
+    [
+     "evidence",
+     "evidence"
+    ],
+    [
+     "theory",
+     "theory"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the steps scientists follow to test an idea",
+      "why laboratories are expensive",
+      "how statistics were invented",
+      "why most hypotheses are wrong",
+      "the history of a famous theory"
+     ],
+     "answer": 0,
+     "explanation": "Metin bilim insanlarının bir fikri sınarken izlediği adımları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a result which no other team can reproduce ___.",
+     "options": [
+      "provides weak evidence",
+      "immediately becomes a theory",
+      "proves the hypothesis",
+      "is always accurate",
+      "does not need analysis"
+     ],
+     "answer": 0,
+     "explanation": "Sonuçlar yinelenebildikçe kanıt güçlenir; yinelenemeyen sonuç zayıf kanıttır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'reproduce' in the passage is closest in meaning to ___.",
+     "options": [
+      "repeat",
+      "reject",
+      "publish",
+      "invent",
+      "ignore"
+     ],
+     "answer": 0,
+     "explanation": "'reproduce the results' sonuçları yinelemek, tekrar elde etmek demektir.",
+     "word": "reproduce"
+    }
+   ]
+  },
+  {
+   "title": "DNA: the code of life",
+   "sentences": [
+    [
+     "Every living cell contains DNA, a long molecule that carries the genetic information needed to build and maintain an organism.",
+     "Her canlı hücre, bir organizmayı oluşturmak ve sürdürmek için gereken genetik bilgiyi taşıyan uzun bir molekül olan DNA'yı içerir."
+    ],
+    [
+     "DNA is made of two strands twisted into a double helix, and the order of four chemical units along each strand forms a code.",
+     "DNA, çift sarmal biçiminde kıvrılmış iki iplikten oluşur ve her iplik boyunca dizilen dört kimyasal birimin sırası bir kod oluşturur."
+    ],
+    [
+     "Sections of this code, called genes, provide the instructions for making proteins.",
+     "Bu kodun gen adı verilen bölümleri protein yapımına ilişkin talimatları sağlar."
+    ],
+    [
+     "Before a cell divides, it copies its DNA so that each new cell receives a complete set.",
+     "Bir hücre bölünmeden önce DNA'sını eşler; böylece her yeni hücre eksiksiz bir takım alır."
+    ],
+    [
+     "Occasionally, errors occur during copying, and such mutations are a major source of variation, which allows species to evolve over many generations.",
+     "Zaman zaman eşleme sırasında hatalar meydana gelir; bu mutasyonlar çeşitliliğin başlıca kaynağıdır ve türlerin pek çok kuşak boyunca evrimleşmesini sağlar."
+    ]
+   ],
+   "targets": [
+    [
+     "cell",
+     "cell"
+    ],
+    [
+     "DNA",
+     "DNA"
+    ],
+    [
+     "molecule",
+     "molecule"
+    ],
+    [
+     "genetic",
+     "genetic"
+    ],
+    [
+     "organism",
+     "organism"
+    ],
+    [
+     "strand",
+     "strands"
+    ],
+    [
+     "gene",
+     "genes"
+    ],
+    [
+     "protein",
+     "proteins"
+    ],
+    [
+     "divide",
+     "divides"
+    ],
+    [
+     "copy",
+     "copies"
+    ],
+    [
+     "occur",
+     "occur"
+    ],
+    [
+     "mutation",
+     "mutations"
+    ],
+    [
+     "variation",
+     "variation"
+    ],
+    [
+     "species",
+     "species"
+    ],
+    [
+     "evolve",
+     "evolve"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what DNA is and how it is passed on and changed",
+      "why mutations are always harmful",
+      "how proteins are digested",
+      "why cells never divide",
+      "how to read a genetic test"
+     ],
+     "answer": 0,
+     "explanation": "Metin DNA'nın ne olduğunu, nasıl aktarıldığını ve nasıl değiştiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that without any mutations, ___.",
+     "options": [
+      "species would show much less variation",
+      "cells could not divide",
+      "DNA would have no code",
+      "proteins could not be made",
+      "organisms would grow faster"
+     ],
+     "answer": 0,
+     "explanation": "Mutasyonlar çeşitliliğin başlıca kaynağıdır; olmasalar çeşitlilik çok daha az olurdu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'variation' in the passage is closest in meaning to ___.",
+     "options": [
+      "difference",
+      "similarity",
+      "reduction",
+      "stability",
+      "damage"
+     ],
+     "answer": 0,
+     "explanation": "'a major source of variation' çeşitliliğin, farklılığın başlıca kaynağı demektir.",
+     "word": "variation"
+    }
+   ]
+  },
+  {
+   "title": "Gravity and motion",
+   "sentences": [
+    [
+     "Gravity is the force of attraction between any two objects that have mass.",
+     "Kütleçekimi, kütlesi olan herhangi iki cisim arasındaki çekim kuvvetidir."
+    ],
+    [
+     "On Earth, it pulls everything towards the centre of the planet, which is why a dropped ball accelerates as it falls.",
+     "Dünya'da her şeyi gezegenin merkezine doğru çeker; bırakılan bir topun düşerken hızlanmasının nedeni budur."
+    ],
+    [
+     "According to the laws of motion, an object stays at rest or keeps moving at a constant speed unless an external force acts on it.",
+     "Hareket yasalarına göre bir cisim, üzerine dış bir kuvvet etki etmedikçe durgun kalır ya da sabit hızla hareket etmeyi sürdürür."
+    ],
+    [
+     "In space there is almost no air resistance, so a spacecraft can travel vast distances without using fuel once it has gained enough velocity.",
+     "Uzayda neredeyse hiç hava direnci yoktur; bu yüzden bir uzay aracı yeterli hıza ulaştıktan sonra yakıt kullanmadan çok büyük mesafeler kat edebilir."
+    ],
+    [
+     "The Moon remains in orbit because the Earth's gravity continuously bends its path.",
+     "Ay yörüngesinde kalır, çünkü Dünya'nın kütleçekimi onun yolunu kesintisiz olarak büker."
+    ]
+   ],
+   "targets": [
+    [
+     "gravity",
+     "Gravity"
+    ],
+    [
+     "force",
+     "force"
+    ],
+    [
+     "attraction",
+     "attraction"
+    ],
+    [
+     "object",
+     "objects"
+    ],
+    [
+     "mass",
+     "mass"
+    ],
+    [
+     "accelerate",
+     "accelerates"
+    ],
+    [
+     "motion",
+     "motion"
+    ],
+    [
+     "constant",
+     "constant"
+    ],
+    [
+     "speed",
+     "speed"
+    ],
+    [
+     "external",
+     "external"
+    ],
+    [
+     "resistance",
+     "resistance"
+    ],
+    [
+     "vast",
+     "vast"
+    ],
+    [
+     "velocity",
+     "velocity"
+    ],
+    [
+     "orbit",
+     "orbit"
+    ],
+    [
+     "continuously",
+     "continuously"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how gravity and other forces affect the movement of objects",
+      "why the Moon produces its own light",
+      "how spacecraft burn fuel continuously",
+      "why heavy objects have no mass in space",
+      "the design of modern spacecraft"
+     ],
+     "answer": 0,
+     "explanation": "Metin kütleçekimi ve diğer kuvvetlerin cisimlerin hareketini nasıl etkilediğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if Earth's gravity suddenly disappeared, the Moon would ___.",
+     "options": [
+      "stop following its curved path",
+      "fall towards the Earth faster",
+      "stop moving completely",
+      "gain more mass",
+      "begin to produce air resistance"
+     ],
+     "answer": 0,
+     "explanation": "Ay'ı yörüngede tutan, yolunu büken Dünya'nın kütleçekimidir; o olmasa Ay eğri yolunu izlemezdi."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'vast' in the passage is closest in meaning to ___.",
+     "options": [
+      "very large",
+      "dangerous",
+      "short",
+      "unknown",
+      "straight"
+     ],
+     "answer": 0,
+     "explanation": "'vast distances' çok büyük mesafeler demektir.",
+     "word": "vast"
+    }
+   ]
+  },
+  {
+   "title": "Acids, bases and the pH scale",
+   "sentences": [
+    [
+     "Acids and bases are two groups of chemicals with opposite properties.",
+     "Asitler ve bazlar, zıt özelliklere sahip iki kimyasal grubudur."
+    ],
+    [
+     "Acids, such as lemon juice and vinegar, taste sour and release hydrogen ions when they dissolve in water.",
+     "Limon suyu ve sirke gibi asitlerin tadı ekşidir ve suda çözündüklerinde hidrojen iyonları açığa çıkarırlar."
+    ],
+    [
+     "Bases, such as soap, feel slippery and can neutralise acids.",
+     "Sabun gibi bazlar kaygan hissettirir ve asitleri nötrleştirebilir."
+    ],
+    [
+     "Scientists describe the strength of a solution using the pH scale, which ranges from 0 to 14; pure water, with a pH of 7, is neutral.",
+     "Bilim insanları bir çözeltinin gücünü 0 ile 14 arasında değişen pH ölçeğiyle tanımlar; pH'ı 7 olan saf su nötrdür."
+    ],
+    [
+     "Because the scale is logarithmic, a solution with a pH of 3 is ten times more acidic than one with a pH of 4, and strong acids can be highly corrosive.",
+     "Ölçek logaritmik olduğundan pH'ı 3 olan bir çözelti pH'ı 4 olandan on kat daha asidiktir; güçlü asitler de son derece aşındırıcı olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "acid",
+     "Acids"
+    ],
+    [
+     "base",
+     "bases"
+    ],
+    [
+     "chemical",
+     "chemicals"
+    ],
+    [
+     "property",
+     "properties"
+    ],
+    [
+     "release",
+     "release"
+    ],
+    [
+     "hydrogen",
+     "hydrogen"
+    ],
+    [
+     "ion",
+     "ions"
+    ],
+    [
+     "dissolve",
+     "dissolve"
+    ],
+    [
+     "neutralise",
+     "neutralise"
+    ],
+    [
+     "solution",
+     "solution"
+    ],
+    [
+     "range",
+     "ranges"
+    ],
+    [
+     "pure",
+     "pure"
+    ],
+    [
+     "neutral",
+     "neutral"
+    ],
+    [
+     "acidic",
+     "acidic"
+    ],
+    [
+     "corrosive",
+     "corrosive"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the differences between acids and bases and how they are measured",
+      "why lemon juice is healthy",
+      "how soap is made",
+      "why pure water is dangerous",
+      "the history of the pH scale"
+     ],
+     "answer": 0,
+     "explanation": "Metin asit ve bazların farklarını ve nasıl ölçüldüklerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a solution with a pH of 2 ___.",
+     "options": [
+      "is more acidic than one with a pH of 5",
+      "is a strong base",
+      "is neutral",
+      "is less acidic than pure water",
+      "contains no hydrogen ions"
+     ],
+     "answer": 0,
+     "explanation": "pH düştükçe asitlik artar; pH 2 olan çözelti pH 5 olandan daha asidiktir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'neutralise' in the passage is closest in meaning to ___.",
+     "options": [
+      "cancel the effect of",
+      "increase the strength of",
+      "dissolve completely",
+      "measure",
+      "produce"
+     ],
+     "answer": 0,
+     "explanation": "'neutralise acids' asitlerin etkisini ortadan kaldırmak demektir.",
+     "word": "neutralise"
+    }
+   ]
+  },
+  {
+   "title": "Our Solar System",
+   "sentences": [
+    [
+     "The Solar System consists of the Sun and all the objects that orbit it, including eight planets and countless smaller bodies.",
+     "Güneş Sistemi, Güneş'ten ve onun çevresinde dolanan sekiz gezegen ile sayısız küçük gök cismi dahil tüm cisimlerden oluşur."
+    ],
+    [
+     "The four inner planets are small and rocky, whereas the outer planets are giants made mostly of gas or ice.",
+     "Dört iç gezegen küçük ve kayalıktır; dış gezegenler ise çoğunlukla gaz ya da buzdan oluşan devlerdir."
+    ],
+    [
+     "Between Mars and Jupiter lies a belt of asteroids, rocky fragments left over from the formation of the planets about 4.6 billion years ago.",
+     "Mars ile Jüpiter arasında, yaklaşık 4,6 milyar yıl önce gezegenlerin oluşumundan arta kalan kayalık parçalardan oluşan bir asteroit kuşağı uzanır."
+    ],
+    [
+     "Comets, which are composed of ice and dust, develop bright tails when they come close to the Sun.",
+     "Buz ve tozdan oluşan kuyruklu yıldızlar Güneş'e yaklaştıklarında parlak kuyruklar oluşturur."
+    ],
+    [
+     "Space probes have sent back detailed images of many of these worlds, revealing that some moons may contain liquid water beneath their surfaces.",
+     "Uzay sondaları bu dünyaların birçoğunun ayrıntılı görüntülerini göndermiş ve bazı uyduların yüzeylerinin altında sıvı su bulunabileceğini ortaya koymuştur."
+    ]
+   ],
+   "targets": [
+    [
+     "solar",
+     "Solar"
+    ],
+    [
+     "consist",
+     "consists"
+    ],
+    [
+     "planet",
+     "planets"
+    ],
+    [
+     "countless",
+     "countless"
+    ],
+    [
+     "inner",
+     "inner"
+    ],
+    [
+     "outer",
+     "outer"
+    ],
+    [
+     "asteroid",
+     "asteroids"
+    ],
+    [
+     "fragment",
+     "fragments"
+    ],
+    [
+     "formation",
+     "formation"
+    ],
+    [
+     "comet",
+     "Comets"
+    ],
+    [
+     "compose",
+     "composed"
+    ],
+    [
+     "probe",
+     "probes"
+    ],
+    [
+     "reveal",
+     "revealing"
+    ],
+    [
+     "liquid",
+     "liquid"
+    ],
+    [
+     "surface",
+     "surfaces"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the main objects that make up the Solar System",
+      "how the Sun produces energy",
+      "why Mars has no moons",
+      "how space probes are built",
+      "why comets are dangerous to Earth"
+     ],
+     "answer": 0,
+     "explanation": "Metin Güneş Sistemi'ni oluşturan başlıca cisimleri anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the asteroid belt ___.",
+     "options": [
+      "is about as old as the planets",
+      "was formed very recently",
+      "consists mainly of gas",
+      "lies beyond the outer planets",
+      "is made of liquid water"
+     ],
+     "answer": 0,
+     "explanation": "Asteroitler gezegenlerin oluşumundan arta kalmış parçalardır; dolayısıyla gezegenler kadar eskidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'countless' in the passage is closest in meaning to ___.",
+     "options": [
+      "too many to count",
+      "very few",
+      "very bright",
+      "identical",
+      "invisible"
+     ],
+     "answer": 0,
+     "explanation": "'countless smaller bodies' sayılamayacak kadar çok küçük cisim demektir.",
+     "word": "countless"
+    }
+   ]
+  },
+  {
+   "title": "Nuclear power: benefits and risks",
+   "sentences": [
+    [
+     "Nuclear power stations generate electricity from the energy stored in the nucleus of an atom.",
+     "Nükleer santraller elektriği atom çekirdeğinde depolanan enerjiden üretir."
+    ],
+    [
+     "In a reactor, heavy atoms are split in a process called fission, which releases a large amount of heat.",
+     "Bir reaktörde ağır atomlar fisyon denen bir süreçle bölünür ve bu süreç büyük miktarda ısı açığa çıkarır."
+    ],
+    [
+     "This heat turns water into steam, and the steam drives turbines connected to generators.",
+     "Bu ısı suyu buhara dönüştürür, buhar da jeneratörlere bağlı türbinleri döndürür."
+    ],
+    [
+     "Nuclear power produces very little carbon dioxide, but it creates radioactive waste that remains dangerous for thousands of years, and accidents can release radiation that may contaminate large areas.",
+     "Nükleer enerji çok az karbondioksit üretir; ancak binlerce yıl tehlikeli kalan radyoaktif atık oluşturur ve kazalar geniş alanları kirletebilecek radyasyon salabilir."
+    ],
+    [
+     "Researchers hope that fusion, the process that powers the stars, will one day provide a safer source of energy.",
+     "Araştırmacılar, yıldızlara güç veren süreç olan füzyonun bir gün daha güvenli bir enerji kaynağı sağlayacağını umuyor."
+    ]
+   ],
+   "targets": [
+    [
+     "nuclear",
+     "Nuclear"
+    ],
+    [
+     "generate",
+     "generate"
+    ],
+    [
+     "nucleus",
+     "nucleus"
+    ],
+    [
+     "atom",
+     "atom"
+    ],
+    [
+     "reactor",
+     "reactor"
+    ],
+    [
+     "split",
+     "split"
+    ],
+    [
+     "fission",
+     "fission"
+    ],
+    [
+     "steam",
+     "steam"
+    ],
+    [
+     "turbine",
+     "turbines"
+    ],
+    [
+     "radioactive",
+     "radioactive"
+    ],
+    [
+     "waste",
+     "waste"
+    ],
+    [
+     "radiation",
+     "radiation"
+    ],
+    [
+     "contaminate",
+     "contaminate"
+    ],
+    [
+     "fusion",
+     "fusion"
+    ],
+    [
+     "source",
+     "source"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how nuclear power works and what its advantages and dangers are",
+      "why fusion is already widely used",
+      "how steam engines were invented",
+      "why carbon dioxide is radioactive",
+      "the history of a famous nuclear accident"
+     ],
+     "answer": 0,
+     "explanation": "Metin nükleer enerjinin nasıl çalıştığını, yararlarını ve tehlikelerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that nuclear power ___.",
+     "options": [
+      "contributes little to global warming",
+      "produces no waste at all",
+      "is completely free of risk",
+      "uses fusion in today's power stations",
+      "cannot generate electricity"
+     ],
+     "answer": 0,
+     "explanation": "Nükleer enerji çok az karbondioksit üretir; dolayısıyla küresel ısınmaya katkısı azdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'contaminate' in the passage is closest in meaning to ___.",
+     "options": [
+      "pollute",
+      "clean",
+      "heat",
+      "divide",
+      "protect"
+     ],
+     "answer": 0,
+     "explanation": "'contaminate large areas' geniş alanları kirletmek demektir.",
+     "word": "contaminate"
+    }
+   ]
+  },
+  {
+   "title": "Why biodiversity matters",
+   "sentences": [
+    [
+     "Biodiversity refers to the variety of life in a particular area, from tiny bacteria to large mammals.",
+     "Biyoçeşitlilik, minik bakterilerden büyük memelilere kadar belirli bir bölgedeki yaşam çeşitliliğini ifade eder."
+    ],
+    [
+     "In a healthy ecosystem, each species plays a role: plants capture energy, insects pollinate flowers, and predators keep the numbers of their prey in check.",
+     "Sağlıklı bir ekosistemde her türün bir rolü vardır: bitkiler enerji yakalar, böcekler çiçekleri tozlaştırır, yırtıcılar da avlarının sayısını dengede tutar."
+    ],
+    [
+     "When one species disappears, the effects can spread through the entire food web.",
+     "Bir tür ortadan kalktığında etkileri tüm besin ağına yayılabilir."
+    ],
+    [
+     "Today, habitat loss, pollution and climate change are driving many species towards extinction at an alarming rate.",
+     "Bugün yaşam alanı kaybı, kirlilik ve iklim değişikliği pek çok türü endişe verici bir hızla yok oluşa sürüklüyor."
+    ],
+    [
+     "Protecting forests, wetlands and coral reefs therefore helps to preserve not only wildlife but also the clean water, fertile soil and stable climate on which humans depend.",
+     "Bu nedenle ormanları, sulak alanları ve mercan resiflerini korumak yalnızca yaban hayatını değil, insanların bağımlı olduğu temiz suyu, verimli toprağı ve istikrarlı iklimi de korumaya yardımcı olur."
+    ]
+   ],
+   "targets": [
+    [
+     "biodiversity",
+     "Biodiversity"
+    ],
+    [
+     "variety",
+     "variety"
+    ],
+    [
+     "mammal",
+     "mammals"
+    ],
+    [
+     "ecosystem",
+     "ecosystem"
+    ],
+    [
+     "species",
+     "species"
+    ],
+    [
+     "insect",
+     "insects"
+    ],
+    [
+     "pollinate",
+     "pollinate"
+    ],
+    [
+     "predator",
+     "predators"
+    ],
+    [
+     "prey",
+     "prey"
+    ],
+    [
+     "habitat",
+     "habitat"
+    ],
+    [
+     "pollution",
+     "pollution"
+    ],
+    [
+     "extinction",
+     "extinction"
+    ],
+    [
+     "preserve",
+     "preserve"
+    ],
+    [
+     "fertile",
+     "fertile"
+    ],
+    [
+     "soil",
+     "soil"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why a wide variety of life is important for nature and people",
+      "how insects pollinate flowers",
+      "why predators should be removed from forests",
+      "the causes of climate change",
+      "how coral reefs are formed"
+     ],
+     "answer": 0,
+     "explanation": "Metin canlı çeşitliliğinin doğa ve insanlar için neden önemli olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if a predator disappeared from an ecosystem, ___.",
+     "options": [
+      "the number of its prey might grow out of control",
+      "the ecosystem would not change",
+      "plants would capture more energy",
+      "pollution would decrease",
+      "new species would appear immediately"
+     ],
+     "answer": 0,
+     "explanation": "Yırtıcılar avlarının sayısını dengede tutar; ortadan kalkarlarsa av sayısı kontrolsüz artabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'preserve' in the passage is closest in meaning to ___.",
+     "options": [
+      "protect",
+      "destroy",
+      "measure",
+      "change",
+      "sell"
+     ],
+     "answer": 0,
+     "explanation": "'preserve wildlife' yaban hayatını korumak demektir.",
+     "word": "preserve"
+    }
+   ]
+  }
+ ]
+}
