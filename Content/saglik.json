@@ -1995,7 +1995,9 @@
       "synonyms": [
         "contact"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
       "rank": 62,
       "approved": false
     },
@@ -2155,7 +2157,8 @@
       ],
       "paragraphs": [
         "sag-p004",
-        "sag-p006"
+        "sag-p006",
+        "sag-p034"
       ],
       "rank": 67,
       "approved": false
@@ -2534,7 +2537,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p003"
+        "sag-p003",
+        "sag-p033"
       ],
       "rank": 79,
       "approved": false
@@ -3050,7 +3054,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p010"
+        "sag-p010",
+        "sag-p035"
       ],
       "rank": 96,
       "approved": false
@@ -3196,7 +3201,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p014"
+        "sag-p014",
+        "sag-p034"
       ],
       "rank": 101,
       "approved": false
@@ -3225,7 +3231,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p013"
+        "sag-p013",
+        "sag-p030"
       ],
       "rank": 102,
       "approved": false
@@ -3283,7 +3290,9 @@
         "tr": "Fazla güneş cilde zarar verebilir."
       },
       "synonyms": [],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
       "rank": 104,
       "approved": false
     },
@@ -3436,7 +3445,9 @@
       "synonyms": [
         "remedy"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
       "rank": 109,
       "approved": false
     },
@@ -4171,7 +4182,8 @@
       ],
       "paragraphs": [
         "sag-p014",
-        "sag-p016"
+        "sag-p016",
+        "sag-p036"
       ],
       "rank": 133,
       "approved": false
@@ -5170,7 +5182,8 @@
         "volunteer"
       ],
       "paragraphs": [
-        "sag-p010"
+        "sag-p010",
+        "sag-p035"
       ],
       "rank": 164,
       "approved": false
@@ -5796,7 +5809,8 @@
         "study"
       ],
       "paragraphs": [
-        "sag-p010"
+        "sag-p010",
+        "sag-p035"
       ],
       "rank": 184,
       "approved": false
@@ -5861,7 +5875,8 @@
         "drug"
       ],
       "paragraphs": [
-        "sag-p010"
+        "sag-p010",
+        "sag-p030"
       ],
       "rank": 186,
       "approved": false
@@ -6013,7 +6028,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p009"
+        "sag-p009",
+        "sag-p031"
       ],
       "rank": 191,
       "approved": false
@@ -6043,7 +6059,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p009"
+        "sag-p009",
+        "sag-p031"
       ],
       "rank": 192,
       "approved": false
@@ -6742,7 +6759,9 @@
         "exhausted",
         "weary"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
       "rank": 215,
       "approved": false
     },
@@ -7525,7 +7544,8 @@
         "provoke"
       ],
       "paragraphs": [
-        "sag-p018"
+        "sag-p018",
+        "sag-p029"
       ],
       "rank": 240,
       "approved": false
@@ -7751,7 +7771,9 @@
         "build up",
         "collect"
       ],
-      "paragraphs": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
       "rank": 247,
       "approved": false
     },
@@ -8329,7 +8351,8 @@
         "part"
       ],
       "paragraphs": [
-        "sag-p019"
+        "sag-p019",
+        "sag-p034"
       ],
       "rank": 265,
       "approved": false
@@ -10020,7 +10043,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p025"
+        "sag-p025",
+        "sag-p030"
       ],
       "rank": 320,
       "approved": false
@@ -11720,7 +11744,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p024"
+        "sag-p024",
+        "sag-p034"
       ],
       "rank": 374,
       "approved": false
@@ -12507,6 +12532,3068 @@
         "sag-p023"
       ],
       "rank": 400,
+      "approved": false
+    },
+    {
+      "id": "sag-0401",
+      "band": "temel",
+      "word": "head",
+      "pos": "noun",
+      "meanings": [
+        "baş",
+        "kafa"
+      ],
+      "patterns": [
+        {
+          "en": "head injury",
+          "tr": "kafa yaralanması"
+        },
+        {
+          "en": "from head to toe",
+          "tr": "baştan ayağa"
+        }
+      ],
+      "example": {
+        "en": "Wear a helmet to protect your head.",
+        "tr": "Başınızı korumak için kask takın."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 401,
+      "approved": false
+    },
+    {
+      "id": "sag-0402",
+      "band": "temel",
+      "word": "headache",
+      "pos": "noun",
+      "meanings": [
+        "baş ağrısı"
+      ],
+      "patterns": [
+        {
+          "en": "a severe headache",
+          "tr": "şiddetli baş ağrısı"
+        },
+        {
+          "en": "have a headache",
+          "tr": "başı ağrımak"
+        }
+      ],
+      "example": {
+        "en": "Lack of water can cause a headache.",
+        "tr": "Susuz kalmak baş ağrısına yol açabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 402,
+      "approved": false
+    },
+    {
+      "id": "sag-0403",
+      "band": "temel",
+      "word": "hand",
+      "pos": "noun",
+      "meanings": [
+        "el"
+      ],
+      "patterns": [
+        {
+          "en": "hand washing",
+          "tr": "el yıkama"
+        },
+        {
+          "en": "shake hands",
+          "tr": "tokalaşmak"
+        }
+      ],
+      "example": {
+        "en": "Hand washing is the best way to stop germs spreading.",
+        "tr": "El yıkamak mikropların yayılmasını önlemenin en iyi yoludur."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 403,
+      "approved": false
+    },
+    {
+      "id": "sag-0404",
+      "band": "temel",
+      "word": "arm",
+      "pos": "noun",
+      "meanings": [
+        "kol"
+      ],
+      "patterns": [
+        {
+          "en": "broken arm",
+          "tr": "kırık kol"
+        },
+        {
+          "en": "upper arm",
+          "tr": "üst kol"
+        }
+      ],
+      "example": {
+        "en": "The vaccine is injected into the upper arm.",
+        "tr": "Aşı üst kola yapılır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 404,
+      "approved": false
+    },
+    {
+      "id": "sag-0405",
+      "band": "temel",
+      "word": "leg",
+      "pos": "noun",
+      "meanings": [
+        "bacak"
+      ],
+      "patterns": [
+        {
+          "en": "leg pain",
+          "tr": "bacak ağrısı"
+        },
+        {
+          "en": "lower leg",
+          "tr": "alt bacak"
+        }
+      ],
+      "example": {
+        "en": "Long flights can cause swelling in the legs.",
+        "tr": "Uzun uçuşlar bacaklarda şişmeye yol açabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 405,
+      "approved": false
+    },
+    {
+      "id": "sag-0406",
+      "band": "temel",
+      "word": "foot",
+      "pos": "noun",
+      "meanings": [
+        "ayak"
+      ],
+      "patterns": [
+        {
+          "en": "on foot",
+          "tr": "yürüyerek"
+        },
+        {
+          "en": "foot care",
+          "tr": "ayak bakımı"
+        }
+      ],
+      "example": {
+        "en": "People with diabetes need special foot care.",
+        "tr": "Diyabetli kişilerin özel ayak bakımına ihtiyacı vardır."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 406,
+      "approved": false
+    },
+    {
+      "id": "sag-0407",
+      "band": "temel",
+      "word": "back",
+      "pos": "noun",
+      "meanings": [
+        "sırt",
+        "bel"
+      ],
+      "patterns": [
+        {
+          "en": "back pain",
+          "tr": "bel ağrısı"
+        },
+        {
+          "en": "lower back",
+          "tr": "bel bölgesi"
+        }
+      ],
+      "example": {
+        "en": "Sitting for hours can cause pain in the lower back.",
+        "tr": "Saatlerce oturmak bel ağrısına yol açabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 407,
+      "approved": false
+    },
+    {
+      "id": "sag-0408",
+      "band": "temel",
+      "word": "body",
+      "pos": "noun",
+      "meanings": [
+        "vücut",
+        "beden"
+      ],
+      "patterns": [
+        {
+          "en": "the human body",
+          "tr": "insan vücudu"
+        },
+        {
+          "en": "body temperature",
+          "tr": "vücut ısısı"
+        }
+      ],
+      "example": {
+        "en": "The human body is about 60 per cent water.",
+        "tr": "İnsan vücudunun yaklaşık yüzde 60'ı sudur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 408,
+      "approved": false
+    },
+    {
+      "id": "sag-0409",
+      "band": "temel",
+      "word": "sun",
+      "pos": "noun",
+      "meanings": [
+        "güneş"
+      ],
+      "patterns": [
+        {
+          "en": "in the sun",
+          "tr": "güneşte"
+        },
+        {
+          "en": "sun damage",
+          "tr": "güneş hasarı"
+        }
+      ],
+      "example": {
+        "en": "Avoid the sun in the middle of the day.",
+        "tr": "Günün ortasında güneşten kaçının."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 409,
+      "approved": false
+    },
+    {
+      "id": "sag-0410",
+      "band": "temel",
+      "word": "light",
+      "pos": "noun",
+      "meanings": [
+        "ışık"
+      ],
+      "patterns": [
+        {
+          "en": "bright light",
+          "tr": "parlak ışık"
+        },
+        {
+          "en": "sensitive to light",
+          "tr": "ışığa duyarlı"
+        }
+      ],
+      "example": {
+        "en": "Bright light can make a headache worse.",
+        "tr": "Parlak ışık baş ağrısını kötüleştirebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 410,
+      "approved": false
+    },
+    {
+      "id": "sag-0411",
+      "band": "temel",
+      "word": "screen",
+      "pos": "noun",
+      "meanings": [
+        "ekran"
+      ],
+      "patterns": [
+        {
+          "en": "screen time",
+          "tr": "ekran süresi"
+        },
+        {
+          "en": "computer screen",
+          "tr": "bilgisayar ekranı"
+        }
+      ],
+      "example": {
+        "en": "Children should limit their screen time.",
+        "tr": "Çocuklar ekran sürelerini sınırlamalıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 411,
+      "approved": false
+    },
+    {
+      "id": "sag-0412",
+      "band": "temel",
+      "word": "child",
+      "pos": "noun",
+      "meanings": [
+        "çocuk"
+      ],
+      "patterns": [
+        {
+          "en": "young children",
+          "tr": "küçük çocuklar"
+        },
+        {
+          "en": "child health",
+          "tr": "çocuk sağlığı"
+        }
+      ],
+      "example": {
+        "en": "Every child should be vaccinated against measles.",
+        "tr": "Her çocuk kızamığa karşı aşılanmalıdır."
+      },
+      "synonyms": [
+        "kid"
+      ],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 412,
+      "approved": false
+    },
+    {
+      "id": "sag-0413",
+      "band": "temel",
+      "word": "parent",
+      "pos": "noun",
+      "meanings": [
+        "ebeveyn",
+        "anne ya da baba"
+      ],
+      "patterns": [
+        {
+          "en": "parents and children",
+          "tr": "ebeveynler ve çocuklar"
+        },
+        {
+          "en": "single parent",
+          "tr": "tek ebeveyn"
+        }
+      ],
+      "example": {
+        "en": "Parents should read the label before giving medicine.",
+        "tr": "Ebeveynler ilaç vermeden önce etiketi okumalıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 413,
+      "approved": false
+    },
+    {
+      "id": "sag-0414",
+      "band": "temel",
+      "word": "walk",
+      "pos": "verb",
+      "meanings": [
+        "yürümek"
+      ],
+      "patterns": [
+        {
+          "en": "walk to work",
+          "tr": "işe yürüyerek gitmek"
+        },
+        {
+          "en": "walk again",
+          "tr": "yeniden yürümek"
+        }
+      ],
+      "example": {
+        "en": "Walking for thirty minutes a day improves heart health.",
+        "tr": "Günde otuz dakika yürümek kalp sağlığını iyileştirir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 414,
+      "approved": false
+    },
+    {
+      "id": "sag-0415",
+      "band": "temel",
+      "word": "sit",
+      "pos": "verb",
+      "meanings": [
+        "oturmak"
+      ],
+      "patterns": [
+        {
+          "en": "sit still",
+          "tr": "kıpırdamadan oturmak"
+        },
+        {
+          "en": "sit for long periods",
+          "tr": "uzun süre oturmak"
+        }
+      ],
+      "example": {
+        "en": "People who sit for long periods have a higher risk of disease.",
+        "tr": "Uzun süre oturan kişilerin hastalık riski daha yüksektir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 415,
+      "approved": false
+    },
+    {
+      "id": "sag-0416",
+      "band": "temel",
+      "word": "move",
+      "pos": "verb",
+      "meanings": [
+        "hareket etmek",
+        "taşınmak"
+      ],
+      "patterns": [
+        {
+          "en": "move your arm",
+          "tr": "kolunu hareket ettirmek"
+        },
+        {
+          "en": "difficult to move",
+          "tr": "hareket etmesi zor"
+        }
+      ],
+      "example": {
+        "en": "After the operation he could not move his leg.",
+        "tr": "Ameliyattan sonra bacağını hareket ettiremedi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 416,
+      "approved": false
+    },
+    {
+      "id": "sag-0417",
+      "band": "temel",
+      "word": "sweat",
+      "pos": "verb",
+      "meanings": [
+        "terlemek"
+      ],
+      "patterns": [
+        {
+          "en": "sweat heavily",
+          "tr": "çok terlemek"
+        },
+        {
+          "en": "night sweats",
+          "tr": "gece terlemeleri"
+        }
+      ],
+      "example": {
+        "en": "We sweat to keep the body cool.",
+        "tr": "Vücudu serin tutmak için terleriz."
+      },
+      "synonyms": [
+        "perspire"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 417,
+      "approved": false
+    },
+    {
+      "id": "sag-0418",
+      "band": "temel",
+      "word": "hot",
+      "pos": "adjective",
+      "meanings": [
+        "sıcak"
+      ],
+      "patterns": [
+        {
+          "en": "hot weather",
+          "tr": "sıcak hava"
+        },
+        {
+          "en": "feel hot",
+          "tr": "sıcak basmak"
+        }
+      ],
+      "example": {
+        "en": "Drink more water in hot weather.",
+        "tr": "Sıcak havalarda daha çok su için."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 418,
+      "approved": false
+    },
+    {
+      "id": "sag-0419",
+      "band": "temel",
+      "word": "cold",
+      "pos": "adjective",
+      "meanings": [
+        "soğuk",
+        "üşümüş"
+      ],
+      "patterns": [
+        {
+          "en": "feel cold",
+          "tr": "üşümek"
+        },
+        {
+          "en": "cold hands",
+          "tr": "soğuk eller"
+        }
+      ],
+      "example": {
+        "en": "People with a slow thyroid often feel cold.",
+        "tr": "Tiroidi yavaş çalışan kişiler sık sık üşür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 419,
+      "approved": false
+    },
+    {
+      "id": "sag-0420",
+      "band": "temel",
+      "word": "hungry",
+      "pos": "adjective",
+      "meanings": [
+        "aç"
+      ],
+      "patterns": [
+        {
+          "en": "feel hungry",
+          "tr": "acıkmak"
+        },
+        {
+          "en": "go hungry",
+          "tr": "aç kalmak"
+        }
+      ],
+      "example": {
+        "en": "Some drugs make patients feel hungry all the time.",
+        "tr": "Bazı ilaçlar hastaların sürekli acıkmasına yol açar."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 420,
+      "approved": false
+    },
+    {
+      "id": "sag-0421",
+      "band": "temel",
+      "word": "thirsty",
+      "pos": "adjective",
+      "meanings": [
+        "susamış"
+      ],
+      "patterns": [
+        {
+          "en": "feel thirsty",
+          "tr": "susamak"
+        },
+        {
+          "en": "very thirsty",
+          "tr": "çok susamış"
+        }
+      ],
+      "example": {
+        "en": "Feeling thirsty all the time can be a sign of diabetes.",
+        "tr": "Sürekli susamak diyabet belirtisi olabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 421,
+      "approved": false
+    },
+    {
+      "id": "sag-0422",
+      "band": "temel",
+      "word": "overweight",
+      "pos": "adjective",
+      "meanings": [
+        "fazla kilolu"
+      ],
+      "patterns": [
+        {
+          "en": "overweight children",
+          "tr": "fazla kilolu çocuklar"
+        },
+        {
+          "en": "slightly overweight",
+          "tr": "biraz kilolu"
+        }
+      ],
+      "example": {
+        "en": "About one in three children is overweight.",
+        "tr": "Yaklaşık her üç çocuktan biri fazla kilolu."
+      },
+      "synonyms": [
+        "heavy"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 422,
+      "approved": false
+    },
+    {
+      "id": "sag-0423",
+      "band": "temel",
+      "word": "active",
+      "pos": "adjective",
+      "meanings": [
+        "aktif",
+        "hareketli"
+      ],
+      "patterns": [
+        {
+          "en": "physically active",
+          "tr": "fiziksel olarak aktif"
+        },
+        {
+          "en": "stay active",
+          "tr": "hareketli kalmak"
+        }
+      ],
+      "example": {
+        "en": "Staying active helps older people live independently.",
+        "tr": "Hareketli kalmak yaşlıların bağımsız yaşamasına yardım eder."
+      },
+      "synonyms": [
+        "energetic"
+      ],
+      "paragraphs": [
+        "sag-p030",
+        "sag-p036"
+      ],
+      "rank": 423,
+      "approved": false
+    },
+    {
+      "id": "sag-0424",
+      "band": "temel",
+      "word": "sad",
+      "pos": "adjective",
+      "meanings": [
+        "üzgün"
+      ],
+      "patterns": [
+        {
+          "en": "feel sad",
+          "tr": "üzgün hissetmek"
+        },
+        {
+          "en": "sad and lonely",
+          "tr": "üzgün ve yalnız"
+        }
+      ],
+      "example": {
+        "en": "It is normal to feel sad after losing a loved one.",
+        "tr": "Sevilen birini kaybettikten sonra üzgün hissetmek normaldir."
+      },
+      "synonyms": [
+        "unhappy"
+      ],
+      "paragraphs": [],
+      "rank": 424,
+      "approved": false
+    },
+    {
+      "id": "sag-0425",
+      "band": "temel",
+      "word": "nervous",
+      "pos": "adjective",
+      "meanings": [
+        "gergin",
+        "sinirli, tedirgin"
+      ],
+      "patterns": [
+        {
+          "en": "feel nervous",
+          "tr": "gergin hissetmek"
+        },
+        {
+          "en": "nervous system",
+          "tr": "sinir sistemi"
+        }
+      ],
+      "example": {
+        "en": "Many patients feel nervous before an operation.",
+        "tr": "Birçok hasta ameliyattan önce gergin hisseder."
+      },
+      "synonyms": [
+        "anxious",
+        "tense"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 425,
+      "approved": false
+    },
+    {
+      "id": "sag-0426",
+      "band": "temel",
+      "word": "ache",
+      "pos": "noun",
+      "meanings": [
+        "ağrı",
+        "sızı"
+      ],
+      "patterns": [
+        {
+          "en": "stomach ache",
+          "tr": "mide ağrısı"
+        },
+        {
+          "en": "aches and pains",
+          "tr": "ağrı sızı"
+        }
+      ],
+      "example": {
+        "en": "Flu often causes aches in the muscles.",
+        "tr": "Grip çoğu zaman kaslarda ağrıya yol açar."
+      },
+      "synonyms": [
+        "pain"
+      ],
+      "paragraphs": [],
+      "rank": 426,
+      "approved": false
+    },
+    {
+      "id": "sag-0427",
+      "band": "temel",
+      "word": "sore",
+      "pos": "adjective",
+      "meanings": [
+        "ağrıyan",
+        "acıyan"
+      ],
+      "patterns": [
+        {
+          "en": "a sore throat",
+          "tr": "boğaz ağrısı"
+        },
+        {
+          "en": "sore muscles",
+          "tr": "ağrıyan kaslar"
+        }
+      ],
+      "example": {
+        "en": "My muscles are sore after yesterday's exercise.",
+        "tr": "Dünkü egzersizden sonra kaslarım ağrıyor."
+      },
+      "synonyms": [
+        "painful"
+      ],
+      "paragraphs": [],
+      "rank": 427,
+      "approved": false
+    },
+    {
+      "id": "sag-0428",
+      "band": "temel",
+      "word": "bright",
+      "pos": "adjective",
+      "meanings": [
+        "parlak"
+      ],
+      "patterns": [
+        {
+          "en": "bright light",
+          "tr": "parlak ışık"
+        },
+        {
+          "en": "bright colours",
+          "tr": "parlak renkler"
+        }
+      ],
+      "example": {
+        "en": "Flashing bright lights can trigger a seizure.",
+        "tr": "Yanıp sönen parlak ışıklar bir nöbeti tetikleyebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 428,
+      "approved": false
+    },
+    {
+      "id": "sag-0429",
+      "band": "temel",
+      "word": "noise",
+      "pos": "noun",
+      "meanings": [
+        "gürültü"
+      ],
+      "patterns": [
+        {
+          "en": "loud noise",
+          "tr": "yüksek gürültü"
+        },
+        {
+          "en": "noise pollution",
+          "tr": "gürültü kirliliği"
+        }
+      ],
+      "example": {
+        "en": "Loud noise can damage your hearing.",
+        "tr": "Yüksek gürültü işitmenize zarar verebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 429,
+      "approved": false
+    },
+    {
+      "id": "sag-0430",
+      "band": "temel",
+      "word": "dark",
+      "pos": "adjective",
+      "meanings": [
+        "karanlık",
+        "koyu"
+      ],
+      "patterns": [
+        {
+          "en": "a dark room",
+          "tr": "karanlık bir oda"
+        },
+        {
+          "en": "dark skin",
+          "tr": "koyu ten"
+        }
+      ],
+      "example": {
+        "en": "Lie down in a dark room until the pain goes away.",
+        "tr": "Ağrı geçene kadar karanlık bir odada uzanın."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 430,
+      "approved": false
+    },
+    {
+      "id": "sag-0431",
+      "band": "temel",
+      "word": "tablet",
+      "pos": "noun",
+      "meanings": [
+        "tablet",
+        "hap"
+      ],
+      "patterns": [
+        {
+          "en": "take a tablet",
+          "tr": "tablet almak"
+        },
+        {
+          "en": "sleeping tablets",
+          "tr": "uyku hapları"
+        }
+      ],
+      "example": {
+        "en": "Take one tablet three times a day.",
+        "tr": "Günde üç kez bir tablet alın."
+      },
+      "synonyms": [
+        "pill"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 431,
+      "approved": false
+    },
+    {
+      "id": "sag-0432",
+      "band": "temel",
+      "word": "blind",
+      "pos": "adjective",
+      "meanings": [
+        "kör",
+        "görme engelli"
+      ],
+      "patterns": [
+        {
+          "en": "go blind",
+          "tr": "kör olmak"
+        },
+        {
+          "en": "blind people",
+          "tr": "görme engelli kişiler"
+        }
+      ],
+      "example": {
+        "en": "Without treatment, glaucoma can make people go blind.",
+        "tr": "Tedavi edilmezse glokom insanları kör edebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 432,
+      "approved": false
+    },
+    {
+      "id": "sag-0433",
+      "band": "temel",
+      "word": "deaf",
+      "pos": "adjective",
+      "meanings": [
+        "sağır",
+        "işitme engelli"
+      ],
+      "patterns": [
+        {
+          "en": "go deaf",
+          "tr": "sağır olmak"
+        },
+        {
+          "en": "deaf children",
+          "tr": "işitme engelli çocuklar"
+        }
+      ],
+      "example": {
+        "en": "Some children are born deaf.",
+        "tr": "Bazı çocuklar işitme engelli doğar."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 433,
+      "approved": false
+    },
+    {
+      "id": "sag-0434",
+      "band": "akademik",
+      "word": "consent",
+      "pos": "noun",
+      "meanings": [
+        "onam",
+        "izin"
+      ],
+      "patterns": [
+        {
+          "en": "informed consent",
+          "tr": "bilgilendirilmiş onam"
+        },
+        {
+          "en": "give consent",
+          "tr": "onay vermek"
+        }
+      ],
+      "example": {
+        "en": "Doctors must obtain informed consent before surgery.",
+        "tr": "Doktorlar ameliyattan önce bilgilendirilmiş onam almak zorundadır."
+      },
+      "synonyms": [
+        "permission",
+        "approval"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 434,
+      "approved": false
+    },
+    {
+      "id": "sag-0435",
+      "band": "akademik",
+      "word": "bias",
+      "pos": "noun",
+      "meanings": [
+        "yanlılık",
+        "önyargı"
+      ],
+      "patterns": [
+        {
+          "en": "reduce bias",
+          "tr": "yanlılığı azaltmak"
+        },
+        {
+          "en": "a bias towards",
+          "tr": "...e yönelik bir eğilim"
+        }
+      ],
+      "example": {
+        "en": "Careful design reduces bias in research.",
+        "tr": "Dikkatli bir tasarım araştırmadaki yanlılığı azaltır."
+      },
+      "synonyms": [
+        "prejudice",
+        "distortion"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 435,
+      "approved": false
+    },
+    {
+      "id": "sag-0436",
+      "band": "akademik",
+      "word": "voluntary",
+      "pos": "adjective",
+      "meanings": [
+        "gönüllü",
+        "isteğe bağlı"
+      ],
+      "patterns": [
+        {
+          "en": "on a voluntary basis",
+          "tr": "gönüllülük esasıyla"
+        },
+        {
+          "en": "voluntary work",
+          "tr": "gönüllü çalışma"
+        }
+      ],
+      "example": {
+        "en": "Blood donation is voluntary in most countries.",
+        "tr": "Çoğu ülkede kan bağışı gönüllülük esasına dayanır."
+      },
+      "synonyms": [
+        "optional"
+      ],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 436,
+      "approved": false
+    },
+    {
+      "id": "sag-0437",
+      "band": "akademik",
+      "word": "criterion",
+      "pos": "noun",
+      "meanings": [
+        "ölçüt",
+        "kriter"
+      ],
+      "patterns": [
+        {
+          "en": "meet the criteria",
+          "tr": "ölçütleri karşılamak"
+        },
+        {
+          "en": "diagnostic criteria",
+          "tr": "tanı ölçütleri"
+        }
+      ],
+      "example": {
+        "en": "Age is an important criterion for this treatment.",
+        "tr": "Yaş bu tedavi için önemli bir ölçüttür."
+      },
+      "synonyms": [
+        "standard",
+        "requirement"
+      ],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 437,
+      "approved": false
+    },
+    {
+      "id": "sag-0438",
+      "band": "akademik",
+      "word": "assign",
+      "pos": "verb",
+      "meanings": [
+        "atamak",
+        "ayırmak"
+      ],
+      "patterns": [
+        {
+          "en": "assign to",
+          "tr": "...e atamak"
+        },
+        {
+          "en": "randomly assigned",
+          "tr": "rastgele atanmış"
+        }
+      ],
+      "example": {
+        "en": "Participants were assigned to two groups.",
+        "tr": "Katılımcılar iki gruba ayrıldı."
+      },
+      "synonyms": [
+        "allocate",
+        "allot"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 438,
+      "approved": false
+    },
+    {
+      "id": "sag-0439",
+      "band": "akademik",
+      "word": "valid",
+      "pos": "adjective",
+      "meanings": [
+        "geçerli"
+      ],
+      "patterns": [
+        {
+          "en": "valid results",
+          "tr": "geçerli sonuçlar"
+        },
+        {
+          "en": "a valid point",
+          "tr": "haklı bir nokta"
+        }
+      ],
+      "example": {
+        "en": "A small study cannot produce valid conclusions.",
+        "tr": "Küçük bir araştırma geçerli sonuçlar üretemez."
+      },
+      "synonyms": [
+        "sound",
+        "legitimate"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 439,
+      "approved": false
+    },
+    {
+      "id": "sag-0440",
+      "band": "akademik",
+      "word": "reliable",
+      "pos": "adjective",
+      "meanings": [
+        "güvenilir"
+      ],
+      "patterns": [
+        {
+          "en": "reliable data",
+          "tr": "güvenilir veriler"
+        },
+        {
+          "en": "a reliable test",
+          "tr": "güvenilir bir test"
+        }
+      ],
+      "example": {
+        "en": "This test is a reliable way to detect the virus.",
+        "tr": "Bu test virüsü saptamanın güvenilir bir yoludur."
+      },
+      "synonyms": [
+        "dependable",
+        "trustworthy"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 440,
+      "approved": false
+    },
+    {
+      "id": "sag-0441",
+      "band": "akademik",
+      "word": "compensate",
+      "pos": "verb",
+      "meanings": [
+        "telafi etmek",
+        "dengelemek"
+      ],
+      "patterns": [
+        {
+          "en": "compensate for",
+          "tr": "...i telafi etmek"
+        },
+        {
+          "en": "compensate by",
+          "tr": "...yaparak dengelemek"
+        }
+      ],
+      "example": {
+        "en": "The body tries to compensate for the loss of blood.",
+        "tr": "Vücut kan kaybını telafi etmeye çalışır."
+      },
+      "synonyms": [
+        "offset",
+        "make up for"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 441,
+      "approved": false
+    },
+    {
+      "id": "sag-0442",
+      "band": "akademik",
+      "word": "anticipate",
+      "pos": "verb",
+      "meanings": [
+        "öngörmek",
+        "beklemek"
+      ],
+      "patterns": [
+        {
+          "en": "anticipate problems",
+          "tr": "sorunları öngörmek"
+        },
+        {
+          "en": "than anticipated",
+          "tr": "beklenenden"
+        }
+      ],
+      "example": {
+        "en": "Recovery took longer than anticipated.",
+        "tr": "İyileşme beklenenden uzun sürdü."
+      },
+      "synonyms": [
+        "expect",
+        "predict"
+      ],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 442,
+      "approved": false
+    },
+    {
+      "id": "sag-0443",
+      "band": "akademik",
+      "word": "accelerate",
+      "pos": "verb",
+      "meanings": [
+        "hızlandırmak",
+        "hızlanmak"
+      ],
+      "patterns": [
+        {
+          "en": "accelerate recovery",
+          "tr": "iyileşmeyi hızlandırmak"
+        },
+        {
+          "en": "accelerate ageing",
+          "tr": "yaşlanmayı hızlandırmak"
+        }
+      ],
+      "example": {
+        "en": "Smoking can accelerate the ageing of the skin.",
+        "tr": "Sigara cildin yaşlanmasını hızlandırabilir."
+      },
+      "synonyms": [
+        "speed up",
+        "hasten"
+      ],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 443,
+      "approved": false
+    },
+    {
+      "id": "sag-0444",
+      "band": "akademik",
+      "word": "acquire",
+      "pos": "verb",
+      "meanings": [
+        "edinmek",
+        "kazanmak"
+      ],
+      "patterns": [
+        {
+          "en": "acquire an infection",
+          "tr": "enfeksiyon kapmak"
+        },
+        {
+          "en": "acquire skills",
+          "tr": "beceri edinmek"
+        }
+      ],
+      "example": {
+        "en": "Patients can acquire infections in hospital.",
+        "tr": "Hastalar hastanede enfeksiyon kapabilir."
+      },
+      "synonyms": [
+        "obtain",
+        "gain"
+      ],
+      "paragraphs": [],
+      "rank": 444,
+      "approved": false
+    },
+    {
+      "id": "sag-0445",
+      "band": "akademik",
+      "word": "capacity",
+      "pos": "noun",
+      "meanings": [
+        "kapasite",
+        "yeti"
+      ],
+      "patterns": [
+        {
+          "en": "lung capacity",
+          "tr": "akciğer kapasitesi"
+        },
+        {
+          "en": "the capacity to",
+          "tr": "...yeteneği"
+        }
+      ],
+      "example": {
+        "en": "Regular exercise increases lung capacity.",
+        "tr": "Düzenli egzersiz akciğer kapasitesini artırır."
+      },
+      "synonyms": [
+        "ability",
+        "capability"
+      ],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 445,
+      "approved": false
+    },
+    {
+      "id": "sag-0446",
+      "band": "akademik",
+      "word": "cease",
+      "pos": "verb",
+      "meanings": [
+        "durmak",
+        "sona ermek"
+      ],
+      "patterns": [
+        {
+          "en": "cease to",
+          "tr": "...mayı bırakmak"
+        },
+        {
+          "en": "cease completely",
+          "tr": "tamamen durmak"
+        }
+      ],
+      "example": {
+        "en": "The pain ceased after a few minutes.",
+        "tr": "Ağrı birkaç dakika sonra geçti."
+      },
+      "synonyms": [
+        "stop",
+        "end"
+      ],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 446,
+      "approved": false
+    },
+    {
+      "id": "sag-0447",
+      "band": "akademik",
+      "word": "comprise",
+      "pos": "verb",
+      "meanings": [
+        "oluşmak",
+        "kapsamak"
+      ],
+      "patterns": [
+        {
+          "en": "be comprised of",
+          "tr": "...den oluşmak"
+        },
+        {
+          "en": "comprise a large part",
+          "tr": "büyük bir kısmını oluşturmak"
+        }
+      ],
+      "example": {
+        "en": "Blood comprises cells and a liquid called plasma.",
+        "tr": "Kan, hücrelerden ve plazma denen bir sıvıdan oluşur."
+      },
+      "synonyms": [
+        "consist of",
+        "include"
+      ],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 447,
+      "approved": false
+    },
+    {
+      "id": "sag-0448",
+      "band": "akademik",
+      "word": "deliberately",
+      "pos": "adverb",
+      "meanings": [
+        "bilerek",
+        "kasıtlı olarak"
+      ],
+      "patterns": [
+        {
+          "en": "deliberately ignore",
+          "tr": "bilerek görmezden gelmek"
+        },
+        {
+          "en": "deliberately designed",
+          "tr": "özellikle tasarlanmış"
+        }
+      ],
+      "example": {
+        "en": "The trial was deliberately designed to be fair.",
+        "tr": "Araştırma bilerek adil olacak şekilde tasarlandı."
+      },
+      "synonyms": [
+        "intentionally",
+        "on purpose"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 448,
+      "approved": false
+    },
+    {
+      "id": "sag-0449",
+      "band": "akademik",
+      "word": "deprive",
+      "pos": "verb",
+      "meanings": [
+        "yoksun bırakmak"
+      ],
+      "patterns": [
+        {
+          "en": "deprive of",
+          "tr": "...den yoksun bırakmak"
+        },
+        {
+          "en": "sleep-deprived",
+          "tr": "uykusuz kalmış"
+        }
+      ],
+      "example": {
+        "en": "A stroke deprives the brain of oxygen.",
+        "tr": "İnme beyni oksijenden yoksun bırakır."
+      },
+      "synonyms": [
+        "deny",
+        "strip"
+      ],
+      "paragraphs": [
+        "sag-p029",
+        "sag-p031"
+      ],
+      "rank": 449,
+      "approved": false
+    },
+    {
+      "id": "sag-0450",
+      "band": "akademik",
+      "word": "disrupt",
+      "pos": "verb",
+      "meanings": [
+        "bozmak",
+        "sekteye uğratmak"
+      ],
+      "patterns": [
+        {
+          "en": "disrupt sleep",
+          "tr": "uykuyu bozmak"
+        },
+        {
+          "en": "disrupt the balance",
+          "tr": "dengeyi bozmak"
+        }
+      ],
+      "example": {
+        "en": "Night shifts can disrupt the body clock.",
+        "tr": "Gece vardiyaları vücut saatini bozabilir."
+      },
+      "synonyms": [
+        "interrupt",
+        "upset"
+      ],
+      "paragraphs": [],
+      "rank": 450,
+      "approved": false
+    },
+    {
+      "id": "sag-0451",
+      "band": "akademik",
+      "word": "duration",
+      "pos": "noun",
+      "meanings": [
+        "süre"
+      ],
+      "patterns": [
+        {
+          "en": "the duration of",
+          "tr": "...süresi"
+        },
+        {
+          "en": "short duration",
+          "tr": "kısa süre"
+        }
+      ],
+      "example": {
+        "en": "The duration of treatment is usually six months.",
+        "tr": "Tedavi süresi genellikle altı aydır."
+      },
+      "synonyms": [
+        "length",
+        "period"
+      ],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 451,
+      "approved": false
+    },
+    {
+      "id": "sag-0452",
+      "band": "akademik",
+      "word": "explicit",
+      "pos": "adjective",
+      "meanings": [
+        "açık",
+        "net"
+      ],
+      "patterns": [
+        {
+          "en": "explicit instructions",
+          "tr": "açık talimatlar"
+        },
+        {
+          "en": "make explicit",
+          "tr": "açıkça belirtmek"
+        }
+      ],
+      "example": {
+        "en": "Patients need explicit instructions about their medicine.",
+        "tr": "Hastaların ilaçları hakkında açık talimatlara ihtiyacı vardır."
+      },
+      "synonyms": [
+        "clear",
+        "specific"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 452,
+      "approved": false
+    },
+    {
+      "id": "sag-0453",
+      "band": "akademik",
+      "word": "fluctuate",
+      "pos": "verb",
+      "meanings": [
+        "dalgalanmak",
+        "iniş çıkış göstermek"
+      ],
+      "patterns": [
+        {
+          "en": "fluctuate between",
+          "tr": "...arasında dalgalanmak"
+        },
+        {
+          "en": "fluctuate widely",
+          "tr": "büyük dalgalanma göstermek"
+        }
+      ],
+      "example": {
+        "en": "Blood sugar levels fluctuate during the day.",
+        "tr": "Kan şekeri düzeyleri gün içinde dalgalanır."
+      },
+      "synonyms": [
+        "vary",
+        "change"
+      ],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 453,
+      "approved": false
+    },
+    {
+      "id": "sag-0454",
+      "band": "akademik",
+      "word": "induce",
+      "pos": "verb",
+      "meanings": [
+        "neden olmak",
+        "başlatmak"
+      ],
+      "patterns": [
+        {
+          "en": "induce sleep",
+          "tr": "uyku getirmek"
+        },
+        {
+          "en": "drug-induced",
+          "tr": "ilacın neden olduğu"
+        }
+      ],
+      "example": {
+        "en": "Some medicines induce sleep.",
+        "tr": "Bazı ilaçlar uyku getirir."
+      },
+      "synonyms": [
+        "cause",
+        "bring about"
+      ],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 454,
+      "approved": false
+    },
+    {
+      "id": "sag-0455",
+      "band": "akademik",
+      "word": "intensity",
+      "pos": "noun",
+      "meanings": [
+        "yoğunluk",
+        "şiddet"
+      ],
+      "patterns": [
+        {
+          "en": "high intensity",
+          "tr": "yüksek yoğunluk"
+        },
+        {
+          "en": "the intensity of pain",
+          "tr": "ağrının şiddeti"
+        }
+      ],
+      "example": {
+        "en": "Patients rated the intensity of their pain from one to ten.",
+        "tr": "Hastalar ağrılarının şiddetini birden ona kadar puanladı."
+      },
+      "synonyms": [
+        "strength",
+        "severity"
+      ],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 455,
+      "approved": false
+    },
+    {
+      "id": "sag-0456",
+      "band": "akademik",
+      "word": "intervention",
+      "pos": "noun",
+      "meanings": [
+        "müdahale"
+      ],
+      "patterns": [
+        {
+          "en": "early intervention",
+          "tr": "erken müdahale"
+        },
+        {
+          "en": "medical intervention",
+          "tr": "tıbbi müdahale"
+        }
+      ],
+      "example": {
+        "en": "Early intervention can prevent long-term damage.",
+        "tr": "Erken müdahale uzun süreli hasarı önleyebilir."
+      },
+      "synonyms": [
+        "treatment",
+        "action"
+      ],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 456,
+      "approved": false
+    },
+    {
+      "id": "sag-0457",
+      "band": "akademik",
+      "word": "magnitude",
+      "pos": "noun",
+      "meanings": [
+        "büyüklük",
+        "boyut"
+      ],
+      "patterns": [
+        {
+          "en": "the magnitude of",
+          "tr": "...boyutu"
+        },
+        {
+          "en": "of great magnitude",
+          "tr": "çok büyük"
+        }
+      ],
+      "example": {
+        "en": "Few people understood the magnitude of the problem.",
+        "tr": "Sorunun boyutunu pek az kişi anladı."
+      },
+      "synonyms": [
+        "size",
+        "scale"
+      ],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 457,
+      "approved": false
+    },
+    {
+      "id": "sag-0458",
+      "band": "akademik",
+      "word": "minimise",
+      "pos": "verb",
+      "meanings": [
+        "en aza indirmek"
+      ],
+      "patterns": [
+        {
+          "en": "minimise the risk",
+          "tr": "riski en aza indirmek"
+        },
+        {
+          "en": "minimise side effects",
+          "tr": "yan etkileri en aza indirmek"
+        }
+      ],
+      "example": {
+        "en": "Wear sunscreen to minimise the risk of skin damage.",
+        "tr": "Cilt hasarı riskini en aza indirmek için güneş kremi sürün."
+      },
+      "synonyms": [
+        "reduce",
+        "limit"
+      ],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 458,
+      "approved": false
+    },
+    {
+      "id": "sag-0459",
+      "band": "akademik",
+      "word": "optimal",
+      "pos": "adjective",
+      "meanings": [
+        "en uygun",
+        "ideal"
+      ],
+      "patterns": [
+        {
+          "en": "optimal dose",
+          "tr": "en uygun doz"
+        },
+        {
+          "en": "optimal health",
+          "tr": "ideal sağlık"
+        }
+      ],
+      "example": {
+        "en": "Doctors are still looking for the optimal dose.",
+        "tr": "Doktorlar hâlâ en uygun dozu arıyor."
+      },
+      "synonyms": [
+        "ideal",
+        "best"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 459,
+      "approved": false
+    },
+    {
+      "id": "sag-0460",
+      "band": "akademik",
+      "word": "precede",
+      "pos": "verb",
+      "meanings": [
+        "önce gelmek",
+        "öncesinde olmak"
+      ],
+      "patterns": [
+        {
+          "en": "be preceded by",
+          "tr": "...den önce gelmek"
+        },
+        {
+          "en": "the preceding weeks",
+          "tr": "önceki haftalar"
+        }
+      ],
+      "example": {
+        "en": "The headache is often preceded by visual changes.",
+        "tr": "Baş ağrısından önce çoğu zaman görme değişiklikleri olur."
+      },
+      "synonyms": [
+        "come before"
+      ],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 460,
+      "approved": false
+    },
+    {
+      "id": "sag-0461",
+      "band": "akademik",
+      "word": "prior",
+      "pos": "adjective",
+      "meanings": [
+        "önceki"
+      ],
+      "patterns": [
+        {
+          "en": "prior to",
+          "tr": "...den önce"
+        },
+        {
+          "en": "prior knowledge",
+          "tr": "ön bilgi"
+        }
+      ],
+      "example": {
+        "en": "Do not eat anything prior to the test.",
+        "tr": "Testten önce hiçbir şey yemeyin."
+      },
+      "synonyms": [
+        "previous",
+        "earlier"
+      ],
+      "paragraphs": [],
+      "rank": 461,
+      "approved": false
+    },
+    {
+      "id": "sag-0462",
+      "band": "akademik",
+      "word": "regain",
+      "pos": "verb",
+      "meanings": [
+        "yeniden kazanmak"
+      ],
+      "patterns": [
+        {
+          "en": "regain consciousness",
+          "tr": "bilincini yeniden kazanmak"
+        },
+        {
+          "en": "regain strength",
+          "tr": "gücünü geri kazanmak"
+        }
+      ],
+      "example": {
+        "en": "It may take months to regain full strength.",
+        "tr": "Tam gücü geri kazanmak aylar sürebilir."
+      },
+      "synonyms": [
+        "recover",
+        "restore"
+      ],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 462,
+      "approved": false
+    },
+    {
+      "id": "sag-0463",
+      "band": "akademik",
+      "word": "retain",
+      "pos": "verb",
+      "meanings": [
+        "tutmak",
+        "korumak"
+      ],
+      "patterns": [
+        {
+          "en": "retain water",
+          "tr": "su tutmak"
+        },
+        {
+          "en": "retain information",
+          "tr": "bilgiyi akılda tutmak"
+        }
+      ],
+      "example": {
+        "en": "The body retains water when we eat too much salt.",
+        "tr": "Çok tuz yediğimizde vücut su tutar."
+      },
+      "synonyms": [
+        "keep",
+        "hold"
+      ],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 463,
+      "approved": false
+    },
+    {
+      "id": "sag-0464",
+      "band": "akademik",
+      "word": "sequence",
+      "pos": "noun",
+      "meanings": [
+        "sıra",
+        "dizi"
+      ],
+      "patterns": [
+        {
+          "en": "in sequence",
+          "tr": "sırayla"
+        },
+        {
+          "en": "a sequence of events",
+          "tr": "olaylar dizisi"
+        }
+      ],
+      "example": {
+        "en": "Doctors studied the sequence of events before the attack.",
+        "tr": "Doktorlar krizden önceki olaylar dizisini inceledi."
+      },
+      "synonyms": [
+        "order",
+        "series"
+      ],
+      "paragraphs": [],
+      "rank": 464,
+      "approved": false
+    },
+    {
+      "id": "sag-0465",
+      "band": "akademik",
+      "word": "transform",
+      "pos": "verb",
+      "meanings": [
+        "dönüştürmek",
+        "köklü biçimde değiştirmek"
+      ],
+      "patterns": [
+        {
+          "en": "transform into",
+          "tr": "...e dönüştürmek"
+        },
+        {
+          "en": "transform medicine",
+          "tr": "tıbbı dönüştürmek"
+        }
+      ],
+      "example": {
+        "en": "Antibiotics transformed the treatment of infections.",
+        "tr": "Antibiyotikler enfeksiyon tedavisini köklü biçimde değiştirdi."
+      },
+      "synonyms": [
+        "change",
+        "convert"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 465,
+      "approved": false
+    },
+    {
+      "id": "sag-0466",
+      "band": "akademik",
+      "word": "ethical",
+      "pos": "adjective",
+      "meanings": [
+        "etik",
+        "ahlaki"
+      ],
+      "patterns": [
+        {
+          "en": "ethical issues",
+          "tr": "etik sorunlar"
+        },
+        {
+          "en": "ethical approval",
+          "tr": "etik kurul onayı"
+        }
+      ],
+      "example": {
+        "en": "Every study needs ethical approval before it begins.",
+        "tr": "Her araştırma başlamadan önce etik kurul onayı almalıdır."
+      },
+      "synonyms": [
+        "moral"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 466,
+      "approved": false
+    },
+    {
+      "id": "sag-0467",
+      "band": "alan",
+      "word": "migraine",
+      "pos": "noun",
+      "meanings": [
+        "migren"
+      ],
+      "patterns": [
+        {
+          "en": "suffer from migraines",
+          "tr": "migreni olmak"
+        },
+        {
+          "en": "migraine attack",
+          "tr": "migren atağı"
+        }
+      ],
+      "example": {
+        "en": "Chocolate can trigger a migraine in some people.",
+        "tr": "Çikolata bazı insanlarda migreni tetikleyebilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 467,
+      "approved": false
+    },
+    {
+      "id": "sag-0468",
+      "band": "alan",
+      "word": "neurological",
+      "pos": "adjective",
+      "meanings": [
+        "nörolojik",
+        "sinir sistemiyle ilgili"
+      ],
+      "patterns": [
+        {
+          "en": "neurological disorder",
+          "tr": "nörolojik bozukluk"
+        },
+        {
+          "en": "neurological symptoms",
+          "tr": "nörolojik belirtiler"
+        }
+      ],
+      "example": {
+        "en": "Epilepsy is a common neurological disorder.",
+        "tr": "Epilepsi yaygın bir nörolojik bozukluktur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 468,
+      "approved": false
+    },
+    {
+      "id": "sag-0469",
+      "band": "alan",
+      "word": "seizure",
+      "pos": "noun",
+      "meanings": [
+        "nöbet",
+        "kriz"
+      ],
+      "patterns": [
+        {
+          "en": "have a seizure",
+          "tr": "nöbet geçirmek"
+        },
+        {
+          "en": "epileptic seizure",
+          "tr": "epilepsi nöbeti"
+        }
+      ],
+      "example": {
+        "en": "He had a seizure and fell to the floor.",
+        "tr": "Nöbet geçirip yere düştü."
+      },
+      "synonyms": [
+        "fit",
+        "convulsion"
+      ],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 469,
+      "approved": false
+    },
+    {
+      "id": "sag-0470",
+      "band": "alan",
+      "word": "epilepsy",
+      "pos": "noun",
+      "meanings": [
+        "epilepsi",
+        "sara"
+      ],
+      "patterns": [
+        {
+          "en": "people with epilepsy",
+          "tr": "epilepsi hastaları"
+        },
+        {
+          "en": "treat epilepsy",
+          "tr": "epilepsiyi tedavi etmek"
+        }
+      ],
+      "example": {
+        "en": "Most people with epilepsy lead normal lives.",
+        "tr": "Epilepsi hastalarının çoğu normal bir yaşam sürer."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p030"
+      ],
+      "rank": 470,
+      "approved": false
+    },
+    {
+      "id": "sag-0471",
+      "band": "alan",
+      "word": "paralysis",
+      "pos": "noun",
+      "meanings": [
+        "felç",
+        "kas kontrolü kaybı"
+      ],
+      "patterns": [
+        {
+          "en": "partial paralysis",
+          "tr": "kısmi felç"
+        },
+        {
+          "en": "paralysis of the face",
+          "tr": "yüz felci"
+        }
+      ],
+      "example": {
+        "en": "The stroke caused paralysis on one side of his body.",
+        "tr": "İnme vücudunun bir tarafında felce yol açtı."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 471,
+      "approved": false
+    },
+    {
+      "id": "sag-0472",
+      "band": "alan",
+      "word": "rehabilitation",
+      "pos": "noun",
+      "meanings": [
+        "rehabilitasyon",
+        "iyileştirme"
+      ],
+      "patterns": [
+        {
+          "en": "rehabilitation programme",
+          "tr": "rehabilitasyon programı"
+        },
+        {
+          "en": "physical rehabilitation",
+          "tr": "fiziksel rehabilitasyon"
+        }
+      ],
+      "example": {
+        "en": "After the accident she spent three months in rehabilitation.",
+        "tr": "Kazadan sonra üç ay rehabilitasyonda kaldı."
+      },
+      "synonyms": [
+        "recovery"
+      ],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 472,
+      "approved": false
+    },
+    {
+      "id": "sag-0473",
+      "band": "alan",
+      "word": "physiotherapy",
+      "pos": "noun",
+      "meanings": [
+        "fizik tedavi",
+        "fizyoterapi"
+      ],
+      "patterns": [
+        {
+          "en": "receive physiotherapy",
+          "tr": "fizik tedavi görmek"
+        },
+        {
+          "en": "physiotherapy sessions",
+          "tr": "fizik tedavi seansları"
+        }
+      ],
+      "example": {
+        "en": "Physiotherapy helped him to walk again.",
+        "tr": "Fizik tedavi onun yeniden yürümesine yardım etti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 473,
+      "approved": false
+    },
+    {
+      "id": "sag-0474",
+      "band": "alan",
+      "word": "melanoma",
+      "pos": "noun",
+      "meanings": [
+        "melanom",
+        "bir tür cilt kanseri"
+      ],
+      "patterns": [
+        {
+          "en": "malignant melanoma",
+          "tr": "kötü huylu melanom"
+        },
+        {
+          "en": "risk of melanoma",
+          "tr": "melanom riski"
+        }
+      ],
+      "example": {
+        "en": "Melanoma is the most dangerous type of skin cancer.",
+        "tr": "Melanom cilt kanserinin en tehlikeli türüdür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 474,
+      "approved": false
+    },
+    {
+      "id": "sag-0475",
+      "band": "alan",
+      "word": "ultraviolet",
+      "pos": "adjective",
+      "meanings": [
+        "morötesi",
+        "ultraviyole"
+      ],
+      "patterns": [
+        {
+          "en": "ultraviolet light",
+          "tr": "morötesi ışık"
+        },
+        {
+          "en": "ultraviolet radiation",
+          "tr": "morötesi ışınım"
+        }
+      ],
+      "example": {
+        "en": "Ultraviolet radiation damages the DNA in skin cells.",
+        "tr": "Morötesi ışınım deri hücrelerindeki DNA'ya zarar verir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 475,
+      "approved": false
+    },
+    {
+      "id": "sag-0476",
+      "band": "alan",
+      "word": "sunscreen",
+      "pos": "noun",
+      "meanings": [
+        "güneş kremi"
+      ],
+      "patterns": [
+        {
+          "en": "apply sunscreen",
+          "tr": "güneş kremi sürmek"
+        },
+        {
+          "en": "high-factor sunscreen",
+          "tr": "yüksek faktörlü güneş kremi"
+        }
+      ],
+      "example": {
+        "en": "Apply sunscreen every two hours on the beach.",
+        "tr": "Plajda iki saatte bir güneş kremi sürün."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 476,
+      "approved": false
+    },
+    {
+      "id": "sag-0477",
+      "band": "alan",
+      "word": "dermatologist",
+      "pos": "noun",
+      "meanings": [
+        "dermatolog",
+        "cildiye uzmanı"
+      ],
+      "patterns": [
+        {
+          "en": "see a dermatologist",
+          "tr": "dermatoloğa görünmek"
+        },
+        {
+          "en": "referred to a dermatologist",
+          "tr": "dermatoloğa yönlendirilmek"
+        }
+      ],
+      "example": {
+        "en": "A dermatologist checked the spots on his back.",
+        "tr": "Bir dermatolog sırtındaki lekeleri kontrol etti."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 477,
+      "approved": false
+    },
+    {
+      "id": "sag-0478",
+      "band": "alan",
+      "word": "thyroid",
+      "pos": "noun",
+      "meanings": [
+        "tiroit bezi"
+      ],
+      "patterns": [
+        {
+          "en": "thyroid gland",
+          "tr": "tiroit bezi"
+        },
+        {
+          "en": "thyroid problems",
+          "tr": "tiroit sorunları"
+        }
+      ],
+      "example": {
+        "en": "The thyroid controls how fast the body uses energy.",
+        "tr": "Tiroit, vücudun enerjiyi ne hızla kullandığını denetler."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 478,
+      "approved": false
+    },
+    {
+      "id": "sag-0479",
+      "band": "alan",
+      "word": "gland",
+      "pos": "noun",
+      "meanings": [
+        "bez",
+        "salgı bezi"
+      ],
+      "patterns": [
+        {
+          "en": "sweat gland",
+          "tr": "ter bezi"
+        },
+        {
+          "en": "swollen glands",
+          "tr": "şişmiş bezler"
+        }
+      ],
+      "example": {
+        "en": "The pituitary gland is located at the base of the brain.",
+        "tr": "Hipofiz bezi beynin tabanında yer alır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 479,
+      "approved": false
+    },
+    {
+      "id": "sag-0480",
+      "band": "alan",
+      "word": "secrete",
+      "pos": "verb",
+      "meanings": [
+        "salgılamak"
+      ],
+      "patterns": [
+        {
+          "en": "secrete hormones",
+          "tr": "hormon salgılamak"
+        },
+        {
+          "en": "secreted by",
+          "tr": "...tarafından salgılanan"
+        }
+      ],
+      "example": {
+        "en": "The pancreas secretes insulin.",
+        "tr": "Pankreas insülin salgılar."
+      },
+      "synonyms": [
+        "produce",
+        "release"
+      ],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 480,
+      "approved": false
+    },
+    {
+      "id": "sag-0481",
+      "band": "alan",
+      "word": "endocrine",
+      "pos": "adjective",
+      "meanings": [
+        "endokrin",
+        "iç salgı"
+      ],
+      "patterns": [
+        {
+          "en": "endocrine system",
+          "tr": "endokrin sistem"
+        },
+        {
+          "en": "endocrine disorder",
+          "tr": "endokrin bozukluk"
+        }
+      ],
+      "example": {
+        "en": "The endocrine system uses hormones to send messages.",
+        "tr": "Endokrin sistem mesaj göndermek için hormonları kullanır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 481,
+      "approved": false
+    },
+    {
+      "id": "sag-0482",
+      "band": "alan",
+      "word": "transfusion",
+      "pos": "noun",
+      "meanings": [
+        "kan nakli",
+        "transfüzyon"
+      ],
+      "patterns": [
+        {
+          "en": "blood transfusion",
+          "tr": "kan nakli"
+        },
+        {
+          "en": "receive a transfusion",
+          "tr": "kan nakli yapılmak"
+        }
+      ],
+      "example": {
+        "en": "After the accident she needed a blood transfusion.",
+        "tr": "Kazadan sonra kan nakline ihtiyaç duydu."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 482,
+      "approved": false
+    },
+    {
+      "id": "sag-0483",
+      "band": "alan",
+      "word": "plasma",
+      "pos": "noun",
+      "meanings": [
+        "plazma"
+      ],
+      "patterns": [
+        {
+          "en": "blood plasma",
+          "tr": "kan plazması"
+        },
+        {
+          "en": "plasma donation",
+          "tr": "plazma bağışı"
+        }
+      ],
+      "example": {
+        "en": "Plasma is the liquid part of the blood.",
+        "tr": "Plazma kanın sıvı kısmıdır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 483,
+      "approved": false
+    },
+    {
+      "id": "sag-0484",
+      "band": "alan",
+      "word": "platelet",
+      "pos": "noun",
+      "meanings": [
+        "trombosit",
+        "kan pulcuğu"
+      ],
+      "patterns": [
+        {
+          "en": "platelet count",
+          "tr": "trombosit sayısı"
+        },
+        {
+          "en": "low platelets",
+          "tr": "düşük trombosit"
+        }
+      ],
+      "example": {
+        "en": "Platelets help the blood to clot.",
+        "tr": "Trombositler kanın pıhtılaşmasına yardım eder."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 484,
+      "approved": false
+    },
+    {
+      "id": "sag-0485",
+      "band": "alan",
+      "word": "haemoglobin",
+      "pos": "noun",
+      "meanings": [
+        "hemoglobin"
+      ],
+      "patterns": [
+        {
+          "en": "haemoglobin level",
+          "tr": "hemoglobin düzeyi"
+        },
+        {
+          "en": "low haemoglobin",
+          "tr": "düşük hemoglobin"
+        }
+      ],
+      "example": {
+        "en": "Haemoglobin carries oxygen in red blood cells.",
+        "tr": "Hemoglobin kırmızı kan hücrelerinde oksijen taşır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 485,
+      "approved": false
+    },
+    {
+      "id": "sag-0486",
+      "band": "alan",
+      "word": "clot",
+      "pos": "noun",
+      "meanings": [
+        "pıhtı"
+      ],
+      "patterns": [
+        {
+          "en": "blood clot",
+          "tr": "kan pıhtısı"
+        },
+        {
+          "en": "form a clot",
+          "tr": "pıhtı oluşturmak"
+        }
+      ],
+      "example": {
+        "en": "A blood clot in the brain can cause a stroke.",
+        "tr": "Beyindeki bir kan pıhtısı inmeye yol açabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 486,
+      "approved": false
+    },
+    {
+      "id": "sag-0487",
+      "band": "alan",
+      "word": "leukaemia",
+      "pos": "noun",
+      "meanings": [
+        "lösemi",
+        "kan kanseri"
+      ],
+      "patterns": [
+        {
+          "en": "childhood leukaemia",
+          "tr": "çocukluk çağı lösemisi"
+        },
+        {
+          "en": "acute leukaemia",
+          "tr": "akut lösemi"
+        }
+      ],
+      "example": {
+        "en": "Leukaemia is the most common cancer in children.",
+        "tr": "Lösemi çocuklarda en sık görülen kanserdir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p034"
+      ],
+      "rank": 487,
+      "approved": false
+    },
+    {
+      "id": "sag-0488",
+      "band": "alan",
+      "word": "randomised",
+      "pos": "adjective",
+      "meanings": [
+        "randomize",
+        "rastgele dağıtılmış"
+      ],
+      "patterns": [
+        {
+          "en": "randomised controlled trial",
+          "tr": "randomize kontrollü deneme"
+        },
+        {
+          "en": "randomised study",
+          "tr": "randomize araştırma"
+        }
+      ],
+      "example": {
+        "en": "A randomised trial is the best way to test a drug.",
+        "tr": "Randomize bir deneme bir ilacı test etmenin en iyi yoludur."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 488,
+      "approved": false
+    },
+    {
+      "id": "sag-0489",
+      "band": "alan",
+      "word": "double-blind",
+      "pos": "adjective",
+      "meanings": [
+        "çift kör"
+      ],
+      "patterns": [
+        {
+          "en": "double-blind trial",
+          "tr": "çift kör deneme"
+        },
+        {
+          "en": "double-blind study",
+          "tr": "çift kör araştırma"
+        }
+      ],
+      "example": {
+        "en": "In a double-blind study, neither doctors nor patients know who gets the drug.",
+        "tr": "Çift kör bir araştırmada ne doktorlar ne de hastalar ilacı kimin aldığını bilir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 489,
+      "approved": false
+    },
+    {
+      "id": "sag-0490",
+      "band": "alan",
+      "word": "protocol",
+      "pos": "noun",
+      "meanings": [
+        "protokol",
+        "uygulama planı"
+      ],
+      "patterns": [
+        {
+          "en": "study protocol",
+          "tr": "araştırma protokolü"
+        },
+        {
+          "en": "treatment protocol",
+          "tr": "tedavi protokolü"
+        }
+      ],
+      "example": {
+        "en": "The nurses followed a strict protocol.",
+        "tr": "Hemşireler sıkı bir protokol izledi."
+      },
+      "synonyms": [
+        "procedure",
+        "guidelines"
+      ],
+      "paragraphs": [
+        "sag-p035"
+      ],
+      "rank": 490,
+      "approved": false
+    },
+    {
+      "id": "sag-0491",
+      "band": "alan",
+      "word": "neurologist",
+      "pos": "noun",
+      "meanings": [
+        "nörolog"
+      ],
+      "patterns": [
+        {
+          "en": "see a neurologist",
+          "tr": "nöroloğa görünmek"
+        },
+        {
+          "en": "consultant neurologist",
+          "tr": "uzman nörolog"
+        }
+      ],
+      "example": {
+        "en": "The neurologist ordered a brain scan.",
+        "tr": "Nörolog bir beyin taraması istedi."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 491,
+      "approved": false
+    },
+    {
+      "id": "sag-0492",
+      "band": "alan",
+      "word": "myopia",
+      "pos": "noun",
+      "meanings": [
+        "miyopi",
+        "uzağı görememe"
+      ],
+      "patterns": [
+        {
+          "en": "childhood myopia",
+          "tr": "çocukluk çağı miyopisi"
+        },
+        {
+          "en": "correct myopia",
+          "tr": "miyopiyi düzeltmek"
+        }
+      ],
+      "example": {
+        "en": "Myopia is becoming more common among children.",
+        "tr": "Miyopi çocuklar arasında giderek yaygınlaşıyor."
+      },
+      "synonyms": [
+        "short-sightedness"
+      ],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 492,
+      "approved": false
+    },
+    {
+      "id": "sag-0493",
+      "band": "alan",
+      "word": "spinal",
+      "pos": "adjective",
+      "meanings": [
+        "omurilikle ilgili",
+        "omurga"
+      ],
+      "patterns": [
+        {
+          "en": "spinal cord",
+          "tr": "omurilik"
+        },
+        {
+          "en": "spinal injury",
+          "tr": "omurilik yaralanması"
+        }
+      ],
+      "example": {
+        "en": "A spinal injury can lead to paralysis.",
+        "tr": "Omurilik yaralanması felce yol açabilir."
+      },
+      "synonyms": [],
+      "paragraphs": [],
+      "rank": 493,
+      "approved": false
+    },
+    {
+      "id": "sag-0494",
+      "band": "alan",
+      "word": "cerebral",
+      "pos": "adjective",
+      "meanings": [
+        "beyinle ilgili",
+        "serebral"
+      ],
+      "patterns": [
+        {
+          "en": "cerebral haemorrhage",
+          "tr": "beyin kanaması"
+        },
+        {
+          "en": "cerebral palsy",
+          "tr": "serebral palsi"
+        }
+      ],
+      "example": {
+        "en": "Cerebral blood flow falls during a stroke.",
+        "tr": "İnme sırasında beyindeki kan akışı azalır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 494,
+      "approved": false
+    },
+    {
+      "id": "sag-0495",
+      "band": "alan",
+      "word": "haemorrhage",
+      "pos": "noun",
+      "meanings": [
+        "kanama"
+      ],
+      "patterns": [
+        {
+          "en": "brain haemorrhage",
+          "tr": "beyin kanaması"
+        },
+        {
+          "en": "internal haemorrhage",
+          "tr": "iç kanama"
+        }
+      ],
+      "example": {
+        "en": "A haemorrhage occurs when a blood vessel bursts.",
+        "tr": "Kanama bir kan damarı patladığında olur."
+      },
+      "synonyms": [
+        "bleeding"
+      ],
+      "paragraphs": [
+        "sag-p031"
+      ],
+      "rank": 495,
+      "approved": false
+    },
+    {
+      "id": "sag-0496",
+      "band": "alan",
+      "word": "metabolic",
+      "pos": "adjective",
+      "meanings": [
+        "metabolik",
+        "metabolizmayla ilgili"
+      ],
+      "patterns": [
+        {
+          "en": "metabolic rate",
+          "tr": "metabolizma hızı"
+        },
+        {
+          "en": "metabolic disorder",
+          "tr": "metabolik bozukluk"
+        }
+      ],
+      "example": {
+        "en": "Muscle tissue increases your metabolic rate.",
+        "tr": "Kas dokusu metabolizma hızınızı artırır."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p033"
+      ],
+      "rank": 496,
+      "approved": false
+    },
+    {
+      "id": "sag-0497",
+      "band": "alan",
+      "word": "aura",
+      "pos": "noun",
+      "meanings": [
+        "aura",
+        "migren öncesi belirti"
+      ],
+      "patterns": [
+        {
+          "en": "migraine with aura",
+          "tr": "auralı migren"
+        },
+        {
+          "en": "visual aura",
+          "tr": "görsel aura"
+        }
+      ],
+      "example": {
+        "en": "Some patients see flashing lights during an aura.",
+        "tr": "Bazı hastalar aura sırasında yanıp sönen ışıklar görür."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p029"
+      ],
+      "rank": 497,
+      "approved": false
+    },
+    {
+      "id": "sag-0498",
+      "band": "alan",
+      "word": "mole",
+      "pos": "noun",
+      "meanings": [
+        "ben"
+      ],
+      "patterns": [
+        {
+          "en": "check your moles",
+          "tr": "benlerinizi kontrol etmek"
+        },
+        {
+          "en": "a new mole",
+          "tr": "yeni bir ben"
+        }
+      ],
+      "example": {
+        "en": "See a doctor if a mole changes shape.",
+        "tr": "Bir benin şekli değişirse doktora görünün."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 498,
+      "approved": false
+    },
+    {
+      "id": "sag-0499",
+      "band": "alan",
+      "word": "pigment",
+      "pos": "noun",
+      "meanings": [
+        "pigment",
+        "renk maddesi"
+      ],
+      "patterns": [
+        {
+          "en": "skin pigment",
+          "tr": "deri pigmenti"
+        },
+        {
+          "en": "pigment cells",
+          "tr": "pigment hücreleri"
+        }
+      ],
+      "example": {
+        "en": "Melanin is the pigment that gives skin its colour.",
+        "tr": "Melanin cilde rengini veren pigmenttir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p032"
+      ],
+      "rank": 499,
+      "approved": false
+    },
+    {
+      "id": "sag-0500",
+      "band": "alan",
+      "word": "obese",
+      "pos": "adjective",
+      "meanings": [
+        "obez",
+        "aşırı şişman"
+      ],
+      "patterns": [
+        {
+          "en": "clinically obese",
+          "tr": "klinik olarak obez"
+        },
+        {
+          "en": "obese adults",
+          "tr": "obez yetişkinler"
+        }
+      ],
+      "example": {
+        "en": "Obese patients have a higher risk of diabetes.",
+        "tr": "Obez hastaların diyabet riski daha yüksektir."
+      },
+      "synonyms": [],
+      "paragraphs": [
+        "sag-p036"
+      ],
+      "rank": 500,
       "approved": false
     }
   ],
@@ -15058,6 +18145,714 @@
         "sag-p028-q3"
       ],
       "approved": false
+    },
+    {
+      "id": "sag-p029",
+      "order": 29,
+      "title": "More than a headache: understanding migraine",
+      "sentences": [
+        {
+          "en": "A migraine is not simply a bad headache but a neurological condition that can last for up to three days.",
+          "tr": "Migren basit bir baş ağrısı değil, üç güne kadar sürebilen nörolojik bir hastalıktır."
+        },
+        {
+          "en": "In about a third of patients, the pain is preceded by an aura, such as flashing lights or difficulty speaking.",
+          "tr": "Hastaların yaklaşık üçte birinde ağrıdan önce yanıp sönen ışıklar ya da konuşma güçlüğü gibi bir aura görülür."
+        },
+        {
+          "en": "During an attack, many people are very sensitive to light and noise, so they lie down in a dark room.",
+          "tr": "Atak sırasında birçok kişi ışığa ve gürültüye karşı çok duyarlıdır; bu yüzden karanlık bir odada uzanırlar."
+        },
+        {
+          "en": "The duration and intensity of attacks fluctuate, and common triggers include stress and being deprived of sleep.",
+          "tr": "Atakların süresi ve şiddeti dalgalanır; yaygın tetikleyiciler arasında stres ve uykusuz kalmak vardır."
+        },
+        {
+          "en": "A neurologist can recommend drugs that reduce the number of attacks.",
+          "tr": "Bir nörolog atak sayısını azaltan ilaçlar önerebilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0467",
+          "form": "migraine"
+        },
+        {
+          "word": "sag-0402",
+          "form": "headache"
+        },
+        {
+          "word": "sag-0468",
+          "form": "neurological"
+        },
+        {
+          "word": "sag-0460",
+          "form": "preceded"
+        },
+        {
+          "word": "sag-0497",
+          "form": "aura"
+        },
+        {
+          "word": "sag-0410",
+          "form": "light"
+        },
+        {
+          "word": "sag-0429",
+          "form": "noise"
+        },
+        {
+          "word": "sag-0430",
+          "form": "dark"
+        },
+        {
+          "word": "sag-0451",
+          "form": "duration"
+        },
+        {
+          "word": "sag-0455",
+          "form": "intensity"
+        },
+        {
+          "word": "sag-0453",
+          "form": "fluctuate"
+        },
+        {
+          "word": "sag-0240",
+          "form": "triggers"
+        },
+        {
+          "word": "sag-0449",
+          "form": "deprived"
+        },
+        {
+          "word": "sag-0491",
+          "form": "neurologist"
+        }
+      ],
+      "questions": [
+        "sag-p029-q1",
+        "sag-p029-q2",
+        "sag-p029-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p030",
+      "order": 30,
+      "title": "Living with epilepsy",
+      "sentences": [
+        {
+          "en": "Epilepsy is a condition in which sudden bursts of electrical activity in the brain cause seizures.",
+          "tr": "Epilepsi, beyindeki ani elektriksel boşalmaların nöbetlere yol açtığı bir hastalıktır."
+        },
+        {
+          "en": "During a seizure, a person may lose consciousness and be unable to move normally for a few minutes.",
+          "tr": "Nöbet sırasında kişi bilincini kaybedebilir ve birkaç dakika normal hareket edemeyebilir."
+        },
+        {
+          "en": "In some patients, flashing bright lights can induce an attack, but in many cases the cause is not known.",
+          "tr": "Bazı hastalarda yanıp sönen parlak ışıklar bir atağa neden olabilir, ancak birçok vakada neden bilinmez."
+        },
+        {
+          "en": "Most seizures cease on their own, and people regain full awareness shortly afterwards.",
+          "tr": "Nöbetlerin çoğu kendiliğinden durur ve kişiler kısa süre sonra tam farkındalığa yeniden kavuşur."
+        },
+        {
+          "en": "With the right medication, about two thirds of patients have no further seizures, and they can drive, work and live active lives.",
+          "tr": "Doğru ilaçla hastaların yaklaşık üçte ikisi bir daha nöbet geçirmez; araba kullanabilir, çalışabilir ve aktif bir yaşam sürebilirler."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0470",
+          "form": "Epilepsy"
+        },
+        {
+          "word": "sag-0102",
+          "form": "brain"
+        },
+        {
+          "word": "sag-0469",
+          "form": "seizures"
+        },
+        {
+          "word": "sag-0416",
+          "form": "move"
+        },
+        {
+          "word": "sag-0428",
+          "form": "bright"
+        },
+        {
+          "word": "sag-0454",
+          "form": "induce"
+        },
+        {
+          "word": "sag-0446",
+          "form": "cease"
+        },
+        {
+          "word": "sag-0462",
+          "form": "regain"
+        },
+        {
+          "word": "sag-0186",
+          "form": "medication"
+        },
+        {
+          "word": "sag-0423",
+          "form": "active"
+        },
+        {
+          "word": "sag-0320",
+          "form": "lose"
+        }
+      ],
+      "questions": [
+        "sag-p030-q1",
+        "sag-p030-q2",
+        "sag-p030-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p031",
+      "order": 31,
+      "title": "Recovering after a stroke",
+      "sentences": [
+        {
+          "en": "A stroke happens when a clot blocks an artery in the brain or when a cerebral blood vessel bursts and causes a haemorrhage.",
+          "tr": "İnme, bir pıhtı beyindeki bir atardamarı tıkadığında ya da beyindeki bir damar patlayıp kanamaya yol açtığında olur."
+        },
+        {
+          "en": "Either way, part of the brain is deprived of oxygen, and survivors often suffer paralysis of an arm or a leg.",
+          "tr": "Her iki durumda da beynin bir bölümü oksijensiz kalır ve hayatta kalanlarda çoğu zaman bir kolda ya da bacakta felç görülür."
+        },
+        {
+          "en": "Early intervention is essential, because the brain has a remarkable capacity to reorganise itself.",
+          "tr": "Erken müdahale çok önemlidir, çünkü beynin kendini yeniden düzenleme konusunda dikkat çekici bir yeteneği vardır."
+        },
+        {
+          "en": "Rehabilitation usually begins within days and includes physiotherapy to help patients walk again.",
+          "tr": "Rehabilitasyon genellikle birkaç gün içinde başlar ve hastaların yeniden yürümesine yardım eden fizik tedaviyi içerir."
+        },
+        {
+          "en": "Regular practice can accelerate recovery, although some people take years to regain their former strength.",
+          "tr": "Düzenli çalışma iyileşmeyi hızlandırabilir, ancak bazı kişilerin eski güçlerine kavuşması yıllar sürer."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0191",
+          "form": "stroke"
+        },
+        {
+          "word": "sag-0486",
+          "form": "clot"
+        },
+        {
+          "word": "sag-0192",
+          "form": "artery"
+        },
+        {
+          "word": "sag-0494",
+          "form": "cerebral"
+        },
+        {
+          "word": "sag-0495",
+          "form": "haemorrhage"
+        },
+        {
+          "word": "sag-0449",
+          "form": "deprived"
+        },
+        {
+          "word": "sag-0471",
+          "form": "paralysis"
+        },
+        {
+          "word": "sag-0404",
+          "form": "arm"
+        },
+        {
+          "word": "sag-0405",
+          "form": "leg"
+        },
+        {
+          "word": "sag-0456",
+          "form": "intervention"
+        },
+        {
+          "word": "sag-0445",
+          "form": "capacity"
+        },
+        {
+          "word": "sag-0472",
+          "form": "Rehabilitation"
+        },
+        {
+          "word": "sag-0473",
+          "form": "physiotherapy"
+        },
+        {
+          "word": "sag-0414",
+          "form": "walk"
+        },
+        {
+          "word": "sag-0443",
+          "form": "accelerate"
+        }
+      ],
+      "questions": [
+        "sag-p031-q1",
+        "sag-p031-q2",
+        "sag-p031-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p032",
+      "order": 32,
+      "title": "Sun, skin and melanoma",
+      "sentences": [
+        {
+          "en": "Exposure to ultraviolet radiation from the sun is the main cause of skin cancer.",
+          "tr": "Güneşten gelen morötesi ışınıma maruz kalmak cilt kanserinin başlıca nedenidir."
+        },
+        {
+          "en": "Melanoma, the most dangerous form, develops in the cells that produce the pigment melanin.",
+          "tr": "En tehlikeli türü olan melanom, melanin pigmentini üreten hücrelerde gelişir."
+        },
+        {
+          "en": "People with fair skin and many moles are at greater risk, and the damage accumulates over a lifetime.",
+          "tr": "Açık tenli ve çok beni olan kişiler daha büyük risk altındadır ve hasar ömür boyu birikir."
+        },
+        {
+          "en": "To minimise the risk, experts advise wearing sunscreen and avoiding the hot midday sun.",
+          "tr": "Riski en aza indirmek için uzmanlar güneş kremi sürmeyi ve öğle saatlerindeki sıcak güneşten kaçınmayı önerir."
+        },
+        {
+          "en": "Anyone who notices a mole that changes in size or colour should see a dermatologist, since melanoma can be cured if it is found early.",
+          "tr": "Boyutu ya da rengi değişen bir ben fark eden herkes bir dermatoloğa görünmelidir, çünkü melanom erken bulunursa tedavi edilebilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0062",
+          "form": "Exposure"
+        },
+        {
+          "word": "sag-0475",
+          "form": "ultraviolet"
+        },
+        {
+          "word": "sag-0409",
+          "form": "sun"
+        },
+        {
+          "word": "sag-0104",
+          "form": "skin"
+        },
+        {
+          "word": "sag-0474",
+          "form": "Melanoma"
+        },
+        {
+          "word": "sag-0499",
+          "form": "pigment"
+        },
+        {
+          "word": "sag-0498",
+          "form": "moles"
+        },
+        {
+          "word": "sag-0247",
+          "form": "accumulates"
+        },
+        {
+          "word": "sag-0458",
+          "form": "minimise"
+        },
+        {
+          "word": "sag-0476",
+          "form": "sunscreen"
+        },
+        {
+          "word": "sag-0418",
+          "form": "hot"
+        },
+        {
+          "word": "sag-0477",
+          "form": "dermatologist"
+        },
+        {
+          "word": "sag-0109",
+          "form": "cured"
+        }
+      ],
+      "questions": [
+        "sag-p032-q1",
+        "sag-p032-q2",
+        "sag-p032-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p033",
+      "order": 33,
+      "title": "The thyroid: a small gland with a big role",
+      "sentences": [
+        {
+          "en": "The thyroid is a small gland in the neck that forms part of the endocrine system.",
+          "tr": "Tiroit, boyunda bulunan ve endokrin sistemin parçası olan küçük bir bezdir."
+        },
+        {
+          "en": "It secretes hormones that set the metabolic rate, that is, how fast the body uses energy.",
+          "tr": "Metabolizma hızını, yani vücudun enerjiyi ne hızla kullandığını belirleyen hormonlar salgılar."
+        },
+        {
+          "en": "When it produces too little, people often feel tired and cold and may become overweight even though they eat less.",
+          "tr": "Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha az yeseler bile kilo alabilirler."
+        },
+        {
+          "en": "When it produces too much, they tend to feel nervous, sweat heavily and lose weight.",
+          "tr": "Çok fazla ürettiğinde ise gergin hissetme, çok terleme ve kilo kaybetme eğilimi gösterirler."
+        },
+        {
+          "en": "A simple blood test can reveal the problem, and a daily tablet usually compensates for a slow thyroid, although finding the optimal dose may take time.",
+          "tr": "Basit bir kan tahlili sorunu ortaya koyabilir ve günlük bir tablet genellikle yavaş çalışan tiroidi telafi eder, ancak en uygun dozu bulmak zaman alabilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0478",
+          "form": "thyroid"
+        },
+        {
+          "word": "sag-0479",
+          "form": "gland"
+        },
+        {
+          "word": "sag-0481",
+          "form": "endocrine"
+        },
+        {
+          "word": "sag-0480",
+          "form": "secretes"
+        },
+        {
+          "word": "sag-0079",
+          "form": "hormones"
+        },
+        {
+          "word": "sag-0496",
+          "form": "metabolic"
+        },
+        {
+          "word": "sag-0215",
+          "form": "tired"
+        },
+        {
+          "word": "sag-0419",
+          "form": "cold"
+        },
+        {
+          "word": "sag-0422",
+          "form": "overweight"
+        },
+        {
+          "word": "sag-0425",
+          "form": "nervous"
+        },
+        {
+          "word": "sag-0417",
+          "form": "sweat"
+        },
+        {
+          "word": "sag-0431",
+          "form": "tablet"
+        },
+        {
+          "word": "sag-0441",
+          "form": "compensates"
+        },
+        {
+          "word": "sag-0459",
+          "form": "optimal"
+        }
+      ],
+      "questions": [
+        "sag-p033-q1",
+        "sag-p033-q2",
+        "sag-p033-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p034",
+      "order": 34,
+      "title": "Why blood donors matter",
+      "sentences": [
+        {
+          "en": "Blood comprises red cells, white cells, platelets and a yellow liquid called plasma.",
+          "tr": "Kan, kırmızı hücreler, beyaz hücreler, trombositler ve plazma denen sarı bir sıvıdan oluşur."
+        },
+        {
+          "en": "Each component has a different use: patients with leukaemia often need platelets, while accident victims may need a transfusion of red cells rich in haemoglobin.",
+          "tr": "Her bileşenin farklı bir kullanımı vardır: lösemi hastaları çoğu zaman trombosite ihtiyaç duyar; kaza kurbanları ise hemoglobinden zengin kırmızı hücre nakline gereksinim duyabilir."
+        },
+        {
+          "en": "In most countries donation is voluntary, and donors must meet several criteria, such as a minimum body weight and good general health.",
+          "tr": "Çoğu ülkede bağış gönüllülük esasına dayanır ve bağışçılar en düşük vücut ağırlığı ve iyi genel sağlık gibi çeşitli ölçütleri karşılamalıdır."
+        },
+        {
+          "en": "Because platelets can be stored for only a few days, hospitals cannot retain large supplies, so regular donors are essential.",
+          "tr": "Trombositler yalnızca birkaç gün saklanabildiği için hastaneler büyük stok tutamaz; bu yüzden düzenli bağışçılar çok önemlidir."
+        },
+        {
+          "en": "A single donation can save the lives of up to three people.",
+          "tr": "Tek bir bağış üç kişiye kadar hayat kurtarabilir."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0101",
+          "form": "Blood"
+        },
+        {
+          "word": "sag-0447",
+          "form": "comprises"
+        },
+        {
+          "word": "sag-0484",
+          "form": "platelets"
+        },
+        {
+          "word": "sag-0483",
+          "form": "plasma"
+        },
+        {
+          "word": "sag-0265",
+          "form": "component"
+        },
+        {
+          "word": "sag-0487",
+          "form": "leukaemia"
+        },
+        {
+          "word": "sag-0482",
+          "form": "transfusion"
+        },
+        {
+          "word": "sag-0485",
+          "form": "haemoglobin"
+        },
+        {
+          "word": "sag-0436",
+          "form": "voluntary"
+        },
+        {
+          "word": "sag-0374",
+          "form": "donors"
+        },
+        {
+          "word": "sag-0437",
+          "form": "criteria"
+        },
+        {
+          "word": "sag-0408",
+          "form": "body"
+        },
+        {
+          "word": "sag-0463",
+          "form": "retain"
+        },
+        {
+          "word": "sag-0067",
+          "form": "essential"
+        }
+      ],
+      "questions": [
+        "sag-p034-q1",
+        "sag-p034-q2",
+        "sag-p034-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p035",
+      "order": 35,
+      "title": "How a fair drug trial is designed",
+      "sentences": [
+        {
+          "en": "To produce valid and reliable results, a clinical trial must be deliberately designed to reduce bias.",
+          "tr": "Geçerli ve güvenilir sonuçlar elde etmek için bir klinik araştırma yanlılığı azaltacak biçimde bilinçli olarak tasarlanmalıdır."
+        },
+        {
+          "en": "In a randomised trial, a computer assigns each participant to either the new drug or a placebo.",
+          "tr": "Randomize bir araştırmada bir bilgisayar her katılımcıyı ya yeni ilaca ya da plaseboya atar."
+        },
+        {
+          "en": "If the study is also double-blind, neither the patients nor the doctors know who is receiving which treatment.",
+          "tr": "Araştırma aynı zamanda çift kör ise ne hastalar ne de doktorlar kimin hangi tedaviyi aldığını bilir."
+        },
+        {
+          "en": "Every step is described in advance in a written protocol, and an ethical committee must approve it.",
+          "tr": "Her adım önceden yazılı bir protokolde tanımlanır ve bir etik kurulun bunu onaylaması gerekir."
+        },
+        {
+          "en": "Participants also give explicit consent after they have been told about the possible risks.",
+          "tr": "Katılımcılar da olası riskler hakkında bilgilendirildikten sonra açık onam verir."
+        },
+        {
+          "en": "This method has transformed medicine over the last seventy years.",
+          "tr": "Bu yöntem son yetmiş yılda tıbbı köklü biçimde değiştirdi."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0439",
+          "form": "valid"
+        },
+        {
+          "word": "sag-0440",
+          "form": "reliable"
+        },
+        {
+          "word": "sag-0184",
+          "form": "trial"
+        },
+        {
+          "word": "sag-0448",
+          "form": "deliberately"
+        },
+        {
+          "word": "sag-0435",
+          "form": "bias"
+        },
+        {
+          "word": "sag-0488",
+          "form": "randomised"
+        },
+        {
+          "word": "sag-0438",
+          "form": "assigns"
+        },
+        {
+          "word": "sag-0164",
+          "form": "participant"
+        },
+        {
+          "word": "sag-0096",
+          "form": "placebo"
+        },
+        {
+          "word": "sag-0489",
+          "form": "double-blind"
+        },
+        {
+          "word": "sag-0490",
+          "form": "protocol"
+        },
+        {
+          "word": "sag-0466",
+          "form": "ethical"
+        },
+        {
+          "word": "sag-0452",
+          "form": "explicit"
+        },
+        {
+          "word": "sag-0434",
+          "form": "consent"
+        },
+        {
+          "word": "sag-0465",
+          "form": "transformed"
+        }
+      ],
+      "questions": [
+        "sag-p035-q1",
+        "sag-p035-q2",
+        "sag-p035-q3"
+      ],
+      "approved": false
+    },
+    {
+      "id": "sag-p036",
+      "order": 36,
+      "title": "Screens, sitting and children's eyes",
+      "sentences": [
+        {
+          "en": "Children today spend far more time in front of a screen than their parents did.",
+          "tr": "Bugünün çocukları ekran karşısında ebeveynlerinin geçirdiğinden çok daha fazla zaman geçiriyor."
+        },
+        {
+          "en": "Doctors anticipate that half of the world's population will have myopia by 2050, and close work combined with little time outdoors appears to be one reason.",
+          "tr": "Doktorlar 2050'ye kadar dünya nüfusunun yarısının miyop olacağını öngörüyor; yakın mesafede çalışma ile dışarıda az zaman geçirmenin birleşimi nedenlerden biri gibi görünüyor."
+        },
+        {
+          "en": "Children who sit for hours are also less active, and a growing number are becoming obese.",
+          "tr": "Saatlerce oturan çocuklar ayrıca daha az hareket ediyor ve giderek artan sayıda çocuk obez oluyor."
+        },
+        {
+          "en": "Few parents understand the magnitude of these risks.",
+          "tr": "Pek az ebeveyn bu risklerin boyutunu kavrıyor."
+        },
+        {
+          "en": "Experts therefore recommend at least two hours of outdoor play every day and a break from the screen every twenty minutes.",
+          "tr": "Bu yüzden uzmanlar her gün en az iki saat açık havada oyun ve yirmi dakikada bir ekrana ara verilmesini öneriyor."
+        }
+      ],
+      "targets": [
+        {
+          "word": "sag-0412",
+          "form": "Children"
+        },
+        {
+          "word": "sag-0411",
+          "form": "screen"
+        },
+        {
+          "word": "sag-0413",
+          "form": "parents"
+        },
+        {
+          "word": "sag-0442",
+          "form": "anticipate"
+        },
+        {
+          "word": "sag-0492",
+          "form": "myopia"
+        },
+        {
+          "word": "sag-0415",
+          "form": "sit"
+        },
+        {
+          "word": "sag-0423",
+          "form": "active"
+        },
+        {
+          "word": "sag-0500",
+          "form": "obese"
+        },
+        {
+          "word": "sag-0457",
+          "form": "magnitude"
+        },
+        {
+          "word": "sag-0133",
+          "form": "recommend"
+        }
+      ],
+      "questions": [
+        "sag-p036-q1",
+        "sag-p036-q2",
+        "sag-p036-q3"
+      ],
+      "approved": false
     }
   ],
   "questions": [
@@ -16432,6 +20227,398 @@
       "explanation": "'modify the dose' dozu ayarlamak, değiştirmek demektir.",
       "approved": false,
       "word": "sag-0353"
+    },
+    {
+      "id": "sag-p029-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p029",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Migraine cannot be treated.",
+        "Migraine is a neurological condition with typical symptoms and triggers.",
+        "Migraine is just a normal headache.",
+        "Every migraine is preceded by an aura.",
+        "Noise has no effect on migraine."
+      ],
+      "answer": 1,
+      "explanation": "Metin migrenin tipik belirtileri ve tetikleyicileri olan nörolojik bir hastalık olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p029-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p029",
+      "text": "It can be inferred from the passage that a person who often has migraines ___.",
+      "options": [
+        "has attacks of the same length every time",
+        "should spend more time in bright light",
+        "may benefit from getting enough sleep",
+        "never needs to see a doctor",
+        "always sees flashing lights"
+      ],
+      "answer": 2,
+      "explanation": "Uykusuz kalmak yaygın bir tetikleyicidir; yeterli uyku atakları azaltabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p029-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p029",
+      "text": "The word 'fluctuate' in the passage is closest in meaning to ___.",
+      "options": [
+        "remain stable",
+        "disappear",
+        "improve",
+        "vary",
+        "double"
+      ],
+      "answer": 3,
+      "explanation": "'The duration and intensity of attacks fluctuate' süre ve şiddetin değişkenlik gösterdiğini anlatır.",
+      "approved": false,
+      "word": "sag-0453"
+    },
+    {
+      "id": "sag-p030-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p030",
+      "text": "The passage mainly describes ___.",
+      "options": [
+        "why all seizures are dangerous",
+        "the history of brain research",
+        "how to stop a seizure with bright lights",
+        "why people with epilepsy cannot work",
+        "what epilepsy is and how most patients can live normal lives with treatment"
+      ],
+      "answer": 4,
+      "explanation": "Metin epilepsinin ne olduğunu ve tedaviyle hastaların çoğunun normal yaşayabildiğini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p030-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p030",
+      "text": "It can be inferred from the passage that people with epilepsy ___.",
+      "options": [
+        "are not allowed to have jobs",
+        "never regain consciousness after a seizure",
+        "may need to avoid flashing lights",
+        "always know what causes their seizures",
+        "cannot take medication"
+      ],
+      "answer": 2,
+      "explanation": "Yanıp sönen parlak ışıklar bazı hastalarda atağı tetikleyebilir; bu yüzden bunlardan kaçınmaları gerekebilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p030-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p030",
+      "text": "The word 'cease' in the passage is closest in meaning to ___.",
+      "options": [
+        "begin",
+        "return",
+        "stop",
+        "worsen",
+        "spread"
+      ],
+      "answer": 2,
+      "explanation": "'Most seizures cease on their own' nöbetlerin kendiliğinden durduğunu anlatır.",
+      "approved": false,
+      "word": "sag-0446"
+    },
+    {
+      "id": "sag-p031-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p031",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the structure of the arteries",
+        "how to prevent blood clots with exercise",
+        "why stroke patients never recover",
+        "why physiotherapy is dangerous after a stroke",
+        "the causes of stroke and the importance of early rehabilitation"
+      ],
+      "answer": 4,
+      "explanation": "Metin inmenin nedenlerini ve erken rehabilitasyonun önemini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p031-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p031",
+      "text": "It can be inferred from the passage that recovery after a stroke ___.",
+      "options": [
+        "is impossible if the arm is paralysed",
+        "does not require any practice",
+        "is faster without physiotherapy",
+        "depends partly on how early treatment starts",
+        "is always complete within a few days"
+      ],
+      "answer": 3,
+      "explanation": "Erken müdahale esastır; yani iyileşme kısmen tedavinin ne kadar erken başladığına bağlıdır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p031-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p031",
+      "text": "The word 'accelerate' in the passage is closest in meaning to ___.",
+      "options": [
+        "speed up",
+        "measure",
+        "follow",
+        "slow down",
+        "prevent"
+      ],
+      "answer": 0,
+      "explanation": "'accelerate recovery' iyileşmeyi hızlandırmak demektir.",
+      "approved": false,
+      "word": "sag-0443"
+    },
+    {
+      "id": "sag-p032-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p032",
+      "text": "The main purpose of the passage is to ___.",
+      "options": [
+        "explain how sun exposure causes melanoma and how the risk can be reduced",
+        "prove that sunscreen causes cancer",
+        "argue that melanoma cannot be cured",
+        "describe the colours of different moles",
+        "show that only dark skin is affected by the sun"
+      ],
+      "answer": 0,
+      "explanation": "Metin güneşin melanoma nasıl yol açtığını ve riskin nasıl azaltılabileceğini açıklar.",
+      "approved": false
+    },
+    {
+      "id": "sag-p032-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p032",
+      "text": "It can be inferred from the passage that sunburn in childhood ___.",
+      "options": [
+        "may increase the risk of skin cancer later in life",
+        "protects the skin in adulthood",
+        "is harmless if it happens rarely",
+        "has no long-term effect",
+        "reduces the number of moles"
+      ],
+      "answer": 0,
+      "explanation": "Hasar ömür boyu birikir; çocuklukta yaşanan güneş hasarı ileride riski artırabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p032-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p032",
+      "text": "The word 'minimise' in the passage is closest in meaning to ___.",
+      "options": [
+        "increase",
+        "explain",
+        "measure",
+        "ignore",
+        "reduce as much as possible"
+      ],
+      "answer": 4,
+      "explanation": "'To minimise the risk' riski en aza indirmek demektir.",
+      "approved": false,
+      "word": "sag-0458"
+    },
+    {
+      "id": "sag-p033-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p033",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "why all hormones are produced in the neck",
+        "how to lose weight by eating less",
+        "how the thyroid controls metabolism and what happens when it does not work properly",
+        "why the thyroid is the largest gland in the body",
+        "the side effects of blood tests"
+      ],
+      "answer": 2,
+      "explanation": "Metin tiroidin metabolizmayı nasıl denetlediğini ve düzgün çalışmadığında neler olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p033-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p033",
+      "text": "It can be inferred from the passage that a person who gains weight despite eating less ___.",
+      "options": [
+        "has a thyroid that produces too much hormone",
+        "does not need a blood test",
+        "may have a thyroid that produces too little hormone",
+        "sweats more than other people",
+        "has an ideal metabolic rate"
+      ],
+      "answer": 2,
+      "explanation": "Az hormon üretildiğinde kişi daha az yese bile kilo alabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p033-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p033",
+      "text": "The word 'compensates for' in the passage is closest in meaning to ___.",
+      "options": [
+        "increases",
+        "hides",
+        "tests",
+        "makes up for",
+        "causes"
+      ],
+      "answer": 3,
+      "explanation": "'a daily tablet compensates for a slow thyroid' eksik hormonu telafi ettiğini anlatır.",
+      "approved": false,
+      "word": "sag-0441"
+    },
+    {
+      "id": "sag-p034-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p034",
+      "text": "What is the main idea of the passage?",
+      "options": [
+        "Anyone can donate blood without any conditions.",
+        "Blood can be stored for many years.",
+        "Plasma is the most dangerous part of the blood.",
+        "Different parts of donated blood help different patients, so regular donors are needed.",
+        "Only accident victims need blood transfusions."
+      ],
+      "answer": 3,
+      "explanation": "Metin bağışlanan kanın farklı bileşenlerinin farklı hastalara yardım ettiğini ve düzenli bağışçıya ihtiyaç olduğunu anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p034-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p034",
+      "text": "It can be inferred from the passage that a person who weighs very little ___.",
+      "options": [
+        "may not be allowed to donate blood",
+        "must donate platelets every day",
+        "is the ideal blood donor",
+        "needs a transfusion",
+        "does not have any plasma"
+      ],
+      "answer": 0,
+      "explanation": "Bağışçılar en düşük vücut ağırlığı ölçütünü karşılamalıdır; çok zayıf biri bağış yapamayabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p034-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p034",
+      "text": "The word 'retain' in the passage is closest in meaning to ___.",
+      "options": [
+        "test",
+        "sell",
+        "keep",
+        "produce",
+        "destroy"
+      ],
+      "answer": 2,
+      "explanation": "'hospitals cannot retain large supplies' hastanelerin büyük stok tutamadığını anlatır.",
+      "approved": false,
+      "word": "sag-0463"
+    },
+    {
+      "id": "sag-p035-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p035",
+      "text": "The passage mainly explains ___.",
+      "options": [
+        "why placebos are dangerous",
+        "the methods used to make clinical trials fair and trustworthy",
+        "why consent is unnecessary in research",
+        "the history of the first antibiotic",
+        "how doctors choose which patients to treat"
+      ],
+      "answer": 1,
+      "explanation": "Metin klinik araştırmaları adil ve güvenilir kılmak için kullanılan yöntemleri açıklar.",
+      "approved": false
+    },
+    {
+      "id": "sag-p035-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p035",
+      "text": "It can be inferred from the passage that if doctors knew which patients received the new drug, ___.",
+      "options": [
+        "the protocol would be unnecessary",
+        "consent would not be needed",
+        "placebos would become more effective",
+        "the trial would be more valid",
+        "the results might be less reliable"
+      ],
+      "answer": 4,
+      "explanation": "Çift kör tasarım yanlılığı önlemek içindir; doktorlar bilirse sonuçlar daha az güvenilir olabilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p035-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p035",
+      "text": "The word 'deliberately' in the passage is closest in meaning to ___.",
+      "options": [
+        "rarely",
+        "accidentally",
+        "quickly",
+        "intentionally",
+        "cheaply"
+      ],
+      "answer": 3,
+      "explanation": "'deliberately designed' bilerek, kasıtlı olarak tasarlanmış demektir.",
+      "approved": false,
+      "word": "sag-0448"
+    },
+    {
+      "id": "sag-p036-q1",
+      "kind": "anaFikir",
+      "paragraph": "sag-p036",
+      "text": "What is the passage mainly about?",
+      "options": [
+        "the benefits of sitting for long periods",
+        "the effects of long screen time on children's eyesight and weight",
+        "how screens are manufactured",
+        "why children should not play outdoors",
+        "why myopia is becoming less common"
+      ],
+      "answer": 1,
+      "explanation": "Metin uzun ekran süresinin çocukların görme ve kilosu üzerindeki etkilerini anlatır.",
+      "approved": false
+    },
+    {
+      "id": "sag-p036-q2",
+      "kind": "cikarim",
+      "paragraph": "sag-p036",
+      "text": "It can be inferred from the passage that playing outdoors ___.",
+      "options": [
+        "makes children less active",
+        "causes myopia",
+        "has no effect on weight",
+        "may help to protect children's eyesight",
+        "should be limited to twenty minutes"
+      ],
+      "answer": 3,
+      "explanation": "Dışarıda az zaman geçirmek miyopinin nedenlerinden biridir; açık havada oyun görmeyi korumaya yardım edebilir.",
+      "approved": false
+    },
+    {
+      "id": "sag-p036-q3",
+      "kind": "baglam",
+      "paragraph": "sag-p036",
+      "text": "The word 'magnitude' in the passage is closest in meaning to ___.",
+      "options": [
+        "name",
+        "cost",
+        "size",
+        "history",
+        "cause"
+      ],
+      "answer": 2,
+      "explanation": "'the magnitude of these risks' risklerin boyutu, büyüklüğü demektir.",
+      "approved": false,
+      "word": "sag-0457"
     },
     {
       "id": "sag-0001-lv",

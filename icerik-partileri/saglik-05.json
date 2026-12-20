@@ -1,0 +1,3480 @@
+{
+ "section": "saglik",
+ "batch": "05",
+ "words": [
+  {
+   "band": "temel",
+   "word": "head",
+   "pos": "noun",
+   "meanings": [
+    "baş",
+    "kafa"
+   ],
+   "patterns": [
+    [
+     "head injury",
+     "kafa yaralanması"
+    ],
+    [
+     "from head to toe",
+     "baştan ayağa"
+    ]
+   ],
+   "example": [
+    "Wear a helmet to protect your head.",
+    "Başınızı korumak için kask takın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "headache",
+   "pos": "noun",
+   "meanings": [
+    "baş ağrısı"
+   ],
+   "patterns": [
+    [
+     "a severe headache",
+     "şiddetli baş ağrısı"
+    ],
+    [
+     "have a headache",
+     "başı ağrımak"
+    ]
+   ],
+   "example": [
+    "Lack of water can cause a headache.",
+    "Susuz kalmak baş ağrısına yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "hand",
+   "pos": "noun",
+   "meanings": [
+    "el"
+   ],
+   "patterns": [
+    [
+     "hand washing",
+     "el yıkama"
+    ],
+    [
+     "shake hands",
+     "tokalaşmak"
+    ]
+   ],
+   "example": [
+    "Hand washing is the best way to stop germs spreading.",
+    "El yıkamak mikropların yayılmasını önlemenin en iyi yoludur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "arm",
+   "pos": "noun",
+   "meanings": [
+    "kol"
+   ],
+   "patterns": [
+    [
+     "broken arm",
+     "kırık kol"
+    ],
+    [
+     "upper arm",
+     "üst kol"
+    ]
+   ],
+   "example": [
+    "The vaccine is injected into the upper arm.",
+    "Aşı üst kola yapılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "leg",
+   "pos": "noun",
+   "meanings": [
+    "bacak"
+   ],
+   "patterns": [
+    [
+     "leg pain",
+     "bacak ağrısı"
+    ],
+    [
+     "lower leg",
+     "alt bacak"
+    ]
+   ],
+   "example": [
+    "Long flights can cause swelling in the legs.",
+    "Uzun uçuşlar bacaklarda şişmeye yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "foot",
+   "pos": "noun",
+   "meanings": [
+    "ayak"
+   ],
+   "patterns": [
+    [
+     "on foot",
+     "yürüyerek"
+    ],
+    [
+     "foot care",
+     "ayak bakımı"
+    ]
+   ],
+   "example": [
+    "People with diabetes need special foot care.",
+    "Diyabetli kişilerin özel ayak bakımına ihtiyacı vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "back",
+   "pos": "noun",
+   "meanings": [
+    "sırt",
+    "bel"
+   ],
+   "patterns": [
+    [
+     "back pain",
+     "bel ağrısı"
+    ],
+    [
+     "lower back",
+     "bel bölgesi"
+    ]
+   ],
+   "example": [
+    "Sitting for hours can cause pain in the lower back.",
+    "Saatlerce oturmak bel ağrısına yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "body",
+   "pos": "noun",
+   "meanings": [
+    "vücut",
+    "beden"
+   ],
+   "patterns": [
+    [
+     "the human body",
+     "insan vücudu"
+    ],
+    [
+     "body temperature",
+     "vücut ısısı"
+    ]
+   ],
+   "example": [
+    "The human body is about 60 per cent water.",
+    "İnsan vücudunun yaklaşık yüzde 60'ı sudur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sun",
+   "pos": "noun",
+   "meanings": [
+    "güneş"
+   ],
+   "patterns": [
+    [
+     "in the sun",
+     "güneşte"
+    ],
+    [
+     "sun damage",
+     "güneş hasarı"
+    ]
+   ],
+   "example": [
+    "Avoid the sun in the middle of the day.",
+    "Günün ortasında güneşten kaçının."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "light",
+   "pos": "noun",
+   "meanings": [
+    "ışık"
+   ],
+   "patterns": [
+    [
+     "bright light",
+     "parlak ışık"
+    ],
+    [
+     "sensitive to light",
+     "ışığa duyarlı"
+    ]
+   ],
+   "example": [
+    "Bright light can make a headache worse.",
+    "Parlak ışık baş ağrısını kötüleştirebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "screen",
+   "pos": "noun",
+   "meanings": [
+    "ekran"
+   ],
+   "patterns": [
+    [
+     "screen time",
+     "ekran süresi"
+    ],
+    [
+     "computer screen",
+     "bilgisayar ekranı"
+    ]
+   ],
+   "example": [
+    "Children should limit their screen time.",
+    "Çocuklar ekran sürelerini sınırlamalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "child",
+   "pos": "noun",
+   "meanings": [
+    "çocuk"
+   ],
+   "patterns": [
+    [
+     "young children",
+     "küçük çocuklar"
+    ],
+    [
+     "child health",
+     "çocuk sağlığı"
+    ]
+   ],
+   "example": [
+    "Every child should be vaccinated against measles.",
+    "Her çocuk kızamığa karşı aşılanmalıdır."
+   ],
+   "synonyms": [
+    "kid"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "parent",
+   "pos": "noun",
+   "meanings": [
+    "ebeveyn",
+    "anne ya da baba"
+   ],
+   "patterns": [
+    [
+     "parents and children",
+     "ebeveynler ve çocuklar"
+    ],
+    [
+     "single parent",
+     "tek ebeveyn"
+    ]
+   ],
+   "example": [
+    "Parents should read the label before giving medicine.",
+    "Ebeveynler ilaç vermeden önce etiketi okumalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "walk",
+   "pos": "verb",
+   "meanings": [
+    "yürümek"
+   ],
+   "patterns": [
+    [
+     "walk to work",
+     "işe yürüyerek gitmek"
+    ],
+    [
+     "walk again",
+     "yeniden yürümek"
+    ]
+   ],
+   "example": [
+    "Walking for thirty minutes a day improves heart health.",
+    "Günde otuz dakika yürümek kalp sağlığını iyileştirir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sit",
+   "pos": "verb",
+   "meanings": [
+    "oturmak"
+   ],
+   "patterns": [
+    [
+     "sit still",
+     "kıpırdamadan oturmak"
+    ],
+    [
+     "sit for long periods",
+     "uzun süre oturmak"
+    ]
+   ],
+   "example": [
+    "People who sit for long periods have a higher risk of disease.",
+    "Uzun süre oturan kişilerin hastalık riski daha yüksektir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "move",
+   "pos": "verb",
+   "meanings": [
+    "hareket etmek",
+    "taşınmak"
+   ],
+   "patterns": [
+    [
+     "move your arm",
+     "kolunu hareket ettirmek"
+    ],
+    [
+     "difficult to move",
+     "hareket etmesi zor"
+    ]
+   ],
+   "example": [
+    "After the operation he could not move his leg.",
+    "Ameliyattan sonra bacağını hareket ettiremedi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sweat",
+   "pos": "verb",
+   "meanings": [
+    "terlemek"
+   ],
+   "patterns": [
+    [
+     "sweat heavily",
+     "çok terlemek"
+    ],
+    [
+     "night sweats",
+     "gece terlemeleri"
+    ]
+   ],
+   "example": [
+    "We sweat to keep the body cool.",
+    "Vücudu serin tutmak için terleriz."
+   ],
+   "synonyms": [
+    "perspire"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "hot",
+   "pos": "adjective",
+   "meanings": [
+    "sıcak"
+   ],
+   "patterns": [
+    [
+     "hot weather",
+     "sıcak hava"
+    ],
+    [
+     "feel hot",
+     "sıcak basmak"
+    ]
+   ],
+   "example": [
+    "Drink more water in hot weather.",
+    "Sıcak havalarda daha çok su için."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "cold",
+   "pos": "adjective",
+   "meanings": [
+    "soğuk",
+    "üşümüş"
+   ],
+   "patterns": [
+    [
+     "feel cold",
+     "üşümek"
+    ],
+    [
+     "cold hands",
+     "soğuk eller"
+    ]
+   ],
+   "example": [
+    "People with a slow thyroid often feel cold.",
+    "Tiroidi yavaş çalışan kişiler sık sık üşür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "hungry",
+   "pos": "adjective",
+   "meanings": [
+    "aç"
+   ],
+   "patterns": [
+    [
+     "feel hungry",
+     "acıkmak"
+    ],
+    [
+     "go hungry",
+     "aç kalmak"
+    ]
+   ],
+   "example": [
+    "Some drugs make patients feel hungry all the time.",
+    "Bazı ilaçlar hastaların sürekli acıkmasına yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "thirsty",
+   "pos": "adjective",
+   "meanings": [
+    "susamış"
+   ],
+   "patterns": [
+    [
+     "feel thirsty",
+     "susamak"
+    ],
+    [
+     "very thirsty",
+     "çok susamış"
+    ]
+   ],
+   "example": [
+    "Feeling thirsty all the time can be a sign of diabetes.",
+    "Sürekli susamak diyabet belirtisi olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "overweight",
+   "pos": "adjective",
+   "meanings": [
+    "fazla kilolu"
+   ],
+   "patterns": [
+    [
+     "overweight children",
+     "fazla kilolu çocuklar"
+    ],
+    [
+     "slightly overweight",
+     "biraz kilolu"
+    ]
+   ],
+   "example": [
+    "About one in three children is overweight.",
+    "Yaklaşık her üç çocuktan biri fazla kilolu."
+   ],
+   "synonyms": [
+    "heavy"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "active",
+   "pos": "adjective",
+   "meanings": [
+    "aktif",
+    "hareketli"
+   ],
+   "patterns": [
+    [
+     "physically active",
+     "fiziksel olarak aktif"
+    ],
+    [
+     "stay active",
+     "hareketli kalmak"
+    ]
+   ],
+   "example": [
+    "Staying active helps older people live independently.",
+    "Hareketli kalmak yaşlıların bağımsız yaşamasına yardım eder."
+   ],
+   "synonyms": [
+    "energetic"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "sad",
+   "pos": "adjective",
+   "meanings": [
+    "üzgün"
+   ],
+   "patterns": [
+    [
+     "feel sad",
+     "üzgün hissetmek"
+    ],
+    [
+     "sad and lonely",
+     "üzgün ve yalnız"
+    ]
+   ],
+   "example": [
+    "It is normal to feel sad after losing a loved one.",
+    "Sevilen birini kaybettikten sonra üzgün hissetmek normaldir."
+   ],
+   "synonyms": [
+    "unhappy"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "nervous",
+   "pos": "adjective",
+   "meanings": [
+    "gergin",
+    "sinirli, tedirgin"
+   ],
+   "patterns": [
+    [
+     "feel nervous",
+     "gergin hissetmek"
+    ],
+    [
+     "nervous system",
+     "sinir sistemi"
+    ]
+   ],
+   "example": [
+    "Many patients feel nervous before an operation.",
+    "Birçok hasta ameliyattan önce gergin hisseder."
+   ],
+   "synonyms": [
+    "anxious",
+    "tense"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "ache",
+   "pos": "noun",
+   "meanings": [
+    "ağrı",
+    "sızı"
+   ],
+   "patterns": [
+    [
+     "stomach ache",
+     "mide ağrısı"
+    ],
+    [
+     "aches and pains",
+     "ağrı sızı"
+    ]
+   ],
+   "example": [
+    "Flu often causes aches in the muscles.",
+    "Grip çoğu zaman kaslarda ağrıya yol açar."
+   ],
+   "synonyms": [
+    "pain"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "sore",
+   "pos": "adjective",
+   "meanings": [
+    "ağrıyan",
+    "acıyan"
+   ],
+   "patterns": [
+    [
+     "a sore throat",
+     "boğaz ağrısı"
+    ],
+    [
+     "sore muscles",
+     "ağrıyan kaslar"
+    ]
+   ],
+   "example": [
+    "My muscles are sore after yesterday's exercise.",
+    "Dünkü egzersizden sonra kaslarım ağrıyor."
+   ],
+   "synonyms": [
+    "painful"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "bright",
+   "pos": "adjective",
+   "meanings": [
+    "parlak"
+   ],
+   "patterns": [
+    [
+     "bright light",
+     "parlak ışık"
+    ],
+    [
+     "bright colours",
+     "parlak renkler"
+    ]
+   ],
+   "example": [
+    "Flashing bright lights can trigger a seizure.",
+    "Yanıp sönen parlak ışıklar bir nöbeti tetikleyebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "noise",
+   "pos": "noun",
+   "meanings": [
+    "gürültü"
+   ],
+   "patterns": [
+    [
+     "loud noise",
+     "yüksek gürültü"
+    ],
+    [
+     "noise pollution",
+     "gürültü kirliliği"
+    ]
+   ],
+   "example": [
+    "Loud noise can damage your hearing.",
+    "Yüksek gürültü işitmenize zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "dark",
+   "pos": "adjective",
+   "meanings": [
+    "karanlık",
+    "koyu"
+   ],
+   "patterns": [
+    [
+     "a dark room",
+     "karanlık bir oda"
+    ],
+    [
+     "dark skin",
+     "koyu ten"
+    ]
+   ],
+   "example": [
+    "Lie down in a dark room until the pain goes away.",
+    "Ağrı geçene kadar karanlık bir odada uzanın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tablet",
+   "pos": "noun",
+   "meanings": [
+    "tablet",
+    "hap"
+   ],
+   "patterns": [
+    [
+     "take a tablet",
+     "tablet almak"
+    ],
+    [
+     "sleeping tablets",
+     "uyku hapları"
+    ]
+   ],
+   "example": [
+    "Take one tablet three times a day.",
+    "Günde üç kez bir tablet alın."
+   ],
+   "synonyms": [
+    "pill"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "blind",
+   "pos": "adjective",
+   "meanings": [
+    "kör",
+    "görme engelli"
+   ],
+   "patterns": [
+    [
+     "go blind",
+     "kör olmak"
+    ],
+    [
+     "blind people",
+     "görme engelli kişiler"
+    ]
+   ],
+   "example": [
+    "Without treatment, glaucoma can make people go blind.",
+    "Tedavi edilmezse glokom insanları kör edebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "deaf",
+   "pos": "adjective",
+   "meanings": [
+    "sağır",
+    "işitme engelli"
+   ],
+   "patterns": [
+    [
+     "go deaf",
+     "sağır olmak"
+    ],
+    [
+     "deaf children",
+     "işitme engelli çocuklar"
+    ]
+   ],
+   "example": [
+    "Some children are born deaf.",
+    "Bazı çocuklar işitme engelli doğar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "consent",
+   "pos": "noun",
+   "meanings": [
+    "onam",
+    "izin"
+   ],
+   "patterns": [
+    [
+     "informed consent",
+     "bilgilendirilmiş onam"
+    ],
+    [
+     "give consent",
+     "onay vermek"
+    ]
+   ],
+   "example": [
+    "Doctors must obtain informed consent before surgery.",
+    "Doktorlar ameliyattan önce bilgilendirilmiş onam almak zorundadır."
+   ],
+   "synonyms": [
+    "permission",
+    "approval"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "bias",
+   "pos": "noun",
+   "meanings": [
+    "yanlılık",
+    "önyargı"
+   ],
+   "patterns": [
+    [
+     "reduce bias",
+     "yanlılığı azaltmak"
+    ],
+    [
+     "a bias towards",
+     "...e yönelik bir eğilim"
+    ]
+   ],
+   "example": [
+    "Careful design reduces bias in research.",
+    "Dikkatli bir tasarım araştırmadaki yanlılığı azaltır."
+   ],
+   "synonyms": [
+    "prejudice",
+    "distortion"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "voluntary",
+   "pos": "adjective",
+   "meanings": [
+    "gönüllü",
+    "isteğe bağlı"
+   ],
+   "patterns": [
+    [
+     "on a voluntary basis",
+     "gönüllülük esasıyla"
+    ],
+    [
+     "voluntary work",
+     "gönüllü çalışma"
+    ]
+   ],
+   "example": [
+    "Blood donation is voluntary in most countries.",
+    "Çoğu ülkede kan bağışı gönüllülük esasına dayanır."
+   ],
+   "synonyms": [
+    "optional"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "criterion",
+   "pos": "noun",
+   "meanings": [
+    "ölçüt",
+    "kriter"
+   ],
+   "patterns": [
+    [
+     "meet the criteria",
+     "ölçütleri karşılamak"
+    ],
+    [
+     "diagnostic criteria",
+     "tanı ölçütleri"
+    ]
+   ],
+   "example": [
+    "Age is an important criterion for this treatment.",
+    "Yaş bu tedavi için önemli bir ölçüttür."
+   ],
+   "synonyms": [
+    "standard",
+    "requirement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "assign",
+   "pos": "verb",
+   "meanings": [
+    "atamak",
+    "ayırmak"
+   ],
+   "patterns": [
+    [
+     "assign to",
+     "...e atamak"
+    ],
+    [
+     "randomly assigned",
+     "rastgele atanmış"
+    ]
+   ],
+   "example": [
+    "Participants were assigned to two groups.",
+    "Katılımcılar iki gruba ayrıldı."
+   ],
+   "synonyms": [
+    "allocate",
+    "allot"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "valid",
+   "pos": "adjective",
+   "meanings": [
+    "geçerli"
+   ],
+   "patterns": [
+    [
+     "valid results",
+     "geçerli sonuçlar"
+    ],
+    [
+     "a valid point",
+     "haklı bir nokta"
+    ]
+   ],
+   "example": [
+    "A small study cannot produce valid conclusions.",
+    "Küçük bir araştırma geçerli sonuçlar üretemez."
+   ],
+   "synonyms": [
+    "sound",
+    "legitimate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reliable",
+   "pos": "adjective",
+   "meanings": [
+    "güvenilir"
+   ],
+   "patterns": [
+    [
+     "reliable data",
+     "güvenilir veriler"
+    ],
+    [
+     "a reliable test",
+     "güvenilir bir test"
+    ]
+   ],
+   "example": [
+    "This test is a reliable way to detect the virus.",
+    "Bu test virüsü saptamanın güvenilir bir yoludur."
+   ],
+   "synonyms": [
+    "dependable",
+    "trustworthy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "compensate",
+   "pos": "verb",
+   "meanings": [
+    "telafi etmek",
+    "dengelemek"
+   ],
+   "patterns": [
+    [
+     "compensate for",
+     "...i telafi etmek"
+    ],
+    [
+     "compensate by",
+     "...yaparak dengelemek"
+    ]
+   ],
+   "example": [
+    "The body tries to compensate for the loss of blood.",
+    "Vücut kan kaybını telafi etmeye çalışır."
+   ],
+   "synonyms": [
+    "offset",
+    "make up for"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "anticipate",
+   "pos": "verb",
+   "meanings": [
+    "öngörmek",
+    "beklemek"
+   ],
+   "patterns": [
+    [
+     "anticipate problems",
+     "sorunları öngörmek"
+    ],
+    [
+     "than anticipated",
+     "beklenenden"
+    ]
+   ],
+   "example": [
+    "Recovery took longer than anticipated.",
+    "İyileşme beklenenden uzun sürdü."
+   ],
+   "synonyms": [
+    "expect",
+    "predict"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "accelerate",
+   "pos": "verb",
+   "meanings": [
+    "hızlandırmak",
+    "hızlanmak"
+   ],
+   "patterns": [
+    [
+     "accelerate recovery",
+     "iyileşmeyi hızlandırmak"
+    ],
+    [
+     "accelerate ageing",
+     "yaşlanmayı hızlandırmak"
+    ]
+   ],
+   "example": [
+    "Smoking can accelerate the ageing of the skin.",
+    "Sigara cildin yaşlanmasını hızlandırabilir."
+   ],
+   "synonyms": [
+    "speed up",
+    "hasten"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "acquire",
+   "pos": "verb",
+   "meanings": [
+    "edinmek",
+    "kazanmak"
+   ],
+   "patterns": [
+    [
+     "acquire an infection",
+     "enfeksiyon kapmak"
+    ],
+    [
+     "acquire skills",
+     "beceri edinmek"
+    ]
+   ],
+   "example": [
+    "Patients can acquire infections in hospital.",
+    "Hastalar hastanede enfeksiyon kapabilir."
+   ],
+   "synonyms": [
+    "obtain",
+    "gain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "capacity",
+   "pos": "noun",
+   "meanings": [
+    "kapasite",
+    "yeti"
+   ],
+   "patterns": [
+    [
+     "lung capacity",
+     "akciğer kapasitesi"
+    ],
+    [
+     "the capacity to",
+     "...yeteneği"
+    ]
+   ],
+   "example": [
+    "Regular exercise increases lung capacity.",
+    "Düzenli egzersiz akciğer kapasitesini artırır."
+   ],
+   "synonyms": [
+    "ability",
+    "capability"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cease",
+   "pos": "verb",
+   "meanings": [
+    "durmak",
+    "sona ermek"
+   ],
+   "patterns": [
+    [
+     "cease to",
+     "...mayı bırakmak"
+    ],
+    [
+     "cease completely",
+     "tamamen durmak"
+    ]
+   ],
+   "example": [
+    "The pain ceased after a few minutes.",
+    "Ağrı birkaç dakika sonra geçti."
+   ],
+   "synonyms": [
+    "stop",
+    "end"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "comprise",
+   "pos": "verb",
+   "meanings": [
+    "oluşmak",
+    "kapsamak"
+   ],
+   "patterns": [
+    [
+     "be comprised of",
+     "...den oluşmak"
+    ],
+    [
+     "comprise a large part",
+     "büyük bir kısmını oluşturmak"
+    ]
+   ],
+   "example": [
+    "Blood comprises cells and a liquid called plasma.",
+    "Kan, hücrelerden ve plazma denen bir sıvıdan oluşur."
+   ],
+   "synonyms": [
+    "consist of",
+    "include"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deliberately",
+   "pos": "adverb",
+   "meanings": [
+    "bilerek",
+    "kasıtlı olarak"
+   ],
+   "patterns": [
+    [
+     "deliberately ignore",
+     "bilerek görmezden gelmek"
+    ],
+    [
+     "deliberately designed",
+     "özellikle tasarlanmış"
+    ]
+   ],
+   "example": [
+    "The trial was deliberately designed to be fair.",
+    "Araştırma bilerek adil olacak şekilde tasarlandı."
+   ],
+   "synonyms": [
+    "intentionally",
+    "on purpose"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deprive",
+   "pos": "verb",
+   "meanings": [
+    "yoksun bırakmak"
+   ],
+   "patterns": [
+    [
+     "deprive of",
+     "...den yoksun bırakmak"
+    ],
+    [
+     "sleep-deprived",
+     "uykusuz kalmış"
+    ]
+   ],
+   "example": [
+    "A stroke deprives the brain of oxygen.",
+    "İnme beyni oksijenden yoksun bırakır."
+   ],
+   "synonyms": [
+    "deny",
+    "strip"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "disrupt",
+   "pos": "verb",
+   "meanings": [
+    "bozmak",
+    "sekteye uğratmak"
+   ],
+   "patterns": [
+    [
+     "disrupt sleep",
+     "uykuyu bozmak"
+    ],
+    [
+     "disrupt the balance",
+     "dengeyi bozmak"
+    ]
+   ],
+   "example": [
+    "Night shifts can disrupt the body clock.",
+    "Gece vardiyaları vücut saatini bozabilir."
+   ],
+   "synonyms": [
+    "interrupt",
+    "upset"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "duration",
+   "pos": "noun",
+   "meanings": [
+    "süre"
+   ],
+   "patterns": [
+    [
+     "the duration of",
+     "...süresi"
+    ],
+    [
+     "short duration",
+     "kısa süre"
+    ]
+   ],
+   "example": [
+    "The duration of treatment is usually six months.",
+    "Tedavi süresi genellikle altı aydır."
+   ],
+   "synonyms": [
+    "length",
+    "period"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "explicit",
+   "pos": "adjective",
+   "meanings": [
+    "açık",
+    "net"
+   ],
+   "patterns": [
+    [
+     "explicit instructions",
+     "açık talimatlar"
+    ],
+    [
+     "make explicit",
+     "açıkça belirtmek"
+    ]
+   ],
+   "example": [
+    "Patients need explicit instructions about their medicine.",
+    "Hastaların ilaçları hakkında açık talimatlara ihtiyacı vardır."
+   ],
+   "synonyms": [
+    "clear",
+    "specific"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fluctuate",
+   "pos": "verb",
+   "meanings": [
+    "dalgalanmak",
+    "iniş çıkış göstermek"
+   ],
+   "patterns": [
+    [
+     "fluctuate between",
+     "...arasında dalgalanmak"
+    ],
+    [
+     "fluctuate widely",
+     "büyük dalgalanma göstermek"
+    ]
+   ],
+   "example": [
+    "Blood sugar levels fluctuate during the day.",
+    "Kan şekeri düzeyleri gün içinde dalgalanır."
+   ],
+   "synonyms": [
+    "vary",
+    "change"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "induce",
+   "pos": "verb",
+   "meanings": [
+    "neden olmak",
+    "başlatmak"
+   ],
+   "patterns": [
+    [
+     "induce sleep",
+     "uyku getirmek"
+    ],
+    [
+     "drug-induced",
+     "ilacın neden olduğu"
+    ]
+   ],
+   "example": [
+    "Some medicines induce sleep.",
+    "Bazı ilaçlar uyku getirir."
+   ],
+   "synonyms": [
+    "cause",
+    "bring about"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "intensity",
+   "pos": "noun",
+   "meanings": [
+    "yoğunluk",
+    "şiddet"
+   ],
+   "patterns": [
+    [
+     "high intensity",
+     "yüksek yoğunluk"
+    ],
+    [
+     "the intensity of pain",
+     "ağrının şiddeti"
+    ]
+   ],
+   "example": [
+    "Patients rated the intensity of their pain from one to ten.",
+    "Hastalar ağrılarının şiddetini birden ona kadar puanladı."
+   ],
+   "synonyms": [
+    "strength",
+    "severity"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "intervention",
+   "pos": "noun",
+   "meanings": [
+    "müdahale"
+   ],
+   "patterns": [
+    [
+     "early intervention",
+     "erken müdahale"
+    ],
+    [
+     "medical intervention",
+     "tıbbi müdahale"
+    ]
+   ],
+   "example": [
+    "Early intervention can prevent long-term damage.",
+    "Erken müdahale uzun süreli hasarı önleyebilir."
+   ],
+   "synonyms": [
+    "treatment",
+    "action"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "magnitude",
+   "pos": "noun",
+   "meanings": [
+    "büyüklük",
+    "boyut"
+   ],
+   "patterns": [
+    [
+     "the magnitude of",
+     "...boyutu"
+    ],
+    [
+     "of great magnitude",
+     "çok büyük"
+    ]
+   ],
+   "example": [
+    "Few people understood the magnitude of the problem.",
+    "Sorunun boyutunu pek az kişi anladı."
+   ],
+   "synonyms": [
+    "size",
+    "scale"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "minimise",
+   "pos": "verb",
+   "meanings": [
+    "en aza indirmek"
+   ],
+   "patterns": [
+    [
+     "minimise the risk",
+     "riski en aza indirmek"
+    ],
+    [
+     "minimise side effects",
+     "yan etkileri en aza indirmek"
+    ]
+   ],
+   "example": [
+    "Wear sunscreen to minimise the risk of skin damage.",
+    "Cilt hasarı riskini en aza indirmek için güneş kremi sürün."
+   ],
+   "synonyms": [
+    "reduce",
+    "limit"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "optimal",
+   "pos": "adjective",
+   "meanings": [
+    "en uygun",
+    "ideal"
+   ],
+   "patterns": [
+    [
+     "optimal dose",
+     "en uygun doz"
+    ],
+    [
+     "optimal health",
+     "ideal sağlık"
+    ]
+   ],
+   "example": [
+    "Doctors are still looking for the optimal dose.",
+    "Doktorlar hâlâ en uygun dozu arıyor."
+   ],
+   "synonyms": [
+    "ideal",
+    "best"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "precede",
+   "pos": "verb",
+   "meanings": [
+    "önce gelmek",
+    "öncesinde olmak"
+   ],
+   "patterns": [
+    [
+     "be preceded by",
+     "...den önce gelmek"
+    ],
+    [
+     "the preceding weeks",
+     "önceki haftalar"
+    ]
+   ],
+   "example": [
+    "The headache is often preceded by visual changes.",
+    "Baş ağrısından önce çoğu zaman görme değişiklikleri olur."
+   ],
+   "synonyms": [
+    "come before"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prior",
+   "pos": "adjective",
+   "meanings": [
+    "önceki"
+   ],
+   "patterns": [
+    [
+     "prior to",
+     "...den önce"
+    ],
+    [
+     "prior knowledge",
+     "ön bilgi"
+    ]
+   ],
+   "example": [
+    "Do not eat anything prior to the test.",
+    "Testten önce hiçbir şey yemeyin."
+   ],
+   "synonyms": [
+    "previous",
+    "earlier"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "regain",
+   "pos": "verb",
+   "meanings": [
+    "yeniden kazanmak"
+   ],
+   "patterns": [
+    [
+     "regain consciousness",
+     "bilincini yeniden kazanmak"
+    ],
+    [
+     "regain strength",
+     "gücünü geri kazanmak"
+    ]
+   ],
+   "example": [
+    "It may take months to regain full strength.",
+    "Tam gücü geri kazanmak aylar sürebilir."
+   ],
+   "synonyms": [
+    "recover",
+    "restore"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "retain",
+   "pos": "verb",
+   "meanings": [
+    "tutmak",
+    "korumak"
+   ],
+   "patterns": [
+    [
+     "retain water",
+     "su tutmak"
+    ],
+    [
+     "retain information",
+     "bilgiyi akılda tutmak"
+    ]
+   ],
+   "example": [
+    "The body retains water when we eat too much salt.",
+    "Çok tuz yediğimizde vücut su tutar."
+   ],
+   "synonyms": [
+    "keep",
+    "hold"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sequence",
+   "pos": "noun",
+   "meanings": [
+    "sıra",
+    "dizi"
+   ],
+   "patterns": [
+    [
+     "in sequence",
+     "sırayla"
+    ],
+    [
+     "a sequence of events",
+     "olaylar dizisi"
+    ]
+   ],
+   "example": [
+    "Doctors studied the sequence of events before the attack.",
+    "Doktorlar krizden önceki olaylar dizisini inceledi."
+   ],
+   "synonyms": [
+    "order",
+    "series"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "transform",
+   "pos": "verb",
+   "meanings": [
+    "dönüştürmek",
+    "köklü biçimde değiştirmek"
+   ],
+   "patterns": [
+    [
+     "transform into",
+     "...e dönüştürmek"
+    ],
+    [
+     "transform medicine",
+     "tıbbı dönüştürmek"
+    ]
+   ],
+   "example": [
+    "Antibiotics transformed the treatment of infections.",
+    "Antibiyotikler enfeksiyon tedavisini köklü biçimde değiştirdi."
+   ],
+   "synonyms": [
+    "change",
+    "convert"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ethical",
+   "pos": "adjective",
+   "meanings": [
+    "etik",
+    "ahlaki"
+   ],
+   "patterns": [
+    [
+     "ethical issues",
+     "etik sorunlar"
+    ],
+    [
+     "ethical approval",
+     "etik kurul onayı"
+    ]
+   ],
+   "example": [
+    "Every study needs ethical approval before it begins.",
+    "Her araştırma başlamadan önce etik kurul onayı almalıdır."
+   ],
+   "synonyms": [
+    "moral"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "migraine",
+   "pos": "noun",
+   "meanings": [
+    "migren"
+   ],
+   "patterns": [
+    [
+     "suffer from migraines",
+     "migreni olmak"
+    ],
+    [
+     "migraine attack",
+     "migren atağı"
+    ]
+   ],
+   "example": [
+    "Chocolate can trigger a migraine in some people.",
+    "Çikolata bazı insanlarda migreni tetikleyebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "neurological",
+   "pos": "adjective",
+   "meanings": [
+    "nörolojik",
+    "sinir sistemiyle ilgili"
+   ],
+   "patterns": [
+    [
+     "neurological disorder",
+     "nörolojik bozukluk"
+    ],
+    [
+     "neurological symptoms",
+     "nörolojik belirtiler"
+    ]
+   ],
+   "example": [
+    "Epilepsy is a common neurological disorder.",
+    "Epilepsi yaygın bir nörolojik bozukluktur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "seizure",
+   "pos": "noun",
+   "meanings": [
+    "nöbet",
+    "kriz"
+   ],
+   "patterns": [
+    [
+     "have a seizure",
+     "nöbet geçirmek"
+    ],
+    [
+     "epileptic seizure",
+     "epilepsi nöbeti"
+    ]
+   ],
+   "example": [
+    "He had a seizure and fell to the floor.",
+    "Nöbet geçirip yere düştü."
+   ],
+   "synonyms": [
+    "fit",
+    "convulsion"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "epilepsy",
+   "pos": "noun",
+   "meanings": [
+    "epilepsi",
+    "sara"
+   ],
+   "patterns": [
+    [
+     "people with epilepsy",
+     "epilepsi hastaları"
+    ],
+    [
+     "treat epilepsy",
+     "epilepsiyi tedavi etmek"
+    ]
+   ],
+   "example": [
+    "Most people with epilepsy lead normal lives.",
+    "Epilepsi hastalarının çoğu normal bir yaşam sürer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "paralysis",
+   "pos": "noun",
+   "meanings": [
+    "felç",
+    "kas kontrolü kaybı"
+   ],
+   "patterns": [
+    [
+     "partial paralysis",
+     "kısmi felç"
+    ],
+    [
+     "paralysis of the face",
+     "yüz felci"
+    ]
+   ],
+   "example": [
+    "The stroke caused paralysis on one side of his body.",
+    "İnme vücudunun bir tarafında felce yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "rehabilitation",
+   "pos": "noun",
+   "meanings": [
+    "rehabilitasyon",
+    "iyileştirme"
+   ],
+   "patterns": [
+    [
+     "rehabilitation programme",
+     "rehabilitasyon programı"
+    ],
+    [
+     "physical rehabilitation",
+     "fiziksel rehabilitasyon"
+    ]
+   ],
+   "example": [
+    "After the accident she spent three months in rehabilitation.",
+    "Kazadan sonra üç ay rehabilitasyonda kaldı."
+   ],
+   "synonyms": [
+    "recovery"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "physiotherapy",
+   "pos": "noun",
+   "meanings": [
+    "fizik tedavi",
+    "fizyoterapi"
+   ],
+   "patterns": [
+    [
+     "receive physiotherapy",
+     "fizik tedavi görmek"
+    ],
+    [
+     "physiotherapy sessions",
+     "fizik tedavi seansları"
+    ]
+   ],
+   "example": [
+    "Physiotherapy helped him to walk again.",
+    "Fizik tedavi onun yeniden yürümesine yardım etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "melanoma",
+   "pos": "noun",
+   "meanings": [
+    "melanom",
+    "bir tür cilt kanseri"
+   ],
+   "patterns": [
+    [
+     "malignant melanoma",
+     "kötü huylu melanom"
+    ],
+    [
+     "risk of melanoma",
+     "melanom riski"
+    ]
+   ],
+   "example": [
+    "Melanoma is the most dangerous type of skin cancer.",
+    "Melanom cilt kanserinin en tehlikeli türüdür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "ultraviolet",
+   "pos": "adjective",
+   "meanings": [
+    "morötesi",
+    "ultraviyole"
+   ],
+   "patterns": [
+    [
+     "ultraviolet light",
+     "morötesi ışık"
+    ],
+    [
+     "ultraviolet radiation",
+     "morötesi ışınım"
+    ]
+   ],
+   "example": [
+    "Ultraviolet radiation damages the DNA in skin cells.",
+    "Morötesi ışınım deri hücrelerindeki DNA'ya zarar verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sunscreen",
+   "pos": "noun",
+   "meanings": [
+    "güneş kremi"
+   ],
+   "patterns": [
+    [
+     "apply sunscreen",
+     "güneş kremi sürmek"
+    ],
+    [
+     "high-factor sunscreen",
+     "yüksek faktörlü güneş kremi"
+    ]
+   ],
+   "example": [
+    "Apply sunscreen every two hours on the beach.",
+    "Plajda iki saatte bir güneş kremi sürün."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "dermatologist",
+   "pos": "noun",
+   "meanings": [
+    "dermatolog",
+    "cildiye uzmanı"
+   ],
+   "patterns": [
+    [
+     "see a dermatologist",
+     "dermatoloğa görünmek"
+    ],
+    [
+     "referred to a dermatologist",
+     "dermatoloğa yönlendirilmek"
+    ]
+   ],
+   "example": [
+    "A dermatologist checked the spots on his back.",
+    "Bir dermatolog sırtındaki lekeleri kontrol etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "thyroid",
+   "pos": "noun",
+   "meanings": [
+    "tiroit bezi"
+   ],
+   "patterns": [
+    [
+     "thyroid gland",
+     "tiroit bezi"
+    ],
+    [
+     "thyroid problems",
+     "tiroit sorunları"
+    ]
+   ],
+   "example": [
+    "The thyroid controls how fast the body uses energy.",
+    "Tiroit, vücudun enerjiyi ne hızla kullandığını denetler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "gland",
+   "pos": "noun",
+   "meanings": [
+    "bez",
+    "salgı bezi"
+   ],
+   "patterns": [
+    [
+     "sweat gland",
+     "ter bezi"
+    ],
+    [
+     "swollen glands",
+     "şişmiş bezler"
+    ]
+   ],
+   "example": [
+    "The pituitary gland is located at the base of the brain.",
+    "Hipofiz bezi beynin tabanında yer alır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "secrete",
+   "pos": "verb",
+   "meanings": [
+    "salgılamak"
+   ],
+   "patterns": [
+    [
+     "secrete hormones",
+     "hormon salgılamak"
+    ],
+    [
+     "secreted by",
+     "...tarafından salgılanan"
+    ]
+   ],
+   "example": [
+    "The pancreas secretes insulin.",
+    "Pankreas insülin salgılar."
+   ],
+   "synonyms": [
+    "produce",
+    "release"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "endocrine",
+   "pos": "adjective",
+   "meanings": [
+    "endokrin",
+    "iç salgı"
+   ],
+   "patterns": [
+    [
+     "endocrine system",
+     "endokrin sistem"
+    ],
+    [
+     "endocrine disorder",
+     "endokrin bozukluk"
+    ]
+   ],
+   "example": [
+    "The endocrine system uses hormones to send messages.",
+    "Endokrin sistem mesaj göndermek için hormonları kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "transfusion",
+   "pos": "noun",
+   "meanings": [
+    "kan nakli",
+    "transfüzyon"
+   ],
+   "patterns": [
+    [
+     "blood transfusion",
+     "kan nakli"
+    ],
+    [
+     "receive a transfusion",
+     "kan nakli yapılmak"
+    ]
+   ],
+   "example": [
+    "After the accident she needed a blood transfusion.",
+    "Kazadan sonra kan nakline ihtiyaç duydu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "plasma",
+   "pos": "noun",
+   "meanings": [
+    "plazma"
+   ],
+   "patterns": [
+    [
+     "blood plasma",
+     "kan plazması"
+    ],
+    [
+     "plasma donation",
+     "plazma bağışı"
+    ]
+   ],
+   "example": [
+    "Plasma is the liquid part of the blood.",
+    "Plazma kanın sıvı kısmıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "platelet",
+   "pos": "noun",
+   "meanings": [
+    "trombosit",
+    "kan pulcuğu"
+   ],
+   "patterns": [
+    [
+     "platelet count",
+     "trombosit sayısı"
+    ],
+    [
+     "low platelets",
+     "düşük trombosit"
+    ]
+   ],
+   "example": [
+    "Platelets help the blood to clot.",
+    "Trombositler kanın pıhtılaşmasına yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "haemoglobin",
+   "pos": "noun",
+   "meanings": [
+    "hemoglobin"
+   ],
+   "patterns": [
+    [
+     "haemoglobin level",
+     "hemoglobin düzeyi"
+    ],
+    [
+     "low haemoglobin",
+     "düşük hemoglobin"
+    ]
+   ],
+   "example": [
+    "Haemoglobin carries oxygen in red blood cells.",
+    "Hemoglobin kırmızı kan hücrelerinde oksijen taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "clot",
+   "pos": "noun",
+   "meanings": [
+    "pıhtı"
+   ],
+   "patterns": [
+    [
+     "blood clot",
+     "kan pıhtısı"
+    ],
+    [
+     "form a clot",
+     "pıhtı oluşturmak"
+    ]
+   ],
+   "example": [
+    "A blood clot in the brain can cause a stroke.",
+    "Beyindeki bir kan pıhtısı inmeye yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "leukaemia",
+   "pos": "noun",
+   "meanings": [
+    "lösemi",
+    "kan kanseri"
+   ],
+   "patterns": [
+    [
+     "childhood leukaemia",
+     "çocukluk çağı lösemisi"
+    ],
+    [
+     "acute leukaemia",
+     "akut lösemi"
+    ]
+   ],
+   "example": [
+    "Leukaemia is the most common cancer in children.",
+    "Lösemi çocuklarda en sık görülen kanserdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "randomised",
+   "pos": "adjective",
+   "meanings": [
+    "randomize",
+    "rastgele dağıtılmış"
+   ],
+   "patterns": [
+    [
+     "randomised controlled trial",
+     "randomize kontrollü deneme"
+    ],
+    [
+     "randomised study",
+     "randomize araştırma"
+    ]
+   ],
+   "example": [
+    "A randomised trial is the best way to test a drug.",
+    "Randomize bir deneme bir ilacı test etmenin en iyi yoludur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "double-blind",
+   "pos": "adjective",
+   "meanings": [
+    "çift kör"
+   ],
+   "patterns": [
+    [
+     "double-blind trial",
+     "çift kör deneme"
+    ],
+    [
+     "double-blind study",
+     "çift kör araştırma"
+    ]
+   ],
+   "example": [
+    "In a double-blind study, neither doctors nor patients know who gets the drug.",
+    "Çift kör bir araştırmada ne doktorlar ne de hastalar ilacı kimin aldığını bilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "protocol",
+   "pos": "noun",
+   "meanings": [
+    "protokol",
+    "uygulama planı"
+   ],
+   "patterns": [
+    [
+     "study protocol",
+     "araştırma protokolü"
+    ],
+    [
+     "treatment protocol",
+     "tedavi protokolü"
+    ]
+   ],
+   "example": [
+    "The nurses followed a strict protocol.",
+    "Hemşireler sıkı bir protokol izledi."
+   ],
+   "synonyms": [
+    "procedure",
+    "guidelines"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "neurologist",
+   "pos": "noun",
+   "meanings": [
+    "nörolog"
+   ],
+   "patterns": [
+    [
+     "see a neurologist",
+     "nöroloğa görünmek"
+    ],
+    [
+     "consultant neurologist",
+     "uzman nörolog"
+    ]
+   ],
+   "example": [
+    "The neurologist ordered a brain scan.",
+    "Nörolog bir beyin taraması istedi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "myopia",
+   "pos": "noun",
+   "meanings": [
+    "miyopi",
+    "uzağı görememe"
+   ],
+   "patterns": [
+    [
+     "childhood myopia",
+     "çocukluk çağı miyopisi"
+    ],
+    [
+     "correct myopia",
+     "miyopiyi düzeltmek"
+    ]
+   ],
+   "example": [
+    "Myopia is becoming more common among children.",
+    "Miyopi çocuklar arasında giderek yaygınlaşıyor."
+   ],
+   "synonyms": [
+    "short-sightedness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "spinal",
+   "pos": "adjective",
+   "meanings": [
+    "omurilikle ilgili",
+    "omurga"
+   ],
+   "patterns": [
+    [
+     "spinal cord",
+     "omurilik"
+    ],
+    [
+     "spinal injury",
+     "omurilik yaralanması"
+    ]
+   ],
+   "example": [
+    "A spinal injury can lead to paralysis.",
+    "Omurilik yaralanması felce yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "cerebral",
+   "pos": "adjective",
+   "meanings": [
+    "beyinle ilgili",
+    "serebral"
+   ],
+   "patterns": [
+    [
+     "cerebral haemorrhage",
+     "beyin kanaması"
+    ],
+    [
+     "cerebral palsy",
+     "serebral palsi"
+    ]
+   ],
+   "example": [
+    "Cerebral blood flow falls during a stroke.",
+    "İnme sırasında beyindeki kan akışı azalır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "haemorrhage",
+   "pos": "noun",
+   "meanings": [
+    "kanama"
+   ],
+   "patterns": [
+    [
+     "brain haemorrhage",
+     "beyin kanaması"
+    ],
+    [
+     "internal haemorrhage",
+     "iç kanama"
+    ]
+   ],
+   "example": [
+    "A haemorrhage occurs when a blood vessel bursts.",
+    "Kanama bir kan damarı patladığında olur."
+   ],
+   "synonyms": [
+    "bleeding"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "metabolic",
+   "pos": "adjective",
+   "meanings": [
+    "metabolik",
+    "metabolizmayla ilgili"
+   ],
+   "patterns": [
+    [
+     "metabolic rate",
+     "metabolizma hızı"
+    ],
+    [
+     "metabolic disorder",
+     "metabolik bozukluk"
+    ]
+   ],
+   "example": [
+    "Muscle tissue increases your metabolic rate.",
+    "Kas dokusu metabolizma hızınızı artırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "aura",
+   "pos": "noun",
+   "meanings": [
+    "aura",
+    "migren öncesi belirti"
+   ],
+   "patterns": [
+    [
+     "migraine with aura",
+     "auralı migren"
+    ],
+    [
+     "visual aura",
+     "görsel aura"
+    ]
+   ],
+   "example": [
+    "Some patients see flashing lights during an aura.",
+    "Bazı hastalar aura sırasında yanıp sönen ışıklar görür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "mole",
+   "pos": "noun",
+   "meanings": [
+    "ben"
+   ],
+   "patterns": [
+    [
+     "check your moles",
+     "benlerinizi kontrol etmek"
+    ],
+    [
+     "a new mole",
+     "yeni bir ben"
+    ]
+   ],
+   "example": [
+    "See a doctor if a mole changes shape.",
+    "Bir benin şekli değişirse doktora görünün."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pigment",
+   "pos": "noun",
+   "meanings": [
+    "pigment",
+    "renk maddesi"
+   ],
+   "patterns": [
+    [
+     "skin pigment",
+     "deri pigmenti"
+    ],
+    [
+     "pigment cells",
+     "pigment hücreleri"
+    ]
+   ],
+   "example": [
+    "Melanin is the pigment that gives skin its colour.",
+    "Melanin cilde rengini veren pigmenttir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "obese",
+   "pos": "adjective",
+   "meanings": [
+    "obez",
+    "aşırı şişman"
+   ],
+   "patterns": [
+    [
+     "clinically obese",
+     "klinik olarak obez"
+    ],
+    [
+     "obese adults",
+     "obez yetişkinler"
+    ]
+   ],
+   "example": [
+    "Obese patients have a higher risk of diabetes.",
+    "Obez hastaların diyabet riski daha yüksektir."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "More than a headache: understanding migraine",
+   "sentences": [
+    [
+     "A migraine is not simply a bad headache but a neurological condition that can last for up to three days.",
+     "Migren basit bir baş ağrısı değil, üç güne kadar sürebilen nörolojik bir hastalıktır."
+    ],
+    [
+     "In about a third of patients, the pain is preceded by an aura, such as flashing lights or difficulty speaking.",
+     "Hastaların yaklaşık üçte birinde ağrıdan önce yanıp sönen ışıklar ya da konuşma güçlüğü gibi bir aura görülür."
+    ],
+    [
+     "During an attack, many people are very sensitive to light and noise, so they lie down in a dark room.",
+     "Atak sırasında birçok kişi ışığa ve gürültüye karşı çok duyarlıdır; bu yüzden karanlık bir odada uzanırlar."
+    ],
+    [
+     "The duration and intensity of attacks fluctuate, and common triggers include stress and being deprived of sleep.",
+     "Atakların süresi ve şiddeti dalgalanır; yaygın tetikleyiciler arasında stres ve uykusuz kalmak vardır."
+    ],
+    [
+     "A neurologist can recommend drugs that reduce the number of attacks.",
+     "Bir nörolog atak sayısını azaltan ilaçlar önerebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "migraine",
+     "migraine"
+    ],
+    [
+     "headache",
+     "headache"
+    ],
+    [
+     "neurological",
+     "neurological"
+    ],
+    [
+     "precede",
+     "preceded"
+    ],
+    [
+     "aura",
+     "aura"
+    ],
+    [
+     "light",
+     "light"
+    ],
+    [
+     "noise",
+     "noise"
+    ],
+    [
+     "dark",
+     "dark"
+    ],
+    [
+     "duration",
+     "duration"
+    ],
+    [
+     "intensity",
+     "intensity"
+    ],
+    [
+     "fluctuate",
+     "fluctuate"
+    ],
+    [
+     "trigger",
+     "triggers"
+    ],
+    [
+     "deprive",
+     "deprived"
+    ],
+    [
+     "neurologist",
+     "neurologist"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Migraine is a neurological condition with typical symptoms and triggers.",
+      "Migraine is just a normal headache.",
+      "Every migraine is preceded by an aura.",
+      "Noise has no effect on migraine.",
+      "Migraine cannot be treated."
+     ],
+     "answer": 0,
+     "explanation": "Metin migrenin tipik belirtileri ve tetikleyicileri olan nörolojik bir hastalık olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person who often has migraines ___.",
+     "options": [
+      "may benefit from getting enough sleep",
+      "should spend more time in bright light",
+      "always sees flashing lights",
+      "never needs to see a doctor",
+      "has attacks of the same length every time"
+     ],
+     "answer": 0,
+     "explanation": "Uykusuz kalmak yaygın bir tetikleyicidir; yeterli uyku atakları azaltabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'fluctuate' in the passage is closest in meaning to ___.",
+     "options": [
+      "vary",
+      "disappear",
+      "remain stable",
+      "double",
+      "improve"
+     ],
+     "answer": 0,
+     "explanation": "'The duration and intensity of attacks fluctuate' süre ve şiddetin değişkenlik gösterdiğini anlatır.",
+     "word": "fluctuate"
+    }
+   ]
+  },
+  {
+   "title": "Living with epilepsy",
+   "sentences": [
+    [
+     "Epilepsy is a condition in which sudden bursts of electrical activity in the brain cause seizures.",
+     "Epilepsi, beyindeki ani elektriksel boşalmaların nöbetlere yol açtığı bir hastalıktır."
+    ],
+    [
+     "During a seizure, a person may lose consciousness and be unable to move normally for a few minutes.",
+     "Nöbet sırasında kişi bilincini kaybedebilir ve birkaç dakika normal hareket edemeyebilir."
+    ],
+    [
+     "In some patients, flashing bright lights can induce an attack, but in many cases the cause is not known.",
+     "Bazı hastalarda yanıp sönen parlak ışıklar bir atağa neden olabilir, ancak birçok vakada neden bilinmez."
+    ],
+    [
+     "Most seizures cease on their own, and people regain full awareness shortly afterwards.",
+     "Nöbetlerin çoğu kendiliğinden durur ve kişiler kısa süre sonra tam farkındalığa yeniden kavuşur."
+    ],
+    [
+     "With the right medication, about two thirds of patients have no further seizures, and they can drive, work and live active lives.",
+     "Doğru ilaçla hastaların yaklaşık üçte ikisi bir daha nöbet geçirmez; araba kullanabilir, çalışabilir ve aktif bir yaşam sürebilirler."
+    ]
+   ],
+   "targets": [
+    [
+     "epilepsy",
+     "Epilepsy"
+    ],
+    [
+     "brain",
+     "brain"
+    ],
+    [
+     "seizure",
+     "seizures"
+    ],
+    [
+     "move",
+     "move"
+    ],
+    [
+     "bright",
+     "bright"
+    ],
+    [
+     "induce",
+     "induce"
+    ],
+    [
+     "cease",
+     "cease"
+    ],
+    [
+     "regain",
+     "regain"
+    ],
+    [
+     "medication",
+     "medication"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "lose",
+     "lose"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly describes ___.",
+     "options": [
+      "what epilepsy is and how most patients can live normal lives with treatment",
+      "why people with epilepsy cannot work",
+      "how to stop a seizure with bright lights",
+      "the history of brain research",
+      "why all seizures are dangerous"
+     ],
+     "answer": 0,
+     "explanation": "Metin epilepsinin ne olduğunu ve tedaviyle hastaların çoğunun normal yaşayabildiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that people with epilepsy ___.",
+     "options": [
+      "may need to avoid flashing lights",
+      "cannot take medication",
+      "always know what causes their seizures",
+      "never regain consciousness after a seizure",
+      "are not allowed to have jobs"
+     ],
+     "answer": 0,
+     "explanation": "Yanıp sönen parlak ışıklar bazı hastalarda atağı tetikleyebilir; bu yüzden bunlardan kaçınmaları gerekebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'cease' in the passage is closest in meaning to ___.",
+     "options": [
+      "stop",
+      "begin",
+      "spread",
+      "return",
+      "worsen"
+     ],
+     "answer": 0,
+     "explanation": "'Most seizures cease on their own' nöbetlerin kendiliğinden durduğunu anlatır.",
+     "word": "cease"
+    }
+   ]
+  },
+  {
+   "title": "Recovering after a stroke",
+   "sentences": [
+    [
+     "A stroke happens when a clot blocks an artery in the brain or when a cerebral blood vessel bursts and causes a haemorrhage.",
+     "İnme, bir pıhtı beyindeki bir atardamarı tıkadığında ya da beyindeki bir damar patlayıp kanamaya yol açtığında olur."
+    ],
+    [
+     "Either way, part of the brain is deprived of oxygen, and survivors often suffer paralysis of an arm or a leg.",
+     "Her iki durumda da beynin bir bölümü oksijensiz kalır ve hayatta kalanlarda çoğu zaman bir kolda ya da bacakta felç görülür."
+    ],
+    [
+     "Early intervention is essential, because the brain has a remarkable capacity to reorganise itself.",
+     "Erken müdahale çok önemlidir, çünkü beynin kendini yeniden düzenleme konusunda dikkat çekici bir yeteneği vardır."
+    ],
+    [
+     "Rehabilitation usually begins within days and includes physiotherapy to help patients walk again.",
+     "Rehabilitasyon genellikle birkaç gün içinde başlar ve hastaların yeniden yürümesine yardım eden fizik tedaviyi içerir."
+    ],
+    [
+     "Regular practice can accelerate recovery, although some people take years to regain their former strength.",
+     "Düzenli çalışma iyileşmeyi hızlandırabilir, ancak bazı kişilerin eski güçlerine kavuşması yıllar sürer."
+    ]
+   ],
+   "targets": [
+    [
+     "stroke",
+     "stroke"
+    ],
+    [
+     "clot",
+     "clot"
+    ],
+    [
+     "artery",
+     "artery"
+    ],
+    [
+     "cerebral",
+     "cerebral"
+    ],
+    [
+     "haemorrhage",
+     "haemorrhage"
+    ],
+    [
+     "deprive",
+     "deprived"
+    ],
+    [
+     "paralysis",
+     "paralysis"
+    ],
+    [
+     "arm",
+     "arm"
+    ],
+    [
+     "leg",
+     "leg"
+    ],
+    [
+     "intervention",
+     "intervention"
+    ],
+    [
+     "capacity",
+     "capacity"
+    ],
+    [
+     "rehabilitation",
+     "Rehabilitation"
+    ],
+    [
+     "physiotherapy",
+     "physiotherapy"
+    ],
+    [
+     "walk",
+     "walk"
+    ],
+    [
+     "accelerate",
+     "accelerate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the causes of stroke and the importance of early rehabilitation",
+      "why stroke patients never recover",
+      "how to prevent blood clots with exercise",
+      "the structure of the arteries",
+      "why physiotherapy is dangerous after a stroke"
+     ],
+     "answer": 0,
+     "explanation": "Metin inmenin nedenlerini ve erken rehabilitasyonun önemini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that recovery after a stroke ___.",
+     "options": [
+      "depends partly on how early treatment starts",
+      "is always complete within a few days",
+      "does not require any practice",
+      "is impossible if the arm is paralysed",
+      "is faster without physiotherapy"
+     ],
+     "answer": 0,
+     "explanation": "Erken müdahale esastır; yani iyileşme kısmen tedavinin ne kadar erken başladığına bağlıdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'accelerate' in the passage is closest in meaning to ___.",
+     "options": [
+      "speed up",
+      "slow down",
+      "prevent",
+      "measure",
+      "follow"
+     ],
+     "answer": 0,
+     "explanation": "'accelerate recovery' iyileşmeyi hızlandırmak demektir.",
+     "word": "accelerate"
+    }
+   ]
+  },
+  {
+   "title": "Sun, skin and melanoma",
+   "sentences": [
+    [
+     "Exposure to ultraviolet radiation from the sun is the main cause of skin cancer.",
+     "Güneşten gelen morötesi ışınıma maruz kalmak cilt kanserinin başlıca nedenidir."
+    ],
+    [
+     "Melanoma, the most dangerous form, develops in the cells that produce the pigment melanin.",
+     "En tehlikeli türü olan melanom, melanin pigmentini üreten hücrelerde gelişir."
+    ],
+    [
+     "People with fair skin and many moles are at greater risk, and the damage accumulates over a lifetime.",
+     "Açık tenli ve çok beni olan kişiler daha büyük risk altındadır ve hasar ömür boyu birikir."
+    ],
+    [
+     "To minimise the risk, experts advise wearing sunscreen and avoiding the hot midday sun.",
+     "Riski en aza indirmek için uzmanlar güneş kremi sürmeyi ve öğle saatlerindeki sıcak güneşten kaçınmayı önerir."
+    ],
+    [
+     "Anyone who notices a mole that changes in size or colour should see a dermatologist, since melanoma can be cured if it is found early.",
+     "Boyutu ya da rengi değişen bir ben fark eden herkes bir dermatoloğa görünmelidir, çünkü melanom erken bulunursa tedavi edilebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "exposure",
+     "Exposure"
+    ],
+    [
+     "ultraviolet",
+     "ultraviolet"
+    ],
+    [
+     "sun",
+     "sun"
+    ],
+    [
+     "skin",
+     "skin"
+    ],
+    [
+     "melanoma",
+     "Melanoma"
+    ],
+    [
+     "pigment",
+     "pigment"
+    ],
+    [
+     "mole",
+     "moles"
+    ],
+    [
+     "accumulate",
+     "accumulates"
+    ],
+    [
+     "minimise",
+     "minimise"
+    ],
+    [
+     "sunscreen",
+     "sunscreen"
+    ],
+    [
+     "hot",
+     "hot"
+    ],
+    [
+     "dermatologist",
+     "dermatologist"
+    ],
+    [
+     "cure",
+     "cured"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The main purpose of the passage is to ___.",
+     "options": [
+      "explain how sun exposure causes melanoma and how the risk can be reduced",
+      "prove that sunscreen causes cancer",
+      "describe the colours of different moles",
+      "argue that melanoma cannot be cured",
+      "show that only dark skin is affected by the sun"
+     ],
+     "answer": 0,
+     "explanation": "Metin güneşin melanoma nasıl yol açtığını ve riskin nasıl azaltılabileceğini açıklar."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that sunburn in childhood ___.",
+     "options": [
+      "may increase the risk of skin cancer later in life",
+      "has no long-term effect",
+      "protects the skin in adulthood",
+      "reduces the number of moles",
+      "is harmless if it happens rarely"
+     ],
+     "answer": 0,
+     "explanation": "Hasar ömür boyu birikir; çocuklukta yaşanan güneş hasarı ileride riski artırabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'minimise' in the passage is closest in meaning to ___.",
+     "options": [
+      "reduce as much as possible",
+      "increase",
+      "measure",
+      "ignore",
+      "explain"
+     ],
+     "answer": 0,
+     "explanation": "'To minimise the risk' riski en aza indirmek demektir.",
+     "word": "minimise"
+    }
+   ]
+  },
+  {
+   "title": "The thyroid: a small gland with a big role",
+   "sentences": [
+    [
+     "The thyroid is a small gland in the neck that forms part of the endocrine system.",
+     "Tiroit, boyunda bulunan ve endokrin sistemin parçası olan küçük bir bezdir."
+    ],
+    [
+     "It secretes hormones that set the metabolic rate, that is, how fast the body uses energy.",
+     "Metabolizma hızını, yani vücudun enerjiyi ne hızla kullandığını belirleyen hormonlar salgılar."
+    ],
+    [
+     "When it produces too little, people often feel tired and cold and may become overweight even though they eat less.",
+     "Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha az yeseler bile kilo alabilirler."
+    ],
+    [
+     "When it produces too much, they tend to feel nervous, sweat heavily and lose weight.",
+     "Çok fazla ürettiğinde ise gergin hissetme, çok terleme ve kilo kaybetme eğilimi gösterirler."
+    ],
+    [
+     "A simple blood test can reveal the problem, and a daily tablet usually compensates for a slow thyroid, although finding the optimal dose may take time.",
+     "Basit bir kan tahlili sorunu ortaya koyabilir ve günlük bir tablet genellikle yavaş çalışan tiroidi telafi eder, ancak en uygun dozu bulmak zaman alabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "thyroid",
+     "thyroid"
+    ],
+    [
+     "gland",
+     "gland"
+    ],
+    [
+     "endocrine",
+     "endocrine"
+    ],
+    [
+     "secrete",
+     "secretes"
+    ],
+    [
+     "hormone",
+     "hormones"
+    ],
+    [
+     "metabolic",
+     "metabolic"
+    ],
+    [
+     "tired",
+     "tired"
+    ],
+    [
+     "cold",
+     "cold"
+    ],
+    [
+     "overweight",
+     "overweight"
+    ],
+    [
+     "nervous",
+     "nervous"
+    ],
+    [
+     "sweat",
+     "sweat"
+    ],
+    [
+     "tablet",
+     "tablet"
+    ],
+    [
+     "compensate",
+     "compensates"
+    ],
+    [
+     "optimal",
+     "optimal"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the thyroid controls metabolism and what happens when it does not work properly",
+      "why the thyroid is the largest gland in the body",
+      "how to lose weight by eating less",
+      "the side effects of blood tests",
+      "why all hormones are produced in the neck"
+     ],
+     "answer": 0,
+     "explanation": "Metin tiroidin metabolizmayı nasıl denetlediğini ve düzgün çalışmadığında neler olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person who gains weight despite eating less ___.",
+     "options": [
+      "may have a thyroid that produces too little hormone",
+      "has a thyroid that produces too much hormone",
+      "sweats more than other people",
+      "does not need a blood test",
+      "has an ideal metabolic rate"
+     ],
+     "answer": 0,
+     "explanation": "Az hormon üretildiğinde kişi daha az yese bile kilo alabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'compensates for' in the passage is closest in meaning to ___.",
+     "options": [
+      "makes up for",
+      "causes",
+      "hides",
+      "increases",
+      "tests"
+     ],
+     "answer": 0,
+     "explanation": "'a daily tablet compensates for a slow thyroid' eksik hormonu telafi ettiğini anlatır.",
+     "word": "compensate"
+    }
+   ]
+  },
+  {
+   "title": "Why blood donors matter",
+   "sentences": [
+    [
+     "Blood comprises red cells, white cells, platelets and a yellow liquid called plasma.",
+     "Kan, kırmızı hücreler, beyaz hücreler, trombositler ve plazma denen sarı bir sıvıdan oluşur."
+    ],
+    [
+     "Each component has a different use: patients with leukaemia often need platelets, while accident victims may need a transfusion of red cells rich in haemoglobin.",
+     "Her bileşenin farklı bir kullanımı vardır: lösemi hastaları çoğu zaman trombosite ihtiyaç duyar; kaza kurbanları ise hemoglobinden zengin kırmızı hücre nakline gereksinim duyabilir."
+    ],
+    [
+     "In most countries donation is voluntary, and donors must meet several criteria, such as a minimum body weight and good general health.",
+     "Çoğu ülkede bağış gönüllülük esasına dayanır ve bağışçılar en düşük vücut ağırlığı ve iyi genel sağlık gibi çeşitli ölçütleri karşılamalıdır."
+    ],
+    [
+     "Because platelets can be stored for only a few days, hospitals cannot retain large supplies, so regular donors are essential.",
+     "Trombositler yalnızca birkaç gün saklanabildiği için hastaneler büyük stok tutamaz; bu yüzden düzenli bağışçılar çok önemlidir."
+    ],
+    [
+     "A single donation can save the lives of up to three people.",
+     "Tek bir bağış üç kişiye kadar hayat kurtarabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "blood",
+     "Blood"
+    ],
+    [
+     "comprise",
+     "comprises"
+    ],
+    [
+     "platelet",
+     "platelets"
+    ],
+    [
+     "plasma",
+     "plasma"
+    ],
+    [
+     "component",
+     "component"
+    ],
+    [
+     "leukaemia",
+     "leukaemia"
+    ],
+    [
+     "transfusion",
+     "transfusion"
+    ],
+    [
+     "haemoglobin",
+     "haemoglobin"
+    ],
+    [
+     "voluntary",
+     "voluntary"
+    ],
+    [
+     "donor",
+     "donors"
+    ],
+    [
+     "criterion",
+     "criteria"
+    ],
+    [
+     "body",
+     "body"
+    ],
+    [
+     "retain",
+     "retain"
+    ],
+    [
+     "essential",
+     "essential"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Different parts of donated blood help different patients, so regular donors are needed.",
+      "Blood can be stored for many years.",
+      "Only accident victims need blood transfusions.",
+      "Anyone can donate blood without any conditions.",
+      "Plasma is the most dangerous part of the blood."
+     ],
+     "answer": 0,
+     "explanation": "Metin bağışlanan kanın farklı bileşenlerinin farklı hastalara yardım ettiğini ve düzenli bağışçıya ihtiyaç olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person who weighs very little ___.",
+     "options": [
+      "may not be allowed to donate blood",
+      "is the ideal blood donor",
+      "must donate platelets every day",
+      "does not have any plasma",
+      "needs a transfusion"
+     ],
+     "answer": 0,
+     "explanation": "Bağışçılar en düşük vücut ağırlığı ölçütünü karşılamalıdır; çok zayıf biri bağış yapamayabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'retain' in the passage is closest in meaning to ___.",
+     "options": [
+      "keep",
+      "sell",
+      "destroy",
+      "produce",
+      "test"
+     ],
+     "answer": 0,
+     "explanation": "'hospitals cannot retain large supplies' hastanelerin büyük stok tutamadığını anlatır.",
+     "word": "retain"
+    }
+   ]
+  },
+  {
+   "title": "How a fair drug trial is designed",
+   "sentences": [
+    [
+     "To produce valid and reliable results, a clinical trial must be deliberately designed to reduce bias.",
+     "Geçerli ve güvenilir sonuçlar elde etmek için bir klinik araştırma yanlılığı azaltacak biçimde bilinçli olarak tasarlanmalıdır."
+    ],
+    [
+     "In a randomised trial, a computer assigns each participant to either the new drug or a placebo.",
+     "Randomize bir araştırmada bir bilgisayar her katılımcıyı ya yeni ilaca ya da plaseboya atar."
+    ],
+    [
+     "If the study is also double-blind, neither the patients nor the doctors know who is receiving which treatment.",
+     "Araştırma aynı zamanda çift kör ise ne hastalar ne de doktorlar kimin hangi tedaviyi aldığını bilir."
+    ],
+    [
+     "Every step is described in advance in a written protocol, and an ethical committee must approve it.",
+     "Her adım önceden yazılı bir protokolde tanımlanır ve bir etik kurulun bunu onaylaması gerekir."
+    ],
+    [
+     "Participants also give explicit consent after they have been told about the possible risks.",
+     "Katılımcılar da olası riskler hakkında bilgilendirildikten sonra açık onam verir."
+    ],
+    [
+     "This method has transformed medicine over the last seventy years.",
+     "Bu yöntem son yetmiş yılda tıbbı köklü biçimde değiştirdi."
+    ]
+   ],
+   "targets": [
+    [
+     "valid",
+     "valid"
+    ],
+    [
+     "reliable",
+     "reliable"
+    ],
+    [
+     "trial",
+     "trial"
+    ],
+    [
+     "deliberately",
+     "deliberately"
+    ],
+    [
+     "bias",
+     "bias"
+    ],
+    [
+     "randomised",
+     "randomised"
+    ],
+    [
+     "assign",
+     "assigns"
+    ],
+    [
+     "participant",
+     "participant"
+    ],
+    [
+     "placebo",
+     "placebo"
+    ],
+    [
+     "double-blind",
+     "double-blind"
+    ],
+    [
+     "protocol",
+     "protocol"
+    ],
+    [
+     "ethical",
+     "ethical"
+    ],
+    [
+     "explicit",
+     "explicit"
+    ],
+    [
+     "consent",
+     "consent"
+    ],
+    [
+     "transform",
+     "transformed"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly explains ___.",
+     "options": [
+      "the methods used to make clinical trials fair and trustworthy",
+      "why placebos are dangerous",
+      "how doctors choose which patients to treat",
+      "the history of the first antibiotic",
+      "why consent is unnecessary in research"
+     ],
+     "answer": 0,
+     "explanation": "Metin klinik araştırmaları adil ve güvenilir kılmak için kullanılan yöntemleri açıklar."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if doctors knew which patients received the new drug, ___.",
+     "options": [
+      "the results might be less reliable",
+      "the trial would be more valid",
+      "consent would not be needed",
+      "placebos would become more effective",
+      "the protocol would be unnecessary"
+     ],
+     "answer": 0,
+     "explanation": "Çift kör tasarım yanlılığı önlemek içindir; doktorlar bilirse sonuçlar daha az güvenilir olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'deliberately' in the passage is closest in meaning to ___.",
+     "options": [
+      "intentionally",
+      "accidentally",
+      "quickly",
+      "cheaply",
+      "rarely"
+     ],
+     "answer": 0,
+     "explanation": "'deliberately designed' bilerek, kasıtlı olarak tasarlanmış demektir.",
+     "word": "deliberately"
+    }
+   ]
+  },
+  {
+   "title": "Screens, sitting and children's eyes",
+   "sentences": [
+    [
+     "Children today spend far more time in front of a screen than their parents did.",
+     "Bugünün çocukları ekran karşısında ebeveynlerinin geçirdiğinden çok daha fazla zaman geçiriyor."
+    ],
+    [
+     "Doctors anticipate that half of the world's population will have myopia by 2050, and close work combined with little time outdoors appears to be one reason.",
+     "Doktorlar 2050'ye kadar dünya nüfusunun yarısının miyop olacağını öngörüyor; yakın mesafede çalışma ile dışarıda az zaman geçirmenin birleşimi nedenlerden biri gibi görünüyor."
+    ],
+    [
+     "Children who sit for hours are also less active, and a growing number are becoming obese.",
+     "Saatlerce oturan çocuklar ayrıca daha az hareket ediyor ve giderek artan sayıda çocuk obez oluyor."
+    ],
+    [
+     "Few parents understand the magnitude of these risks.",
+     "Pek az ebeveyn bu risklerin boyutunu kavrıyor."
+    ],
+    [
+     "Experts therefore recommend at least two hours of outdoor play every day and a break from the screen every twenty minutes.",
+     "Bu yüzden uzmanlar her gün en az iki saat açık havada oyun ve yirmi dakikada bir ekrana ara verilmesini öneriyor."
+    ]
+   ],
+   "targets": [
+    [
+     "child",
+     "Children"
+    ],
+    [
+     "screen",
+     "screen"
+    ],
+    [
+     "parent",
+     "parents"
+    ],
+    [
+     "anticipate",
+     "anticipate"
+    ],
+    [
+     "myopia",
+     "myopia"
+    ],
+    [
+     "sit",
+     "sit"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "obese",
+     "obese"
+    ],
+    [
+     "magnitude",
+     "magnitude"
+    ],
+    [
+     "recommend",
+     "recommend"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the effects of long screen time on children's eyesight and weight",
+      "why children should not play outdoors",
+      "how screens are manufactured",
+      "the benefits of sitting for long periods",
+      "why myopia is becoming less common"
+     ],
+     "answer": 0,
+     "explanation": "Metin uzun ekran süresinin çocukların görme ve kilosu üzerindeki etkilerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that playing outdoors ___.",
+     "options": [
+      "may help to protect children's eyesight",
+      "causes myopia",
+      "makes children less active",
+      "has no effect on weight",
+      "should be limited to twenty minutes"
+     ],
+     "answer": 0,
+     "explanation": "Dışarıda az zaman geçirmek miyopinin nedenlerinden biridir; açık havada oyun görmeyi korumaya yardım edebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'magnitude' in the passage is closest in meaning to ___.",
+     "options": [
+      "size",
+      "cost",
+      "history",
+      "cause",
+      "name"
+     ],
+     "answer": 0,
+     "explanation": "'the magnitude of these risks' risklerin boyutu, büyüklüğü demektir.",
+     "word": "magnitude"
+    }
+   ]
+  }
+ ]
+}
