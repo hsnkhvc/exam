@@ -12,16 +12,16 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0103 | **bone** | noun · temel | kemik | bone density — kemik yoğunluğu<br>break a bone — bir kemiği kırmak | Calcium helps to keep the bones strong.<br>*Kalsiyum kemiklerin güçlü kalmasına yardım eder.* |  | |
 | ☐ | sag-0104 | **skin** | noun · temel | deri, cilt | skin cancer — cilt kanseri<br>skin infection — deri enfeksiyonu | Too much sun can damage the skin.<br>*Fazla güneş cilde zarar verebilir.* |  | |
 | ☐ | sag-0105 | **muscle** | noun · temel | kas | muscle strength — kas gücü<br>muscle pain — kas ağrısı | Regular training increases muscle strength.<br>*Düzenli antrenman kas gücünü artırır.* |  | |
-| ☐ | sag-0106 | **drug** | noun · temel | ilaç, uyuşturucu | a new drug — yeni bir ilaç<br>drug abuse — madde bağımlılığı, uyuşturucu kullanımı | The new drug lowered blood pressure in most patients.<br>*Yeni ilaç hastaların çoğunda kan basıncını düşürdü.* | medicine, medication | |
+| ☐ | sag-0106 | **drug** | noun · temel | ilaç, uyuşturucu | a new drug — yeni bir ilaç<br>drug abuse — madde kötüye kullanımı | The new drug lowered blood pressure in most patients.<br>*Yeni ilaç hastaların çoğunda kan basıncını düşürdü.* | medicine, medication | |
 | ☐ | sag-0107 | **injury** | noun · temel | yaralanma, sakatlık | a head injury — kafa yaralanması<br>suffer an injury — yaralanmak, sakatlanmak | He suffered a serious knee injury during the match.<br>*Maç sırasında ciddi bir diz sakatlığı geçirdi.* | wound, damage | |
 | ☐ | sag-0108 | **illness** | noun · temel | hastalık | a serious illness — ciddi bir hastalık<br>mental illness — ruhsal hastalık | She missed two weeks of work because of illness.<br>*Hastalık nedeniyle iki hafta işe gidemedi.* | sickness, disease | |
-| ☐ | sag-0109 | **cure** | verb · temel | tedavi edip iyileştirmek | cure a disease — bir hastalığı tedavi edip iyileştirmek<br>be cured of — ...den kurtulmak, iyileşmek | Antibiotics can cure most bacterial infections.<br>*Antibiyotikler bakteriyel enfeksiyonların çoğunu tedavi edip iyileştirebilir.* | remedy | |
+| ☐ | sag-0109 | **cure** | verb · temel | iyileştirmek, şifa vermek | cure a disease — bir hastalığı iyileştirmek<br>be cured of — ...den kurtulmak, iyileşmek | Antibiotics can cure most bacterial infections.<br>*Antibiyotikler bakteriyel enfeksiyonların çoğunu iyileştirebilir.* | remedy | |
 | ☐ | sag-0110 | **heal** | verb · temel | (yara) kapanmak, iyileşmek | heal quickly — çabuk iyileşmek<br>wound healing — yara iyileşmesi | The cut on his hand healed within a week.<br>*Elindeki kesik bir hafta içinde iyileşti.* | mend | |
 | ☐ | sag-0111 | **pregnancy** | noun · temel | gebelik, hamilelik | during pregnancy — gebelik sırasında<br>early pregnancy — erken gebelik | Women should avoid alcohol during pregnancy.<br>*Kadınlar gebelik sırasında alkolden kaçınmalıdır.* |  | |
 | ☐ | sag-0112 | **smoke** | verb · temel | sigara içmek, duman çıkarmak | stop smoking — sigarayı bırakmak<br>smoke a cigarette — sigara içmek | People who smoke have a higher risk of lung disease.<br>*Sigara içen kişilerin akciğer hastalığı riski daha yüksektir.* |  | |
 | ☐ | sag-0113 | **alcohol** | noun · temel | alkol | alcohol consumption — alkol tüketimi<br>drink alcohol — alkol içmek | Heavy alcohol consumption damages the liver.<br>*Aşırı alkol tüketimi karaciğere zarar verir.* |  | |
 | ☐ | sag-0114 | **stress** | noun · temel | stres, gerginlik | under stress — stres altında<br>reduce stress — stresi azaltmak | Long periods of stress can weaken the immune system.<br>*Uzun süren stres bağışıklık sistemini zayıflatabilir.* | strain, pressure | |
-| ☐ | sag-0115 | **sleep** | noun · temel | uyku | lack of sleep — uykusuzluk<br>sleep quality — uyku kalitesi | Adults need about seven hours of sleep every night.<br>*Yetişkinlerin her gece yaklaşık yedi saat uykuya ihtiyacı vardır.* | rest | |
+| ☐ | sag-0115 | **sleep** | noun · temel | uyku | lack of sleep — uykusuzluk<br>sleep quality — uyku kalitesi | Most adults need at least seven hours of sleep every night.<br>*Çoğu yetişkinin her gece en az yedi saat uykuya ihtiyacı vardır.* | rest | |
 | ☐ | sag-0116 | **breathe** | verb · temel | nefes almak, solumak | breathe in — nefes almak, içine çekmek<br>difficulty breathing — nefes alma güçlüğü | Patients with asthma sometimes find it hard to breathe.<br>*Astım hastaları bazen nefes almakta zorlanır.* | inhale | |
 | ☐ | sag-0117 | **hospital** | noun · temel | hastane | be admitted to hospital — hastaneye yatırılmak<br>leave hospital — hastaneden taburcu olmak | She was admitted to hospital with a high fever.<br>*Yüksek ateşle hastaneye yatırıldı.* | clinic | |
 | ☐ | sag-0118 | **nurse** | noun · temel | hemşire | a hospital nurse — hastane hemşiresi<br>nurse practitioner — uzman hemşire | A nurse checks the patients every two hours.<br>*Bir hemşire hastaları iki saatte bir kontrol eder.* |  | |
@@ -103,7 +103,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0194 | **allergy** | noun · alan | alerji | an allergy to — ...e alerji<br>food allergy — gıda alerjisi | She has a serious allergy to peanuts.<br>*Yer fıstığına ciddi alerjisi var.* | sensitivity | |
 | ☐ | sag-0195 | **inhale** | verb · alan | solumak, içine çekmek | inhale smoke — duman solumak<br>inhaled medicine — solunan ilaç | Workers who inhale dust may develop lung disease.<br>*Toz soluyan işçilerde akciğer hastalığı gelişebilir.* | breathe in | |
 | ☐ | sag-0196 | **toxic** | adjective · alan | zehirli, toksik | toxic substances — zehirli maddeler<br>toxic to — ...için zehirli | Cigarette smoke contains many toxic chemicals.<br>*Sigara dumanı birçok zehirli kimyasal içerir.* | poisonous, harmful | |
-| ☐ | sag-0197 | **fatal** | adjective · alan | ölümcül | a fatal disease — ölümcül hastalık<br>prove fatal — ölümle sonuçlanmak | Without treatment, the infection can be fatal.<br>*Tedavi edilmezse enfeksiyon ölümcül olabilir.* | deadly, lethal | |
+| ☐ | sag-0197 | **fatal** | adjective · temel | ölümcül | a fatal disease — ölümcül hastalık<br>prove fatal — ölümle sonuçlanmak | Without treatment, the infection can be fatal.<br>*Tedavi edilmezse enfeksiyon ölümcül olabilir.* | deadly, lethal | |
 | ☐ | sag-0198 | **screening** | noun · alan | tarama | cancer screening — kanser taraması<br>screening programme — tarama programı | Screening can find cancer before symptoms appear.<br>*Tarama kanseri belirtiler ortaya çıkmadan bulabilir.* |  | |
 | ☐ | sag-0199 | **organ** | noun · alan | organ | organ transplant — organ nakli<br>internal organs — iç organlar | The skin is the largest organ of the body.<br>*Deri vücudun en büyük organıdır.* |  | |
 | ☐ | sag-0200 | **addiction** | noun · alan | bağımlılık | drug addiction — madde bağımlılığı<br>addiction to — ...e bağımlılık | Nicotine addiction makes it hard to stop smoking.<br>*Nikotin bağımlılığı sigarayı bırakmayı zorlaştırır.* | dependence | |
@@ -112,7 +112,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sag-p008 · Why cancer screening saves lives
 
-94 kelime · hedefler: Cancer (cancer), Screening (screening), tumour (tumour), test (test), physician (physician), sample (sample), tissue (tissue), malignant (malignant), benign (benign), initial (initial), crucial (crucial), prognosis (prognosis), estimated (estimate), result (result)
+94 kelime · hedefler: Cancer (cancer), Screening (screening), tumour (tumour), test (test), physician (physician), sample (sample), tissue (tissue), malignant (malignant), benign (benign), initial (initial), crucial (crucial), prognosis (prognosis), estimated (estimate), result (result), prevent (prevent)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -125,31 +125,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p008-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Every tumour found by screening is malignant.
-- B) Screening is useful only after symptoms appear.
-- C) Physicians no longer need tissue samples to diagnose cancer.
-- D) Screening helps to find cancer early, when it is easier to treat. ✅
-- E) Regular screening has no effect on the number of deaths.
+- A) Every tumour found by screening turns out to be malignant later.
+- B) Tissue samples are no longer needed to decide if a tumour is malignant.
+- C) Screening helps to find cancer early, when it is easier to treat. ✅
+- D) Regular screening has little effect on the number of cancer deaths.
+- E) Screening is useful mainly after a patient has noticed symptoms.
 
 Açıklama: Metin taramanın kanseri belirtiler çıkmadan, tedavisi daha kolayken bulmaya yaradığını anlatır.
 
 **☐ sag-p008-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) screening programmes are designed for people who already feel ill
+- A) screening programmes are mainly designed for people who already feel ill
 - B) a patient whose cancer has not spread is likely to have a better prognosis ✅
-- C) a positive screening result always confirms cancer
-- D) benign tumours spread more quickly than malignant ones
-- E) further tests are rarely needed after screening
+- C) a positive screening result is enough to confirm that a patient has cancer
+- D) benign tumours usually spread through the body faster than malignant ones
+- E) the prognosis depends more on the patient's age than on how far it spread
 
 Açıklama: Prognoz hastalığın ne kadar yayıldığına bağlıdır; yayılmamış kanserde prognoz daha iyidir.
 
 **☐ sag-p008-q3 (baglam)** The word 'crucial' in the passage is closest in meaning to ___.
 
 - A) highly unusual
-- B) completely safe
-- C) very important ✅
-- D) rather painful
-- E) fairly easy
+- B) fairly easy
+- C) rather painful
+- D) completely safe
+- E) very important ✅
 
 Açıklama: 'This initial step is crucial' ilk adımın çok önemli olduğunu söyler.
 
@@ -167,37 +167,37 @@ Açıklama: 'This initial step is crucial' ilk adımın çok önemli olduğunu s
 
 **☐ sag-p009-q1 (anaFikir)** The passage mainly discusses ___.
 
-- A) how to treat a cough with medicine
-- B) the harmful effects of smoking on the body and why quitting is difficult ✅
-- C) the history of cigarette production
-- D) why stroke is more common in young people
-- E) the benefits of nicotine for the heart
+- A) why most smokers find it easy to stop once they know the dangers
+- B) the chemicals in cigarettes and how they are produced in factories
+- C) the reasons why smoking damages the lungs but not the heart
+- D) how nicotine helps the body recover from the damage of smoking
+- E) the harm smoking does to the body and why quitting is difficult ✅
 
 Açıklama: Metin sigaranın akciğer, damar ve kalp üzerindeki zararlarını ve bağımlılık nedeniyle bırakmanın zorluğunu anlatır.
 
 **☐ sag-p009-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) only the lungs are affected by smoking
-- B) stopping smoking is beneficial even after many years of damage ✅
-- C) nicotine makes it easier to quit smoking
-- D) smokers rarely have breathing problems
-- E) all the damage caused by smoking is permanent
+- A) the lungs are the only part of the body that smoking affects
+- B) smokers rarely have a cough or any difficulty in breathing
+- C) all the damage caused by smoking is permanent and cannot recover
+- D) nicotine addiction makes it easier for smokers to quit for good
+- E) stopping smoking is beneficial even after many years of damage ✅
 
 Açıklama: Hasarın bir kısmı sürse de vücut son sigaradan sonra toparlanmaya başlar; yani bırakmak her zaman yararlıdır.
 
 **☐ sag-p009-q3 (baglam)** The word 'persist' in the passage is closest in meaning to ___.
 
-- A) disappear
-- B) begin
-- C) continue ✅
-- D) improve
-- E) spread
+- A) improve
+- B) disappear
+- C) begin
+- D) spread
+- E) continue ✅
 
 Açıklama: 'Some of the damage may persist for years' hasarın yıllarca sürebileceğini anlatır.
 
 ### ☐ sag-p010 · How a new drug reaches patients
 
-91 kelime · hedefler: drug (drug), prescribed (prescribe), investigate (investigate), trial (trial), conducted (conduct), participant (participant), administered (administer), method (method), placebo (placebo), evaluate (evaluate), medication (medication), demonstrates (demonstrate), benefits (benefit), require (require)
+91 kelime · hedefler: drug (drug), prescribed (prescribe), investigate (investigate), trial (trial), conducted (conduct), participant (participant), administered (administer), method (method), placebo (placebo), evaluate (evaluate), medication (medication), demonstrates (demonstrate), benefits (benefit), require (require), effect (effect)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -210,31 +210,31 @@ Açıklama: 'Some of the damage may persist for years' hasarın yıllarca süreb
 
 **☐ sag-p010-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how doctors choose which drug to prescribe
-- B) the cost of producing a new medication
-- C) the long and careful process of testing a new drug before it is used ✅
-- D) the reasons why most drugs are dangerous
-- E) why animals are no longer used in research
+- A) the long and careful process of testing a new drug before use ✅
+- B) the reasons why clinical trials no longer include animal studies
+- C) the high cost of producing a new medicine for ordinary patients
+- D) the way doctors decide which drug to prescribe for each patient
+- E) the reasons why most new drugs are found to be too dangerous
 
 Açıklama: Metin yeni bir ilacın hastalara ulaşmadan önce geçtiği araştırma aşamalarını anlatır.
 
 **☐ sag-p010-q2 (cikarim)** It can be inferred from the passage that a placebo is used in order to ___.
 
-- A) compare the real effect of the drug with no treatment ✅
-- B) reduce the cost of the trial
-- C) increase the benefits of the drug
-- D) make the trial shorter
-- E) replace the drug if it fails
+- A) reduce the total cost of running the clinical trial
+- B) compare the drug's real effect with receiving no treatment ✅
+- C) shorten the ten years that the approval process takes
+- D) increase the benefits that the new drug can provide
+- E) give patients a safe option if the new drug fails
 
 Açıklama: Plasebo, ilacın gerçek etkisini ölçmek için karşılaştırma grubu oluşturur.
 
 **☐ sag-p010-q3 (baglam)** The word 'administered' in the passage is closest in meaning to ___.
 
-- A) sold
-- B) given ✅
-- C) banned
-- D) refused
-- E) produced
+- A) banned
+- B) sold
+- C) given ✅
+- D) produced
+- E) refused
 
 Açıklama: 'the drug is administered' ilacın verildiği, uygulandığı anlamındadır.
 
@@ -252,21 +252,21 @@ Açıklama: 'the drug is administered' ilacın verildiği, uygulandığı anlam�
 
 **☐ sag-p011-q1 (anaFikir)** The main purpose of the passage is to ___.
 
-- A) explain how infectious diseases spread and how their spread can be slowed ✅
-- B) show that fever is the most dangerous symptom
-- C) argue that pandemics cannot be detected early
-- D) describe the structure of a virus in detail
-- E) prove that washing hands removes all danger of infection
+- A) argue that pandemics are impossible to detect at an early stage
+- B) explain why local outbreaks rarely turn into a global pandemic
+- C) describe how antibodies are produced after a person has a fever
+- D) show that washing hands can remove all danger of infection
+- E) explain how infectious diseases spread and how spread can be slowed ✅
 
 Açıklama: Metin bulaşıcı hastalıkların nasıl yayıldığını ve yayılmanın nasıl yavaşlatılabileceğini açıklar.
 
 **☐ sag-p011-q2 (cikarim)** According to the passage, a new pathogen can spread very quickly because ___.
 
-- A) hospitals have too few patients
-- B) washing hands increases transmission
-- C) people have not yet developed antibodies against it ✅
-- D) it is never contagious
-- E) fever prevents the virus from spreading
+- A) new pathogens spread only through direct physical contact
+- B) people with a fever cannot pass it on to other people
+- C) hospitals are not able to measure the incidence of fever
+- D) people have not yet developed any antibodies against it ✅
+- E) washing hands increases the transmission of new viruses
 
 Açıklama: Yeni bir etkene karşı kimsede antikor olmadığından yerel salgın hızla pandemiye dönüşebilir.
 
@@ -274,15 +274,15 @@ Açıklama: Yeni bir etkene karşı kimsede antikor olmadığından yerel salgı
 
 - A) slowly developing
 - B) easily passed on ✅
-- C) rarely fatal
-- D) hardly noticed
-- E) easily cured
+- C) easily cured
+- D) rarely fatal
+- E) hardly noticed
 
 Açıklama: 'highly contagious' bir hastalığın kolayca bulaştığı anlamına gelir.
 
 ### ☐ sag-p012 · Genes, mutations and inherited disease
 
-86 kelime · hedefler: gene (gene), protein (protein), enzyme (enzyme), mutation (mutation), alter (alter), whereas (whereas), involved (involve), conditions (condition), organ (organ), kidney (kidney), demonstrated (demonstrate), established (establish), relevant (relevant)
+86 kelime · hedefler: gene (gene), protein (protein), enzyme (enzyme), mutation (mutation), alter (alter), whereas (whereas), involved (involve), conditions (condition), organ (organ), kidney (kidney), demonstrated (demonstrate), established (establish), relevant (relevant), affect (affect)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -294,31 +294,31 @@ Açıklama: 'highly contagious' bir hastalığın kolayca bulaştığı anlamın
 
 **☐ sag-p012-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why every mutation causes a serious illness
-- B) how changes in genes can lead to disease, and what is still unknown ✅
-- C) the role of diet in kidney disease
-- D) why environment has no effect on health
-- E) how enzymes help the body process food
+- A) how enzymes help the body to process food and protect the kidneys
+- B) how changes in genes can lead to disease, and what remains unknown ✅
+- C) why every mutation in a gene leads to a serious disease in the body
+- D) how scientists have identified the genes behind most common diseases
+- E) why the environment has no influence on diseases passed on in families
 
 Açıklama: Metin gen mutasyonlarının hastalığa nasıl yol açabileceğini ve henüz bilinmeyenleri anlatır.
 
 **☐ sag-p012-q2 (cikarim)** It can be inferred from the passage that most common conditions ___.
 
-- A) are never related to mutations
-- B) cannot be passed from parents to children
-- C) are caused by a single known gene
-- D) affect only the kidney
-- E) are caused by a combination of genes and the environment ✅
+- A) are each caused by a single gene that is known
+- B) cannot be passed on from parents to children
+- C) mainly affect organs such as the kidney or liver
+- D) are caused by both genes and the environment ✅
+- E) are never related to any kind of gene mutation
 
 Açıklama: Yaygın hastalıklarda ilgili genler henüz saptanamamıştır çünkü çevre de rol oynar; yani hem gen hem çevre etkilidir.
 
 **☐ sag-p012-q3 (baglam)** The word 'alter' in the passage is closest in meaning to ___.
 
-- A) copy
-- B) change ✅
-- C) repeat
-- D) protect
-- E) read
+- A) change ✅
+- B) repeat
+- C) copy
+- D) read
+- E) protect
 
 Açıklama: 'A mutation can alter these instructions' mutasyonun talimatları değiştirebileceğini anlatır.
 
@@ -336,73 +336,73 @@ Açıklama: 'A mutation can alter these instructions' mutasyonun talimatları de
 
 **☐ sag-p013-q1 (anaFikir)** The passage is mainly concerned with ___.
 
-- A) the way neurons are formed in children
-- B) how the liver repairs itself
-- C) the benefits of moderate drinking for memory
+- A) the reasons why the liver is the only organ that alcohol damages
+- B) the ways in which alcohol helps neurons send signals more quickly
+- C) the benefits of moderate drinking for memory and cognitive function
 - D) the short- and long-term effects of alcohol on the brain and body ✅
-- E) laws about alcohol in different countries
+- E) the laws that different countries use to limit the sale of alcohol
 
 Açıklama: Metin alkolün beyin ve vücut üzerindeki kısa ve uzun vadeli etkilerini anlatır.
 
 **☐ sag-p013-q2 (cikarim)** It can be inferred from the passage that young people are more vulnerable to alcohol because ___.
 
-- A) alcohol does not affect neurons in young people
-- B) their brains have not finished developing ✅
-- C) their livers are stronger than those of adults
-- D) they drink less than adults
-- E) they react more quickly to danger
+- A) their livers are stronger than those of adults
+- B) they usually drink much less than older adults
+- C) alcohol does not affect neurons in young people
+- D) their brains have not yet finished developing ✅
+- E) they react more quickly to danger than adults
 
 Açıklama: Gençlerin beyni hâlâ geliştiği için alkolün zararına daha açıktırlar.
 
 **☐ sag-p013-q3 (baglam)** The word 'primarily' in the passage is closest in meaning to ___.
 
-- A) slowly
-- B) rarely
-- C) mainly ✅
-- D) suddenly
+- A) mainly ✅
+- B) suddenly
+- C) slowly
+- D) rarely
 - E) partly
 
 Açıklama: 'primarily damages the liver' esas olarak karaciğere zarar verdiğini anlatır.
 
 ### ☐ sag-p014 · Healthy habits during pregnancy
 
-82 kelime · hedefler: pregnancy (pregnancy), adequate (adequate), bone (bone), blood (blood), recommend (recommend), measure (measure), cohort (cohort), sufficient (sufficient), sleep (sleep), stress (stress), appropriate (appropriate), drugs (drug), crucial (crucial)
+81 kelime · hedefler: pregnancy (pregnancy), adequate (adequate), bone (bone), blood (blood), recommend (recommend), measure (measure), cohort (cohort), sufficient (sufficient), sleep (sleep), stress (stress), appropriate (appropriate), drugs (drug), crucial (crucial), blood pressure (blood pressure)
 
 | Cümle | Çeviri |
 | --- | --- |
 | During pregnancy, a woman needs adequate nutrition to support the growth of her baby. | Gebelik sırasında bir kadının bebeğinin büyümesini desteklemek için yeterli beslenmeye ihtiyacı vardır. |
 | Calcium is crucial for healthy bone development, while iron helps to carry oxygen in the blood. | Kalsiyum sağlıklı kemik gelişimi için çok önemlidir; demir ise kanda oksijen taşınmasına yardım eder. |
 | Doctors recommend regular check-ups, during which they carefully measure blood pressure and weight. | Doktorlar düzenli kontroller önerir; bu kontrollerde kan basıncını ve kiloyu ölçerler. |
-| A large cohort study showed that mothers who did not get sufficient sleep or lived under constant stress were more likely to have small babies. | Büyük bir kohort araştırması, yeterli uyku almayan ya da sürekli stres altında yaşayan annelerin küçük bebek doğurma olasılığının daha yüksek olduğunu gösterdi. |
+| Large cohort studies suggest that mothers who did not get sufficient sleep or lived under constant stress were more likely to have small babies. | Büyük kohort araştırmaları, yeterli uyku almayan ya da sürekli stres altında yaşayan annelerin küçük bebek doğurma olasılığının daha yüksek olduğunu düşündürmektedir. |
 | Any medication should be appropriate for pregnancy, as some drugs can harm the baby. | Kullanılan her ilaç gebeliğe uygun olmalıdır, çünkü bazı ilaçlar bebeğe zarar verebilir. |
 
 **☐ sag-p014-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Pregnant women should avoid all medication.
-- B) A mother's health habits during pregnancy can affect her baby. ✅
-- C) Iron is more important than calcium during pregnancy.
-- D) Regular check-ups are unnecessary during pregnancy.
-- E) Stress has no effect on babies.
+- A) Pregnant women should avoid all medication until the baby is born.
+- B) A mother's health and habits during pregnancy can affect her baby. ✅
+- C) Iron is more important than calcium for the baby's bone development.
+- D) Regular check-ups are needed only when a pregnant woman feels unwell.
+- E) Stress and sleep during pregnancy have little effect on the baby.
 
 Açıklama: Metin gebelikteki beslenme, uyku, stres ve ilaç kullanımının bebeği etkileyebileceğini anlatır.
 
 **☐ sag-p014-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) reducing stress during pregnancy may help the baby grow normally ✅
-- B) calcium carries oxygen in the blood
-- C) sleep is not important for pregnant women
-- D) all drugs are safe during pregnancy
-- E) doctors do not check weight during pregnancy
+- A) most drugs are safe to take at any stage of pregnancy without advice
+- B) getting enough sleep matters little for the health of pregnant women
+- C) calcium is the mineral that carries oxygen in the mother's blood
+- D) reducing stress during pregnancy may help the baby grow normally ✅
+- E) doctors stop measuring weight once a pregnancy has been confirmed
 
-Açıklama: Sürekli stres altındaki annelerin küçük bebek doğurma olasılığı yüksektir; stresi azaltmak bebeğin normal büyümesine yardım edebilir.
+Açıklama: Araştırmalar sürekli stres altındaki annelerin küçük bebek doğurma olasılığının yüksek olduğunu düşündürür; stresi azaltmak bebeğin normal büyümesine yardım edebilir.
 
 **☐ sag-p014-q3 (baglam)** The word 'adequate' in the passage is closest in meaning to ___.
 
-- A) expensive
+- A) unusual
 - B) enough ✅
-- C) unusual
-- D) special
-- E) limited
+- C) expensive
+- D) limited
+- E) special
 
 Açıklama: 'adequate nutrition' yeterli beslenme demektir.
 

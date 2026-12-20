@@ -10,9 +10,9 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0301 | **eye** | noun · temel | göz | eye test — göz muayenesi<br>eye drops — göz damlası | Regular eye tests can detect problems early.<br>*Düzenli göz muayeneleri sorunları erken saptayabilir.* |  | |
 | ☐ | sag-0302 | **ear** | noun · temel | kulak | ear infection — kulak enfeksiyonu<br>inner ear — iç kulak | Ear infections are common in young children.<br>*Kulak enfeksiyonları küçük çocuklarda yaygındır.* |  | |
 | ☐ | sag-0303 | **tooth** | noun · temel | diş | tooth decay — diş çürüğü<br>brush your teeth — dişlerini fırçalamak | Brush your teeth twice a day to prevent tooth decay.<br>*Diş çürüğünü önlemek için dişlerinizi günde iki kez fırçalayın.* |  | |
-| ☐ | sag-0304 | **food** | noun · temel | yiyecek, besin | processed food — işlenmiş gıda<br>food poisoning — gıda zehirlenmesi | Processed food often contains too much salt.<br>*İşlenmiş gıdalar çoğu zaman fazla tuz içerir.* | nutrition | |
+| ☐ | sag-0304 | **food** | noun · temel | yiyecek, besin | processed food — işlenmiş gıda<br>food poisoning — gıda zehirlenmesi | Processed food often contains too much salt.<br>*İşlenmiş gıdalar çoğu zaman fazla tuz içerir.* |  | |
 | ☐ | sag-0305 | **fruit** | noun · temel | meyve | fresh fruit — taze meyve<br>fruit juice — meyve suyu | Fresh fruit is a good source of vitamins.<br>*Taze meyve iyi bir vitamin kaynağıdır.* |  | |
-| ☐ | sag-0306 | **vegetable** | noun · temel | sebze | green vegetables — yeşil sebzeler<br>fruit and vegetables — meyve ve sebzeler | Green vegetables are rich in iron.<br>*Yeşil sebzeler demir açısından zengindir.* |  | |
+| ☐ | sag-0306 | **vegetable** | noun · temel | sebze | green vegetables — yeşil sebzeler<br>fruit and vegetables — meyve ve sebzeler | Green leafy vegetables contain iron and folic acid.<br>*Yeşil yapraklı sebzeler demir ve folik asit içerir.* |  | |
 | ☐ | sag-0307 | **salt** | noun · temel | tuz | salt intake — tuz alımı<br>reduce salt — tuzu azaltmak | Reducing salt intake lowers blood pressure.<br>*Tuz alımını azaltmak kan basıncını düşürür.* | sodium | |
 | ☐ | sag-0308 | **sugar** | noun · temel | şeker | added sugar — ilave şeker<br>blood sugar — kan şekeri | Soft drinks contain large amounts of added sugar.<br>*Gazlı içecekler büyük miktarda ilave şeker içerir.* |  | |
 | ☐ | sag-0309 | **fat** | noun · temel | yağ | saturated fat — doymuş yağ<br>body fat — vücut yağı | Foods high in saturated fat raise cholesterol.<br>*Doymuş yağ oranı yüksek besinler kolesterolü yükseltir.* |  | |
@@ -112,7 +112,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sag-p022 · Hidden hunger: vitamin and mineral deficiency
 
-91 kelime · hedefler: proportion (proportion), vitamins (vitamin), Iron (iron), deficiency (deficiency), notably (notably), anaemia (anaemia), provide (provide), oxygen (oxygen), malnutrition (malnutrition), fruit (fruit), vegetables (vegetable), poor (poor), likelihood (likelihood), fundamental (fundamental)
+91 kelime · hedefler: proportion (proportion), vitamins (vitamin), Iron (iron), deficiency (deficiency), notably (notably), anaemia (anaemia), provide (provide), oxygen (oxygen), malnutrition (malnutrition), fruit (fruit), vegetables (vegetable), poor (poor), likelihood (likelihood), fundamental (fundamental), diet (diet)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -124,31 +124,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p022-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the benefits of eating more calories
-- B) the problem of vitamin and mineral deficiency, even among people who eat enough calories ✅
-- C) why rich countries have no nutritional problems
-- D) why pregnant women should avoid vegetables
-- E) the treatment of anaemia with surgery
+- A) the health benefits of eating more calories in rich and poor countries
+- B) the reasons why malnutrition and hidden hunger are exactly the same
+- C) why rich countries no longer have any serious nutritional problems
+- D) why pregnant women and children need fewer vitamins than other adults
+- E) vitamin and mineral deficiency, even among people who eat enough calories ✅
 
 Açıklama: Metin yeterli kalori alan insanlarda bile görülen vitamin ve mineral eksikliğini anlatır.
 
 **☐ sag-p022-q2 (cikarim)** It can be inferred from the passage that a person who is not underweight ___.
 
-- A) cannot develop anaemia
-- B) gets too much iron
-- C) may still suffer from a vitamin or mineral deficiency ✅
-- D) does not need to improve their diet
-- E) always eats enough fruit and vegetables
+- A) always eats enough fruit and vegetables
+- B) cannot develop anaemia or iron deficiency
+- C) may still lack certain vitamins or minerals ✅
+- D) usually gets far too much iron from food
+- E) does not need to change their diet at all
 
 Açıklama: "Gizli açlık"ta insanlar bol kalori alıp yine de vitamin eksikliği yaşayabilir.
 
 **☐ sag-p022-q3 (baglam)** The word 'notably' in the passage is closest in meaning to ___.
 
-- A) recently
-- B) slowly
-- C) rarely
-- D) partly
-- E) especially ✅
+- A) especially ✅
+- B) partly
+- C) slowly
+- D) rarely
+- E) recently
 
 Açıklama: 'notably frequent among pregnant women' özellikle gebe kadınlarda sık görüldüğünü anlatır.
 
@@ -166,30 +166,30 @@ Açıklama: 'notably frequent among pregnant women' özellikle gebe kadınlarda 
 
 **☐ sag-p023-q1 (anaFikir)** The passage mainly discusses ___.
 
-- A) the benefits of sweet drinks
-- B) why fibre causes weight gain
-- C) how to brush teeth correctly
-- D) the history of salt production
-- E) the health effects of too much sugar and salt in the modern diet ✅
+- A) the reasons why salt is less harmful than sugar for the heart
+- B) the best way to brush teeth and prevent tooth decay
+- C) the reasons why fibre in food causes people to gain weight
+- D) the health effects of too much sugar and salt in modern diets ✅
+- E) the benefits of sweet drinks for energy and concentration
 
 Açıklama: Metin modern beslenmedeki fazla şeker ve tuzun sağlık üzerindeki etkilerini anlatır.
 
 **☐ sag-p023-q2 (cikarim)** It can be inferred from the passage that meals high in fibre ___.
 
-- A) keep people feeling full for longer ✅
-- B) cause tooth decay
-- C) make people gain weight faster
-- D) contain large amounts of salt
-- E) raise blood pressure
+- A) cause tooth decay more than sweet drinks
+- B) raise blood pressure and harm the kidneys
+- C) keep people feeling full for a longer time ✅
+- D) make people gain weight more quickly
+- E) usually contain large amounts of salt
 
 Açıklama: Lif oranı düşük öğünler çabuk acıktırır; buradan lifli öğünlerin daha uzun tok tuttuğu çıkarılır.
 
 **☐ sag-p023-q3 (baglam)** The word 'eventually' in the passage is closest in meaning to ___.
 
-- A) once
-- B) immediately
+- A) never
+- B) once
 - C) in the end ✅
-- D) never
+- D) immediately
 - E) rarely
 
 Açıklama: 'may eventually damage the heart' sonunda, zamanla zarar verebileceğini anlatır.
@@ -208,30 +208,30 @@ Açıklama: 'may eventually damage the heart' sonunda, zamanla zarar verebilece�
 
 **☐ sag-p024-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Dialysis is more effective than a kidney transplant.
-- B) Only family members can donate kidneys.
-- C) Kidney transplants are always rejected by the body.
-- D) The demand for kidney transplants is falling.
-- E) Patients with kidney failure can be treated with dialysis or a transplant, but organs are scarce. ✅
+- A) Only members of the patient's family are allowed to donate a kidney.
+- B) Kidney failure is treated with dialysis or transplants, but organs are scarce. ✅
+- C) Kidney transplants are usually rejected unless the donor is still alive.
+- D) The demand for kidney transplants is falling because dialysis has improved.
+- E) Dialysis offers a better quality of life than a kidney transplant for most.
 
 Açıklama: Metin böbrek yetmezliğinin diyaliz ya da nakille tedavi edildiğini ve organ sıkıntısını anlatır.
 
 **☐ sag-p024-q2 (cikarim)** It can be inferred from the passage that patients on dialysis ___.
 
-- A) do not have renal failure
-- B) take no medicine
-- C) are cured after one session
-- D) have to spend a lot of time receiving treatment ✅
-- E) never need a transplant
+- A) clean their blood at home without any machine
+- B) have to spend a lot of time receiving treatment ✅
+- C) no longer need to wait for a kidney transplant
+- D) do not take any medicine between their sessions
+- E) are usually cured after a few weeks of sessions
 
 Açıklama: Diyaliz haftada birkaç kez yapılır; yani hastalar tedaviye çok zaman ayırmak zorundadır.
 
 **☐ sag-p024-q3 (baglam)** The word 'outweigh' in the passage is closest in meaning to ___.
 
-- A) are smaller than
-- B) are greater than ✅
-- C) replace
-- D) are equal to
+- A) are equal to
+- B) replace
+- C) are smaller than
+- D) are greater than ✅
 - E) depend on
 
 Açıklama: 'the benefits far outweigh the risks' yararların risklerden çok daha büyük olduğunu anlatır.
@@ -250,37 +250,37 @@ Açıklama: 'the benefits far outweigh the risks' yararların risklerden çok da
 
 **☐ sag-p025-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the dangers of eye surgery
-- B) how the brain produces sound
-- C) why young people lose their hearing
-- D) common problems with sight and hearing in older people, many of which can be treated ✅
-- E) why older people should avoid tests
+- A) the reasons why older people should have fewer medical tests
+- B) common sight and hearing problems in old age, many of them treatable ✅
+- C) the way the brain processes high and low sounds in older adults
+- D) the reasons why young people lose their hearing faster than adults
+- E) the dangers of eye surgery for patients with cataracts or glaucoma
 
 Açıklama: Metin yaşlılarda sık görülen görme ve işitme sorunlarını ve bunların tedavi edilebileceğini anlatır.
 
 **☐ sag-p025-q2 (cikarim)** It can be inferred from the passage that many older people ___.
 
-- A) do not seek treatment because they think their problems are normal ✅
-- B) refuse to have cataract surgery
-- C) hear high sounds better than low sounds
-- D) have no problems with their eyes
-- E) are treated by paediatric doctors
+- A) refuse cataract surgery because they are afraid of the operation
+- B) do not seek treatment because they think the problems are normal ✅
+- C) hear high sounds more clearly than they hear low sounds
+- D) are already tested regularly by geriatric specialists every year
+- E) lose their sight and hearing suddenly rather than gradually
 
 Açıklama: Bu değişikliklerin olağan olduğu varsayılır; bu yüzden birçok yaşlı tedavi aramayabilir.
 
 **☐ sag-p025-q3 (baglam)** The word 'perceive' in the passage is closest in meaning to ___.
 
-- A) repeat
-- B) damage
-- C) produce
-- D) notice ✅
-- E) ignore
+- A) notice ✅
+- B) ignore
+- C) damage
+- D) repeat
+- E) produce
 
 Açıklama: 'perceive high sounds less clearly' tiz sesleri daha az net fark etmek, algılamak demektir.
 
 ### ☐ sag-p026 · Seeing the doctor from home
 
-87 kelime · hedefler: Telemedicine (telemedicine), doctor (doctor), clinic (clinic), pandemic (pandemic), adopted (adopt), feasible (feasible), outpatient (outpatient), shift (shift), access (access), cost (cost), allocate (allocate), resources (resource), staff (staff)
+87 kelime · hedefler: Telemedicine (telemedicine), doctor (doctor), clinic (clinic), pandemic (pandemic), adopted (adopt), feasible (feasible), outpatient (outpatient), shift (shift), access (access), cost (cost), allocate (allocate), resources (resource), staff (staff), reduced (reduce)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -292,37 +292,37 @@ Açıklama: 'perceive high sounds less clearly' tiz sesleri daha az net fark etm
 
 **☐ sag-p026-q1 (anaFikir)** The passage mainly discusses ___.
 
-- A) why doctors dislike video calls
-- B) the advantages and limits of telemedicine ✅
-- C) how to build a hospital in a remote area
-- D) why clinics should be closed
-- E) the history of the pandemic
+- A) the advantages and the limits of telemedicine ✅
+- B) the cost of building clinics in remote areas
+- C) the reasons why clinics should be closed completely
+- D) the reasons why doctors dislike video consultations
+- E) the history of health care during the pandemic
 
 Açıklama: Metin uzaktan sağlık hizmetinin yararlarını ve sınırlarını anlatır.
 
 **☐ sag-p026-q2 (cikarim)** It can be inferred from the passage that telemedicine ___.
 
-- A) was rarely used during the pandemic
-- B) makes all examinations unnecessary
-- C) cannot completely replace face-to-face visits ✅
-- D) is only used by young doctors
-- E) increases the cost of travel
+- A) makes every physical examination unnecessary
+- B) increases the cost of travel for most patients
+- C) was rarely used during the recent pandemic
+- D) cannot completely replace face-to-face visits ✅
+- E) is easier for older patients than for others
 
 Açıklama: Bazı muayeneler uzaktan yapılamadığı için yüz yüze görüşmenin yerini tamamen tutamaz.
 
 **☐ sag-p026-q3 (baglam)** The word 'feasible' in the passage is closest in meaning to ___.
 
-- A) illegal
-- B) practical ✅
+- A) practical ✅
+- B) dangerous
 - C) old-fashioned
-- D) expensive
-- E) dangerous
+- D) illegal
+- E) expensive
 
 Açıklama: 'a feasible option' uygulanabilir, yapılabilir bir seçenek demektir.
 
 ### ☐ sag-p027 · Living longer, living better
 
-87 kelime · hedefler: longevity (longevity), vaccines (vaccine), Epidemiology (epidemiology), poor (poor), sedentary (sedentary), burden (burden), sustain (sustain), implemented (implement), policies (policy), fit (fit), extent (extent), ultimately (ultimately), Chronic (chronic)
+87 kelime · hedefler: longevity (longevity), vaccines (vaccine), Epidemiology (epidemiology), poor (poor), sedentary (sedentary), burden (burden), sustain (sustain), implemented (implement), policies (policy), fit (fit), extent (extent), ultimately (ultimately), Chronic (chronic), increased (increase)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -334,21 +334,21 @@ Açıklama: 'a feasible option' uygulanabilir, yapılabilir bir seçenek demekti
 
 **☐ sag-p027-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) People live longer than before, but the aim now is to make those extra years healthy. ✅
-- B) Life expectancy has fallen over the last century.
-- C) A sedentary lifestyle increases longevity.
-- D) Vaccines are the only reason for longer lives.
-- E) Governments do not care about older people.
+- A) Life expectancy has fallen because sedentary lifestyles have become common.
+- B) Government policies have already solved the problem of poor health in old age.
+- C) People live longer, but the aim now is to make those extra years healthy. ✅
+- D) Vaccines and clean water are the only reasons why people now live longer.
+- E) Older people today spend their final years in better health than ever before.
 
 Açıklama: Metin ömrün uzadığını, ancak artık amacın bu yılları sağlıklı geçirmek olduğunu anlatır.
 
 **☐ sag-p027-q2 (cikarim)** It can be inferred from the passage that a more active population ___.
 
-- A) would cause more chronic diseases
-- B) could reduce the pressure on health systems ✅
-- C) would not benefit from vaccines
-- D) would need more hospitals
-- E) would live shorter lives
+- A) would no longer need vaccines or clean water
+- B) would lead to more chronic diseases in old age
+- C) could reduce the pressure on health systems ✅
+- D) would live shorter but much healthier lives
+- E) would need more hospitals and public services
 
 Açıklama: Kronik hastalıklar hareketsizlikle bağlantılı ve sisteme yük getiriyor; daha aktif bir toplum bu yükü azaltabilir.
 
@@ -356,41 +356,41 @@ Açıklama: Kronik hastalıklar hareketsizlikle bağlantılı ve sisteme yük ge
 
 - A) keep going ✅
 - B) close
-- C) reduce
-- D) criticise
-- E) replace
+- C) replace
+- D) reduce
+- E) criticise
 
 Açıklama: 'To sustain public services' kamu hizmetlerini sürdürmek demektir.
 
 ### ☐ sag-p028 · Protecting children's health
 
-85 kelime · hedefler: birth (birth), congenital (congenital), constitute (constitute), hereditary (hereditary), genetic (genetic), reveal (reveal), vaccination (vaccination), hepatitis (hepatitis), die (die), grow (grow), paediatric (paediatric), modify (modify), dose (dose), weight (weight)
+91 kelime · hedefler: birth (birth), congenital (congenital), constitute (constitute), hereditary (hereditary), genetic (genetic), reveal (reveal), vaccination (vaccination), hepatitis (hepatitis), die (die), grow (grow), paediatric (paediatric), modify (modify), dose (dose), weight (weight), reduced (reduce)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Some health problems are present from birth: congenital heart defects, for example, constitute the most common type of birth defect. | Bazı sağlık sorunları doğumdan itibaren vardır: örneğin doğuştan kalp kusurları en yaygın doğum kusuru türünü oluşturur. |
 | Others are hereditary, and genetic tests can reveal them before symptoms appear. | Diğerleri kalıtsaldır ve genetik testler bunları belirtiler ortaya çıkmadan önce gösterebilir. |
 | However, most childhood illnesses are caused by infections, which is why vaccination programmes are so important. | Ancak çocukluk hastalıklarının çoğu enfeksiyonlardan kaynaklanır; aşılama programlarının bu kadar önemli olmasının nedeni budur. |
-| Vaccines against hepatitis B and measles, for instance, have greatly reduced the number of children who die young. | Örneğin hepatit B ve kızamık aşıları genç yaşta ölen çocukların sayısını büyük ölçüde azalttı. |
+| Vaccines against measles and hepatitis B, for instance, have greatly reduced the number of people who die from these infections and from liver disease. | Örneğin kızamık ve hepatit B aşıları, bu enfeksiyonlardan ve karaciğer hastalığından ölen insanların sayısını büyük ölçüde azaltmıştır. |
 | Because children grow quickly, paediatric doctors must also modify the dose of every drug according to the child's weight. | Çocuklar hızlı büyüdüğü için çocuk doktorları her ilacın dozunu da çocuğun kilosuna göre ayarlamak zorundadır. |
 
 **☐ sag-p028-q1 (anaFikir)** The passage is mainly concerned with ___.
 
-- A) the cost of genetic tests
-- B) how adults should take medicine
-- C) why all childhood diseases are hereditary
-- D) different causes of illness in children and how doctors protect them ✅
-- E) why vaccines are no longer needed
+- A) the reasons why vaccines are no longer needed against measles
+- B) the reasons why most childhood diseases are hereditary and not infectious
+- C) the correct way for adults to take medicine according to their weight
+- D) the high cost of genetic tests for hereditary diseases in children
+- E) different causes of illness in children and how doctors protect them ✅
 
 Açıklama: Metin çocuklarda hastalık nedenlerini ve onları korumanın yollarını anlatır.
 
 **☐ sag-p028-q2 (cikarim)** It can be inferred from the passage that giving a child an adult dose of a drug ___.
 
-- A) could be harmful ✅
-- B) is necessary for fast growth
-- C) replaces vaccination
-- D) prevents hereditary diseases
-- E) is always recommended
+- A) could be harmful to the child ✅
+- B) would help the child to grow faster
+- C) is what paediatric doctors recommend
+- D) would prevent hereditary diseases
+- E) could replace the need for vaccination
 
 Açıklama: Çocuk doktorları dozu kiloya göre ayarlamak zorunda; yetişkin dozu çocuğa zararlı olabilir.
 
@@ -399,8 +399,8 @@ Açıklama: Çocuk doktorları dozu kiloya göre ayarlamak zorunda; yetişkin do
 - A) copy
 - B) ignore
 - C) adjust ✅
-- D) remove
-- E) double
+- D) double
+- E) remove
 
 Açıklama: 'modify the dose' dozu ayarlamak, değiştirmek demektir.
 

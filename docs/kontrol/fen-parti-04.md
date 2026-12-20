@@ -124,30 +124,30 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p022-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why buses should not use hydrogen
-- B) the promise of hydrogen fuel and the problems of producing it cleanly ✅
-- C) why hydrogen is dangerous to store
-- D) how natural gas is formed
-- E) the history of the fuel cell
+- A) the promise of hydrogen fuel and the problems of producing it cleanly ✅
+- B) the history of the fuel cell and the scientists who invented it
+- C) the reasons why buses and trucks should not be powered by hydrogen
+- D) the dangers of storing hydrogen in fuel cells for long periods of time
+- E) the way natural gas is formed and extracted from under the ground
 
 Açıklama: Metin hidrojen yakıtının vaadini ve onu temiz biçimde üretmenin güçlüklerini anlatır.
 
 **☐ fen-p022-q2 (cikarim)** It can be inferred from the passage that hydrogen made from natural gas ___.
 
-- A) is found pure in nature
-- B) cannot be used in fuel cells
-- C) produces no carbon dioxide
-- D) is not completely clean ✅
-- E) is the most expensive kind
+- A) cannot be used in fuel cells
+- B) is not completely clean ✅
+- C) is found pure in nature
+- D) costs more than other kinds
+- E) produces no carbon dioxide
 
 Açıklama: Doğal gazdan üretim karbondioksit salar; bu yüzden tamamen temiz değildir.
 
 **☐ fen-p022-q3 (baglam)** The word 'obtained' in the passage is closest in meaning to ___.
 
 - A) sold
-- B) got ✅
-- C) wasted
-- D) stored
+- B) wasted
+- C) stored
+- D) got ✅
 - E) burned
 
 Açıklama: 'must be obtained from other substances' başka maddelerden elde edilmeli demektir.
@@ -166,30 +166,30 @@ Açıklama: 'must be obtained from other substances' başka maddelerden elde edi
 
 **☐ fen-p023-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how stars form, shine and eventually die ✅
-- B) how astronomers measure the distance to stars
-- C) why the Sun will become a black hole
-- D) the discovery of helium
-- E) why nebulae are dangerous
+- A) how astronomers measure the distance to stars
+- B) how helium was first discovered in the Sun
+- C) why the Sun will one day become a black hole
+- D) why nebulae are dangerous to nearby planets
+- E) how stars form, shine and eventually die ✅
 
 Açıklama: Metin yıldızların nasıl oluştuğunu, parladığını ve sonunda öldüğünü anlatır.
 
 **☐ fen-p023-q2 (cikarim)** It can be inferred from the passage that the Sun ___.
 
-- A) produces no helium
-- B) has already used up its fuel
-- C) will explode as a supernova
-- D) is still a nebula
+- A) is still part of a cloud of gas and dust
+- B) will end its life in a violent supernova explosion
+- C) has already used up most of its fuel
+- D) does not produce any helium in its core
 - E) is not massive enough to become a black hole ✅
 
 Açıklama: Güneş gibi yıldızlar beyaz cüce olur; süpernova ve kara delik çok daha kütleli yıldızlara özgüdür.
 
 **☐ fen-p023-q3 (baglam)** The word 'collapse' in the passage is closest in meaning to ___.
 
-- A) shine brightly
-- B) cool slowly
-- C) move away
-- D) fall in on itself ✅
+- A) fall in on itself ✅
+- B) shine brightly
+- C) cool slowly
+- D) move away
 - E) grow larger
 
 Açıklama: 'the core may collapse' çekirdek kendi üzerine çökebilir demektir.
@@ -208,37 +208,37 @@ Açıklama: 'the core may collapse' çekirdek kendi üzerine çökebilir demekti
 
 **☐ fen-p024-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how rivers are formed
+- A) how rivers are formed by wind and heavy rain
 - B) why soil is lost and how farmers can protect it ✅
-- C) how fertiliser is manufactured
-- D) the benefits of overgrazing
-- E) why trees grow better on steep slopes
+- C) how fertiliser is manufactured from plant residue
+- D) why trees grow better on steep, bare slopes
+- E) why overgrazing helps to keep the soil fertile
 
 Açıklama: Metin toprağın neden kaybolduğunu ve çiftçilerin onu nasıl koruyabileceğini anlatır.
 
 **☐ fen-p024-q2 (cikarim)** It can be inferred from the passage that soil lost through erosion ___.
 
-- A) makes crops grow faster
-- B) is replaced by fertiliser
-- C) cannot be replaced quickly ✅
-- D) is good for rivers
-- E) grows back within a year
+- A) makes crops grow more quickly
+- B) cannot be replaced quickly ✅
+- C) grows back within a single year
+- D) is beneficial for nearby rivers
+- E) is easily replaced by fertiliser
 
 Açıklama: Toprak çok yavaş oluşur; erozyonla kaybedilen toprak hızla yerine konamaz.
 
-**☐ fen-p024-q3 (baglam)** The word 'compensate' in the passage is closest in meaning to ___.
+**☐ fen-p024-q3 (baglam)** The word 'bare' in the passage is closest in meaning to ___.
 
-- A) stop farming
-- B) cause damage
-- C) make up for the loss ✅
-- D) save money
-- E) measure the soil
+- A) uncovered ✅
+- B) frozen
+- C) fertile
+- D) rocky
+- E) wet
 
-Açıklama: 'apply more fertiliser to compensate' kaybı telafi etmek için daha çok gübre kullanmak demektir.
+Açıklama: 'when the ground is left bare' toprak çıplak, örtüsüz bırakıldığında demektir.
 
 ### ☐ fen-p025 · Building lighter aircraft
 
-90 kelime · hedefler: aircraft (aircraft), lifetime (lifetime), aluminium (aluminium), shape (shape), increasingly (increasingly), composite (composite), fibres (fibre), embedded (embed), resin (resin), repair (repair), ensure (ensure), withstand (withstand), repeated (repeated), stress (stress), contract (contract)
+90 kelime · hedefler: aircraft (aircraft), lifetime (lifetime), aluminium (aluminium), shape (shape), increasingly (increasingly), composite (composite), fibres (fibre), embedded (embed), resin (resin), repair (repair), ensure (ensure), withstand (withstand), repeated (repeated), stress (stress), contract (contract), relied (rely)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -250,31 +250,31 @@ Açıklama: 'apply more fertiliser to compensate' kaybı telafi etmek için daha
 
 **☐ fen-p025-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why aluminium is no longer used anywhere
-- B) the history of the first aeroplane
-- C) the materials used to make aircraft lighter and their advantages and drawbacks ✅
-- D) how pilots save fuel
-- E) why planes cannot withstand stress
+- A) the history of the first aeroplane and the materials it was made of
+- B) the reasons why composite aircraft cannot withstand repeated stress
+- C) the reasons why aluminium is no longer used in any kind of aircraft
+- D) the methods pilots use to save fuel during long international flights
+- E) the materials used to make aircraft lighter, with their pros and cons ✅
 
 Açıklama: Metin uçakları hafifletmek için kullanılan malzemeleri, yararlarını ve sakıncalarını anlatır.
 
 **☐ fen-p025-q2 (cikarim)** It can be inferred from the passage that a lighter aircraft ___.
 
-- A) cannot carry passengers
-- B) costs less to operate over time ✅
-- C) needs more fuel
-- D) is more likely to suffer from corrosion
-- E) is easier to repair
+- A) needs more fuel on each flight
+- B) cannot carry as many passengers
+- C) costs less to operate over time ✅
+- D) is more likely to suffer corrosion
+- E) is always easier to repair
 
 Açıklama: Her kilogram yakıt tüketimini azaltır; daha hafif uçak zamanla daha az yakıtla çalışır.
 
 **☐ fen-p025-q3 (baglam)** The word 'withstand' in the passage is closest in meaning to ___.
 
-- A) cause
-- B) resist ✅
-- C) increase
-- D) avoid
-- E) measure
+- A) increase
+- B) avoid
+- C) cause
+- D) measure
+- E) resist ✅
 
 Açıklama: 'withstand repeated stress' tekrarlanan gerilmeye dayanmak demektir.
 
@@ -292,29 +292,29 @@ Açıklama: 'withstand repeated stress' tekrarlanan gerilmeye dayanmak demektir.
 
 **☐ fen-p026-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why rain falls at sunset
-- B) how prisms are made
-- C) how the scattering and bending of sunlight create the colours of the sky ✅
-- D) the dangers of looking at a rainbow
-- E) why the Sun is actually blue
+- A) why red light is scattered more strongly than blue light in air
+- B) why the light of the Sun is actually blue rather than white
+- C) why rain falls more often at sunset than at other times of the day in summer
+- D) how scattering and bending of sunlight create the colours of the sky ✅
+- E) how glass prisms are made and why they produce so many colours
 
 Açıklama: Metin güneş ışığının saçılması ve kırılmasının gökyüzü renklerini nasıl oluşturduğunu anlatır.
 
 **☐ fen-p026-q2 (cikarim)** It can be inferred from the passage that on a planet with no atmosphere, the sky during the day would ___.
 
-- A) look white
+- A) look white all day long
 - B) look dark rather than blue ✅
-- C) be full of rainbows
-- D) turn red all day
-- E) be even bluer
+- C) be even bluer than ours
+- D) appear red all day
+- E) be full of rainbows
 
 Açıklama: Mavi renk ışığın gaz molekülleriyle saçılmasından gelir; atmosfer olmasa gökyüzü mavi görünmez.
 
 **☐ fen-p026-q3 (baglam)** The word 'scatter' in the passage is closest in meaning to ___.
 
 - A) absorb completely
-- B) spread in many directions ✅
-- C) slow down
+- B) slow down
+- C) spread in many directions ✅
 - D) create
 - E) collect
 
@@ -334,31 +334,31 @@ Açıklama: 'scatter blue light' mavi ışığı her yöne saçmak demektir.
 
 **☐ fen-p027-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why embryos cannot be studied
-- B) the history of DNA research
-- C) why genetic engineering has been banned everywhere
-- D) how modern gene editing works, how it is used and why it is controversial ✅
-- E) how crops survive without water
+- A) the history of DNA research from its beginnings to the present day
+- B) why scientists are not allowed to study human embryos in any country
+- C) how crops are able to survive for long periods without any water
+- D) how modern gene editing works, how it is used and why it is debated ✅
+- E) why genetic engineering has been banned in almost every country
 
 Açıklama: Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kullanıldığını ve neden tartışmalı olduğunu anlatır.
 
 **☐ fen-p027-q2 (cikarim)** It can be inferred from the passage that changes made to an adult's ordinary body cells, unlike changes to embryos, ___.
 
-- A) raise more ethical questions
-- B) are impossible to make
-- C) would probably not be passed on to their children ✅
-- D) always cause disease
-- E) would affect all future generations
+- A) would be passed on to all of their future generations
+- B) would raise more ethical questions than embryos
+- C) would always cause an inherited disorder
+- D) are impossible to make with modern techniques
+- E) would probably not be passed on to their children ✅
 
 Açıklama: Etik kaygı, embriyodaki değişikliklerin gelecek kuşaklara aktarılabilmesinden doğar; vücut hücrelerindeki değişiklikler aktarılmaz.
 
 **☐ fen-p027-q3 (baglam)** The word 'imprecise' in the passage is closest in meaning to ___.
 
-- A) very fast
-- B) modern
-- C) expensive
-- D) not exact ✅
-- E) dangerous
+- A) dangerous
+- B) expensive
+- C) modern
+- D) very fast
+- E) not exact ✅
 
 Açıklama: 'slow and imprecise' yavaş ve kesinlikten uzak demektir.
 
@@ -376,30 +376,30 @@ Açıklama: 'slow and imprecise' yavaş ve kesinlikten uzak demektir.
 
 **☐ fen-p028-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how weather forecasts are made and why they have limits ✅
-- B) how balloons measure humidity
-- C) why forecasts were better in the 1980s
-- D) why satellites cause bad weather
-- E) how to become a meteorologist
+- A) how weather balloons measure humidity and wind speed
+- B) why satellites in space can cause changes in the weather
+- C) how people are trained to become professional forecasters
+- D) why forecasts were more accurate in the 1980s than today
+- E) how weather forecasts are made and why they have limits ✅
 
 Açıklama: Metin hava tahminlerinin nasıl yapıldığını ve neden sınırları olduğunu anlatır.
 
 **☐ fen-p028-q2 (cikarim)** It can be inferred from the passage that a forecast for three weeks ahead ___.
 
-- A) does not depend on computers
-- B) needs no initial data
-- C) would be perfectly accurate
-- D) would be much less reliable than one for tomorrow ✅
-- E) is easier to make than a one-day forecast
+- A) would be just as accurate as a forecast for two days
+- B) would be much less reliable than one for tomorrow ✅
+- C) could be made without any initial observations
+- D) would not need powerful computers or any models
+- E) would be easier to make than a one-day forecast
 
 Açıklama: Hatalar zamanla büyür ve bir haftadan sonra güvenilirlik düşer; üç hafta sonrası için tahmin çok daha az güvenilirdir.
 
 **☐ fen-p028-q3 (baglam)** The word 'initial' in the passage is closest in meaning to ___.
 
-- A) final
-- B) accurate
-- C) missing
-- D) numerical
+- A) missing
+- B) numerical
+- C) final
+- D) accurate
 - E) starting ✅
 
 Açıklama: 'the initial data' başlangıçtaki veriler demektir.

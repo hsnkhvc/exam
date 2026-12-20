@@ -14,7 +14,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0483 | **leisure** | noun · temel | boş zaman | leisure time — boş zaman<br>leisure activities — boş zaman etkinlikleri | People today have more leisure time than in the past.<br>*İnsanların bugün geçmişe göre daha çok boş zamanı var.* | free time | |
 | ☐ | sos-0484 | **wellbeing** | noun · akademik | iyi oluş, refah | mental wellbeing — ruhsal iyi oluş<br>measure wellbeing — iyi oluşu ölçmek | Exercise improves both physical health and wellbeing.<br>*Egzersiz hem bedensel sağlığı hem iyi oluşu iyileştirir.* | welfare | |
 | ☐ | sos-0485 | **indicator** | noun · akademik | gösterge | economic indicators — ekonomik göstergeler<br>a key indicator — temel bir gösterge | Unemployment is an important economic indicator.<br>*İşsizlik önemli bir ekonomik göstergedir.* |  | |
-| ☐ | sos-0486 | **expectancy** | noun · akademik | beklenti | life expectancy — yaşam beklentisi<br>average expectancy — ortalama beklenti | Life expectancy has risen in almost every country.<br>*Yaşam beklentisi neredeyse her ülkede arttı.* |  | |
+| ☐ | sos-0486 | **expectancy** | noun · akademik | beklenti, beklenen süre | life expectancy — beklenen yaşam süresi<br>life expectancy at birth — doğumda beklenen yaşam süresi | Life expectancy has risen in almost every country.<br>*Beklenen yaşam süresi neredeyse her ülkede arttı.* |  | |
 | ☐ | sos-0487 | **free** | adjective · temel | özgür, ücretsiz | free time — boş zaman<br>free of charge — ücretsiz | Museums are free on Sundays.<br>*Müzeler pazar günleri ücretsizdir.* |  | |
 | ☐ | sos-0488 | **happy** | adjective · temel | mutlu | feel happy — mutlu hissetmek<br>happy with — ...den memnun | People who have close friends are usually happy.<br>*Yakın arkadaşları olan insanlar genellikle mutludur.* | content | |
 | ☐ | sos-0489 | **beyond** | preposition · akademik | ötesinde | beyond a certain point — belirli bir noktanın ötesinde<br>beyond control — kontrol dışı | Beyond a certain level, more money adds little happiness.<br>*Belirli bir düzeyin ötesinde daha fazla para mutluluğa çok az katkı yapar.* |  | |
@@ -45,7 +45,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0514 | **purpose** | noun · akademik | amaç, anlam | a sense of purpose — amaç duygusu<br>for the purpose of — ...amacıyla | Volunteering gives people a sense of purpose.<br>*Gönüllülük insanlara bir amaç duygusu verir.* | aim | |
 | ☐ | sos-0515 | **mutual** | adjective · akademik | karşılıklı | mutual trust — karşılıklı güven<br>mutual benefit — karşılıklı yarar | The agreement is based on mutual respect.<br>*Anlaşma karşılıklı saygıya dayanıyor.* |  | |
 | ☐ | sos-0516 | **social capital** | noun · alan | sosyal sermaye | build social capital — sosyal sermaye oluşturmak<br>high social capital — yüksek sosyal sermaye | Communities with high social capital recover faster from disasters.<br>*Sosyal sermayesi yüksek topluluklar felaketlerden daha hızlı toparlanır.* |  | |
-| ☐ | sos-0517 | **replace** | verb · akademik | yerini almak, değiştirmek | replace with — ...ile değiştirmek<br>be replaced by — ...tarafından yerine geçilmek | Machines have replaced many workers.<br>*Makineler birçok işçinin yerini aldı.* |  | |
+| ☐ | sos-0517 | **replace** | verb · akademik | yerini almak, değiştirmek | replace with — ...ile değiştirmek<br>be replaced by — yerini ...e bırakmak | Machines have replaced many workers.<br>*Makineler birçok işçinin yerini aldı.* |  | |
 | ☐ | sos-0518 | **commute** | verb · temel | işe gidip gelmek | commute to work — işe gidip gelmek<br>commute by train — trenle gidip gelmek | She commutes to the city every day.<br>*Her gün kente gidip geliyor.* |  | |
 | ☐ | sos-0519 | **suburb** | noun · temel | banliyö, kenar semt | live in the suburbs — banliyöde yaşamak<br>a quiet suburb — sakin bir banliyö | Many families moved to the suburbs.<br>*Birçok aile banliyölere taşındı.* |  | |
 | ☐ | sos-0520 | **car** | noun · temel | araba, otomobil | car ownership — araba sahipliği<br>travel by car — arabayla seyahat etmek | Car ownership has increased rapidly.<br>*Araba sahipliği hızla arttı.* |  | |
@@ -116,31 +116,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p036-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why people work longer hours
-- B) the limitations of GDP as a measure of progress ✅
-- C) why GDP should grow faster
-- D) the history of national accounts
-- E) how to clean up pollution
+- A) the limitations of GDP as a measure of progress ✅
+- B) the reasons why GDP should grow as fast as possible
+- C) the cost of cleaning up pollution in rich countries
+- D) the history of national accounts and their uses
+- E) the reasons why people now work longer hours
 
 Açıklama: Metin GSYH'nin bir ilerleme ölçütü olarak sınırlılıklarını anlatır.
 
 **☐ sos-p036-q2 (cikarim)** It can be inferred from the passage that a country with high GDP ___.
 
-- A) does not need other measures
-- B) is not necessarily one where people feel best ✅
-- C) always has the happiest citizens
-- D) has the most leisure time
-- E) has no pollution
+- A) does not need any other measures of wellbeing
+- B) always has the happiest citizens in the world
+- C) has little or no pollution to clean up
+- D) gives its people the most leisure time
+- E) is not necessarily one where people feel best ✅
 
 Açıklama: GSYH önemli şeyleri dışarıda bırakır; yüksek GSYH insanların en iyi hissettiği anlamına gelmeyebilir.
 
 **☐ sos-p036-q3 (baglam)** The word 'indicator' in the passage is closest in meaning to ___.
 
-- A) cause
+- A) reward
 - B) tax
-- C) obstacle
-- D) reward
-- E) sign ✅
+- C) sign ✅
+- D) obstacle
+- E) cause
 
 Açıklama: 'an indicator of progress' ilerlemenin bir işareti, göstergesi demektir.
 
@@ -157,31 +157,31 @@ Açıklama: 'an indicator of progress' ilerlemenin bir işareti, göstergesi dem
 
 **☐ sos-p037-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why social media should be banned
-- B) the history of newspapers
-- C) how to write a news story
-- D) why corrections are always effective
+- A) the history of newspapers and the first false news stories
+- B) the reasons why accurate stories are shared faster than false ones
+- C) the reasons why corrections usually travel further than false claims
+- D) why social media should be banned for pupils in all schools
 - E) why false information spreads quickly and how people can resist it ✅
 
 Açıklama: Metin yanlış bilginin neden hızla yayıldığını ve insanların ona nasıl karşı koyabileceğini anlatır.
 
 **☐ sos-p037-q2 (cikarim)** It can be inferred from the passage that publishing a correction ___.
 
-- A) is unnecessary
-- B) makes false stories spread faster
-- C) may not undo the damage of a false story ✅
-- D) always reaches more people than the original
-- E) is illegal in many countries
+- A) is forbidden by law in many countries
+- B) reaches more people than the original claim
+- C) is unnecessary if the story was surprising
+- D) makes the false story spread even faster
+- E) may not undo the damage of a false story ✅
 
 Açıklama: Düzeltmeler ilk iddia kadar yayılmaz; zararı tamamen gideremeyebilir.
 
 **☐ sos-p037-q3 (baglam)** The word 'deliberately' in the passage is closest in meaning to ___.
 
-- A) rarely
+- A) openly
 - B) by accident
-- C) on purpose ✅
-- D) slowly
-- E) openly
+- C) rarely
+- D) on purpose ✅
+- E) slowly
 
 Açıklama: 'spread deliberately' bilerek, kasıtlı olarak yayılmak demektir.
 
@@ -199,31 +199,31 @@ Açıklama: 'spread deliberately' bilerek, kasıtlı olarak yayılmak demektir.
 
 **☐ sos-p038-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why volunteers should be paid
-- B) why the state should provide all services
-- C) how to start a football club
-- D) the role and benefits of voluntary groups in society ✅
-- E) the history of religious groups
+- A) the role and benefits of voluntary groups in society ✅
+- B) the reasons why the state should provide all public services
+- C) the history of religious groups and residents' associations
+- D) the way online contacts have fully replaced local associations
+- E) the reasons why volunteers should be paid for their time
 
 Açıklama: Metin gönüllü grupların toplumdaki rolünü ve yararlarını anlatır.
 
 **☐ sos-p038-q2 (cikarim)** It can be inferred from the passage that a fall in membership of associations could ___.
 
-- A) reduce social capital ✅
-- B) improve public services
+- A) improve public services
+- B) leave communities unchanged
 - C) increase mutual trust
-- D) have no effect on communities
-- E) create more volunteers
+- D) create more volunteers
+- E) reduce social capital ✅
 
 Açıklama: Dernekler ağlar ve güven yaratır; üyelikteki düşüş sosyal sermayeyi azaltabilir.
 
 **☐ sos-p038-q3 (baglam)** The word 'mutual' in the passage is closest in meaning to ___.
 
-- A) hidden
-- B) official
-- C) shared by both sides ✅
-- D) weak
-- E) lost
+- A) shared by both sides ✅
+- B) lost
+- C) weak
+- D) hidden
+- E) official
 
 Açıklama: 'mutual trust' iki tarafın da paylaştığı, karşılıklı güven demektir.
 
@@ -241,79 +241,79 @@ Açıklama: 'mutual trust' iki tarafın da paylaştığı, karşılıklı güven
 
 **☐ sos-p039-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how cars changed cities and recent efforts to reverse this ✅
-- B) how to buy a cheap car
-- C) why suburbs are always better
-- D) how to reduce the cost of petrol
-- E) the history of bicycles
+- A) why living in the suburbs is better for health and the environment
+- B) why rising car ownership made daily journeys much shorter
+- C) how cities have reduced the cost of petrol for daily commuters
+- D) the history of the bicycle and its use in city centres
+- E) how cars changed cities and recent efforts to reverse this ✅
 
 Açıklama: Metin arabaların kentleri nasıl değiştirdiğini ve bunu tersine çevirme çabalarını anlatır.
 
 **☐ sos-p039-q2 (cikarim)** It can be inferred from the passage that in car-based suburbs, people ___.
 
-- A) do not need cars
-- B) live closer to their work
-- C) may have fewer chances to meet their neighbours ✅
-- D) walk more than in city centres
-- E) never suffer from traffic
+- A) tend to live closer to their place of work
+- B) may have fewer chances to meet their neighbours ✅
+- C) rarely suffer from traffic congestion
+- D) usually do not need a car to get to work
+- E) walk more often than people in city centres
 
 Açıklama: İnsanların nadiren yürüyüp komşularıyla karşılaştığı sokaklardan söz ediliyor; komşularla tanışma fırsatı azalabilir.
 
 **☐ sos-p039-q3 (baglam)** The word 'congestion' in the passage is closest in meaning to ___.
 
-- A) cost
-- B) safety
-- C) silence
+- A) overcrowding ✅
+- B) silence
+- C) safety
 - D) speed
-- E) overcrowding ✅
+- E) cost
 
 Açıklama: 'traffic congestion' trafik yoğunluğu, sıkışıklık demektir.
 
 ### ☐ sos-p040 · Changing family patterns
 
-89 kelime · hedefler: extended family (extended family), grandparents (grandparent), roof (roof), household (household), Industrialisation (industrialisation), urbanization (urbanization), nuclear family (nuclear family), care (care), assistance (assistance), grandchildren (grandchild), reciprocal (reciprocal), pattern (pattern), varies (vary), longevity (longevity), coexist (coexist)
+89 kelime · hedefler: extended family (extended family), grandparents (grandparent), roof (roof), household (household), Industrialisation (industrialisation), urbanisation (urbanisation), nuclear family (nuclear family), care (care), assistance (assistance), grandchildren (grandchild), reciprocal (reciprocal), pattern (pattern), varies (vary), longevity (longevity), coexist (coexist)
 
 | Cümle | Çeviri |
 | --- | --- |
 | In many traditional societies, the extended family, with grandparents, parents and children living under one roof, was the most common household. | Birçok geleneksel toplumda büyükanne ve büyükbabaların, ebeveynlerin ve çocukların tek çatı altında yaşadığı geniş aile en yaygın hane biçimiydi. |
-| Industrialisation and urbanization encouraged a shift towards the smaller nuclear family. | Sanayileşme ve kentleşme daha küçük çekirdek aileye doğru bir kaymayı teşvik etti. |
+| Industrialisation and urbanisation encouraged a shift towards the smaller nuclear family. | Sanayileşme ve kentleşme daha küçük çekirdek aileye doğru bir kaymayı teşvik etti. |
 | Yet relatives continue to provide care and assistance across households: grandparents often look after grandchildren, while adult children support ageing parents, a reciprocal pattern that varies widely between cultures. | Yine de akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor: büyükanne ve büyükbabalar çoğu zaman torunlara bakarken yetişkin çocuklar yaşlanan ebeveynlerini destekliyor; bu karşılıklı örüntü kültürler arasında büyük farklılık gösteriyor. |
 | Increased longevity means that four generations may now coexist. | Artan ömür, artık dört kuşağın bir arada var olabileceği anlamına geliyor. |
 | As a result, the family remains an important source of support, even when its members live in different places. | Bunun sonucunda aile, üyeleri farklı yerlerde yaşasa bile önemli bir destek kaynağı olmaya devam ediyor. |
 
 **☐ sos-p040-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of houses
-- B) how family structures have changed while support between relatives continues ✅
-- C) how to look after a baby
-- D) why grandparents should live alone
-- E) why nuclear families are disappearing
+- A) how longevity has made it impossible for four generations to live together
+- B) why the extended family is still the most common household in modern cities
+- C) why nuclear families have replaced all contact between generations
+- D) how family structures have changed while support between relatives continues ✅
+- E) why grandparents no longer look after grandchildren in most modern cultures
 
 Açıklama: Metin aile yapılarının nasıl değiştiğini, akrabalar arası desteğin ise sürdüğünü anlatır.
 
 **☐ sos-p040-q2 (cikarim)** It can be inferred from the passage that the move to the nuclear family ___.
 
-- A) made care unnecessary
-- B) ended all contact with grandparents
-- C) did not end support between relatives ✅
-- D) happened only in villages
-- E) was caused by longevity
+- A) was caused mainly by longer lives
+- B) made care for older relatives unnecessary
+- C) ended all contact with grandparents
+- D) happened only in rural villages
+- E) did not end support between relatives ✅
 
 Açıklama: Akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor; çekirdek aileye geçiş bu desteği bitirmedi.
 
 **☐ sos-p040-q3 (baglam)** The word 'reciprocal' in the passage is closest in meaning to ___.
 
-- A) temporary
-- B) given in both directions ✅
-- C) paid
+- A) unusual
+- B) temporary
+- C) given in both directions ✅
 - D) legal
-- E) unusual
+- E) paid
 
 Açıklama: 'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü demektir.
 
 ### ☐ sos-p041 · How opinion polls work
 
-100 kelime · hedefler: polls (poll), sample (sample), last-minute (last-minute), random (random), represent (represent), margin (margin), error (error), respond (respond), weighting (weighting), adjust (adjust), forecasts (forecast), notoriously (notoriously), voters (voter), undecided (undecided), opinion (opinion)
+100 kelime · hedefler: polls (poll), sample (sample), last-minute (last-minute), random (random), represent (represent), margin (margin), error (error), respond (respond), weighting (weighting), adjust (adjust), forecasts (forecast), notoriously (notoriously), voters (voter), undecided (undecided), opinion (opinion), election (election)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -325,31 +325,31 @@ Açıklama: 'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü dem
 
 **☐ sos-p041-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of voting
-- B) why polls should be banned
-- C) why all voters decide early
-- D) how to win an election
-- E) how opinion polls are carried out and why they can be wrong ✅
+- A) how political parties use polls to win elections at the last minute
+- B) why most voters decide early, which makes forecasts easy to produce
+- C) how pollsters choose samples that include every member of the public
+- D) how opinion polls are carried out and why they can be wrong ✅
+- E) why polls based on small samples should be banned before elections
 
 Açıklama: Metin kamuoyu yoklamalarının nasıl yapıldığını ve neden yanılabileceğini anlatır.
 
 **☐ sos-p041-q2 (cikarim)** It can be inferred from the passage that a poll taken a month before an election ___.
 
-- A) always predicts the winner exactly
-- B) is more accurate than one taken the day before
-- C) has no margin of error
-- D) includes every voter
-- E) may differ from the final result ✅
+- A) includes every voter in the country
+- B) may differ from the final result ✅
+- C) is more accurate than a later poll
+- D) has no margin of error at all
+- E) always predicts the winner exactly
 
 Açıklama: Anket bir andaki fotoğraftır ve seçmenler son dakikaya kadar kararsız; bir ay önceki anket sonuçtan farklı olabilir.
 
 **☐ sos-p041-q3 (baglam)** The word 'adjust' in the passage is closest in meaning to ___.
 
-- A) correct ✅
-- B) publish
+- A) publish
+- B) correct ✅
 - C) repeat
-- D) hide
-- E) ignore
+- D) ignore
+- E) hide
 
 Açıklama: 'adjust their results' sonuçlarını düzeltmek demektir.
 
@@ -367,31 +367,31 @@ Açıklama: 'adjust their results' sonuçlarını düzeltmek demektir.
 
 **☐ sos-p042-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the rules of international tournaments
-- B) why football is the best sport
-- C) how to train a national team
-- D) why fans should not wave flags
-- E) the ways sport is linked to national identity, and its drawbacks ✅
+- A) the way governments train national teams to win international tournaments
+- B) the reasons why hosting major events always improves a country's image
+- C) the ways sport is linked to national identity, and its drawbacks ✅
+- D) the reasons why rivalry between teams never turns into real hostility
+- E) the rules that govern international tournaments and how they are made
 
 Açıklama: Metin sporun ulusal kimlikle bağlantısını ve olumsuz yanlarını anlatır.
 
 **☐ sos-p042-q2 (cikarim)** It can be inferred from the passage that hosting a major tournament ___.
 
-- A) is avoided by most countries
-- B) never improves a country's image
-- C) may bring fewer economic benefits than expected ✅
-- D) always makes a country richer
-- E) reduces rivalry between teams
+- A) reduces the rivalry between national teams
+- B) always makes the host country richer than before
+- C) is avoided by most countries because of its cost
+- D) may bring fewer economic benefits than expected ✅
+- E) never improves the host country's image abroad
 
 Açıklama: Yararların çoğu zaman abartıldığı belirtiliyor; beklenenden az ekonomik yarar getirebilir.
 
 **☐ sos-p042-q3 (baglam)** The word 'hostility' in the passage is closest in meaning to ___.
 
-- A) support
-- B) friendship
-- C) competition
-- D) excitement
-- E) strong dislike ✅
+- A) competition
+- B) excitement
+- C) strong dislike ✅
+- D) friendship
+- E) support
 
 Açıklama: 'turn into hostility' düşmanlığa, güçlü bir husumete dönüşmek demektir.
 

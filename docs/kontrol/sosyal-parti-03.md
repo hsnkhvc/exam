@@ -23,7 +23,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0218 | **insurance** | noun · akademik | sigorta | health insurance — sağlık sigortası<br>social insurance — sosyal sigorta | Unemployment insurance protects workers who lose their jobs.<br>*İşsizlik sigortası işini kaybeden işçileri korur.* |  | |
 | ☐ | sos-0219 | **sickness** | noun · temel | hastalık | sickness benefit — hastalık yardımı<br>in sickness and in health — hastalıkta ve sağlıkta | Workers receive pay during periods of sickness.<br>*İşçiler hastalık dönemlerinde ücret alır.* | illness | |
 | ☐ | sos-0220 | **old age** | noun · akademik | yaşlılık | in old age — yaşlılıkta<br>old age pension — yaşlılık aylığı | Many people fear poverty in old age.<br>*Birçok kişi yaşlılıkta yoksulluktan korkar.* |  | |
-| ☐ | sos-0221 | **pension** | noun · alan | emekli aylığı | state pension — devlet emekli aylığı<br>pension system — emeklilik sistemi | The state pension is paid from the age of sixty-five.<br>*Devlet emekli aylığı altmış beş yaşından itibaren ödenir.* |  | |
+| ☐ | sos-0221 | **pension** | noun · alan | emekli aylığı | state pension — devlet emekli aylığı<br>pension system — emeklilik sistemi | In many countries, the state pension is paid from the age of sixty-five.<br>*Birçok ülkede devlet emekli aylığı altmış beş yaşından itibaren ödenir.* |  | |
 | ☐ | sos-0222 | **fund** | verb · akademik | finanse etmek | publicly funded — kamu tarafından finanse edilen<br>fund a project — bir projeyi finanse etmek | The research was funded by the government.<br>*Araştırma hükümet tarafından finanse edildi.* | finance | |
 | ☐ | sos-0223 | **tax** | noun · temel | vergi | income tax — gelir vergisi<br>raise taxes — vergileri artırmak | The new government promised to cut taxes.<br>*Yeni hükümet vergileri düşürmeye söz verdi.* |  | |
 | ☐ | sos-0224 | **benefit** | noun · alan | sosyal yardım, fayda | unemployment benefit — işsizlik yardımı<br>claim benefits — yardım talep etmek | She has been receiving unemployment benefit for six months.<br>*Altı aydır işsizlik yardımı alıyor.* | allowance | |
@@ -106,7 +106,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sos-p015 · Gentrification
 
-96 kelime · hedefler: neighbourhood (neighbourhood), attract (attract), residents (resident), rents (rent), property (property), gentrification (gentrification), invest (invest), renovate (renovate), regeneration (regeneration), services (service), afford (afford), displaced (displace), community (community), tension (tension), Typically (typically)
+96 kelime · hedefler: neighbourhood (neighbourhood), attract (attract), residents (resident), rents (rent), property (property), gentrification (gentrification), invest (invest), renovate (renovate), regeneration (regeneration), services (service), afford (afford), displaced (displace), community (community), tension (tension), Typically (typically), prices (price)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -118,31 +118,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p015-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why rents always fall in poor areas
-- B) how to renovate an old building
-- C) how poor urban areas change when wealthier people move in, and the effects on residents ✅
-- D) the history of urban planning
-- E) why artists prefer to live in cities
+- A) how poor areas change when wealthier people arrive, and how residents are affected ✅
+- B) why artists and students prefer to live in wealthy parts of a city
+- C) why rents and property prices usually fall when artists move into poor areas
+- D) why long-term residents usually benefit most from new cafés and shops
+- E) how old buildings in poor neighbourhoods should be renovated by local residents
 
 Açıklama: Metin varlıklı kişiler taşındığında yoksul kent bölgelerinin nasıl değiştiğini ve sakinlere etkilerini anlatır.
 
 **☐ sos-p015-q2 (cikarim)** It can be inferred from the passage that the people who benefit least from gentrification are ___.
 
-- A) property owners
-- B) visitors to the cafés
-- C) new wealthy residents
-- D) poorer long-term residents ✅
-- E) business owners
+- A) poorer long-term residents ✅
+- B) new wealthier residents
+- C) owners of new businesses
+- D) local property owners
+- E) visitors to the new cafés
 
 Açıklama: Kirayı karşılayamayan uzun süreli sakinler yerinden edilir; en az yararlananlar onlardır.
 
 **☐ sos-p015-q3 (baglam)** The word 'displaced' in the passage is closest in meaning to ___.
 
-- A) protected
+- A) welcomed
 - B) employed
-- C) welcomed
-- D) paid
-- E) forced to leave ✅
+- C) paid
+- D) forced to leave ✅
+- E) protected
 
 Açıklama: 'are often displaced' çoğu zaman yerinden edilirler, yani ayrılmak zorunda kalırlar demektir.
 
@@ -160,37 +160,37 @@ Açıklama: 'are often displaced' çoğu zaman yerinden edilirler, yani ayrılma
 
 **☐ sos-p016-q1 (anaFikir)** What is the passage mainly about?
 
-- A) what the welfare state provides and the debate about it ✅
-- B) why unemployment is rising
-- C) the history of health care
-- D) why taxes should be abolished
-- E) how pensions are calculated
+- A) why social protection discourages workers from changing careers
+- B) how pensions and health care are calculated for each worker
+- C) why unemployment has risen in countries with a welfare state
+- D) what the welfare state provides and the debate about it ✅
+- E) why taxes should be abolished in countries with an ageing population
 
 Açıklama: Metin refah devletinin ne sağladığını ve hakkındaki tartışmayı anlatır.
 
 **☐ sos-p016-q2 (cikarim)** It can be inferred from the passage that an ageing population is a problem for the welfare state because ___.
 
-- A) more people will need pensions and health care ✅
-- B) older people refuse benefits
-- C) pensions will no longer be needed
-- D) older people pay more taxes
-- E) young people will need more benefits
+- A) pensions will no longer be needed in the future
+- B) older people usually refuse to accept benefits
+- C) more people will need pensions and health care ✅
+- D) older people pay more taxes than young workers
+- E) young people will need more unemployment benefits
 
 Açıklama: Yaşlanan nüfus daha çok emekli aylığı ve sağlık hizmeti gerektirir; bu da sistemin sürdürülebilirliğini zorlar.
 
 **☐ sos-p016-q3 (baglam)** The word 'discourage' in the passage is closest in meaning to ___.
 
-- A) teach
-- B) force
+- A) help
+- B) teach
 - C) make less willing ✅
-- D) pay
-- E) help
+- D) force
+- E) pay
 
 Açıklama: 'discourage people from looking for work' insanların iş arama isteğini azaltmak demektir.
 
 ### ☐ sos-p017 · Who does the housework?
 
-94 kelime · hedefler: paid (paid), division (division), housework (housework), gender (gender), households (household), disproportionate (disproportionate), unpaid (unpaid), childcare (childcare), careers (career), gap (gap), leave (leave), equally (equally), attitudes (attitude), roles (role), gradually (gradually)
+94 kelime · hedefler: paid (paid), division (division), housework (housework), gender (gender), households (household), disproportionate (disproportionate), unpaid (unpaid), childcare (childcare), careers (career), gap (gap), leave (leave), equally (equally), attitudes (attitude), roles (role), gradually (gradually), contribute (contribute), Surveys (survey)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -202,31 +202,31 @@ Açıklama: 'discourage people from looking for work' insanların iş arama iste
 
 **☐ sos-p017-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why wages are rising
-- B) why women should not work
+- A) the way attitudes to gender roles have stayed the same among the young
+- B) the reasons why wages for women are rising faster than for men
 - C) the unequal sharing of housework between men and women ✅
-- D) the cost of childcare
-- E) how to clean a house efficiently
+- D) the high cost of childcare for couples who both work full time
+- E) the reasons why fewer women now take part in the paid workforce
 
 Açıklama: Metin ev işlerinin kadın ve erkek arasında eşitsiz paylaşımını anlatır.
 
 **☐ sos-p017-q2 (cikarim)** It can be inferred from the passage that paid leave for fathers is intended to ___.
 
-- A) reduce the number of working women
-- B) increase the gender gap in wages
-- C) make men work longer hours
-- D) help reduce the unequal burden on women ✅
-- E) replace childcare services
+- A) make fathers work longer hours at their job
+- B) widen the gender gap in wages over time
+- C) help reduce the unequal burden on women ✅
+- D) reduce the number of women in paid work
+- E) replace the need for childcare services
 
 Açıklama: Bu politika sorumlulukların daha eşit paylaşılmasını amaçlar; kadınlar üzerindeki yükü azaltmaya yöneliktir.
 
 **☐ sos-p017-q3 (baglam)** The word 'disproportionate' in the passage is closest in meaning to ___.
 
-- A) equal
+- A) hidden
 - B) fair
 - C) small
 - D) too large ✅
-- E) hidden
+- E) equal
 
 Açıklama: 'a disproportionate share' olması gerekenden büyük, orantısız bir pay demektir.
 
@@ -244,30 +244,30 @@ Açıklama: 'a disproportionate share' olması gerekenden büyük, orantısız b
 
 **☐ sos-p018-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why minorities should leave their countries
-- B) why empires were better than nations
-- C) how newspapers are printed
+- A) how mass education caused the collapse of ancient empires
+- B) how newspapers were printed in a common language in the nineteenth century
+- C) why minorities have always supported the idea of the nation-state
 - D) how the idea of the nation-state developed and its effects ✅
-- E) the life of a famous ruler
+- E) why empires gave people a stronger sense of identity than nations
 
 Açıklama: Metin ulus-devlet fikrinin nasıl geliştiğini ve etkilerini anlatır.
 
 **☐ sos-p018-q2 (cikarim)** It can be inferred from the passage that before the nineteenth century, most people ___.
 
-- A) all spoke the same language
-- B) did not see themselves mainly as members of a nation ✅
-- C) read daily newspapers
-- D) had a strong national identity
-- E) lived in nation-states
+- A) all spoke the same language as their rulers
+- B) regularly read newspapers in their own language
+- C) already lived in modern nation-states
+- D) had a strong sense of national identity
+- E) did not see themselves mainly as members of a nation ✅
 
 Açıklama: Bağlılık bir hükümdara ya da hanedana yönelikti; insanlar kendilerini esas olarak bir ulusun üyesi olarak görmüyordu.
 
 **☐ sos-p018-q3 (baglam)** The word 'loyalty' in the passage is closest in meaning to ___.
 
-- A) fear
-- B) tax
+- A) tax
+- B) faithful support ✅
 - C) land
-- D) faithful support ✅
+- D) fear
 - E) language
 
 Açıklama: 'loyalty was owed to a ruler' bir hükümdara bağlılık, sadık destek borçlu olunurdu demektir.
@@ -286,31 +286,31 @@ Açıklama: 'loyalty was owed to a ruler' bir hükümdara bağlılık, sadık de
 
 **☐ sos-p019-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why Europe has no raw materials
-- B) the culture of ethnic groups in Africa
-- C) how maps are drawn today
-- D) how colonial rule shaped the borders and economies of many countries ✅
-- E) why independence was a mistake
+- A) why present-day inequality has nothing to do with the colonial past
+- B) how colonial rule shaped the borders and economies of many countries ✅
+- C) how new states changed their borders soon after they became independent
+- D) why colonial economies were designed to develop local industry first
+- E) why colonial officials knew local conditions well when they drew borders
 
 Açıklama: Metin sömürge yönetiminin birçok ülkenin sınırlarını ve ekonomilerini nasıl biçimlendirdiğini anlatır.
 
 **☐ sos-p019-q2 (cikarim)** It can be inferred from the passage that some conflicts in former colonies ___.
 
-- A) may be partly linked to borders drawn by colonial powers ✅
-- B) have no connection with history
-- C) ended immediately after independence
-- D) started before any borders existed
-- E) were caused by local industry
+- A) have no connection with the history of the region
+- B) ended immediately after these countries became independent
+- C) were caused mainly by the growth of local industry
+- D) may be partly linked to borders drawn by colonial powers ✅
+- E) began long before any of the present borders existed
 
 Açıklama: Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğundan bazı çatışmalar kısmen bu sınırlarla bağlantılı olabilir.
 
 **☐ sos-p019-q3 (baglam)** The word 'legacy' in the passage is closest in meaning to ___.
 
-- A) trade agreement
-- B) lasting effect from the past ✅
-- C) local custom
-- D) new law
-- E) future plan
+- A) local custom
+- B) trade agreement
+- C) future plan
+- D) lasting effect from the past ✅
+- E) new law
 
 Açıklama: 'reflects this legacy' geçmişten kalan bu kalıcı etkiyi yansıtır demektir.
 
@@ -328,31 +328,31 @@ Açıklama: 'reflects this legacy' geçmişten kalan bu kalıcı etkiyi yansıt�
 
 **☐ sos-p020-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of economic theory
-- B) why people are always rational
-- C) how pension schemes are funded
-- D) why saving money is difficult
+- A) why nudges are considered fair by critics because choices remain voluntary
+- B) why people always calculate the costs and benefits of each choice carefully
+- C) how pension schemes are funded by governments, employers and individual workers
+- D) why traditional economic theory explains people's decisions better than any other
 - E) how the way choices are presented can change behaviour, and concerns about this ✅
 
 Açıklama: Metin seçeneklerin sunuluş biçiminin davranışı nasıl değiştirebileceğini ve buna ilişkin kaygıları anlatır.
 
 **☐ sos-p020-q2 (cikarim)** It can be inferred from the passage that many workers who are not enrolled automatically ___.
 
-- A) prefer to opt out
-- B) are forced to save
-- C) never actively join the pension scheme ✅
-- D) join immediately
-- E) calculate the benefits carefully
+- A) are forced by law to save money
+- B) never actively join the pension scheme ✅
+- C) save more than enrolled workers
+- D) choose to opt out of the scheme
+- E) join the scheme immediately
 
 Açıklama: Otomatik kayıt olmadığında katılım çok daha düşüktür; birçok çalışan plana hiç aktif olarak katılmaz.
 
 **☐ sos-p020-q3 (baglam)** The word 'rational' in the passage is closest in meaning to ___.
 
-- A) generous
-- B) lazy
-- C) careless
-- D) logical ✅
-- E) emotional
+- A) logical ✅
+- B) emotional
+- C) generous
+- D) careless
+- E) lazy
 
 Açıklama: 'people are rational' insanlar mantıklı, akılcıdır demektir.
 
@@ -370,31 +370,31 @@ Açıklama: 'people are rational' insanlar mantıklı, akılcıdır demektir.
 
 **☐ sos-p021-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why crime always rises in cities
-- B) why cities should remove all litter
-- C) a theory linking small signs of disorder to crime, and doubts about its effect ✅
-- D) the training of police officers
-- E) how windows are repaired
+- A) evidence that crime falls only in cities that police small offences strictly
+- B) a theory linking small signs of disorder to crime, and doubts about its effect ✅
+- C) the reasons why economic growth always leads to more crime in large cities
+- D) a theory that serious crime causes the disorder seen in poor neighbourhoods
+- E) the way police officers are trained to deal with litter and broken windows
 
 Açıklama: Metin küçük düzensizlik belirtilerini suçla ilişkilendiren bir kuramı ve etkisine ilişkin kuşkuları anlatır.
 
 **☐ sos-p021-q2 (cikarim)** It can be inferred from the passage that the fall in crime in cities using the approach ___.
 
-- A) might have happened even without it ✅
-- B) was smaller than elsewhere
-- C) was definitely caused by it
-- D) led to more disorder
-- E) did not happen at all
+- A) was smaller than in other cities
+- B) did not in fact take place at all
+- C) was definitely caused by the approach
+- D) might have happened even without it ✅
+- E) led to more disorder in the streets
 
 Açıklama: Suç yöntemi kullanmayan yerlerde de düştü; düşüş yöntem olmadan da gerçekleşmiş olabilir.
 
 **☐ sos-p021-q3 (baglam)** The word 'isolate' in the passage is closest in meaning to ___.
 
-- A) copy
+- A) punish
 - B) increase
 - C) separate and identify ✅
-- D) ignore
-- E) punish
+- D) copy
+- E) ignore
 
 Açıklama: 'isolate its effect' etkisini diğerlerinden ayırıp belirlemek demektir.
 

@@ -526,23 +526,23 @@
     {
       "id": "sos-0017",
       "band": "alan",
-      "word": "urbanization",
+      "word": "urbanisation",
       "pos": "noun",
       "meanings": [
         "kentleşme"
       ],
       "patterns": [
         {
-          "en": "rapid urbanization",
+          "en": "rapid urbanisation",
           "tr": "hızlı kentleşme"
         },
         {
-          "en": "the process of urbanization",
+          "en": "the process of urbanisation",
           "tr": "kentleşme süreci"
         }
       ],
       "example": {
-        "en": "Rapid urbanization has put pressure on housing.",
+        "en": "Rapid urbanisation has put pressure on housing.",
         "tr": "Hızlı kentleşme konut üzerinde baskı yarattı."
       },
       "synonyms": [],
@@ -2538,7 +2538,7 @@
       ],
       "example": {
         "en": "Infants are capable of recognising their mother's voice.",
-        "tr": "Bebekler annelerinin sesini tanıyabilecek yetenektedir."
+        "tr": "Bebekler annelerinin sesini tanıyabilir."
       },
       "synonyms": [
         "able"
@@ -3070,7 +3070,7 @@
       "pos": "noun",
       "meanings": [
         "politika",
-        "izlence"
+        "ilke"
       ],
       "patterns": [
         {
@@ -3352,7 +3352,7 @@
         },
         {
           "en": "locate production",
-          "tr": "üretimi bir yere kaydırmak"
+          "tr": "üretimi bir yerde konumlandırmak"
         }
       ],
       "example": {
@@ -4396,8 +4396,8 @@
         }
       ],
       "example": {
-        "en": "Historians disagree about the causes of the war.",
-        "tr": "Tarihçiler savaşın nedenleri konusunda aynı görüşte değil."
+        "en": "Economic historians study how markets developed over centuries.",
+        "tr": "İktisat tarihçileri piyasaların yüzyıllar içinde nasıl geliştiğini inceler."
       },
       "synonyms": [],
       "paragraphs": [
@@ -6066,7 +6066,7 @@
       "patterns": [
         {
           "en": "wedding ceremony",
-          "tr": "nikâh töreni"
+          "tr": "düğün töreni"
         },
         {
           "en": "wedding guests",
@@ -6806,8 +6806,8 @@
         }
       ],
       "example": {
-        "en": "The state pension is paid from the age of sixty-five.",
-        "tr": "Devlet emekli aylığı altmış beş yaşından itibaren ödenir."
+        "en": "In many countries, the state pension is paid from the age of sixty-five.",
+        "tr": "Birçok ülkede devlet emekli aylığı altmış beş yaşından itibaren ödenir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -13171,7 +13171,7 @@
       "pos": "noun",
       "meanings": [
         "zulüm",
-        "kovuşturma"
+        "baskı"
       ],
       "patterns": [
         {
@@ -14875,21 +14875,22 @@
       "word": "expectancy",
       "pos": "noun",
       "meanings": [
-        "beklenti"
+        "beklenti",
+        "beklenen süre"
       ],
       "patterns": [
         {
           "en": "life expectancy",
-          "tr": "yaşam beklentisi"
+          "tr": "beklenen yaşam süresi"
         },
         {
-          "en": "average expectancy",
-          "tr": "ortalama beklenti"
+          "en": "life expectancy at birth",
+          "tr": "doğumda beklenen yaşam süresi"
         }
       ],
       "example": {
         "en": "Life expectancy has risen in almost every country.",
-        "tr": "Yaşam beklentisi neredeyse her ülkede arttı."
+        "tr": "Beklenen yaşam süresi neredeyse her ülkede arttı."
       },
       "synonyms": [],
       "paragraphs": [
@@ -15817,7 +15818,7 @@
         },
         {
           "en": "be replaced by",
-          "tr": "...tarafından yerine geçilmek"
+          "tr": "yerini ...e bırakmak"
         }
       ],
       "example": {
@@ -17760,24 +17761,24 @@
     },
     {
       "id": "sos-0582",
-      "band": "akademik",
-      "word": "downtown",
+      "band": "temel",
+      "word": "city centre",
       "pos": "noun",
       "meanings": [
         "kent merkezi"
       ],
       "patterns": [
         {
-          "en": "shops downtown",
-          "tr": "kent merkezindeki dükkânlar"
+          "en": "in the city centre",
+          "tr": "kent merkezinde"
         },
         {
-          "en": "downtown area",
-          "tr": "merkez bölge"
+          "en": "city centre shops",
+          "tr": "kent merkezindeki dükkânlar"
         }
       ],
       "example": {
-        "en": "Many shops downtown have closed.",
+        "en": "Many shops in the city centre have closed.",
         "tr": "Kent merkezindeki birçok dükkân kapandı."
       },
       "synonyms": [],
@@ -18333,7 +18334,7 @@
       "title": "Urbanization and changing family life",
       "sentences": [
         {
-          "en": "Over the past century, rapid urbanization has transformed the way families live and work.",
+          "en": "Over the past century, rapid urbanisation has transformed the way families live and work.",
           "tr": "Geçen yüzyıl boyunca hızlı kentleşme ailelerin yaşama ve çalışma biçimini dönüştürdü."
         },
         {
@@ -18360,7 +18361,7 @@
       "targets": [
         {
           "word": "sos-0017",
-          "form": "urbanization"
+          "form": "urbanisation"
         },
         {
           "word": "sos-0002",
@@ -22058,7 +22059,7 @@
           "tr": "Birçok geleneksel toplumda büyükanne ve büyükbabaların, ebeveynlerin ve çocukların tek çatı altında yaşadığı geniş aile en yaygın hane biçimiydi."
         },
         {
-          "en": "Industrialisation and urbanization encouraged a shift towards the smaller nuclear family.",
+          "en": "Industrialisation and urbanisation encouraged a shift towards the smaller nuclear family.",
           "tr": "Sanayileşme ve kentleşme daha küçük çekirdek aileye doğru bir kaymayı teşvik etti."
         },
         {
@@ -22097,7 +22098,7 @@
         },
         {
           "word": "sos-0017",
-          "form": "urbanization"
+          "form": "urbanisation"
         },
         {
           "word": "sos-0534",
@@ -22359,7 +22360,7 @@
           "tr": "Bazı günleri evde, bazılarını ofiste geçirmeye dayanan karma model yaygın bir orta yol hâline geldi."
         },
         {
-          "en": "The change has also left many downtown offices empty.",
+          "en": "The change has also left many offices in the city centre empty.",
           "tr": "Değişim birçok kent merkezi ofisini de boş bıraktı."
         }
       ],
@@ -22418,7 +22419,7 @@
         },
         {
           "word": "sos-0582",
-          "form": "downtown"
+          "form": "city centre"
         },
         {
           "word": "sos-0583",
@@ -22535,13 +22536,13 @@
       "paragraph": "sos-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Urbanization changed family structures and brought both benefits and social challenges.",
-        "Rural life is always better than city life.",
-        "Migration to cities has stopped completely.",
-        "Economic growth has ended loneliness in cities.",
-        "Families in cities have more children than before."
+        "Urbanisation has strengthened extended families and reduced loneliness in cities.",
+        "Urbanisation changed family life, bringing both benefits and social problems.",
+        "Migration to cities has slowed because rural incomes are now higher than urban ones.",
+        "Families who move to cities tend to marry earlier and have more children than before.",
+        "Economic growth in cities has solved most of the social problems of urban families."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin kentleşmenin aile yapısını değiştirdiğini, fırsatlarla birlikte yalnızlık gibi sorunlar getirdiğini anlatır.",
       "approved": false
     },
@@ -22551,13 +22552,13 @@
       "paragraph": "sos-p001",
       "text": "The author suggests that ___.",
       "options": [
-        "urban residents earn less than rural residents",
-        "people in cities marry earlier than before",
-        "extended families are growing in crowded cities",
-        "economic growth alone may not solve the problem of loneliness in cities",
-        "public policy should ignore community networks"
+        "people in cities now marry earlier than they did before",
+        "extended families are growing larger in crowded cities",
+        "economic growth alone may not solve loneliness in cities",
+        "urban residents earn less on average than rural residents",
+        "public policy should focus only on economic growth"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Gelirler yükselse de yalnızlık sürdüğü için yazar yalnızca büyümeye odaklanmanın yetmeyeceğini ima eder.",
       "approved": false
     },
@@ -22567,13 +22568,13 @@
       "paragraph": "sos-p001",
       "text": "The word 'perspective' in the passage is closest in meaning to ___.",
       "options": [
-        "population",
         "policy",
-        "income",
+        "growth",
         "viewpoint",
-        "growth"
+        "income",
+        "population"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "'From a sociological perspective' sosyolojik bir bakış açısından demektir; en yakın anlam 'viewpoint'.",
       "approved": false,
       "word": "sos-0009"
@@ -22584,13 +22585,13 @@
       "paragraph": "sos-p002",
       "text": "What is the passage mainly about?",
       "options": [
-        "Teachers are the only reason for poverty.",
-        "Scholarships have completely solved educational inequality.",
-        "Most children from low-income families attend university.",
+        "Most children from low-income families now attend university in rich countries.",
         "Unequal access to university has financial, cultural and personal causes.",
-        "Survey data about education are unreliable."
+        "Scholarships have largely solved the problem of unequal access to university.",
+        "Survey data on access to university are too unreliable to support any explanation.",
+        "Unequal access to university is caused mainly by the behaviour of teachers."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin üniversiteye erişimdeki eşitsizliğin maddi, kültürel ve kimlikle ilgili nedenlerini tartışır.",
       "approved": false
     },
@@ -22600,11 +22601,11 @@
       "paragraph": "sos-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "financial barriers have no effect on education",
-        "welfare programmes have made schools unnecessary",
-        "scholarships alone are not enough to reduce educational inequality",
         "students who feel they belong are more likely to leave early",
-        "sociologists agree on a single explanation"
+        "sociologists agree on a single cause of educational inequality",
+        "scholarships alone cannot remove inequality in education",
+        "financial barriers have little effect on who goes to university",
+        "new welfare programmes have made scholarships unnecessary"
       ],
       "answer": 2,
       "explanation": "Son cümle eşitsizliği azaltmanın burstan fazlasını gerektirdiğini söyler; yani burs tek başına yetmez.",
@@ -22618,9 +22619,9 @@
       "options": [
         "appeared",
         "considered",
-        "failed",
         "belonged",
-        "declined"
+        "declined",
+        "failed"
       ],
       "answer": 0,
       "explanation": "'new welfare programmes have emerged' yeni programların ortaya çıktığını anlatır; en yakın anlam 'appeared'.",
@@ -22633,13 +22634,13 @@
       "paragraph": "sos-p003",
       "text": "What is the passage mainly about?",
       "options": [
-        "why unemployment always causes inflation",
-        "how to become an economist",
-        "the history of central banks",
-        "why prices never change in a healthy economy",
-        "the causes of inflation and how central banks try to control it"
+        "why prices stay the same in a healthy and growing economy",
+        "the causes of inflation and how central banks try to control it",
+        "how central banks lower interest rates to reduce spending",
+        "why cost-push inflation is more dangerous than demand-pull",
+        "why rising unemployment always leads to higher inflation"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır.",
       "approved": false
     },
@@ -22649,13 +22650,13 @@
       "paragraph": "sos-p003",
       "text": "It can be inferred from the passage that raising interest rates ___.",
       "options": [
-        "has no effect on the economy",
-        "increases consumer spending",
-        "makes borrowing cheaper",
-        "always ends a recession",
-        "involves a risk as well as a benefit"
+        "involves a risk as well as a benefit",
+        "makes borrowing money cheaper for firms",
+        "tends to increase consumer spending",
+        "always brings a recession to an end",
+        "has little effect on the wider economy"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunluğa yol açabilir; yarar kadar risk de taşır.",
       "approved": false
     },
@@ -22665,13 +22666,13 @@
       "paragraph": "sos-p003",
       "text": "The word 'distinguish' in the passage is closest in meaning to ___.",
       "options": [
-        "measure",
         "tell the difference",
-        "ignore",
+        "combine",
+        "measure",
         "reduce",
-        "combine"
+        "ignore"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'distinguish between two main causes' iki temel neden arasında ayrım yapmak demektir.",
       "approved": false,
       "word": "sos-0042"
@@ -22682,13 +22683,13 @@
       "paragraph": "sos-p004",
       "text": "What is the passage mainly about?",
       "options": [
-        "why people tend to go along with a group, even when it is wrong",
-        "how psychologists design questionnaires",
-        "how to win an argument",
-        "why majorities are always right",
-        "why people cannot judge the length of lines"
+        "why people in a group are usually right about simple questions",
+        "how majorities can be persuaded to change their opinions quickly",
+        "why people who disagree with a group are rarely accepted by it",
+        "how psychologists measure people's ability to judge line lengths",
+        "why people tend to go along with a group, even when it is wrong"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin insanların grup yanılsa bile neden gruba uyma eğiliminde olduğunu anlatır.",
       "approved": false
     },
@@ -22698,13 +22699,13 @@
       "paragraph": "sos-p004",
       "text": "It can be inferred from the passage that a person in a group is more likely to give an honest answer if ___.",
       "options": [
-        "they want to be accepted",
-        "they assume the group knows better",
         "someone else also disagrees with the group",
-        "the answer is very difficult",
-        "everyone else agrees"
+        "the question is very difficult to answer",
+        "they strongly want the group to accept them",
+        "everyone else gives the same answer",
+        "they assume that the group knows better"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Tek bir kişinin bile açıkça karşı çıkması baskıyı zayıflatır; böylece dürüst yanıt olasılığı artar.",
       "approved": false
     },
@@ -22714,13 +22715,13 @@
       "paragraph": "sos-p004",
       "text": "The word 'tendency' in the passage is closest in meaning to ___.",
       "options": [
-        "rule",
         "mistake",
-        "inclination",
         "experiment",
-        "ability"
+        "rule",
+        "ability",
+        "inclination"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'this tendency' bu eğilim demektir.",
       "approved": false,
       "word": "sos-0052"
@@ -22731,13 +22732,13 @@
       "paragraph": "sos-p005",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of British agriculture",
-        "why rural life was better than city life",
         "how industrialisation changed work and led to social reforms",
-        "how children were educated in the eighteenth century",
-        "why steam engines were invented"
+        "how the steam engine was invented in eighteenth-century Britain",
+        "why trade unions opposed the first laws that regulated labour",
+        "how children were educated in the new industrial towns of Britain",
+        "why rural families preferred farm work to jobs in the factories"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin sanayileşmenin çalışma hayatını nasıl değiştirdiğini ve toplumsal reformlara nasıl yol açtığını anlatır.",
       "approved": false
     },
@@ -22747,11 +22748,11 @@
       "paragraph": "sos-p005",
       "text": "It can be inferred from the passage that the first laws regulating labour ___.",
       "options": [
-        "made working hours longer",
-        "applied only to rural areas",
+        "applied only to farms and other rural workplaces",
+        "were introduced before the Industrial Revolution began",
         "were partly a response to pressure from workers",
-        "were introduced before the Industrial Revolution",
-        "were opposed by trade unions"
+        "made the working day in factories even longer",
+        "were strongly opposed by the new trade unions"
       ],
       "answer": 2,
       "explanation": "İşçiler sendikalarla talepte bulunduktan sonra yasalar çıkarıldı; yasalar kısmen bu baskıya yanıttı.",
@@ -22763,10 +22764,10 @@
       "paragraph": "sos-p005",
       "text": "The word 'harsh' in the passage is closest in meaning to ___.",
       "options": [
-        "modern",
         "flexible",
-        "severe",
         "pleasant",
+        "severe",
+        "modern",
         "safe"
       ],
       "answer": 2,
@@ -22780,13 +22781,13 @@
       "paragraph": "sos-p006",
       "text": "What is the passage mainly about?",
       "options": [
-        "how elections are organised",
-        "why compulsory voting is unfair",
-        "the history of democracy",
-        "why young people are not interested in politics at all",
-        "why voting has declined and how countries try to increase it"
+        "why compulsory voting has reduced trust in politicians",
+        "why older voters no longer trust democratic institutions",
+        "how postal voting has caused turnout to fall in democracies",
+        "why voting has declined and how countries try to increase it",
+        "why young people have lost all interest in political activity"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır.",
       "approved": false
     },
@@ -22796,13 +22797,13 @@
       "paragraph": "sos-p006",
       "text": "It can be inferred from the passage that low turnout among young people ___.",
       "options": [
-        "is the same in every country",
-        "is caused by compulsory voting",
-        "does not necessarily mean they have no interest in politics",
-        "proves that they do not care about society",
-        "has increased trust in institutions"
+        "is caused mainly by laws that make voting compulsory",
+        "proves that young people do not care about their society",
+        "is the same in every country, whatever the voting rules are",
+        "has increased young people's trust in political institutions",
+        "does not necessarily mean they have no interest in politics"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Gençler başka siyasi katılım biçimlerinde etkindir; düşük katılım siyasete ilgisiz oldukları anlamına gelmez.",
       "approved": false
     },
@@ -22812,13 +22813,13 @@
       "paragraph": "sos-p006",
       "text": "The word 'compulsory' in the passage is closest in meaning to ___.",
       "options": [
-        "expensive",
-        "popular",
-        "optional",
         "unusual",
-        "required by law"
+        "required by law",
+        "optional",
+        "popular",
+        "expensive"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.",
       "approved": false,
       "word": "sos-0076"
@@ -22829,13 +22830,13 @@
       "paragraph": "sos-p007",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of language teaching",
-        "why bilingual children have learning difficulties",
-        "why monolingual children are more intelligent",
-        "what research says about children who learn two languages",
-        "how to teach grammar to young children"
+        "why monolingual children usually have larger vocabularies",
+        "why bilingual children always have cognitive advantages",
+        "why learning two languages delays children's development",
+        "how parents can teach grammar in two languages at home",
+        "what research says about children who learn two languages"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Metin iki dil öğrenen çocuklar hakkında araştırmaların ne söylediğini anlatır.",
       "approved": false
     },
@@ -22845,13 +22846,13 @@
       "paragraph": "sos-p007",
       "text": "It can be inferred from the passage that parents who fear bilingualism will harm their child ___.",
       "options": [
-        "should avoid exposure to both languages",
-        "are supported by all studies",
+        "should keep their child away from one language",
         "are not supported by most research",
+        "are right about the child's total vocabulary",
         "should stop speaking one of the languages",
-        "are completely right"
+        "are supported by almost every study"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Araştırmalar çocukların iki dili rahatça edinebildiğini gösteriyor; bu korkular çoğu araştırmayla desteklenmiyor.",
       "approved": false
     },
@@ -22861,11 +22862,11 @@
       "paragraph": "sos-p007",
       "text": "The word 'controversial' in the passage is closest in meaning to ___.",
       "options": [
-        "recent",
-        "popular",
-        "disputed",
+        "harmful",
         "proven",
-        "harmful"
+        "disputed",
+        "recent",
+        "popular"
       ],
       "answer": 2,
       "explanation": "'these findings remain controversial' bu bulgular hâlâ tartışmalı demektir.",
@@ -22878,13 +22879,13 @@
       "paragraph": "sos-p008",
       "text": "What is the passage mainly about?",
       "options": [
-        "why tariffs should be raised everywhere",
-        "the history of shipping",
-        "how factories are built in Asia",
-        "why poverty has increased worldwide",
-        "the benefits and costs of a more connected world economy"
+        "why globalisation has increased poverty in most of Asia",
+        "the benefits and costs of a more connected world economy",
+        "how governments have ended their reliance on distant suppliers",
+        "how lower transport costs have made shipping less important",
+        "why tariffs should be raised to protect industrial regions"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin daha bağlantılı bir dünya ekonomisinin yararlarını ve bedellerini anlatır.",
       "approved": false
     },
@@ -22894,13 +22895,13 @@
       "paragraph": "sos-p008",
       "text": "It can be inferred from the passage that a worker in an old industrial town in a rich country ___.",
       "options": [
+        "has certainly gained from globalisation",
+        "was not affected when factories moved",
         "may have lost out from globalisation",
-        "has certainly gained from it",
-        "was unaffected by factories moving",
-        "pays higher tariffs than before",
-        "moved to Asia to find work"
+        "now pays higher tariffs than before",
+        "probably moved to Asia to find work"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Bazı zengin ülke sanayi bölgeleri iş kaybetti; oradaki bir işçi küreselleşmeden zarar görmüş olabilir.",
       "approved": false
     },
@@ -22927,13 +22928,13 @@
       "paragraph": "sos-p009",
       "text": "What is the passage mainly about?",
       "options": [
-        "how car accidents are investigated",
-        "why police officers make mistakes",
-        "how to improve your memory",
         "why eyewitness memories can be unreliable",
-        "why courts should ignore all witnesses"
+        "why witnesses always exaggerate the speed of cars",
+        "how people can train their memory to improve it",
+        "how police investigate serious car accidents",
+        "why courts no longer accept eyewitness evidence"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin görgü tanığı anılarının neden güvenilmez olabileceğini anlatır.",
       "approved": false
     },
@@ -22943,13 +22944,13 @@
       "paragraph": "sos-p009",
       "text": "It can be inferred from the passage that the way a question is worded ___.",
       "options": [
-        "makes witnesses more accurate",
-        "only matters in written tests",
-        "is decided by the court",
-        "has no effect on memory",
-        "can change what a witness remembers"
+        "matters only in written questionnaires",
+        "has no effect on a person's memory",
+        "can change what a witness remembers",
+        "is usually decided by the court itself",
+        "makes most witnesses more accurate"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "\"Smashed\" sözcüğü tahminleri ve anıları değiştirdi; sorunun ifadesi tanığın hatırladığını değiştirebilir.",
       "approved": false
     },
@@ -22959,13 +22960,13 @@
       "paragraph": "sos-p009",
       "text": "The word 'reconstructed' in the passage is closest in meaning to ___.",
       "options": [
-        "forgotten",
-        "copied exactly",
-        "deleted",
         "recorded",
-        "rebuilt"
+        "deleted",
+        "copied exactly",
+        "rebuilt",
+        "forgotten"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "'is reconstructed each time it is recalled' her hatırlandığında yeniden kurulur demektir.",
       "approved": false,
       "word": "sos-0125"
@@ -22976,11 +22977,11 @@
       "paragraph": "sos-p010",
       "text": "What is the passage mainly about?",
       "options": [
-        "the life of a famous printer",
-        "how paper is made",
-        "why handwritten books were better than printed ones",
+        "why literacy fell in Europe after the invention of printing",
+        "how printing made it easier for authorities to control ideas",
+        "why handwritten books remained more popular than printed ones",
         "how printing made books cheaper and helped ideas spread",
-        "why literacy fell after printing"
+        "how paper was produced in the cities of fifteenth-century Europe"
       ],
       "answer": 3,
       "explanation": "Metin matbaanın kitapları nasıl ucuzlattığını ve fikirlerin yayılmasına nasıl yardım ettiğini anlatır.",
@@ -22992,13 +22993,13 @@
       "paragraph": "sos-p010",
       "text": "It can be inferred from the passage that before printing, the authorities ___.",
       "options": [
-        "had no interest in books",
-        "printed most books themselves",
-        "encouraged everyone to read",
-        "made books cheaper",
-        "found it easier to control which ideas spread"
+        "encouraged everyone in society to learn to read",
+        "printed most of the available books themselves",
+        "found it easier to control which ideas spread",
+        "made books cheaper so that more people read them",
+        "had no interest in what people were reading"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağladı; öncesinde yetkililer fikirlerin yayılmasını daha kolay denetliyordu.",
       "approved": false
     },
@@ -23008,13 +23009,13 @@
       "paragraph": "sos-p010",
       "text": "The word 'circulate' in the passage is closest in meaning to ___.",
       "options": [
-        "disappear",
         "be printed",
-        "be banned",
         "spread",
-        "change"
+        "be banned",
+        "change",
+        "disappear"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "'new ideas could circulate' yeni fikirler yayılabilirdi demektir.",
       "approved": false,
       "word": "sos-0141"
@@ -23025,10 +23026,10 @@
       "paragraph": "sos-p011",
       "text": "What is the passage mainly about?",
       "options": [
-        "why traditional news is always reliable",
-        "how to write a popular post",
-        "the history of the internet",
-        "why algorithms are illegal",
+        "the way social media companies design their algorithms to divide users",
+        "the reasons why calm posts spread faster than emotional ones online",
+        "the evidence that social media users see only one side of every debate",
+        "the reasons why traditional news sources are more reliable than others",
         "the debate over whether social media increases political division"
       ],
       "answer": 4,
@@ -23043,9 +23044,9 @@
       "options": [
         "has nothing to do with algorithms",
         "is not yet clearly established",
-        "only affects older users",
-        "is always positive",
-        "has been fully proven"
+        "has been fully proven by researchers",
+        "is always positive for public debate",
+        "affects only older users of social media"
       ],
       "answer": 1,
       "explanation": "Kanıtların karışık olduğu belirtiliyor; etki henüz kesin olarak ortaya konmamıştır.",
@@ -23058,12 +23059,12 @@
       "text": "The word 'confirm' in the passage is closest in meaning to ___.",
       "options": [
         "hide",
-        "question",
-        "support",
+        "challenge",
         "replace",
-        "challenge"
+        "support",
+        "question"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'views that confirm their existing beliefs' var olan inançlarını destekleyen görüşler demektir.",
       "approved": false,
       "word": "sos-0155"
@@ -23074,13 +23075,13 @@
       "paragraph": "sos-p012",
       "text": "What is the passage mainly about?",
       "options": [
-        "the cost of university education",
-        "how the brain develops in adults",
-        "why the first years of life matter and why early education is a good investment",
-        "why parents should not work",
-        "why children should start school at three"
+        "why university education is a more effective form of public spending than preschool",
+        "why parents should stay at home instead of sending children to preschool",
+        "why the gap between children from rich and poor families closes at school",
+        "why the brain develops more quickly in adulthood than during early childhood",
+        "why the first years of life matter and why early education is a good investment"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken eğitimin neden iyi bir yatırım olduğunu anlatır.",
       "approved": false
     },
@@ -23090,13 +23091,13 @@
       "paragraph": "sos-p012",
       "text": "It can be inferred from the passage that waiting until children start school to help them ___.",
       "options": [
-        "is recommended by most economists",
-        "is the most effective approach",
-        "may be less effective than helping earlier",
-        "closes the gap completely",
-        "costs more than preschool programmes"
+        "usually closes the gap between children completely",
+        "is what most economists now recommend",
+        "is the most effective approach available",
+        "may be less effective than helping them earlier",
+        "costs much more than preschool programmes do"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Fark zamanla açılır ve erken eğitim en etkili harcamalardan sayılır; beklemek daha az etkili olabilir.",
       "approved": false
     },
@@ -23106,13 +23107,13 @@
       "paragraph": "sos-p012",
       "text": "The word 'lasting' in the passage is closest in meaning to ___.",
       "options": [
+        "surprising",
         "temporary",
         "small",
         "long-term",
-        "surprising",
         "negative"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'lasting effects' kalıcı, uzun süreli etkiler demektir.",
       "approved": false,
       "word": "sos-0166"
@@ -23123,13 +23124,13 @@
       "paragraph": "sos-p013",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of prisons",
+        "the way the police investigate crimes committed by former prisoners",
+        "the reasons why harsh prison conditions greatly reduce reoffending",
         "the debate between punishment and rehabilitation in dealing with crime",
-        "how crimes are investigated",
-        "why victims prefer rehabilitation",
-        "why prisons should be closed"
+        "the reasons why prisons should be replaced by job training centres",
+        "the reasons why victims of crime usually prefer rehabilitation"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin suçla mücadelede cezalandırma ile rehabilitasyon arasındaki tartışmayı anlatır.",
       "approved": false
     },
@@ -23139,13 +23140,13 @@
       "paragraph": "sos-p013",
       "text": "It can be inferred from the passage that offering education in prison ___.",
       "options": [
-        "is a form of harsh punishment",
+        "may reduce the number of future crimes",
+        "costs less than providing no programmes",
+        "is supported by all victims of crime",
         "makes reoffending more likely",
-        "is supported by all victims",
-        "is cheaper than doing nothing",
-        "may reduce the number of future crimes"
+        "is one form of harsh punishment"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Eğitim ve meslek edindirmenin riski düşürdüğü belirtiliyor; gelecekteki suçları azaltabilir.",
       "approved": false
     },
@@ -23155,13 +23156,13 @@
       "paragraph": "sos-p013",
       "text": "The word 'deter' in the passage is closest in meaning to ___.",
       "options": [
+        "cause",
+        "discourage",
         "punish",
         "report",
-        "discourage",
-        "forgive",
-        "cause"
+        "forgive"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'deter crime' suçu caydırmak demektir.",
       "approved": false,
       "word": "sos-0177"
@@ -23172,13 +23173,13 @@
       "paragraph": "sos-p014",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of naming ceremonies",
-        "why weddings are more important than funerals",
-        "why rituals are disappearing",
-        "how anthropologists choose communities to study",
-        "the common structure and purpose of ceremonies that mark life changes"
+        "the way anthropologists choose the communities that they study",
+        "the reasons why traditional rituals are disappearing in modern societies",
+        "the common structure and purpose of ceremonies that mark life changes",
+        "the reasons why weddings are more important than funerals in most cultures",
+        "the history of naming ceremonies and how they have changed over time"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin yaşamdaki değişimleri simgeleyen törenlerin ortak yapısını ve amacını anlatır.",
       "approved": false
     },
@@ -23188,13 +23189,13 @@
       "paragraph": "sos-p014",
       "text": "It can be inferred from the passage that a graduation ceremony ___.",
       "options": [
-        "has no social function",
-        "separates individuals from the community permanently",
-        "creates uncertainty that never ends",
-        "could be seen as a modern rite of passage",
-        "is found only in traditional societies"
+        "separates students from the community for good",
+        "is found only in traditional societies",
+        "has no real social function today",
+        "creates a period of uncertainty that never ends",
+        "could be seen as a modern rite of passage"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Mezuniyet bir evreden diğerine geçişi simgeleyen bir tören; modern bir geçiş ayini olarak görülebilir.",
       "approved": false
     },
@@ -23204,13 +23205,13 @@
       "paragraph": "sos-p014",
       "text": "The word 'reinforce' in the passage is closest in meaning to ___.",
       "options": [
-        "change",
         "forget",
         "question",
+        "strengthen",
         "replace",
-        "strengthen"
+        "change"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'reinforce shared values' ortak değerleri güçlendirmek demektir.",
       "approved": false,
       "word": "sos-0204"
@@ -23221,13 +23222,13 @@
       "paragraph": "sos-p015",
       "text": "What is the passage mainly about?",
       "options": [
-        "why rents always fall in poor areas",
-        "how to renovate an old building",
-        "how poor urban areas change when wealthier people move in, and the effects on residents",
-        "the history of urban planning",
-        "why artists prefer to live in cities"
+        "how poor areas change when wealthier people arrive, and how residents are affected",
+        "why artists and students prefer to live in wealthy parts of a city",
+        "why rents and property prices usually fall when artists move into poor areas",
+        "why long-term residents usually benefit most from new cafés and shops",
+        "how old buildings in poor neighbourhoods should be renovated by local residents"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin varlıklı kişiler taşındığında yoksul kent bölgelerinin nasıl değiştiğini ve sakinlere etkilerini anlatır.",
       "approved": false
     },
@@ -23237,13 +23238,13 @@
       "paragraph": "sos-p015",
       "text": "It can be inferred from the passage that the people who benefit least from gentrification are ___.",
       "options": [
-        "property owners",
-        "visitors to the cafés",
-        "new wealthy residents",
         "poorer long-term residents",
-        "business owners"
+        "new wealthier residents",
+        "owners of new businesses",
+        "local property owners",
+        "visitors to the new cafés"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Kirayı karşılayamayan uzun süreli sakinler yerinden edilir; en az yararlananlar onlardır.",
       "approved": false
     },
@@ -23253,13 +23254,13 @@
       "paragraph": "sos-p015",
       "text": "The word 'displaced' in the passage is closest in meaning to ___.",
       "options": [
-        "protected",
-        "employed",
         "welcomed",
+        "employed",
         "paid",
-        "forced to leave"
+        "forced to leave",
+        "protected"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "'are often displaced' çoğu zaman yerinden edilirler, yani ayrılmak zorunda kalırlar demektir.",
       "approved": false,
       "word": "sos-0213"
@@ -23270,13 +23271,13 @@
       "paragraph": "sos-p016",
       "text": "What is the passage mainly about?",
       "options": [
+        "why social protection discourages workers from changing careers",
+        "how pensions and health care are calculated for each worker",
+        "why unemployment has risen in countries with a welfare state",
         "what the welfare state provides and the debate about it",
-        "why unemployment is rising",
-        "the history of health care",
-        "why taxes should be abolished",
-        "how pensions are calculated"
+        "why taxes should be abolished in countries with an ageing population"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin refah devletinin ne sağladığını ve hakkındaki tartışmayı anlatır.",
       "approved": false
     },
@@ -23286,13 +23287,13 @@
       "paragraph": "sos-p016",
       "text": "It can be inferred from the passage that an ageing population is a problem for the welfare state because ___.",
       "options": [
+        "pensions will no longer be needed in the future",
+        "older people usually refuse to accept benefits",
         "more people will need pensions and health care",
-        "older people refuse benefits",
-        "pensions will no longer be needed",
-        "older people pay more taxes",
-        "young people will need more benefits"
+        "older people pay more taxes than young workers",
+        "young people will need more unemployment benefits"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Yaşlanan nüfus daha çok emekli aylığı ve sağlık hizmeti gerektirir; bu da sistemin sürdürülebilirliğini zorlar.",
       "approved": false
     },
@@ -23302,11 +23303,11 @@
       "paragraph": "sos-p016",
       "text": "The word 'discourage' in the passage is closest in meaning to ___.",
       "options": [
+        "help",
         "teach",
-        "force",
         "make less willing",
-        "pay",
-        "help"
+        "force",
+        "pay"
       ],
       "answer": 2,
       "explanation": "'discourage people from looking for work' insanların iş arama isteğini azaltmak demektir.",
@@ -23319,11 +23320,11 @@
       "paragraph": "sos-p017",
       "text": "What is the passage mainly about?",
       "options": [
-        "why wages are rising",
-        "why women should not work",
+        "the way attitudes to gender roles have stayed the same among the young",
+        "the reasons why wages for women are rising faster than for men",
         "the unequal sharing of housework between men and women",
-        "the cost of childcare",
-        "how to clean a house efficiently"
+        "the high cost of childcare for couples who both work full time",
+        "the reasons why fewer women now take part in the paid workforce"
       ],
       "answer": 2,
       "explanation": "Metin ev işlerinin kadın ve erkek arasında eşitsiz paylaşımını anlatır.",
@@ -23335,13 +23336,13 @@
       "paragraph": "sos-p017",
       "text": "It can be inferred from the passage that paid leave for fathers is intended to ___.",
       "options": [
-        "reduce the number of working women",
-        "increase the gender gap in wages",
-        "make men work longer hours",
+        "make fathers work longer hours at their job",
+        "widen the gender gap in wages over time",
         "help reduce the unequal burden on women",
-        "replace childcare services"
+        "reduce the number of women in paid work",
+        "replace the need for childcare services"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Bu politika sorumlulukların daha eşit paylaşılmasını amaçlar; kadınlar üzerindeki yükü azaltmaya yöneliktir.",
       "approved": false
     },
@@ -23351,11 +23352,11 @@
       "paragraph": "sos-p017",
       "text": "The word 'disproportionate' in the passage is closest in meaning to ___.",
       "options": [
-        "equal",
+        "hidden",
         "fair",
         "small",
         "too large",
-        "hidden"
+        "equal"
       ],
       "answer": 3,
       "explanation": "'a disproportionate share' olması gerekenden büyük, orantısız bir pay demektir.",
@@ -23368,11 +23369,11 @@
       "paragraph": "sos-p018",
       "text": "What is the passage mainly about?",
       "options": [
-        "why minorities should leave their countries",
-        "why empires were better than nations",
-        "how newspapers are printed",
+        "how mass education caused the collapse of ancient empires",
+        "how newspapers were printed in a common language in the nineteenth century",
+        "why minorities have always supported the idea of the nation-state",
         "how the idea of the nation-state developed and its effects",
-        "the life of a famous ruler"
+        "why empires gave people a stronger sense of identity than nations"
       ],
       "answer": 3,
       "explanation": "Metin ulus-devlet fikrinin nasıl geliştiğini ve etkilerini anlatır.",
@@ -23384,13 +23385,13 @@
       "paragraph": "sos-p018",
       "text": "It can be inferred from the passage that before the nineteenth century, most people ___.",
       "options": [
-        "all spoke the same language",
-        "did not see themselves mainly as members of a nation",
-        "read daily newspapers",
-        "had a strong national identity",
-        "lived in nation-states"
+        "all spoke the same language as their rulers",
+        "regularly read newspapers in their own language",
+        "already lived in modern nation-states",
+        "had a strong sense of national identity",
+        "did not see themselves mainly as members of a nation"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Bağlılık bir hükümdara ya da hanedana yönelikti; insanlar kendilerini esas olarak bir ulusun üyesi olarak görmüyordu.",
       "approved": false
     },
@@ -23400,13 +23401,13 @@
       "paragraph": "sos-p018",
       "text": "The word 'loyalty' in the passage is closest in meaning to ___.",
       "options": [
-        "fear",
         "tax",
-        "land",
         "faithful support",
+        "land",
+        "fear",
         "language"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "'loyalty was owed to a ruler' bir hükümdara bağlılık, sadık destek borçlu olunurdu demektir.",
       "approved": false,
       "word": "sos-0249"
@@ -23417,13 +23418,13 @@
       "paragraph": "sos-p019",
       "text": "What is the passage mainly about?",
       "options": [
-        "why Europe has no raw materials",
-        "the culture of ethnic groups in Africa",
-        "how maps are drawn today",
+        "why present-day inequality has nothing to do with the colonial past",
         "how colonial rule shaped the borders and economies of many countries",
-        "why independence was a mistake"
+        "how new states changed their borders soon after they became independent",
+        "why colonial economies were designed to develop local industry first",
+        "why colonial officials knew local conditions well when they drew borders"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin sömürge yönetiminin birçok ülkenin sınırlarını ve ekonomilerini nasıl biçimlendirdiğini anlatır.",
       "approved": false
     },
@@ -23433,13 +23434,13 @@
       "paragraph": "sos-p019",
       "text": "It can be inferred from the passage that some conflicts in former colonies ___.",
       "options": [
+        "have no connection with the history of the region",
+        "ended immediately after these countries became independent",
+        "were caused mainly by the growth of local industry",
         "may be partly linked to borders drawn by colonial powers",
-        "have no connection with history",
-        "ended immediately after independence",
-        "started before any borders existed",
-        "were caused by local industry"
+        "began long before any of the present borders existed"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğundan bazı çatışmalar kısmen bu sınırlarla bağlantılı olabilir.",
       "approved": false
     },
@@ -23449,13 +23450,13 @@
       "paragraph": "sos-p019",
       "text": "The word 'legacy' in the passage is closest in meaning to ___.",
       "options": [
-        "trade agreement",
-        "lasting effect from the past",
         "local custom",
-        "new law",
-        "future plan"
+        "trade agreement",
+        "future plan",
+        "lasting effect from the past",
+        "new law"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'reflects this legacy' geçmişten kalan bu kalıcı etkiyi yansıtır demektir.",
       "approved": false,
       "word": "sos-0271"
@@ -23466,10 +23467,10 @@
       "paragraph": "sos-p020",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of economic theory",
-        "why people are always rational",
-        "how pension schemes are funded",
-        "why saving money is difficult",
+        "why nudges are considered fair by critics because choices remain voluntary",
+        "why people always calculate the costs and benefits of each choice carefully",
+        "how pension schemes are funded by governments, employers and individual workers",
+        "why traditional economic theory explains people's decisions better than any other",
         "how the way choices are presented can change behaviour, and concerns about this"
       ],
       "answer": 4,
@@ -23482,13 +23483,13 @@
       "paragraph": "sos-p020",
       "text": "It can be inferred from the passage that many workers who are not enrolled automatically ___.",
       "options": [
-        "prefer to opt out",
-        "are forced to save",
+        "are forced by law to save money",
         "never actively join the pension scheme",
-        "join immediately",
-        "calculate the benefits carefully"
+        "save more than enrolled workers",
+        "choose to opt out of the scheme",
+        "join the scheme immediately"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Otomatik kayıt olmadığında katılım çok daha düşüktür; birçok çalışan plana hiç aktif olarak katılmaz.",
       "approved": false
     },
@@ -23498,13 +23499,13 @@
       "paragraph": "sos-p020",
       "text": "The word 'rational' in the passage is closest in meaning to ___.",
       "options": [
-        "generous",
-        "lazy",
-        "careless",
         "logical",
-        "emotional"
+        "emotional",
+        "generous",
+        "careless",
+        "lazy"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'people are rational' insanlar mantıklı, akılcıdır demektir.",
       "approved": false,
       "word": "sos-0274"
@@ -23515,13 +23516,13 @@
       "paragraph": "sos-p021",
       "text": "What is the passage mainly about?",
       "options": [
-        "why crime always rises in cities",
-        "why cities should remove all litter",
+        "evidence that crime falls only in cities that police small offences strictly",
         "a theory linking small signs of disorder to crime, and doubts about its effect",
-        "the training of police officers",
-        "how windows are repaired"
+        "the reasons why economic growth always leads to more crime in large cities",
+        "a theory that serious crime causes the disorder seen in poor neighbourhoods",
+        "the way police officers are trained to deal with litter and broken windows"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin küçük düzensizlik belirtilerini suçla ilişkilendiren bir kuramı ve etkisine ilişkin kuşkuları anlatır.",
       "approved": false
     },
@@ -23531,13 +23532,13 @@
       "paragraph": "sos-p021",
       "text": "It can be inferred from the passage that the fall in crime in cities using the approach ___.",
       "options": [
+        "was smaller than in other cities",
+        "did not in fact take place at all",
+        "was definitely caused by the approach",
         "might have happened even without it",
-        "was smaller than elsewhere",
-        "was definitely caused by it",
-        "led to more disorder",
-        "did not happen at all"
+        "led to more disorder in the streets"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Suç yöntemi kullanmayan yerlerde de düştü; düşüş yöntem olmadan da gerçekleşmiş olabilir.",
       "approved": false
     },
@@ -23547,11 +23548,11 @@
       "paragraph": "sos-p021",
       "text": "The word 'isolate' in the passage is closest in meaning to ___.",
       "options": [
-        "copy",
+        "punish",
         "increase",
         "separate and identify",
-        "ignore",
-        "punish"
+        "copy",
+        "ignore"
       ],
       "answer": 2,
       "explanation": "'isolate its effect' etkisini diğerlerinden ayırıp belirlemek demektir.",
@@ -23564,11 +23565,11 @@
       "paragraph": "sos-p022",
       "text": "What is the passage mainly about?",
       "options": [
-        "why private tutors are expensive",
-        "the history of social classes",
-        "how schools choose their pupils",
+        "how schools in modern societies choose which pupils to accept",
+        "why modern societies have succeeded in rewarding merit alone",
+        "why private tutors are too expensive for most wealthy families to use",
         "how family background affects people's chances of moving up in society",
-        "why parents should change jobs"
+        "why parents' networks have little effect on children's careers"
       ],
       "answer": 3,
       "explanation": "Metin aile geçmişinin insanların toplumda yükselme şansını nasıl etkilediğini anlatır.",
@@ -23580,13 +23581,13 @@
       "paragraph": "sos-p022",
       "text": "It can be inferred from the passage that in a society with high social mobility ___.",
       "options": [
-        "incomes would be identical",
-        "parents' income would predict less about their children's income",
-        "all children would attend the same school",
-        "private tutors would be banned",
-        "nobody would inherit anything"
+        "all people would eventually earn exactly the same income",
+        "children would no longer inherit anything from parents",
+        "every child would be required to attend the same school",
+        "private tutors would be banned by the government",
+        "parents' income would predict less about their children's"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Düşük hareketlilikte kuşaklar arasında güçlü bağıntı var; yüksek hareketlilikte ebeveyn geliri çocuğun gelirini daha az belirler.",
       "approved": false
     },
@@ -23597,12 +23598,12 @@
       "text": "The word 'persist' in the passage is closest in meaning to ___.",
       "options": [
         "change direction",
-        "continue to exist",
+        "grow quickly",
         "disappear",
-        "become illegal",
-        "grow quickly"
+        "continue to exist",
+        "become illegal"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'such differences persist' bu farklılıklar sürüyor demektir.",
       "approved": false,
       "word": "sos-0308"
@@ -23613,13 +23614,13 @@
       "paragraph": "sos-p023",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of taxis",
-        "how to become a delivery driver",
-        "how to set up an online business",
         "the advantages and disadvantages of work found through online platforms",
-        "why platforms pay high wages"
+        "the reasons why gig workers are entitled to paid holiday and sick pay",
+        "the steps people must take to become self-employed delivery drivers",
+        "the reasons why online platforms pay higher wages than permanent jobs",
+        "the way platforms set the schedules that their workers must follow"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin çevrimiçi platformlar üzerinden bulunan işlerin avantaj ve dezavantajlarını anlatır.",
       "approved": false
     },
@@ -23629,13 +23630,13 @@
       "paragraph": "sos-p023",
       "text": "It can be inferred from the passage that if gig workers were classified as employees, they would probably ___.",
       "options": [
-        "no longer use online platforms",
+        "lose all of their flexibility",
+        "receive more legal protection",
         "earn less than the minimum wage",
-        "lose all their flexibility immediately",
-        "pay no taxes",
-        "receive more legal protection"
+        "pay no taxes on their income",
+        "stop using online platforms"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "İşçi sayılsalar ücretli izin ve asgari ücret gibi haklardan yararlanır, daha fazla yasal koruma alırlardı.",
       "approved": false
     },
@@ -23645,13 +23646,13 @@
       "paragraph": "sos-p023",
       "text": "The word 'insecure' in the passage is closest in meaning to ___.",
       "options": [
-        "uncertain and unprotected",
         "dangerous to health",
-        "boring",
         "well paid",
-        "illegal"
+        "boring",
+        "illegal",
+        "uncertain and unprotected"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'makes their situation insecure' durumlarını belirsiz ve güvencesiz kılar demektir.",
       "approved": false,
       "word": "sos-0322"
@@ -23662,13 +23663,13 @@
       "paragraph": "sos-p024",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to design a successful advertisement",
-        "why children should buy more toys",
-        "why materialism makes people richer",
-        "the history of television",
-        "how advertising links buying with happiness, and evidence that challenges this"
+        "why materialism leads to greater satisfaction with life in the long run",
+        "how advertising links buying with happiness, and evidence against this",
+        "why the pleasure of buying something new usually lasts for many years",
+        "why children are less influenced by advertising than adults are",
+        "how companies design advertisements that give useful information only"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğini ve buna karşı çıkan kanıtları anlatır.",
       "approved": false
     },
@@ -23678,13 +23679,13 @@
       "paragraph": "sos-p024",
       "text": "It can be inferred from the passage that the message of many advertisements ___.",
       "options": [
-        "is designed mainly for researchers",
-        "aims to reduce consumption",
-        "is not supported by psychological research",
-        "has no effect on children",
-        "is scientifically proven"
+        "has been proven true by scientists",
+        "is designed mainly for psychologists",
+        "has no effect at all on children",
+        "usually aims to reduce consumption",
+        "is not supported by psychological research"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Araştırmalar maddeci kişilerin daha az memnun olduğunu gösteriyor; reklamların mesajı araştırmayla desteklenmiyor.",
       "approved": false
     },
@@ -23695,8 +23696,8 @@
       "text": "The word 'temporary' in the passage is closest in meaning to ___.",
       "options": [
         "short-lived",
-        "common",
         "expensive",
+        "common",
         "permanent",
         "strong"
       ],
@@ -23711,13 +23712,13 @@
       "paragraph": "sos-p025",
       "text": "What is the passage mainly about?",
       "options": [
-        "how governments fight crime",
-        "the history of the internet",
+        "the methods governments use to fight crime with the help of personal data",
         "the collection of personal data and the debate between security and privacy",
-        "why advertisements are illegal",
-        "how to protect your computer from viruses"
+        "the ways people can protect their computers from viruses and theft",
+        "the reasons why citizens who have nothing to hide oppose surveillance",
+        "the reasons why targeted advertisements have been made illegal online"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin kişisel verilerin toplanmasını ve güvenlik ile mahremiyet arasındaki tartışmayı anlatır.",
       "approved": false
     },
@@ -23727,13 +23728,13 @@
       "paragraph": "sos-p025",
       "text": "It can be inferred from the passage that a chilling effect could ___.",
       "options": [
-        "encourage people to share opinions",
-        "make data safer",
-        "increase online shopping",
+        "weaken public debate",
+        "make personal data safer",
         "improve national security",
-        "weaken public debate"
+        "increase online shopping",
+        "encourage people to speak openly"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "İnsanlar görüş bildirmekten kaçınırsa kamusal tartışma zayıflar.",
       "approved": false
     },
@@ -23743,13 +23744,13 @@
       "paragraph": "sos-p025",
       "text": "The word 'justify' in the passage is closest in meaning to ___.",
       "options": [
+        "give reasons to defend",
         "criticise",
         "hide",
-        "give reasons to defend",
-        "pay for",
-        "reduce"
+        "reduce",
+        "pay for"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'justify surveillance on grounds of security' gözetimi güvenlik gerekçesiyle savunmak demektir.",
       "approved": false,
       "word": "sos-0346"
@@ -23760,13 +23761,13 @@
       "paragraph": "sos-p026",
       "text": "What is the passage mainly about?",
       "options": [
-        "how contraception works",
-        "the history of immigration",
-        "why families should have more children",
-        "the cost of housing in big cities",
-        "why birth rates have fallen and how governments respond"
+        "why housing has become cheaper in most big cities",
+        "why governments want families to have fewer children",
+        "how immigration has caused fertility rates to fall",
+        "why birth rates have fallen and how governments respond",
+        "how cash payments for babies have doubled birth rates"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin doğum oranlarının neden düştüğünü ve hükümetlerin nasıl tepki verdiğini anlatır.",
       "approved": false
     },
@@ -23776,13 +23777,13 @@
       "paragraph": "sos-p026",
       "text": "It can be inferred from the passage that cash payments for babies ___.",
       "options": [
-        "have increased housing costs",
-        "are no longer offered anywhere",
-        "have doubled birth rates",
-        "are the main cause of falling fertility",
-        "are unlikely to solve the problem on their own"
+        "are unlikely to solve the problem on their own",
+        "are the main reason why fertility has fallen",
+        "have doubled birth rates in most countries",
+        "are no longer offered by any government",
+        "have pushed up the cost of housing for families"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Çoğu çalışma yalnızca sınırlı etki buluyor ve bir politika bileşimi gerekiyor; nakit ödemeler tek başına sorunu çözmez.",
       "approved": false
     },
@@ -23792,13 +23793,13 @@
       "paragraph": "sos-p026",
       "text": "The word 'modest' in the passage is closest in meaning to ___.",
       "options": [
-        "immediate",
-        "harmful",
         "large",
+        "harmful",
+        "small",
         "surprising",
-        "small"
+        "immediate"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'only a modest effect' yalnızca küçük bir etki demektir.",
       "approved": false,
       "word": "sos-0359"
@@ -23809,13 +23810,13 @@
       "paragraph": "sos-p027",
       "text": "What is the passage mainly about?",
       "options": [
-        "why tourism has declined",
-        "why cruise ships are dangerous",
-        "how to plan a cheap holiday",
-        "the benefits and problems that large numbers of tourists bring to popular places",
-        "the history of souvenir shops"
+        "the dangers of cruise ships for visitors and local residents",
+        "the reasons why tourism has declined in popular destinations",
+        "the way tourism helps traditional shops to survive in cities",
+        "the reasons why short-term rentals have lowered rents for locals",
+        "the benefits and problems that large numbers of tourists bring"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Metin çok sayıda turistin popüler yerlere getirdiği yararları ve sorunları anlatır.",
       "approved": false
     },
@@ -23825,10 +23826,10 @@
       "paragraph": "sos-p027",
       "text": "It can be inferred from the passage that overtourism can ___.",
       "options": [
-        "destroy the very qualities that make a place attractive",
-        "make streets quieter",
-        "be solved only by building more hotels",
-        "lower rents for local people",
+        "destroy the qualities that make a place attractive",
+        "be solved only by building many more hotels",
+        "make the streets of a city quieter and safer",
+        "lower the rents that local people have to pay",
         "increase the number of traditional shops"
       ],
       "answer": 0,
@@ -23841,13 +23842,13 @@
       "paragraph": "sos-p027",
       "text": "The word 'authentic' in the passage is closest in meaning to ___.",
       "options": [
+        "expensive",
+        "genuine",
         "modern",
         "foreign",
-        "genuine",
-        "expensive",
         "noisy"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'the authentic atmosphere' gerçek, sahici atmosfer demektir.",
       "approved": false,
       "word": "sos-0371"
@@ -23858,13 +23859,13 @@
       "paragraph": "sos-p028",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to learn a new language quickly",
-        "how linguists record speech",
-        "why English is easy to learn",
-        "the history of writing",
-        "why many languages are disappearing and what is lost with them"
+        "why schools have successfully revived most endangered languages",
+        "why many languages are disappearing and what is lost with them",
+        "why languages with a long tradition of writing are disappearing",
+        "how linguists record the speech of elderly speakers in villages",
+        "how people can learn a dominant language quickly and easily"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin birçok dilin neden kaybolduğunu ve onlarla neyin yitirildiğini anlatır.",
       "approved": false
     },
@@ -23874,13 +23875,13 @@
       "paragraph": "sos-p028",
       "text": "It can be inferred from the passage that young people abandon their native language mainly for ___.",
       "options": [
-        "because their parents forbid it",
-        "religious reasons",
         "social and economic reasons",
-        "because it is difficult to write",
-        "reasons of health"
+        "because their parents forbid it",
+        "religious and traditional reasons",
+        "reasons of health and family",
+        "because it is too hard to write"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Daha fazla saygınlık ve olanak sunan dili tercih ediyorlar; nedenler toplumsal ve ekonomiktir.",
       "approved": false
     },
@@ -23893,8 +23894,8 @@
         "record",
         "learn",
         "give up",
-        "teach",
-        "protect"
+        "protect",
+        "teach"
       ],
       "answer": 2,
       "explanation": "'young people abandon them' gençler onları bırakıyor demektir.",
@@ -23907,13 +23908,13 @@
       "paragraph": "sos-p029",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of public budgets",
-        "the harm caused by corruption and how transparency can reduce it",
-        "how to apply for a building permit",
-        "why officials should be paid more",
-        "why the press is often wrong"
+        "how companies apply for building permits and government contracts",
+        "why a free press often makes corruption harder to investigate",
+        "why public officials should be paid more to prevent corruption",
+        "the reasons why corruption mainly harms rich people and investors",
+        "the harm caused by corruption and how transparency can reduce it"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin yolsuzluğun verdiği zararı ve şeffaflığın onu nasıl azaltabileceğini anlatır.",
       "approved": false
     },
@@ -23923,13 +23924,13 @@
       "paragraph": "sos-p029",
       "text": "It can be inferred from the passage that in a country without a free press ___.",
       "options": [
-        "investors feel more confident",
+        "investors usually feel more confident",
+        "inequality tends to decrease over time",
+        "officials rarely ask for or accept bribes",
         "corruption is more likely to remain hidden",
-        "budgets are always published",
-        "inequality decreases",
-        "officials never accept bribes"
+        "budgets are always published in full"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Özgür basın usulsüzlükleri ortaya çıkarır; o olmadan yolsuzluk gizli kalabilir.",
       "approved": false
     },
@@ -23939,13 +23940,13 @@
       "paragraph": "sos-p029",
       "text": "The word 'undermines' in the passage is closest in meaning to ___.",
       "options": [
-        "weakens",
         "builds",
+        "proves",
         "measures",
         "ignores",
-        "proves"
+        "weakens"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'undermines trust' güveni zayıflatır demektir.",
       "approved": false,
       "word": "sos-0402"
@@ -23956,13 +23957,13 @@
       "paragraph": "sos-p030",
       "text": "What is the passage mainly about?",
       "options": [
-        "why farmers prefer cities",
         "what the informal economy is and why many people work in it",
-        "why street vendors are rich",
-        "how to pay taxes online",
-        "the history of trade unions"
+        "how trade unions protect informal workers against accidents",
+        "why street vendors and domestic workers earn more than others",
+        "how governments collect taxes from unregistered businesses",
+        "why most workers in developing countries prefer the formal sector"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin kayıt dışı ekonominin ne olduğunu ve neden birçok kişinin orada çalıştığını anlatır.",
       "approved": false
     },
@@ -23972,13 +23973,13 @@
       "paragraph": "sos-p030",
       "text": "It can be inferred from the passage that a large informal economy means that the government ___.",
       "options": [
-        "has simple procedures",
+        "employs most of the workers",
+        "has simple and cheap procedures",
+        "has no bureaucracy to speak of",
         "protects all workers equally",
-        "collects less tax revenue",
-        "employs most workers",
-        "has no bureaucracy"
+        "collects less tax revenue"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Gelirler vergilendirilmediğinden hükümet daha az vergi geliri toplar.",
       "approved": false
     },
@@ -23988,13 +23989,13 @@
       "paragraph": "sos-p030",
       "text": "The word 'simplify' in the passage is closest in meaning to ___.",
       "options": [
-        "remove completely",
-        "make easier",
-        "make more expensive",
         "make longer",
-        "hide"
+        "remove completely",
+        "hide",
+        "make easier",
+        "make more expensive"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'simplify registration procedures' kayıt işlemlerini kolaylaştırmak demektir.",
       "approved": false,
       "word": "sos-0413"
@@ -24005,13 +24006,13 @@
       "paragraph": "sos-p031",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to calculate taxes",
+        "the evidence that any minimum wage destroys many jobs",
+        "the reasons why employers always hire more workers",
+        "the way the minimum wage is calculated in each region",
         "the debate about how the minimum wage affects jobs",
-        "why workers should earn less",
-        "why employers hire more workers every year",
-        "the history of trade"
+        "the reasons why higher pay makes workers less productive"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin asgari ücretin işleri nasıl etkilediğine ilişkin tartışmayı anlatır.",
       "approved": false
     },
@@ -24021,10 +24022,10 @@
       "paragraph": "sos-p031",
       "text": "It can be inferred from the passage that a very large increase in the minimum wage ___.",
       "options": [
-        "is supported by all economists",
-        "would certainly create jobs",
-        "has been proven harmless everywhere",
-        "would reduce productivity",
+        "would reduce staff turnover without any risk",
+        "would certainly create many new jobs in every region",
+        "has been shown to be harmless in every country",
+        "is supported by all economists who study the issue",
         "might lead to more job losses than a moderate one"
       ],
       "answer": 4,
@@ -24037,13 +24038,13 @@
       "paragraph": "sos-p031",
       "text": "The word 'threshold' in the passage is closest in meaning to ___.",
       "options": [
-        "method",
-        "agreement",
         "limit",
+        "method",
+        "reward",
         "tax",
-        "reward"
+        "agreement"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'above a certain threshold' belirli bir sınırın üstünde demektir.",
       "approved": false,
       "word": "sos-0424"
@@ -24054,13 +24055,13 @@
       "paragraph": "sos-p032",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to apply for a passport",
-        "the causes of every war",
+        "how neighbouring host countries have ended the burden of refugees",
+        "why professional qualifications are easy to transfer to a new country",
+        "why refugees and economic migrants have the same rights in law",
         "who refugees are, where they go, and what helps them integrate",
-        "why refugees prefer rich countries",
-        "why language classes are expensive"
+        "why most refugees travel to rich countries far from their homes"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin mültecilerin kim olduğunu, nereye gittiklerini ve uyumlarına neyin yardım ettiğini anlatır.",
       "approved": false
     },
@@ -24070,13 +24071,13 @@
       "paragraph": "sos-p032",
       "text": "It can be inferred from the passage that a refugee doctor in a new country ___.",
       "options": [
+        "does not need to attend language classes",
+        "is treated by law as an economic migrant",
+        "must return to their own country after a year",
         "may be unable to work as a doctor at first",
-        "must return to their own country",
-        "is considered an economic migrant",
-        "will immediately find a job in a hospital",
-        "does not need language classes"
+        "will immediately find a job in a hospital"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Diplomalar çoğu zaman tanınmadığından mülteci bir doktor başlangıçta doktor olarak çalışamayabilir.",
       "approved": false
     },
@@ -24086,11 +24087,11 @@
       "paragraph": "sos-p032",
       "text": "The word 'flee' in the passage is closest in meaning to ___.",
       "options": [
-        "describe",
-        "defend",
-        "escape",
         "govern",
-        "visit"
+        "describe",
+        "escape",
+        "visit",
+        "defend"
       ],
       "answer": 2,
       "explanation": "'forced to flee their country' ülkelerinden kaçmak zorunda kalmış demektir.",
@@ -24103,13 +24104,13 @@
       "paragraph": "sos-p033",
       "text": "What is the passage mainly about?",
       "options": [
-        "why newspapers are disappearing",
-        "how journalists are trained",
-        "why migration is a threat",
+        "why the public decides which issues newspapers should report on",
         "how the media influence which issues the public considers important",
-        "the history of television news"
+        "why the way a story is framed has no effect on how audiences respond",
+        "why newspapers are disappearing and being replaced by television news",
+        "how journalists are trained to write headlines for national newspapers"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin medyanın kamuoyunun hangi konuları önemli gördüğünü nasıl etkilediğini anlatır.",
       "approved": false
     },
@@ -24119,13 +24120,13 @@
       "paragraph": "sos-p033",
       "text": "It can be inferred from the passage that if newspapers stopped reporting on a problem, ___.",
       "options": [
-        "the problem would disappear",
-        "the government would solve it",
-        "journalists would lose their jobs",
-        "people would think about it more",
-        "the public might consider it less important"
+        "people would think about it even more",
+        "the government would be forced to solve it",
+        "many journalists would lose their jobs",
+        "the public might consider it less important",
+        "the problem would soon disappear completely"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "En çok yer alan konular öncelik olarak algılanır; haber yapılmazsa kamuoyu onu daha az önemli görebilir.",
       "approved": false
     },
@@ -24137,8 +24138,8 @@
       "options": [
         "regards",
         "measures",
-        "rejects",
         "creates",
+        "rejects",
         "publishes"
       ],
       "answer": 0,
@@ -24152,13 +24153,13 @@
       "paragraph": "sos-p034",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of villages",
-        "how to catch more fish",
         "why shared resources can be overused and how communities can prevent this",
-        "why the state should own everything",
-        "why farmers should sell their land"
+        "why private ownership is the only solution to the tragedy of the commons",
+        "why the state should own all land and lakes to stop them from being overused",
+        "why every farmer in a village should take as much from the field as possible",
+        "how the costs of overusing a resource fall only on the people who overuse it"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin ortak kaynakların neden aşırı kullanılabileceğini ve toplulukların bunu nasıl önleyebileceğini anlatır.",
       "approved": false
     },
@@ -24168,11 +24169,11 @@
       "paragraph": "sos-p034",
       "text": "It can be inferred from the passage that local communities ___.",
       "options": [
-        "always destroy shared resources",
-        "cannot set their own rules",
-        "need private owners to survive",
-        "never punish rule-breakers",
-        "can sometimes manage shared resources successfully without outside control"
+        "are unable to set or enforce their own rules for using resources",
+        "need private owners in order to keep resources from being used up",
+        "rarely punish members who break the rules on using resources",
+        "usually destroy shared resources unless the state takes control",
+        "can sometimes manage shared resources well without outside control"
       ],
       "answer": 4,
       "explanation": "Kullanıcılar kurallar koyup birbirini izleyerek iş birliği yapabilir; dış denetim olmadan da başarılı olabilirler.",
@@ -24184,13 +24185,13 @@
       "paragraph": "sos-p034",
       "text": "The word 'depleted' in the passage is closest in meaning to ___.",
       "options": [
+        "shared",
+        "used up",
         "protected",
         "improved",
-        "used up",
-        "sold",
-        "shared"
+        "sold"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'the resource is depleted' kaynak tükenir demektir.",
       "approved": false,
       "word": "sos-0460"
@@ -24201,13 +24202,13 @@
       "paragraph": "sos-p035",
       "text": "What is the passage mainly about?",
       "options": [
-        "how electric shocks are used in medicine",
-        "an experiment showing how far people will obey authority",
-        "why scientists always behave ethically",
-        "how to answer difficult questions",
-        "the history of psychology departments"
+        "the reasons why scientists always behave ethically",
+        "the use of electric shocks in medicine in the 1960s",
+        "the way the experiment caused real physical harm",
+        "the reasons why only unusual people obey authority",
+        "an experiment showing how far people will obey authority"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin insanların otoriteye ne ölçüde itaat edeceğini gösteren bir deneyi anlatır.",
       "approved": false
     },
@@ -24218,10 +24219,10 @@
       "text": "It can be inferred from the passage that the participants continued mainly because ___.",
       "options": [
         "they did not see themselves as responsible",
-        "they were not ordinary people",
-        "they were paid more for each shock",
-        "they wanted to hurt the other person",
-        "they knew the shocks were not real"
+        "they were paid more for each shock they gave",
+        "they were not ordinary members of the public",
+        "they knew that the shocks were not real",
+        "they wanted to hurt the person answering"
       ],
       "answer": 0,
       "explanation": "Sorumluluğun otorite figüründe olduğunu hissettiler; kendilerini sorumlu görmüyorlardı.",
@@ -24233,13 +24234,13 @@
       "paragraph": "sos-p035",
       "text": "The word 'disturbing' in the passage is closest in meaning to ___.",
       "options": [
-        "boring",
-        "unclear",
-        "expected",
+        "encouraging",
         "worrying",
-        "encouraging"
+        "expected",
+        "boring",
+        "unclear"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "'The disturbing finding' kaygı verici bulgu demektir.",
       "approved": false,
       "word": "sos-0471"
@@ -24250,13 +24251,13 @@
       "paragraph": "sos-p036",
       "text": "What is the passage mainly about?",
       "options": [
-        "why people work longer hours",
         "the limitations of GDP as a measure of progress",
-        "why GDP should grow faster",
-        "the history of national accounts",
-        "how to clean up pollution"
+        "the reasons why GDP should grow as fast as possible",
+        "the cost of cleaning up pollution in rich countries",
+        "the history of national accounts and their uses",
+        "the reasons why people now work longer hours"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin GSYH'nin bir ilerleme ölçütü olarak sınırlılıklarını anlatır.",
       "approved": false
     },
@@ -24266,13 +24267,13 @@
       "paragraph": "sos-p036",
       "text": "It can be inferred from the passage that a country with high GDP ___.",
       "options": [
-        "does not need other measures",
-        "is not necessarily one where people feel best",
-        "always has the happiest citizens",
-        "has the most leisure time",
-        "has no pollution"
+        "does not need any other measures of wellbeing",
+        "always has the happiest citizens in the world",
+        "has little or no pollution to clean up",
+        "gives its people the most leisure time",
+        "is not necessarily one where people feel best"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "GSYH önemli şeyleri dışarıda bırakır; yüksek GSYH insanların en iyi hissettiği anlamına gelmeyebilir.",
       "approved": false
     },
@@ -24282,13 +24283,13 @@
       "paragraph": "sos-p036",
       "text": "The word 'indicator' in the passage is closest in meaning to ___.",
       "options": [
-        "cause",
-        "tax",
-        "obstacle",
         "reward",
-        "sign"
+        "tax",
+        "sign",
+        "obstacle",
+        "cause"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'an indicator of progress' ilerlemenin bir işareti, göstergesi demektir.",
       "approved": false,
       "word": "sos-0485"
@@ -24299,10 +24300,10 @@
       "paragraph": "sos-p037",
       "text": "What is the passage mainly about?",
       "options": [
-        "why social media should be banned",
-        "the history of newspapers",
-        "how to write a news story",
-        "why corrections are always effective",
+        "the history of newspapers and the first false news stories",
+        "the reasons why accurate stories are shared faster than false ones",
+        "the reasons why corrections usually travel further than false claims",
+        "why social media should be banned for pupils in all schools",
         "why false information spreads quickly and how people can resist it"
       ],
       "answer": 4,
@@ -24315,13 +24316,13 @@
       "paragraph": "sos-p037",
       "text": "It can be inferred from the passage that publishing a correction ___.",
       "options": [
-        "is unnecessary",
-        "makes false stories spread faster",
-        "may not undo the damage of a false story",
-        "always reaches more people than the original",
-        "is illegal in many countries"
+        "is forbidden by law in many countries",
+        "reaches more people than the original claim",
+        "is unnecessary if the story was surprising",
+        "makes the false story spread even faster",
+        "may not undo the damage of a false story"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Düzeltmeler ilk iddia kadar yayılmaz; zararı tamamen gideremeyebilir.",
       "approved": false
     },
@@ -24331,13 +24332,13 @@
       "paragraph": "sos-p037",
       "text": "The word 'deliberately' in the passage is closest in meaning to ___.",
       "options": [
-        "rarely",
+        "openly",
         "by accident",
+        "rarely",
         "on purpose",
-        "slowly",
-        "openly"
+        "slowly"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'spread deliberately' bilerek, kasıtlı olarak yayılmak demektir.",
       "approved": false,
       "word": "sos-0494"
@@ -24348,13 +24349,13 @@
       "paragraph": "sos-p038",
       "text": "What is the passage mainly about?",
       "options": [
-        "why volunteers should be paid",
-        "why the state should provide all services",
-        "how to start a football club",
         "the role and benefits of voluntary groups in society",
-        "the history of religious groups"
+        "the reasons why the state should provide all public services",
+        "the history of religious groups and residents' associations",
+        "the way online contacts have fully replaced local associations",
+        "the reasons why volunteers should be paid for their time"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin gönüllü grupların toplumdaki rolünü ve yararlarını anlatır.",
       "approved": false
     },
@@ -24364,13 +24365,13 @@
       "paragraph": "sos-p038",
       "text": "It can be inferred from the passage that a fall in membership of associations could ___.",
       "options": [
-        "reduce social capital",
         "improve public services",
+        "leave communities unchanged",
         "increase mutual trust",
-        "have no effect on communities",
-        "create more volunteers"
+        "create more volunteers",
+        "reduce social capital"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Dernekler ağlar ve güven yaratır; üyelikteki düşüş sosyal sermayeyi azaltabilir.",
       "approved": false
     },
@@ -24380,13 +24381,13 @@
       "paragraph": "sos-p038",
       "text": "The word 'mutual' in the passage is closest in meaning to ___.",
       "options": [
-        "hidden",
-        "official",
         "shared by both sides",
+        "lost",
         "weak",
-        "lost"
+        "hidden",
+        "official"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'mutual trust' iki tarafın da paylaştığı, karşılıklı güven demektir.",
       "approved": false,
       "word": "sos-0515"
@@ -24397,13 +24398,13 @@
       "paragraph": "sos-p039",
       "text": "What is the passage mainly about?",
       "options": [
-        "how cars changed cities and recent efforts to reverse this",
-        "how to buy a cheap car",
-        "why suburbs are always better",
-        "how to reduce the cost of petrol",
-        "the history of bicycles"
+        "why living in the suburbs is better for health and the environment",
+        "why rising car ownership made daily journeys much shorter",
+        "how cities have reduced the cost of petrol for daily commuters",
+        "the history of the bicycle and its use in city centres",
+        "how cars changed cities and recent efforts to reverse this"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin arabaların kentleri nasıl değiştirdiğini ve bunu tersine çevirme çabalarını anlatır.",
       "approved": false
     },
@@ -24413,13 +24414,13 @@
       "paragraph": "sos-p039",
       "text": "It can be inferred from the passage that in car-based suburbs, people ___.",
       "options": [
-        "do not need cars",
-        "live closer to their work",
+        "tend to live closer to their place of work",
         "may have fewer chances to meet their neighbours",
-        "walk more than in city centres",
-        "never suffer from traffic"
+        "rarely suffer from traffic congestion",
+        "usually do not need a car to get to work",
+        "walk more often than people in city centres"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "İnsanların nadiren yürüyüp komşularıyla karşılaştığı sokaklardan söz ediliyor; komşularla tanışma fırsatı azalabilir.",
       "approved": false
     },
@@ -24429,13 +24430,13 @@
       "paragraph": "sos-p039",
       "text": "The word 'congestion' in the passage is closest in meaning to ___.",
       "options": [
-        "cost",
-        "safety",
+        "overcrowding",
         "silence",
+        "safety",
         "speed",
-        "overcrowding"
+        "cost"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'traffic congestion' trafik yoğunluğu, sıkışıklık demektir.",
       "approved": false,
       "word": "sos-0523"
@@ -24446,13 +24447,13 @@
       "paragraph": "sos-p040",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of houses",
+        "how longevity has made it impossible for four generations to live together",
+        "why the extended family is still the most common household in modern cities",
+        "why nuclear families have replaced all contact between generations",
         "how family structures have changed while support between relatives continues",
-        "how to look after a baby",
-        "why grandparents should live alone",
-        "why nuclear families are disappearing"
+        "why grandparents no longer look after grandchildren in most modern cultures"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin aile yapılarının nasıl değiştiğini, akrabalar arası desteğin ise sürdüğünü anlatır.",
       "approved": false
     },
@@ -24462,13 +24463,13 @@
       "paragraph": "sos-p040",
       "text": "It can be inferred from the passage that the move to the nuclear family ___.",
       "options": [
-        "made care unnecessary",
+        "was caused mainly by longer lives",
+        "made care for older relatives unnecessary",
         "ended all contact with grandparents",
-        "did not end support between relatives",
-        "happened only in villages",
-        "was caused by longevity"
+        "happened only in rural villages",
+        "did not end support between relatives"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor; çekirdek aileye geçiş bu desteği bitirmedi.",
       "approved": false
     },
@@ -24478,13 +24479,13 @@
       "paragraph": "sos-p040",
       "text": "The word 'reciprocal' in the passage is closest in meaning to ___.",
       "options": [
+        "unusual",
         "temporary",
         "given in both directions",
-        "paid",
         "legal",
-        "unusual"
+        "paid"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü demektir.",
       "approved": false,
       "word": "sos-0540"
@@ -24495,13 +24496,13 @@
       "paragraph": "sos-p041",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of voting",
-        "why polls should be banned",
-        "why all voters decide early",
-        "how to win an election",
-        "how opinion polls are carried out and why they can be wrong"
+        "how political parties use polls to win elections at the last minute",
+        "why most voters decide early, which makes forecasts easy to produce",
+        "how pollsters choose samples that include every member of the public",
+        "how opinion polls are carried out and why they can be wrong",
+        "why polls based on small samples should be banned before elections"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin kamuoyu yoklamalarının nasıl yapıldığını ve neden yanılabileceğini anlatır.",
       "approved": false
     },
@@ -24511,13 +24512,13 @@
       "paragraph": "sos-p041",
       "text": "It can be inferred from the passage that a poll taken a month before an election ___.",
       "options": [
-        "always predicts the winner exactly",
-        "is more accurate than one taken the day before",
-        "has no margin of error",
-        "includes every voter",
-        "may differ from the final result"
+        "includes every voter in the country",
+        "may differ from the final result",
+        "is more accurate than a later poll",
+        "has no margin of error at all",
+        "always predicts the winner exactly"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Anket bir andaki fotoğraftır ve seçmenler son dakikaya kadar kararsız; bir ay önceki anket sonuçtan farklı olabilir.",
       "approved": false
     },
@@ -24527,13 +24528,13 @@
       "paragraph": "sos-p041",
       "text": "The word 'adjust' in the passage is closest in meaning to ___.",
       "options": [
-        "correct",
         "publish",
+        "correct",
         "repeat",
-        "hide",
-        "ignore"
+        "ignore",
+        "hide"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'adjust their results' sonuçlarını düzeltmek demektir.",
       "approved": false,
       "word": "sos-0555"
@@ -24544,13 +24545,13 @@
       "paragraph": "sos-p042",
       "text": "What is the passage mainly about?",
       "options": [
-        "the rules of international tournaments",
-        "why football is the best sport",
-        "how to train a national team",
-        "why fans should not wave flags",
-        "the ways sport is linked to national identity, and its drawbacks"
+        "the way governments train national teams to win international tournaments",
+        "the reasons why hosting major events always improves a country's image",
+        "the ways sport is linked to national identity, and its drawbacks",
+        "the reasons why rivalry between teams never turns into real hostility",
+        "the rules that govern international tournaments and how they are made"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin sporun ulusal kimlikle bağlantısını ve olumsuz yanlarını anlatır.",
       "approved": false
     },
@@ -24560,13 +24561,13 @@
       "paragraph": "sos-p042",
       "text": "It can be inferred from the passage that hosting a major tournament ___.",
       "options": [
-        "is avoided by most countries",
-        "never improves a country's image",
+        "reduces the rivalry between national teams",
+        "always makes the host country richer than before",
+        "is avoided by most countries because of its cost",
         "may bring fewer economic benefits than expected",
-        "always makes a country richer",
-        "reduces rivalry between teams"
+        "never improves the host country's image abroad"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Yararların çoğu zaman abartıldığı belirtiliyor; beklenenden az ekonomik yarar getirebilir.",
       "approved": false
     },
@@ -24576,13 +24577,13 @@
       "paragraph": "sos-p042",
       "text": "The word 'hostility' in the passage is closest in meaning to ___.",
       "options": [
-        "support",
-        "friendship",
         "competition",
         "excitement",
-        "strong dislike"
+        "strong dislike",
+        "friendship",
+        "support"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'turn into hostility' düşmanlığa, güçlü bir husumete dönüşmek demektir.",
       "approved": false,
       "word": "sos-0565"
@@ -24593,13 +24594,13 @@
       "paragraph": "sos-p043",
       "text": "What is the passage mainly about?",
       "options": [
-        "why commuting is healthy",
-        "why offices should be closed",
-        "the history of the pandemic",
-        "how to find a job abroad",
-        "how working from home has changed office work, with its benefits and drawbacks"
+        "how junior staff learn more effectively when they work from home",
+        "how working from home has changed office work, with its benefits and drawbacks",
+        "why employers want to close their offices and let staff work at home",
+        "how the pandemic made remote work less common among office workers",
+        "why commuting to the office is healthier than working from home every day"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin evden çalışmanın ofis işini nasıl değiştirdiğini, yararları ve sakıncalarıyla anlatır.",
       "approved": false
     },
@@ -24609,13 +24610,13 @@
       "paragraph": "sos-p043",
       "text": "It can be inferred from the passage that a young worker who never goes to the office ___.",
       "options": [
-        "spends more on commuting",
-        "cannot work for a large employer",
+        "cannot work for a large international employer",
         "may learn less from experienced colleagues",
-        "will be promoted faster",
+        "will be promoted faster than other workers",
+        "spends more money on commuting than before",
         "has more informal contact with colleagues"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Kıdemsiz personel ofisteki gayriresmî öğrenmeyi kaçırır; daha az şey öğrenebilir.",
       "approved": false
     },
@@ -24625,13 +24626,13 @@
       "paragraph": "sos-p043",
       "text": "The word 'compromise' in the passage is closest in meaning to ___.",
       "options": [
+        "mistake",
         "rule",
-        "middle way",
-        "failure",
         "promise",
-        "mistake"
+        "failure",
+        "middle way"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "'a common compromise' yaygın bir orta yol demektir.",
       "approved": false,
       "word": "sos-0581"
@@ -24642,13 +24643,13 @@
       "paragraph": "sos-p044",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to start a business without money",
-        "why banks should stop lending",
-        "the history of banks",
+        "why banks have stopped lending to people without collateral",
+        "how poor people can start a business without borrowing any money",
         "what microfinance is and what research has found about its effects",
-        "why poverty has ended"
+        "how microfinance has ended poverty among women in many countries",
+        "why rigorous studies found that microfinance had no effect at all"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır.",
       "approved": false
     },
@@ -24658,13 +24659,13 @@
       "paragraph": "sos-p044",
       "text": "It can be inferred from the passage that the early hopes for microfinance ___.",
       "options": [
-        "were shared by no economists",
         "were too optimistic",
+        "focused only on large banks",
+        "were shared by no economists",
         "were fully achieved",
-        "were never tested",
-        "focused only on banks"
+        "were never tested by research"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Etkiler gerçek ama dönüştürücü değildi; ilk umutlar fazla iyimserdi.",
       "approved": false
     },
@@ -24674,13 +24675,13 @@
       "paragraph": "sos-p044",
       "text": "The word 'rigorous' in the passage is closest in meaning to ___.",
       "options": [
+        "expensive",
+        "careful and thorough",
         "biased",
         "quick",
-        "careful and thorough",
-        "early",
-        "expensive"
+        "early"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'rigorous studies' titiz, dikkatli çalışmalar demektir.",
       "approved": false,
       "word": "sos-0592"
@@ -24945,7 +24946,7 @@
       "id": "sos-0017-lv",
       "kind": "seviye",
       "word": "sos-0017",
-      "text": "“urbanization” kelimesinin anlamı nedir?",
+      "text": "“urbanisation” kelimesinin anlamı nedir?",
       "options": [
         "kimlik",
         "kentleşme",
@@ -24954,7 +24955,7 @@
         "göç"
       ],
       "answer": 1,
-      "explanation": "urbanization: kentleşme",
+      "explanation": "urbanisation: kentleşme",
       "approved": false
     },
     {

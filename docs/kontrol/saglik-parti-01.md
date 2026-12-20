@@ -8,17 +8,17 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | Onay | Kimlik | Kelime | Tür · bant | Anlam | Kalıplar | Örnek cümle | Eş anlamlılar | Not |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ☐ | sag-0022 | **affect** | verb · temel | etkilemek | affect health — sağlığı etkilemek<br>be affected by — ...den etkilenmek | Air pollution can affect the lungs of young children.<br>*Hava kirliliği küçük çocukların akciğerlerini etkileyebilir.* | influence, alter | |
-| ☐ | sag-0023 | **cause** | verb · temel | neden olmak, yol açmak | cause damage to — ...e zarar vermek<br>be caused by — ...den kaynaklanmak | Some viruses cause severe damage to the liver.<br>*Bazı virüsler karaciğerde ciddi hasara yol açar.* | trigger, produce | |
+| ☐ | sag-0023 | **cause** | verb · temel | neden olmak, yol açmak, (isim) neden | cause damage to — ...e zarar vermek<br>a common cause of — ...yaygın bir nedeni | Some viruses cause severe damage to the liver.<br>*Bazı virüsler karaciğerde ciddi hasara yol açar.* | trigger, produce | |
 | ☐ | sag-0024 | **disease** | noun · temel | hastalık | heart disease — kalp hastalığı<br>infectious disease — bulaşıcı hastalık | Heart disease is more common in older adults.<br>*Kalp hastalığı yaşlı yetişkinlerde daha yaygındır.* | illness, disorder | |
-| ☐ | sag-0025 | **patient** | noun · temel | hasta | treat a patient — bir hastayı tedavi etmek<br>patient care — hasta bakımı | Each patient received a different dose of the drug.<br>*Her hasta ilacın farklı bir dozunu aldı.* |  | |
+| ☐ | sag-0025 | **patient** | noun · temel | hasta, (sıfat) sabırlı | treat a patient — bir hastayı tedavi etmek<br>patient care — hasta bakımı | Each patient received a different dose of the drug.<br>*Her hasta ilacın farklı bir dozunu aldı.* |  | |
 | ☐ | sag-0026 | **level** | noun · temel | düzey, seviye | blood sugar level — kan şekeri düzeyi<br>a high level of — yüksek düzeyde | Stress can raise the level of certain hormones.<br>*Stres bazı hormonların düzeyini yükseltebilir.* | degree | |
-| ☐ | sag-0027 | **suffer** | verb · temel | acı çekmek, (bir hastalıktan) muzdarip olmak | suffer from — ...den muzdarip olmak, ...çekmek<br>suffer a stroke — felç geçirmek | Many older people suffer from joint pain.<br>*Birçok yaşlı insan eklem ağrısı çeker.* | endure, experience | |
+| ☐ | sag-0027 | **suffer** | verb · temel | acı çekmek, (bir hastalıktan) muzdarip olmak | suffer from — ...den muzdarip olmak, ...çekmek<br>suffer a stroke — inme geçirmek | Many older people suffer from joint pain.<br>*Birçok yaşlı insan eklem ağrısı çeker.* | endure, experience | |
 | ☐ | sag-0028 | **recover** | verb · temel | iyileşmek, atlatmak | recover from — ...den iyileşmek, ...i atlatmak<br>fully recover — tamamen iyileşmek | Most patients recover from the infection within a week.<br>*Hastaların çoğu enfeksiyonu bir hafta içinde atlatır.* | heal, recuperate | |
 | ☐ | sag-0029 | **healthy** | adjective · temel | sağlıklı | a healthy diet — sağlıklı beslenme<br>healthy volunteers — sağlıklı gönüllüler | A healthy diet includes plenty of vegetables.<br>*Sağlıklı beslenme bol sebze içerir.* | fit, well | |
 | ☐ | sag-0030 | **condition** | noun · temel | durum, rahatsızlık, hastalık | medical condition — tıbbi rahatsızlık<br>in good condition — iyi durumda | Asthma is a condition that affects the airways.<br>*Astım, hava yollarını etkileyen bir rahatsızlıktır.* | state, disorder | |
 | ☐ | sag-0031 | **lack** | noun · temel | eksiklik, yokluk | a lack of — ...eksikliği<br>lack of sleep — uykusuzluk | A lack of vitamin D can weaken the bones.<br>*D vitamini eksikliği kemikleri zayıflatabilir.* | shortage, absence | |
 | ☐ | sag-0032 | **rate** | noun · temel | oran, hız | heart rate — kalp atış hızı<br>at a high rate — yüksek bir hızla | Exercise raises the heart rate for a short time.<br>*Egzersiz kalp atış hızını kısa bir süre yükseltir.* | pace, ratio | |
-| ☐ | sag-0033 | **avoid** | verb · temel | kaçınmak | avoid doing something — bir şeyi yapmaktan kaçınmak<br>avoid contact with — ...ile temastan kaçınmak | Patients should avoid alcohol while taking this drug.<br>*Hastalar bu ilacı kullanırken alkolden kaçınmalıdır.* | evade, escape | |
+| ☐ | sag-0033 | **avoid** | verb · temel | kaçınmak | avoid doing something — bir şeyi yapmaktan kaçınmak<br>avoid contact with — ...ile temastan kaçınmak | Patients should avoid alcohol while taking this drug.<br>*Hastalar bu ilacı kullanırken alkolden kaçınmalıdır.* | evade, keep away from | |
 | ☐ | sag-0034 | **amount** | noun · temel | miktar | a large amount of — büyük miktarda<br>the amount of — ...miktarı | The amount of salt in processed food is often high.<br>*İşlenmiş gıdalardaki tuz miktarı çoğu zaman yüksektir.* | quantity, volume | |
 | ☐ | sag-0035 | **serious** | adjective · temel | ciddi | a serious illness — ciddi bir hastalık<br>serious side effects — ciddi yan etkiler | Untreated infections can lead to serious problems.<br>*Tedavi edilmeyen enfeksiyonlar ciddi sorunlara yol açabilir.* | severe, grave | |
 | ☐ | sag-0036 | **physical** | adjective · temel | fiziksel, bedensel | physical activity — fiziksel etkinlik<br>physical health — beden sağlığı | Physical activity strengthens the muscles and bones.<br>*Fiziksel etkinlik kasları ve kemikleri güçlendirir.* | bodily | |
@@ -61,20 +61,20 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0073 | **deteriorate** | verb · akademik | kötüleşmek, bozulmak | deteriorate rapidly — hızla kötüleşmek<br>deteriorating health — kötüleşen sağlık | Without treatment, the patient's condition may deteriorate.<br>*Tedavi olmazsa hastanın durumu kötüleşebilir.* | worsen, decline | |
 | ☐ | sag-0074 | **susceptible** | adjective · akademik | yatkın, duyarlı | susceptible to — ...e yatkın<br>highly susceptible — çok duyarlı | Young children are more susceptible to ear infections.<br>*Küçük çocuklar kulak enfeksiyonlarına daha yatkındır.* | prone, vulnerable | |
 | ☐ | sag-0075 | **infection** | noun · alan | enfeksiyon | bacterial infection — bakteriyel enfeksiyon<br>the risk of infection — enfeksiyon riski | Washing hands lowers the risk of infection.<br>*El yıkamak enfeksiyon riskini düşürür.* |  | |
-| ☐ | sag-0076 | **vaccine** | noun · alan | aşı | a vaccine against — ...e karşı aşı<br>develop a vaccine — aşı geliştirmek | Scientists developed a vaccine against the disease.<br>*Bilim insanları hastalığa karşı bir aşı geliştirdi.* | immunisation | |
+| ☐ | sag-0076 | **vaccine** | noun · alan | aşı | a vaccine against — ...e karşı aşı<br>develop a vaccine — aşı geliştirmek | Scientists developed a vaccine against the disease.<br>*Bilim insanları hastalığa karşı bir aşı geliştirdi.* | jab, inoculation | |
 | ☐ | sag-0077 | **obesity** | noun · alan | obezite, şişmanlık | childhood obesity — çocukluk çağı obezitesi<br>rates of obesity — obezite oranları | Childhood obesity has become a public health concern.<br>*Çocukluk çağı obezitesi bir halk sağlığı sorunu haline geldi.* |  | |
 | ☐ | sag-0078 | **diabetes** | noun · alan | diyabet, şeker hastalığı | type 2 diabetes — tip 2 diyabet<br>manage diabetes — diyabeti kontrol altında tutmak | Type 2 diabetes is often linked to lifestyle.<br>*Tip 2 diyabet çoğu zaman yaşam tarzıyla bağlantılıdır.* |  | |
 | ☐ | sag-0079 | **hormone** | noun · alan | hormon | growth hormone — büyüme hormonu<br>hormone levels — hormon düzeyleri | Insulin is a hormone produced by the pancreas.<br>*İnsülin pankreasın ürettiği bir hormondur.* |  | |
 | ☐ | sag-0080 | **genetic** | adjective · alan | genetik, kalıtsal | genetic factors — genetik etkenler<br>a genetic disorder — kalıtsal bir bozukluk | Some forms of the disease have a genetic cause.<br>*Hastalığın bazı türlerinin genetik bir nedeni vardır.* | hereditary, inherited | |
 | ☐ | sag-0081 | **tissue** | noun · alan | doku | muscle tissue — kas dokusu<br>tissue damage — doku hasarı | The injury caused damage to the surrounding tissue.<br>*Yaralanma çevredeki dokuya zarar verdi.* |  | |
-| ☐ | sag-0082 | **inflammation** | noun · alan | iltihap, enflamasyon | chronic inflammation — kronik iltihap<br>reduce inflammation — iltihabı azaltmak | Some foods may help reduce inflammation.<br>*Bazı besinler iltihabı azaltmaya yardımcı olabilir.* | swelling | |
-| ☐ | sag-0083 | **cell** | noun · alan | hücre | blood cells — kan hücreleri<br>cell division — hücre bölünmesi | Red blood cells carry oxygen around the body.<br>*Alyuvarlar oksijeni vücutta taşır.* |  | |
-| ☐ | sag-0084 | **dose** | noun · alan | doz | a high dose of — yüksek dozda<br>daily dose — günlük doz | The doctor reduced the daily dose of the drug.<br>*Doktor ilacın günlük dozunu azalttı.* | quantity | |
+| ☐ | sag-0082 | **inflammation** | noun · alan | iltihap, enflamasyon | chronic inflammation — kronik iltihap<br>reduce inflammation — iltihabı azaltmak | Some foods may help reduce inflammation.<br>*Bazı besinler iltihabı azaltmaya yardımcı olabilir.* |  | |
+| ☐ | sag-0083 | **cell** | noun · alan | hücre | blood cells — kan hücreleri<br>cell division — hücre bölünmesi | Red blood cells carry oxygen around the body.<br>*Alyuvarlar (kırmızı kan hücreleri) oksijeni vücutta taşır.* |  | |
+| ☐ | sag-0084 | **dose** | noun · alan | doz | a high dose of — yüksek dozda<br>daily dose — günlük doz | The doctor reduced the daily dose of the drug.<br>*Doktor ilacın günlük dozunu azalttı.* | dosage | |
 | ☐ | sag-0085 | **therapy** | noun · alan | terapi, tedavi | drug therapy — ilaç tedavisi<br>undergo therapy — tedavi görmek | She started physical therapy after the operation.<br>*Ameliyattan sonra fizik tedaviye başladı.* | treatment | |
 | ☐ | sag-0086 | **surgery** | noun · alan | ameliyat, cerrahi | undergo surgery — ameliyat olmak<br>heart surgery — kalp ameliyatı | He needed surgery to repair the damaged knee.<br>*Zarar görmüş dizini onarmak için ameliyat olması gerekti.* | operation | |
 | ☐ | sag-0087 | **antibiotic** | noun · alan | antibiyotik | prescribe antibiotics — antibiyotik reçete etmek<br>antibiotic resistance — antibiyotik direnci | Antibiotics do not work against viral infections.<br>*Antibiyotikler viral enfeksiyonlara karşı etkili değildir.* |  | |
 | ☐ | sag-0088 | **bacteria** | noun · alan | bakteriler | harmful bacteria — zararlı bakteriler<br>bacteria in the gut — bağırsaktaki bakteriler | Not all bacteria are harmful to humans.<br>*Bütün bakteriler insanlar için zararlı değildir.* | germs, microbes | |
-| ☐ | sag-0089 | **virus** | noun · alan | virüs | spread a virus — virüs yaymak<br>a virus infection — virüs enfeksiyonu | The virus spreads through coughing and sneezing.<br>*Virüs öksürük ve hapşırıkla yayılır.* |  | |
+| ☐ | sag-0089 | **virus** | noun · alan | virüs | spread a virus — virüs yaymak<br>catch a virus — virüs kapmak | The virus spreads through coughing and sneezing.<br>*Virüs öksürük ve hapşırıkla yayılır.* |  | |
 | ☐ | sag-0090 | **metabolism** | noun · alan | metabolizma | a slow metabolism — yavaş metabolizma<br>energy metabolism — enerji metabolizması | Metabolism tends to slow down with age.<br>*Metabolizma yaşla birlikte yavaşlama eğilimindedir.* |  | |
 | ☐ | sag-0091 | **nutrient** | noun · alan | besin öğesi | essential nutrients — temel besin öğeleri<br>absorb nutrients — besin öğelerini emmek | Fruit is a rich source of nutrients.<br>*Meyve zengin bir besin öğesi kaynağıdır.* |  | |
 | ☐ | sag-0092 | **clinical** | adjective · alan | klinik | clinical trial — klinik deneme<br>clinical practice — klinik uygulama | The drug is still being tested in clinical trials.<br>*İlaç hâlâ klinik denemelerde test ediliyor.* | medical | |
@@ -91,7 +91,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sag-p003 · Obesity and the risk of type 2 diabetes
 
-87 kelime · hedefler: Obesity (obesity), serious (serious), associated (associated), diabetes (diabetes), insulin (insulin), weight (weight), impair (impair), cells (cell), respond (respond), hormone (hormone), Genetic (genetic), factors (factor), nevertheless (nevertheless), diet (diet), enhance (enhance)
+87 kelime · hedefler: Obesity (obesity), serious (serious), associated (associated), diabetes (diabetes), insulin (insulin), weight (weight), impair (impair), cells (cell), respond (respond), hormone (hormone), Genetic (genetic), factors (factor), nevertheless (nevertheless), diet (diet), enhance (enhance), level (level), physical (physical)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -103,31 +103,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p003-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Type 2 diabetes is caused only by genetic factors.
-- B) Obesity is a rare problem in most countries.
-- C) Physical activity is less important than medication for diabetes.
-- D) Obesity is strongly linked to type 2 diabetes, but lifestyle changes can lower the risk. ✅
-- E) Insulin has no effect on the level of sugar in the blood.
+- A) Obesity is closely linked to type 2 diabetes, but weight loss can help. ✅
+- B) Obesity causes type 2 diabetes by stopping the body producing insulin.
+- C) Obesity has become less common, so type 2 diabetes is also declining.
+- D) Type 2 diabetes is mainly genetic, so lifestyle changes rarely help.
+- E) Medication is now more important than diet in preventing diabetes.
 
 Açıklama: Metin obezitenin tip 2 diyabetle bağlantısını açıklar ve beslenme ile fiziksel etkinliğin riski azaltabileceğini vurgular.
 
 **☐ sag-p003-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) diet has no influence on type 2 diabetes
-- B) excess weight improves the way cells respond to insulin
-- C) losing even a small amount of weight may help the body control blood sugar ✅
-- D) genetic factors make prevention impossible
-- E) people with type 2 diabetes produce no insulin at all
+- A) excess weight improves the way the body's cells respond to insulin
+- B) genetic factors make it impossible to prevent type 2 diabetes
+- C) even a small weight loss may help the body control blood sugar ✅
+- D) people with type 2 diabetes produce no insulin of their own at all
+- E) only a very large weight loss can change the body's response to insulin
 
 Açıklama: Son cümleye göre küçük bir kilo kaybı bile vücudun insüline yanıtını güçlendirir; bu da kan şekerinin daha iyi kontrol edilmesi demektir.
 
 **☐ sag-p003-q3 (baglam)** The word 'impair' in the passage is closest in meaning to ___.
 
-- A) regulate
-- B) weaken ✅
-- C) identify
-- D) enhance
-- E) measure
+- A) weaken ✅
+- B) identify
+- C) measure
+- D) regulate
+- E) enhance
 
 Açıklama: 'impair the way cells respond' hücrelerin yanıtını bozmak, zayıflatmak anlamındadır; en yakın seçenek 'weaken'.
 
@@ -146,31 +146,31 @@ Açıklama: 'impair the way cells respond' hücrelerin yanıtını bozmak, zayı
 
 **☐ sag-p004-q1 (anaFikir)** What is the passage mainly about?
 
-- A) Vaccines protect both individuals and communities, but only when enough people are vaccinated. ✅
-- B) Newborn babies should receive every vaccine immediately.
-- C) Epidemics can no longer occur in modern societies.
-- D) Bacteria are not affected by the immune system.
-- E) Vaccines are more dangerous than the diseases they prevent.
+- A) Epidemics have disappeared now that most communities are fully vaccinated.
+- B) Accurate information about vaccines matters less than high vaccination rates.
+- C) Vaccines protect individuals and communities if enough people are vaccinated. ✅
+- D) Vaccines protect the people who receive them but not the rest of the community.
+- E) Newborn babies are the group that benefits most from receiving vaccines directly.
 
 Açıklama: Metin aşının hem bireyi hem topluluğu koruduğunu, ancak bunun yüksek aşılama oranına bağlı olduğunu anlatır.
 
 **☐ sag-p004-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) vaccinated people never become ill
-- B) patients with weak immune systems should receive extra doses
-- C) a virus spreads more easily when most people are immune
-- D) a fall in vaccination rates could put newborn babies at greater risk ✅
-- E) trust in vaccines does not depend on information
+- A) patients with weak immune systems should receive extra vaccine doses
+- B) falling vaccination rates could put newborn babies at greater risk ✅
+- C) trust in vaccination programmes does not depend on accurate information
+- D) vaccinated people never develop any illness after a real infection
+- E) a virus spreads more easily when most people in a community are immune
 
 Açıklama: Aşılar aşı olamayan bebekleri de korur; oranlar düşerse korunmasız gruplar yeniden açıkta kalır.
 
 **☐ sag-p004-q3 (baglam)** The word 'vulnerable' in the passage is closest in meaning to ___.
 
 - A) widely known
-- B) fully recovered
-- C) easily harmed ✅
+- B) easily harmed ✅
+- C) well protected
 - D) highly educated
-- E) well protected
+- E) fully recovered
 
 Açıklama: 'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar demektir.
 
@@ -189,37 +189,37 @@ Açıklama: 'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar 
 
 **☐ sag-p005-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Antibiotics are no longer useful in modern medicine.
-- B) Surgery is the best treatment for every infection.
-- C) The misuse of antibiotics is creating resistant bacteria, and several measures are needed to deal with this. ✅
-- D) Viral illnesses should always be treated with antibiotics.
-- E) Resistant bacteria can only be found in hospitals.
+- A) Surgery has replaced antibiotics as the main treatment for most serious infections.
+- B) The misuse of antibiotics creates resistant bacteria, which calls for several measures. ✅
+- C) Antibiotics have lost their value because most bacteria are now resistant to them.
+- D) Resistant bacteria are found only in hospitals, so the problem is easy to control.
+- E) New antibiotics are being introduced quickly enough to solve the problem of resistance.
 
 Açıklama: Metin antibiyotiklerin yanlış kullanımının dirence yol açtığını ve bununla mücadele için önlemler gerektiğini anlatır.
 
 **☐ sag-p005-q2 (cikarim)** The author suggests that ___.
 
-- A) bacteria cannot spread between patients
-- B) resistant infections are easier to treat than ordinary ones
-- C) many new antibiotics have been introduced recently
-- D) patients should stop their treatment as soon as they feel better
-- E) prescribing antibiotics for viral illnesses contributes to the problem of resistance ✅
+- A) many effective new antibiotics have been introduced in recent decades
+- B) prescribing antibiotics for viral illnesses adds to the problem of resistance ✅
+- C) resistant infections usually need shorter therapy than ordinary infections
+- D) patients should stop their treatment as soon as they start to feel better
+- E) resistant bacteria rarely spread from one patient to another in hospitals
 
 Açıklama: Uzmanların önerisi viral hastalıklarda antibiyotikten kaçınmaktır; demek ki bu kullanım direnç sorununu büyütür.
 
 **☐ sag-p005-q3 (baglam)** The word 'survive' in the passage is closest in meaning to ___.
 
-- A) cause pain
+- A) become weaker
 - B) multiply quickly
-- C) disappear completely
-- D) stay alive ✅
-- E) become weaker
+- C) stay alive ✅
+- D) disappear completely
+- E) cause pain
 
 Açıklama: 'some bacteria survive' bazı bakterilerin hayatta kaldığını anlatır; en yakın anlam 'stay alive'.
 
 ### ☐ sag-p006 · Sleep and mental health
 
-96 kelime · hedefler: lack (lack), affect (affect), suffer (suffer), depression (depression), Mental (mental), whereas (whereas), symptoms (symptom), Likewise (likewise), regulate (regulate), recover (recover), habits (habit), essential (essential), treatment (treatment)
+96 kelime · hedefler: lack (lack), affect (affect), suffer (suffer), depression (depression), Mental (mental), whereas (whereas), symptoms (symptom), Likewise (likewise), regulate (regulate), recover (recover), habits (habit), essential (essential), treatment (treatment), Improving (improve)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -232,37 +232,37 @@ Açıklama: 'some bacteria survive' bazı bakterilerin hayatta kaldığını anl
 
 **☐ sag-p006-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Memory problems are always caused by stress.
-- B) Depression has no effect on sleep.
-- C) Sleep is only important for physical health.
-- D) Most adults sleep more than they need.
-- E) Sleep and mental health influence each other, so improving sleep can support treatment. ✅
+- A) Most adults sleep more than they need, which can make depression worse.
+- B) Lack of sleep mainly causes tiredness and has little effect on mood or memory.
+- C) Sleep and mental health affect each other, so better sleep can support treatment. ✅
+- D) Treatment for depression works best when sleep habits are left unchanged.
+- E) Poor sleep causes depression, but depression itself has no effect on sleep.
 
 Açıklama: Metin uyku ile ruh sağlığının birbirini etkilediğini ve uyku düzeninin tedavinin parçası olduğunu anlatır.
 
 **☐ sag-p006-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) tiredness is the only result of poor sleep
-- B) sleep has no role in controlling emotions
-- C) treatment plans rarely consider sleep
-- D) people with depression usually sleep very well
-- E) treating sleep problems may help reduce symptoms of depression ✅
+- A) the brain does not need sleep in order to regulate the emotions
+- B) most treatment plans for depression do not take sleep into account
+- C) people with depression usually sleep longer and better than others
+- D) tiredness is the only real consequence of getting too little sleep
+- E) treating sleep problems may help reduce the symptoms of depression ✅
 
 Açıklama: İlişki iki yönlü olduğuna göre uyku sorunlarını gidermek depresyon belirtilerini de hafifletebilir.
 
 **☐ sag-p006-q3 (baglam)** The word 'regulate' in the passage is closest in meaning to ___.
 
 - A) ignore
-- B) control ✅
-- C) avoid
-- D) increase
+- B) avoid
+- C) increase
+- D) control ✅
 - E) measure
 
 Açıklama: 'regulate emotions' duyguları düzenlemek, denetlemek demektir; en yakın anlam 'control'.
 
 ### ☐ sag-p007 · Lifestyle and the risk of dementia
 
-97 kelime · hedefler: Dementia (dementia), deteriorate (deteriorate), risk (risk), factor (factor), attribute (attribute), cholesterol (cholesterol), associated (associated), Chronic (chronic), inflammation (inflammation), underlying (underlying), tissue (tissue), disease (disease), healthy (healthy), Moreover (moreover), benefits (benefit)
+97 kelime · hedefler: Dementia (dementia), deteriorate (deteriorate), risk (risk), factor (factor), attribute (attribute), cholesterol (cholesterol), associated (associated), Chronic (chronic), inflammation (inflammation), underlying (underlying), tissue (tissue), disease (disease), healthy (healthy), Moreover (moreover), benefits (benefit), lack (lack), habits (habit)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -275,30 +275,30 @@ Açıklama: 'regulate emotions' duyguları düzenlemek, denetlemek demektir; en 
 
 **☐ sag-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) Although age is the main risk factor, lifestyle may also affect the risk of dementia. ✅
-- B) Mental activity has no effect on memory.
-- C) Dementia can now be cured with a healthy diet.
-- D) Only older people with high cholesterol develop dementia.
-- E) Inflammation protects brain tissue from damage.
+- A) Lifestyle is now known to be a stronger risk factor for dementia than age.
+- B) Dementia is caused mainly by high cholesterol rather than by ageing itself.
+- C) Age is the main risk factor, but lifestyle may also affect dementia risk. ✅
+- D) A healthy diet and mental activity can reverse dementia in its early stages.
+- E) Chronic inflammation protects brain tissue from the damage seen in dementia.
 
 Açıklama: Metin yaşın en güçlü etken olduğunu, ama yaşam tarzının da demans riskini etkileyebileceğini anlatır.
 
 **☐ sag-p007-q2 (cikarim)** It can be inferred from the passage that ___.
 
-- A) smoking protects blood vessels in the brain
-- B) treatments can already reverse dementia
-- C) researchers no longer consider age important
-- D) dementia always begins at a young age
-- E) a healthy lifestyle may lower the risk of dementia even though it cannot cure it ✅
+- A) smoking and lack of exercise have no link with damage to blood vessels
+- B) researchers no longer regard age as an important risk factor for dementia
+- C) mental activity is useful for the heart but has no effect on dementia
+- D) a healthy diet can reverse the changes that dementia causes in the brain
+- E) a healthy lifestyle may delay dementia even though it cannot cure it ✅
 
 Açıklama: Metne göre tedavi hastalığı geri çeviremez, ama sağlıklı alışkanlıklar başlangıcı geciktirebilir.
 
 **☐ sag-p007-q3 (baglam)** The word 'deteriorate' in the passage is closest in meaning to ___.
 
-- A) develop early
-- B) recover fully
-- C) stay the same
-- D) improve slowly
+- A) recover fully
+- B) stay the same
+- C) improve slowly
+- D) develop early
 - E) become worse ✅
 
 Açıklama: 'memory and thinking deteriorate' belleğin ve düşünmenin kötüleşmesi anlamındadır; en yakın seçenek 'become worse'.

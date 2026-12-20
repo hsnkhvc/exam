@@ -18,7 +18,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0579 | **informal** | adjective · akademik | gayriresmî, resmî olmayan | informal learning — gayriresmî öğrenme<br>an informal meeting — resmî olmayan bir toplantı | Much learning at work is informal.<br>*İşteki öğrenmenin çoğu gayriresmîdir.* |  | |
 | ☐ | sos-0580 | **hybrid** | adjective · akademik | karma, hibrit | hybrid working — karma çalışma<br>a hybrid model — hibrit bir model | Many firms now use a hybrid model.<br>*Birçok firma artık karma bir model kullanıyor.* |  | |
 | ☐ | sos-0581 | **compromise** | noun · akademik | uzlaşma, orta yol | reach a compromise — uzlaşmaya varmak<br>a reasonable compromise — makul bir orta yol | The two sides reached a compromise.<br>*İki taraf uzlaşmaya vardı.* |  | |
-| ☐ | sos-0582 | **downtown** | noun · akademik | kent merkezi | shops downtown — kent merkezindeki dükkânlar<br>downtown area — merkez bölge | Many shops downtown have closed.<br>*Kent merkezindeki birçok dükkân kapandı.* |  | |
+| ☐ | sos-0582 | **city centre** | noun · temel | kent merkezi | in the city centre — kent merkezinde<br>city centre shops — kent merkezindeki dükkânlar | Many shops in the city centre have closed.<br>*Kent merkezindeki birçok dükkân kapandı.* |  | |
 | ☐ | sos-0583 | **empty** | adjective · akademik | boş | empty offices — boş ofisler<br>half empty — yarı boş | The streets were empty at night.<br>*Sokaklar geceleri boştu.* |  | |
 | ☐ | sos-0584 | **microfinance** | noun · alan | mikrofinans | microfinance institutions — mikrofinans kuruluşları<br>access to microfinance — mikrofinansa erişim | Microfinance provides small loans to poor entrepreneurs.<br>*Mikrofinans yoksul girişimcilere küçük krediler sağlar.* |  | |
 | ☐ | sos-0585 | **loan** | noun · akademik | kredi, borç | take out a loan — kredi çekmek<br>repay a loan — borcu geri ödemek | She took out a loan to buy a sewing machine.<br>*Dikiş makinesi almak için kredi çekti.* | credit | |
@@ -42,7 +42,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sos-p043 · The future of the office
 
-84 kelime · hedefler: pandemic (pandemic), remote (remote), rare (rare), office (office), employees (employee), commuting (commuting), Employers (employer), colleagues (colleague), isolated (isolated), junior (junior), informal (informal), hybrid (hybrid), compromise (compromise), downtown (downtown), empty (empty)
+87 kelime · hedefler: pandemic (pandemic), remote (remote), rare (rare), office (office), employees (employee), commuting (commuting), Employers (employer), colleagues (colleague), isolated (isolated), junior (junior), informal (informal), hybrid (hybrid), compromise (compromise), city centre (city centre), empty (empty)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -50,35 +50,35 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | Many employees discovered that they valued saving the time and money spent on commuting. | Birçok çalışan işe gidip gelmeye harcanan zamandan ve paradan tasarruf etmeye değer verdiğini fark etti. |
 | Employers, however, worry that people who rarely see their colleagues may feel isolated, and that junior staff lose the informal learning that happens in an office. | Ancak işverenler, iş arkadaşlarını nadiren gören kişilerin kendini yalnız hissedebileceğinden ve kıdemsiz personelin ofiste gerçekleşen gayriresmî öğrenmeyi kaçıracağından kaygılanıyor. |
 | A hybrid model, with some days at home and some in the office, has become a common compromise. | Bazı günleri evde, bazılarını ofiste geçirmeye dayanan karma model yaygın bir orta yol hâline geldi. |
-| The change has also left many downtown offices empty. | Değişim birçok kent merkezi ofisini de boş bıraktı. |
+| The change has also left many offices in the city centre empty. | Değişim birçok kent merkezi ofisini de boş bıraktı. |
 
 **☐ sos-p043-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why commuting is healthy
-- B) why offices should be closed
-- C) the history of the pandemic
-- D) how to find a job abroad
-- E) how working from home has changed office work, with its benefits and drawbacks ✅
+- A) how junior staff learn more effectively when they work from home
+- B) how working from home has changed office work, with its benefits and drawbacks ✅
+- C) why employers want to close their offices and let staff work at home
+- D) how the pandemic made remote work less common among office workers
+- E) why commuting to the office is healthier than working from home every day
 
 Açıklama: Metin evden çalışmanın ofis işini nasıl değiştirdiğini, yararları ve sakıncalarıyla anlatır.
 
 **☐ sos-p043-q2 (cikarim)** It can be inferred from the passage that a young worker who never goes to the office ___.
 
-- A) spends more on commuting
-- B) cannot work for a large employer
-- C) may learn less from experienced colleagues ✅
-- D) will be promoted faster
+- A) cannot work for a large international employer
+- B) may learn less from experienced colleagues ✅
+- C) will be promoted faster than other workers
+- D) spends more money on commuting than before
 - E) has more informal contact with colleagues
 
 Açıklama: Kıdemsiz personel ofisteki gayriresmî öğrenmeyi kaçırır; daha az şey öğrenebilir.
 
 **☐ sos-p043-q3 (baglam)** The word 'compromise' in the passage is closest in meaning to ___.
 
-- A) rule
-- B) middle way ✅
-- C) failure
-- D) promise
-- E) mistake
+- A) mistake
+- B) rule
+- C) promise
+- D) failure
+- E) middle way ✅
 
 Açıklama: 'a common compromise' yaygın bir orta yol demektir.
 
@@ -96,31 +96,31 @@ Açıklama: 'a common compromise' yaygın bir orta yol demektir.
 
 **☐ sos-p044-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to start a business without money
-- B) why banks should stop lending
-- C) the history of banks
-- D) what microfinance is and what research has found about its effects ✅
-- E) why poverty has ended
+- A) why banks have stopped lending to people without collateral
+- B) how poor people can start a business without borrowing any money
+- C) what microfinance is and what research has found about its effects ✅
+- D) how microfinance has ended poverty among women in many countries
+- E) why rigorous studies found that microfinance had no effect at all
 
 Açıklama: Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır.
 
 **☐ sos-p044-q2 (cikarim)** It can be inferred from the passage that the early hopes for microfinance ___.
 
-- A) were shared by no economists
-- B) were too optimistic ✅
-- C) were fully achieved
-- D) were never tested
-- E) focused only on banks
+- A) were too optimistic ✅
+- B) focused only on large banks
+- C) were shared by no economists
+- D) were fully achieved
+- E) were never tested by research
 
 Açıklama: Etkiler gerçek ama dönüştürücü değildi; ilk umutlar fazla iyimserdi.
 
 **☐ sos-p044-q3 (baglam)** The word 'rigorous' in the passage is closest in meaning to ___.
 
-- A) biased
-- B) quick
-- C) careful and thorough ✅
-- D) early
-- E) expensive
+- A) expensive
+- B) careful and thorough ✅
+- C) biased
+- D) quick
+- E) early
 
 Açıklama: 'rigorous studies' titiz, dikkatli çalışmalar demektir.
 

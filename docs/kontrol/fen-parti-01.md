@@ -14,7 +14,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0026 | **chemical** | adjective · temel | kimyasal | chemical reaction — kimyasal tepkime<br>chemical energy — kimyasal enerji | Rust is the result of a chemical reaction between iron and oxygen.<br>*Pas, demir ile oksijen arasındaki kimyasal bir tepkimenin sonucudur.* |  | |
 | ☐ | fen-0027 | **cycle** | noun · akademik | döngü | the water cycle — su döngüsü<br>life cycle — yaşam döngüsü | The carbon cycle moves carbon between living things, the oceans and the air.<br>*Karbon döngüsü karbonu canlılar, okyanuslar ve hava arasında taşır.* |  | |
 | ☐ | fen-0028 | **predict** | verb · akademik | öngörmek, tahmin etmek | predict accurately — doğru tahmin etmek<br>be difficult to predict — tahmin edilmesi zor olmak | Computer models help scientists predict the weather.<br>*Bilgisayar modelleri bilim insanlarının hava durumunu tahmin etmesine yardım eder.* | forecast | |
-| ☐ | fen-0029 | **convert** | verb · akademik | dönüştürmek | convert into — ...e dönüştürmek<br>convert energy — enerji dönüştürmek | Solar panels convert sunlight into electricity.<br>*Güneş panelleri güneş ışığını elektriğe dönüştürür.* | transform, turn into | |
+| ☐ | fen-0029 | **convert** | verb · akademik | dönüştürmek | convert into — ...e dönüştürmek<br>convert energy — enerji dönüştürmek | Plants convert light energy into chemical energy.<br>*Bitkiler ışık enerjisini kimyasal enerjiye dönüştürür.* | transform, turn into | |
 | ☐ | fen-0030 | **average** | adjective · temel | ortalama | average temperature — ortalama sıcaklık<br>on average — ortalama olarak | The average depth of the ocean is about 3,700 metres.<br>*Okyanusun ortalama derinliği yaklaşık 3.700 metredir.* | mean | |
 | ☐ | fen-0031 | **global** | adjective · akademik | küresel | global warming — küresel ısınma<br>on a global scale — küresel ölçekte | Global warming is changing the habitats of many species.<br>*Küresel ısınma birçok türün yaşam alanını değiştiriyor.* | worldwide | |
 | ☐ | fen-0032 | **layer** | noun · temel | katman, tabaka | a thin layer of — ince bir ... tabakası<br>the ozone layer — ozon tabakası | The ozone layer protects the Earth from ultraviolet radiation.<br>*Ozon tabakası Dünya'yı morötesi ışınlardan korur.* |  | |
@@ -35,7 +35,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0047 | **abundant** | adjective · akademik | bol, bolca bulunan | abundant resources — bol kaynaklar<br>the most abundant element — en bol bulunan element | Hydrogen is the most abundant element in the universe.<br>*Hidrojen evrende en bol bulunan elementtir.* | plentiful | |
 | ☐ | fen-0048 | **extraction** | noun · akademik | çıkarma, çıkarım | extraction of minerals — madenlerin çıkarılması<br>oil extraction — petrol çıkarma | The extraction of metals from ore requires a lot of energy.<br>*Metallerin cevherden çıkarılması çok enerji gerektirir.* |  | |
 | ☐ | fen-0049 | **by-product** | noun · akademik | yan ürün | a by-product of — ...in yan ürünü<br>harmful by-products — zararlı yan ürünler | Oxygen is a by-product of photosynthesis.<br>*Oksijen fotosentezin bir yan ürünüdür.* |  | |
-| ☐ | fen-0050 | **spectrum** | noun · akademik | tayf, spektrum | the visible spectrum — görünür tayf<br>across the spectrum — tüm yelpazede | A prism splits white light into a spectrum of colours.<br>*Prizma beyaz ışığı renklerden oluşan bir tayfa ayırır.* |  | |
+| ☐ | fen-0050 | **spectrum** | noun · akademik | tayf, spektrum | the visible spectrum — görünür tayf<br>across the spectrum — tüm yelpazede | Radio waves and X-rays lie at opposite ends of the electromagnetic spectrum.<br>*Radyo dalgaları ve X ışınları elektromanyetik tayfın zıt uçlarında yer alır.* |  | |
 | ☐ | fen-0051 | **weather** | noun · temel | hava, hava durumu | extreme weather — aşırı hava olayları<br>weather forecast — hava tahmini | Satellites collect data about the weather every few minutes.<br>*Uydular birkaç dakikada bir hava durumu hakkında veri toplar.* |  | |
 | ☐ | fen-0052 | **extreme** | adjective · akademik | aşırı, uç | extreme conditions — aşırı koşullar<br>extreme cold — aşırı soğuk | Some bacteria can survive extreme heat.<br>*Bazı bakteriler aşırı sıcağa dayanabilir.* |  | |
 | ☐ | fen-0053 | **trap** | verb · temel | hapsetmek, tutmak | trap heat — ısıyı hapsetmek<br>be trapped in — ...de hapsolmak | Thick clouds can trap heat near the ground at night.<br>*Kalın bulutlar geceleri ısıyı yere yakın tutabilir.* |  | |
@@ -103,21 +103,21 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p003-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why the sun is becoming hotter
-- B) why sea levels have always been stable
-- C) how methane is produced in factories
-- D) the history of the industrial revolution
-- E) how greenhouse gases are warming the Earth ✅
+- A) how greenhouse gases are warming the Earth ✅
+- B) how methane is produced by modern factories
+- C) why sea levels have stayed stable for centuries
+- D) why the greenhouse effect is harmful to all life
+- E) why the sun is sending more energy to Earth
 
 Açıklama: Metin sera gazlarının Dünya'yı nasıl ısıttığını anlatır.
 
 **☐ fen-p003-q2 (cikarim)** It can be inferred from the passage that without any greenhouse effect, the Earth ___.
 
-- A) would have no sea
-- B) would receive no energy from the sun
-- C) would be too cold for most life ✅
-- D) would have more extreme weather
-- E) would be much warmer
+- A) would become much warmer than now
+- B) would be too cold for most life ✅
+- C) would have more extreme weather
+- D) would have much higher sea levels
+- E) would receive no energy from the sun
 
 Açıklama: Sera etkisi gezegeni yaşam için yeterince sıcak tutar; o olmasa Dünya çok soğuk olurdu.
 
@@ -133,7 +133,7 @@ Açıklama: 'trap part of this heat' ısının bir kısmını tutmak, hapsetmek 
 
 ### ☐ fen-p004 · Why earthquakes happen
 
-100 kelime · hedefler: layer (layer), tectonic (tectonic), mantle (mantle), enormous (enormous), fault (fault), rock (rock), stored (store), released (release), seismic (seismic), waves (wave), earthquake (earthquake), measured (measure), magnitude (magnitude), scale (scale), represents (represent)
+100 kelime · hedefler: layer (layer), tectonic (tectonic), mantle (mantle), enormous (enormous), fault (fault), rock (rock), stored (store), released (release), seismic (seismic), waves (wave), earthquake (earthquake), measured (measure), magnitude (magnitude), scale (scale), represents (represent), occur (occur), predict (predict)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -145,37 +145,37 @@ Açıklama: 'trap part of this heat' ısının bir kısmını tutmak, hapsetmek 
 
 **☐ fen-p004-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why the mantle is hot
-- B) why buildings collapse in storms
-- C) how mountains are formed
-- D) what causes earthquakes and how their effects can be reduced ✅
-- E) how to predict the exact time of an earthquake
+- A) why buildings collapse more often in storms than in earthquakes
+- B) how scientists can now predict the exact time of earthquakes
+- C) why the mantle beneath the plates is so extremely hot
+- D) how mountains are formed when two tectonic plates meet
+- E) what causes earthquakes and how their effects can be reduced ✅
 
 Açıklama: Metin depremlerin nedenini ve etkilerinin nasıl azaltılabileceğini anlatır.
 
 **☐ fen-p004-q2 (cikarim)** It can be inferred from the passage that an earthquake of magnitude 7 ___.
 
 - A) releases much more energy than one of magnitude 6 ✅
-- B) is slightly weaker than one of magnitude 6
-- C) only occurs far from faults
-- D) can be predicted to the minute
-- E) does not produce seismic waves
+- B) releases slightly less energy than one of magnitude 6
+- C) occurs only in places that are far from any fault
+- D) can be predicted to the minute by modern scientists
+- E) shakes the ground without producing seismic waves
 
 Açıklama: Ölçekteki her basamak yaklaşık 32 kat fazla enerji demektir; 7 büyüklüğündeki deprem çok daha fazla enerji açığa çıkarır.
 
 **☐ fen-p004-q3 (baglam)** The word 'enormous' in the passage is closest in meaning to ___.
 
-- A) very large ✅
-- B) limited
-- C) constant
-- D) hidden
-- E) sudden
+- A) limited
+- B) very large ✅
+- C) sudden
+- D) constant
+- E) hidden
 
 Açıklama: 'enormous pressure' muazzam, çok büyük basınç demektir.
 
 ### ☐ fen-p005 · How plants make their own food
 
-100 kelime · hedefler: Photosynthesis (photosynthesis), process (process), convert (convert), chemical (chemical), leaves (leaf), chlorophyll (chlorophyll), absorbs (absorb), spectrum (spectrum), combine (combine), roots (root), producing (produce), glucose (glucose), oxygen (oxygen), by-product (by-product), starch (starch)
+100 kelime · hedefler: Photosynthesis (photosynthesis), process (process), convert (convert), chemical (chemical), leaves (leaf), chlorophyll (chlorophyll), absorbs (absorb), spectrum (spectrum), combine (combine), roots (root), producing (produce), glucose (glucose), oxygen (oxygen), by-product (by-product), starch (starch), stored (store)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -187,21 +187,21 @@ Açıklama: 'enormous pressure' muazzam, çok büyük basınç demektir.
 
 **☐ fen-p005-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why leaves change colour in autumn
-- B) why oxygen is harmful to plants
-- C) the structure of plant roots
-- D) how plants use sunlight to make food ✅
-- E) how animals digest starch
+- A) how plants use sunlight to make food ✅
+- B) why oxygen is harmful to green plants
+- C) how animals digest the starch in plants
+- D) why leaves change colour in the autumn
+- E) how roots take up carbon dioxide from soil
 
 Açıklama: Metin bitkilerin güneş ışığını kullanarak nasıl besin ürettiğini anlatır.
 
 **☐ fen-p005-q2 (cikarim)** It can be inferred from the passage that a plant kept in complete darkness ___.
 
-- A) would grow faster
+- A) would grow faster than in sunlight
 - B) could not carry out photosynthesis ✅
-- C) would produce more oxygen
-- D) would absorb more sunlight
-- E) would store more starch
+- C) would store more glucose as starch
+- D) would produce more oxygen than usual
+- E) would absorb more carbon dioxide
 
 Açıklama: Fotosentez ışık enerjisine dayanır; karanlıkta gerçekleşemez.
 
@@ -209,9 +209,9 @@ Açıklama: Fotosentez ışık enerjisine dayanır; karanlıkta gerçekleşemez.
 
 - A) waste
 - B) reflect
-- C) change ✅
-- D) measure
-- E) store
+- C) measure
+- D) store
+- E) change ✅
 
 Açıklama: 'convert light energy into chemical energy' ışık enerjisini kimyasal enerjiye dönüştürmek demektir.
 
@@ -229,21 +229,21 @@ Açıklama: 'convert light energy into chemical energy' ışık enerjisini kimya
 
 **☐ fen-p006-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why oceans are salty
-- B) why rivers flow towards the sea
-- C) how to store rainwater at home
+- A) why rivers always flow from the mountains to the sea
+- B) why the water in the oceans is salty but rain is not
+- C) how clouds form only above oceans and large lakes
 - D) how water moves around the Earth in a continuous cycle ✅
-- E) how clouds produce electricity
+- E) how people can store rainwater at home for long periods
 
 Açıklama: Metin suyun Dünya üzerinde sürekli bir döngü içinde nasıl hareket ettiğini anlatır.
 
 **☐ fen-p006-q2 (cikarim)** It can be inferred from the passage that if the air did not cool, ___.
 
-- A) the oceans would freeze
-- B) clouds would not form easily ✅
-- C) precipitation would increase
-- D) rivers would flow faster
-- E) more water would be stored underground
+- A) clouds would not form easily ✅
+- B) precipitation would increase
+- C) the oceans would soon freeze
+- D) more water would stay underground
+- E) rivers would flow much faster
 
 Açıklama: Buhar hava soğudukça yoğuşur ve bulut oluşturur; hava soğumasa bulut kolay oluşmaz.
 
@@ -251,15 +251,15 @@ Açıklama: Buhar hava soğudukça yoğuşur ve bulut oluşturur; hava soğumasa
 
 - A) all the time ✅
 - B) rarely
-- C) suddenly
-- D) once
-- E) slowly
+- C) once
+- D) slowly
+- E) suddenly
 
 Açıklama: 'moves constantly' sürekli, durmadan hareket eder demektir.
 
 ### ☐ fen-p007 · Storing energy in batteries
 
-90 kelime · hedefler: battery (battery), device (device), electricity (electricity), reaction (reaction), electrodes (electrode), electrons (electron), circuit (circuit), recharged (recharge), capacity (capacity), extraction (extraction), environment (environment), alternatives (alternative), abundant (abundant), materials (material), renewable (renewable)
+90 kelime · hedefler: battery (battery), device (device), electricity (electricity), reaction (reaction), electrodes (electrode), electrons (electron), circuit (circuit), recharged (recharge), capacity (capacity), extraction (extraction), environment (environment), alternatives (alternative), abundant (abundant), materials (material), renewable (renewable), flow (flow)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -271,31 +271,31 @@ Açıklama: 'moves constantly' sürekli, durmadan hareket eder demektir.
 
 **☐ fen-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why phones need to be switched off
-- B) why electric cars are expensive
-- C) how lithium is formed in nature
-- D) how batteries store energy and how they might be improved ✅
-- E) the history of electricity
+- A) why lithium-ion batteries cannot be recharged many times
+- B) why electric cars are more expensive than ordinary ones
+- C) how batteries store energy and how they might be improved ✅
+- D) how lithium forms in nature and where it can be found
+- E) why phones should be switched off at night to save battery power
 
 Açıklama: Metin pillerin enerjiyi nasıl depoladığını ve nasıl geliştirilebileceğini anlatır.
 
 **☐ fen-p007-q2 (cikarim)** It can be inferred from the passage that an old lithium-ion battery ___.
 
-- A) produces more electricity
-- B) holds less energy than a new one ✅
-- C) cannot be recharged at all
-- D) contains no electrodes
-- E) damages the phone
+- A) produces more electricity than a new one
+- B) is lighter than a new battery
+- C) can no longer be recharged at all
+- D) holds less energy than a new one ✅
+- E) contains fewer electrodes than a new one
 
 Açıklama: Pillerin kapasitesi zamanla azalır; eski bir pil yeni bir pilden daha az enerji tutar.
 
 **☐ fen-p007-q3 (baglam)** The word 'abundant' in the passage is closest in meaning to ___.
 
-- A) plentiful ✅
-- B) heavy
+- A) heavy
+- B) expensive
 - C) rare
 - D) dangerous
-- E) expensive
+- E) plentiful ✅
 
 Açıklama: 'more abundant materials' daha bol bulunan malzemeler demektir.
 

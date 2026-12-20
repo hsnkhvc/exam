@@ -11,7 +11,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0105 | **transport** | noun · temel | ulaşım, taşımacılık | public transport — toplu taşıma<br>transport costs — taşıma maliyetleri | Good public transport reduces traffic in cities.<br>*İyi bir toplu taşıma kentlerdeki trafiği azaltır.* | transportation | |
 | ☐ | sos-0106 | **tariff** | noun · alan | gümrük vergisi, tarife | impose tariffs — gümrük vergisi koymak<br>tariff on imports — ithalat vergisi | The government raised the tariff on imported steel.<br>*Hükümet ithal çeliğe uygulanan gümrük vergisini artırdı.* |  | |
 | ☐ | sos-0107 | **company** | noun · temel | şirket | a multinational company — çok uluslu bir şirket<br>company profits — şirket kârları | The company opened a new office in Istanbul.<br>*Şirket İstanbul'da yeni bir ofis açtı.* | firm, business | |
-| ☐ | sos-0108 | **locate** | verb · akademik | konumlandırmak, yerini bulmak | be located in — ...de bulunmak<br>locate production — üretimi bir yere kaydırmak | The headquarters is located in the capital.<br>*Genel merkez başkentte bulunuyor.* |  | |
+| ☐ | sos-0108 | **locate** | verb · akademik | konumlandırmak, yerini bulmak | be located in — ...de bulunmak<br>locate production — üretimi bir yerde konumlandırmak | The headquarters is located in the capital.<br>*Genel merkez başkentte bulunuyor.* |  | |
 | ☐ | sos-0109 | **globalisation** | noun · alan | küreselleşme | economic globalisation — ekonomik küreselleşme<br>the effects of globalisation — küreselleşmenin etkileri | Globalisation has increased trade between distant countries.<br>*Küreselleşme uzak ülkeler arasındaki ticareti artırdı.* |  | |
 | ☐ | sos-0110 | **argue** | verb · akademik | savunmak, ileri sürmek | argue that — ...i savunmak<br>it can be argued that — ...ileri sürülebilir | Some economists argue that free trade benefits everyone.<br>*Bazı iktisatçılar serbest ticaretin herkese yarar sağladığını savunur.* | claim, maintain | |
 | ☐ | sos-0111 | **poverty** | noun · temel | yoksulluk | live in poverty — yoksulluk içinde yaşamak<br>reduce poverty — yoksulluğu azaltmak | Education is one of the best ways to escape poverty.<br>*Eğitim yoksulluktan kurtulmanın en iyi yollarından biridir.* |  | |
@@ -45,7 +45,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0139 | **dozen** | noun · temel | düzine | dozens of — onlarca<br>a dozen times — bir düzine kez | Dozens of people were interviewed for the study.<br>*Çalışma için onlarca kişiyle görüşüldü.* |  | |
 | ☐ | sos-0140 | **literacy** | noun · alan | okuryazarlık | literacy rate — okuryazarlık oranı<br>adult literacy — yetişkin okuryazarlığı | Literacy rates have risen sharply in the last fifty years.<br>*Okuryazarlık oranları son elli yılda keskin biçimde arttı.* |  | |
 | ☐ | sos-0141 | **circulate** | verb · akademik | yayılmak, dolaşmak | circulate rapidly — hızla yayılmak<br>rumours circulate — söylentiler dolaşır | False rumours circulate quickly online.<br>*Yanlış söylentiler internette hızla yayılır.* | spread | |
-| ☐ | sos-0142 | **historian** | noun · akademik | tarihçi | economic historian — iktisat tarihçisi<br>historians agree — tarihçiler hemfikir | Historians disagree about the causes of the war.<br>*Tarihçiler savaşın nedenleri konusunda aynı görüşte değil.* |  | |
+| ☐ | sos-0142 | **historian** | noun · akademik | tarihçi | economic historian — iktisat tarihçisi<br>historians agree — tarihçiler hemfikir | Economic historians study how markets developed over centuries.<br>*İktisat tarihçileri piyasaların yüzyıllar içinde nasıl geliştiğini inceler.* |  | |
 | ☐ | sos-0143 | **religious** | adjective · akademik | dinî, dinsel | religious beliefs — dinî inançlar<br>religious freedom — din özgürlüğü | The constitution protects religious freedom.<br>*Anayasa din özgürlüğünü korur.* |  | |
 | ☐ | sos-0144 | **debate** | noun · akademik | tartışma | public debate — kamusal tartışma<br>a heated debate — hararetli bir tartışma | The proposal sparked a lively public debate.<br>*Öneri canlı bir kamusal tartışma başlattı.* | discussion | |
 | ☐ | sos-0145 | **author** | noun · temel | yazar | the author of — ...in yazarı<br>a well-known author — tanınmış bir yazar | The author spent ten years writing the book.<br>*Yazar kitabı yazmak için on yıl harcadı.* | writer | |
@@ -100,7 +100,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0194 | **initiation** | noun · alan | erginlenme, kabul töreni | initiation ceremony — erginlenme töreni<br>initiation into — ...e kabul | The initiation ceremony marked the end of childhood.<br>*Erginlenme töreni çocukluğun sonunu simgeliyordu.* |  | |
 | ☐ | sos-0195 | **ritual** | noun · alan | ritüel, ayin | religious ritual — dinî ritüel<br>daily rituals — günlük ritüeller | Sharing a meal is an important ritual in many cultures.<br>*Birlikte yemek yemek birçok kültürde önemli bir ritüeldir.* |  | |
 | ☐ | sos-0196 | **adolescence** | noun · alan | ergenlik | during adolescence — ergenlik döneminde<br>early adolescence — erken ergenlik | Adolescence is a time of rapid physical and emotional change.<br>*Ergenlik hızlı fiziksel ve duygusal değişimlerin yaşandığı bir dönemdir.* |  | |
-| ☐ | sos-0197 | **wedding** | noun · temel | düğün | wedding ceremony — nikâh töreni<br>wedding guests — düğün konukları | The wedding lasted three days.<br>*Düğün üç gün sürdü.* |  | |
+| ☐ | sos-0197 | **wedding** | noun · temel | düğün | wedding ceremony — düğün töreni<br>wedding guests — düğün konukları | The wedding lasted three days.<br>*Düğün üç gün sürdü.* |  | |
 | ☐ | sos-0198 | **funeral** | noun · temel | cenaze töreni | attend a funeral — cenazeye katılmak<br>funeral customs — cenaze gelenekleri | Funeral customs vary greatly between cultures.<br>*Cenaze gelenekleri kültürden kültüre büyük farklılık gösterir.* |  | |
 | ☐ | sos-0199 | **enormously** | adverb · akademik | son derece, muazzam ölçüde | vary enormously — büyük farklılık göstermek<br>enormously popular — son derece popüler | Living standards vary enormously across the world.<br>*Yaşam standartları dünya genelinde büyük farklılık gösterir.* | hugely | |
 | ☐ | sos-0200 | **typically** | adverb · akademik | genellikle, tipik olarak | typically include — genellikle içermek<br>typically found — genellikle bulunan | Families in rural areas are typically larger.<br>*Kırsal bölgelerdeki aileler genellikle daha kalabalıktır.* | usually | |
@@ -113,7 +113,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sos-p008 · Globalisation and its critics
 
-94 kelime · hedefler: integrated (integrated), transport (transport), tariffs (tariff), companies (company), locate (locate), labour (labour), globalisation (globalisation), argue (argue), poverty (poverty), Critics (critic), unevenly (unevenly), distributed (distribute), wealthy (wealthy), supply chains (supply chain), dependence (dependence)
+94 kelime · hedefler: integrated (integrated), transport (transport), tariffs (tariff), companies (company), locate (locate), labour (labour), globalisation (globalisation), argue (argue), poverty (poverty), Critics (critic), unevenly (unevenly), distributed (distribute), wealthy (wealthy), supply chains (supply chain), dependence (dependence), factories (factory)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -125,21 +125,21 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p008-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why tariffs should be raised everywhere
-- B) the history of shipping
-- C) how factories are built in Asia
-- D) why poverty has increased worldwide
-- E) the benefits and costs of a more connected world economy ✅
+- A) why globalisation has increased poverty in most of Asia
+- B) the benefits and costs of a more connected world economy ✅
+- C) how governments have ended their reliance on distant suppliers
+- D) how lower transport costs have made shipping less important
+- E) why tariffs should be raised to protect industrial regions
 
 Açıklama: Metin daha bağlantılı bir dünya ekonomisinin yararlarını ve bedellerini anlatır.
 
 **☐ sos-p008-q2 (cikarim)** It can be inferred from the passage that a worker in an old industrial town in a rich country ___.
 
-- A) may have lost out from globalisation ✅
-- B) has certainly gained from it
-- C) was unaffected by factories moving
-- D) pays higher tariffs than before
-- E) moved to Asia to find work
+- A) has certainly gained from globalisation
+- B) was not affected when factories moved
+- C) may have lost out from globalisation ✅
+- D) now pays higher tariffs than before
+- E) probably moved to Asia to find work
 
 Açıklama: Bazı zengin ülke sanayi bölgeleri iş kaybetti; oradaki bir işçi küreselleşmeden zarar görmüş olabilir.
 
@@ -167,31 +167,31 @@ Açıklama: 'unevenly distributed' eşitsiz dağılmış demektir.
 
 **☐ sos-p009-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how car accidents are investigated
-- B) why police officers make mistakes
-- C) how to improve your memory
-- D) why eyewitness memories can be unreliable ✅
-- E) why courts should ignore all witnesses
+- A) why eyewitness memories can be unreliable ✅
+- B) why witnesses always exaggerate the speed of cars
+- C) how people can train their memory to improve it
+- D) how police investigate serious car accidents
+- E) why courts no longer accept eyewitness evidence
 
 Açıklama: Metin görgü tanığı anılarının neden güvenilmez olabileceğini anlatır.
 
 **☐ sos-p009-q2 (cikarim)** It can be inferred from the passage that the way a question is worded ___.
 
-- A) makes witnesses more accurate
-- B) only matters in written tests
-- C) is decided by the court
-- D) has no effect on memory
-- E) can change what a witness remembers ✅
+- A) matters only in written questionnaires
+- B) has no effect on a person's memory
+- C) can change what a witness remembers ✅
+- D) is usually decided by the court itself
+- E) makes most witnesses more accurate
 
 Açıklama: "Smashed" sözcüğü tahminleri ve anıları değiştirdi; sorunun ifadesi tanığın hatırladığını değiştirebilir.
 
 **☐ sos-p009-q3 (baglam)** The word 'reconstructed' in the passage is closest in meaning to ___.
 
-- A) forgotten
-- B) copied exactly
-- C) deleted
-- D) recorded
-- E) rebuilt ✅
+- A) recorded
+- B) deleted
+- C) copied exactly
+- D) rebuilt ✅
+- E) forgotten
 
 Açıklama: 'is reconstructed each time it is recalled' her hatırlandığında yeniden kurulur demektir.
 
@@ -209,37 +209,37 @@ Açıklama: 'is reconstructed each time it is recalled' her hatırlandığında 
 
 **☐ sos-p010-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the life of a famous printer
-- B) how paper is made
-- C) why handwritten books were better than printed ones
+- A) why literacy fell in Europe after the invention of printing
+- B) how printing made it easier for authorities to control ideas
+- C) why handwritten books remained more popular than printed ones
 - D) how printing made books cheaper and helped ideas spread ✅
-- E) why literacy fell after printing
+- E) how paper was produced in the cities of fifteenth-century Europe
 
 Açıklama: Metin matbaanın kitapları nasıl ucuzlattığını ve fikirlerin yayılmasına nasıl yardım ettiğini anlatır.
 
 **☐ sos-p010-q2 (cikarim)** It can be inferred from the passage that before printing, the authorities ___.
 
-- A) had no interest in books
-- B) printed most books themselves
-- C) encouraged everyone to read
-- D) made books cheaper
-- E) found it easier to control which ideas spread ✅
+- A) encouraged everyone in society to learn to read
+- B) printed most of the available books themselves
+- C) found it easier to control which ideas spread ✅
+- D) made books cheaper so that more people read them
+- E) had no interest in what people were reading
 
 Açıklama: Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağladı; öncesinde yetkililer fikirlerin yayılmasını daha kolay denetliyordu.
 
 **☐ sos-p010-q3 (baglam)** The word 'circulate' in the passage is closest in meaning to ___.
 
-- A) disappear
-- B) be printed
+- A) be printed
+- B) spread ✅
 - C) be banned
-- D) spread ✅
-- E) change
+- D) change
+- E) disappear
 
 Açıklama: 'new ideas could circulate' yeni fikirler yayılabilirdi demektir.
 
 ### ☐ sos-p011 · Social media and political division
 
-103 kelime · hedefler: platforms (platform), opinions (opinion), instantly (instantly), observers (observer), divisions (division), algorithms (algorithm), content (content), confirm (confirm), beliefs (belief), echo chambers (echo chamber), opposing (opposing), Emotional (emotional), provocative (provocative), evidence (evidence), encounter (encounter)
+103 kelime · hedefler: platforms (platform), opinions (opinion), instantly (instantly), observers (observer), divisions (division), algorithms (algorithm), content (content), confirm (confirm), beliefs (belief), echo chambers (echo chamber), opposing (opposing), Emotional (emotional), provocative (provocative), evidence (evidence), encounter (encounter), tend (tend)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -251,10 +251,10 @@ Açıklama: 'new ideas could circulate' yeni fikirler yayılabilirdi demektir.
 
 **☐ sos-p011-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why traditional news is always reliable
-- B) how to write a popular post
-- C) the history of the internet
-- D) why algorithms are illegal
+- A) the way social media companies design their algorithms to divide users
+- B) the reasons why calm posts spread faster than emotional ones online
+- C) the evidence that social media users see only one side of every debate
+- D) the reasons why traditional news sources are more reliable than others
 - E) the debate over whether social media increases political division ✅
 
 Açıklama: Metin sosyal medyanın siyasi ayrılıkları artırıp artırmadığına ilişkin tartışmayı anlatır.
@@ -263,25 +263,25 @@ Açıklama: Metin sosyal medyanın siyasi ayrılıkları artırıp artırmadığ
 
 - A) has nothing to do with algorithms
 - B) is not yet clearly established ✅
-- C) only affects older users
-- D) is always positive
-- E) has been fully proven
+- C) has been fully proven by researchers
+- D) is always positive for public debate
+- E) affects only older users of social media
 
 Açıklama: Kanıtların karışık olduğu belirtiliyor; etki henüz kesin olarak ortaya konmamıştır.
 
 **☐ sos-p011-q3 (baglam)** The word 'confirm' in the passage is closest in meaning to ___.
 
 - A) hide
-- B) question
-- C) support ✅
-- D) replace
-- E) challenge
+- B) challenge
+- C) replace
+- D) support ✅
+- E) question
 
 Açıklama: 'views that confirm their existing beliefs' var olan inançlarını destekleyen görüşler demektir.
 
 ### ☐ sos-p012 · Investing in the early years
 
-100 kelime · hedefler: stage (stage), Experiences (experience), relationships (relationship), caregivers (caregiver), lasting (lasting), peers (peer), gap (gap), widens (widen), economists (economist), effective (effective), spending (spending), Programmes (programme), preschool (preschool), outcomes (outcome), employment (employment)
+100 kelime · hedefler: stage (stage), Experiences (experience), relationships (relationship), caregivers (caregiver), lasting (lasting), peers (peer), gap (gap), widens (widen), economists (economist), effective (effective), spending (spending), Programmes (programme), preschool (preschool), outcomes (outcome), employment (employment), support (support)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -293,37 +293,37 @@ Açıklama: 'views that confirm their existing beliefs' var olan inançlarını 
 
 **☐ sos-p012-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the cost of university education
-- B) how the brain develops in adults
-- C) why the first years of life matter and why early education is a good investment ✅
-- D) why parents should not work
-- E) why children should start school at three
+- A) why university education is a more effective form of public spending than preschool
+- B) why parents should stay at home instead of sending children to preschool
+- C) why the gap between children from rich and poor families closes at school
+- D) why the brain develops more quickly in adulthood than during early childhood
+- E) why the first years of life matter and why early education is a good investment ✅
 
 Açıklama: Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken eğitimin neden iyi bir yatırım olduğunu anlatır.
 
 **☐ sos-p012-q2 (cikarim)** It can be inferred from the passage that waiting until children start school to help them ___.
 
-- A) is recommended by most economists
-- B) is the most effective approach
-- C) may be less effective than helping earlier ✅
-- D) closes the gap completely
-- E) costs more than preschool programmes
+- A) usually closes the gap between children completely
+- B) is what most economists now recommend
+- C) is the most effective approach available
+- D) may be less effective than helping them earlier ✅
+- E) costs much more than preschool programmes do
 
 Açıklama: Fark zamanla açılır ve erken eğitim en etkili harcamalardan sayılır; beklemek daha az etkili olabilir.
 
 **☐ sos-p012-q3 (baglam)** The word 'lasting' in the passage is closest in meaning to ___.
 
-- A) temporary
-- B) small
-- C) long-term ✅
-- D) surprising
+- A) surprising
+- B) temporary
+- C) small
+- D) long-term ✅
 - E) negative
 
 Açıklama: 'lasting effects' kalıcı, uzun süreli etkiler demektir.
 
 ### ☐ sos-p013 · Prison or rehabilitation?
 
-101 kelime · hedefler: punishment (punishment), prison (prison), deter (deter), crime (crime), offenders (offender), consequences (consequence), emphasises (emphasise), rehabilitation (rehabilitation), goal (goal), reoffending (reoffending), commit (commit), release (release), addiction (addiction), lenient (lenient), victims (victim)
+101 kelime · hedefler: punishment (punishment), prison (prison), deter (deter), crime (crime), offenders (offender), consequences (consequence), emphasises (emphasise), rehabilitation (rehabilitation), goal (goal), reoffending (reoffending), commit (commit), release (release), addiction (addiction), lenient (lenient), victims (victim), Societies (society)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -335,37 +335,37 @@ Açıklama: 'lasting effects' kalıcı, uzun süreli etkiler demektir.
 
 **☐ sos-p013-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of prisons
-- B) the debate between punishment and rehabilitation in dealing with crime ✅
-- C) how crimes are investigated
-- D) why victims prefer rehabilitation
-- E) why prisons should be closed
+- A) the way the police investigate crimes committed by former prisoners
+- B) the reasons why harsh prison conditions greatly reduce reoffending
+- C) the debate between punishment and rehabilitation in dealing with crime ✅
+- D) the reasons why prisons should be replaced by job training centres
+- E) the reasons why victims of crime usually prefer rehabilitation
 
 Açıklama: Metin suçla mücadelede cezalandırma ile rehabilitasyon arasındaki tartışmayı anlatır.
 
 **☐ sos-p013-q2 (cikarim)** It can be inferred from the passage that offering education in prison ___.
 
-- A) is a form of harsh punishment
-- B) makes reoffending more likely
-- C) is supported by all victims
-- D) is cheaper than doing nothing
-- E) may reduce the number of future crimes ✅
+- A) may reduce the number of future crimes ✅
+- B) costs less than providing no programmes
+- C) is supported by all victims of crime
+- D) makes reoffending more likely
+- E) is one form of harsh punishment
 
 Açıklama: Eğitim ve meslek edindirmenin riski düşürdüğü belirtiliyor; gelecekteki suçları azaltabilir.
 
 **☐ sos-p013-q3 (baglam)** The word 'deter' in the passage is closest in meaning to ___.
 
-- A) punish
-- B) report
-- C) discourage ✅
-- D) forgive
-- E) cause
+- A) cause
+- B) discourage ✅
+- C) punish
+- D) report
+- E) forgive
 
 Açıklama: 'deter crime' suçu caydırmak demektir.
 
 ### ☐ sos-p014 · Rites of passage
 
-90 kelime · hedefler: ceremonies (ceremony), transition (transition), anthropologists (anthropologist), rites (rite), initiation (initiation), rituals (ritual), adolescence (adolescence), weddings (wedding), funerals (funeral), enormously (enormously), typically (typically), individual (individual), status (status), uncertainty (uncertainty), reinforce (reinforce)
+90 kelime · hedefler: ceremonies (ceremony), transition (transition), anthropologists (anthropologist), rites (rite), initiation (initiation), rituals (ritual), adolescence (adolescence), weddings (wedding), funerals (funeral), enormously (enormously), typically (typically), individual (individual), status (status), uncertainty (uncertainty), reinforce (reinforce), culture (culture)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -377,31 +377,31 @@ Açıklama: 'deter crime' suçu caydırmak demektir.
 
 **☐ sos-p014-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of naming ceremonies
-- B) why weddings are more important than funerals
-- C) why rituals are disappearing
-- D) how anthropologists choose communities to study
-- E) the common structure and purpose of ceremonies that mark life changes ✅
+- A) the way anthropologists choose the communities that they study
+- B) the reasons why traditional rituals are disappearing in modern societies
+- C) the common structure and purpose of ceremonies that mark life changes ✅
+- D) the reasons why weddings are more important than funerals in most cultures
+- E) the history of naming ceremonies and how they have changed over time
 
 Açıklama: Metin yaşamdaki değişimleri simgeleyen törenlerin ortak yapısını ve amacını anlatır.
 
 **☐ sos-p014-q2 (cikarim)** It can be inferred from the passage that a graduation ceremony ___.
 
-- A) has no social function
-- B) separates individuals from the community permanently
-- C) creates uncertainty that never ends
-- D) could be seen as a modern rite of passage ✅
-- E) is found only in traditional societies
+- A) separates students from the community for good
+- B) is found only in traditional societies
+- C) has no real social function today
+- D) creates a period of uncertainty that never ends
+- E) could be seen as a modern rite of passage ✅
 
 Açıklama: Mezuniyet bir evreden diğerine geçişi simgeleyen bir tören; modern bir geçiş ayini olarak görülebilir.
 
 **☐ sos-p014-q3 (baglam)** The word 'reinforce' in the passage is closest in meaning to ___.
 
-- A) change
-- B) forget
-- C) question
+- A) forget
+- B) question
+- C) strengthen ✅
 - D) replace
-- E) strengthen ✅
+- E) change
 
 Açıklama: 'reinforce shared values' ortak değerleri güçlendirmek demektir.
 

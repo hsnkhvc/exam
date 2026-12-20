@@ -23,7 +23,7 @@ CI'daki UI testinin (iOS 26.2 simülatörü) çektiği görüntüler; içerik to
 | `App/Sources` | SwiftUI uygulaması: SwiftData (CloudKit) modelleri, `AppModel`, StoreKit 2, bildirim, Vision/NaturalLanguage/Translation, ekranlar. |
 | `Widget/Sources` | WidgetKit uzantısı (küçük ve orta boy). |
 | `Content` | Uygulamayla gelen salt okunur içerik: bölüm başına bir JSON (`saglik`, `fen`, `sosyal`, `yds`). |
-| `tools` | İçerik araçları: parti ekleme ve onay listesi (`add_batch.py`), seviye testi taslak soruları. |
+| `tools` | İçerik araçları: parti ekleme ve onay listesi (`add_batch.py`), onay listelerini yeniden üretme (`regenerate_review_sheets.py`), seviye testi taslak soruları. |
 | `icerik-partileri` | Yazıldığı haliyle içerik partileri (kayıt amaçlı; asıl içerik `Content/`). |
 | `docs/kontrol` | Kontrolcüler için parti onay listeleri. |
 | `project.yml` | XcodeGen proje tanımı (`.xcodeproj` depoda tutulmaz). |
@@ -68,14 +68,16 @@ Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` al
 2. `python3 tools/add_batch.py icerik-partileri/<bölüm>-<no>.json` kalıcı kimlikleri ve sıklık sırasını verir, şıkları karıştırır,
    kelime–paragraf bağlantılarını kurar ve kontrolcü için `docs/kontrol/<bölüm>-parti-<no>.md` onay listesini üretir.
 3. `python3 tools/link_top_words.py <bölüm>` en sık 40 kelimeyi metninde geçtikleri ikinci bir paragrafa bağlar.
-4. `swift test` (ya da CI) bütün kuralları denetler.
-5. Kontrolcünün onayladığı kayıtlar `"approved": true` yapılır.
+4. İçerik elle düzeltildikten sonra `python3 tools/regenerate_review_sheets.py` bütün onay listelerini JSON'dan yeniden üretir;
+   hiçbir partide olmayan tohum kayıtlar ve seviye testi soruları `<bölüm>-parti-00.md` listesine yazılır.
+5. `swift test` (ya da CI) bütün kuralları denetler.
+6. Kontrolcünün onayladığı kayıtlar `"approved": true` yapılır.
 
 Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
 
-Depodaki içerik dört bölümde de hedef sayıya ulaştı: **YÖKDİL Sağlık** 600 kelime, 50 paragraf, 150 anlama sorusu (parti 01–07);
-**YÖKDİL Fen** 600 kelime, 43 paragraf, 129 anlama (parti 01–06); **YÖKDİL Sosyal** 600 kelime, 44 paragraf, 132 anlama (parti 01–07);
-**Genel YDS** 1.000 kelime, 40 paragraf, 120 anlama (parti 01–06; 554 kelime paragrafta geçiyor, kalanlar örnek cümle ve iki kalıpla).
+Depodaki içerik dört bölümde de hedef sayıya ulaştı: **YÖKDİL Sağlık** 600 kelime, 50 paragraf, 150 anlama sorusu (parti 00–07);
+**YÖKDİL Fen** 600 kelime, 43 paragraf, 129 anlama (parti 00–06); **YÖKDİL Sosyal** 600 kelime, 44 paragraf, 132 anlama (parti 00–07);
+**Genel YDS** 1.000 kelime, 40 paragraf, 120 anlama (parti 00–06; 554 kelime paragrafta geçiyor, kalanlar örnek cümle ve iki kalıpla).
 Her bölümde 20 seviye sorusu var. Toplam 2.800 kelime / 177 paragraf / 531 anlama / 80 seviye sorusu (hedef 2.800 / 160 / 480 / 80);
 ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 

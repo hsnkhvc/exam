@@ -34,8 +34,8 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0225 | **protect** | verb · temel | korumak | protect against — ...e karşı korumak<br>protect your skin — cildinizi korumak | Sunscreen protects the skin against harmful rays.<br>*Güneş kremi cildi zararlı ışınlara karşı korur.* | shield, guard | |
 | ☐ | sag-0226 | **damage** | noun · temel | hasar, zarar | cause damage to — ...e zarar vermek<br>brain damage — beyin hasarı | Smoking causes damage to the blood vessels.<br>*Sigara kan damarlarına zarar verir.* | harm, injury | |
 | ☐ | sag-0227 | **spread** | verb · temel | yayılmak, yaymak | spread to — ...e yayılmak<br>spread quickly — hızla yayılmak | The infection spread to the other lung.<br>*Enfeksiyon diğer akciğere yayıldı.* | extend | |
-| ☐ | sag-0228 | **pressure** | noun · temel | basınç, baskı | blood pressure — kan basıncı<br>under pressure — baskı altında | Doctors measure pressure inside the eye to check for glaucoma.<br>*Doktorlar glokom kontrolü için göz içi basıncını ölçer.* | stress | |
-| ☐ | sag-0229 | **temperature** | noun · temel | sıcaklık, vücut ısısı | body temperature — vücut ısısı<br>take someone's temperature — birinin ateşini ölçmek | Normal body temperature is about 37 degrees.<br>*Normal vücut ısısı yaklaşık 37 derecedir.* | fever | |
+| ☐ | sag-0228 | **pressure** | noun · temel | basınç, baskı | blood pressure — kan basıncı<br>under pressure — baskı altında | Doctors measure pressure inside the eye to check for glaucoma.<br>*Doktorlar glokom kontrolü için göz içi basıncını ölçer.* |  | |
+| ☐ | sag-0229 | **temperature** | noun · temel | sıcaklık, vücut ısısı | body temperature — vücut ısısı<br>take someone's temperature — birinin ateşini ölçmek | Normal body temperature is about 37 degrees.<br>*Normal vücut ısısı yaklaşık 37 derecedir.* |  | |
 | ☐ | sag-0230 | **visit** | noun · temel | ziyaret, muayene | a visit to the doctor — doktora gitme, muayene<br>home visit — ev ziyareti | A visit to the doctor once a year is recommended.<br>*Yılda bir kez doktora gidilmesi önerilir.* | appointment | |
 | ☐ | sag-0231 | **worry** | noun · temel | endişe, kaygı | a cause for worry — endişe nedeni<br>constant worry — sürekli kaygı | Constant worry can affect your sleep.<br>*Sürekli kaygı uykunuzu etkileyebilir.* | concern, anxiety | |
 | ☐ | sag-0232 | **feeling** | noun · temel | duygu, his | a feeling of — ...duygusu, hissi<br>feelings of sadness — üzüntü duyguları | Exercise can reduce feelings of sadness.<br>*Egzersiz üzüntü duygularını azaltabilir.* | emotion, sensation | |
@@ -51,17 +51,17 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0242 | **substantial** | adjective · akademik | önemli, kayda değer, büyük | a substantial number of — kayda değer sayıda<br>substantial evidence — önemli kanıt | The new treatment led to a substantial improvement.<br>*Yeni tedavi kayda değer bir iyileşme sağladı.* | considerable, significant | |
 | ☐ | sag-0243 | **aspect** | noun · akademik | yön, boyut | every aspect of — ...her yönü<br>an important aspect — önemli bir boyut | Sleep affects every aspect of our health.<br>*Uyku sağlığımızın her yönünü etkiler.* | feature, dimension | |
 | ☐ | sag-0244 | **decade** | noun · akademik | on yıl | over the past decade — son on yılda<br>for decades — onlarca yıl boyunca | Life expectancy has risen over the past decade.<br>*Beklenen yaşam süresi son on yılda arttı.* |  | |
-| ☐ | sag-0245 | **frequent** | adjective · akademik | sık, sık görülen | frequent use — sık kullanım<br>a frequent cause of — ...sık görülen bir nedeni | Frequent use of painkillers can damage the stomach.<br>*Ağrı kesicilerin sık kullanımı mideye zarar verebilir.* | regular, common | |
+| ☐ | sag-0245 | **frequent** | adjective · temel | sık, sık görülen | frequent use — sık kullanım<br>a frequent cause of — ...sık görülen bir nedeni | Frequent use of painkillers can damage the stomach.<br>*Ağrı kesicilerin sık kullanımı mideye zarar verebilir.* | regular, common | |
 | ☐ | sag-0246 | **hence** | adverb · akademik | bu yüzden, dolayısıyla | and hence — ve dolayısıyla<br>hence the need for — ...ihtiyacı da bu yüzden | The virus changes every year; hence a new vaccine is needed.<br>*Virüs her yıl değişir; bu yüzden yeni bir aşı gerekir.* | therefore, thus | |
 | ☐ | sag-0247 | **accumulate** | verb · akademik | birikmek, biriktirmek | accumulate in — ...de birikmek<br>accumulate over time — zamanla birikmek | Fat can accumulate in the liver over time.<br>*Yağ zamanla karaciğerde birikebilir.* | build up, collect | |
 | ☐ | sag-0248 | **expose** | verb · akademik | maruz bırakmak | be exposed to — ...e maruz kalmak<br>expose someone to risk — birini riske maruz bırakmak | Workers were exposed to high levels of noise.<br>*İşçiler yüksek düzeyde gürültüye maruz kaldı.* | subject | |
-| ☐ | sag-0249 | **vital** | adjective · akademik | hayati, çok önemli | vital organs — hayati organlar<br>vital for — ...için hayati | Water is vital for every cell in the body.<br>*Su vücuttaki her hücre için hayatidir.* | crucial, essential | |
+| ☐ | sag-0249 | **vital** | adjective · akademik | hayati, çok önemli | vital organs — hayati organlar<br>vital for — ...için hayati | The heart and lungs are vital organs.<br>*Kalp ve akciğerler hayati organlardır.* | crucial, essential | |
 | ☐ | sag-0250 | **ensure** | verb · akademik | sağlamak, güvence altına almak | ensure that — ...olmasını sağlamak<br>ensure safety — güvenliği sağlamak | Nurses ensure that patients take the correct dose.<br>*Hemşireler hastaların doğru dozu almasını sağlar.* | guarantee, secure | |
 | ☐ | sag-0251 | **overall** | adjective · akademik | genel, bütüncül | overall health — genel sağlık<br>overall survival — genel sağkalım | Regular exercise improves overall health.<br>*Düzenli egzersiz genel sağlığı iyileştirir.* | general, total | |
 | ☐ | sag-0252 | **contrast** | noun · akademik | karşıtlık, fark | in contrast to — ...in aksine<br>by contrast — buna karşılık | In contrast to adults, children recover quickly from this infection.<br>*Yetişkinlerin aksine çocuklar bu enfeksiyonu çabuk atlatır.* | difference | |
 | ☐ | sag-0253 | **although** | conjunction · akademik | ...e rağmen, her ne kadar ...se de | although it is — ...olmasına rağmen<br>although rare — nadir olsa da | Although the disease is rare, it can be fatal.<br>*Hastalık nadir olsa da ölümcül olabilir.* | though, even though | |
 | ☐ | sag-0254 | **interact** | verb · akademik | etkileşmek | interact with — ...ile etkileşmek<br>drugs that interact — etkileşen ilaçlar | Some herbal products interact with prescription drugs.<br>*Bazı bitkisel ürünler reçeteli ilaçlarla etkileşir.* |  | |
-| ☐ | sag-0255 | **prolonged** | adjective · akademik | uzun süreli | prolonged use — uzun süreli kullanım<br>prolonged exposure — uzun süreli maruz kalma | Prolonged exposure to the sun increases the risk of skin cancer.<br>*Güneşe uzun süre maruz kalmak cilt kanseri riskini artırır.* | extended, lengthy | |
+| ☐ | sag-0255 | **prolonged** | adjective · temel | uzun süreli | prolonged use — uzun süreli kullanım<br>prolonged exposure — uzun süreli maruz kalma | Prolonged exposure to the sun increases the risk of skin cancer.<br>*Güneşe uzun süre maruz kalmak cilt kanseri riskini artırır.* | extended, lengthy | |
 | ☐ | sag-0256 | **diminish** | verb · akademik | azalmak, azaltmak | diminish the risk — riski azaltmak<br>diminish with age — yaşla azalmak | Hearing tends to diminish with age.<br>*İşitme yaşla birlikte azalma eğilimindedir.* | decrease, reduce | |
 | ☐ | sag-0257 | **restore** | verb · akademik | eski haline getirmek, yeniden kazandırmak | restore function — işlevi geri kazandırmak<br>restore balance — dengeyi yeniden sağlamak | Physiotherapy can restore movement after a stroke.<br>*Fizik tedavi inmeden sonra hareket yeteneğini geri kazandırabilir.* | recover, renew | |
 | ☐ | sag-0258 | **profound** | adjective · akademik | derin, çok büyük | a profound effect on — ...üzerinde derin bir etki<br>profound changes — köklü değişiklikler | Losing a parent can have a profound effect on a child.<br>*Bir ebeveyni kaybetmek çocuk üzerinde derin bir etki bırakabilir.* | deep, intense | |
@@ -100,7 +100,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0291 | **hypertension** | noun · alan | yüksek tansiyon, hipertansiyon | treat hypertension — yüksek tansiyonu tedavi etmek<br>risk of hypertension — hipertansiyon riski | Too much salt can lead to hypertension.<br>*Fazla tuz yüksek tansiyona yol açabilir.* | high blood pressure | |
 | ☐ | sag-0292 | **fatigue** | noun · alan | yorgunluk, bitkinlik | chronic fatigue — kronik yorgunluk<br>suffer from fatigue — bitkinlik çekmek | Fatigue is a common side effect of chemotherapy.<br>*Yorgunluk kemoterapinin yaygın bir yan etkisidir.* | exhaustion, tiredness | |
 | ☐ | sag-0293 | **insomnia** | noun · alan | uykusuzluk | suffer from insomnia — uykusuzluk çekmek<br>chronic insomnia — kronik uykusuzluk | Stress is a common cause of insomnia.<br>*Stres uykusuzluğun yaygın bir nedenidir.* | sleeplessness | |
-| ☐ | sag-0294 | **relapse** | noun · alan | nüks, hastalığın yinelemesi | risk of relapse — nüks riski<br>suffer a relapse — hastalığı yinelemek | Regular check-ups reduce the risk of relapse.<br>*Düzenli kontroller nüks riskini azaltır.* | recurrence | |
+| ☐ | sag-0294 | **relapse** | noun · alan | nüks, hastalığın yinelemesi | risk of relapse — nüks riski<br>suffer a relapse — (hastalık) nüksetmek | Regular check-ups reduce the risk of relapse.<br>*Düzenli kontroller nüks riskini azaltır.* | recurrence | |
 | ☐ | sag-0295 | **withdrawal** | noun · alan | yoksunluk, bırakma | withdrawal symptoms — yoksunluk belirtileri<br>alcohol withdrawal — alkol yoksunluğu | Withdrawal symptoms can last for several days.<br>*Yoksunluk belirtileri birkaç gün sürebilir.* |  | |
 | ☐ | sag-0296 | **tolerance** | noun · alan | tolerans, alışma | develop tolerance — tolerans geliştirmek<br>drug tolerance — ilaca tolerans | Patients may develop tolerance to sleeping pills.<br>*Hastalar uyku haplarına tolerans geliştirebilir.* | resistance | |
 | ☐ | sag-0297 | **nausea** | noun · alan | bulantı | nausea and vomiting — bulantı ve kusma<br>cause nausea — bulantıya yol açmak | Nausea is a common side effect of this drug.<br>*Bulantı bu ilacın yaygın bir yan etkisidir.* | sickness | |
@@ -124,30 +124,30 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p015-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Paracetamol is stronger than any opioid.
-- B) Opioids should never be prescribed after surgery.
-- C) Pain is a rare reason for visiting a doctor.
-- D) Withdrawal symptoms only occur with mild painkillers.
-- E) Painkillers are useful, but strong ones must be used carefully because of their risks. ✅
+- A) Opioids should never be prescribed to patients after surgery.
+- B) Withdrawal symptoms occur mainly with mild painkillers like paracetamol.
+- C) Painkillers are useful, but strong ones must be used with care. ✅
+- D) Mild pain can only be relieved with strong medicine like opioids.
+- E) Paracetamol is usually stronger and safer than any type of opioid.
 
 Açıklama: Metin ağrı kesicilerin yararlı olduğunu, ancak güçlü olanların tolerans ve yoksunluk riski nedeniyle dikkatli kullanılması gerektiğini anlatır.
 
 **☐ sag-p015-q2 (cikarim)** It can be inferred from the passage that a patient who has developed tolerance ___.
 
-- A) may need a higher dose to get the same effect ✅
-- B) cannot experience withdrawal symptoms
-- C) has been taking only paracetamol
-- D) should stop the drug suddenly
-- E) no longer feels any pain
+- A) can no longer experience any withdrawal symptoms
+- B) should stop taking the drug suddenly and fully
+- C) will soon stop feeling any pain at all
+- D) may need a higher dose to get the same effect ✅
+- E) has probably been taking only mild painkillers
 
 Açıklama: Tolerans aynı dozun zamanla daha az etki göstermesi demektir; aynı etki için daha yüksek doz gerekebilir.
 
 **☐ sag-p015-q3 (baglam)** The word 'relieve' in the passage is closest in meaning to ___.
 
-- A) ease ✅
-- B) increase
-- C) measure
-- D) cause
+- A) cause
+- B) measure
+- C) increase
+- D) ease ✅
 - E) hide
 
 Açıklama: 'relieve mild pain' hafif ağrıyı gidermek, hafifletmek demektir.
@@ -166,37 +166,37 @@ Açıklama: 'relieve mild pain' hafif ağrıyı gidermek, hafifletmek demektir.
 
 **☐ sag-p016-q1 (anaFikir)** The passage mainly describes ___.
 
-- A) the side effects of antidepressants
-- B) the history of psychiatric hospitals
-- C) what an anxiety disorder is and how it can be treated ✅
-- D) why everyone suffers from insomnia
-- E) how to avoid stressful situations completely
+- A) why everyone who feels nervous has an anxiety disorder
+- B) why antidepressants are the only effective treatment for anxiety
+- C) how insomnia and fatigue cause anxiety disorders to develop
+- D) how people can learn to avoid stressful situations completely
+- E) what an anxiety disorder is and how it can be treated ✅
 
 Açıklama: Metin kaygı bozukluğunun ne olduğunu, belirtilerini ve tedavisini anlatır.
 
 **☐ sag-p016-q2 (cikarim)** It can be inferred from the passage that patients with an anxiety disorder ___.
 
 - A) should continue treatment even after they start to feel better ✅
-- B) never need medication
-- C) rarely have problems with sleep
-- D) only feel worried occasionally
-- E) do not benefit from talking therapy
+- B) usually recover fully without any medication or talking therapy
+- C) rarely suffer from insomnia or fatigue in their daily lives
+- D) only feel worried on a few occasions during the year
+- E) can safely end their treatment as soon as they feel calm
 
 Açıklama: Tedavi erken biterse nüks sık görülür; yani iyileşme başladıktan sonra da tedaviyi sürdürmek gerekir.
 
 **☐ sag-p016-q3 (baglam)** The word 'cope' in the passage is closest in meaning to ___.
 
-- A) refuse to deal
-- B) become ill
-- C) deal successfully ✅
-- D) stay away
-- E) talk loudly
+- A) deal successfully ✅
+- B) talk loudly
+- C) refuse to deal
+- D) become ill
+- E) stay away
 
 Açıklama: 'cope with stressful situations' stresli durumlarla başa çıkmak anlamındadır.
 
 ### ☐ sag-p017 · Keeping bones strong in later life
 
-96 kelime · hedefler: osteoporosis (osteoporosis), fracture (fracture), Elderly (elderly), diminish (diminish), adequate (adequate), calcium (calcium), vital (vital), exercise (exercise), strength (strength), balance (balance), Arthritis (arthritis), restore (restore), joints (joint), decade (decade)
+96 kelime · hedefler: osteoporosis (osteoporosis), fracture (fracture), Elderly (elderly), diminish (diminish), adequate (adequate), calcium (calcium), vital (vital), exercise (exercise), strength (strength), balance (balance), Arthritis (arthritis), restore (restore), joints (joint), decade (decade), levels (level)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -209,29 +209,29 @@ Açıklama: 'cope with stressful situations' stresli durumlarla başa çıkmak a
 
 **☐ sag-p017-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why young people suffer more fractures than the elderly
-- B) why calcium is harmful in large amounts
-- C) the causes of menopause
-- D) how arthritis is cured by surgery
-- E) how bones weaken with age and what can be done to protect them ✅
+- A) why calcium alone is enough to prevent bone loss in later life
+- B) how menopause causes arthritis in most elderly women
+- C) how bones weaken with age and what can be done to protect them ✅
+- D) why new drugs have made exercise unnecessary for older people
+- E) why young people suffer more fractures than elderly people do
 
 Açıklama: Metin kemiklerin yaşla zayıflamasını ve onları korumanın yollarını anlatır.
 
 **☐ sag-p017-q2 (cikarim)** It can be inferred from the passage that exercise helps to prevent fractures because it ___.
 
-- A) makes people less likely to fall ✅
-- B) cures arthritis completely
-- C) stops the menopause
-- D) replaces the need for calcium
-- E) increases hormone levels in all women
+- A) cures arthritis completely in stiff joints
+- B) slows bone loss in the same way as new drugs
+- C) increases hormone levels after the menopause
+- D) makes people stronger and less likely to fall ✅
+- E) replaces the need for an adequate calcium intake
 
 Açıklama: Egzersiz güç ve denge kazandırır; denge iyileşince düşme ve dolayısıyla kırık riski azalır.
 
 **☐ sag-p017-q3 (baglam)** The word 'diminish' in the passage is closest in meaning to ___.
 
-- A) remain
-- B) decrease ✅
-- C) appear
+- A) decrease ✅
+- B) appear
+- C) remain
 - D) rise
 - E) change colour
 
@@ -239,7 +239,7 @@ Açıklama: 'hormone levels diminish' hormon düzeylerinin azaldığını anlat�
 
 ### ☐ sag-p018 · What polluted air does to the body
 
-87 kelime · hedefler: widespread (widespread), emissions (emission), exposed (expose), pollutants (pollutant), trigger (trigger), inflammation (inflammation), chest (chest), throat (throat), asthma (asthma), detect (detect), exceed (exceed), safe (safe), substantial (substantial), damage (damage), oxygen (oxygen)
+97 kelime · hedefler: widespread (widespread), emissions (emission), exposed (expose), pollutants (pollutant), trigger (trigger), inflammation (inflammation), chest (chest), throat (throat), asthma (asthma), detect (detect), exceed (exceed), safe (safe), substantial (substantial), damage (damage), oxygen (oxygen), amount (amount)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -247,77 +247,77 @@ Açıklama: 'hormone levels diminish' hormon düzeylerinin azaldığını anlat�
 | When people are exposed to these pollutants, tiny particles enter the lungs and trigger inflammation. | İnsanlar bu kirleticilere maruz kaldığında küçük parçacıklar akciğerlere girer ve iltihabı tetikler. |
 | This can cause chest pain, a sore throat and difficulty breathing, and it makes asthma attacks more common. | Bu durum göğüs ağrısına, boğaz ağrısına ve nefes darlığına yol açabilir; astım krizlerini de sıklaştırır. |
 | Monitoring stations detect pollution levels every hour, and warnings are issued when they exceed safe limits. | İzleme istasyonları kirlilik düzeylerini her saat ölçer ve bu düzeyler güvenli sınırları aştığında uyarı yapılır. |
-| Long-term exposure also does substantial damage to the heart, because it reduces the amount of oxygen that reaches the tissues. | Uzun süreli maruz kalma kalbe de ciddi zarar verir, çünkü dokulara ulaşan oksijen miktarını azaltır. |
+| Long-term exposure also does substantial damage to the heart, because it inflames the blood vessels, while carbon monoxide from traffic reduces the amount of oxygen that the blood can carry. | Uzun süreli maruz kalma kalbe de ciddi zarar verir; çünkü kan damarlarını iltihaplandırır, trafikten çıkan karbon monoksit de kanın taşıyabildiği oksijen miktarını azaltır. |
 
 **☐ sag-p018-q1 (anaFikir)** The passage is mainly concerned with ___.
 
-- A) the harmful effects of air pollution on the lungs and heart ✅
-- B) how to cure asthma with exercise
-- C) the design of monitoring stations
-- D) the benefits of living in large cities
-- E) why traffic is decreasing in cities
+- A) the ways in which monitoring stations reduce air pollution
+- B) the harmful effects of air pollution on the lungs and heart ✅
+- C) the benefits of living in large cities despite the traffic
+- D) the reasons why traffic emissions are falling in most cities
+- E) the reasons why asthma is more common in rural areas
 
 Açıklama: Metin hava kirliliğinin akciğer ve kalp üzerindeki zararlarını anlatır.
 
 **☐ sag-p018-q2 (cikarim)** It can be inferred from the passage that people with asthma ___.
 
-- A) produce more oxygen than others
-- B) may need to be careful on days when pollution is high ✅
-- C) should move to large cities
-- D) are not affected by air pollution
-- E) cause traffic emissions
+- A) may need to be careful on days when pollution is high ✅
+- B) are mainly harmed by carbon monoxide from traffic
+- C) are less affected by air pollution than other people
+- D) can ignore pollution warnings if they feel well
+- E) should move to large cities where hospitals are close
 
 Açıklama: Kirlilik astım krizlerini sıklaştırır; bu yüzden astımlılar kirliliğin yüksek olduğu günlerde dikkatli olmalıdır.
 
 **☐ sag-p018-q3 (baglam)** The word 'exceed' in the passage is closest in meaning to ___.
 
-- A) measure
-- B) stay within
-- C) go beyond ✅
-- D) reduce
-- E) fall below
+- A) go beyond ✅
+- B) fall below
+- C) reduce
+- D) measure
+- E) stay within
 
 Açıklama: 'exceed safe limits' güvenli sınırları aşmak demektir.
 
 ### ☐ sag-p019 · The microbes in our gut
 
-86 kelime · hedefler: intestine (intestine), microbes (microbe), component (component), digestive (digestive), stomach (stomach), promote (promote), immunity (immunity), inhibit (inhibit), although (although), mechanism (mechanism), varies (vary), antibiotics (antibiotic), range (range), probiotic (probiotic), evidence (evidence)
+89 kelime · hedefler: intestine (intestine), microbes (microbe), component (component), digestive (digestive), stomach (stomach), promote (promote), immunity (immunity), inhibit (inhibit), although (although), mechanism (mechanism), varies (vary), antibiotics (antibiotic), range (range), probiotic (probiotic), evidence (evidence)
 
 | Cümle | Çeviri |
 | --- | --- |
 | The human intestine contains trillions of microbes, and together they form an important component of the digestive system. | İnsan bağırsağı trilyonlarca mikroorganizma barındırır ve bunlar birlikte sindirim sisteminin önemli bir bileşenini oluşturur. |
-| These organisms help to break down food that the stomach cannot digest, and they promote the development of immunity. | Bu canlılar midenin sindiremediği besinleri parçalamaya yardım eder ve bağışıklığın gelişimini destekler. |
+| These organisms help to break down fibre that the stomach and small intestine cannot digest, and they promote the development of immunity. | Bu canlılar midenin ve ince bağırsağın sindiremediği lifleri parçalamaya yardım eder ve bağışıklığın gelişimini destekler. |
 | Some species inhibit the growth of harmful bacteria, although the exact mechanism is still not fully understood. | Bazı türler zararlı bakterilerin büyümesini engeller, ancak bunun tam mekanizması henüz tam olarak anlaşılmamıştır. |
 | The gut community varies widely between individuals, depending on diet, age and the use of antibiotics. | Bağırsaktaki topluluk beslenmeye, yaşa ve antibiyotik kullanımına bağlı olarak kişiden kişiye büyük farklılık gösterir. |
 | Researchers are testing a range of probiotic products, but the evidence for their benefits remains limited. | Araştırmacılar çeşitli probiyotik ürünleri test ediyor, ancak yararlarına ilişkin kanıtlar hâlâ sınırlı. |
 
 **☐ sag-p019-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Probiotic products have been proven to cure most diseases.
-- B) All bacteria in the intestine are harmful.
-- C) Antibiotics have no effect on gut microbes.
-- D) Gut microbes play several useful roles, but much about them is still unknown. ✅
-- E) The stomach can digest all types of food without help.
+- A) Most bacteria in the intestine are harmful and should be removed.
+- B) The gut community is the same in almost every healthy individual.
+- C) Probiotic products have been proven to improve health in most people.
+- D) Gut microbes play several useful roles, but much is still unknown. ✅
+- E) Scientists now fully understand how gut microbes inhibit bacteria.
 
 Açıklama: Metin bağırsak mikroorganizmalarının yararlı işlevlerini anlatır ve hâlâ bilinmeyenlerin olduğunu vurgular.
 
 **☐ sag-p019-q2 (cikarim)** It can be inferred from the passage that taking antibiotics ___.
 
-- A) may change the community of microbes in the gut ✅
-- B) has no connection with the digestive system
-- C) always increases immunity
-- D) helps the stomach to digest more food
-- E) makes probiotic products unnecessary
+- A) has no connection with the digestive system
+- B) may change the community of microbes in the gut ✅
+- C) helps the stomach to digest fibre more easily
+- D) always increases the immunity of the patient
+- E) makes probiotic products completely unnecessary
 
 Açıklama: Bağırsaktaki topluluk antibiyotik kullanımına bağlı olarak değişir.
 
 **☐ sag-p019-q3 (baglam)** The word 'inhibit' in the passage is closest in meaning to ___.
 
-- A) examine
-- B) feed
-- C) create
-- D) hold back ✅
-- E) speed up
+- A) speed up
+- B) create
+- C) examine
+- D) feed
+- E) hold back ✅
 
 Açıklama: 'inhibit the growth of harmful bacteria' zararlı bakterilerin büyümesini engellemek demektir.
 
@@ -335,74 +335,74 @@ Açıklama: 'inhibit the growth of harmful bacteria' zararlı bakterilerin büy�
 
 **☐ sag-p020-q1 (anaFikir)** The passage mainly explains ___.
 
-- A) how hospitals reduce the risk of infections among patients ✅
-- B) why newborn infants are rarely infected
-- C) how bacteria cause disease in healthy people
-- D) the training of hospital staff
-- E) why surgery is always dangerous
+- A) why newborn infants are rarely infected in hospitals
+- B) why surgery is always dangerous for elderly patients
+- C) how hospital staff are trained to perform surgery safely
+- D) how hospitals reduce the risk of infection among patients ✅
+- E) how bacteria cause disease in otherwise healthy people
 
 Açıklama: Metin hastanelerin hasta enfeksiyonlarını önlemek için aldığı önlemleri açıklar.
 
 **☐ sag-p020-q2 (cikarim)** It can be inferred from the passage that a patient receiving chemotherapy ___.
 
-- A) should avoid washing hands
-- B) does not need hygiene measures
-- C) has a stronger immune system than other patients
-- D) cannot be infected through a wound
+- A) could not be infected through an intravenous line
+- B) would have a stronger immune system than others
+- C) would be protected by sterile instruments alone
+- D) would need fewer hygiene measures than other patients
 - E) would be especially at risk of infection in hospital ✅
 
 Açıklama: Bağışıklık sistemi zayıflamış kişiler özellikle korunmasızdır; kemoterapi alan hasta da bu gruptadır.
 
 **☐ sag-p020-q3 (baglam)** The word 'hence' in the passage is closest in meaning to ___.
 
-- A) meanwhile
+- A) although
 - B) otherwise
-- C) however
-- D) therefore ✅
-- E) although
+- C) meanwhile
+- D) however
+- E) therefore ✅
 
 Açıklama: 'Good hygiene is hence the simplest form of protection' önceki cümleden çıkan sonucu bildirir: bu yüzden.
 
 ### ☐ sag-p021 · Acting quickly in a cardiac emergency
 
-99 kelime · hedefler: Cardiac (cardiac), emergency (emergency), suffer (suffer), ambulance (ambulance), Resuscitation (resuscitation), involves (involve), defibrillator (defibrillator), facilitate (facilitate), contrast (contrast), occurs (occur), hypertension (hypertension), asymptomatic (asymptomatic), Overall (overall)
+101 kelime · hedefler: Cardiac (cardiac), emergency (emergency), suffer (suffer), ambulance (ambulance), Resuscitation (resuscitation), involves (involve), defibrillator (defibrillator), facilitate (facilitate), contrast (contrast), occurs (occur), hypertension (hypertension), asymptomatic (asymptomatic), Overall (overall)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Cardiac arrest is an emergency in which the heart suddenly stops pumping blood. | Kalp durması, kalbin aniden kan pompalamayı bıraktığı acil bir durumdur. |
 | Without oxygen, the brain begins to suffer damage within minutes, so the first person on the scene should call an ambulance immediately. | Oksijensiz kalan beyin birkaç dakika içinde hasar görmeye başlar; bu yüzden olay yerine ilk ulaşan kişi hemen ambulans çağırmalıdır. |
 | Resuscitation, which involves pressing hard on the chest, keeps blood moving until help arrives. | Göğse güçlü bastırmayı içeren canlandırma, yardım gelene kadar kanın dolaşmasını sağlar. |
-| Many public places now have a defibrillator, a device that can restart the heart and facilitate recovery. | Artık birçok halka açık yerde, kalbi yeniden çalıştırabilen ve iyileşmeyi kolaylaştıran bir cihaz olan defibrilatör bulunuyor. |
+| Many public places now have a defibrillator, a device that can restore a normal heart rhythm and facilitate recovery. | Artık birçok halka açık yerde, normal kalp ritmini geri getirebilen ve iyileşmeyi kolaylaştıran bir cihaz olan defibrilatör bulunuyor. |
 | In contrast to a heart attack, cardiac arrest often occurs without warning, and many victims had hypertension that was asymptomatic. | Kalp krizinin aksine kalp durması çoğu zaman uyarı vermeden olur ve birçok kurbanda belirti vermeyen bir yüksek tansiyon vardır. |
 | Overall, the chance of survival is much higher when people nearby act quickly. | Genel olarak, yakındakiler hızlı davrandığında hayatta kalma şansı çok daha yüksektir. |
 
 **☐ sag-p021-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the difference between a heart attack and a stroke
-- B) why defibrillators are dangerous to use
-- C) the long-term treatment of hypertension
-- D) how ambulances are designed
-- E) why fast action by people nearby is essential when the heart stops ✅
+- A) why cardiac arrest usually gives clear warning signs beforehand
+- B) why defibrillators should be used only by trained ambulance staff
+- C) the long-term treatment of hypertension with modern medicines
+- D) why fast action by people nearby matters when the heart stops ✅
+- E) the difference between cardiac arrest and a stroke in the brain
 
 Açıklama: Metin kalp durmasında yakındakilerin hızlı davranmasının hayati olduğunu anlatır.
 
 **☐ sag-p021-q2 (cikarim)** It can be inferred from the passage that people with hypertension ___.
 
-- A) do not need to check their blood pressure
-- B) never suffer a heart attack
-- C) may not know that they are at risk of cardiac arrest ✅
-- D) always notice warning signs before cardiac arrest
-- E) cannot be helped by a defibrillator
+- A) always notice clear warning signs before an arrest
+- B) may not know that they are at risk of cardiac arrest ✅
+- C) are less likely to have a cardiac arrest than others
+- D) do not need to have their blood pressure checked
+- E) cannot be helped by a defibrillator in an emergency
 
 Açıklama: Birçok kurbanın belirti vermeyen yüksek tansiyonu vardır; yani risk altında olduklarını bilmeyebilirler.
 
 **☐ sag-p021-q3 (baglam)** The word 'facilitate' in the passage is closest in meaning to ___.
 
-- A) make slower
-- B) make easier ✅
-- C) prevent
-- D) measure
-- E) delay
+- A) prevent
+- B) make slower
+- C) measure
+- D) delay
+- E) make easier ✅
 
 Açıklama: 'facilitate recovery' iyileşmeyi kolaylaştırmak demektir.
 

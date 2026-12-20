@@ -8,104 +8,104 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | Onay | Kimlik | Kelime | Tür · bant | Anlam | Kalıplar | Örnek cümle | Eş anlamlılar | Not |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ☐ | yds-0327 | **network** | noun · akademik | ağ | trade network — ticaret ağı<br>a network of roads — yol ağı | The city is connected by a network of canals.<br>*Kent bir kanal ağıyla birbirine bağlıdır.* |  | |
-| ☐ | yds-0328 | **route** | noun · akademik | güzergâh, yol | trade route — ticaret yolu<br>the shortest route — en kısa güzergâh | Merchants followed the same route for centuries.<br>*Tüccarlar yüzyıllarca aynı güzergâhı izledi.* |  | |
+| ☐ | yds-0328 | **route** | noun · temel | güzergâh, yol | trade route — ticaret yolu<br>the shortest route — en kısa güzergâh | Merchants followed the same route for centuries.<br>*Tüccarlar yüzyıllarca aynı güzergâhı izledi.* |  | |
 | ☐ | yds-0329 | **link** | verb · akademik | bağlamak | link A and B — A ile B'yi bağlamak<br>be closely linked — yakından bağlantılı olmak | A new bridge links the two parts of the city.<br>*Yeni bir köprü kentin iki yakasını bağlıyor.* | connect | |
 | ☐ | yds-0330 | **silk** | noun · temel | ipek | silk cloth — ipek kumaş<br>the Silk Road — İpek Yolu | The dress is made of silk.<br>*Elbise ipekten yapılmış.* |  | |
 | ☐ | yds-0331 | **merchant** | noun · akademik | tüccar | wealthy merchants — varlıklı tüccarlar<br>merchant ships — ticaret gemileri | Merchants brought spices from the East.<br>*Tüccarlar Doğu'dan baharat getirdi.* | trader | |
 | ☐ | yds-0332 | **commodity** | noun · akademik | mal, emtia | a valuable commodity — değerli bir mal<br>commodity prices — emtia fiyatları | Oil is an important commodity.<br>*Petrol önemli bir emtiadır.* | goods | |
-| ☐ | yds-0333 | **spice** | noun · temel | baharat | the spice trade — baharat ticareti<br>add spices — baharat eklemek | Spices were once more valuable than gold.<br>*Baharatlar bir zamanlar altından daha değerliydi.* |  | |
+| ☐ | yds-0333 | **spice** | noun · temel | baharat | the spice trade — baharat ticareti<br>add spices — baharat eklemek | Spices were once extremely valuable.<br>*Baharatlar bir zamanlar son derece değerliydi.* |  | |
 | ☐ | yds-0334 | **exchange** | noun · akademik | alışveriş, değiş tokuş | cultural exchange — kültürel alışveriş<br>in exchange for — karşılığında | The programme promotes cultural exchange between students.<br>*Program öğrenciler arasında kültürel alışverişi teşvik ediyor.* |  | |
 | ☐ | yds-0335 | **technique** | noun · akademik | teknik, yöntem | new techniques — yeni teknikler<br>farming techniques — tarım teknikleri | Farmers learned new techniques for growing rice.<br>*Çiftçiler pirinç yetiştirmek için yeni teknikler öğrendi.* | method | |
-| ☐ | yds-0336 | **religion** | noun · akademik | din | world religions — dünya dinleri<br>freedom of religion — din özgürlüğü | People of different religions live together in the city.<br>*Kentte farklı dinlerden insanlar birlikte yaşıyor.* |  | |
-| ☐ | yds-0337 | **spread** | verb · akademik | yaymak, yayılmak | spread rapidly — hızla yayılmak<br>spread across — ...e yayılmak | The news spread across the country.<br>*Haber ülkeye yayıldı.* |  | |
-| ☐ | yds-0338 | **plague** | noun · akademik | veba, salgın | an outbreak of plague — veba salgını<br>the plague — veba | The plague killed a large part of the population.<br>*Veba nüfusun büyük bir bölümünü öldürdü.* |  | |
+| ☐ | yds-0336 | **religion** | noun · temel | din | world religions — dünya dinleri<br>freedom of religion — din özgürlüğü | People of different religions live together in the city.<br>*Kentte farklı dinlerden insanlar birlikte yaşıyor.* |  | |
+| ☐ | yds-0337 | **spread** | verb · temel | yaymak, yayılmak | spread rapidly — hızla yayılmak<br>spread across — ...e yayılmak | The news spread across the country.<br>*Haber ülkeye yayıldı.* |  | |
+| ☐ | yds-0338 | **plague** | noun · alan | veba, salgın | an outbreak of plague — veba salgını<br>the plague — veba | The plague killed a large part of the population.<br>*Veba nüfusun büyük bir bölümünü öldürdü.* |  | |
 | ☐ | yds-0339 | **transmit** | verb · akademik | bulaştırmak, iletmek | transmit a disease — hastalık bulaştırmak<br>transmit information — bilgi iletmek | Some diseases are transmitted by insects.<br>*Bazı hastalıklar böceklerle bulaşır.* | pass on | |
-| ☐ | yds-0340 | **sea** | noun · akademik | deniz | by sea — deniz yoluyla<br>sea routes — deniz yolları | Most goods are now transported by sea.<br>*Malların çoğu artık deniz yoluyla taşınıyor.* |  | |
+| ☐ | yds-0340 | **sea** | noun · temel | deniz | by sea — deniz yoluyla<br>sea routes — deniz yolları | Most goods are now transported by sea.<br>*Malların çoğu artık deniz yoluyla taşınıyor.* |  | |
 | ☐ | yds-0341 | **artificial** | adjective · akademik | yapay | artificial light — yapay ışık<br>artificial intelligence — yapay zekâ | Artificial light has changed the way we live.<br>*Yapay ışık yaşam biçimimizi değiştirdi.* | man-made | |
 | ☐ | yds-0342 | **star** | noun · temel | yıldız | see the stars — yıldızları görmek<br>a bright star — parlak bir yıldız | On a clear night you can see thousands of stars.<br>*Açık bir gecede binlerce yıldız görebilirsiniz.* |  | |
-| ☐ | yds-0343 | **visible** | adjective · akademik | görünür | clearly visible — açıkça görünen<br>visible from — ...den görünen | The mountain is visible from the city.<br>*Dağ kentten görünüyor.* |  | |
-| ☐ | yds-0344 | **glow** | noun · akademik | parıltı, ışıltı | the glow of the city — kentin ışıltısı<br>a warm glow — sıcak bir parıltı | The glow of the city lights could be seen from far away.<br>*Kent ışıklarının parıltısı çok uzaktan görülebiliyordu.* |  | |
+| ☐ | yds-0343 | **visible** | adjective · temel | görünür | clearly visible — açıkça görünen<br>visible from — ...den görünen | The mountain is visible from the city.<br>*Dağ kentten görünüyor.* |  | |
+| ☐ | yds-0344 | **glow** | noun · temel | parıltı, ışıltı | the glow of the city — kentin ışıltısı<br>a warm glow — sıcak bir parıltı | The glow of the city lights could be seen from far away.<br>*Kent ışıklarının parıltısı çok uzaktan görülebiliyordu.* |  | |
 | ☐ | yds-0345 | **rhythm** | noun · akademik | ritim, düzen | daily rhythm — günlük ritim<br>the rhythm of life — yaşamın ritmi | Shift work affects the body's natural rhythm.<br>*Vardiyalı çalışma vücudun doğal ritmini etkiler.* |  | |
 | ☐ | yds-0346 | **nocturnal** | adjective · alan | gece etkin, gececil | nocturnal animals — gececil hayvanlar<br>nocturnal habits — gece alışkanlıkları | Owls are nocturnal birds.<br>*Baykuşlar gececil kuşlardır.* |  | |
 | ☐ | yds-0347 | **navigate** | verb · akademik | yön bulmak, yolunu bulmak | navigate by the stars — yıldızlara bakarak yön bulmak<br>navigate the system — sistemde yolunu bulmak | Some birds navigate using the Earth's magnetic field.<br>*Bazı kuşlar Dünya'nın manyetik alanını kullanarak yön bulur.* |  | |
 | ☐ | yds-0348 | **hatch** | verb · akademik | yumurtadan çıkmak | newly hatched — yeni yumurtadan çıkmış<br>eggs hatch — yumurtalar açılır | The eggs hatch after about three weeks.<br>*Yumurtalar yaklaşık üç hafta sonra açılır.* |  | |
 | ☐ | yds-0349 | **confuse** | verb · akademik | şaşırtmak, karıştırmak | confuse A with B — A'yı B ile karıştırmak<br>be confused by — ...e şaşırmak | Bright lights can confuse migrating birds.<br>*Parlak ışıklar göç eden kuşları şaşırtabilir.* |  | |
 | ☐ | yds-0350 | **direct** | verb · akademik | yöneltmek, yönlendirmek | direct light downwards — ışığı aşağı yöneltmek<br>direct attention to — dikkati ...e yöneltmek | Street lamps should direct light towards the ground.<br>*Sokak lambaları ışığı yere doğru yöneltmelidir.* |  | |
-| ☐ | yds-0351 | **downwards** | adverb · akademik | aşağı doğru | point downwards — aşağıyı göstermek<br>move downwards — aşağı inmek | The path slopes downwards to the river.<br>*Patika nehre doğru aşağı iner.* |  | |
+| ☐ | yds-0351 | **downwards** | adverb · temel | aşağı doğru | point downwards — aşağıyı göstermek<br>move downwards — aşağı inmek | The path slopes downwards to the river.<br>*Patika nehre doğru aşağı iner.* |  | |
 | ☐ | yds-0352 | **dim** | verb · akademik | kısmak, loşlaştırmak | dim the lights — ışıkları kısmak<br>dimmed lights — kısılmış ışıklar | Please dim the lights during the film.<br>*Lütfen film sırasında ışıkları kısın.* |  | |
-| ☐ | yds-0353 | **switch off** | verb · akademik | kapatmak | switch off the lights — ışıkları kapatmak<br>switch off at night — gece kapatmak | Remember to switch off your computer.<br>*Bilgisayarınızı kapatmayı unutmayın.* | turn off | |
+| ☐ | yds-0353 | **switch off** | verb · temel | kapatmak | switch off the lights — ışıkları kapatmak<br>switch off at night — gece kapatmak | Remember to switch off your computer.<br>*Bilgisayarınızı kapatmayı unutmayın.* | turn off | |
 | ☐ | yds-0354 | **unnecessary** | adjective · akademik | gereksiz | unnecessary costs — gereksiz masraflar<br>completely unnecessary — tamamen gereksiz | We should avoid unnecessary travel.<br>*Gereksiz yolculuklardan kaçınmalıyız.* |  | |
 | ☐ | yds-0355 | **octopus** | noun · temel | ahtapot | an octopus's arms — bir ahtapotun kolları<br>octopus species — ahtapot türleri | An octopus has eight arms.<br>*Bir ahtapotun sekiz kolu vardır.* |  | |
-| ☐ | yds-0356 | **intelligent** | adjective · akademik | zeki | highly intelligent — son derece zeki<br>intelligent behaviour — zekice davranış | Dolphins are intelligent animals.<br>*Yunuslar zeki hayvanlardır.* | clever | |
-| ☐ | yds-0357 | **invertebrate** | noun · akademik | omurgasız | marine invertebrates — deniz omurgasızları<br>insects and other invertebrates — böcekler ve diğer omurgasızlar | Insects are the largest group of invertebrates.<br>*Böcekler omurgasızların en büyük grubudur.* |  | |
-| ☐ | yds-0358 | **solve** | verb · akademik | çözmek | solve a problem — bir sorunu çözmek<br>solve a puzzle — bir bulmaca çözmek | The children solved the puzzle quickly.<br>*Çocuklar bulmacayı hızla çözdü.* |  | |
-| ☐ | yds-0359 | **puzzle** | noun · akademik | bulmaca, muamma | solve a puzzle — bulmaca çözmek<br>remain a puzzle — muamma olarak kalmak | Why the animals left remains a puzzle.<br>*Hayvanların neden gittiği bir muamma olarak kalıyor.* | mystery | |
+| ☐ | yds-0356 | **intelligent** | adjective · temel | zeki | highly intelligent — son derece zeki<br>intelligent behaviour — zekice davranış | Dolphins are intelligent animals.<br>*Yunuslar zeki hayvanlardır.* | clever | |
+| ☐ | yds-0357 | **invertebrate** | noun · alan | omurgasız | marine invertebrates — deniz omurgasızları<br>insects and other invertebrates — böcekler ve diğer omurgasızlar | Insects are the largest group of invertebrates.<br>*Böcekler omurgasızların en büyük grubudur.* |  | |
+| ☐ | yds-0358 | **solve** | verb · temel | çözmek | solve a problem — bir sorunu çözmek<br>solve a puzzle — bir bulmaca çözmek | The children solved the puzzle quickly.<br>*Çocuklar bulmacayı hızla çözdü.* |  | |
+| ☐ | yds-0359 | **puzzle** | noun · temel | bulmaca, muamma | solve a puzzle — bulmaca çözmek<br>remain a puzzle — muamma olarak kalmak | Why the animals left remains a puzzle.<br>*Hayvanların neden gittiği bir muamma olarak kalıyor.* | mystery | |
 | ☐ | yds-0360 | **lid** | noun · temel | kapak | the lid of a jar — kavanoz kapağı<br>lift the lid — kapağı kaldırmak | He could not open the lid of the jar.<br>*Kavanozun kapağını açamadı.* |  | |
 | ☐ | yds-0361 | **jar** | noun · temel | kavanoz | a glass jar — cam kavanoz<br>a jar of honey — bir kavanoz bal | She keeps sugar in a glass jar.<br>*Şekeri cam bir kavanozda saklıyor.* |  | |
-| ☐ | yds-0362 | **escape** | verb · akademik | kaçmak, kurtulmak | escape from — ...den kaçmak<br>narrowly escape — kıl payı kurtulmak | Two prisoners escaped last night.<br>*Dün gece iki mahkûm kaçtı.* | flee | |
-| ☐ | yds-0363 | **tank** | noun · akademik | tank, akvaryum | fish tank — akvaryum<br>water tank — su deposu | There are tropical fish in the tank.<br>*Akvaryumda tropik balıklar var.* |  | |
+| ☐ | yds-0362 | **escape** | verb · temel | kaçmak, kurtulmak | escape from — ...den kaçmak<br>narrowly escape — kıl payı kurtulmak | Two prisoners escaped last night.<br>*Dün gece iki mahkûm kaçtı.* | flee | |
+| ☐ | yds-0363 | **tank** | noun · temel | tank, akvaryum | fish tank — akvaryum<br>water tank — su deposu | There are tropical fish in the tank.<br>*Akvaryumda tropik balıklar var.* |  | |
 | ☐ | yds-0364 | **recognise** | verb · akademik | tanımak | recognise faces — yüzleri tanımak<br>instantly recognise — hemen tanımak | Babies quickly learn to recognise their mother's voice.<br>*Bebekler annelerinin sesini tanımayı hızla öğrenir.* |  | |
 | ☐ | yds-0365 | **individual** | adjective · akademik | bireysel, tek tek | individual needs — bireysel ihtiyaçlar<br>individual humans — tek tek insanlar | Teachers try to meet the individual needs of each student.<br>*Öğretmenler her öğrencinin bireysel ihtiyaçlarını karşılamaya çalışır.* |  | |
-| ☐ | yds-0366 | **neuron** | noun · akademik | nöron, sinir hücresi | brain neurons — beyin nöronları<br>a network of neurons — bir nöron ağı | The human brain contains billions of neurons.<br>*İnsan beyni milyarlarca nöron içerir.* |  | |
-| ☐ | yds-0367 | **arm** | noun · akademik | kol | raise an arm — kol kaldırmak<br>arms and legs — kollar ve bacaklar | He broke his arm playing football.<br>*Futbol oynarken kolunu kırdı.* |  | |
+| ☐ | yds-0366 | **neuron** | noun · alan | nöron, sinir hücresi | brain neurons — beyin nöronları<br>a network of neurons — bir nöron ağı | The human brain contains billions of neurons.<br>*İnsan beyni milyarlarca nöron içerir.* |  | |
+| ☐ | yds-0367 | **arm** | noun · temel | kol | raise an arm — kol kaldırmak<br>arms and legs — kollar ve bacaklar | He broke his arm playing football.<br>*Futbol oynarken kolunu kırdı.* |  | |
 | ☐ | yds-0368 | **evolve** | verb · akademik | evrimleşmek, gelişmek | evolve over time — zamanla evrimleşmek<br>evolve from — ...den evrimleşmek | Birds evolved from small dinosaurs.<br>*Kuşlar küçük dinozorlardan evrimleşti.* | develop | |
 | ☐ | yds-0369 | **separately** | adverb · akademik | ayrı ayrı, bağımsız olarak | treat separately — ayrı ayrı ele almak<br>evolve separately — ayrı evrimleşmek | The two problems should be considered separately.<br>*İki sorun ayrı ayrı ele alınmalıdır.* | independently | |
-| ☐ | yds-0370 | **fiction** | noun · akademik | kurgu, roman ve öykü | read fiction — kurgu okumak<br>science fiction — bilimkurgu | She prefers fiction to history books.<br>*Kurguyu tarih kitaplarına tercih ediyor.* |  | |
+| ☐ | yds-0370 | **fiction** | noun · temel | kurgu, roman ve öykü | read fiction — kurgu okumak<br>science fiction — bilimkurgu | She prefers fiction to history books.<br>*Kurguyu tarih kitaplarına tercih ediyor.* |  | |
 | ☐ | yds-0371 | **empathy** | noun · akademik | empati, duygudaşlık | show empathy — empati göstermek<br>lack of empathy — empati eksikliği | Good doctors show empathy towards their patients.<br>*İyi doktorlar hastalarına empati gösterir.* |  | |
-| ☐ | yds-0372 | **character** | noun · akademik | karakter, kişi | the main character — ana karakter<br>a strong character — güçlü bir kişilik | The main character of the novel is a young teacher.<br>*Romanın ana karakteri genç bir öğretmen.* |  | |
-| ☐ | yds-0373 | **imagine** | verb · akademik | hayal etmek, düşünmek | imagine that — ...i düşünmek<br>hard to imagine — hayal etmesi zor | Imagine a world without cars.<br>*Arabasız bir dünya hayal edin.* |  | |
-| ☐ | yds-0374 | **novel** | noun · akademik | roman | a historical novel — tarihî bir roman<br>write a novel — roman yazmak | The novel has been translated into twenty languages.<br>*Roman yirmi dile çevrildi.* |  | |
-| ☐ | yds-0375 | **regularly** | adverb · akademik | düzenli olarak | exercise regularly — düzenli egzersiz yapmak<br>regularly update — düzenli olarak güncellemek | She reads the newspaper regularly.<br>*Gazeteyi düzenli olarak okur.* |  | |
+| ☐ | yds-0372 | **character** | noun · temel | karakter, kişi | the main character — ana karakter<br>a strong character — güçlü bir kişilik | The main character of the novel is a young teacher.<br>*Romanın ana karakteri genç bir öğretmen.* |  | |
+| ☐ | yds-0373 | **imagine** | verb · temel | hayal etmek, düşünmek | imagine that — ...i düşünmek<br>hard to imagine — hayal etmesi zor | Imagine a world without cars.<br>*Arabasız bir dünya hayal edin.* |  | |
+| ☐ | yds-0374 | **novel** | noun · temel | roman | a historical novel — tarihî bir roman<br>write a novel — roman yazmak | The novel has been translated into twenty languages.<br>*Roman yirmi dile çevrildi.* |  | |
+| ☐ | yds-0375 | **regularly** | adverb · temel | düzenli olarak | exercise regularly — düzenli egzersiz yapmak<br>regularly update — düzenli olarak güncellemek | She reads the newspaper regularly.<br>*Gazeteyi düzenli olarak okur.* |  | |
 | ☐ | yds-0376 | **score** | verb · akademik | puan almak | score highly — yüksek puan almak<br>score well on a test — bir testte iyi puan almak | Students who read more score higher in tests.<br>*Daha çok okuyan öğrenciler testlerde daha yüksek puan alır.* |  | |
-| ☐ | yds-0377 | **emotion** | noun · akademik | duygu | express emotions — duyguları ifade etmek<br>strong emotions — güçlü duygular | Music can express emotions that words cannot.<br>*Müzik kelimelerin ifade edemediği duyguları ifade edebilir.* | feeling | |
+| ☐ | yds-0377 | **emotion** | noun · temel | duygu | express emotions — duyguları ifade etmek<br>strong emotions — güçlü duygular | Music can express emotions that words cannot.<br>*Müzik kelimelerin ifade edemediği duyguları ifade edebilir.* | feeling | |
 | ☐ | yds-0378 | **causal** | adjective · akademik | nedensel | a causal link — nedensel bir bağ<br>causal relationship — nedensellik ilişkisi | There is no clear causal link between the two.<br>*İkisi arasında açık bir nedensel bağ yok.* |  | |
-| ☐ | yds-0379 | **curious** | adjective · akademik | meraklı | curious about — ...i merak eden<br>naturally curious — doğal olarak meraklı | Children are naturally curious.<br>*Çocuklar doğal olarak meraklıdır.* |  | |
-| ☐ | yds-0380 | **experiment** | noun · akademik | deney | carry out an experiment — deney yapmak<br>laboratory experiment — laboratuvar deneyi | The results of the experiment were surprising.<br>*Deneyin sonuçları şaşırtıcıydı.* |  | |
+| ☐ | yds-0379 | **curious** | adjective · temel | meraklı | curious about — ...i merak eden<br>naturally curious — doğal olarak meraklı | Children are naturally curious.<br>*Çocuklar doğal olarak meraklıdır.* |  | |
+| ☐ | yds-0380 | **experiment** | noun · temel | deney | carry out an experiment — deney yapmak<br>laboratory experiment — laboratuvar deneyi | The results of the experiment were surprising.<br>*Deneyin sonuçları şaşırtıcıydı.* |  | |
 | ☐ | yds-0381 | **modest** | adjective · akademik | sınırlı, mütevazı | a modest effect — sınırlı bir etki<br>modest improvements — küçük iyileşmeler | The policy produced only modest results.<br>*Politika yalnızca sınırlı sonuçlar verdi.* |  | |
 | ☐ | yds-0382 | **inconsistent** | adjective · akademik | tutarsız | inconsistent results — tutarsız sonuçlar<br>inconsistent with — ...ile çelişen | The witness gave inconsistent answers.<br>*Tanık tutarsız yanıtlar verdi.* |  | |
 | ☐ | yds-0383 | **perspective** | noun · akademik | bakış açısı | from a different perspective — farklı bir bakış açısından<br>a new perspective — yeni bir bakış açısı | Travel gives you a new perspective on life.<br>*Seyahat size yaşama yeni bir bakış açısı kazandırır.* | viewpoint | |
 | ☐ | yds-0384 | **electric** | adjective · temel | elektrikli | electric cars — elektrikli arabalar<br>electric power — elektrik gücü | Electric cars are becoming cheaper.<br>*Elektrikli arabalar ucuzluyor.* |  | |
-| ☐ | yds-0385 | **vehicle** | noun · akademik | araç, taşıt | motor vehicles — motorlu taşıtlar<br>electric vehicle — elektrikli araç | The number of vehicles on the roads has increased.<br>*Yollardaki araç sayısı arttı.* |  | |
-| ☐ | yds-0386 | **emission** | noun · akademik | salım, emisyon | carbon emissions — karbon salımları<br>reduce emissions — salımları azaltmak | Factories must reduce their emissions.<br>*Fabrikalar salımlarını azaltmalıdır.* |  | |
+| ☐ | yds-0385 | **vehicle** | noun · temel | araç, taşıt | motor vehicles — motorlu taşıtlar<br>electric vehicle — elektrikli araç | The number of vehicles on the roads has increased.<br>*Yollardaki araç sayısı arttı.* |  | |
+| ☐ | yds-0386 | **emission** | noun · alan | salım, emisyon | carbon emissions — karbon salımları<br>reduce emissions — salımları azaltmak | Factories must reduce their emissions.<br>*Fabrikalar salımlarını azaltmalıdır.* |  | |
 | ☐ | yds-0387 | **battery** | noun · temel | pil, batarya | a rechargeable battery — şarj edilebilir pil<br>battery life — pil ömrü | My phone battery runs out quickly.<br>*Telefonumun pili çabuk bitiyor.* |  | |
-| ☐ | yds-0388 | **mineral** | noun · akademik | mineral, maden | rare minerals — nadir mineraller<br>mineral resources — maden kaynakları | The region is rich in minerals.<br>*Bölge madenler bakımından zengin.* |  | |
-| ☐ | yds-0389 | **mining** | noun · akademik | madencilik | coal mining — kömür madenciliği<br>mining industry — madencilik sektörü | Mining can damage the environment.<br>*Madencilik çevreye zarar verebilir.* |  | |
+| ☐ | yds-0388 | **mineral** | noun · alan | mineral, maden | rare minerals — nadir mineraller<br>mineral resources — maden kaynakları | The region is rich in minerals.<br>*Bölge madenler bakımından zengin.* |  | |
+| ☐ | yds-0389 | **mining** | noun · temel | madencilik | coal mining — kömür madenciliği<br>mining industry — madencilik sektörü | Mining can damage the environment.<br>*Madencilik çevreye zarar verebilir.* |  | |
 | ☐ | yds-0390 | **environmental** | adjective · akademik | çevresel | environmental damage — çevresel zarar<br>environmental protection — çevre koruma | The project will have serious environmental effects.<br>*Projenin ciddi çevresel etkileri olacak.* |  | |
 | ☐ | yds-0391 | **labour** | noun · akademik | emek, işçilik | child labour — çocuk işçiliği<br>cheap labour — ucuz işgücü | The company was accused of using child labour.<br>*Şirket çocuk işçi çalıştırmakla suçlandı.* |  | |
-| ☐ | yds-0392 | **lifetime** | noun · akademik | ömür, yaşam süresi | over its lifetime — ömrü boyunca<br>in a lifetime — bir ömürde | Over its lifetime, the car will travel thousands of kilometres.<br>*Araba ömrü boyunca binlerce kilometre yol yapacak.* |  | |
-| ☐ | yds-0393 | **generally** | adverb · akademik | genellikle, genel olarak | generally accepted — genel kabul görmüş<br>generally speaking — genel olarak konuşursak | It is generally accepted that smoking is harmful.<br>*Sigaranın zararlı olduğu genel kabul görmüştür.* | usually | |
-| ☐ | yds-0394 | **coal** | noun · akademik | kömür | burn coal — kömür yakmak<br>coal power station — kömürlü santral | Many countries still burn coal for electricity.<br>*Birçok ülke elektrik için hâlâ kömür yakıyor.* |  | |
-| ☐ | yds-0395 | **electricity** | noun · akademik | elektrik | generate electricity — elektrik üretmek<br>electricity bills — elektrik faturaları | Solar panels produce electricity from sunlight.<br>*Güneş panelleri güneş ışığından elektrik üretir.* |  | |
-| ☐ | yds-0396 | **recycling** | noun · akademik | geri dönüşüm | recycling bins — geri dönüşüm kutuları<br>battery recycling — pil geri dönüşümü | Recycling reduces the amount of waste.<br>*Geri dönüşüm atık miktarını azaltır.* |  | |
-| ☐ | yds-0397 | **glacier** | noun · akademik | buzul | melting glaciers — eriyen buzullar<br>mountain glaciers — dağ buzulları | The glacier has shrunk over the past century.<br>*Buzul son yüzyılda küçüldü.* |  | |
-| ☐ | yds-0398 | **melt** | verb · akademik | erimek, eritmek | melt quickly — hızla erimek<br>melting ice — eriyen buz | Snow melts in spring.<br>*Kar ilkbaharda erir.* |  | |
+| ☐ | yds-0392 | **lifetime** | noun · temel | ömür, yaşam süresi | over its lifetime — ömrü boyunca<br>in a lifetime — bir ömürde | Over its lifetime, the car will travel thousands of kilometres.<br>*Araba ömrü boyunca binlerce kilometre yol yapacak.* |  | |
+| ☐ | yds-0393 | **generally** | adverb · temel | genellikle, genel olarak | generally accepted — genel kabul görmüş<br>generally speaking — genel olarak konuşursak | It is generally accepted that smoking is harmful.<br>*Sigaranın zararlı olduğu genel kabul görmüştür.* | usually | |
+| ☐ | yds-0394 | **coal** | noun · temel | kömür | burn coal — kömür yakmak<br>coal power station — kömürlü santral | Many countries still burn coal for electricity.<br>*Birçok ülke elektrik için hâlâ kömür yakıyor.* |  | |
+| ☐ | yds-0395 | **electricity** | noun · temel | elektrik | generate electricity — elektrik üretmek<br>electricity bills — elektrik faturaları | Solar panels produce electricity from sunlight.<br>*Güneş panelleri güneş ışığından elektrik üretir.* |  | |
+| ☐ | yds-0396 | **recycling** | noun · temel | geri dönüşüm | recycling bins — geri dönüşüm kutuları<br>battery recycling — pil geri dönüşümü | Recycling reduces the amount of waste.<br>*Geri dönüşüm atık miktarını azaltır.* |  | |
+| ☐ | yds-0397 | **glacier** | noun · alan | buzul | melting glaciers — eriyen buzullar<br>mountain glaciers — dağ buzulları | The glacier has shrunk over the past century.<br>*Buzul son yüzyılda küçüldü.* |  | |
+| ☐ | yds-0398 | **melt** | verb · temel | erimek, eritmek | melt quickly — hızla erimek<br>melting ice — eriyen buz | Snow melts in spring.<br>*Kar ilkbaharda erir.* |  | |
 | ☐ | yds-0399 | **accelerate** | verb · akademik | hızlanmak, hızlandırmak | accelerate growth — büyümeyi hızlandırmak<br>accelerating change — hızlanan değişim | The process has accelerated in recent years.<br>*Süreç son yıllarda hızlandı.* | speed up | |
-| ☐ | yds-0400 | **supply** | noun · akademik | arz, kaynak | water supply — su kaynağı<br>in short supply — kıt | The city's water supply comes from the mountains.<br>*Kentin su kaynağı dağlardan geliyor.* |  | |
-| ☐ | yds-0401 | **rely on** | verb · akademik | ...e dayanmak, ...e güvenmek | rely on rivers — nehirlere dayanmak<br>heavily rely on — büyük ölçüde ...e bağlı olmak | Millions of people rely on rivers for drinking water.<br>*Milyonlarca insan içme suyu için nehirlere dayanıyor.* | depend on | |
-| ☐ | yds-0402 | **dry season** | noun · akademik | kurak mevsim | during the dry season — kurak mevsimde<br>a long dry season — uzun bir kurak mevsim | Rivers become shallow in the dry season.<br>*Kurak mevsimde nehirler sığlaşır.* |  | |
+| ☐ | yds-0400 | **supply** | noun · temel | arz, kaynak | water supply — su kaynağı<br>in short supply — kıt | The city's water supply comes from the mountains.<br>*Kentin su kaynağı dağlardan geliyor.* |  | |
+| ☐ | yds-0401 | **depend on** | verb · akademik | ...e bağlı olmak, ...e dayanmak | depend heavily on — büyük ölçüde ...e bağlı olmak<br>it depends on — ...e bağlıdır | Millions of people depend on rivers for drinking water.<br>*Milyonlarca insan içme suyu için nehirlere bağımlıdır.* | rely on | |
+| ☐ | yds-0402 | **dry season** | noun · temel | kurak mevsim | during the dry season — kurak mevsimde<br>a long dry season — uzun bir kurak mevsim | Rivers become shallow in the dry season.<br>*Kurak mevsimde nehirler sığlaşır.* |  | |
 | ☐ | yds-0403 | **short term** | noun · akademik | kısa vade | in the short term — kısa vadede<br>over the short term — kısa vadede | In the short term, prices may rise.<br>*Kısa vadede fiyatlar artabilir.* |  | |
-| ☐ | yds-0404 | **flood** | noun · akademik | sel, taşkın | flash flood — ani sel<br>flood risk — sel riski | The flood destroyed hundreds of homes.<br>*Sel yüzlerce evi yıktı.* |  | |
+| ☐ | yds-0404 | **flood** | noun · temel | sel, taşkın | flash flood — ani sel<br>flood risk — sel riski | The flood destroyed hundreds of homes.<br>*Sel yüzlerce evi yıktı.* |  | |
 | ☐ | yds-0405 | **shortage** | noun · akademik | kıtlık, eksiklik | water shortage — su kıtlığı<br>a shortage of — ...eksikliği | There is a shortage of doctors in rural areas.<br>*Kırsal bölgelerde doktor eksikliği var.* | lack | |
-| ☐ | yds-0406 | **sea level** | noun · akademik | deniz seviyesi | above sea level — deniz seviyesinin üstünde<br>rising sea levels — yükselen deniz seviyeleri | The town is two hundred metres above sea level.<br>*Kasaba deniz seviyesinden iki yüz metre yüksekte.* |  | |
+| ☐ | yds-0406 | **sea level** | noun · temel | deniz seviyesi | above sea level — deniz seviyesinin üstünde<br>rising sea levels — yükselen deniz seviyeleri | The town is two hundred metres above sea level.<br>*Kasaba deniz seviyesinden iki yüz metre yüksekte.* |  | |
 | ☐ | yds-0407 | **contribute** | verb · akademik | katkıda bulunmak | contribute to — ...e katkıda bulunmak<br>contribute significantly — önemli katkı sağlamak | Many factors contributed to the crisis.<br>*Krize birçok etken katkıda bulundu.* |  | |
 | ☐ | yds-0408 | **irreversible** | adjective · akademik | geri dönülmez | irreversible damage — geri dönülmez zarar<br>an irreversible process — geri dönülmez bir süreç | Some changes to the climate may be irreversible.<br>*İklimdeki bazı değişiklikler geri dönülmez olabilir.* |  | |
 | ☐ | yds-0409 | **emit** | verb · akademik | salmak, yaymak | emit gases — gaz salmak<br>emit light — ışık yaymak | Cars emit carbon dioxide.<br>*Arabalar karbondioksit salar.* | release | |
-| ☐ | yds-0410 | **plan** | verb · akademik | planlamak | plan ahead — önceden planlamak<br>plan for the future — geleceği planlamak | Cities must plan for hotter summers.<br>*Kentler daha sıcak yazlara göre plan yapmalıdır.* |  | |
-| ☐ | yds-0411 | **festival** | noun · akademik | festival, şenlik | a religious festival — dinî bir bayram<br>music festival — müzik festivali | The festival attracts visitors from all over the world.<br>*Festival dünyanın her yerinden ziyaretçi çekiyor.* |  | |
+| ☐ | yds-0410 | **plan** | verb · temel | planlamak | plan ahead — önceden planlamak<br>plan for the future — geleceği planlamak | Cities must plan for hotter summers.<br>*Kentler daha sıcak yazlara göre plan yapmalıdır.* |  | |
+| ☐ | yds-0411 | **festival** | noun · temel | festival, şenlik | a religious festival — dinî bir bayram<br>music festival — müzik festivali | The festival attracts visitors from all over the world.<br>*Festival dünyanın her yerinden ziyaretçi çekiyor.* |  | |
 | ☐ | yds-0412 | **honour** | verb · akademik | onurlandırmak | honour the gods — tanrıları onurlandırmak<br>be honoured — onurlandırılmak | The city honoured the soldiers with a monument.<br>*Kent askerleri bir anıtla onurlandırdı.* |  | |
-| ☐ | yds-0413 | **athlete** | noun · akademik | sporcu, atlet | professional athletes — profesyonel sporcular<br>a top athlete — üst düzey bir sporcu | The athletes trained for years.<br>*Sporcular yıllarca antrenman yaptı.* |  | |
-| ☐ | yds-0414 | **compete** | verb · akademik | yarışmak, rekabet etmek | compete for — ...için yarışmak<br>compete with — ...ile rekabet etmek | Athletes from many countries compete in the games.<br>*Birçok ülkeden sporcu oyunlarda yarışır.* |  | |
+| ☐ | yds-0413 | **athlete** | noun · temel | sporcu, atlet | professional athletes — profesyonel sporcular<br>a top athlete — üst düzey bir sporcu | The athletes trained for years.<br>*Sporcular yıllarca antrenman yaptı.* |  | |
+| ☐ | yds-0414 | **compete** | verb · temel | yarışmak, rekabet etmek | compete for — ...için yarışmak<br>compete with — ...ile rekabet etmek | Athletes from many countries compete in the games.<br>*Birçok ülkeden sporcu oyunlarda yarışır.* |  | |
 | ☐ | yds-0415 | **race** | noun · temel | yarış, koşu | a running race — koşu yarışı<br>win a race — yarış kazanmak | She won the race easily.<br>*Yarışı kolayca kazandı.* |  | |
 | ☐ | yds-0416 | **wrestling** | noun · akademik | güreş | oil wrestling — yağlı güreş<br>a wrestling match — güreş müsabakası | Wrestling has a long history in Turkey.<br>*Güreşin Türkiye'de uzun bir tarihi var.* |  | |
-| ☐ | yds-0417 | **chariot** | noun · akademik | savaş arabası, at arabası | chariot racing — araba yarışı<br>a horse-drawn chariot — at çekili araba | Chariot racing was very dangerous.<br>*Araba yarışları çok tehlikeliydi.* |  | |
+| ☐ | yds-0417 | **chariot** | noun · alan | savaş arabası, at arabası | chariot racing — araba yarışı<br>a horse-drawn chariot — at çekili araba | Chariot racing was very dangerous.<br>*Araba yarışları çok tehlikeliydi.* |  | |
 | ☐ | yds-0418 | **truce** | noun · akademik | ateşkes | declare a truce — ateşkes ilan etmek<br>a temporary truce — geçici ateşkes | The two sides agreed to a truce.<br>*İki taraf ateşkeste anlaştı.* | ceasefire | |
-| ☐ | yds-0419 | **travel** | verb · akademik | seyahat etmek | travel safely — güvenle seyahat etmek<br>travel abroad — yurt dışına gitmek | Thousands of people travel to the city every summer.<br>*Her yaz binlerce kişi kente seyahat ediyor.* |  | |
-| ☐ | yds-0420 | **prize** | noun · akademik | ödül | win a prize — ödül kazanmak<br>first prize — birincilik ödülü | She won first prize in the competition.<br>*Yarışmada birincilik ödülünü kazandı.* | award | |
-| ☐ | yds-0421 | **wreath** | noun · akademik | çelenk | a laurel wreath — defne çelengi<br>lay a wreath — çelenk koymak | A wreath was placed on the monument.<br>*Anıta bir çelenk konuldu.* |  | |
-| ☐ | yds-0422 | **fame** | noun · akademik | ün, şöhret | achieve fame — ün kazanmak<br>fame and fortune — ün ve servet | The young singer quickly achieved fame.<br>*Genç şarkıcı kısa sürede ün kazandı.* |  | |
+| ☐ | yds-0419 | **travel** | verb · temel | seyahat etmek | travel safely — güvenle seyahat etmek<br>travel abroad — yurt dışına gitmek | Thousands of people travel to the city every summer.<br>*Her yaz binlerce kişi kente seyahat ediyor.* |  | |
+| ☐ | yds-0420 | **prize** | noun · temel | ödül | win a prize — ödül kazanmak<br>first prize — birincilik ödülü | She won first prize in the competition.<br>*Yarışmada birincilik ödülünü kazandı.* | award | |
+| ☐ | yds-0421 | **wreath** | noun · alan | çelenk | a laurel wreath — defne çelengi<br>lay a wreath — çelenk koymak | A wreath was placed on the monument.<br>*Anıta bir çelenk konuldu.* |  | |
+| ☐ | yds-0422 | **fame** | noun · temel | ün, şöhret | achieve fame — ün kazanmak<br>fame and fortune — ün ve servet | The young singer quickly achieved fame.<br>*Genç şarkıcı kısa sürede ün kazandı.* |  | |
 | ☐ | yds-0423 | **abolish** | verb · akademik | kaldırmak (yasa, uygulama) | abolish a law — bir yasayı kaldırmak<br>abolish slavery — köleliği kaldırmak | The government abolished the tax.<br>*Hükümet vergiyi kaldırdı.* | end | |
 | ☐ | yds-0424 | **revive** | verb · akademik | yeniden canlandırmak | revive a tradition — bir geleneği canlandırmak<br>revive interest — ilgiyi yeniden uyandırmak | The town has revived its old festival.<br>*Kasaba eski festivalini yeniden canlandırdı.* |  | |
-| ☐ | yds-0425 | **modern** | adjective · akademik | modern, çağdaş | modern society — modern toplum<br>modern times — yakın çağ | Modern medicine has extended life expectancy.<br>*Modern tıp yaşam beklentisini uzattı.* |  | |
+| ☐ | yds-0425 | **modern** | adjective · temel | modern, çağdaş | modern society — modern toplum<br>modern times — yakın çağ | Modern medicine has extended life expectancy.<br>*Modern tıp yaşam beklentisini uzattı.* |  | |
 | ☐ | yds-0426 | **participant** | noun · akademik | katılımcı | study participants — çalışma katılımcıları<br>an active participant — etkin bir katılımcı | Each participant completed a questionnaire.<br>*Her katılımcı bir anket doldurdu.* |  | |
 | ☐ | yds-0427 | **region** | noun · akademik | bölge | mountain regions — dağlık bölgeler<br>in the region of — yaklaşık | The region is famous for its olive oil.<br>*Bölge zeytinyağıyla ünlüdür.* | area | |
 | ☐ | yds-0428 | **plausible** | adjective · akademik | akla yatkın, inandırıcı | a plausible explanation — akla yatkın bir açıklama<br>sound plausible — inandırıcı görünmek | Her explanation sounded plausible.<br>*Açıklaması akla yatkın geliyordu.* | credible | |
@@ -128,7 +128,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0445 | **pursue** | verb · akademik | peşinden gitmek, sürdürmek | pursue a career — kariyer yapmak<br>pursue a goal — bir hedefin peşinden gitmek | She wants to pursue a career in medicine.<br>*Tıpta kariyer yapmak istiyor.* |  | |
 | ☐ | yds-0446 | **radical** | adjective · akademik | köklü, radikal | radical change — köklü değişim<br>a radical idea — radikal bir fikir | The system needs radical reform.<br>*Sistemin köklü bir reforma ihtiyacı var.* | fundamental | |
 | ☐ | yds-0447 | **random** | adjective · akademik | rastgele | at random — rastgele<br>a random sample — rastgele bir örneklem | The winners were chosen at random.<br>*Kazananlar rastgele seçildi.* |  | |
-| ☐ | yds-0448 | **rarely** | adverb · akademik | nadiren | rarely seen — nadiren görülen<br>very rarely — çok nadiren | He rarely talks about his childhood.<br>*Çocukluğundan nadiren söz eder.* | seldom | |
+| ☐ | yds-0448 | **rarely** | adverb · temel | nadiren | rarely seen — nadiren görülen<br>very rarely — çok nadiren | He rarely talks about his childhood.<br>*Çocukluğundan nadiren söz eder.* | seldom | |
 | ☐ | yds-0449 | **readily** | adverb · akademik | kolayca, hemen | readily available — kolayca bulunabilen<br>readily accept — hemen kabul etmek | Fresh fruit is readily available in the market.<br>*Pazarda taze meyve kolayca bulunuyor.* |  | |
 | ☐ | yds-0450 | **reluctant** | adjective · akademik | isteksiz, gönülsüz | reluctant to — ...meye isteksiz<br>a reluctant participant — gönülsüz bir katılımcı | Many people are reluctant to change their habits.<br>*Birçok kişi alışkanlıklarını değiştirmeye isteksiz.* | unwilling | |
 | ☐ | yds-0451 | **remarkable** | adjective · akademik | dikkate değer, olağanüstü | a remarkable achievement — olağanüstü bir başarı<br>remarkable progress — dikkate değer ilerleme | The country has made remarkable progress.<br>*Ülke dikkate değer bir ilerleme kaydetti.* | extraordinary | |
@@ -175,31 +175,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p017-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why sea travel was dangerous
+- A) how Chinese religions spread to Europe without any trade routes
 - B) the role of the Silk Road in spreading goods, ideas and disease ✅
-- C) how silk is produced
-- D) the history of Chinese religions
-- E) why trade always brings peace
+- C) why sea travel was more dangerous than the land routes to China
+- D) how silk was produced and traded by merchants in the Mediterranean
+- E) why the trade routes brought peace to every region they passed through
 
 Açıklama: Metin İpek Yolu'nun mal, fikir ve hastalık yayılmasındaki rolünü anlatır.
 
 **☐ yds-p017-q2 (cikarim)** It can be inferred from the passage that the Silk Road ___.
 
-- A) became more important after sea routes developed
-- B) was never used for ideas
-- C) had both positive and negative effects ✅
-- D) was safe from disease
-- E) carried only luxury goods
+- A) carried only silk and no other goods
+- B) was safe from the spread of disease
+- C) grew more important after sea routes developed
+- D) had both positive and negative effects ✅
+- E) was never used to exchange ideas
 
 Açıklama: Fikir ve teknoloji yayıldı, ama hastalık da yayıldı; hem olumlu hem olumsuz etkileri oldu.
 
 **☐ yds-p017-q3 (baglam)** The word 'transmitted' in the passage is closest in meaning to ___.
 
-- A) prevented
-- B) described
+- A) passed on ✅
+- B) discovered
 - C) cured
-- D) discovered
-- E) passed on ✅
+- D) described
+- E) prevented
 
 Açıklama: 'the plague... transmitted partly through trade' veba kısmen ticaret yoluyla bulaştı, aktarıldı demektir.
 
@@ -217,29 +217,29 @@ Açıklama: 'the plague... transmitted partly through trade' veba kısmen ticare
 
 **☐ yds-p018-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of astronomy
-- B) why birds avoid cities
-- C) how sea turtles find food
-- D) why cities need more street lights
-- E) the effects of artificial light on the night sky and animals ✅
+- A) the reasons why birds avoid cities with bright street lights
+- B) the effects of artificial light on the night sky and animals ✅
+- C) the way young sea turtles find food on beaches at night
+- D) the reasons why cities need more street lights for safety
+- E) the history of astronomy and the discovery of distant stars
 
 Açıklama: Metin yapay ışığın gece gökyüzü ve hayvanlar üzerindeki etkilerini anlatır.
 
 **☐ yds-p018-q2 (cikarim)** It can be inferred from the passage that baby sea turtles normally ___.
 
-- A) hatch far from beaches
-- B) stay on the beach for years
-- C) use street lamps to navigate
-- D) move towards the sea after hatching ✅
-- E) prefer bright lights
+- A) move towards the sea after hatching ✅
+- B) are attracted to the darkest places
+- C) use street lamps to find their way
+- D) hatch far away from any beaches
+- E) stay on the beach for several years
 
 Açıklama: Parlak ışıklarla şaşırıp denizden uzaklaşabilirler; normalde yumurtadan çıkınca denize doğru giderler.
 
 **☐ yds-p018-q3 (baglam)** The word 'disrupt' in the passage is closest in meaning to ___.
 
-- A) improve
+- A) disturb ✅
 - B) create
-- C) disturb ✅
+- C) improve
 - D) protect
 - E) measure
 
@@ -259,30 +259,30 @@ Açıklama: 'disrupt the natural rhythm' doğal ritmi bozmak demektir.
 
 **☐ yds-p019-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to keep an octopus as a pet
-- B) the history of laboratories
-- C) the intelligence of the octopus and why it interests scientists ✅
-- D) why octopuses are dangerous
-- E) how octopuses catch fish
+- A) the intelligence of the octopus and why it interests scientists ✅
+- B) how octopuses use their arms to catch fish in the deep sea
+- C) how octopuses can be kept successfully as pets at home
+- D) why octopuses are dangerous to the scientists who study them
+- E) why the octopus is closely related to humans and other mammals
 
 Açıklama: Metin ahtapotun zekâsını ve bilim insanlarının neden ilgisini çektiğini anlatır.
 
 **☐ yds-p019-q2 (cikarim)** It can be inferred from the passage that intelligence ___.
 
-- A) exists only in animals close to humans
-- B) is always located in the brain
-- C) can develop in very different kinds of animals ✅
-- D) cannot evolve more than once
-- E) is rare in sea animals
+- A) exists only in animals closely related to humans
+- B) can develop in very different kinds of animals ✅
+- C) is always located in the brain rather than the body
+- D) cannot evolve more than once in the history of life
+- E) is rare among animals that live in the sea
 
 Açıklama: Ahtapot zekâsı insanlarınkinden ayrı evrimleşti; zekâ çok farklı hayvanlarda gelişebilir.
 
 **☐ yds-p019-q3 (baglam)** The word 'separately' in the passage is closest in meaning to ___.
 
-- A) quickly
-- B) independently ✅
+- A) recently
+- B) quickly
 - C) partly
-- D) recently
+- D) independently ✅
 - E) together
 
 Açıklama: 'evolved separately' ayrı, bağımsız olarak evrimleşti demektir.
@@ -301,30 +301,30 @@ Açıklama: 'evolved separately' ayrı, bağımsız olarak evrimleşti demektir.
 
 **☐ yds-p020-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why people stop reading
-- B) how to write a short story
+- A) why reading novels is more useful for empathy than watching films
+- B) why people who read a lot of fiction are less curious about other people
 - C) whether reading fiction really makes people more understanding of others ✅
-- D) the history of the novel
-- E) why novels are better than films
+- D) the history of the novel and its influence on modern readers
+- E) how writers create characters whose feelings differ from their own
 
 Açıklama: Metin kurgu okumanın insanları gerçekten başkalarını daha iyi anlayan kişiler yapıp yapmadığını tartışır.
 
 **☐ yds-p020-q2 (cikarim)** It can be inferred from the passage that the link between reading and empathy ___.
 
-- A) has been proven by many experiments
-- B) may partly reflect the type of people who choose to read ✅
-- C) is caused only by curiosity
-- D) is stronger for short stories
-- E) does not exist at all
+- A) does not exist, according to most of the studies
+- B) has been clearly proven by many short-story experiments
+- C) is caused only by readers' curiosity about other people
+- D) is much stronger for short stories than for novels
+- E) may partly reflect the type of people who choose to read ✅
 
 Açıklama: Meraklı kişiler daha çok okumayı seçiyor olabilir; bağ kısmen okuyan insanların özelliğini yansıtabilir.
 
 **☐ yds-p020-q3 (baglam)** The word 'inconsistent' in the passage is closest in meaning to ___.
 
-- A) expected
-- B) strong
-- C) varying ✅
-- D) permanent
+- A) permanent
+- B) expected
+- C) strong
+- D) varying ✅
 - E) harmful
 
 Açıklama: 'modest and inconsistent effects' sınırlı ve birbirini tutmayan, değişken etkiler demektir.
@@ -342,73 +342,73 @@ Açıklama: 'modest and inconsistent effects' sınırlı ve birbirini tutmayan, 
 
 **☐ yds-p021-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of coal mining
-- B) why petrol cars are cleaner
-- C) how batteries are recycled
-- D) the environmental costs and benefits of electric cars ✅
-- E) why electric cars are expensive
+- A) the reasons why electric cars are more expensive to buy
+- B) the environmental costs and benefits of electric cars ✅
+- C) the reasons why petrol cars are cleaner over their lifetime
+- D) the way car batteries are recycled to reduce mining
+- E) the history of coal mining and its effects on workers
 
 Açıklama: Metin elektrikli arabaların çevresel maliyetlerini ve yararlarını anlatır.
 
 **☐ yds-p021-q2 (cikarim)** It can be inferred from the passage that an electric car is most beneficial for the environment in a country that ___.
 
-- A) does not recycle batteries
-- B) uses petrol for electricity
+- A) has a large number of mines for minerals
+- B) does not recycle the batteries of electric cars
 - C) produces electricity mainly from renewable sources ✅
-- D) has many mines
-- E) burns a lot of coal
+- D) burns large amounts of coal to make electricity
+- E) generates most of its electricity from petrol
 
 Açıklama: Avantaj yenilenebilir enerji kullanılan yerlerde önemlidir.
 
 **☐ yds-p021-q3 (baglam)** The word 'generally' in the passage is closest in meaning to ___.
 
 - A) rarely
-- B) in most cases ✅
-- C) recently
-- D) officially
-- E) never
+- B) officially
+- C) in most cases ✅
+- D) never
+- E) recently
 
 Açıklama: 'generally find' çoğu durumda bulur demektir.
 
 ### ☐ yds-p022 · Melting glaciers
 
-96 kelime · hedefler: glaciers (glacier), melting (melt), accelerated (accelerate), rely on (rely on), supply (supply), dry season (dry season), short term (short term), floods (flood), shortages (shortage), contributes (contribute), sea levels (sea level), irreversible (irreversible), emissions (emission), releasing (release), regions (region)
+96 kelime · hedefler: glaciers (glacier), melting (melt), accelerated (accelerate), depend on (depend on), supply (supply), dry season (dry season), short term (short term), floods (flood), shortages (shortage), contributes (contribute), sea levels (sea level), irreversible (irreversible), emissions (emission), releasing (release), regions (region)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Mountain glaciers around the world are melting, and in many regions the process has accelerated in recent decades. | Dünyanın dört bir yanındaki dağ buzulları eriyor ve birçok bölgede süreç son on yıllarda hızlandı. |
-| Glaciers act as natural water towers, storing snow in winter and releasing water in summer, so millions of people rely on them for their water supply, especially during the dry season. | Buzullar doğal su kuleleri gibi davranarak kışın karı depolar ve yazın suyu salar; bu yüzden milyonlarca insan, özellikle kurak mevsimde, su kaynakları için onlara dayanır. |
+| Glaciers act as natural water towers, storing snow in winter and releasing water in summer, so millions of people depend on them for their water supply, especially during the dry season. | Buzullar doğal su kuleleri gibi davranarak kışın karı depolar ve yazın suyu salar; bu yüzden milyonlarca insan, özellikle kurak mevsimde, su kaynakları için onlara bağımlıdır. |
 | In the short term, faster melting can increase the risk of floods, but in the long run it may lead to water shortages. | Kısa vadede daha hızlı erime sel riskini artırabilir, ancak uzun vadede su kıtlığına yol açabilir. |
 | Melting ice on land also contributes to rising sea levels. | Karadaki eriyen buz yükselen deniz seviyelerine de katkıda bulunur. |
 | Some of these changes are now irreversible, but reducing emissions can still slow them. | Bu değişikliklerin bir kısmı artık geri dönülmez, ancak salımları azaltmak onları hâlâ yavaşlatabilir. |
 
 **☐ yds-p022-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to store snow
-- B) how glaciers are formed
-- C) why melting glaciers are a problem for water supplies and sea levels ✅
-- D) why floods are becoming rare
-- E) the history of mountain climbing
+- A) how people in mountain regions store snow for use in the dry season
+- B) why melting glaciers are a problem for water supplies and sea levels ✅
+- C) how glaciers are formed and why they grow faster in recent decades
+- D) why floods have become less common in regions that depend on glaciers
+- E) why the melting of glaciers can no longer be slowed by any measure
 
 Açıklama: Metin eriyen buzulların su kaynakları ve deniz seviyeleri için neden sorun olduğunu anlatır.
 
 **☐ yds-p022-q2 (cikarim)** It can be inferred from the passage that once a glacier has largely disappeared, nearby rivers ___.
 
-- A) may carry less water in summer ✅
-- B) will flood every year
-- C) will freeze completely
-- D) will have more water than before
-- E) will no longer depend on rain
+- A) will flood every single year
+- B) will freeze over completely
+- C) will no longer depend on rain
+- D) may carry less water in summer ✅
+- E) will carry more water than before
 
 Açıklama: Buzullar yazın su salar; buzul kaybolunca yazın nehirlerde daha az su olabilir.
 
 **☐ yds-p022-q3 (baglam)** The word 'irreversible' in the passage is closest in meaning to ___.
 
-- A) surprising
-- B) temporary
+- A) impossible to undo ✅
+- B) unimportant
 - C) easy to prevent
-- D) unimportant
-- E) impossible to undo ✅
+- D) temporary
+- E) surprising
 
 Açıklama: 'now irreversible' artık geri döndürülemez demektir.
 
@@ -426,30 +426,30 @@ Açıklama: 'now irreversible' artık geri döndürülemez demektir.
 
 **☐ yds-p023-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why wrestling is dangerous
-- B) why the modern Olympics are better
-- C) how to train for a running race
-- D) the nature of the ancient Olympic Games and their later revival ✅
-- E) the history of Greek religion
+- A) the reasons why the modern Olympics are better than the ancient ones
+- B) the reasons why wrestling was banned at the ancient Olympic Games
+- C) the nature of the ancient Olympic Games and their later revival ✅
+- D) the way athletes trained for running races in ancient Greek cities
+- E) the history of Greek religion and the gods that people worshipped
 
 Açıklama: Metin antik Olimpiyat Oyunlarının niteliğini ve sonradan yeniden canlandırılmasını anlatır.
 
 **☐ yds-p023-q2 (cikarim)** It can be inferred from the passage that winning at the ancient games ___.
 
-- A) had no value for the athletes
-- B) was possible only for wrestlers
-- C) brought rewards beyond the official prize ✅
-- D) was rewarded with gold by the organisers
-- E) led to war between cities
+- A) was rewarded with gold by the organisers
+- B) had little value for the athletes themselves
+- C) was possible only for skilled wrestlers
+- D) often led to war between Greek cities
+- E) brought rewards beyond the official prize ✅
 
 Açıklama: Resmî ödül çelenkti ama kentler kazananları cömertçe ödüllendirirdi; resmî ödülün ötesinde kazançlar vardı.
 
 **☐ yds-p023-q3 (baglam)** The word 'truce' in the passage is closest in meaning to ___.
 
-- A) religious ceremony
-- B) journey
-- C) agreement to stop fighting ✅
-- D) competition
+- A) journey
+- B) competition
+- C) religious ceremony
+- D) agreement to stop fighting ✅
 - E) tax
 
 Açıklama: 'A truce was declared' ateşkes, yani savaşmayı durdurma anlaşması ilan edildi demektir.

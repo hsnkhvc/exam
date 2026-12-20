@@ -11,37 +11,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0176 | **substance** | noun · akademik | madde | a harmful substance — zararlı bir madde<br>chemical substances — kimyasal maddeler | The substance is dangerous if swallowed.<br>*Madde yutulursa tehlikelidir.* |  | |
 | ☐ | yds-0177 | **pill** | noun · temel | hap | sugar pill — şeker hapı<br>take a pill — hap almak | She takes a pill every morning.<br>*Her sabah bir hap alıyor.* | tablet | |
 | ☐ | yds-0178 | **genuine** | adjective · akademik | gerçek, sahici | a genuine improvement — gerçek bir iyileşme<br>genuine interest — içten ilgi | The painting turned out to be genuine.<br>*Tablonun gerçek olduğu ortaya çıktı.* | real, authentic | |
-| ☐ | yds-0179 | **symptom** | noun · akademik | belirti | common symptoms — yaygın belirtiler<br>relieve symptoms — belirtileri hafifletmek | Fever is a common symptom of infection.<br>*Ateş enfeksiyonun yaygın bir belirtisidir.* |  | |
+| ☐ | yds-0179 | **symptom** | noun · alan | belirti | common symptoms — yaygın belirtiler<br>relieve symptoms — belirtileri hafifletmek | A sore throat is often the first symptom of a cold.<br>*Boğaz ağrısı çoğu zaman soğuk algınlığının ilk belirtisidir.* |  | |
 | ☐ | yds-0180 | **expectation** | noun · akademik | beklenti | high expectations — yüksek beklentiler<br>meet expectations — beklentileri karşılamak | Parents often have high expectations of their children.<br>*Ebeveynlerin çoğu zaman çocuklarından yüksek beklentileri olur.* |  | |
 | ☐ | yds-0181 | **trigger** | verb · akademik | tetiklemek | trigger a reaction — bir tepkiyi tetiklemek<br>be triggered by — ...tarafından tetiklenmek | Stress can trigger headaches.<br>*Stres baş ağrısını tetikleyebilir.* | cause, provoke | |
 | ☐ | yds-0182 | **perception** | noun · akademik | algı | pain perception — ağrı algısı<br>public perception — kamuoyu algısı | Our perception of time changes as we get older.<br>*Yaşlandıkça zaman algımız değişir.* |  | |
 | ☐ | yds-0183 | **conversely** | adverb · akademik | tersine, buna karşılık | and conversely — ve tersi<br>conversely, ... — öte yandan, ... | Some people gain weight when stressed; conversely, others lose it.<br>*Bazı insanlar stresliyken kilo alır; tersine, diğerleri kilo verir.* |  | |
-| ☐ | yds-0184 | **warn** | verb · akademik | uyarmak | warn about — ...hakkında uyarmak<br>warn that — ...diye uyarmak | Doctors warn that the drug may cause sleepiness.<br>*Doktorlar ilacın uyku hâline yol açabileceği konusunda uyarıyor.* |  | |
+| ☐ | yds-0184 | **warn** | verb · temel | uyarmak | warn about — ...hakkında uyarmak<br>warn that — ...diye uyarmak | Doctors warn that the drug may cause sleepiness.<br>*Doktorlar ilacın uyku hâline yol açabileceği konusunda uyarıyor.* |  | |
 | ☐ | yds-0185 | **treatment** | noun · akademik | tedavi | medical treatment — tıbbi tedavi<br>receive treatment — tedavi görmek | The new treatment has helped many patients.<br>*Yeni tedavi birçok hastaya yardım etti.* | therapy | |
 | ☐ | yds-0186 | **trial** | noun · akademik | deneme, klinik çalışma | clinical trial — klinik araştırma<br>trial and error — deneme yanılma | The drug is being tested in a clinical trial.<br>*İlaç bir klinik araştırmada test ediliyor.* | test | |
-| ☐ | yds-0187 | **compare** | verb · akademik | karşılaştırmak | compare with — ...ile karşılaştırmak<br>compared to — ...e kıyasla | Researchers compared the two groups.<br>*Araştırmacılar iki grubu karşılaştırdı.* |  | |
-| ☐ | yds-0188 | **invention** | noun · akademik | buluş, icat | the invention of — ...in icadı<br>a recent invention — yeni bir icat | The invention of the wheel changed transport.<br>*Tekerleğin icadı ulaşımı değiştirdi.* |  | |
-| ☐ | yds-0189 | **ancient** | adjective · akademik | antik, çok eski | ancient civilisations — antik uygarlıklar<br>ancient history — eski çağ tarihi | The museum has a collection of ancient coins.<br>*Müzenin bir antik sikke koleksiyonu var.* | old | |
+| ☐ | yds-0187 | **compare** | verb · temel | karşılaştırmak | compare with — ...ile karşılaştırmak<br>compared to — ...e kıyasla | Researchers compared the two groups.<br>*Araştırmacılar iki grubu karşılaştırdı.* |  | |
+| ☐ | yds-0188 | **invention** | noun · temel | buluş, icat | the invention of — ...in icadı<br>a recent invention — yeni bir icat | The invention of the wheel changed transport.<br>*Tekerleğin icadı ulaşımı değiştirdi.* |  | |
+| ☐ | yds-0189 | **ancient** | adjective · temel | antik, çok eski | ancient civilisations — antik uygarlıklar<br>ancient history — eski çağ tarihi | The museum has a collection of ancient coins.<br>*Müzenin bir antik sikke koleksiyonu var.* | old | |
 | ☐ | yds-0190 | **civilisation** | noun · akademik | uygarlık | ancient civilisations — antik uygarlıklar<br>Western civilisation — Batı uygarlığı | Writing is one of the foundations of civilisation.<br>*Yazı uygarlığın temellerinden biridir.* |  | |
 | ☐ | yds-0191 | **emerge** | verb · akademik | ortaya çıkmak | emerge from — ...den ortaya çıkmak<br>it emerged that — ...olduğu ortaya çıktı | New problems emerged during the project.<br>*Proje sırasında yeni sorunlar ortaya çıktı.* | appear | |
 | ☐ | yds-0192 | **independently** | adverb · akademik | bağımsız olarak, birbirinden ayrı | develop independently — bağımsız olarak gelişmek<br>work independently — bağımsız çalışmak | The two scientists made the discovery independently.<br>*İki bilim insanı keşfi birbirinden bağımsız olarak yaptı.* |  | |
 | ☐ | yds-0193 | **initially** | adverb · akademik | başlangıçta | initially intended — başlangıçta amaçlanan<br>initially successful — başlangıçta başarılı | Initially, the plan seemed to work.<br>*Başlangıçta plan işe yarıyor gibiydi.* | at first | |
-| ☐ | yds-0194 | **tax** | noun · akademik | vergi | pay tax — vergi ödemek<br>tax records — vergi kayıtları | Farmers had to pay tax in grain.<br>*Çiftçiler vergiyi tahılla ödemek zorundaydı.* |  | |
-| ☐ | yds-0195 | **symbol** | noun · akademik | simge, sembol | a symbol of — ...in simgesi<br>written symbols — yazılı simgeler | The dove is a symbol of peace.<br>*Güvercin barışın simgesidir.* |  | |
+| ☐ | yds-0194 | **tax** | noun · temel | vergi | pay tax — vergi ödemek<br>tax records — vergi kayıtları | Farmers had to pay tax in grain.<br>*Çiftçiler vergiyi tahılla ödemek zorundaydı.* |  | |
+| ☐ | yds-0195 | **symbol** | noun · temel | simge, sembol | a symbol of — ...in simgesi<br>written symbols — yazılı simgeler | The dove is a symbol of peace.<br>*Güvercin barışın simgesidir.* |  | |
 | ☐ | yds-0196 | **represent** | verb · akademik | temsil etmek, göstermek | represent a sound — bir sesi göstermek<br>be represented by — ...ile gösterilmek | Each letter represents a sound.<br>*Her harf bir sesi gösterir.* | stand for | |
-| ☐ | yds-0197 | **object** | noun · akademik | nesne, obje | everyday objects — gündelik nesneler<br>an object of study — bir inceleme konusu | Children learn the names of everyday objects.<br>*Çocuklar gündelik nesnelerin adlarını öğrenir.* | thing | |
+| ☐ | yds-0197 | **object** | noun · temel | nesne, obje | everyday objects — gündelik nesneler<br>an object of study — bir inceleme konusu | Children learn the names of everyday objects.<br>*Çocuklar gündelik nesnelerin adlarını öğrenir.* | thing | |
 | ☐ | yds-0198 | **gradual** | adjective · akademik | kademeli, aşamalı | a gradual change — kademeli bir değişim<br>gradual improvement — aşamalı iyileşme | There has been a gradual increase in prices.<br>*Fiyatlarda kademeli bir artış oldu.* |  | |
 | ☐ | yds-0199 | **sound** | noun · temel | ses | speech sounds — konuşma sesleri<br>the sound of — ...in sesi | English has many vowel sounds.<br>*İngilizcenin birçok ünlü sesi vardır.* |  | |
-| ☐ | yds-0200 | **alphabet** | noun · akademik | alfabe | the Latin alphabet — Latin alfabesi<br>letters of the alphabet — alfabenin harfleri | The Turkish alphabet has twenty-nine letters.<br>*Türk alfabesinde yirmi dokuz harf vardır.* |  | |
-| ☐ | yds-0201 | **scribe** | noun · akademik | kâtip | trained scribes — eğitimli kâtipler<br>a royal scribe — saray kâtibi | Only scribes could read and write.<br>*Yalnızca kâtipler okuyup yazabiliyordu.* |  | |
+| ☐ | yds-0200 | **alphabet** | noun · temel | alfabe | the Latin alphabet — Latin alfabesi<br>letters of the alphabet — alfabenin harfleri | The Turkish alphabet has twenty-nine letters.<br>*Türk alfabesinde yirmi dokuz harf vardır.* |  | |
+| ☐ | yds-0201 | **scribe** | noun · alan | kâtip | trained scribes — eğitimli kâtipler<br>a royal scribe — saray kâtibi | Only scribes could read and write.<br>*Yalnızca kâtipler okuyup yazabiliyordu.* |  | |
 | ☐ | yds-0202 | **elite** | noun · akademik | seçkinler | a small elite — küçük bir seçkin zümre<br>the political elite — siyasi seçkinler | Education was once limited to a small elite.<br>*Eğitim bir zamanlar küçük bir seçkin zümreyle sınırlıydı.* |  | |
 | ☐ | yds-0203 | **coral reef** | noun · alan | mercan resifi | protect coral reefs — mercan resiflerini korumak<br>coral reef ecosystem — mercan resifi ekosistemi | Coral reefs are home to thousands of species.<br>*Mercan resifleri binlerce türe ev sahipliği yapar.* |  | |
-| ☐ | yds-0204 | **cover** | verb · akademik | kaplamak, kapsamak | cover an area — bir alanı kaplamak<br>covered in — ...ile kaplı | Forests cover a third of the country.<br>*Ormanlar ülkenin üçte birini kaplıyor.* |  | |
+| ☐ | yds-0204 | **cover** | verb · temel | kaplamak, kapsamak | cover an area — bir alanı kaplamak<br>covered in — ...ile kaplı | Forests cover a third of the country.<br>*Ormanlar ülkenin üçte birini kaplıyor.* |  | |
 | ☐ | yds-0205 | **ocean** | noun · temel | okyanus | ocean floor — okyanus tabanı<br>the Pacific Ocean — Büyük Okyanus | Plastic waste is polluting the oceans.<br>*Plastik atıklar okyanusları kirletiyor.* |  | |
-| ☐ | yds-0206 | **marine** | adjective · akademik | deniz, denizel | marine life — deniz yaşamı<br>marine biology — deniz biyolojisi | Marine life is threatened by pollution.<br>*Deniz yaşamı kirlilik tehdidi altında.* |  | |
-| ☐ | yds-0207 | **tiny** | adjective · akademik | çok küçük, minik | tiny animals — minik hayvanlar<br>a tiny amount — çok küçük bir miktar | The insect is tiny but dangerous.<br>*Böcek minik ama tehlikeli.* | very small | |
-| ☐ | yds-0208 | **alga** | noun · alan | alg, su yosunu | green algae — yeşil algler<br>algae bloom — alg patlaması | Algae grow quickly in warm water.<br>*Algler sıcak suda hızla çoğalır.* |  | |
-| ☐ | yds-0209 | **warm** | adjective · akademik | ılık, sıcak | warm water — ılık su<br>warm climate — sıcak iklim | The sea is warm in August.<br>*Deniz ağustosta ılıktır.* |  | |
+| ☐ | yds-0206 | **marine** | adjective · temel | deniz, denizel | marine life — deniz yaşamı<br>marine biology — deniz biyolojisi | Marine life is threatened by pollution.<br>*Deniz yaşamı kirlilik tehdidi altında.* |  | |
+| ☐ | yds-0207 | **tiny** | adjective · temel | çok küçük, minik | tiny animals — minik hayvanlar<br>a tiny amount — çok küçük bir miktar | The insect is tiny but dangerous.<br>*Böcek minik ama tehlikeli.* | very small | |
+| ☐ | yds-0208 | **algae** | noun · alan | algler, su yosunları | green algae — yeşil algler<br>algae bloom — alg patlaması | Algae grow quickly in warm water.<br>*Algler sıcak suda hızla çoğalır.* |  | |
+| ☐ | yds-0209 | **warm** | adjective · temel | ılık, sıcak | warm water — ılık su<br>warm climate — sıcak iklim | The sea is warm in August.<br>*Deniz ağustosta ılıktır.* |  | |
 | ☐ | yds-0210 | **expel** | verb · akademik | dışarı atmak, kovmak | expel from — ...den kovmak<br>be expelled — atılmak | The student was expelled from school.<br>*Öğrenci okuldan atıldı.* | throw out | |
 | ☐ | yds-0211 | **bleaching** | noun · alan | beyazlaşma, ağarma | coral bleaching — mercan beyazlaşması<br>mass bleaching — toplu beyazlaşma | Rising temperatures have caused widespread coral bleaching.<br>*Yükselen sıcaklıklar yaygın mercan beyazlaşmasına yol açtı.* |  | |
 | ☐ | yds-0212 | **recover** | verb · akademik | iyileşmek, toparlanmak | recover from — ...den kurtulmak<br>fully recover — tamamen iyileşmek | The economy has slowly recovered.<br>*Ekonomi yavaş yavaş toparlandı.* |  | |
@@ -52,66 +52,66 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0217 | **threaten** | verb · akademik | tehdit etmek | threaten to — ...mekle tehdit etmek<br>be threatened by — ...tarafından tehdit edilmek | Pollution threatens the health of millions.<br>*Kirlilik milyonlarca kişinin sağlığını tehdit ediyor.* |  | |
 | ☐ | yds-0218 | **noise** | noun · temel | gürültü | traffic noise — trafik gürültüsü<br>make a noise — ses çıkarmak | The noise from the airport kept us awake.<br>*Havalimanından gelen gürültü bizi uyutmadı.* |  | |
 | ☐ | yds-0219 | **bird** | noun · temel | kuş | songbirds — ötücü kuşlar<br>a flock of birds — bir kuş sürüsü | Many birds migrate south in winter.<br>*Birçok kuş kışın güneye göç eder.* |  | |
-| ☐ | yds-0220 | **communicate** | verb · akademik | iletişim kurmak | communicate with — ...ile iletişim kurmak<br>communicate effectively — etkili iletişim kurmak | Dolphins communicate using sounds.<br>*Yunuslar seslerle iletişim kurar.* |  | |
-| ☐ | yds-0221 | **mate** | noun · akademik | eş, partner (hayvan) | attract a mate — eş çekmek<br>find a mate — eş bulmak | Male birds sing to attract a mate.<br>*Erkek kuşlar eş çekmek için öter.* | partner | |
+| ☐ | yds-0220 | **communicate** | verb · temel | iletişim kurmak | communicate with — ...ile iletişim kurmak<br>communicate effectively — etkili iletişim kurmak | Dolphins communicate using sounds.<br>*Yunuslar seslerle iletişim kurar.* |  | |
+| ☐ | yds-0221 | **mate** | noun · temel | eş, partner (hayvan) | attract a mate — eş çekmek<br>find a mate — eş bulmak | Male birds sing to attract a mate.<br>*Erkek kuşlar eş çekmek için öter.* | partner | |
 | ☐ | yds-0222 | **territory** | noun · akademik | bölge, toprak | defend territory — bölgeyi savunmak<br>enemy territory — düşman toprağı | The animals defend their territory.<br>*Hayvanlar bölgelerini savunur.* |  | |
 | ☐ | yds-0223 | **loud** | adjective · temel | yüksek sesli, gürültülü | loud music — yüksek sesli müzik<br>a loud noise — gürültülü bir ses | The music was too loud.<br>*Müzik fazla yüksekti.* | noisy | |
-| ☐ | yds-0224 | **pitch** | noun · akademik | ses perdesi, ton | high pitch — tiz ses<br>change pitch — ton değiştirmek | Children's voices have a higher pitch.<br>*Çocukların seslerinin perdesi daha yüksektir.* |  | |
+| ☐ | yds-0224 | **pitch** | noun · temel | ses perdesi, ton | high pitch — tiz ses<br>change pitch — ton değiştirmek | Children's voices have a higher pitch.<br>*Çocukların seslerinin perdesi daha yüksektir.* |  | |
 | ☐ | yds-0225 | **frequency** | noun · akademik | frekans, sıklık | low frequency — düşük frekans<br>increase in frequency — sıklıkta artış | The frequency of accidents has fallen.<br>*Kazaların sıklığı azaldı.* |  | |
 | ☐ | yds-0226 | **adapt** | verb · akademik | uyum sağlamak, uyarlamak | adapt to — ...e uyum sağlamak<br>adapt quickly — hızla uyum sağlamak | Animals adapt to changes in their environment.<br>*Hayvanlar çevrelerindeki değişimlere uyum sağlar.* | adjust | |
 | ☐ | yds-0227 | **drown out** | verb · akademik | bastırmak (ses) | drown out the noise — gürültüyü bastırmak<br>be drowned out — sesi duyulmaz olmak | Loud music can drown out a conversation.<br>*Yüksek sesli müzik bir konuşmayı bastırabilir.* |  | |
-| ☐ | yds-0228 | **stress** | noun · akademik | stres | under stress — stres altında<br>reduce stress — stresi azaltmak | Noise can cause stress in animals.<br>*Gürültü hayvanlarda strese yol açabilir.* |  | |
+| ☐ | yds-0228 | **stress** | noun · temel | stres | under stress — stres altında<br>reduce stress — stresi azaltmak | Noise can cause stress in animals.<br>*Gürültü hayvanlarda strese yol açabilir.* |  | |
 | ☐ | yds-0229 | **breed** | verb · akademik | üremek, yetiştirmek | breed successfully — başarıyla üremek<br>breeding season — üreme mevsimi | Many birds breed in spring.<br>*Birçok kuş ilkbaharda ürer.* | reproduce | |
-| ☐ | yds-0230 | **quieter** | adjective · akademik | daha sessiz | quieter roads — daha sessiz yollar<br>a quieter life — daha sakin bir yaşam | We moved to a quieter neighbourhood.<br>*Daha sessiz bir mahalleye taşındık.* |  | |
-| ☐ | yds-0231 | **surface** | noun · akademik | yüzey | road surface — yol yüzeyi<br>the surface of — ...in yüzeyi | A new road surface can reduce noise.<br>*Yeni bir yol yüzeyi gürültüyü azaltabilir.* |  | |
+| ☐ | yds-0230 | **quiet** | adjective · temel | sessiz, sakin | a quiet place — sessiz bir yer<br>keep quiet — sessiz kalmak | We moved to a quiet neighbourhood.<br>*Sakin bir semte taşındık.* |  | |
+| ☐ | yds-0231 | **surface** | noun · temel | yüzey | road surface — yol yüzeyi<br>the surface of — ...in yüzeyi | A new road surface can reduce noise.<br>*Yeni bir yol yüzeyi gürültüyü azaltabilir.* |  | |
 | ☐ | yds-0232 | **beneficial** | adjective · akademik | yararlı | beneficial effects — yararlı etkiler<br>mutually beneficial — karşılıklı yararlı | Exercise is beneficial for mental health.<br>*Egzersiz ruh sağlığı için yararlıdır.* | helpful | |
-| ☐ | yds-0233 | **reduce** | verb · akademik | azaltmak | reduce costs — maliyetleri azaltmak<br>reduce the risk — riski azaltmak | Exercise can reduce the risk of disease.<br>*Egzersiz hastalık riskini azaltabilir.* |  | |
+| ☐ | yds-0233 | **reduce** | verb · temel | azaltmak | reduce costs — maliyetleri azaltmak<br>reduce the risk — riski azaltmak | Exercise can reduce the risk of disease.<br>*Egzersiz hastalık riskini azaltabilir.* |  | |
 | ☐ | yds-0234 | **week** | noun · temel | hafta | working week — çalışma haftası<br>once a week — haftada bir | We meet once a week.<br>*Haftada bir buluşuyoruz.* |  | |
 | ☐ | yds-0235 | **maintain** | verb · akademik | korumak, sürdürmek | maintain productivity — verimliliği korumak<br>maintain contact — bağlantıyı sürdürmek | It is important to maintain a healthy weight.<br>*Sağlıklı bir kiloyu korumak önemlidir.* | keep | |
 | ☐ | yds-0236 | **productivity** | noun · akademik | verimlilik | increase productivity — verimliliği artırmak<br>labour productivity — emek verimliliği | New technology has improved productivity.<br>*Yeni teknoloji verimliliği artırdı.* |  | |
-| ☐ | yds-0237 | **output** | noun · akademik | çıktı, üretim | industrial output — sanayi üretimi<br>increase output — üretimi artırmak | Factory output fell last month.<br>*Fabrika üretimi geçen ay düştü.* | production | |
-| ☐ | yds-0238 | **burnout** | noun · akademik | tükenmişlik | suffer from burnout — tükenmişlik yaşamak<br>prevent burnout — tükenmişliği önlemek | Many nurses suffer from burnout.<br>*Birçok hemşire tükenmişlik yaşıyor.* |  | |
+| ☐ | yds-0237 | **output** | noun · temel | çıktı, üretim | industrial output — sanayi üretimi<br>increase output — üretimi artırmak | Factory output fell last month.<br>*Fabrika üretimi geçen ay düştü.* | production | |
+| ☐ | yds-0238 | **burnout** | noun · alan | tükenmişlik | suffer from burnout — tükenmişlik yaşamak<br>prevent burnout — tükenmişliği önlemek | Many nurses suffer from burnout.<br>*Birçok hemşire tükenmişlik yaşıyor.* |  | |
 | ☐ | yds-0239 | **absence** | noun · akademik | devamsızlık, yokluk | sickness absence — hastalık izni<br>in the absence of — ...in yokluğunda | Absence from work fell after the change.<br>*Değişiklikten sonra işe devamsızlık azaldı.* |  | |
 | ☐ | yds-0240 | **motivated** | adjective · akademik | istekli, güdülenmiş | highly motivated — son derece istekli<br>motivated by — ...ile güdülenmiş | Motivated students learn more quickly.<br>*İstekli öğrenciler daha hızlı öğrenir.* |  | |
 | ☐ | yds-0241 | **sector** | noun · akademik | sektör, kesim | the public sector — kamu sektörü<br>the service sector — hizmet sektörü | Jobs in the public sector are relatively secure.<br>*Kamu sektöründeki işler görece güvencelidir.* |  | |
 | ☐ | yds-0242 | **continuous** | adjective · akademik | sürekli, kesintisiz | continuous service — kesintisiz hizmet<br>continuous improvement — sürekli gelişme | Hospitals must provide continuous care.<br>*Hastaneler kesintisiz bakım sağlamalıdır.* | constant | |
-| ☐ | yds-0243 | **staff** | noun · akademik | personel | medical staff — sağlık personeli<br>staff shortage — personel eksikliği | The school needs more staff.<br>*Okulun daha fazla personele ihtiyacı var.* | employees | |
+| ☐ | yds-0243 | **staff** | noun · temel | personel | medical staff — sağlık personeli<br>staff shortage — personel eksikliği | The school needs more staff.<br>*Okulun daha fazla personele ihtiyacı var.* | employees | |
 | ☐ | yds-0244 | **feasible** | adjective · akademik | uygulanabilir, yapılabilir | economically feasible — ekonomik olarak uygulanabilir<br>a feasible plan — yapılabilir bir plan | The plan is not feasible without more money.<br>*Plan daha fazla para olmadan uygulanabilir değil.* | practical, possible | |
 | ☐ | yds-0245 | **universal** | adjective · akademik | evrensel, genel | universal access — herkese açık erişim<br>a universal rule — evrensel bir kural | There is no universal solution to this problem.<br>*Bu sorunun evrensel bir çözümü yok.* |  | |
 | ☐ | yds-0246 | **antibiotic** | noun · alan | antibiyotik | prescribe antibiotics — antibiyotik yazmak<br>antibiotic resistance — antibiyotik direnci | Antibiotics do not work against viruses.<br>*Antibiyotikler virüslere karşı etkili değildir.* |  | |
-| ☐ | yds-0247 | **bacteria** | noun · akademik | bakteriler | harmful bacteria — zararlı bakteriler<br>bacteria grow — bakteriler çoğalır | Some bacteria are useful to the body.<br>*Bazı bakteriler vücut için yararlıdır.* |  | |
-| ☐ | yds-0248 | **infection** | noun · akademik | enfeksiyon | a serious infection — ciddi bir enfeksiyon<br>risk of infection — enfeksiyon riski | Wash your hands to prevent infection.<br>*Enfeksiyonu önlemek için ellerinizi yıkayın.* |  | |
+| ☐ | yds-0247 | **bacteria** | noun · alan | bakteriler | harmful bacteria — zararlı bakteriler<br>bacteria grow — bakteriler çoğalır | Some bacteria are useful to the body.<br>*Bazı bakteriler vücut için yararlıdır.* |  | |
+| ☐ | yds-0248 | **infection** | noun · alan | enfeksiyon | a serious infection — ciddi bir enfeksiyon<br>risk of infection — enfeksiyon riski | Wash your hands to prevent infection.<br>*Enfeksiyonu önlemek için ellerinizi yıkayın.* |  | |
 | ☐ | yds-0249 | **resistant** | adjective · akademik | dirençli | resistant to — ...e dirençli<br>drug-resistant — ilaca dirençli | Some bacteria have become resistant to common drugs.<br>*Bazı bakteriler yaygın ilaçlara dirençli hâle geldi.* |  | |
-| ☐ | yds-0250 | **survive** | verb · akademik | hayatta kalmak | survive an attack — bir saldırıdan sağ çıkmak<br>survive on — ...ile ayakta kalmak | Only a few plants can survive in the desert.<br>*Çölde yalnızca birkaç bitki hayatta kalabilir.* |  | |
+| ☐ | yds-0250 | **survive** | verb · temel | hayatta kalmak | survive an attack — bir saldırıdan sağ çıkmak<br>survive on — ...ile ayakta kalmak | Only a few plants can survive in the desert.<br>*Çölde yalnızca birkaç bitki hayatta kalabilir.* |  | |
 | ☐ | yds-0251 | **multiply** | verb · akademik | çoğalmak, çarpmak | multiply rapidly — hızla çoğalmak<br>multiply by — ...ile çarpmak | Bacteria multiply quickly in warm conditions.<br>*Bakteriler ılık koşullarda hızla çoğalır.* | reproduce | |
 | ☐ | yds-0252 | **misuse** | noun · akademik | yanlış kullanım, kötüye kullanım | drug misuse — ilaçların yanlış kullanımı<br>misuse of power — gücün kötüye kullanılması | The misuse of antibiotics is a global problem.<br>*Antibiyotiklerin yanlış kullanımı küresel bir sorundur.* | abuse | |
 | ☐ | yds-0253 | **prescribe** | verb · akademik | reçete etmek | prescribe medicine — ilaç yazmak<br>as prescribed — reçeteye uygun olarak | The doctor prescribed a course of antibiotics.<br>*Doktor bir antibiyotik tedavisi yazdı.* |  | |
 | ☐ | yds-0254 | **unnecessarily** | adverb · akademik | gereksiz yere | unnecessarily expensive — gereksiz derecede pahalı<br>worry unnecessarily — boş yere endişelenmek | Many people take medicine unnecessarily.<br>*Birçok kişi gereksiz yere ilaç kullanıyor.* |  | |
 | ☐ | yds-0255 | **cold** | noun · temel | soğuk algınlığı | catch a cold — soğuk almak<br>the common cold — nezle | Antibiotics cannot cure a cold.<br>*Antibiyotikler soğuk algınlığını iyileştiremez.* |  | |
-| ☐ | yds-0256 | **livestock** | noun · akademik | çiftlik hayvanları | raise livestock — hayvancılık yapmak<br>livestock farming — hayvancılık | Farmers feed antibiotics to livestock.<br>*Çiftçiler çiftlik hayvanlarına antibiyotik veriyor.* |  | |
+| ☐ | yds-0256 | **livestock** | noun · alan | çiftlik hayvanları | raise livestock — hayvancılık yapmak<br>livestock farming — hayvancılık | Farmers feed antibiotics to livestock.<br>*Çiftçiler çiftlik hayvanlarına antibiyotik veriyor.* |  | |
 | ☐ | yds-0257 | **routine** | adjective · akademik | olağan, rutin | routine surgery — olağan ameliyat<br>a routine check — rutin kontrol | Even routine operations could become dangerous.<br>*Olağan ameliyatlar bile tehlikeli hâle gelebilir.* |  | |
-| ☐ | yds-0258 | **surgery** | noun · akademik | ameliyat, cerrahi | undergo surgery — ameliyat olmak<br>heart surgery — kalp ameliyatı | She needed surgery on her knee.<br>*Dizinden ameliyat olması gerekiyordu.* | operation | |
-| ☐ | yds-0259 | **complete** | verb · akademik | tamamlamak | complete a course — bir tedaviyi tamamlamak<br>complete a task — bir görevi tamamlamak | Patients should complete the full course of treatment.<br>*Hastalar tedavinin tamamını tamamlamalıdır.* | finish | |
+| ☐ | yds-0258 | **surgery** | noun · temel | ameliyat, cerrahi | undergo surgery — ameliyat olmak<br>heart surgery — kalp ameliyatı | She needed surgery on her knee.<br>*Dizinden ameliyat olması gerekiyordu.* | operation | |
+| ☐ | yds-0259 | **complete** | verb · temel | tamamlamak | complete a course — bir tedaviyi tamamlamak<br>complete a task — bir görevi tamamlamak | Patients should complete the full course of treatment.<br>*Hastalar tedavinin tamamını tamamlamalıdır.* | finish | |
 | ☐ | yds-0260 | **urgent** | adjective · akademik | acil | urgent action — acil eylem<br>an urgent need — acil bir ihtiyaç | There is an urgent need for new drugs.<br>*Yeni ilaçlara acil bir ihtiyaç var.* |  | |
 | ☐ | yds-0261 | **desertification** | noun · alan | çölleşme | combat desertification — çölleşmeyle mücadele etmek<br>the threat of desertification — çölleşme tehdidi | Desertification threatens farmland in many regions.<br>*Çölleşme birçok bölgede tarım arazisini tehdit ediyor.* |  | |
-| ☐ | yds-0262 | **fertile** | adjective · akademik | verimli, bereketli | fertile land — verimli toprak<br>fertile soil — bereketli toprak | The valley has fertile soil.<br>*Vadinin toprağı verimlidir.* | productive | |
+| ☐ | yds-0262 | **fertile** | adjective · alan | verimli, bereketli | fertile land — verimli toprak<br>fertile soil — bereketli toprak | The valley has fertile soil.<br>*Vadinin toprağı verimlidir.* | productive | |
 | ☐ | yds-0263 | **desert** | noun · temel | çöl | the Sahara Desert — Sahra Çölü<br>desert climate — çöl iklimi | Few animals live in the desert.<br>*Çölde çok az hayvan yaşar.* |  | |
-| ☐ | yds-0264 | **drought** | noun · akademik | kuraklık | severe drought — şiddetli kuraklık<br>a period of drought — kuraklık dönemi | The region has suffered years of drought.<br>*Bölge yıllarca kuraklık çekti.* |  | |
-| ☐ | yds-0265 | **overgrazing** | noun · akademik | aşırı otlatma | caused by overgrazing — aşırı otlatmadan kaynaklanan<br>prevent overgrazing — aşırı otlatmayı önlemek | Overgrazing has destroyed the grassland.<br>*Aşırı otlatma otlakları yok etti.* |  | |
-| ☐ | yds-0266 | **cut down** | verb · akademik | kesmek (ağaç), azaltmak | cut down trees — ağaç kesmek<br>cut down on sugar — şekeri azaltmak | People cut down trees for firewood.<br>*İnsanlar yakacak odun için ağaç kesiyor.* |  | |
+| ☐ | yds-0264 | **drought** | noun · alan | kuraklık | severe drought — şiddetli kuraklık<br>a period of drought — kuraklık dönemi | The region has suffered years of drought.<br>*Bölge yıllarca kuraklık çekti.* |  | |
+| ☐ | yds-0265 | **overgrazing** | noun · alan | aşırı otlatma | caused by overgrazing — aşırı otlatmadan kaynaklanan<br>prevent overgrazing — aşırı otlatmayı önlemek | Overgrazing has destroyed the grassland.<br>*Aşırı otlatma otlakları yok etti.* |  | |
+| ☐ | yds-0266 | **cut down** | verb · temel | kesmek (ağaç), azaltmak | cut down trees — ağaç kesmek<br>cut down on sugar — şekeri azaltmak | People cut down trees for firewood.<br>*İnsanlar yakacak odun için ağaç kesiyor.* |  | |
 | ☐ | yds-0267 | **soil** | noun · temel | toprak | fertile soil — verimli toprak<br>soil erosion — toprak erozyonu | Plants take nutrients from the soil.<br>*Bitkiler topraktan besin alır.* |  | |
 | ☐ | yds-0268 | **exposed** | adjective · akademik | açıkta kalmış, maruz kalan | exposed to — ...e maruz kalan<br>exposed soil — açıkta kalan toprak | Exposed soil is easily washed away by rain.<br>*Açıkta kalan toprak yağmurla kolayca sürüklenir.* |  | |
 | ☐ | yds-0269 | **erode** | verb · akademik | aşındırmak, aşınmak | be eroded by — ...tarafından aşındırılmak<br>erode trust — güveni aşındırmak | Wind and rain erode the rocks.<br>*Rüzgâr ve yağmur kayaları aşındırır.* | wear away | |
 | ☐ | yds-0270 | **restore** | verb · akademik | eski hâline getirmek, onarmak | restore land — araziyi iyileştirmek<br>restore confidence — güveni yeniden sağlamak | The project aims to restore damaged forests.<br>*Proje zarar görmüş ormanları eski hâline getirmeyi amaçlıyor.* | repair | |
 | ☐ | yds-0271 | **barrier** | noun · akademik | engel, set | a natural barrier — doğal bir set<br>trade barriers — ticari engeller | The mountains form a natural barrier.<br>*Dağlar doğal bir set oluşturur.* | obstacle | |
 | ☐ | yds-0272 | **initiative** | noun · akademik | girişim | a new initiative — yeni bir girişim<br>take the initiative — inisiyatif almak | The government launched a new initiative to plant trees.<br>*Hükümet ağaç dikmek için yeni bir girişim başlattı.* |  | |
-| ☐ | yds-0273 | **resident** | noun · akademik | sakin | local residents — yerel sakinler<br>residents of — ...sakinleri | Residents complained about the noise.<br>*Sakinler gürültüden yakındı.* |  | |
+| ☐ | yds-0273 | **resident** | noun · temel | sakin | local residents — yerel sakinler<br>residents of — ...sakinleri | Residents complained about the noise.<br>*Sakinler gürültüden yakındı.* |  | |
 | ☐ | yds-0274 | **long-term** | adjective · akademik | uzun vadeli | long-term success — uzun vadeli başarı<br>long-term effects — uzun vadeli etkiler | The long-term effects of the drug are unknown.<br>*İlacın uzun vadeli etkileri bilinmiyor.* |  | |
 | ☐ | yds-0275 | **commitment** | noun · akademik | bağlılık, taahhüt | a long-term commitment — uzun vadeli bir taahhüt<br>commitment to — ...e bağlılık | The project requires a long-term commitment.<br>*Proje uzun vadeli bir taahhüt gerektiriyor.* |  | |
 | ☐ | yds-0276 | **facilitate** | verb · akademik | kolaylaştırmak | facilitate learning — öğrenmeyi kolaylaştırmak<br>facilitate trade — ticareti kolaylaştırmak | The new bridge will facilitate trade between the two towns.<br>*Yeni köprü iki kasaba arasındaki ticareti kolaylaştıracak.* | ease | |
-| ☐ | yds-0277 | **feature** | noun · akademik | özellik | a key feature — temel bir özellik<br>distinctive features — ayırt edici özellikler | The phone has several new features.<br>*Telefonun birkaç yeni özelliği var.* | characteristic | |
+| ☐ | yds-0277 | **feature** | noun · temel | özellik | a key feature — temel bir özellik<br>distinctive features — ayırt edici özellikler | The phone has several new features.<br>*Telefonun birkaç yeni özelliği var.* | characteristic | |
 | ☐ | yds-0278 | **flaw** | noun · akademik | kusur | a serious flaw — ciddi bir kusur<br>a flaw in the argument — argümandaki bir kusur | There is a flaw in the design.<br>*Tasarımda bir kusur var.* | defect | |
-| ☐ | yds-0279 | **fluctuate** | verb · akademik | dalgalanmak | prices fluctuate — fiyatlar dalgalanır<br>fluctuate widely — büyük dalgalanma göstermek | Oil prices fluctuate from month to month.<br>*Petrol fiyatları aydan aya dalgalanır.* | vary | |
+| ☐ | yds-0279 | **fluctuate** | verb · alan | dalgalanmak | prices fluctuate — fiyatlar dalgalanır<br>fluctuate widely — büyük dalgalanma göstermek | Oil prices fluctuate from month to month.<br>*Petrol fiyatları aydan aya dalgalanır.* | vary | |
 | ☐ | yds-0280 | **foster** | verb · akademik | teşvik etmek, geliştirmek | foster cooperation — iş birliğini teşvik etmek<br>foster creativity — yaratıcılığı geliştirmek | Teachers should foster curiosity in children.<br>*Öğretmenler çocuklarda merakı geliştirmelidir.* | encourage | |
 | ☐ | yds-0281 | **fundamental** | adjective · akademik | temel, esaslı | a fundamental change — köklü bir değişiklik<br>fundamental rights — temel haklar | Education is a fundamental right.<br>*Eğitim temel bir haktır.* | basic, essential | |
 | ☐ | yds-0282 | **furthermore** | adverb · akademik | ayrıca, üstelik | furthermore, ... — ayrıca, ...<br>and furthermore — ve üstelik | The house is too small. Furthermore, it is too expensive.<br>*Ev çok küçük. Üstelik çok pahalı.* | moreover | |
@@ -136,7 +136,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0301 | **invariably** | adverb · akademik | her zaman, değişmez biçimde | almost invariably — neredeyse her zaman<br>invariably lead to — her zaman ...e yol açmak | He is invariably late.<br>*O her zaman geç kalır.* | always | |
 | ☐ | yds-0302 | **justify** | verb · akademik | haklı çıkarmak, gerekçelendirmek | justify the cost — maliyeti haklı çıkarmak<br>difficult to justify — savunulması zor | The results justify the cost of the research.<br>*Sonuçlar araştırmanın maliyetini haklı çıkarıyor.* |  | |
 | ☐ | yds-0303 | **likewise** | adverb · akademik | aynı şekilde | do likewise — aynısını yapmak<br>likewise, ... — benzer biçimde, ... | She stood up, and I did likewise.<br>*O ayağa kalktı, ben de aynısını yaptım.* | similarly | |
-| ☐ | yds-0304 | **magnitude** | noun · akademik | büyüklük, boyut | the magnitude of the problem — sorunun boyutu<br>an earthquake of magnitude 6 — 6 büyüklüğünde bir deprem | Few people understood the magnitude of the crisis.<br>*Çok az kişi krizin boyutunu anladı.* | size, scale | |
+| ☐ | yds-0304 | **magnitude** | noun · alan | büyüklük, boyut | the magnitude of the problem — sorunun boyutu<br>an earthquake of magnitude 6 — 6 büyüklüğünde bir deprem | Few people understood the magnitude of the crisis.<br>*Çok az kişi krizin boyutunu anladı.* | size, scale | |
 | ☐ | yds-0305 | **mandatory** | adjective · akademik | zorunlu | mandatory testing — zorunlu test<br>make mandatory — zorunlu kılmak | Wearing a seat belt is mandatory.<br>*Emniyet kemeri takmak zorunludur.* | compulsory | |
 | ☐ | yds-0306 | **manifest** | verb · akademik | göstermek, belirmek | manifest itself — kendini göstermek<br>manifest in — ...de belirmek | The disease may manifest itself years later.<br>*Hastalık yıllar sonra kendini gösterebilir.* | show | |
 | ☐ | yds-0307 | **marginal** | adjective · akademik | küçük, önemsiz, marjinal | a marginal increase — küçük bir artış<br>marginal groups — marjinal gruplar | The change will have only a marginal effect.<br>*Değişikliğin yalnızca küçük bir etkisi olacak.* | slight | |
@@ -155,7 +155,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0320 | **ongoing** | adjective · akademik | süregelen, devam eden | ongoing research — süregelen araştırma<br>an ongoing problem — devam eden bir sorun | The investigation is ongoing.<br>*Soruşturma devam ediyor.* | continuing | |
 | ☐ | yds-0321 | **outweigh** | verb · akademik | ağır basmak | benefits outweigh the risks — yararlar risklerden ağır basar<br>far outweigh — fazlasıyla ağır basmak | The benefits outweigh the costs.<br>*Yararlar maliyetlerden ağır basıyor.* |  | |
 | ☐ | yds-0322 | **overlook** | verb · akademik | gözden kaçırmak, göz ardı etmek | overlook a detail — bir ayrıntıyı gözden kaçırmak<br>easily overlooked — kolayca gözden kaçan | The report overlooks several important facts.<br>*Rapor birkaç önemli gerçeği göz ardı ediyor.* | ignore, miss | |
-| ☐ | yds-0323 | **paradox** | noun · akademik | paradoks, çelişki | a strange paradox — tuhaf bir paradoks<br>the paradox of — ...paradoksu | It is a paradox that the rich often save less.<br>*Zenginlerin çoğu zaman daha az tasarruf etmesi bir paradokstur.* |  | |
+| ☐ | yds-0323 | **paradox** | noun · akademik | paradoks, çelişki | a strange paradox — tuhaf bir paradoks<br>the paradox of — ...paradoksu | The sentence 'I always lie' is a famous paradox.<br>*'Her zaman yalan söylerim' cümlesi ünlü bir paradokstur.* |  | |
 | ☐ | yds-0324 | **perceive** | verb · akademik | algılamak | perceive as — ...olarak algılamak<br>perceive a difference — bir fark algılamak | Many people perceive the city as dangerous.<br>*Birçok kişi kenti tehlikeli olarak algılıyor.* | see | |
 | ☐ | yds-0325 | **persistent** | adjective · akademik | inatçı, süregelen | persistent problems — süregelen sorunlar<br>a persistent cough — geçmeyen öksürük | The country faces persistent unemployment.<br>*Ülke süregelen bir işsizlikle karşı karşıya.* |  | |
 | ☐ | yds-0326 | **pervasive** | adjective · akademik | yaygın, her yere sinmiş | a pervasive influence — yaygın bir etki<br>pervasive corruption — her yere sinmiş yolsuzluk | Technology has a pervasive influence on our lives.<br>*Teknolojinin yaşamımız üzerinde yaygın bir etkisi var.* | widespread | |
@@ -176,37 +176,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p010-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to reduce pain without medicine
-- B) why doctors should not warn patients
-- C) why sugar pills are dangerous
-- D) the history of medicine
-- E) how expectations can change the way patients feel ✅
+- A) why sugar pills are dangerous for patients in pain
+- B) how expectations can change the way patients feel ✅
+- C) why doctors should never warn patients about risks
+- D) how new medicines are developed in laboratories
+- E) how patients can reduce pain without any medicine
 
 Açıklama: Metin beklentilerin hastaların hissettiklerini nasıl değiştirebileceğini anlatır.
 
 **☐ yds-p010-q2 (cikarim)** It can be inferred from the passage that without a placebo group, researchers ___.
 
-- A) would get more accurate results
-- B) would not need any patients
-- C) could not be sure that a new drug really works ✅
-- D) would find more adverse effects
-- E) could ignore patients' expectations
+- A) would obtain more accurate results than before
+- B) would no longer need any patients in the trial
+- C) would find more adverse effects in patients
+- D) could safely ignore what patients expect
+- E) could not be sure that a new drug really works ✅
 
 Açıklama: Plasebo da iyileşme sağlayabildiğinden, karşılaştırma olmadan ilacın gerçekten işe yarayıp yaramadığı bilinemez.
 
 **☐ yds-p010-q3 (baglam)** The word 'trigger' in the passage is closest in meaning to ___.
 
-- A) prevent
-- B) reduce
-- C) hide
-- D) cause ✅
-- E) measure
+- A) reduce
+- B) measure
+- C) prevent
+- D) hide
+- E) cause ✅
 
 Açıklama: 'trigger changes in the brain' beyinde değişikliklere neden olmak demektir.
 
 ### ☐ yds-p011 · The invention of writing
 
-82 kelime · hedefler: emerged (emerge), independently (independently), ancient (ancient), civilisations (civilisation), Initially (initially), tax (tax), symbol (symbol), object (object), gradual (gradual), sounds (sound), alphabets (alphabet), requires (require), considerably (considerably), scribes (scribe), elite (elite)
+82 kelime · hedefler: emerged (emerge), independently (independently), ancient (ancient), civilisations (civilisation), Initially (initially), tax (tax), symbol (symbol), object (object), gradual (gradual), sounds (sound), alphabets (alphabet), requires (require), considerably (considerably), scribes (scribe), elite (elite), purposes (purpose)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -218,37 +218,37 @@ Açıklama: 'trigger changes in the brain' beyinde değişikliklere neden olmak 
 
 **☐ yds-p011-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why literature is older than writing
-- B) the life of ancient scribes
-- C) how writing began and developed into alphabets ✅
-- D) why ancient people did not need writing
-- E) how to learn a new alphabet
+- A) what daily life was like for ancient scribes
+- B) how adults can learn a new alphabet quickly
+- C) why literature was written before any records
+- D) how writing began and developed into alphabets ✅
+- E) why the first alphabets were harder to learn
 
 Açıklama: Metin yazının nasıl başladığını ve alfabelere dönüştüğünü anlatır.
 
 **☐ yds-p011-q2 (cikarim)** It can be inferred from the passage that picture-based writing systems ___.
 
 - A) were invented by a single civilisation
-- B) were used only for literature
-- C) were harder to learn than alphabets ✅
-- D) were easy for everyone to read
-- E) had fewer signs than alphabets
+- B) were harder to learn than alphabets ✅
+- C) were used mainly for literature
+- D) needed fewer signs than alphabets
+- E) were easy for everyone to read
 
 Açıklama: Alfabe çok daha az işaret gerektirir ve öğrenmeyi kolaylaştırdı; resim tabanlı sistemler öğrenmesi daha zordu.
 
 **☐ yds-p011-q3 (baglam)** The word 'initially' in the passage is closest in meaning to ___.
 
-- A) rarely
-- B) secretly
-- C) at first ✅
-- D) officially
-- E) finally
+- A) officially
+- B) rarely
+- C) finally
+- D) secretly
+- E) at first ✅
 
 Açıklama: 'Initially, it was used...' başlangıçta kullanıldı demektir.
 
 ### ☐ yds-p012 · Coral reefs under threat
 
-92 kelime · hedefler: coral reefs (coral reef), cover (cover), tiny (tiny), ocean (ocean), marine (marine), species (species), algae (alga), warm (warm), expel (expel), bleaching (bleaching), recover (recover), prolonged (prolonged), threaten (threaten), livelihood (livelihood), coastlines (coastline)
+92 kelime · hedefler: coral reefs (coral reef), cover (cover), tiny (tiny), ocean (ocean), marine (marine), species (species), algae (algae), warm (warm), expel (expel), bleaching (bleaching), recover (recover), prolonged (prolonged), threaten (threaten), livelihood (livelihood), coastlines (coastline), temperatures (temperature)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -260,37 +260,37 @@ Açıklama: 'Initially, it was used...' başlangıçta kullanıldı demektir.
 
 **☐ yds-p012-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why storms are becoming rare
-- B) why algae are harmful to corals
-- C) the history of tourism
-- D) how to catch fish near reefs
-- E) why coral reefs are important and how warming threatens them ✅
+- A) why the algae that live in corals are harmful to them
+- B) why coral reefs are important and how warming threatens them ✅
+- C) how corals produce food without the help of any algae
+- D) how tourism and fishing have increased the size of reefs
+- E) why storms have become less frequent along tropical coasts
 
 Açıklama: Metin mercan resiflerinin neden önemli olduğunu ve ısınmanın onları nasıl tehdit ettiğini anlatır.
 
 **☐ yds-p012-q2 (cikarim)** It can be inferred from the passage that bleaching is dangerous for corals because ___.
 
-- A) the water becomes too cold
-- B) it attracts tourists
-- C) they lose their main source of food ✅
-- D) fishermen catch more fish
-- E) algae start to grow too quickly
+- A) the algae inside them grow too quickly
+- B) the water around them becomes too cold
+- C) it attracts more tourists to the reef
+- D) fishermen are able to catch more fish
+- E) they lose their main source of food ✅
 
 Açıklama: Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca besin kaynaklarını yitirirler.
 
 **☐ yds-p012-q3 (baglam)** The word 'prolonged' in the passage is closest in meaning to ___.
 
-- A) mild
-- B) sudden
-- C) natural
-- D) rare
-- E) long-lasting ✅
+- A) rare
+- B) long-lasting ✅
+- C) sudden
+- D) natural
+- E) mild
 
 Açıklama: 'prolonged heat' uzun süren sıcaklık demektir.
 
 ### ☐ yds-p013 · Birds in noisy cities
 
-92 kelime · hedefler: Birds (bird), communicate (communicate), mate (mate), territory (territory), loud (loud), noise (noise), drown out (drown out), adapt (adapt), pitch (pitch), frequencies (frequency), stress (stress), breed (breed), quieter (quieter), surfaces (surface), beneficial (beneficial)
+92 kelime · hedefler: Birds (bird), communicate (communicate), mate (mate), territory (territory), loud (loud), noise (noise), drown out (drown out), adapt (adapt), pitch (pitch), frequencies (frequency), stress (stress), breed (breed), quieter (quiet), surfaces (surface), beneficial (beneficial)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -302,31 +302,31 @@ Açıklama: 'prolonged heat' uzun süren sıcaklık demektir.
 
 **☐ yds-p013-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how birds find food
-- B) how city noise affects birds and how they respond ✅
-- C) why traffic is increasing
-- D) how to build quieter roads
-- E) why birds prefer cities to forests
+- A) how engineers build quieter road surfaces
+- B) how birds find food in busy urban areas
+- C) why birds prefer living in cities to forests
+- D) why traffic noise is increasing in cities
+- E) how city noise affects birds and how they respond ✅
 
 Açıklama: Metin kent gürültüsünün kuşları nasıl etkilediğini ve kuşların nasıl tepki verdiğini anlatır.
 
 **☐ yds-p013-q2 (cikarim)** It can be inferred from the passage that birds singing at a higher pitch ___.
 
-- A) sing only at night
-- B) are easier to hear above traffic noise ✅
-- C) are trying to attract more traffic
-- D) cannot attract a mate
+- A) sing at the same frequency as traffic
+- B) usually sing only late at night
+- C) are easier to hear above traffic noise ✅
+- D) find it harder to attract a mate
 - E) are less stressed than forest birds
 
 Açıklama: Trafik gürültüsü düşük frekanslarda; daha tiz ötüş gürültünün üstünde daha kolay duyulur.
 
 **☐ yds-p013-q3 (baglam)** The word 'adapt' in the passage is closest in meaning to ___.
 
-- A) disappear
+- A) fight
 - B) complain
-- C) escape
-- D) adjust ✅
-- E) fight
+- C) disappear
+- D) escape
+- E) adjust ✅
 
 Açıklama: 'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak demektir.
 
@@ -344,21 +344,21 @@ Açıklama: 'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak
 
 **☐ yds-p014-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how hospitals are managed
-- B) why productivity always falls
-- C) the history of the weekend
+- A) the reasons why people should work more hours for more pay
+- B) the way hospitals organise their staff during the week
+- C) the history of the weekend in different countries
 - D) the possible benefits and limits of a shorter working week ✅
-- E) why people should work more hours
+- E) the reasons why productivity always falls with shorter hours
 
 Açıklama: Metin daha kısa bir çalışma haftasının olası yararlarını ve sınırlarını anlatır.
 
 **☐ yds-p014-q2 (cikarim)** It can be inferred from the passage that a four-day week in a hospital would probably ___.
 
-- A) close the hospital one day a week
-- B) increase burnout
-- C) require hiring more workers ✅
-- D) lower wages
-- E) reduce the number of staff
+- A) require hiring more workers ✅
+- B) reduce the number of staff
+- C) lead to lower wages for staff
+- D) close the hospital for a day
+- E) increase burnout among staff
 
 Açıklama: Hizmetler kesintisiz olmalı, daha fazla personel gerekir.
 
@@ -366,9 +366,9 @@ Açıklama: Hizmetler kesintisiz olmalı, daha fazla personel gerekir.
 
 - A) practical ✅
 - B) illegal
-- C) popular
-- D) dangerous
-- E) expensive
+- C) expensive
+- D) popular
+- E) dangerous
 
 Açıklama: 'may be feasible' uygulanabilir olabilir demektir.
 
@@ -386,21 +386,21 @@ Açıklama: 'may be feasible' uygulanabilir olabilir demektir.
 
 **☐ yds-p015-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why antibiotics kill viruses
-- B) why livestock farming should stop
-- C) how to treat a cold
-- D) the history of surgery
+- A) why new antibiotics are no longer needed for routine surgery
+- B) why farmers should stop keeping livestock to prevent resistance
+- C) how doctors decide which patients need surgery for an infection
+- D) why antibiotics are the most effective treatment for a common cold
 - E) how bacteria become resistant to antibiotics and why this is dangerous ✅
 
 Açıklama: Metin bakterilerin antibiyotiklere nasıl direnç kazandığını ve bunun neden tehlikeli olduğunu anlatır.
 
 **☐ yds-p015-q2 (cikarim)** It can be inferred from the passage that taking antibiotics for a cold ___.
 
-- A) cures the virus quickly
-- B) reduces the need for new drugs
-- C) is recommended by experts
-- D) prevents surgery
-- E) does not help and may contribute to resistance ✅
+- A) is what most experts recommend
+- B) makes routine surgery much safer
+- C) reduces the need for new antibiotics
+- D) cures the virus that causes the cold
+- E) does not help and may add to resistance ✅
 
 Açıklama: Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve dirence katkıda bulunabilir.
 
@@ -409,8 +409,8 @@ Açıklama: Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve d
 - A) become weaker
 - B) die
 - C) increase in number ✅
-- D) move away
-- E) change shape
+- D) change shape
+- E) move away
 
 Açıklama: 'survive and multiply' hayatta kalıp sayıca artmak demektir.
 
@@ -428,30 +428,30 @@ Açıklama: 'survive and multiply' hayatta kalıp sayıca artmak demektir.
 
 **☐ yds-p016-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why deserts are beautiful
-- B) the causes of desertification and efforts to reverse it ✅
-- C) the history of agriculture
-- D) how to grow vegetables in sand
-- E) why drought is the only cause of deserts
+- A) how farmers grow vegetables successfully in sandy soil
+- B) why drought is the only real cause of desertification
+- C) the history of agriculture in the world's dry regions
+- D) the causes of desertification and efforts to reverse it ✅
+- E) why planting trees makes the soil easier to erode
 
 Açıklama: Metin çölleşmenin nedenlerini ve onu tersine çevirme çabalarını anlatır.
 
 **☐ yds-p016-q2 (cikarim)** It can be inferred from the passage that tree-planting projects may fail when ___.
 
-- A) rain falls regularly
-- B) the soil is protected
-- C) local people are not involved ✅
-- D) residents care for the trees
-- E) there is a long-term commitment
+- A) local people are not involved ✅
+- B) the soil is protected by plants
+- C) there is a long-term commitment
+- D) rain falls regularly in the area
+- E) residents look after the trees
 
 Açıklama: Projeler yerel sakinler katıldığında en iyi sonucu verir; katılmadıklarında başarısız olabilir.
 
 **☐ yds-p016-q3 (baglam)** The word 'restore' in the passage is closest in meaning to ___.
 
-- A) measure
+- A) abandon
 - B) divide
-- C) abandon
-- D) sell
+- C) sell
+- D) measure
 - E) bring back to a good condition ✅
 
 Açıklama: 'restore land' araziyi eski, iyi hâline getirmek demektir.

@@ -9,72 +9,72 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ☐ | yds-0633 | **forget** | verb · temel | unutmak | forget quickly — çabuk unutmak<br>easily forgotten — kolayca unutulan | People forget most new information within days.<br>*İnsanlar yeni bilgilerin çoğunu birkaç gün içinde unutur.* |  | |
 | ☐ | yds-0634 | **curve** | noun · akademik | eğri | a learning curve — öğrenme eğrisi<br>a steep curve — dik bir eğri | The graph shows a curve that falls steeply.<br>*Grafik dik biçimde düşen bir eğri gösteriyor.* |  | |
-| ☐ | yds-0635 | **steeply** | adverb · akademik | dik biçimde, keskin biçimde | rise steeply — keskin biçimde yükselmek<br>fall steeply — hızla düşmek | Prices rose steeply last winter.<br>*Fiyatlar geçen kış keskin biçimde yükseldi.* | sharply | |
+| ☐ | yds-0635 | **steeply** | adverb · alan | dik biçimde, keskin biçimde | rise steeply — keskin biçimde yükselmek<br>fall steeply — hızla düşmek | Prices rose steeply last winter.<br>*Fiyatlar geçen kış keskin biçimde yükseldi.* | sharply | |
 | ☐ | yds-0636 | **review** | verb · akademik | gözden geçirmek, tekrar etmek | review notes — notları gözden geçirmek<br>review regularly — düzenli tekrar etmek | Review your notes before the exam.<br>*Sınavdan önce notlarını gözden geçir.* |  | |
 | ☐ | yds-0637 | **interval** | noun · akademik | aralık | at regular intervals — düzenli aralıklarla<br>increasing intervals — artan aralıklar | Buses leave at ten-minute intervals.<br>*Otobüsler on dakikalık aralıklarla kalkıyor.* |  | |
 | ☐ | yds-0638 | **spacing** | noun · akademik | aralıklandırma | the spacing effect — aralıklandırma etkisi<br>even spacing — eşit aralık | The spacing of study sessions matters.<br>*Çalışma oturumlarının aralıklandırılması önemlidir.* |  | |
 | ☐ | yds-0639 | **durable** | adjective · akademik | kalıcı, dayanıklı | durable memories — kalıcı anılar<br>durable materials — dayanıklı malzemeler | This material is light but durable.<br>*Bu malzeme hafif ama dayanıklı.* | lasting | |
 | ☐ | yds-0640 | **recall** | noun · akademik | hatırlama | free recall — serbest hatırlama<br>total recall — eksiksiz hatırlama | Recall improves when information is reviewed.<br>*Bilgi gözden geçirildiğinde hatırlama iyileşir.* |  | |
-| ☐ | yds-0641 | **effortful** | adjective · akademik | çaba gerektiren | effortful learning — çaba gerektiren öğrenme<br>effortful recall — zorlanarak hatırlama | Effortful practice leads to better learning.<br>*Çaba gerektiren alıştırma daha iyi öğrenmeye yol açar.* |  | |
-| ☐ | yds-0642 | **reread** | verb · akademik | yeniden okumak | reread a chapter — bir bölümü yeniden okumak<br>reread carefully — dikkatle yeniden okumak | Many students reread their textbooks.<br>*Birçok öğrenci ders kitaplarını yeniden okur.* |  | |
+| ☐ | yds-0641 | **effortful** | adjective · alan | çaba gerektiren | effortful learning — çaba gerektiren öğrenme<br>effortful recall — zorlanarak hatırlama | Effortful practice leads to better learning.<br>*Çaba gerektiren alıştırma daha iyi öğrenmeye yol açar.* |  | |
+| ☐ | yds-0642 | **reread** | verb · temel | yeniden okumak | reread a chapter — bir bölümü yeniden okumak<br>reread carefully — dikkatle yeniden okumak | Many students reread their textbooks.<br>*Birçok öğrenci ders kitaplarını yeniden okur.* |  | |
 | ☐ | yds-0643 | **passive** | adjective · akademik | edilgen, pasif | passive learning — pasif öğrenme<br>a passive role — edilgen bir rol | Watching videos is often a passive activity.<br>*Video izlemek çoğu zaman pasif bir etkinliktir.* |  | |
 | ☐ | yds-0644 | **quiz** | verb · akademik | sınamak, soru sormak | quiz yourself — kendini sınamak<br>quiz students — öğrencilere kısa sınav yapmak | Quiz yourself after each chapter.<br>*Her bölümden sonra kendini sına.* | test | |
-| ☐ | yds-0645 | **flashcard** | noun · akademik | kelime kartı | use flashcards — kelime kartları kullanmak<br>digital flashcards — dijital kartlar | Flashcards help students learn vocabulary.<br>*Kelime kartları öğrencilerin kelime öğrenmesine yardım eder.* |  | |
+| ☐ | yds-0645 | **flashcard** | noun · temel | kelime kartı | use flashcards — kelime kartları kullanmak<br>digital flashcards — dijital kartlar | Flashcards help students learn vocabulary.<br>*Kelime kartları öğrencilerin kelime öğrenmesine yardım eder.* |  | |
 | ☐ | yds-0646 | **principle** | noun · akademik | ilke | a basic principle — temel bir ilke<br>in principle — ilke olarak | The app is based on a simple principle.<br>*Uygulama basit bir ilkeye dayanıyor.* |  | |
-| ☐ | yds-0647 | **efficient** | adjective · akademik | verimli, etkin | an efficient method — verimli bir yöntem<br>energy-efficient — enerji verimli | This is the most efficient way to learn.<br>*Bu öğrenmenin en verimli yoludur.* | effective | |
-| ☐ | yds-0648 | **waste** | noun · akademik | atık, israf | food waste — gıda israfı<br>a waste of time — zaman kaybı | Food waste is a global problem.<br>*Gıda israfı küresel bir sorundur.* |  | |
+| ☐ | yds-0647 | **efficient** | adjective · temel | verimli, etkin | an efficient method — verimli bir yöntem<br>energy-efficient — enerji verimli | This is the most efficient way to learn.<br>*Bu öğrenmenin en verimli yoludur.* | effective | |
+| ☐ | yds-0648 | **waste** | noun · temel | atık, israf | food waste — gıda israfı<br>a waste of time — zaman kaybı | Food waste is a global problem.<br>*Gıda israfı küresel bir sorundur.* |  | |
 | ☐ | yds-0649 | **portion** | noun · akademik | kısım, porsiyon | a large portion of — ...in büyük bir kısmı<br>portion size — porsiyon büyüklüğü | A large portion of the budget goes on salaries.<br>*Bütçenin büyük bir kısmı maaşlara gidiyor.* | part, share | |
-| ☐ | yds-0650 | **storage** | noun · akademik | depolama | cold storage — soğuk hava deposu<br>storage facilities — depolama tesisleri | Poor storage causes much of the food to rot.<br>*Kötü depolama gıdanın büyük kısmının çürümesine yol açıyor.* |  | |
+| ☐ | yds-0650 | **storage** | noun · temel | depolama | cold storage — soğuk hava deposu<br>storage facilities — depolama tesisleri | Poor storage causes much of the food to rot.<br>*Kötü depolama gıdanın büyük kısmının çürümesine yol açıyor.* |  | |
 | ☐ | yds-0651 | **rot** | verb · akademik | çürümek | rot quickly — hızla çürümek<br>left to rot — çürümeye terk edilmiş | Fruit rots quickly in hot weather.<br>*Meyve sıcak havada hızla çürür.* | decay | |
-| ☐ | yds-0652 | **household** | noun · akademik | hane | household waste — evsel atık<br>a typical household — tipik bir hane | The average household throws away a lot of food.<br>*Ortalama bir hane çok miktarda yiyecek atıyor.* |  | |
+| ☐ | yds-0652 | **household** | noun · temel | hane | household waste — evsel atık<br>a typical household — tipik bir hane | The average household throws away a lot of food.<br>*Ortalama bir hane çok miktarda yiyecek atıyor.* |  | |
 | ☐ | yds-0653 | **throw away** | verb · temel | atmak | throw away food — yiyecek atmak<br>throw away rubbish — çöp atmak | Do not throw away bread; feed it to the birds.<br>*Ekmeği atmayın; kuşlara verin.* | discard | |
 | ☐ | yds-0654 | **appearance** | noun · akademik | görünüm, görünüş | physical appearance — fiziksel görünüm<br>judge by appearance — görünüşe göre yargılamak | Supermarkets reject vegetables because of their appearance.<br>*Süpermarketler sebzeleri görünüşleri nedeniyle reddediyor.* |  | |
 | ☐ | yds-0655 | **imperfect** | adjective · akademik | kusurlu, mükemmel olmayan | imperfect fruit — kusurlu meyve<br>an imperfect system — kusursuz olmayan bir sistem | Imperfect fruit is often sold more cheaply.<br>*Kusurlu meyve çoğu zaman daha ucuza satılır.* |  | |
 | ☐ | yds-0656 | **label** | noun · temel | etiket | food labels — gıda etiketleri<br>read the label — etiketi okumak | Always read the label before buying.<br>*Satın almadan önce her zaman etiketi okuyun.* |  | |
 | ☐ | yds-0657 | **confusion** | noun · akademik | karışıklık, kafa karışıklığı | cause confusion — karışıklığa yol açmak<br>confusion about — ...hakkında kafa karışıklığı | There is confusion about the new rules.<br>*Yeni kurallar hakkında kafa karışıklığı var.* |  | |
-| ☐ | yds-0658 | **edible** | adjective · akademik | yenilebilir | edible plants — yenilebilir bitkiler<br>perfectly edible — gayet yenilebilir | Some wild mushrooms are edible.<br>*Bazı yabani mantarlar yenilebilir.* |  | |
-| ☐ | yds-0659 | **greenhouse gas** | noun · akademik | sera gazı | greenhouse gas emissions — sera gazı salımları<br>reduce greenhouse gases — sera gazlarını azaltmak | Methane is a powerful greenhouse gas.<br>*Metan güçlü bir sera gazıdır.* |  | |
+| ☐ | yds-0658 | **edible** | adjective · alan | yenilebilir | edible plants — yenilebilir bitkiler<br>perfectly edible — gayet yenilebilir | Some wild mushrooms are edible.<br>*Bazı yabani mantarlar yenilebilir.* |  | |
+| ☐ | yds-0659 | **greenhouse gas** | noun · alan | sera gazı | greenhouse gas emissions — sera gazı salımları<br>reduce greenhouse gases — sera gazlarını azaltmak | Methane is a powerful greenhouse gas.<br>*Metan güçlü bir sera gazıdır.* |  | |
 | ☐ | yds-0660 | **decompose** | verb · akademik | ayrışmak, çürümek | decompose slowly — yavaşça ayrışmak<br>decomposing waste — ayrışan atık | Plastic does not decompose easily.<br>*Plastik kolayca ayrışmaz.* | rot | |
-| ☐ | yds-0661 | **donate** | verb · akademik | bağışlamak | donate money — para bağışlamak<br>donate blood — kan bağışlamak | Many people donate blood regularly.<br>*Birçok kişi düzenli olarak kan bağışlıyor.* |  | |
+| ☐ | yds-0661 | **donate** | verb · temel | bağışlamak | donate money — para bağışlamak<br>donate blood — kan bağışlamak | Many people donate blood regularly.<br>*Birçok kişi düzenli olarak kan bağışlıyor.* |  | |
 | ☐ | yds-0662 | **laughter** | noun · temel | kahkaha, gülme | burst into laughter — kahkahaya boğulmak<br>the sound of laughter — kahkaha sesi | The room was filled with laughter.<br>*Oda kahkaha sesleriyle doldu.* |  | |
 | ☐ | yds-0663 | **joke** | noun · temel | şaka, fıkra | tell a joke — fıkra anlatmak<br>a bad joke — kötü bir şaka | He told a joke that made everyone laugh.<br>*Herkesi güldüren bir fıkra anlattı.* |  | |
 | ☐ | yds-0664 | **conversation** | noun · temel | sohbet, konuşma | have a conversation — sohbet etmek<br>a long conversation — uzun bir konuşma | We had a long conversation about the future.<br>*Gelecek hakkında uzun bir sohbet ettik.* |  | |
-| ☐ | yds-0665 | **signal** | noun · akademik | işaret, sinyal | send a signal — işaret göndermek<br>a clear signal — açık bir işaret | A smile is a signal of friendship.<br>*Gülümseme bir dostluk işaretidir.* | sign | |
-| ☐ | yds-0666 | **bond** | noun · akademik | bağ | a strong bond — güçlü bir bağ<br>social bonds — toplumsal bağlar | There is a strong bond between the two sisters.<br>*İki kız kardeş arasında güçlü bir bağ var.* | tie | |
-| ☐ | yds-0667 | **contagious** | adjective · akademik | bulaşıcı | a contagious disease — bulaşıcı bir hastalık<br>contagious laughter — bulaşıcı kahkaha | Her enthusiasm was contagious.<br>*Coşkusu bulaşıcıydı.* | infectious | |
-| ☐ | yds-0668 | **primate** | noun · akademik | primat | non-human primates — insan dışı primatlar<br>primate species — primat türleri | Monkeys and apes are primates.<br>*Maymunlar ve insansı maymunlar primattır.* |  | |
+| ☐ | yds-0665 | **signal** | noun · temel | işaret, sinyal | send a signal — işaret göndermek<br>a clear signal — açık bir işaret | A smile is a signal of friendship.<br>*Gülümseme bir dostluk işaretidir.* | sign | |
+| ☐ | yds-0666 | **bond** | noun · temel | bağ | a strong bond — güçlü bir bağ<br>social bonds — toplumsal bağlar | There is a strong bond between the two sisters.<br>*İki kız kardeş arasında güçlü bir bağ var.* | tie | |
+| ☐ | yds-0667 | **contagious** | adjective · alan | bulaşıcı | a contagious disease — bulaşıcı bir hastalık<br>contagious laughter — bulaşıcı kahkaha | Her enthusiasm was contagious.<br>*Coşkusu bulaşıcıydı.* | infectious | |
+| ☐ | yds-0668 | **primate** | noun · alan | primat | non-human primates — insan dışı primatlar<br>primate species — primat türleri | Monkeys and apes are primates.<br>*Maymunlar ve insansı maymunlar primattır.* |  | |
 | ☐ | yds-0669 | **play** | noun · temel | oyun | children at play — oyun oynayan çocuklar<br>rough play — sert oyun | Play is important for children's development.<br>*Oyun çocukların gelişimi için önemlidir.* |  | |
-| ☐ | yds-0670 | **predate** | verb · akademik | ...den önce var olmak | predate humans — insanlardan önce var olmak<br>predate the war — savaştan önceye dayanmak | The church predates the castle by a century.<br>*Kilise kaleden bir yüzyıl öncesine dayanıyor.* |  | |
+| ☐ | yds-0670 | **predate** | verb · alan | ...den önce var olmak | predate humans — insanlardan önce var olmak<br>predate the war — savaştan önceye dayanmak | The church predates the castle by a century.<br>*Kilise kaleden bir yüzyıl öncesine dayanıyor.* |  | |
 | ☐ | yds-0671 | **tension** | noun · akademik | gerginlik, gerilim | reduce tension — gerginliği azaltmak<br>rising tension — artan gerilim | A joke can reduce tension in a meeting.<br>*Bir şaka toplantıdaki gerginliği azaltabilir.* |  | |
-| ☐ | yds-0672 | **endorphin** | noun · akademik | endorfin | release endorphins — endorfin salmak<br>endorphin levels — endorfin düzeyleri | Running releases endorphins.<br>*Koşmak endorfin salgılatır.* |  | |
+| ☐ | yds-0672 | **endorphin** | noun · alan | endorfin | release endorphins — endorfin salmak<br>endorphin levels — endorfin düzeyleri | Running releases endorphins.<br>*Koşmak endorfin salgılatır.* |  | |
 | ☐ | yds-0673 | **threshold** | noun · akademik | eşik | pain threshold — ağrı eşiği<br>above the threshold — eşiğin üstünde | People have different pain thresholds.<br>*İnsanların ağrı eşikleri farklıdır.* |  | |
 | ☐ | yds-0674 | **companion** | noun · akademik | arkadaş, yoldaş | a travelling companion — yol arkadaşı<br>a constant companion — sürekli bir yoldaş | The dog was his faithful companion.<br>*Köpek onun sadık yoldaşıydı.* |  | |
-| ☐ | yds-0675 | **audience** | noun · akademik | dinleyici, izleyici | a large audience — geniş bir izleyici kitlesi<br>in front of an audience — izleyici önünde | The audience laughed at every joke.<br>*İzleyiciler her şakaya güldü.* |  | |
-| ☐ | yds-0676 | **microplastic** | noun · akademik | mikroplastik | microplastic pollution — mikroplastik kirliliği<br>found microplastics — mikroplastik bulunan | Microplastics have been found in drinking water.<br>*İçme suyunda mikroplastik bulundu.* |  | |
+| ☐ | yds-0675 | **audience** | noun · temel | dinleyici, izleyici | a large audience — geniş bir izleyici kitlesi<br>in front of an audience — izleyici önünde | The audience laughed at every joke.<br>*İzleyiciler her şakaya güldü.* |  | |
+| ☐ | yds-0676 | **microplastic** | noun · alan | mikroplastik | microplastic pollution — mikroplastik kirliliği<br>found microplastics — mikroplastik bulunan | Microplastics have been found in drinking water.<br>*İçme suyunda mikroplastik bulundu.* |  | |
 | ☐ | yds-0677 | **fragment** | noun · akademik | parça, kırıntı | small fragments — küçük parçalar<br>fragments of glass — cam kırıkları | Fragments of pottery were found at the site.<br>*Alanda çanak çömlek parçaları bulundu.* | piece | |
 | ☐ | yds-0678 | **clothing** | noun · temel | giysi, kıyafet | protective clothing — koruyucu giysi<br>synthetic clothing — sentetik kıyafet | Synthetic clothing releases tiny fibres when washed.<br>*Sentetik giysiler yıkandığında çok küçük lifler bırakır.* |  | |
 | ☐ | yds-0679 | **tyre** | noun · temel | lastik (araç) | car tyres — araba lastikleri<br>tyre wear — lastik aşınması | Old tyres can be recycled.<br>*Eski lastikler geri dönüştürülebilir.* |  | |
-| ☐ | yds-0680 | **wear** | noun · akademik | aşınma, yıpranma | wear and tear — aşınma ve yıpranma<br>show signs of wear — yıpranma belirtileri göstermek | The carpet shows signs of wear.<br>*Halı yıpranma belirtileri gösteriyor.* |  | |
-| ☐ | yds-0681 | **remote** | adjective · akademik | ücra, uzak | remote areas — ücra bölgeler<br>remote islands — uzak adalar | The village is in a remote area.<br>*Köy ücra bir bölgede.* |  | |
-| ☐ | yds-0682 | **ingest** | verb · akademik | yutmak, sindirim yoluyla almak | ingest plastic — plastik yutmak<br>accidentally ingested — kazara yutulmuş | Fish may ingest small pieces of plastic.<br>*Balıklar küçük plastik parçaları yutabilir.* | swallow | |
-| ☐ | yds-0683 | **food chain** | noun · akademik | besin zinciri | enter the food chain — besin zincirine girmek<br>at the top of the food chain — besin zincirinin tepesinde | Chemicals can accumulate in the food chain.<br>*Kimyasallar besin zincirinde birikebilir.* |  | |
-| ☐ | yds-0684 | **bloodstream** | noun · akademik | kan dolaşımı | enter the bloodstream — kana karışmak<br>in the bloodstream — kanda | The drug quickly enters the bloodstream.<br>*İlaç hızla kana karışır.* |  | |
+| ☐ | yds-0680 | **wear** | noun · temel | aşınma, yıpranma | wear and tear — aşınma ve yıpranma<br>show signs of wear — yıpranma belirtileri göstermek | The carpet shows signs of wear.<br>*Halı yıpranma belirtileri gösteriyor.* |  | |
+| ☐ | yds-0681 | **remote** | adjective · temel | ücra, uzak | remote areas — ücra bölgeler<br>remote islands — uzak adalar | The village is in a remote area.<br>*Köy ücra bir bölgede.* |  | |
+| ☐ | yds-0682 | **ingest** | verb · alan | yutmak, sindirim yoluyla almak | ingest plastic — plastik yutmak<br>accidentally ingested — kazara yutulmuş | Fish may ingest small pieces of plastic.<br>*Balıklar küçük plastik parçaları yutabilir.* | swallow | |
+| ☐ | yds-0683 | **food chain** | noun · alan | besin zinciri | enter the food chain — besin zincirine girmek<br>at the top of the food chain — besin zincirinin tepesinde | Chemicals can accumulate in the food chain.<br>*Kimyasallar besin zincirinde birikebilir.* |  | |
+| ☐ | yds-0684 | **bloodstream** | noun · alan | kan dolaşımı | enter the bloodstream — kana karışmak<br>in the bloodstream — kanda | The drug quickly enters the bloodstream.<br>*İlaç hızla kana karışır.* |  | |
 | ☐ | yds-0685 | **uncertain** | adjective · akademik | belirsiz, emin olmayan | remain uncertain — belirsiz kalmak<br>an uncertain future — belirsiz bir gelecek | The effects of the policy remain uncertain.<br>*Politikanın etkileri belirsizliğini koruyor.* | unclear | |
 | ☐ | yds-0686 | **caution** | noun · akademik | dikkat, ihtiyat | with caution — dikkatle<br>urge caution — dikkatli olmaya çağırmak | The results should be treated with caution.<br>*Sonuçlara ihtiyatla yaklaşılmalıdır.* |  | |
-| ☐ | yds-0687 | **filter** | noun · akademik | filtre, süzgeç | water filter — su filtresi<br>air filter — hava filtresi | A filter removes dirt from the water.<br>*Bir filtre sudaki kiri temizler.* |  | |
+| ☐ | yds-0687 | **filter** | noun · temel | filtre, süzgeç | water filter — su filtresi<br>air filter — hava filtresi | A filter removes dirt from the water.<br>*Bir filtre sudaki kiri temizler.* |  | |
 | ☐ | yds-0688 | **washing machine** | noun · temel | çamaşır makinesi | a washing machine filter — çamaşır makinesi filtresi<br>load the washing machine — çamaşır makinesini doldurmak | The washing machine has broken down.<br>*Çamaşır makinesi bozuldu.* |  | |
 | ☐ | yds-0689 | **cosmetic** | noun · akademik | kozmetik ürün | cosmetics industry — kozmetik sektörü<br>natural cosmetics — doğal kozmetikler | Some cosmetics contain tiny plastic beads.<br>*Bazı kozmetik ürünler minik plastik boncuklar içerir.* |  | |
-| ☐ | yds-0690 | **ban** | verb · akademik | yasaklamak | ban smoking — sigarayı yasaklamak<br>be banned from — ...den men edilmek | Several countries have banned plastic bags.<br>*Birkaç ülke plastik poşetleri yasakladı.* | prohibit | |
-| ☐ | yds-0691 | **syllable** | noun · akademik | hece | stressed syllable — vurgulu hece<br>a word of three syllables — üç heceli bir kelime | The word "banana" has three syllables.<br>*"Banana" kelimesinin üç hecesi var.* |  | |
+| ☐ | yds-0690 | **ban** | verb · temel | yasaklamak | ban smoking — sigarayı yasaklamak<br>be banned from — ...den men edilmek | Several countries have banned plastic bags.<br>*Birkaç ülke plastik poşetleri yasakladı.* | prohibit | |
+| ☐ | yds-0691 | **syllable** | noun · alan | hece | stressed syllable — vurgulu hece<br>a word of three syllables — üç heceli bir kelime | The word "banana" has three syllables.<br>*"Banana" kelimesinin üç hecesi var.* |  | |
 | ☐ | yds-0692 | **per** | preposition · akademik | başına, her bir ... için | per second — saniye başına<br>per person — kişi başına | The car uses six litres per hundred kilometres.<br>*Araba yüz kilometrede altı litre yakıyor.* |  | |
-| ☐ | yds-0693 | **speaker** | noun · akademik | konuşan kişi, konuşmacı | native speaker — anadili konuşanı<br>fast speakers — hızlı konuşanlar | Native speakers often talk very quickly.<br>*Anadili konuşanlar çoğu zaman çok hızlı konuşur.* |  | |
+| ☐ | yds-0693 | **speaker** | noun · temel | konuşan kişi, konuşmacı | native speaker — anadili konuşanı<br>fast speakers — hızlı konuşanlar | Native speakers often talk very quickly.<br>*Anadili konuşanlar çoğu zaman çok hızlı konuşur.* |  | |
 | ☐ | yds-0694 | **dense** | adjective · akademik | yoğun | dense information — yoğun bilgi<br>a dense forest — sık bir orman | The report is full of dense technical language.<br>*Rapor yoğun teknik dille dolu.* |  | |
 | ☐ | yds-0695 | **roughly** | adverb · akademik | yaklaşık olarak, kabaca | roughly equal — yaklaşık eşit<br>roughly speaking — kabaca söylemek gerekirse | The two countries are roughly the same size.<br>*İki ülke yaklaşık aynı büyüklükte.* | approximately | |
-| ☐ | yds-0696 | **rate** | noun · akademik | hız, oran | at a rate of — ...hızında<br>the rate of change — değişim hızı | The population is growing at a fast rate.<br>*Nüfus hızlı bir oranda artıyor.* |  | |
+| ☐ | yds-0696 | **rate** | noun · temel | hız, oran | at a rate of — ...hızında<br>the rate of change — değişim hızı | The population is growing at a fast rate.<br>*Nüfus hızlı bir oranda artıyor.* |  | |
 | ☐ | yds-0697 | **constraint** | noun · akademik | kısıt, sınırlama | time constraints — zaman kısıtları<br>financial constraints — mali kısıtlar | Because of time constraints, we cannot discuss every question.<br>*Zaman kısıtları nedeniyle her soruyu tartışamayız.* | limitation | |
-| ☐ | yds-0698 | **cognitive** | adjective · akademik | bilişsel | cognitive abilities — bilişsel yetenekler<br>cognitive development — bilişsel gelişim | Sleep is important for cognitive development.<br>*Uyku bilişsel gelişim için önemlidir.* |  | |
+| ☐ | yds-0698 | **cognitive** | adjective · alan | bilişsel | cognitive abilities — bilişsel yetenekler<br>cognitive development — bilişsel gelişim | Sleep is important for cognitive development.<br>*Uyku bilişsel gelişim için önemlidir.* |  | |
 | ☐ | yds-0699 | **surprisingly** | adverb · akademik | şaşırtıcı biçimde | surprisingly similar — şaşırtıcı biçimde benzer<br>not surprisingly — şaşırtıcı olmayan biçimde | The test was surprisingly easy.<br>*Sınav şaşırtıcı biçimde kolaydı.* |  | |
-| ☐ | yds-0700 | **tradeoff** | noun · akademik | ödünleşim, denge (kazanç ve kayıp arasında) | a tradeoff between — ...arasında bir ödünleşim<br>make a tradeoff — ödünleşim yapmak | There is a tradeoff between speed and accuracy.<br>*Hız ile doğruluk arasında bir ödünleşim var.* |  | |
+| ☐ | yds-0700 | **trade-off** | noun · alan | ödünleşim, denge (kazanç ve kayıp arasında) | a trade-off between — ...arasında bir ödünleşim<br>make a trade-off — ödünleşim yapmak | There is a trade-off between speed and accuracy.<br>*Hız ile doğruluk arasında bir ödünleşim var.* |  | |
 | ☐ | yds-0701 | **abstract** | adjective · akademik | soyut | abstract ideas — soyut fikirler<br>abstract art — soyut sanat | Young children find abstract ideas difficult.<br>*Küçük çocuklar soyut fikirleri zor bulur.* | theoretical | |
 | ☐ | yds-0702 | **accessible** | adjective · akademik | erişilebilir | easily accessible — kolay erişilebilir<br>accessible to all — herkese açık | The museum is accessible to wheelchair users.<br>*Müze tekerlekli sandalye kullananlar için erişilebilir.* | available | |
 | ☐ | yds-0703 | **acknowledge** | verb · akademik | kabul etmek, teslim etmek | acknowledge a mistake — bir hatayı kabul etmek<br>widely acknowledged — yaygın olarak kabul edilen | The minister acknowledged that mistakes had been made.<br>*Bakan hatalar yapıldığını kabul etti.* | admit | |
@@ -104,14 +104,14 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0727 | **credible** | adjective · akademik | inandırıcı, güvenilir | a credible witness — güvenilir bir tanık<br>credible evidence — inandırıcı kanıt | The story is not very credible.<br>*Hikâye pek inandırıcı değil.* | believable | |
 | ☐ | yds-0728 | **criterion** | noun · akademik | ölçüt, kriter | meet the criteria — ölçütleri karşılamak<br>selection criteria — seçim ölçütleri | Price is not the only criterion.<br>*Fiyat tek ölçüt değil.* |  | |
 | ☐ | yds-0729 | **decisive** | adjective · akademik | belirleyici, kararlı | a decisive role — belirleyici bir rol<br>decisive action — kararlı eylem | The battle was decisive for the outcome of the war.<br>*Muharebe savaşın sonucu için belirleyiciydi.* |  | |
-| ☐ | yds-0730 | **deficiency** | noun · akademik | eksiklik, yetersizlik | vitamin deficiency — vitamin eksikliği<br>a serious deficiency — ciddi bir eksiklik | Iron deficiency can cause tiredness.<br>*Demir eksikliği yorgunluğa yol açabilir.* | lack | |
+| ☐ | yds-0730 | **deficiency** | noun · alan | eksiklik, yetersizlik | vitamin deficiency — vitamin eksikliği<br>a serious deficiency — ciddi bir eksiklik | Iron deficiency can cause tiredness.<br>*Demir eksikliği yorgunluğa yol açabilir.* | lack | |
 | ☐ | yds-0731 | **depict** | verb · akademik | betimlemek, tasvir etmek | depict a scene — bir sahneyi betimlemek<br>be depicted as — ...olarak tasvir edilmek | The painting depicts a busy market.<br>*Tablo kalabalık bir pazarı betimliyor.* | portray | |
 | ☐ | yds-0732 | **derive** | verb · akademik | türetmek, elde etmek | derive from — ...den türemek<br>derive pleasure — zevk almak | Many English words derive from Latin.<br>*Birçok İngilizce kelime Latinceden türer.* |  | |
 | ☐ | yds-0733 | **detect** | verb · akademik | saptamak, fark etmek | detect a change — bir değişikliği fark etmek<br>difficult to detect — saptaması zor | The test can detect the disease at an early stage.<br>*Test hastalığı erken bir evrede saptayabilir.* | discover | |
 | ☐ | yds-0734 | **dispose of** | verb · akademik | ...den kurtulmak, atmak | dispose of waste — atıkları bertaraf etmek<br>safely dispose of — güvenli biçimde atmak | It is important to dispose of batteries carefully.<br>*Pilleri dikkatle atmak önemlidir.* | get rid of | |
 | ☐ | yds-0735 | **drastic** | adjective · akademik | sert, köklü | drastic measures — sert önlemler<br>a drastic change — köklü bir değişiklik | The company took drastic measures to cut costs.<br>*Şirket maliyetleri azaltmak için sert önlemler aldı.* | extreme | |
-| ☐ | yds-0736 | **dwindle** | verb · akademik | azalmak, erimek | dwindling resources — azalan kaynaklar<br>dwindle away — yavaş yavaş erimek | The number of fish has dwindled.<br>*Balık sayısı azaldı.* | decrease | |
-| ☐ | yds-0737 | **empirical** | adjective · akademik | ampirik, deneysel | empirical evidence — ampirik kanıt<br>empirical research — deneysel araştırma | The theory lacks empirical support.<br>*Kuram ampirik destekten yoksun.* |  | |
+| ☐ | yds-0736 | **dwindle** | verb · alan | azalmak, erimek | dwindling resources — azalan kaynaklar<br>dwindle away — yavaş yavaş erimek | The number of fish has dwindled.<br>*Balık sayısı azaldı.* | decrease | |
+| ☐ | yds-0737 | **empirical** | adjective · alan | ampirik, deneysel | empirical evidence — ampirik kanıt<br>empirical research — deneysel araştırma | The theory lacks empirical support.<br>*Kuram ampirik destekten yoksun.* |  | |
 | ☐ | yds-0738 | **entail** | verb · akademik | gerektirmek, içermek | entail risks — riskler içermek<br>what the job entails — işin neler gerektirdiği | The job entails a lot of travel.<br>*İş çok fazla seyahat gerektiriyor.* | involve | |
 | ☐ | yds-0739 | **excessive** | adjective · akademik | aşırı | excessive use — aşırı kullanım<br>excessive force — aşırı güç | Excessive drinking damages the liver.<br>*Aşırı alkol tüketimi karaciğere zarar verir.* | too much | |
 | ☐ | yds-0740 | **explicit** | adjective · akademik | açık, net | explicit instructions — açık talimatlar<br>make explicit — açıkça belirtmek | The rules are not explicit.<br>*Kurallar açık değil.* | clear | |
@@ -120,7 +120,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0743 | **hypothetical** | adjective · akademik | varsayımsal | a hypothetical situation — varsayımsal bir durum<br>purely hypothetical — tamamen varsayımsal | Let us consider a hypothetical example.<br>*Varsayımsal bir örneği ele alalım.* |  | |
 | ☐ | yds-0744 | **implement** | verb · akademik | uygulamak, hayata geçirmek | implement a plan — bir planı uygulamak<br>implement changes — değişiklikleri hayata geçirmek | The new policy will be implemented next year.<br>*Yeni politika gelecek yıl uygulanacak.* | carry out | |
 | ☐ | yds-0745 | **implicit** | adjective · akademik | örtük, üstü kapalı | implicit criticism — üstü kapalı eleştiri<br>implicit in — ...de örtük olan | There was an implicit threat in his words.<br>*Sözlerinde üstü kapalı bir tehdit vardı.* |  | |
-| ☐ | yds-0746 | **incidence** | noun · akademik | görülme sıklığı | the incidence of disease — hastalığın görülme sıklığı<br>a high incidence — yüksek sıklık | The incidence of the disease has fallen.<br>*Hastalığın görülme sıklığı azaldı.* | rate | |
+| ☐ | yds-0746 | **incidence** | noun · alan | görülme sıklığı | the incidence of disease — hastalığın görülme sıklığı<br>a high incidence — yüksek sıklık | The incidence of the disease has fallen.<br>*Hastalığın görülme sıklığı azaldı.* | rate | |
 | ☐ | yds-0747 | **incorporate** | verb · akademik | dahil etmek, katmak | incorporate into — ...e dahil etmek<br>incorporate ideas — fikirleri katmak | The new design incorporates many safety features.<br>*Yeni tasarım birçok güvenlik özelliğini içeriyor.* | include | |
 | ☐ | yds-0748 | **indispensable** | adjective · akademik | vazgeçilmez | indispensable to — ...için vazgeçilmez<br>an indispensable tool — vazgeçilmez bir araç | Mobile phones have become indispensable.<br>*Cep telefonları vazgeçilmez hâle geldi.* | essential | |
 | ☐ | yds-0749 | **induce** | verb · akademik | neden olmak, ikna etmek | induce sleep — uyku getirmek<br>induce someone to — birini ...e ikna etmek | Some drugs induce sleep.<br>*Bazı ilaçlar uyku getirir.* | cause | |
@@ -130,20 +130,20 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0753 | **irrelevant** | adjective · akademik | ilgisiz, alakasız | irrelevant to — ...ile ilgisiz<br>largely irrelevant — büyük ölçüde alakasız | His age is irrelevant to the job.<br>*Yaşı işle ilgisiz.* |  | |
 | ☐ | yds-0754 | **legitimate** | adjective · akademik | meşru, haklı | a legitimate concern — haklı bir kaygı<br>legitimate government — meşru hükümet | Parents have a legitimate concern about safety.<br>*Ebeveynlerin güvenlik konusunda haklı bir kaygısı var.* | valid | |
 | ☐ | yds-0755 | **magnify** | verb · akademik | büyütmek, abartmak | magnify the problem — sorunu büyütmek<br>magnified image — büyütülmüş görüntü | The media tend to magnify small problems.<br>*Medya küçük sorunları büyütme eğiliminde.* | exaggerate | |
-| ☐ | yds-0756 | **mediate** | verb · akademik | arabuluculuk yapmak | mediate between — ...arasında arabuluculuk yapmak<br>mediate a dispute — bir anlaşmazlıkta arabulucu olmak | A neutral country agreed to mediate between the two sides.<br>*Tarafsız bir ülke iki taraf arasında arabuluculuk yapmayı kabul etti.* |  | |
+| ☐ | yds-0756 | **mediate** | verb · alan | arabuluculuk yapmak | mediate between — ...arasında arabuluculuk yapmak<br>mediate a dispute — bir anlaşmazlıkta arabulucu olmak | A neutral country agreed to mediate between the two sides.<br>*Tarafsız bir ülke iki taraf arasında arabuluculuk yapmayı kabul etti.* |  | |
 | ☐ | yds-0757 | **notable** | adjective · akademik | kayda değer, dikkat çekici | a notable exception — kayda değer bir istisna<br>notable success — dikkat çekici başarı | With a few notable exceptions, the results were poor.<br>*Kayda değer birkaç istisna dışında sonuçlar zayıftı.* | remarkable | |
-| ☐ | yds-0758 | **oblige** | verb · akademik | zorunlu kılmak | be obliged to — ...mek zorunda olmak<br>feel obliged — kendini zorunlu hissetmek | Companies are obliged to publish their accounts.<br>*Şirketler hesaplarını yayımlamak zorundadır.* | require | |
+| ☐ | yds-0758 | **oblige** | verb · alan | zorunlu kılmak | be obliged to — ...mek zorunda olmak<br>feel obliged — kendini zorunlu hissetmek | Companies are obliged to publish their accounts.<br>*Şirketler hesaplarını yayımlamak zorundadır.* | require | |
 | ☐ | yds-0759 | **obsolete** | adjective · akademik | eskimiş, modası geçmiş | become obsolete — eskimek<br>obsolete technology — eskimiş teknoloji | Many jobs will become obsolete.<br>*Birçok meslek modası geçmiş hâle gelecek.* | outdated | |
 | ☐ | yds-0760 | **optimal** | adjective · akademik | en uygun, optimal | optimal conditions — en uygun koşullar<br>optimal level — optimum düzey | The plants grow best under optimal conditions.<br>*Bitkiler en uygun koşullarda en iyi büyür.* | ideal | |
 | ☐ | yds-0761 | **parallel** | noun · akademik | benzerlik, paralel | draw a parallel — benzerlik kurmak<br>without parallel — eşsiz | There are many parallels between the two cases.<br>*İki vaka arasında birçok benzerlik var.* | similarity | |
-| ☐ | yds-0762 | **perpetuate** | verb · akademik | sürdürmek, kalıcılaştırmak | perpetuate inequality — eşitsizliği sürdürmek<br>perpetuate a myth — bir efsaneyi yaşatmak | The system perpetuates inequality.<br>*Sistem eşitsizliği sürdürüyor.* |  | |
+| ☐ | yds-0762 | **perpetuate** | verb · alan | sürdürmek, kalıcılaştırmak | perpetuate inequality — eşitsizliği sürdürmek<br>perpetuate a myth — bir efsaneyi yaşatmak | The system perpetuates inequality.<br>*Sistem eşitsizliği sürdürüyor.* |  | |
 | ☐ | yds-0763 | **pinpoint** | verb · akademik | tam olarak belirlemek | pinpoint the cause — nedeni tam olarak belirlemek<br>difficult to pinpoint — tam belirlemesi zor | Doctors could not pinpoint the cause of the pain.<br>*Doktorlar ağrının nedenini tam olarak belirleyemedi.* | identify | |
-| ☐ | yds-0764 | **proficient** | adjective · akademik | yetkin, usta | proficient in — ...de yetkin<br>a proficient user — yetkin bir kullanıcı | She is proficient in three languages.<br>*Üç dilde yetkin.* | skilled | |
-| ☐ | yds-0765 | **proponent** | noun · akademik | savunucu | a leading proponent — önde gelen bir savunucu<br>proponents of — ...in savunucuları | Proponents of the plan say it will create jobs.<br>*Planın savunucuları iş yaratacağını söylüyor.* | supporter | |
+| ☐ | yds-0764 | **proficient** | adjective · alan | yetkin, usta | proficient in — ...de yetkin<br>a proficient user — yetkin bir kullanıcı | She is proficient in three languages.<br>*Üç dilde yetkin.* | skilled | |
+| ☐ | yds-0765 | **proponent** | noun · alan | savunucu | a leading proponent — önde gelen bir savunucu<br>proponents of — ...in savunucuları | Proponents of the plan say it will create jobs.<br>*Planın savunucuları iş yaratacağını söylüyor.* | supporter | |
 | ☐ | yds-0766 | **rationale** | noun · akademik | gerekçe, mantık | the rationale behind — ...in ardındaki gerekçe<br>a clear rationale — açık bir gerekçe | What is the rationale behind the decision?<br>*Kararın ardındaki gerekçe nedir?* | reason | |
 | ☐ | yds-0767 | **reconcile** | verb · akademik | uzlaştırmak, bağdaştırmak | reconcile differences — farklılıkları uzlaştırmak<br>reconcile A with B — A ile B'yi bağdaştırmak | It is hard to reconcile work and family life.<br>*İş ve aile yaşamını bağdaştırmak zor.* |  | |
 | ☐ | yds-0768 | **redundant** | adjective · akademik | gereksiz, işten çıkarılmış | make redundant — işten çıkarmak<br>redundant information — gereksiz bilgi | Hundreds of workers were made redundant.<br>*Yüzlerce işçi işten çıkarıldı.* | unnecessary | |
-| ☐ | yds-0769 | **refute** | verb · akademik | çürütmek, yalanlamak | refute a claim — bir iddiayı çürütmek<br>refute an argument — bir argümanı çürütmek | Scientists have refuted the theory.<br>*Bilim insanları kuramı çürüttü.* | disprove | |
+| ☐ | yds-0769 | **refute** | verb · alan | çürütmek, yalanlamak | refute a claim — bir iddiayı çürütmek<br>refute an argument — bir argümanı çürütmek | Scientists have refuted the theory.<br>*Bilim insanları kuramı çürüttü.* | disprove | |
 | ☐ | yds-0770 | **reinforce** | verb · akademik | pekiştirmek, güçlendirmek | reinforce learning — öğrenmeyi pekiştirmek<br>reinforce a belief — bir inancı güçlendirmek | Practice reinforces what you have learned.<br>*Alıştırma öğrendiklerinizi pekiştirir.* | strengthen | |
 | ☐ | yds-0771 | **relevant** | adjective · akademik | ilgili, alakalı | relevant to — ...ile ilgili<br>relevant information — ilgili bilgi | Please include all relevant information.<br>*Lütfen tüm ilgili bilgileri ekleyin.* |  | |
 | ☐ | yds-0772 | **replicate** | verb · akademik | tekrarlamak, çoğaltmak | replicate a study — bir çalışmayı tekrarlamak<br>difficult to replicate — tekrarlaması zor | Other scientists failed to replicate the results.<br>*Diğer bilim insanları sonuçları tekrarlayamadı.* | repeat | |
@@ -152,7 +152,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ yds-p031 · How to remember what you learn
 
-88 kelime · hedefler: forget (forget), curve (curve), steeply (steeply), review (review), spacing (spacing), sessions (session), intervals (interval), durable (durable), recall (recall), effortful (effortful), quiz (quiz), flashcards (flashcard), efficient (efficient), passive (passive), principles (principle)
+88 kelime · hedefler: forget (forget), curve (curve), steeply (steeply), review (review), spacing (spacing), sessions (session), intervals (interval), durable (durable), recall (recall), effortful (effortful), quiz (quiz), flashcards (flashcard), efficient (efficient), passive (passive), principles (principle), memories (memory)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -164,31 +164,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p031-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to design a language app
-- B) how spacing and active recall help people remember ✅
-- C) why rereading notes is the best method
-- D) the history of memory experiments
-- E) why people forget everything
+- A) how language apps are designed by memory researchers
+- B) the history of the first experiments on forgetting
+- C) why people eventually forget everything they learn
+- D) how spacing and active recall help people remember ✅
+- E) why rereading notes is the most efficient way to study
 
 Açıklama: Metin aralıklı tekrar ve etkin hatırlamanın insanların hatırlamasına nasıl yardım ettiğini anlatır.
 
 **☐ yds-p031-q2 (cikarim)** It can be inferred from the passage that a student who studies all night before an exam ___.
 
-- A) will remember it longer than others
-- B) is using spaced review
-- C) does not need flashcards
-- D) is using the most efficient method
-- E) is likely to forget the material sooner ✅
+- A) is likely to forget the material sooner ✅
+- B) is testing themselves actively with flashcards
+- C) is using the most efficient study method
+- D) is making use of spaced review sessions
+- E) will remember it longer than other students
 
 Açıklama: Her şeyi bir kerede çalışmak daha az kalıcı anılar oluşturur; bilgi daha çabuk unutulur.
 
 **☐ yds-p031-q3 (baglam)** The word 'durable' in the passage is closest in meaning to ___.
 
-- A) emotional
-- B) clear
-- C) long-lasting ✅
-- D) recent
-- E) weak
+- A) long-lasting ✅
+- B) recent
+- C) emotional
+- D) weak
+- E) clear
 
 Açıklama: 'more durable memories' daha uzun süre kalan anılar demektir.
 
@@ -206,31 +206,31 @@ Açıklama: 'more durable memories' daha uzun süre kalan anılar demektir.
 
 **☐ yds-p032-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how landfill sites are built
-- B) the causes of food waste in poor and rich countries and some responses ✅
-- C) why food prices are rising
-- D) how to grow vegetables at home
-- E) why supermarkets sell cheap food
+- A) the causes of food waste in poor and rich countries and some responses ✅
+- B) the reasons why food prices are rising in both poor and rich countries
+- C) the way households in poor countries throw away most of their food
+- D) the way landfill sites are designed to reduce greenhouse gases
+- E) the reasons why supermarkets prefer imperfect fruit and vegetables
 
 Açıklama: Metin yoksul ve zengin ülkelerde gıda israfının nedenlerini ve bazı çözümleri anlatır.
 
 **☐ yds-p032-q2 (cikarim)** It can be inferred from the passage that better storage would mainly reduce food waste ___.
 
-- A) in rich households
-- B) in restaurants
-- C) at landfill sites
+- A) in restaurants
+- B) in supermarkets
+- C) in rich households
 - D) in poorer countries ✅
-- E) in supermarkets
+- E) at landfill sites
 
 Açıklama: Kötü depolama sorunu yoksul ülkelerde; daha iyi depolama esas olarak orada israfı azaltır.
 
 **☐ yds-p032-q3 (baglam)** The word 'edible' in the passage is closest in meaning to ___.
 
-- A) cooked
-- B) imported
-- C) fresh from the farm
-- D) safe to eat ✅
-- E) expensive
+- A) expensive
+- B) safe to eat ✅
+- C) cooked
+- D) fresh from the farm
+- E) imported
 
 Açıklama: 'still edible' hâlâ yenilebilir demektir.
 
@@ -248,31 +248,31 @@ Açıklama: 'still edible' hâlâ yenilebilir demektir.
 
 **☐ yds-p033-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the social role and origins of laughter ✅
-- B) how pain is measured
-- C) why people laugh alone
-- D) how to tell a good joke
-- E) why primates are funny
+- A) the reasons why people laugh more when alone
+- B) the way scientists measure pain thresholds
+- C) the reasons why other primates cannot laugh
+- D) the social role and origins of laughter ✅
+- E) the best way to tell a good joke to friends
 
 Açıklama: Metin kahkahanın toplumsal rolünü ve kökenlerini anlatır.
 
 **☐ yds-p033-q2 (cikarim)** It can be inferred from the passage that laughter mainly serves to ___.
 
-- A) increase pain
-- B) frighten other animals
-- C) replace language
-- D) build relationships between people ✅
-- E) respond to clever jokes
+- A) build relationships between people ✅
+- B) show that a joke was clever
+- C) replace the need for language
+- D) make people more sensitive to pain
+- E) frighten other animals away
 
 Açıklama: Kahkaha öncelikle bağları güçlendiren toplumsal bir işarettir.
 
 **☐ yds-p033-q3 (baglam)** The word 'contagious' in the passage is closest in meaning to ___.
 
-- A) dangerous
-- B) false
-- C) loud
-- D) rare
-- E) easily spread to others ✅
+- A) loud
+- B) rare
+- C) easily spread to others ✅
+- D) false
+- E) dangerous
 
 Açıklama: 'highly contagious' başkalarına kolayca geçen demektir.
 
@@ -290,21 +290,21 @@ Açıklama: 'highly contagious' başkalarına kolayca geçen demektir.
 
 **☐ yds-p034-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why fish are unhealthy to eat
-- B) where microplastics come from, where they are found and what is being done ✅
-- C) the history of cosmetics
-- D) why plastic clothing is comfortable
-- E) how car tyres are made
+- A) why cosmetics have become the main source of microplastics in the ocean
+- B) why fish from remote mountain lakes are unhealthy to eat for most people
+- C) where microplastics come from, where they are found and what is being done ✅
+- D) how car tyres are designed so that they release fewer plastic fragments
+- E) how synthetic clothing is made comfortable by adding small plastic beads
 
 Açıklama: Metin mikroplastiklerin nereden geldiğini, nerede bulunduğunu ve neler yapıldığını anlatır.
 
 **☐ yds-p034-q2 (cikarim)** It can be inferred from the passage that the health effects of microplastics ___.
 
-- A) are known to be very serious
-- B) have not yet been clearly established ✅
-- C) come mainly from cosmetics
-- D) affect only fish
-- E) have been proven harmless
+- A) have not yet been clearly established ✅
+- B) are already known to be very serious
+- C) come mainly from the use of cosmetics
+- D) have been proven harmless to people
+- E) affect only fish and other sea animals
 
 Açıklama: Etkiler belirsiz ve bilim insanları dikkat çağrısında bulunuyor; henüz kesinleşmedi.
 
@@ -312,15 +312,15 @@ Açıklama: Etkiler belirsiz ve bilim insanları dikkat çağrısında bulunuyor
 
 - A) swallow ✅
 - B) clean
-- C) produce
+- C) detect
 - D) avoid
-- E) detect
+- E) produce
 
 Açıklama: 'Fish ... ingest them' balıklar onları yutar demektir.
 
 ### ☐ yds-p035 · Fast and slow languages
 
-92 kelime · hedefler: syllables (syllable), per (per), speakers (speaker), information-dense (dense), compensate (compensate), convey (convey), roughly (roughly), rate (rate), surprisingly (surprisingly), universal (universal), cognitive (cognitive), constraints (constraint), process (process), tradeoff (tradeoff), efficiency (efficiency)
+92 kelime · hedefler: syllables (syllable), per (per), speakers (speaker), information-dense (dense), compensate (compensate), convey (convey), roughly (roughly), rate (rate), surprisingly (surprisingly), universal (universal), cognitive (cognitive), constraints (constraint), process (process), trade-off (trade-off), efficiency (efficiency)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -328,35 +328,35 @@ Açıklama: 'Fish ... ingest them' balıklar onları yutar demektir.
 | Researchers who measured the number of syllables per second confirmed that speakers of these languages do talk faster. | Saniye başına hece sayısını ölçen araştırmacılar bu dilleri konuşanların gerçekten daha hızlı konuştuğunu doğruladı. |
 | However, their syllables carry less information each, while languages with information-dense syllables are spoken more slowly. | Ancak onların hecelerinin her biri daha az bilgi taşır; bilgi açısından yoğun hecelere sahip diller ise daha yavaş konuşulur. |
 | The two factors compensate for each other, so all the languages studied convey information at a roughly similar rate. | İki etken birbirini dengeler; bu yüzden incelenen bütün diller bilgiyi yaklaşık benzer bir hızda aktarır. |
-| This surprisingly universal pattern may reflect cognitive constraints on how quickly the human brain can process speech, and a tradeoff between speed and efficiency. | Bu şaşırtıcı biçimde evrensel örüntü, insan beyninin konuşmayı ne kadar hızlı işleyebileceğine ilişkin bilişsel kısıtları ve hız ile verimlilik arasındaki bir ödünleşimi yansıtıyor olabilir. |
+| This surprisingly universal pattern may reflect cognitive constraints on how quickly the human brain can process speech, and a trade-off between speed and efficiency. | Bu şaşırtıcı biçimde evrensel örüntü, insan beyninin konuşmayı ne kadar hızlı işleyebileceğine ilişkin bilişsel kısıtları ve hız ile verimlilik arasındaki bir ödünleşimi yansıtıyor olabilir. |
 
 **☐ yds-p035-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to speak a language faster
-- B) the history of syllables
-- C) why some languages are more beautiful
-- D) why fast and slow languages transmit information at similar speeds ✅
-- E) why Spanish is easier than Japanese
+- A) why some languages are easier for the human brain to process than others
+- B) why fast and slow languages transmit information at similar speeds ✅
+- C) how speakers can learn to talk a foreign language much more quickly
+- D) why Spanish and Japanese convey more information than other languages
+- E) why languages with dense syllables are spoken faster than others
 
 Açıklama: Metin hızlı ve yavaş dillerin bilgiyi neden benzer hızlarda aktardığını anlatır.
 
 **☐ yds-p035-q2 (cikarim)** It can be inferred from the passage that a language spoken very quickly ___.
 
-- A) has no constraints
-- B) has more information in each syllable
-- C) does not necessarily communicate more information per second ✅
-- D) is harder for the brain to process
-- E) always conveys more information
+- A) does not necessarily communicate more information per second ✅
+- B) is not limited by any constraints of the human brain
+- C) always conveys more information than a slow one
+- D) is much harder for the human brain to process
+- E) has more information in each of its syllables
 
 Açıklama: Hızlı konuşulan dillerde her hece daha az bilgi taşır; saniyede daha fazla bilgi aktarmaz.
 
 **☐ yds-p035-q3 (baglam)** The word 'compensate' in the passage is closest in meaning to ___.
 
-- A) ignore
-- B) hide
-- C) increase
-- D) explain
-- E) balance ✅
+- A) explain
+- B) increase
+- C) balance ✅
+- D) hide
+- E) ignore
 
 Açıklama: 'compensate for each other' birbirini dengeler demektir.
 

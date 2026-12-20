@@ -124,31 +124,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p015-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why corals are plants rather than animals
-- B) how to build artificial reefs
-- C) how warming and acidic water are damaging coral reefs ✅
-- D) why reefs cover most of the ocean floor
-- E) how algae produce calcium carbonate
+- A) how warming and acidic water are damaging coral reefs ✅
+- B) how the algae inside corals produce calcium carbonate
+- C) why corals are classified as plants rather than animals
+- D) how scientists build artificial reefs on the ocean floor
+- E) why coral reefs cover most of the tropical ocean floor
 
 Açıklama: Metin ısınma ve asitleşen suyun mercan resiflerine nasıl zarar verdiğini anlatır.
 
 **☐ fen-p015-q2 (cikarim)** It can be inferred from the passage that the loss of coral reefs would ___.
 
-- A) make the water less acidic
-- B) threaten a large number of marine species ✅
-- C) have little effect on ocean life
-- D) cool the oceans
-- E) increase the number of algae in corals
+- A) make the ocean water much less acidic
+- B) help to lower the temperature of the sea
+- C) have little effect on life in the ocean
+- D) threaten a large number of marine species ✅
+- E) increase the number of algae in the water
 
 Açıklama: Resifler deniz türlerinin yaklaşık dörtte birine ev sahipliği yapar; kaybolmaları pek çok türü tehdit eder.
 
 **☐ fen-p015-q3 (baglam)** The word 'expel' in the passage is closest in meaning to ___.
 
-- A) protect
-- B) grow
-- C) attract
-- D) feed
-- E) force out ✅
+- A) attract
+- B) force out ✅
+- C) feed
+- D) protect
+- E) grow
 
 Açıklama: 'expel the algae' algleri dışarı atmak demektir.
 
@@ -166,29 +166,29 @@ Açıklama: 'expel the algae' algleri dışarı atmak demektir.
 
 **☐ fen-p016-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of air travel
-- B) why all volcanoes explode violently
-- C) why lava is cooler than magma
-- D) how volcanoes form and erupt, and why people live near them ✅
-- E) how to predict volcanic eruptions
+- A) why all volcanoes explode violently when they erupt
+- B) how volcanoes form and erupt, and why people live near them ✅
+- C) how volcanic ash has changed the history of air travel
+- D) how scientists can now predict the exact time of each eruption
+- E) why lava is much cooler than the magma below the ground
 
 Açıklama: Metin yanardağların nasıl oluşup püskürdüğünü ve insanların neden yakınlarında yaşadığını anlatır.
 
 **☐ fen-p016-q2 (cikarim)** It can be inferred from the passage that a volcano with thin, runny magma ___.
 
-- A) makes the soil less fertile
-- B) is less likely to explode violently ✅
-- C) cannot produce lava
-- D) will always produce ash clouds
-- E) is found only under the sea
+- A) cannot produce any lava at all
+- B) will always produce clouds of ash
+- C) makes the nearby soil less fertile
+- D) is found only under the ocean floor
+- E) is less likely to explode violently ✅
 
 Açıklama: Patlamalar gaz yoğun ve yapışkan magmada hapsolduğunda olur; akışkan magmalı yanardağın şiddetle patlama olasılığı daha düşüktür.
 
 **☐ fen-p016-q3 (baglam)** The word 'disrupt' in the passage is closest in meaning to ___.
 
-- A) interrupt ✅
-- B) improve
-- C) speed up
+- A) improve
+- B) speed up
+- C) interrupt ✅
 - D) protect
 - E) measure
 
@@ -208,21 +208,21 @@ Açıklama: 'disrupt air travel' hava yolculuğunu aksatmak demektir.
 
 **☐ fen-p017-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why all atoms of an element are identical
-- B) the parts that make up an atom ✅
-- C) how electrons were discovered
-- D) the uses of radioactive isotopes
-- E) why atoms cannot be divided
+- A) why atoms cannot be divided further
+- B) the uses of radioactive isotopes
+- C) why all atoms of an element are identical
+- D) how the electron was first discovered
+- E) the parts that make up an atom ✅
 
 Açıklama: Metin atomu oluşturan parçaları anlatır.
 
 **☐ fen-p017-q2 (cikarim)** It can be inferred from the passage that two atoms with the same number of protons ___.
 
-- A) are different elements
-- B) are always isotopes
-- C) belong to the same element ✅
+- A) belong to the same element ✅
+- B) must always be isotopes
+- C) belong to different elements
 - D) must have the same mass
-- E) have no electrons
+- E) have no electrons around them
 
 Açıklama: Proton sayısı elementi belirler; aynı proton sayısına sahip atomlar aynı elemente aittir.
 
@@ -250,31 +250,31 @@ Açıklama: 'Remarkably' dikkat çekici, şaşırtıcı biçimde demektir.
 
 **☐ fen-p018-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the dangers of looking at the sun
-- B) why mirrors are made of glass
-- C) how cameras were invented
-- D) why light travels more slowly in space
+- A) the reasons why light travels more slowly in space than in water
+- B) the way cameras and microscopes were invented
+- C) the reasons why mirrors are made of glass
+- D) the dangers of looking directly at the sun
 - E) how light is reflected, bent and split into colours ✅
 
 Açıklama: Metin ışığın nasıl yansıdığını, kırıldığını ve renklere ayrıldığını anlatır.
 
 **☐ fen-p018-q2 (cikarim)** It can be inferred from the passage that if light did not change speed in water, ___.
 
-- A) it would travel in curved lines
-- B) lenses would focus light better
-- C) mirrors would not work
-- D) it would not bend when entering water ✅
-- E) white light would have no colours
+- A) white light would contain no colours
+- B) lenses would focus light more sharply
+- C) it would not bend when entering water ✅
+- D) it would travel in curved lines in air
+- E) mirrors would no longer reflect light
 
 Açıklama: Işık hız değiştirdiği için kırılır; hız değişmeseydi suya girerken kırılmazdı.
 
 **☐ fen-p018-q3 (baglam)** The word 'strikes' in the passage is closest in meaning to ___.
 
-- A) enters slowly
-- B) follows
-- C) creates
+- A) follows
+- B) enters slowly
+- C) avoids
 - D) hits ✅
-- E) avoids
+- E) creates
 
 Açıklama: 'When it strikes a smooth surface' pürüzsüz bir yüzeye çarptığında demektir.
 
@@ -292,31 +292,31 @@ Açıklama: 'When it strikes a smooth surface' pürüzsüz bir yüzeye çarptı�
 
 **☐ fen-p019-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how magnetism and electricity work together in motors ✅
-- B) the history of electric trains
-- C) how washing machines were invented
-- D) why opposite poles repel each other
-- E) why magnets lose their power
+- A) the history of electric trains in the nineteenth century
+- B) the reasons why opposite magnetic poles repel each other
+- C) the reasons why magnets slowly lose their force over time
+- D) the way washing machines and fans were first invented
+- E) how magnetism and electricity work together in motors ✅
 
 Açıklama: Metin manyetizma ve elektriğin motorlarda nasıl birlikte çalıştığını anlatır.
 
 **☐ fen-p019-q2 (cikarim)** It can be inferred from the passage that electric motors could not have been built ___.
 
-- A) if magnets had only one pole
-- B) without fans
-- C) before trains were invented
-- D) before it was known that a current produces a magnetic field ✅
-- E) without washing machines
+- A) before copper wire was used in coils inside machines
+- B) before it was known that a current produces a magnetic field ✅
+- C) if scientists had not first learned how to make permanent magnets
+- D) until scientists had learned how to build electric trains
+- E) without first designing fans, trains and washing machines
 
 Açıklama: Motorları mümkün kılan, akımın manyetik alan oluşturduğunun keşfidir.
 
 **☐ fen-p019-q3 (baglam)** The word 'repel' in the passage is closest in meaning to ___.
 
-- A) break
+- A) push away ✅
 - B) heat
-- C) connect
-- D) push away ✅
-- E) pull together
+- C) break
+- D) pull together
+- E) connect
 
 Açıklama: 'similar poles repel each other' benzer kutuplar birbirini iter demektir.
 
@@ -334,73 +334,73 @@ Açıklama: 'similar poles repel each other' benzer kutuplar birbirini iter deme
 
 **☐ fen-p020-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how plastic is produced from oil
-- B) why fish prefer plastic to food
-- C) how plastic pollutes the oceans and why action is needed ✅
-- D) why plastic decomposes quickly in sea water
-- E) how waves are formed
+- A) how plastic pollutes the oceans and why action is needed ✅
+- B) why plastic decomposes quickly once it reaches salty sea water
+- C) how plastic is produced from oil and natural gas
+- D) why fish and shellfish prefer plastic to natural food
+- E) how waves and sunlight clean plastic from the oceans
 
 Açıklama: Metin plastiğin okyanusları nasıl kirlettiğini ve neden önlem gerektiğini anlatır.
 
 **☐ fen-p020-q2 (cikarim)** It can be inferred from the passage that the health effects of microplastics ___.
 
-- A) need further research ✅
-- B) have been eliminated
-- C) are well understood
-- D) are entirely harmless
-- E) only affect fish
+- A) have already been eliminated
+- B) are now well understood
+- C) still need further research ✅
+- D) are known to be entirely harmless
+- E) affect only fish and shellfish
 
 Açıklama: Etkileri hâlâ belirsiz olduğuna göre daha fazla araştırma gerekir.
 
 **☐ fen-p020-q3 (baglam)** The word 'durable' in the passage is closest in meaning to ___.
 
-- A) light
-- B) soft
-- C) cheap
-- D) long-lasting ✅
+- A) cheap
+- B) light
+- C) long-lasting ✅
+- D) soft
 - E) colourful
 
 Açıklama: 'plastic is durable' plastik dayanıklıdır, uzun ömürlüdür demektir.
 
 ### ☐ fen-p021 · Metals and alloys
 
-109 kelime · hedefler: metals (metal), soft (soft), practical (practical), alloys (alloy), Steel (steel), iron (iron), corrosion (corrosion), function (function), composition (composition), conductivity (conductivity), recycled (recycle), quality (quality), mining (mining), result (result), ore (ore)
+111 kelime · hedefler: metals (metal), soft (soft), practical (practical), alloys (alloy), Steel (steel), iron (iron), corrosion (corrosion), function (function), composition (composition), conductivity (conductivity), recycled (recycle), quality (quality), mining (mining), result (result), ore (ore), combined (combine)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Pure metals are often too soft for practical use, so engineers mix them with other elements to make alloys. | Saf metaller çoğu zaman pratik kullanım için fazla yumuşaktır, bu yüzden mühendisler onları başka elementlerle karıştırarak alaşım yapar. |
 | Steel, for example, is iron combined with a small amount of carbon, and it is far stronger than iron alone. | Örneğin çelik, az miktarda karbonla birleştirilmiş demirdir ve tek başına demirden çok daha sağlamdır. |
 | Adding chromium produces stainless steel, which resists corrosion, and in general the intended function of an alloy determines its composition: aircraft need light but strong materials, whereas electrical wires need high conductivity. | Krom eklemek korozyona dayanıklı paslanmaz çeliği verir; genel olarak bir alaşımın amaçlanan işlevi bileşimini belirler: uçaklar hafif ama sağlam malzemelere, elektrik telleri ise yüksek iletkenliğe gereksinim duyar. |
-| Many metals can be recycled again and again without losing their quality, which saves energy and reduces the need for mining. | Birçok metal niteliğini yitirmeden tekrar tekrar geri dönüştürülebilir; bu da enerji tasarrufu sağlar ve madencilik gereksinimini azaltır. |
-| As a result, recycling aluminium uses about 95 per cent less energy than producing it from ore. | Sonuç olarak alüminyumu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji harcar. |
+| Many metals can be recycled again and again without losing their quality; as a result, recycling saves energy and reduces the need for mining. | Birçok metal niteliğini yitirmeden tekrar tekrar geri dönüştürülebilir; sonuç olarak geri dönüşüm enerji tasarrufu sağlar ve madencilik gereksinimini azaltır. |
+| For example, recycling aluminium uses about 95 per cent less energy than producing it from ore. | Örneğin alüminyumu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji harcar. |
 
 **☐ fen-p021-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of stainless steel
-- B) why aircraft are made of iron
+- A) why aircraft are mainly made of pure iron and steel
+- B) why pure metals are stronger than any kind of alloy
 - C) why alloys are made and why recycling metals is useful ✅
-- D) how iron is mined
-- E) why pure metals are the strongest materials
+- D) the history of stainless steel and its use in aircraft
+- E) how iron ore is mined and turned into pure metal
 
 Açıklama: Metin alaşımların neden yapıldığını ve metallerin geri dönüştürülmesinin neden yararlı olduğunu anlatır.
 
 **☐ fen-p021-q2 (cikarim)** It can be inferred from the passage that recycled aluminium ___.
 
-- A) contains a lot of iron
-- B) is weaker than new aluminium
-- C) requires more mining
-- D) is much cheaper in energy terms than new aluminium ✅
-- E) cannot be used in aircraft
+- A) is weaker than aluminium produced from ore
+- B) contains a large amount of iron and carbon
+- C) needs far less energy than new aluminium ✅
+- D) cannot be used to make aircraft parts
+- E) increases the need for mining new ore
 
 Açıklama: Geri dönüşüm yaklaşık yüzde 95 daha az enerji harcar; enerji açısından çok daha ucuzdur.
 
 **☐ fen-p021-q3 (baglam)** The word 'composition' in the passage is closest in meaning to ___.
 
-- A) price
-- B) colour
-- C) weight
-- D) shape
-- E) make-up ✅
+- A) shape
+- B) price
+- C) make-up ✅
+- D) weight
+- E) colour
 
 Açıklama: 'determines its composition' bileşimini, neyden oluştuğunu belirler demektir.
 

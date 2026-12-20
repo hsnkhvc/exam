@@ -66,7 +66,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0078 | **bilingualism** | noun · alan | iki dillilik | early bilingualism — erken iki dillilik<br>the benefits of bilingualism — iki dilliliğin yararları | Bilingualism is the norm in many parts of the world.<br>*İki dillilik dünyanın birçok yerinde olağandır.* |  | |
 | ☐ | sos-0079 | **delay** | verb · akademik | geciktirmek, ertelemek | delay a decision — kararı ertelemek<br>be delayed by — ...yüzünden gecikmek | Many couples delay having children for economic reasons.<br>*Birçok çift ekonomik nedenlerle çocuk sahibi olmayı erteliyor.* | postpone | |
 | ☐ | sos-0080 | **development** | noun · akademik | gelişim, kalkınma | child development — çocuk gelişimi<br>economic development — ekonomik kalkınma | Play is essential for child development.<br>*Oyun çocuk gelişimi için vazgeçilmezdir.* |  | |
-| ☐ | sos-0081 | **capable** | adjective · akademik | yetenekli, muktedir | capable of — ...e muktedir<br>highly capable — son derece yetenekli | Infants are capable of recognising their mother's voice.<br>*Bebekler annelerinin sesini tanıyabilecek yetenektedir.* | able | |
+| ☐ | sos-0081 | **capable** | adjective · akademik | yetenekli, muktedir | capable of — ...e muktedir<br>highly capable — son derece yetenekli | Infants are capable of recognising their mother's voice.<br>*Bebekler annelerinin sesini tanıyabilir.* | able | |
 | ☐ | sos-0082 | **acquire** | verb · akademik | edinmek, kazanmak | acquire a language — bir dil edinmek<br>acquire skills — beceri kazanmak | Children acquire their first language without formal teaching.<br>*Çocuklar ana dillerini resmî öğretim olmadan edinir.* | gain, obtain | |
 | ☐ | sos-0083 | **bilingual** | adjective · alan | iki dilli | bilingual children — iki dilli çocuklar<br>bilingual education — iki dilli eğitim | The school offers bilingual education in English and Turkish.<br>*Okul İngilizce ve Türkçe iki dilli eğitim sunuyor.* |  | |
 | ☐ | sos-0084 | **initially** | adverb · akademik | başlangıçta | initially planned — başlangıçta planlanan<br>initially reluctant — başlangıçta isteksiz | The policy was initially popular but later lost support.<br>*Politika başlangıçta popülerdi ama sonra desteğini yitirdi.* | at first | |
@@ -84,7 +84,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0096 | **conformity** | noun · alan | uyma, uyum | social conformity — toplumsal uyma<br>pressure towards conformity — uyma baskısı | Conformity can help groups work together smoothly.<br>*Uyma, grupların sorunsuz birlikte çalışmasına yardım edebilir.* |  | |
 | ☐ | sos-0097 | **conform** | verb · alan | uymak, uyum sağlamak | conform to — ...e uymak<br>pressure to conform — uyma baskısı | Teenagers often feel pressure to conform to their friends.<br>*Gençler çoğu zaman arkadaşlarına uyma baskısı hisseder.* | comply | |
 | ☐ | sos-0098 | **service** | noun · temel | hizmet | public services — kamu hizmetleri<br>health service — sağlık hizmeti | Cuts to public services affect the poorest families most.<br>*Kamu hizmetlerindeki kesintiler en çok yoksul aileleri etkiler.* |  | |
-| ☐ | sos-0099 | **policy** | noun · akademik | politika, izlence | public policy — kamu politikası<br>economic policy — ekonomi politikası | The new policy aims to reduce child poverty.<br>*Yeni politika çocuk yoksulluğunu azaltmayı amaçlıyor.* |  | |
+| ☐ | sos-0099 | **policy** | noun · akademik | politika, ilke | public policy — kamu politikası<br>economic policy — ekonomi politikası | The new policy aims to reduce child poverty.<br>*Yeni politika çocuk yoksulluğunu azaltmayı amaçlıyor.* |  | |
 | ☐ | sos-0100 | **evidence** | noun · akademik | kanıt | empirical evidence — görgül kanıt<br>evidence suggests — kanıtlar düşündürüyor | There is little evidence that the programme reduced crime.<br>*Programın suçu azalttığına dair çok az kanıt var.* | proof | |
 | ☐ | sos-0101 | **significant** | adjective · akademik | önemli, anlamlı | a significant increase — önemli bir artış<br>statistically significant — istatistiksel olarak anlamlı | The survey found significant differences between men and women.<br>*Anket kadınlar ile erkekler arasında önemli farklar buldu.* | considerable | |
 | ☐ | sos-0102 | **analyse** | verb · akademik | çözümlemek, analiz etmek | analyse data — veri analiz etmek<br>carefully analyse — dikkatle çözümlemek | Researchers analysed the responses of 2,000 adults.<br>*Araştırmacılar 2.000 yetişkinin yanıtlarını analiz etti.* | examine | |
@@ -106,31 +106,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p003-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why unemployment always causes inflation
-- B) how to become an economist
-- C) the history of central banks
-- D) why prices never change in a healthy economy
-- E) the causes of inflation and how central banks try to control it ✅
+- A) why prices stay the same in a healthy and growing economy
+- B) the causes of inflation and how central banks try to control it ✅
+- C) how central banks lower interest rates to reduce spending
+- D) why cost-push inflation is more dangerous than demand-pull
+- E) why rising unemployment always leads to higher inflation
 
 Açıklama: Metin enflasyonun nedenlerini ve merkez bankalarının onu nasıl denetlemeye çalıştığını anlatır.
 
 **☐ sos-p003-q2 (cikarim)** It can be inferred from the passage that raising interest rates ___.
 
-- A) has no effect on the economy
-- B) increases consumer spending
-- C) makes borrowing cheaper
-- D) always ends a recession
-- E) involves a risk as well as a benefit ✅
+- A) involves a risk as well as a benefit ✅
+- B) makes borrowing money cheaper for firms
+- C) tends to increase consumer spending
+- D) always brings a recession to an end
+- E) has little effect on the wider economy
 
 Açıklama: Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunluğa yol açabilir; yarar kadar risk de taşır.
 
 **☐ sos-p003-q3 (baglam)** The word 'distinguish' in the passage is closest in meaning to ___.
 
-- A) measure
-- B) tell the difference ✅
-- C) ignore
+- A) tell the difference ✅
+- B) combine
+- C) measure
 - D) reduce
-- E) combine
+- E) ignore
 
 Açıklama: 'distinguish between two main causes' iki temel neden arasında ayrım yapmak demektir.
 
@@ -148,37 +148,37 @@ Açıklama: 'distinguish between two main causes' iki temel neden arasında ayr�
 
 **☐ sos-p004-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why people tend to go along with a group, even when it is wrong ✅
-- B) how psychologists design questionnaires
-- C) how to win an argument
-- D) why majorities are always right
-- E) why people cannot judge the length of lines
+- A) why people in a group are usually right about simple questions
+- B) how majorities can be persuaded to change their opinions quickly
+- C) why people who disagree with a group are rarely accepted by it
+- D) how psychologists measure people's ability to judge line lengths
+- E) why people tend to go along with a group, even when it is wrong ✅
 
 Açıklama: Metin insanların grup yanılsa bile neden gruba uyma eğiliminde olduğunu anlatır.
 
 **☐ sos-p004-q2 (cikarim)** It can be inferred from the passage that a person in a group is more likely to give an honest answer if ___.
 
-- A) they want to be accepted
-- B) they assume the group knows better
-- C) someone else also disagrees with the group ✅
-- D) the answer is very difficult
-- E) everyone else agrees
+- A) someone else also disagrees with the group ✅
+- B) the question is very difficult to answer
+- C) they strongly want the group to accept them
+- D) everyone else gives the same answer
+- E) they assume that the group knows better
 
 Açıklama: Tek bir kişinin bile açıkça karşı çıkması baskıyı zayıflatır; böylece dürüst yanıt olasılığı artar.
 
 **☐ sos-p004-q3 (baglam)** The word 'tendency' in the passage is closest in meaning to ___.
 
-- A) rule
-- B) mistake
-- C) inclination ✅
-- D) experiment
-- E) ability
+- A) mistake
+- B) experiment
+- C) rule
+- D) ability
+- E) inclination ✅
 
 Açıklama: 'this tendency' bu eğilim demektir.
 
 ### ☐ sos-p005 · Work and the Industrial Revolution
 
-97 kelime · hedefler: Revolution (revolution), transformed (transform), manufactured (manufacture), factories (factory), rural (rural), migrated (migrate), employment (employment), harsh (harsh), shifts (shift), trade unions (trade union), demand (demand), regulate (regulate), labour (labour), reforms (reform), welfare (welfare)
+97 kelime · hedefler: Revolution (revolution), transformed (transform), manufactured (manufacture), factories (factory), rural (rural), migrated (migrate), employment (employment), harsh (harsh), shifts (shift), trade unions (trade union), demand (demand), regulate (regulate), labour (labour), reforms (reform), welfare (welfare), employed (employ)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -190,30 +190,30 @@ Açıklama: 'this tendency' bu eğilim demektir.
 
 **☐ sos-p005-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of British agriculture
-- B) why rural life was better than city life
-- C) how industrialisation changed work and led to social reforms ✅
-- D) how children were educated in the eighteenth century
-- E) why steam engines were invented
+- A) how industrialisation changed work and led to social reforms ✅
+- B) how the steam engine was invented in eighteenth-century Britain
+- C) why trade unions opposed the first laws that regulated labour
+- D) how children were educated in the new industrial towns of Britain
+- E) why rural families preferred farm work to jobs in the factories
 
 Açıklama: Metin sanayileşmenin çalışma hayatını nasıl değiştirdiğini ve toplumsal reformlara nasıl yol açtığını anlatır.
 
 **☐ sos-p005-q2 (cikarim)** It can be inferred from the passage that the first laws regulating labour ___.
 
-- A) made working hours longer
-- B) applied only to rural areas
+- A) applied only to farms and other rural workplaces
+- B) were introduced before the Industrial Revolution began
 - C) were partly a response to pressure from workers ✅
-- D) were introduced before the Industrial Revolution
-- E) were opposed by trade unions
+- D) made the working day in factories even longer
+- E) were strongly opposed by the new trade unions
 
 Açıklama: İşçiler sendikalarla talepte bulunduktan sonra yasalar çıkarıldı; yasalar kısmen bu baskıya yanıttı.
 
 **☐ sos-p005-q3 (baglam)** The word 'harsh' in the passage is closest in meaning to ___.
 
-- A) modern
-- B) flexible
+- A) flexible
+- B) pleasant
 - C) severe ✅
-- D) pleasant
+- D) modern
 - E) safe
 
 Açıklama: 'working conditions were often harsh' çalışma koşulları çoğu zaman ağırdı demektir.
@@ -232,37 +232,37 @@ Açıklama: 'working conditions were often harsh' çalışma koşulları çoğu 
 
 **☐ sos-p006-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how elections are organised
-- B) why compulsory voting is unfair
-- C) the history of democracy
-- D) why young people are not interested in politics at all
-- E) why voting has declined and how countries try to increase it ✅
+- A) why compulsory voting has reduced trust in politicians
+- B) why older voters no longer trust democratic institutions
+- C) how postal voting has caused turnout to fall in democracies
+- D) why voting has declined and how countries try to increase it ✅
+- E) why young people have lost all interest in political activity
 
 Açıklama: Metin oy kullanmanın neden azaldığını ve ülkelerin bunu nasıl artırmaya çalıştığını anlatır.
 
 **☐ sos-p006-q2 (cikarim)** It can be inferred from the passage that low turnout among young people ___.
 
-- A) is the same in every country
-- B) is caused by compulsory voting
-- C) does not necessarily mean they have no interest in politics ✅
-- D) proves that they do not care about society
-- E) has increased trust in institutions
+- A) is caused mainly by laws that make voting compulsory
+- B) proves that young people do not care about their society
+- C) is the same in every country, whatever the voting rules are
+- D) has increased young people's trust in political institutions
+- E) does not necessarily mean they have no interest in politics ✅
 
 Açıklama: Gençler başka siyasi katılım biçimlerinde etkindir; düşük katılım siyasete ilgisiz oldukları anlamına gelmez.
 
 **☐ sos-p006-q3 (baglam)** The word 'compulsory' in the passage is closest in meaning to ___.
 
-- A) expensive
-- B) popular
+- A) unusual
+- B) required by law ✅
 - C) optional
-- D) unusual
-- E) required by law ✅
+- D) popular
+- E) expensive
 
 Açıklama: 'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.
 
 ### ☐ sos-p007 · Growing up with two languages
 
-95 kelime · hedefler: bilingualism (bilingualism), confuse (confuse), delay (delay), development (development), capable (capable), acquiring (acquire), bilingual (bilingual), initially (initially), vocabulary (vocabulary), monolingual (monolingual), cognitive (cognitive), advantages (advantage), findings (finding), controversial (controversial), exposure (exposure)
+95 kelime · hedefler: bilingualism (bilingualism), confuse (confuse), delay (delay), development (development), capable (capable), acquiring (acquire), bilingual (bilingual), initially (initially), vocabulary (vocabulary), monolingual (monolingual), cognitive (cognitive), advantages (advantage), findings (finding), controversial (controversial), exposure (exposure), attention (attention)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -274,31 +274,31 @@ Açıklama: 'made voting compulsory' oy kullanmayı zorunlu kıldı demektir.
 
 **☐ sos-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of language teaching
-- B) why bilingual children have learning difficulties
-- C) why monolingual children are more intelligent
-- D) what research says about children who learn two languages ✅
-- E) how to teach grammar to young children
+- A) why monolingual children usually have larger vocabularies
+- B) why bilingual children always have cognitive advantages
+- C) why learning two languages delays children's development
+- D) how parents can teach grammar in two languages at home
+- E) what research says about children who learn two languages ✅
 
 Açıklama: Metin iki dil öğrenen çocuklar hakkında araştırmaların ne söylediğini anlatır.
 
 **☐ sos-p007-q2 (cikarim)** It can be inferred from the passage that parents who fear bilingualism will harm their child ___.
 
-- A) should avoid exposure to both languages
-- B) are supported by all studies
-- C) are not supported by most research ✅
+- A) should keep their child away from one language
+- B) are not supported by most research ✅
+- C) are right about the child's total vocabulary
 - D) should stop speaking one of the languages
-- E) are completely right
+- E) are supported by almost every study
 
 Açıklama: Araştırmalar çocukların iki dili rahatça edinebildiğini gösteriyor; bu korkular çoğu araştırmayla desteklenmiyor.
 
 **☐ sos-p007-q3 (baglam)** The word 'controversial' in the passage is closest in meaning to ___.
 
-- A) recent
-- B) popular
+- A) harmful
+- B) proven
 - C) disputed ✅
-- D) proven
-- E) harmful
+- D) recent
+- E) popular
 
 Açıklama: 'these findings remain controversial' bu bulgular hâlâ tartışmalı demektir.
 

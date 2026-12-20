@@ -9,7 +9,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ☐ | sag-0401 | **head** | noun · temel | baş, kafa | head injury — kafa yaralanması<br>from head to toe — baştan ayağa | Wear a helmet to protect your head.<br>*Başınızı korumak için kask takın.* |  | |
 | ☐ | sag-0402 | **headache** | noun · temel | baş ağrısı | a severe headache — şiddetli baş ağrısı<br>have a headache — başı ağrımak | Lack of water can cause a headache.<br>*Susuz kalmak baş ağrısına yol açabilir.* |  | |
-| ☐ | sag-0403 | **hand** | noun · temel | el | hand washing — el yıkama<br>shake hands — tokalaşmak | Hand washing is the best way to stop germs spreading.<br>*El yıkamak mikropların yayılmasını önlemenin en iyi yoludur.* |  | |
+| ☐ | sag-0403 | **hand** | noun · temel | el | hand washing — el yıkama<br>shake hands — tokalaşmak | Hand washing is one of the best ways to stop germs spreading.<br>*El yıkamak mikropların yayılmasını önlemenin en iyi yollarından biridir.* |  | |
 | ☐ | sag-0404 | **arm** | noun · temel | kol | broken arm — kırık kol<br>upper arm — üst kol | The vaccine is injected into the upper arm.<br>*Aşı üst kola yapılır.* |  | |
 | ☐ | sag-0405 | **leg** | noun · temel | bacak | leg pain — bacak ağrısı<br>lower leg — alt bacak | Long flights can cause swelling in the legs.<br>*Uzun uçuşlar bacaklarda şişmeye yol açabilir.* |  | |
 | ☐ | sag-0406 | **foot** | noun · temel | ayak | on foot — yürüyerek<br>foot care — ayak bakımı | People with diabetes need special foot care.<br>*Diyabetli kişilerin özel ayak bakımına ihtiyacı vardır.* |  | |
@@ -28,7 +28,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0419 | **cold** | adjective · temel | soğuk, üşümüş | feel cold — üşümek<br>cold hands — soğuk eller | People with a slow thyroid often feel cold.<br>*Tiroidi yavaş çalışan kişiler sık sık üşür.* |  | |
 | ☐ | sag-0420 | **hungry** | adjective · temel | aç | feel hungry — acıkmak<br>go hungry — aç kalmak | Some drugs make patients feel hungry all the time.<br>*Bazı ilaçlar hastaların sürekli acıkmasına yol açar.* |  | |
 | ☐ | sag-0421 | **thirsty** | adjective · temel | susamış | feel thirsty — susamak<br>very thirsty — çok susamış | Feeling thirsty all the time can be a sign of diabetes.<br>*Sürekli susamak diyabet belirtisi olabilir.* |  | |
-| ☐ | sag-0422 | **overweight** | adjective · temel | fazla kilolu | overweight children — fazla kilolu çocuklar<br>slightly overweight — biraz kilolu | About one in three children is overweight.<br>*Yaklaşık her üç çocuktan biri fazla kilolu.* | heavy | |
+| ☐ | sag-0422 | **overweight** | adjective · temel | fazla kilolu | overweight children — fazla kilolu çocuklar<br>slightly overweight — biraz kilolu | In some countries, about one in three children is overweight.<br>*Bazı ülkelerde yaklaşık her üç çocuktan biri fazla kilolu.* | heavy | |
 | ☐ | sag-0423 | **active** | adjective · temel | aktif, hareketli | physically active — fiziksel olarak aktif<br>stay active — hareketli kalmak | Staying active helps older people live independently.<br>*Hareketli kalmak yaşlıların bağımsız yaşamasına yardım eder.* | energetic | |
 | ☐ | sag-0424 | **sad** | adjective · temel | üzgün | feel sad — üzgün hissetmek<br>sad and lonely — üzgün ve yalnız | It is normal to feel sad after losing a loved one.<br>*Sevilen birini kaybettikten sonra üzgün hissetmek normaldir.* | unhappy | |
 | ☐ | sag-0425 | **nervous** | adjective · temel | gergin, sinirli, tedirgin | feel nervous — gergin hissetmek<br>nervous system — sinir sistemi | Many patients feel nervous before an operation.<br>*Birçok hasta ameliyattan önce gergin hisseder.* | anxious, tense | |
@@ -54,7 +54,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0445 | **capacity** | noun · akademik | kapasite, yeti | lung capacity — akciğer kapasitesi<br>the capacity to — ...yeteneği | Regular exercise increases lung capacity.<br>*Düzenli egzersiz akciğer kapasitesini artırır.* | ability, capability | |
 | ☐ | sag-0446 | **cease** | verb · akademik | durmak, sona ermek | cease to — ...mayı bırakmak<br>cease completely — tamamen durmak | The pain ceased after a few minutes.<br>*Ağrı birkaç dakika sonra geçti.* | stop, end | |
 | ☐ | sag-0447 | **comprise** | verb · akademik | oluşmak, kapsamak | be comprised of — ...den oluşmak<br>comprise a large part — büyük bir kısmını oluşturmak | Blood comprises cells and a liquid called plasma.<br>*Kan, hücrelerden ve plazma denen bir sıvıdan oluşur.* | consist of, include | |
-| ☐ | sag-0448 | **deliberately** | adverb · akademik | bilerek, kasıtlı olarak | deliberately ignore — bilerek görmezden gelmek<br>deliberately designed — özellikle tasarlanmış | The trial was deliberately designed to be fair.<br>*Araştırma bilerek adil olacak şekilde tasarlandı.* | intentionally, on purpose | |
+| ☐ | sag-0448 | **deliberately** | adverb · akademik | bilerek, kasıtlı olarak | deliberately ignore — bilerek görmezden gelmek<br>deliberately designed — özellikle tasarlanmış | The trial was deliberately designed to be fair.<br>*Araştırma bilinçli olarak adil olacak şekilde tasarlandı.* | intentionally, on purpose | |
 | ☐ | sag-0449 | **deprive** | verb · akademik | yoksun bırakmak | deprive of — ...den yoksun bırakmak<br>sleep-deprived — uykusuz kalmış | A stroke deprives the brain of oxygen.<br>*İnme beyni oksijenden yoksun bırakır.* | deny, strip | |
 | ☐ | sag-0450 | **disrupt** | verb · akademik | bozmak, sekteye uğratmak | disrupt sleep — uykuyu bozmak<br>disrupt the balance — dengeyi bozmak | Night shifts can disrupt the body clock.<br>*Gece vardiyaları vücut saatini bozabilir.* | interrupt, upset | |
 | ☐ | sag-0451 | **duration** | noun · akademik | süre | the duration of — ...süresi<br>short duration — kısa süre | The duration of treatment is usually six months.<br>*Tedavi süresi genellikle altı aydır.* | length, period | |
@@ -73,7 +73,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0464 | **sequence** | noun · akademik | sıra, dizi | in sequence — sırayla<br>a sequence of events — olaylar dizisi | Doctors studied the sequence of events before the attack.<br>*Doktorlar krizden önceki olaylar dizisini inceledi.* | order, series | |
 | ☐ | sag-0465 | **transform** | verb · akademik | dönüştürmek, köklü biçimde değiştirmek | transform into — ...e dönüştürmek<br>transform medicine — tıbbı dönüştürmek | Antibiotics transformed the treatment of infections.<br>*Antibiyotikler enfeksiyon tedavisini köklü biçimde değiştirdi.* | change, convert | |
 | ☐ | sag-0466 | **ethical** | adjective · akademik | etik, ahlaki | ethical issues — etik sorunlar<br>ethical approval — etik kurul onayı | Every study needs ethical approval before it begins.<br>*Her araştırma başlamadan önce etik kurul onayı almalıdır.* | moral | |
-| ☐ | sag-0467 | **migraine** | noun · alan | migren | suffer from migraines — migreni olmak<br>migraine attack — migren atağı | Chocolate can trigger a migraine in some people.<br>*Çikolata bazı insanlarda migreni tetikleyebilir.* |  | |
+| ☐ | sag-0467 | **migraine** | noun · alan | migren | suffer from migraines — migreni olmak<br>migraine attack — migren atağı | Lack of sleep can trigger a migraine in some people.<br>*Uykusuzluk bazı insanlarda migreni tetikleyebilir.* |  | |
 | ☐ | sag-0468 | **neurological** | adjective · alan | nörolojik, sinir sistemiyle ilgili | neurological disorder — nörolojik bozukluk<br>neurological symptoms — nörolojik belirtiler | Epilepsy is a common neurological disorder.<br>*Epilepsi yaygın bir nörolojik bozukluktur.* |  | |
 | ☐ | sag-0469 | **seizure** | noun · alan | nöbet, kriz | have a seizure — nöbet geçirmek<br>epileptic seizure — epilepsi nöbeti | He had a seizure and fell to the floor.<br>*Nöbet geçirip yere düştü.* | fit, convulsion | |
 | ☐ | sag-0470 | **epilepsy** | noun · alan | epilepsi, sara | people with epilepsy — epilepsi hastaları<br>treat epilepsy — epilepsiyi tedavi etmek | Most people with epilepsy lead normal lives.<br>*Epilepsi hastalarının çoğu normal bir yaşam sürer.* |  | |
@@ -124,37 +124,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p029-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Migraine cannot be treated.
-- B) Migraine is a neurological condition with typical symptoms and triggers. ✅
-- C) Migraine is just a normal headache.
-- D) Every migraine is preceded by an aura.
-- E) Noise has no effect on migraine.
+- A) Migraine is a bad headache that usually disappears within a few hours.
+- B) Migraine attacks are always the same in length and in intensity.
+- C) Every migraine attack is preceded by an aura such as flashing lights.
+- D) Migraine is a neurological condition with typical symptoms and triggers. ✅
+- E) Migraine is caused mainly by bright light and loud noise in the home.
 
 Açıklama: Metin migrenin tipik belirtileri ve tetikleyicileri olan nörolojik bir hastalık olduğunu anlatır.
 
 **☐ sag-p029-q2 (cikarim)** It can be inferred from the passage that a person who often has migraines ___.
 
-- A) has attacks of the same length every time
-- B) should spend more time in bright light
-- C) may benefit from getting enough sleep ✅
-- D) never needs to see a doctor
-- E) always sees flashing lights
+- A) always sees flashing lights before the pain
+- B) has attacks of the same length every time
+- C) should spend more time in bright light
+- D) will never need to see a neurologist
+- E) may benefit from getting enough sleep ✅
 
 Açıklama: Uykusuz kalmak yaygın bir tetikleyicidir; yeterli uyku atakları azaltabilir.
 
 **☐ sag-p029-q3 (baglam)** The word 'fluctuate' in the passage is closest in meaning to ___.
 
-- A) remain stable
+- A) vary ✅
 - B) disappear
 - C) improve
-- D) vary ✅
+- D) remain stable
 - E) double
 
 Açıklama: 'The duration and intensity of attacks fluctuate' süre ve şiddetin değişkenlik gösterdiğini anlatır.
 
 ### ☐ sag-p030 · Living with epilepsy
 
-88 kelime · hedefler: Epilepsy (epilepsy), brain (brain), seizures (seizure), move (move), bright (bright), induce (induce), cease (cease), regain (regain), medication (medication), active (active), lose (lose)
+88 kelime · hedefler: Epilepsy (epilepsy), brain (brain), seizures (seizure), move (move), bright (bright), induce (induce), cease (cease), regain (regain), medication (medication), active (active), lose (lose), condition (condition)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -166,31 +166,31 @@ Açıklama: 'The duration and intensity of attacks fluctuate' süre ve şiddetin
 
 **☐ sag-p030-q1 (anaFikir)** The passage mainly describes ___.
 
-- A) why all seizures are dangerous
-- B) the history of brain research
-- C) how to stop a seizure with bright lights
-- D) why people with epilepsy cannot work
-- E) what epilepsy is and how most patients can live normal lives with treatment ✅
+- A) how bright flashing lights can be used to stop a seizure once it starts
+- B) how scientists discovered the electrical activity of the human brain
+- C) what epilepsy is and how most patients can live normally with treatment ✅
+- D) why people with epilepsy are usually unable to work or drive a car
+- E) why every seizure is dangerous and needs emergency treatment in hospital
 
 Açıklama: Metin epilepsinin ne olduğunu ve tedaviyle hastaların çoğunun normal yaşayabildiğini anlatır.
 
 **☐ sag-p030-q2 (cikarim)** It can be inferred from the passage that people with epilepsy ___.
 
-- A) are not allowed to have jobs
-- B) never regain consciousness after a seizure
-- C) may need to avoid flashing lights ✅
-- D) always know what causes their seizures
-- E) cannot take medication
+- A) always know what causes their seizures
+- B) may need to avoid flashing lights ✅
+- C) are not allowed to work or drive
+- D) usually find medication ineffective
+- E) rarely regain full awareness quickly
 
 Açıklama: Yanıp sönen parlak ışıklar bazı hastalarda atağı tetikleyebilir; bu yüzden bunlardan kaçınmaları gerekebilir.
 
 **☐ sag-p030-q3 (baglam)** The word 'cease' in the passage is closest in meaning to ___.
 
-- A) begin
-- B) return
+- A) spread
+- B) begin
 - C) stop ✅
-- D) worsen
-- E) spread
+- D) return
+- E) worsen
 
 Açıklama: 'Most seizures cease on their own' nöbetlerin kendiliğinden durduğunu anlatır.
 
@@ -208,37 +208,37 @@ Açıklama: 'Most seizures cease on their own' nöbetlerin kendiliğinden durdu�
 
 **☐ sag-p031-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the structure of the arteries
-- B) how to prevent blood clots with exercise
-- C) why stroke patients never recover
-- D) why physiotherapy is dangerous after a stroke
+- A) the reasons why stroke patients rarely recover their strength
+- B) the use of exercise to prevent blood clots in older patients
+- C) the dangers of starting physiotherapy too soon after a stroke
+- D) the structure of the arteries and veins in the human brain
 - E) the causes of stroke and the importance of early rehabilitation ✅
 
 Açıklama: Metin inmenin nedenlerini ve erken rehabilitasyonun önemini anlatır.
 
 **☐ sag-p031-q2 (cikarim)** It can be inferred from the passage that recovery after a stroke ___.
 
-- A) is impossible if the arm is paralysed
-- B) does not require any practice
-- C) is faster without physiotherapy
-- D) depends partly on how early treatment starts ✅
-- E) is always complete within a few days
+- A) is usually faster without physiotherapy
+- B) is always complete within a few days
+- C) is impossible if an arm or a leg is paralysed
+- D) does not require any regular practice
+- E) depends partly on how early treatment starts ✅
 
 Açıklama: Erken müdahale esastır; yani iyileşme kısmen tedavinin ne kadar erken başladığına bağlıdır.
 
 **☐ sag-p031-q3 (baglam)** The word 'accelerate' in the passage is closest in meaning to ___.
 
-- A) speed up ✅
-- B) measure
+- A) prevent
+- B) speed up ✅
 - C) follow
-- D) slow down
-- E) prevent
+- D) measure
+- E) slow down
 
 Açıklama: 'accelerate recovery' iyileşmeyi hızlandırmak demektir.
 
 ### ☐ sag-p032 · Sun, skin and melanoma
 
-85 kelime · hedefler: Exposure (exposure), ultraviolet (ultraviolet), sun (sun), skin (skin), Melanoma (melanoma), pigment (pigment), moles (mole), accumulates (accumulate), minimise (minimise), sunscreen (sunscreen), hot (hot), dermatologist (dermatologist), cured (cure)
+85 kelime · hedefler: Exposure (exposure), ultraviolet (ultraviolet), sun (sun), skin (skin), Melanoma (melanoma), pigment (pigment), moles (mole), accumulates (accumulate), minimise (minimise), sunscreen (sunscreen), hot (hot), dermatologist (dermatologist), cured (cure), avoiding (avoid)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -250,73 +250,73 @@ Açıklama: 'accelerate recovery' iyileşmeyi hızlandırmak demektir.
 
 **☐ sag-p032-q1 (anaFikir)** The main purpose of the passage is to ___.
 
-- A) explain how sun exposure causes melanoma and how the risk can be reduced ✅
-- B) prove that sunscreen causes cancer
-- C) argue that melanoma cannot be cured
-- D) describe the colours of different moles
-- E) show that only dark skin is affected by the sun
+- A) argue that sunscreen is the main cause of skin cancer in fair skin
+- B) prove that melanoma cannot be cured even when it is found early
+- C) show that people with dark skin are most at risk from the sun
+- D) explain how sun exposure causes melanoma and how to reduce the risk ✅
+- E) describe how the colour of a mole changes as a person gets older
 
 Açıklama: Metin güneşin melanoma nasıl yol açtığını ve riskin nasıl azaltılabileceğini açıklar.
 
 **☐ sag-p032-q2 (cikarim)** It can be inferred from the passage that sunburn in childhood ___.
 
-- A) may increase the risk of skin cancer later in life ✅
-- B) protects the skin in adulthood
-- C) is harmless if it happens rarely
-- D) has no long-term effect
-- E) reduces the number of moles
+- A) is harmless if it happens only once or twice
+- B) protects the skin against sun damage in adulthood
+- C) reduces the number of moles that a person has
+- D) may increase the risk of skin cancer later in life ✅
+- E) matters less than sun exposure in later years
 
 Açıklama: Hasar ömür boyu birikir; çocuklukta yaşanan güneş hasarı ileride riski artırabilir.
 
 **☐ sag-p032-q3 (baglam)** The word 'minimise' in the passage is closest in meaning to ___.
 
-- A) increase
-- B) explain
-- C) measure
-- D) ignore
-- E) reduce as much as possible ✅
+- A) reduce as much as possible ✅
+- B) ignore
+- C) explain
+- D) measure
+- E) increase
 
 Açıklama: 'To minimise the risk' riski en aza indirmek demektir.
 
 ### ☐ sag-p033 · The thyroid: a small gland with a big role
 
-93 kelime · hedefler: thyroid (thyroid), gland (gland), endocrine (endocrine), secretes (secrete), hormones (hormone), metabolic (metabolic), tired (tired), cold (cold), overweight (overweight), nervous (nervous), sweat (sweat), tablet (tablet), compensates (compensate), optimal (optimal)
+95 kelime · hedefler: thyroid (thyroid), gland (gland), endocrine (endocrine), secretes (secrete), hormones (hormone), metabolic (metabolic), tired (tired), cold (cold), overweight (overweight), nervous (nervous), sweat (sweat), tablet (tablet), compensates (compensate), optimal (optimal), rate (rate)
 
 | Cümle | Çeviri |
 | --- | --- |
 | The thyroid is a small gland in the neck that forms part of the endocrine system. | Tiroit, boyunda bulunan ve endokrin sistemin parçası olan küçük bir bezdir. |
 | It secretes hormones that set the metabolic rate, that is, how fast the body uses energy. | Metabolizma hızını, yani vücudun enerjiyi ne hızla kullandığını belirleyen hormonlar salgılar. |
-| When it produces too little, people often feel tired and cold and may become overweight even though they eat less. | Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha az yeseler bile kilo alabilirler. |
+| When it produces too little, people often feel tired and cold and may become overweight even though they do not eat more. | Bez az hormon ürettiğinde insanlar sık sık yorgun hisseder, üşür ve daha fazla yemeseler bile kilo alabilirler. |
 | When it produces too much, they tend to feel nervous, sweat heavily and lose weight. | Çok fazla ürettiğinde ise gergin hissetme, çok terleme ve kilo kaybetme eğilimi gösterirler. |
 | A simple blood test can reveal the problem, and a daily tablet usually compensates for a slow thyroid, although finding the optimal dose may take time. | Basit bir kan tahlili sorunu ortaya koyabilir ve günlük bir tablet genellikle yavaş çalışan tiroidi telafi eder, ancak en uygun dozu bulmak zaman alabilir. |
 
 **☐ sag-p033-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why all hormones are produced in the neck
-- B) how to lose weight by eating less
-- C) how the thyroid controls metabolism and what happens when it does not work properly ✅
-- D) why the thyroid is the largest gland in the body
-- E) the side effects of blood tests
+- A) how people can lose weight simply by eating less and exercising more
+- B) why the thyroid is the largest and most important gland in the body
+- C) why all the hormones in the body are produced by glands in the neck
+- D) how the thyroid controls metabolism and what happens when it fails ✅
+- E) the side effects of the blood tests used to check thyroid hormones
 
 Açıklama: Metin tiroidin metabolizmayı nasıl denetlediğini ve düzgün çalışmadığında neler olduğunu anlatır.
 
-**☐ sag-p033-q2 (cikarim)** It can be inferred from the passage that a person who gains weight despite eating less ___.
+**☐ sag-p033-q2 (cikarim)** It can be inferred from the passage that a person who gains weight without eating more ___.
 
-- A) has a thyroid that produces too much hormone
-- B) does not need a blood test
-- C) may have a thyroid that produces too little hormone ✅
-- D) sweats more than other people
-- E) has an ideal metabolic rate
+- A) may have a thyroid that produces too little hormone ✅
+- B) probably sweats more heavily than other people
+- C) does not need a blood test to find the cause
+- D) has a thyroid that produces too much hormone
+- E) has a metabolic rate that is faster than normal
 
-Açıklama: Az hormon üretildiğinde kişi daha az yese bile kilo alabilir.
+Açıklama: Az hormon üretildiğinde kişi daha fazla yemese bile kilo alabilir.
 
 **☐ sag-p033-q3 (baglam)** The word 'compensates for' in the passage is closest in meaning to ___.
 
-- A) increases
-- B) hides
-- C) tests
-- D) makes up for ✅
-- E) causes
+- A) tests
+- B) causes
+- C) increases
+- D) hides
+- E) makes up for ✅
 
 Açıklama: 'a daily tablet compensates for a slow thyroid' eksik hormonu telafi ettiğini anlatır.
 
@@ -334,31 +334,31 @@ Açıklama: 'a daily tablet compensates for a slow thyroid' eksik hormonu telafi
 
 **☐ sag-p034-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Anyone can donate blood without any conditions.
-- B) Blood can be stored for many years.
-- C) Plasma is the most dangerous part of the blood.
-- D) Different parts of donated blood help different patients, so regular donors are needed. ✅
-- E) Only accident victims need blood transfusions.
+- A) Plasma is the most useful part of the blood for patients with leukaemia.
+- B) Blood components can be stored for years, so hospitals keep large supplies.
+- C) Different parts of donated blood help different patients, so donors are needed. ✅
+- D) Anyone can give blood, because donors do not have to meet any criteria.
+- E) Only accident victims need blood, while other patients need medicines instead.
 
 Açıklama: Metin bağışlanan kanın farklı bileşenlerinin farklı hastalara yardım ettiğini ve düzenli bağışçıya ihtiyaç olduğunu anlatır.
 
 **☐ sag-p034-q2 (cikarim)** It can be inferred from the passage that a person who weighs very little ___.
 
-- A) may not be allowed to donate blood ✅
-- B) must donate platelets every day
-- C) is the ideal blood donor
-- D) needs a transfusion
-- E) does not have any plasma
+- A) must donate platelets every few days
+- B) will probably need a transfusion soon
+- C) may not be allowed to donate blood ✅
+- D) is considered the ideal blood donor
+- E) can donate more often than other people
 
 Açıklama: Bağışçılar en düşük vücut ağırlığı ölçütünü karşılamalıdır; çok zayıf biri bağış yapamayabilir.
 
 **☐ sag-p034-q3 (baglam)** The word 'retain' in the passage is closest in meaning to ___.
 
 - A) test
-- B) sell
-- C) keep ✅
-- D) produce
-- E) destroy
+- B) keep ✅
+- C) sell
+- D) destroy
+- E) produce
 
 Açıklama: 'hospitals cannot retain large supplies' hastanelerin büyük stok tutamadığını anlatır.
 
@@ -377,31 +377,31 @@ Açıklama: 'hospitals cannot retain large supplies' hastanelerin büyük stok t
 
 **☐ sag-p035-q1 (anaFikir)** The passage mainly explains ___.
 
-- A) why placebos are dangerous
+- A) the dangers of giving a placebo to patients in clinical trials
 - B) the methods used to make clinical trials fair and trustworthy ✅
-- C) why consent is unnecessary in research
-- D) the history of the first antibiotic
-- E) how doctors choose which patients to treat
+- C) the reasons why consent is no longer necessary in research
+- D) the way doctors choose which patients should receive treatment
+- E) the history of the first antibiotic and how it was tested
 
 Açıklama: Metin klinik araştırmaları adil ve güvenilir kılmak için kullanılan yöntemleri açıklar.
 
 **☐ sag-p035-q2 (cikarim)** It can be inferred from the passage that if doctors knew which patients received the new drug, ___.
 
-- A) the protocol would be unnecessary
-- B) consent would not be needed
-- C) placebos would become more effective
-- D) the trial would be more valid
-- E) the results might be less reliable ✅
+- A) the results might be less reliable ✅
+- B) the placebo would become more effective
+- C) consent from patients would not be needed
+- D) the trial would become more valid
+- E) the protocol would no longer be needed
 
 Açıklama: Çift kör tasarım yanlılığı önlemek içindir; doktorlar bilirse sonuçlar daha az güvenilir olabilir.
 
 **☐ sag-p035-q3 (baglam)** The word 'deliberately' in the passage is closest in meaning to ___.
 
-- A) rarely
-- B) accidentally
+- A) accidentally
+- B) rarely
 - C) quickly
-- D) intentionally ✅
-- E) cheaply
+- D) cheaply
+- E) intentionally ✅
 
 Açıklama: 'deliberately designed' bilerek, kasıtlı olarak tasarlanmış demektir.
 
@@ -419,21 +419,21 @@ Açıklama: 'deliberately designed' bilerek, kasıtlı olarak tasarlanmış deme
 
 **☐ sag-p036-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the benefits of sitting for long periods
-- B) the effects of long screen time on children's eyesight and weight ✅
-- C) how screens are manufactured
-- D) why children should not play outdoors
-- E) why myopia is becoming less common
+- A) the effects of long screen time on children's eyesight and weight ✅
+- B) the reasons why myopia is becoming less common among children
+- C) the benefits of sitting for long periods for children's concentration
+- D) the reasons why children should spend less time playing outdoors
+- E) the way screens are designed to protect children's eyes from damage
 
 Açıklama: Metin uzun ekran süresinin çocukların görme ve kilosu üzerindeki etkilerini anlatır.
 
 **☐ sag-p036-q2 (cikarim)** It can be inferred from the passage that playing outdoors ___.
 
-- A) makes children less active
-- B) causes myopia
-- C) has no effect on weight
-- D) may help to protect children's eyesight ✅
-- E) should be limited to twenty minutes
+- A) may help to protect children's eyesight ✅
+- B) has no effect on children's body weight
+- C) is one of the main causes of myopia
+- D) should be limited to twenty minutes a day
+- E) makes children less active during the day
 
 Açıklama: Dışarıda az zaman geçirmek miyopinin nedenlerinden biridir; açık havada oyun görmeyi korumaya yardım edebilir.
 
@@ -441,9 +441,9 @@ Açıklama: Dışarıda az zaman geçirmek miyopinin nedenlerinden biridir; aç�
 
 - A) name
 - B) cost
-- C) size ✅
-- D) history
-- E) cause
+- C) history
+- D) cause
+- E) size ✅
 
 Açıklama: 'the magnitude of these risks' risklerin boyutu, büyüklüğü demektir.
 

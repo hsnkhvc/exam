@@ -37,7 +37,7 @@
     },
     {
       "id": "yds-0002",
-      "band": "temel",
+      "band": "akademik",
       "word": "available",
       "pos": "adjective",
       "meanings": [
@@ -56,7 +56,7 @@
       ],
       "example": {
         "en": "Fresh water is not available in many regions.",
-        "tr": "Birçok bölgede temiz su bulunmuyor."
+        "tr": "Birçok bölgede tatlı su bulunmuyor."
       },
       "synonyms": [
         "accessible",
@@ -102,7 +102,7 @@
     },
     {
       "id": "yds-0004",
-      "band": "temel",
+      "band": "akademik",
       "word": "likely",
       "pos": "adjective",
       "meanings": [
@@ -169,7 +169,7 @@
     },
     {
       "id": "yds-0006",
-      "band": "temel",
+      "band": "akademik",
       "word": "common",
       "pos": "adjective",
       "meanings": [
@@ -501,7 +501,7 @@
     },
     {
       "id": "yds-0016",
-      "band": "akademik",
+      "band": "temel",
       "word": "challenge",
       "pos": "noun",
       "meanings": [
@@ -620,8 +620,8 @@
         }
       ],
       "example": {
-        "en": "The results did not support the original hypothesis.",
-        "tr": "Sonuçlar ilk hipotezi desteklemedi."
+        "en": "Scientists designed an experiment to test the hypothesis.",
+        "tr": "Bilim insanları hipotezi sınamak için bir deney tasarladı."
       },
       "synonyms": [
         "assumption",
@@ -700,7 +700,7 @@
     },
     {
       "id": "yds-0022",
-      "band": "alan",
+      "band": "temel",
       "word": "species",
       "pos": "noun",
       "meanings": [
@@ -732,7 +732,7 @@
     },
     {
       "id": "yds-0023",
-      "band": "alan",
+      "band": "akademik",
       "word": "theory",
       "pos": "noun",
       "meanings": [
@@ -952,7 +952,7 @@
     },
     {
       "id": "yds-0030",
-      "band": "akademik",
+      "band": "temel",
       "word": "perform",
       "pos": "verb",
       "meanings": [
@@ -1015,7 +1015,7 @@
     },
     {
       "id": "yds-0032",
-      "band": "akademik",
+      "band": "temel",
       "word": "session",
       "pos": "noun",
       "meanings": [
@@ -1139,7 +1139,7 @@
     },
     {
       "id": "yds-0036",
-      "band": "akademik",
+      "band": "alan",
       "word": "cram",
       "pos": "verb",
       "meanings": [
@@ -1169,7 +1169,7 @@
     },
     {
       "id": "yds-0037",
-      "band": "akademik",
+      "band": "alan",
       "word": "counterproductive",
       "pos": "adjective",
       "meanings": [
@@ -1621,7 +1621,7 @@
     },
     {
       "id": "yds-0052",
-      "band": "akademik",
+      "band": "temel",
       "word": "shade",
       "pos": "noun",
       "meanings": [
@@ -2029,8 +2029,8 @@
         }
       ],
       "example": {
-        "en": "Bees collect nectar from flowers.",
-        "tr": "Arılar çiçeklerden nektar toplar."
+        "en": "She picked some wild flowers in the meadow.",
+        "tr": "Çayırdan birkaç kır çiçeği topladı."
       },
       "synonyms": [],
       "paragraphs": [
@@ -2100,7 +2100,7 @@
     },
     {
       "id": "yds-0068",
-      "band": "akademik",
+      "band": "temel",
       "word": "recycle",
       "pos": "verb",
       "meanings": [
@@ -2193,7 +2193,7 @@
     },
     {
       "id": "yds-0071",
-      "band": "akademik",
+      "band": "temel",
       "word": "sort",
       "pos": "verb",
       "meanings": [
@@ -2253,7 +2253,7 @@
     },
     {
       "id": "yds-0073",
-      "band": "akademik",
+      "band": "alan",
       "word": "landfill",
       "pos": "noun",
       "meanings": [
@@ -2282,7 +2282,7 @@
     },
     {
       "id": "yds-0074",
-      "band": "akademik",
+      "band": "alan",
       "word": "incinerate",
       "pos": "verb",
       "meanings": [
@@ -2375,7 +2375,7 @@
     },
     {
       "id": "yds-0077",
-      "band": "akademik",
+      "band": "temel",
       "word": "packaging",
       "pos": "noun",
       "meanings": [
@@ -2404,7 +2404,7 @@
     },
     {
       "id": "yds-0078",
-      "band": "akademik",
+      "band": "temel",
       "word": "reuse",
       "pos": "verb",
       "meanings": [
@@ -2491,7 +2491,7 @@
     },
     {
       "id": "yds-0081",
-      "band": "akademik",
+      "band": "temel",
       "word": "translation",
       "pos": "noun",
       "meanings": [
@@ -2552,7 +2552,7 @@
     },
     {
       "id": "yds-0083",
-      "band": "akademik",
+      "band": "temel",
       "word": "rule",
       "pos": "noun",
       "meanings": [
@@ -2614,7 +2614,7 @@
     },
     {
       "id": "yds-0085",
-      "band": "akademik",
+      "band": "temel",
       "word": "text",
       "pos": "noun",
       "meanings": [
@@ -2702,7 +2702,7 @@
     },
     {
       "id": "yds-0088",
-      "band": "akademik",
+      "band": "alan",
       "word": "nuance",
       "pos": "noun",
       "meanings": [
@@ -2825,7 +2825,7 @@
     },
     {
       "id": "yds-0092",
-      "band": "akademik",
+      "band": "alan",
       "word": "idiom",
       "pos": "noun",
       "meanings": [
@@ -2899,7 +2899,7 @@
         },
         {
           "en": "be replaced by",
-          "tr": "...in yerine geçmek"
+          "tr": "yerini ...e bırakmak"
         }
       ],
       "example": {
@@ -3064,7 +3064,7 @@
     },
     {
       "id": "yds-0100",
-      "band": "akademik",
+      "band": "temel",
       "word": "block",
       "pos": "verb",
       "meanings": [
@@ -3154,7 +3154,7 @@
     },
     {
       "id": "yds-0103",
-      "band": "akademik",
+      "band": "temel",
       "word": "harvest",
       "pos": "noun",
       "meanings": [
@@ -3214,7 +3214,7 @@
     },
     {
       "id": "yds-0105",
-      "band": "akademik",
+      "band": "alan",
       "word": "famine",
       "pos": "noun",
       "meanings": [
@@ -3243,7 +3243,7 @@
     },
     {
       "id": "yds-0106",
-      "band": "akademik",
+      "band": "temel",
       "word": "historical",
       "pos": "adjective",
       "meanings": [
@@ -3273,7 +3273,7 @@
     },
     {
       "id": "yds-0107",
-      "band": "akademik",
+      "band": "temel",
       "word": "record",
       "pos": "noun",
       "meanings": [
@@ -3334,7 +3334,7 @@
     },
     {
       "id": "yds-0109",
-      "band": "akademik",
+      "band": "alan",
       "word": "geoengineering",
       "pos": "noun",
       "meanings": [
@@ -3363,7 +3363,7 @@
     },
     {
       "id": "yds-0110",
-      "band": "akademik",
+      "band": "alan",
       "word": "procrastinate",
       "pos": "verb",
       "meanings": [
@@ -3427,7 +3427,7 @@
     },
     {
       "id": "yds-0112",
-      "band": "akademik",
+      "band": "temel",
       "word": "deadline",
       "pos": "noun",
       "meanings": [
@@ -3457,7 +3457,7 @@
     },
     {
       "id": "yds-0113",
-      "band": "akademik",
+      "band": "temel",
       "word": "laziness",
       "pos": "noun",
       "meanings": [
@@ -3518,7 +3518,7 @@
     },
     {
       "id": "yds-0115",
-      "band": "akademik",
+      "band": "temel",
       "word": "unpleasant",
       "pos": "adjective",
       "meanings": [
@@ -3548,7 +3548,7 @@
     },
     {
       "id": "yds-0116",
-      "band": "akademik",
+      "band": "temel",
       "word": "boredom",
       "pos": "noun",
       "meanings": [
@@ -3577,7 +3577,7 @@
     },
     {
       "id": "yds-0117",
-      "band": "akademik",
+      "band": "temel",
       "word": "anxiety",
       "pos": "noun",
       "meanings": [
@@ -3608,7 +3608,7 @@
     },
     {
       "id": "yds-0118",
-      "band": "akademik",
+      "band": "temel",
       "word": "avoid",
       "pos": "verb",
       "meanings": [
@@ -3637,7 +3637,7 @@
     },
     {
       "id": "yds-0119",
-      "band": "akademik",
+      "band": "temel",
       "word": "relief",
       "pos": "noun",
       "meanings": [
@@ -4117,7 +4117,7 @@
     },
     {
       "id": "yds-0135",
-      "band": "akademik",
+      "band": "alan",
       "word": "ascertain",
       "pos": "verb",
       "meanings": [
@@ -5443,7 +5443,7 @@
     },
     {
       "id": "yds-0179",
-      "band": "akademik",
+      "band": "alan",
       "word": "symptom",
       "pos": "noun",
       "meanings": [
@@ -5460,8 +5460,8 @@
         }
       ],
       "example": {
-        "en": "Fever is a common symptom of infection.",
-        "tr": "Ateş enfeksiyonun yaygın bir belirtisidir."
+        "en": "A sore throat is often the first symptom of a cold.",
+        "tr": "Boğaz ağrısı çoğu zaman soğuk algınlığının ilk belirtisidir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -5593,7 +5593,7 @@
     },
     {
       "id": "yds-0184",
-      "band": "akademik",
+      "band": "temel",
       "word": "warn",
       "pos": "verb",
       "meanings": [
@@ -5686,7 +5686,7 @@
     },
     {
       "id": "yds-0187",
-      "band": "akademik",
+      "band": "temel",
       "word": "compare",
       "pos": "verb",
       "meanings": [
@@ -5715,7 +5715,7 @@
     },
     {
       "id": "yds-0188",
-      "band": "akademik",
+      "band": "temel",
       "word": "invention",
       "pos": "noun",
       "meanings": [
@@ -5743,7 +5743,7 @@
     },
     {
       "id": "yds-0189",
-      "band": "akademik",
+      "band": "temel",
       "word": "ancient",
       "pos": "adjective",
       "meanings": [
@@ -5896,7 +5896,7 @@
     },
     {
       "id": "yds-0194",
-      "band": "akademik",
+      "band": "temel",
       "word": "tax",
       "pos": "noun",
       "meanings": [
@@ -5925,7 +5925,7 @@
     },
     {
       "id": "yds-0195",
-      "band": "akademik",
+      "band": "temel",
       "word": "symbol",
       "pos": "noun",
       "meanings": [
@@ -5985,7 +5985,7 @@
     },
     {
       "id": "yds-0197",
-      "band": "akademik",
+      "band": "temel",
       "word": "object",
       "pos": "noun",
       "meanings": [
@@ -6077,7 +6077,7 @@
     },
     {
       "id": "yds-0200",
-      "band": "akademik",
+      "band": "temel",
       "word": "alphabet",
       "pos": "noun",
       "meanings": [
@@ -6106,7 +6106,7 @@
     },
     {
       "id": "yds-0201",
-      "band": "akademik",
+      "band": "alan",
       "word": "scribe",
       "pos": "noun",
       "meanings": [
@@ -6193,7 +6193,7 @@
     },
     {
       "id": "yds-0204",
-      "band": "akademik",
+      "band": "temel",
       "word": "cover",
       "pos": "verb",
       "meanings": [
@@ -6253,7 +6253,7 @@
     },
     {
       "id": "yds-0206",
-      "band": "akademik",
+      "band": "temel",
       "word": "marine",
       "pos": "adjective",
       "meanings": [
@@ -6283,7 +6283,7 @@
     },
     {
       "id": "yds-0207",
-      "band": "akademik",
+      "band": "temel",
       "word": "tiny",
       "pos": "adjective",
       "meanings": [
@@ -6316,11 +6316,11 @@
     {
       "id": "yds-0208",
       "band": "alan",
-      "word": "alga",
+      "word": "algae",
       "pos": "noun",
       "meanings": [
-        "alg",
-        "su yosunu"
+        "algler",
+        "su yosunları"
       ],
       "patterns": [
         {
@@ -6345,7 +6345,7 @@
     },
     {
       "id": "yds-0209",
-      "band": "akademik",
+      "band": "temel",
       "word": "warm",
       "pos": "adjective",
       "meanings": [
@@ -6673,7 +6673,7 @@
     },
     {
       "id": "yds-0220",
-      "band": "akademik",
+      "band": "temel",
       "word": "communicate",
       "pos": "verb",
       "meanings": [
@@ -6702,7 +6702,7 @@
     },
     {
       "id": "yds-0221",
-      "band": "akademik",
+      "band": "temel",
       "word": "mate",
       "pos": "noun",
       "meanings": [
@@ -6796,7 +6796,7 @@
     },
     {
       "id": "yds-0224",
-      "band": "akademik",
+      "band": "temel",
       "word": "pitch",
       "pos": "noun",
       "meanings": [
@@ -6917,7 +6917,7 @@
     },
     {
       "id": "yds-0228",
-      "band": "akademik",
+      "band": "temel",
       "word": "stress",
       "pos": "noun",
       "meanings": [
@@ -6979,25 +6979,26 @@
     },
     {
       "id": "yds-0230",
-      "band": "akademik",
-      "word": "quieter",
+      "band": "temel",
+      "word": "quiet",
       "pos": "adjective",
       "meanings": [
-        "daha sessiz"
+        "sessiz",
+        "sakin"
       ],
       "patterns": [
         {
-          "en": "quieter roads",
-          "tr": "daha sessiz yollar"
+          "en": "a quiet place",
+          "tr": "sessiz bir yer"
         },
         {
-          "en": "a quieter life",
-          "tr": "daha sakin bir yaşam"
+          "en": "keep quiet",
+          "tr": "sessiz kalmak"
         }
       ],
       "example": {
-        "en": "We moved to a quieter neighbourhood.",
-        "tr": "Daha sessiz bir mahalleye taşındık."
+        "en": "We moved to a quiet neighbourhood.",
+        "tr": "Sakin bir semte taşındık."
       },
       "synonyms": [],
       "paragraphs": [
@@ -7008,7 +7009,7 @@
     },
     {
       "id": "yds-0231",
-      "band": "akademik",
+      "band": "temel",
       "word": "surface",
       "pos": "noun",
       "meanings": [
@@ -7068,7 +7069,7 @@
     },
     {
       "id": "yds-0233",
-      "band": "akademik",
+      "band": "temel",
       "word": "reduce",
       "pos": "verb",
       "meanings": [
@@ -7187,7 +7188,7 @@
     },
     {
       "id": "yds-0237",
-      "band": "akademik",
+      "band": "temel",
       "word": "output",
       "pos": "noun",
       "meanings": [
@@ -7219,7 +7220,7 @@
     },
     {
       "id": "yds-0238",
-      "band": "akademik",
+      "band": "alan",
       "word": "burnout",
       "pos": "noun",
       "meanings": [
@@ -7371,7 +7372,7 @@
     },
     {
       "id": "yds-0243",
-      "band": "akademik",
+      "band": "temel",
       "word": "staff",
       "pos": "noun",
       "meanings": [
@@ -7495,7 +7496,7 @@
     },
     {
       "id": "yds-0247",
-      "band": "akademik",
+      "band": "alan",
       "word": "bacteria",
       "pos": "noun",
       "meanings": [
@@ -7524,7 +7525,7 @@
     },
     {
       "id": "yds-0248",
-      "band": "akademik",
+      "band": "alan",
       "word": "infection",
       "pos": "noun",
       "meanings": [
@@ -7582,7 +7583,7 @@
     },
     {
       "id": "yds-0250",
-      "band": "akademik",
+      "band": "temel",
       "word": "survive",
       "pos": "verb",
       "meanings": [
@@ -7762,7 +7763,7 @@
     },
     {
       "id": "yds-0256",
-      "band": "akademik",
+      "band": "alan",
       "word": "livestock",
       "pos": "noun",
       "meanings": [
@@ -7821,7 +7822,7 @@
     },
     {
       "id": "yds-0258",
-      "band": "akademik",
+      "band": "temel",
       "word": "surgery",
       "pos": "noun",
       "meanings": [
@@ -7853,7 +7854,7 @@
     },
     {
       "id": "yds-0259",
-      "band": "akademik",
+      "band": "temel",
       "word": "complete",
       "pos": "verb",
       "meanings": [
@@ -7942,7 +7943,7 @@
     },
     {
       "id": "yds-0262",
-      "band": "akademik",
+      "band": "alan",
       "word": "fertile",
       "pos": "adjective",
       "meanings": [
@@ -8003,7 +8004,7 @@
     },
     {
       "id": "yds-0264",
-      "band": "akademik",
+      "band": "alan",
       "word": "drought",
       "pos": "noun",
       "meanings": [
@@ -8033,7 +8034,7 @@
     },
     {
       "id": "yds-0265",
-      "band": "akademik",
+      "band": "alan",
       "word": "overgrazing",
       "pos": "noun",
       "meanings": [
@@ -8062,7 +8063,7 @@
     },
     {
       "id": "yds-0266",
-      "band": "akademik",
+      "band": "temel",
       "word": "cut down",
       "pos": "verb",
       "meanings": [
@@ -8276,7 +8277,7 @@
     },
     {
       "id": "yds-0273",
-      "band": "akademik",
+      "band": "temel",
       "word": "resident",
       "pos": "noun",
       "meanings": [
@@ -8393,7 +8394,7 @@
     },
     {
       "id": "yds-0277",
-      "band": "akademik",
+      "band": "temel",
       "word": "feature",
       "pos": "noun",
       "meanings": [
@@ -8451,7 +8452,7 @@
     },
     {
       "id": "yds-0279",
-      "band": "akademik",
+      "band": "alan",
       "word": "fluctuate",
       "pos": "verb",
       "meanings": [
@@ -9187,7 +9188,7 @@
     },
     {
       "id": "yds-0304",
-      "band": "akademik",
+      "band": "alan",
       "word": "magnitude",
       "pos": "noun",
       "meanings": [
@@ -9774,8 +9775,8 @@
         }
       ],
       "example": {
-        "en": "It is a paradox that the rich often save less.",
-        "tr": "Zenginlerin çoğu zaman daha az tasarruf etmesi bir paradokstur."
+        "en": "The sentence 'I always lie' is a famous paradox.",
+        "tr": "'Her zaman yalan söylerim' cümlesi ünlü bir paradokstur."
       },
       "synonyms": [],
       "paragraphs": [],
@@ -9900,7 +9901,7 @@
     },
     {
       "id": "yds-0328",
-      "band": "akademik",
+      "band": "temel",
       "word": "route",
       "pos": "noun",
       "meanings": [
@@ -10071,8 +10072,8 @@
         }
       ],
       "example": {
-        "en": "Spices were once more valuable than gold.",
-        "tr": "Baharatlar bir zamanlar altından daha değerliydi."
+        "en": "Spices were once extremely valuable.",
+        "tr": "Baharatlar bir zamanlar son derece değerliydi."
       },
       "synonyms": [],
       "paragraphs": [
@@ -10145,7 +10146,7 @@
     },
     {
       "id": "yds-0336",
-      "band": "akademik",
+      "band": "temel",
       "word": "religion",
       "pos": "noun",
       "meanings": [
@@ -10174,7 +10175,7 @@
     },
     {
       "id": "yds-0337",
-      "band": "akademik",
+      "band": "temel",
       "word": "spread",
       "pos": "verb",
       "meanings": [
@@ -10204,7 +10205,7 @@
     },
     {
       "id": "yds-0338",
-      "band": "akademik",
+      "band": "alan",
       "word": "plague",
       "pos": "noun",
       "meanings": [
@@ -10266,7 +10267,7 @@
     },
     {
       "id": "yds-0340",
-      "band": "akademik",
+      "band": "temel",
       "word": "sea",
       "pos": "noun",
       "meanings": [
@@ -10355,7 +10356,7 @@
     },
     {
       "id": "yds-0343",
-      "band": "akademik",
+      "band": "temel",
       "word": "visible",
       "pos": "adjective",
       "meanings": [
@@ -10384,7 +10385,7 @@
     },
     {
       "id": "yds-0344",
-      "band": "akademik",
+      "band": "temel",
       "word": "glow",
       "pos": "noun",
       "meanings": [
@@ -10593,7 +10594,7 @@
     },
     {
       "id": "yds-0351",
-      "band": "akademik",
+      "band": "temel",
       "word": "downwards",
       "pos": "adverb",
       "meanings": [
@@ -10652,7 +10653,7 @@
     },
     {
       "id": "yds-0353",
-      "band": "akademik",
+      "band": "temel",
       "word": "switch off",
       "pos": "verb",
       "meanings": [
@@ -10741,7 +10742,7 @@
     },
     {
       "id": "yds-0356",
-      "band": "akademik",
+      "band": "temel",
       "word": "intelligent",
       "pos": "adjective",
       "meanings": [
@@ -10772,7 +10773,7 @@
     },
     {
       "id": "yds-0357",
-      "band": "akademik",
+      "band": "alan",
       "word": "invertebrate",
       "pos": "noun",
       "meanings": [
@@ -10801,7 +10802,7 @@
     },
     {
       "id": "yds-0358",
-      "band": "akademik",
+      "band": "temel",
       "word": "solve",
       "pos": "verb",
       "meanings": [
@@ -10830,7 +10831,7 @@
     },
     {
       "id": "yds-0359",
-      "band": "akademik",
+      "band": "temel",
       "word": "puzzle",
       "pos": "noun",
       "meanings": [
@@ -10921,7 +10922,7 @@
     },
     {
       "id": "yds-0362",
-      "band": "akademik",
+      "band": "temel",
       "word": "escape",
       "pos": "verb",
       "meanings": [
@@ -10953,7 +10954,7 @@
     },
     {
       "id": "yds-0363",
-      "band": "akademik",
+      "band": "temel",
       "word": "tank",
       "pos": "noun",
       "meanings": [
@@ -11042,7 +11043,7 @@
     },
     {
       "id": "yds-0366",
-      "band": "akademik",
+      "band": "alan",
       "word": "neuron",
       "pos": "noun",
       "meanings": [
@@ -11072,7 +11073,7 @@
     },
     {
       "id": "yds-0367",
-      "band": "akademik",
+      "band": "temel",
       "word": "arm",
       "pos": "noun",
       "meanings": [
@@ -11165,7 +11166,7 @@
     },
     {
       "id": "yds-0370",
-      "band": "akademik",
+      "band": "temel",
       "word": "fiction",
       "pos": "noun",
       "meanings": [
@@ -11225,7 +11226,7 @@
     },
     {
       "id": "yds-0372",
-      "band": "akademik",
+      "band": "temel",
       "word": "character",
       "pos": "noun",
       "meanings": [
@@ -11255,7 +11256,7 @@
     },
     {
       "id": "yds-0373",
-      "band": "akademik",
+      "band": "temel",
       "word": "imagine",
       "pos": "verb",
       "meanings": [
@@ -11285,7 +11286,7 @@
     },
     {
       "id": "yds-0374",
-      "band": "akademik",
+      "band": "temel",
       "word": "novel",
       "pos": "noun",
       "meanings": [
@@ -11314,7 +11315,7 @@
     },
     {
       "id": "yds-0375",
-      "band": "akademik",
+      "band": "temel",
       "word": "regularly",
       "pos": "adverb",
       "meanings": [
@@ -11372,7 +11373,7 @@
     },
     {
       "id": "yds-0377",
-      "band": "akademik",
+      "band": "temel",
       "word": "emotion",
       "pos": "noun",
       "meanings": [
@@ -11432,7 +11433,7 @@
     },
     {
       "id": "yds-0379",
-      "band": "akademik",
+      "band": "temel",
       "word": "curious",
       "pos": "adjective",
       "meanings": [
@@ -11461,7 +11462,7 @@
     },
     {
       "id": "yds-0380",
-      "band": "akademik",
+      "band": "temel",
       "word": "experiment",
       "pos": "noun",
       "meanings": [
@@ -11607,7 +11608,7 @@
     },
     {
       "id": "yds-0385",
-      "band": "akademik",
+      "band": "temel",
       "word": "vehicle",
       "pos": "noun",
       "meanings": [
@@ -11637,7 +11638,7 @@
     },
     {
       "id": "yds-0386",
-      "band": "akademik",
+      "band": "alan",
       "word": "emission",
       "pos": "noun",
       "meanings": [
@@ -11698,7 +11699,7 @@
     },
     {
       "id": "yds-0388",
-      "band": "akademik",
+      "band": "alan",
       "word": "mineral",
       "pos": "noun",
       "meanings": [
@@ -11728,7 +11729,7 @@
     },
     {
       "id": "yds-0389",
-      "band": "akademik",
+      "band": "temel",
       "word": "mining",
       "pos": "noun",
       "meanings": [
@@ -11816,7 +11817,7 @@
     },
     {
       "id": "yds-0392",
-      "band": "akademik",
+      "band": "temel",
       "word": "lifetime",
       "pos": "noun",
       "meanings": [
@@ -11846,7 +11847,7 @@
     },
     {
       "id": "yds-0393",
-      "band": "akademik",
+      "band": "temel",
       "word": "generally",
       "pos": "adverb",
       "meanings": [
@@ -11878,7 +11879,7 @@
     },
     {
       "id": "yds-0394",
-      "band": "akademik",
+      "band": "temel",
       "word": "coal",
       "pos": "noun",
       "meanings": [
@@ -11907,7 +11908,7 @@
     },
     {
       "id": "yds-0395",
-      "band": "akademik",
+      "band": "temel",
       "word": "electricity",
       "pos": "noun",
       "meanings": [
@@ -11936,7 +11937,7 @@
     },
     {
       "id": "yds-0396",
-      "band": "akademik",
+      "band": "temel",
       "word": "recycling",
       "pos": "noun",
       "meanings": [
@@ -11965,7 +11966,7 @@
     },
     {
       "id": "yds-0397",
-      "band": "akademik",
+      "band": "alan",
       "word": "glacier",
       "pos": "noun",
       "meanings": [
@@ -11994,7 +11995,7 @@
     },
     {
       "id": "yds-0398",
-      "band": "akademik",
+      "band": "temel",
       "word": "melt",
       "pos": "verb",
       "meanings": [
@@ -12056,7 +12057,7 @@
     },
     {
       "id": "yds-0400",
-      "band": "akademik",
+      "band": "temel",
       "word": "supply",
       "pos": "noun",
       "meanings": [
@@ -12087,28 +12088,28 @@
     {
       "id": "yds-0401",
       "band": "akademik",
-      "word": "rely on",
+      "word": "depend on",
       "pos": "verb",
       "meanings": [
-        "...e dayanmak",
-        "...e güvenmek"
+        "...e bağlı olmak",
+        "...e dayanmak"
       ],
       "patterns": [
         {
-          "en": "rely on rivers",
-          "tr": "nehirlere dayanmak"
+          "en": "depend heavily on",
+          "tr": "büyük ölçüde ...e bağlı olmak"
         },
         {
-          "en": "heavily rely on",
-          "tr": "büyük ölçüde ...e bağlı olmak"
+          "en": "it depends on",
+          "tr": "...e bağlıdır"
         }
       ],
       "example": {
-        "en": "Millions of people rely on rivers for drinking water.",
-        "tr": "Milyonlarca insan içme suyu için nehirlere dayanıyor."
+        "en": "Millions of people depend on rivers for drinking water.",
+        "tr": "Milyonlarca insan içme suyu için nehirlere bağımlıdır."
       },
       "synonyms": [
-        "depend on"
+        "rely on"
       ],
       "paragraphs": [
         "yds-p022"
@@ -12118,7 +12119,7 @@
     },
     {
       "id": "yds-0402",
-      "band": "akademik",
+      "band": "temel",
       "word": "dry season",
       "pos": "noun",
       "meanings": [
@@ -12176,7 +12177,7 @@
     },
     {
       "id": "yds-0404",
-      "band": "akademik",
+      "band": "temel",
       "word": "flood",
       "pos": "noun",
       "meanings": [
@@ -12238,7 +12239,7 @@
     },
     {
       "id": "yds-0406",
-      "band": "akademik",
+      "band": "temel",
       "word": "sea level",
       "pos": "noun",
       "meanings": [
@@ -12355,7 +12356,7 @@
     },
     {
       "id": "yds-0410",
-      "band": "akademik",
+      "band": "temel",
       "word": "plan",
       "pos": "verb",
       "meanings": [
@@ -12382,7 +12383,7 @@
     },
     {
       "id": "yds-0411",
-      "band": "akademik",
+      "band": "temel",
       "word": "festival",
       "pos": "noun",
       "meanings": [
@@ -12441,7 +12442,7 @@
     },
     {
       "id": "yds-0413",
-      "band": "akademik",
+      "band": "temel",
       "word": "athlete",
       "pos": "noun",
       "meanings": [
@@ -12471,7 +12472,7 @@
     },
     {
       "id": "yds-0414",
-      "band": "akademik",
+      "band": "temel",
       "word": "compete",
       "pos": "verb",
       "meanings": [
@@ -12560,7 +12561,7 @@
     },
     {
       "id": "yds-0417",
-      "band": "akademik",
+      "band": "alan",
       "word": "chariot",
       "pos": "noun",
       "meanings": [
@@ -12621,7 +12622,7 @@
     },
     {
       "id": "yds-0419",
-      "band": "akademik",
+      "band": "temel",
       "word": "travel",
       "pos": "verb",
       "meanings": [
@@ -12650,7 +12651,7 @@
     },
     {
       "id": "yds-0420",
-      "band": "akademik",
+      "band": "temel",
       "word": "prize",
       "pos": "noun",
       "meanings": [
@@ -12681,7 +12682,7 @@
     },
     {
       "id": "yds-0421",
-      "band": "akademik",
+      "band": "alan",
       "word": "wreath",
       "pos": "noun",
       "meanings": [
@@ -12710,7 +12711,7 @@
     },
     {
       "id": "yds-0422",
-      "band": "akademik",
+      "band": "temel",
       "word": "fame",
       "pos": "noun",
       "meanings": [
@@ -12800,7 +12801,7 @@
     },
     {
       "id": "yds-0425",
-      "band": "akademik",
+      "band": "temel",
       "word": "modern",
       "pos": "adjective",
       "meanings": [
@@ -13482,7 +13483,7 @@
     },
     {
       "id": "yds-0448",
-      "band": "akademik",
+      "band": "temel",
       "word": "rarely",
       "pos": "adverb",
       "meanings": [
@@ -14366,7 +14367,7 @@
     },
     {
       "id": "yds-0478",
-      "band": "akademik",
+      "band": "alan",
       "word": "microbe",
       "pos": "noun",
       "meanings": [
@@ -14396,7 +14397,7 @@
     },
     {
       "id": "yds-0479",
-      "band": "temel",
+      "band": "akademik",
       "word": "gut",
       "pos": "noun",
       "meanings": [
@@ -14515,7 +14516,7 @@
     },
     {
       "id": "yds-0483",
-      "band": "akademik",
+      "band": "alan",
       "word": "fibre",
       "pos": "noun",
       "meanings": [
@@ -14544,7 +14545,7 @@
     },
     {
       "id": "yds-0484",
-      "band": "akademik",
+      "band": "temel",
       "word": "vitamin",
       "pos": "noun",
       "meanings": [
@@ -14573,7 +14574,7 @@
     },
     {
       "id": "yds-0485",
-      "band": "akademik",
+      "band": "alan",
       "word": "immune",
       "pos": "adjective",
       "meanings": [
@@ -14603,7 +14604,7 @@
     },
     {
       "id": "yds-0486",
-      "band": "akademik",
+      "band": "alan",
       "word": "obesity",
       "pos": "noun",
       "meanings": [
@@ -14633,7 +14634,7 @@
     },
     {
       "id": "yds-0487",
-      "band": "akademik",
+      "band": "temel",
       "word": "mood",
       "pos": "noun",
       "meanings": [
@@ -14694,7 +14695,7 @@
     },
     {
       "id": "yds-0489",
-      "band": "akademik",
+      "band": "temel",
       "word": "diet",
       "pos": "noun",
       "meanings": [
@@ -14724,7 +14725,7 @@
     },
     {
       "id": "yds-0490",
-      "band": "akademik",
+      "band": "temel",
       "word": "conclusion",
       "pos": "noun",
       "meanings": [
@@ -14781,7 +14782,7 @@
     },
     {
       "id": "yds-0492",
-      "band": "akademik",
+      "band": "temel",
       "word": "earthquake",
       "pos": "noun",
       "meanings": [
@@ -14840,7 +14841,7 @@
     },
     {
       "id": "yds-0494",
-      "band": "akademik",
+      "band": "alan",
       "word": "casualty",
       "pos": "noun",
       "meanings": [
@@ -14858,8 +14859,8 @@
         }
       ],
       "example": {
-        "en": "Every casualty was taken to hospital.",
-        "tr": "Her yaralı hastaneye kaldırıldı."
+        "en": "The earthquake caused heavy casualties.",
+        "tr": "Deprem çok sayıda kişinin ölümüne ve yaralanmasına yol açtı."
       },
       "synonyms": [],
       "paragraphs": [
@@ -14900,7 +14901,7 @@
     },
     {
       "id": "yds-0496",
-      "band": "akademik",
+      "band": "temel",
       "word": "engineer",
       "pos": "noun",
       "meanings": [
@@ -15171,7 +15172,7 @@
     },
     {
       "id": "yds-0505",
-      "band": "akademik",
+      "band": "temel",
       "word": "prepare",
       "pos": "verb",
       "meanings": [
@@ -15199,7 +15200,7 @@
     },
     {
       "id": "yds-0506",
-      "band": "akademik",
+      "band": "alan",
       "word": "domesticate",
       "pos": "verb",
       "meanings": [
@@ -15288,7 +15289,7 @@
     },
     {
       "id": "yds-0509",
-      "band": "akademik",
+      "band": "temel",
       "word": "hunter",
       "pos": "noun",
       "meanings": [
@@ -15349,7 +15350,7 @@
     },
     {
       "id": "yds-0511",
-      "band": "akademik",
+      "band": "temel",
       "word": "leftover",
       "pos": "noun",
       "meanings": [
@@ -15379,7 +15380,7 @@
     },
     {
       "id": "yds-0512",
-      "band": "akademik",
+      "band": "temel",
       "word": "camp",
       "pos": "noun",
       "meanings": [
@@ -15440,7 +15441,7 @@
     },
     {
       "id": "yds-0514",
-      "band": "akademik",
+      "band": "temel",
       "word": "generation",
       "pos": "noun",
       "meanings": [
@@ -15470,7 +15471,7 @@
     },
     {
       "id": "yds-0515",
-      "band": "akademik",
+      "band": "temel",
       "word": "guard",
       "pos": "verb",
       "meanings": [
@@ -15624,7 +15625,7 @@
     },
     {
       "id": "yds-0520",
-      "band": "akademik",
+      "band": "alan",
       "word": "desalination",
       "pos": "noun",
       "meanings": [
@@ -15633,11 +15634,11 @@
       "patterns": [
         {
           "en": "desalination plant",
-          "tr": "arıtma tesisi"
+          "tr": "tuzdan arındırma tesisi"
         },
         {
           "en": "seawater desalination",
-          "tr": "deniz suyunun arıtılması"
+          "tr": "deniz suyunun tuzdan arındırılması"
         }
       ],
       "example": {
@@ -15682,7 +15683,7 @@
     },
     {
       "id": "yds-0522",
-      "band": "akademik",
+      "band": "alan",
       "word": "seawater",
       "pos": "noun",
       "meanings": [
@@ -15711,7 +15712,7 @@
     },
     {
       "id": "yds-0523",
-      "band": "akademik",
+      "band": "temel",
       "word": "plant",
       "pos": "noun",
       "meanings": [
@@ -15725,7 +15726,7 @@
         },
         {
           "en": "a desalination plant",
-          "tr": "arıtma tesisi"
+          "tr": "tuzdan arındırma tesisi"
         }
       ],
       "example": {
@@ -15741,7 +15742,7 @@
     },
     {
       "id": "yds-0524",
-      "band": "akademik",
+      "band": "alan",
       "word": "membrane",
       "pos": "noun",
       "meanings": [
@@ -15771,7 +15772,7 @@
     },
     {
       "id": "yds-0525",
-      "band": "akademik",
+      "band": "temel",
       "word": "pressure",
       "pos": "noun",
       "meanings": [
@@ -15801,7 +15802,7 @@
     },
     {
       "id": "yds-0526",
-      "band": "akademik",
+      "band": "temel",
       "word": "energy",
       "pos": "noun",
       "meanings": [
@@ -15830,7 +15831,7 @@
     },
     {
       "id": "yds-0527",
-      "band": "akademik",
+      "band": "temel",
       "word": "expensive",
       "pos": "adjective",
       "meanings": [
@@ -15892,7 +15893,7 @@
     },
     {
       "id": "yds-0529",
-      "band": "akademik",
+      "band": "alan",
       "word": "brine",
       "pos": "noun",
       "meanings": [
@@ -16015,7 +16016,7 @@
     },
     {
       "id": "yds-0533",
-      "band": "akademik",
+      "band": "temel",
       "word": "improve",
       "pos": "verb",
       "meanings": [
@@ -16045,7 +16046,7 @@
     },
     {
       "id": "yds-0534",
-      "band": "akademik",
+      "band": "temel",
       "word": "option",
       "pos": "noun",
       "meanings": [
@@ -16076,7 +16077,7 @@
     },
     {
       "id": "yds-0535",
-      "band": "akademik",
+      "band": "temel",
       "word": "handwriting",
       "pos": "noun",
       "meanings": [
@@ -16105,7 +16106,7 @@
     },
     {
       "id": "yds-0536",
-      "band": "akademik",
+      "band": "temel",
       "word": "keyboard",
       "pos": "noun",
       "meanings": [
@@ -16134,7 +16135,7 @@
     },
     {
       "id": "yds-0537",
-      "band": "akademik",
+      "band": "temel",
       "word": "type",
       "pos": "verb",
       "meanings": [
@@ -16163,7 +16164,7 @@
     },
     {
       "id": "yds-0538",
-      "band": "akademik",
+      "band": "temel",
       "word": "skill",
       "pos": "noun",
       "meanings": [
@@ -16192,11 +16193,11 @@
     },
     {
       "id": "yds-0539",
-      "band": "akademik",
-      "word": "notes",
+      "band": "temel",
+      "word": "note",
       "pos": "noun",
       "meanings": [
-        "notlar"
+        "not"
       ],
       "patterns": [
         {
@@ -16204,8 +16205,8 @@
           "tr": "not almak"
         },
         {
-          "en": "lecture notes",
-          "tr": "ders notları"
+          "en": "make a note of",
+          "tr": "...i not etmek"
         }
       ],
       "example": {
@@ -16221,7 +16222,7 @@
     },
     {
       "id": "yds-0540",
-      "band": "akademik",
+      "band": "temel",
       "word": "lecture",
       "pos": "noun",
       "meanings": [
@@ -16251,7 +16252,7 @@
     },
     {
       "id": "yds-0541",
-      "band": "akademik",
+      "band": "temel",
       "word": "laptop",
       "pos": "noun",
       "meanings": [
@@ -16309,7 +16310,7 @@
     },
     {
       "id": "yds-0543",
-      "band": "akademik",
+      "band": "temel",
       "word": "word for word",
       "pos": "adverb",
       "meanings": [
@@ -16367,7 +16368,7 @@
     },
     {
       "id": "yds-0545",
-      "band": "akademik",
+      "band": "temel",
       "word": "mental",
       "pos": "adjective",
       "meanings": [
@@ -16397,7 +16398,7 @@
     },
     {
       "id": "yds-0546",
-      "band": "akademik",
+      "band": "temel",
       "word": "effort",
       "pos": "noun",
       "meanings": [
@@ -16426,25 +16427,25 @@
     },
     {
       "id": "yds-0547",
-      "band": "akademik",
-      "word": "deeper",
+      "band": "temel",
+      "word": "deep",
       "pos": "adjective",
       "meanings": [
-        "daha derin"
+        "derin"
       ],
       "patterns": [
         {
-          "en": "a deeper understanding",
-          "tr": "daha derin bir anlayış"
+          "en": "deep understanding",
+          "tr": "derin anlayış"
         },
         {
-          "en": "deeper learning",
-          "tr": "derinlemesine öğrenme"
+          "en": "deep water",
+          "tr": "derin su"
         }
       ],
       "example": {
-        "en": "Reading helps develop a deeper understanding.",
-        "tr": "Okumak daha derin bir anlayış geliştirmeye yardım eder."
+        "en": "Reading helps develop a deep understanding.",
+        "tr": "Okumak derin bir anlayış geliştirmeye yardım eder."
       },
       "synonyms": [],
       "paragraphs": [],
@@ -16453,7 +16454,7 @@
     },
     {
       "id": "yds-0548",
-      "band": "akademik",
+      "band": "temel",
       "word": "fine",
       "pos": "adjective",
       "meanings": [
@@ -16482,7 +16483,7 @@
     },
     {
       "id": "yds-0549",
-      "band": "akademik",
+      "band": "temel",
       "word": "motor",
       "pos": "adjective",
       "meanings": [
@@ -16512,7 +16513,7 @@
     },
     {
       "id": "yds-0550",
-      "band": "akademik",
+      "band": "alan",
       "word": "vaccination",
       "pos": "noun",
       "meanings": [
@@ -16529,8 +16530,8 @@
         }
       ],
       "example": {
-        "en": "Vaccination has saved millions of lives.",
-        "tr": "Aşılama milyonlarca hayat kurtardı."
+        "en": "The school organised a vaccination programme for all pupils.",
+        "tr": "Okul tüm öğrenciler için bir aşılama programı düzenledi."
       },
       "synonyms": [],
       "paragraphs": [],
@@ -16539,7 +16540,7 @@
     },
     {
       "id": "yds-0551",
-      "band": "akademik",
+      "band": "alan",
       "word": "smallpox",
       "pos": "noun",
       "meanings": [
@@ -16720,7 +16721,7 @@
     },
     {
       "id": "yds-0557",
-      "band": "akademik",
+      "band": "temel",
       "word": "protect",
       "pos": "verb",
       "meanings": [
@@ -16749,25 +16750,25 @@
     },
     {
       "id": "yds-0558",
-      "band": "akademik",
-      "word": "safer",
+      "band": "temel",
+      "word": "safe",
       "pos": "adjective",
       "meanings": [
-        "daha güvenli"
+        "güvenli"
       ],
       "patterns": [
         {
-          "en": "a safer method",
-          "tr": "daha güvenli bir yöntem"
+          "en": "safe from",
+          "tr": "...den güvende"
         },
         {
-          "en": "much safer",
-          "tr": "çok daha güvenli"
+          "en": "safe to use",
+          "tr": "kullanımı güvenli"
         }
       ],
       "example": {
-        "en": "The new method is much safer.",
-        "tr": "Yeni yöntem çok daha güvenli."
+        "en": "Is it safe to drink the tap water here?",
+        "tr": "Burada musluk suyunu içmek güvenli mi?"
       },
       "synonyms": [],
       "paragraphs": [
@@ -16778,7 +16779,7 @@
     },
     {
       "id": "yds-0559",
-      "band": "akademik",
+      "band": "alan",
       "word": "vaccine",
       "pos": "noun",
       "meanings": [
@@ -16807,7 +16808,7 @@
     },
     {
       "id": "yds-0560",
-      "band": "akademik",
+      "band": "alan",
       "word": "eradicate",
       "pos": "verb",
       "meanings": [
@@ -16868,7 +16869,7 @@
     },
     {
       "id": "yds-0562",
-      "band": "akademik",
+      "band": "alan",
       "word": "hesitancy",
       "pos": "noun",
       "meanings": [
@@ -16898,7 +16899,7 @@
     },
     {
       "id": "yds-0563",
-      "band": "akademik",
+      "band": "alan",
       "word": "outbreak",
       "pos": "noun",
       "meanings": [
@@ -16928,7 +16929,7 @@
     },
     {
       "id": "yds-0564",
-      "band": "akademik",
+      "band": "temel",
       "word": "reappear",
       "pos": "verb",
       "meanings": [
@@ -16957,7 +16958,7 @@
     },
     {
       "id": "yds-0565",
-      "band": "akademik",
+      "band": "temel",
       "word": "loneliness",
       "pos": "noun",
       "meanings": [
@@ -16986,7 +16987,7 @@
     },
     {
       "id": "yds-0566",
-      "band": "akademik",
+      "band": "temel",
       "word": "alone",
       "pos": "adverb",
       "meanings": [
@@ -17104,7 +17105,7 @@
     },
     {
       "id": "yds-0570",
-      "band": "akademik",
+      "band": "alan",
       "word": "chronic",
       "pos": "adjective",
       "meanings": [
@@ -17134,7 +17135,7 @@
     },
     {
       "id": "yds-0571",
-      "band": "akademik",
+      "band": "alan",
       "word": "blood pressure",
       "pos": "noun",
       "meanings": [
@@ -17153,7 +17154,7 @@
       ],
       "example": {
         "en": "High blood pressure increases the risk of stroke.",
-        "tr": "Yüksek tansiyon felç riskini artırır."
+        "tr": "Yüksek tansiyon inme riskini artırır."
       },
       "synonyms": [],
       "paragraphs": [
@@ -17164,7 +17165,7 @@
     },
     {
       "id": "yds-0572",
-      "band": "akademik",
+      "band": "alan",
       "word": "dementia",
       "pos": "noun",
       "meanings": [
@@ -17194,7 +17195,7 @@
     },
     {
       "id": "yds-0573",
-      "band": "akademik",
+      "band": "temel",
       "word": "retirement",
       "pos": "noun",
       "meanings": [
@@ -17223,7 +17224,7 @@
     },
     {
       "id": "yds-0574",
-      "band": "akademik",
+      "band": "alan",
       "word": "bereavement",
       "pos": "noun",
       "meanings": [
@@ -17283,7 +17284,7 @@
     },
     {
       "id": "yds-0576",
-      "band": "akademik",
+      "band": "temel",
       "word": "volunteer",
       "pos": "noun",
       "meanings": [
@@ -17312,7 +17313,7 @@
     },
     {
       "id": "yds-0577",
-      "band": "akademik",
+      "band": "temel",
       "word": "regular",
       "pos": "adjective",
       "meanings": [
@@ -17341,7 +17342,7 @@
     },
     {
       "id": "yds-0578",
-      "band": "akademik",
+      "band": "temel",
       "word": "contact",
       "pos": "noun",
       "meanings": [
@@ -17388,8 +17389,8 @@
         }
       ],
       "example": {
-        "en": "The main finding of the study was surprising.",
-        "tr": "Çalışmanın temel bulgusu şaşırtıcıydı."
+        "en": "The researchers published their findings in a scientific journal.",
+        "tr": "Araştırmacılar bulgularını bilimsel bir dergide yayımladı."
       },
       "synonyms": [],
       "paragraphs": [
@@ -17400,7 +17401,7 @@
     },
     {
       "id": "yds-0580",
-      "band": "akademik",
+      "band": "temel",
       "word": "evidence",
       "pos": "noun",
       "meanings": [
@@ -18223,7 +18224,7 @@
     },
     {
       "id": "yds-0608",
-      "band": "akademik",
+      "band": "temel",
       "word": "come up with",
       "pos": "verb",
       "meanings": [
@@ -18252,7 +18253,7 @@
     },
     {
       "id": "yds-0609",
-      "band": "akademik",
+      "band": "temel",
       "word": "deal with",
       "pos": "verb",
       "meanings": [
@@ -18282,7 +18283,7 @@
     },
     {
       "id": "yds-0610",
-      "band": "akademik",
+      "band": "temel",
       "word": "figure out",
       "pos": "verb",
       "meanings": [
@@ -18312,7 +18313,7 @@
     },
     {
       "id": "yds-0611",
-      "band": "akademik",
+      "band": "temel",
       "word": "give up",
       "pos": "verb",
       "meanings": [
@@ -18458,7 +18459,7 @@
     },
     {
       "id": "yds-0616",
-      "band": "akademik",
+      "band": "temel",
       "word": "set up",
       "pos": "verb",
       "meanings": [
@@ -18487,7 +18488,7 @@
     },
     {
       "id": "yds-0617",
-      "band": "akademik",
+      "band": "temel",
       "word": "take into account",
       "pos": "verb",
       "meanings": [
@@ -18600,7 +18601,7 @@
     },
     {
       "id": "yds-0621",
-      "band": "akademik",
+      "band": "temel",
       "word": "as long as",
       "pos": "conjunction",
       "meanings": [
@@ -18659,7 +18660,7 @@
     },
     {
       "id": "yds-0623",
-      "band": "akademik",
+      "band": "temel",
       "word": "in terms of",
       "pos": "preposition",
       "meanings": [
@@ -18771,7 +18772,7 @@
     },
     {
       "id": "yds-0627",
-      "band": "akademik",
+      "band": "temel",
       "word": "in addition to",
       "pos": "preposition",
       "meanings": [
@@ -18800,7 +18801,7 @@
     },
     {
       "id": "yds-0628",
-      "band": "akademik",
+      "band": "temel",
       "word": "as opposed to",
       "pos": "preposition",
       "meanings": [
@@ -18828,7 +18829,7 @@
     },
     {
       "id": "yds-0629",
-      "band": "akademik",
+      "band": "temel",
       "word": "by means of",
       "pos": "preposition",
       "meanings": [
@@ -18855,7 +18856,7 @@
     },
     {
       "id": "yds-0630",
-      "band": "akademik",
+      "band": "temel",
       "word": "in the light of",
       "pos": "preposition",
       "meanings": [
@@ -18909,7 +18910,7 @@
     },
     {
       "id": "yds-0632",
-      "band": "akademik",
+      "band": "temel",
       "word": "so as to",
       "pos": "conjunction",
       "meanings": [
@@ -18996,7 +18997,7 @@
     },
     {
       "id": "yds-0635",
-      "band": "akademik",
+      "band": "alan",
       "word": "steeply",
       "pos": "adverb",
       "meanings": [
@@ -19177,7 +19178,7 @@
     },
     {
       "id": "yds-0641",
-      "band": "akademik",
+      "band": "alan",
       "word": "effortful",
       "pos": "adjective",
       "meanings": [
@@ -19206,7 +19207,7 @@
     },
     {
       "id": "yds-0642",
-      "band": "akademik",
+      "band": "temel",
       "word": "reread",
       "pos": "verb",
       "meanings": [
@@ -19295,7 +19296,7 @@
     },
     {
       "id": "yds-0645",
-      "band": "akademik",
+      "band": "temel",
       "word": "flashcard",
       "pos": "noun",
       "meanings": [
@@ -19353,7 +19354,7 @@
     },
     {
       "id": "yds-0647",
-      "band": "akademik",
+      "band": "temel",
       "word": "efficient",
       "pos": "adjective",
       "meanings": [
@@ -19385,7 +19386,7 @@
     },
     {
       "id": "yds-0648",
-      "band": "akademik",
+      "band": "temel",
       "word": "waste",
       "pos": "noun",
       "meanings": [
@@ -19446,7 +19447,7 @@
     },
     {
       "id": "yds-0650",
-      "band": "akademik",
+      "band": "temel",
       "word": "storage",
       "pos": "noun",
       "meanings": [
@@ -19506,7 +19507,7 @@
     },
     {
       "id": "yds-0652",
-      "band": "akademik",
+      "band": "temel",
       "word": "household",
       "pos": "noun",
       "meanings": [
@@ -19685,7 +19686,7 @@
     },
     {
       "id": "yds-0658",
-      "band": "akademik",
+      "band": "alan",
       "word": "edible",
       "pos": "adjective",
       "meanings": [
@@ -19714,7 +19715,7 @@
     },
     {
       "id": "yds-0659",
-      "band": "akademik",
+      "band": "alan",
       "word": "greenhouse gas",
       "pos": "noun",
       "meanings": [
@@ -19775,7 +19776,7 @@
     },
     {
       "id": "yds-0661",
-      "band": "akademik",
+      "band": "temel",
       "word": "donate",
       "pos": "verb",
       "meanings": [
@@ -19894,7 +19895,7 @@
     },
     {
       "id": "yds-0665",
-      "band": "akademik",
+      "band": "temel",
       "word": "signal",
       "pos": "noun",
       "meanings": [
@@ -19926,7 +19927,7 @@
     },
     {
       "id": "yds-0666",
-      "band": "akademik",
+      "band": "temel",
       "word": "bond",
       "pos": "noun",
       "meanings": [
@@ -19957,7 +19958,7 @@
     },
     {
       "id": "yds-0667",
-      "band": "akademik",
+      "band": "alan",
       "word": "contagious",
       "pos": "adjective",
       "meanings": [
@@ -19988,7 +19989,7 @@
     },
     {
       "id": "yds-0668",
-      "band": "akademik",
+      "band": "alan",
       "word": "primate",
       "pos": "noun",
       "meanings": [
@@ -20046,7 +20047,7 @@
     },
     {
       "id": "yds-0670",
-      "band": "akademik",
+      "band": "alan",
       "word": "predate",
       "pos": "verb",
       "meanings": [
@@ -20105,7 +20106,7 @@
     },
     {
       "id": "yds-0672",
-      "band": "akademik",
+      "band": "alan",
       "word": "endorphin",
       "pos": "noun",
       "meanings": [
@@ -20193,7 +20194,7 @@
     },
     {
       "id": "yds-0675",
-      "band": "akademik",
+      "band": "temel",
       "word": "audience",
       "pos": "noun",
       "meanings": [
@@ -20221,7 +20222,7 @@
     },
     {
       "id": "yds-0676",
-      "band": "akademik",
+      "band": "alan",
       "word": "microplastic",
       "pos": "noun",
       "meanings": [
@@ -20341,7 +20342,7 @@
     },
     {
       "id": "yds-0680",
-      "band": "akademik",
+      "band": "temel",
       "word": "wear",
       "pos": "noun",
       "meanings": [
@@ -20371,7 +20372,7 @@
     },
     {
       "id": "yds-0681",
-      "band": "akademik",
+      "band": "temel",
       "word": "remote",
       "pos": "adjective",
       "meanings": [
@@ -20401,7 +20402,7 @@
     },
     {
       "id": "yds-0682",
-      "band": "akademik",
+      "band": "alan",
       "word": "ingest",
       "pos": "verb",
       "meanings": [
@@ -20433,7 +20434,7 @@
     },
     {
       "id": "yds-0683",
-      "band": "akademik",
+      "band": "alan",
       "word": "food chain",
       "pos": "noun",
       "meanings": [
@@ -20462,7 +20463,7 @@
     },
     {
       "id": "yds-0684",
-      "band": "akademik",
+      "band": "alan",
       "word": "bloodstream",
       "pos": "noun",
       "meanings": [
@@ -20551,7 +20552,7 @@
     },
     {
       "id": "yds-0687",
-      "band": "akademik",
+      "band": "temel",
       "word": "filter",
       "pos": "noun",
       "meanings": [
@@ -20639,7 +20640,7 @@
     },
     {
       "id": "yds-0690",
-      "band": "akademik",
+      "band": "temel",
       "word": "ban",
       "pos": "verb",
       "meanings": [
@@ -20670,7 +20671,7 @@
     },
     {
       "id": "yds-0691",
-      "band": "akademik",
+      "band": "alan",
       "word": "syllable",
       "pos": "noun",
       "meanings": [
@@ -20729,7 +20730,7 @@
     },
     {
       "id": "yds-0693",
-      "band": "akademik",
+      "band": "temel",
       "word": "speaker",
       "pos": "noun",
       "meanings": [
@@ -20820,7 +20821,7 @@
     },
     {
       "id": "yds-0696",
-      "band": "akademik",
+      "band": "temel",
       "word": "rate",
       "pos": "noun",
       "meanings": [
@@ -20882,7 +20883,7 @@
     },
     {
       "id": "yds-0698",
-      "band": "akademik",
+      "band": "alan",
       "word": "cognitive",
       "pos": "adjective",
       "meanings": [
@@ -20940,8 +20941,8 @@
     },
     {
       "id": "yds-0700",
-      "band": "akademik",
-      "word": "tradeoff",
+      "band": "alan",
+      "word": "trade-off",
       "pos": "noun",
       "meanings": [
         "ödünleşim",
@@ -20949,16 +20950,16 @@
       ],
       "patterns": [
         {
-          "en": "a tradeoff between",
+          "en": "a trade-off between",
           "tr": "...arasında bir ödünleşim"
         },
         {
-          "en": "make a tradeoff",
+          "en": "make a trade-off",
           "tr": "ödünleşim yapmak"
         }
       ],
       "example": {
-        "en": "There is a tradeoff between speed and accuracy.",
+        "en": "There is a trade-off between speed and accuracy.",
         "tr": "Hız ile doğruluk arasında bir ödünleşim var."
       },
       "synonyms": [],
@@ -21815,7 +21816,7 @@
     },
     {
       "id": "yds-0730",
-      "band": "akademik",
+      "band": "alan",
       "word": "deficiency",
       "pos": "noun",
       "meanings": [
@@ -21993,7 +21994,7 @@
     },
     {
       "id": "yds-0736",
-      "band": "akademik",
+      "band": "alan",
       "word": "dwindle",
       "pos": "verb",
       "meanings": [
@@ -22023,7 +22024,7 @@
     },
     {
       "id": "yds-0737",
-      "band": "akademik",
+      "band": "alan",
       "word": "empirical",
       "pos": "adjective",
       "meanings": [
@@ -22283,7 +22284,7 @@
     },
     {
       "id": "yds-0746",
-      "band": "akademik",
+      "band": "alan",
       "word": "incidence",
       "pos": "noun",
       "meanings": [
@@ -22576,7 +22577,7 @@
     },
     {
       "id": "yds-0756",
-      "band": "akademik",
+      "band": "alan",
       "word": "mediate",
       "pos": "verb",
       "meanings": [
@@ -22633,7 +22634,7 @@
     },
     {
       "id": "yds-0758",
-      "band": "akademik",
+      "band": "alan",
       "word": "oblige",
       "pos": "verb",
       "meanings": [
@@ -22752,7 +22753,7 @@
     },
     {
       "id": "yds-0762",
-      "band": "akademik",
+      "band": "alan",
       "word": "perpetuate",
       "pos": "verb",
       "meanings": [
@@ -22809,7 +22810,7 @@
     },
     {
       "id": "yds-0764",
-      "band": "akademik",
+      "band": "alan",
       "word": "proficient",
       "pos": "adjective",
       "meanings": [
@@ -22839,7 +22840,7 @@
     },
     {
       "id": "yds-0765",
-      "band": "akademik",
+      "band": "alan",
       "word": "proponent",
       "pos": "noun",
       "meanings": [
@@ -22956,7 +22957,7 @@
     },
     {
       "id": "yds-0769",
-      "band": "akademik",
+      "band": "alan",
       "word": "refute",
       "pos": "verb",
       "meanings": [
@@ -23103,7 +23104,7 @@
     },
     {
       "id": "yds-0774",
-      "band": "akademik",
+      "band": "temel",
       "word": "coffeehouse",
       "pos": "noun",
       "meanings": [
@@ -23132,7 +23133,7 @@
     },
     {
       "id": "yds-0775",
-      "band": "akademik",
+      "band": "temel",
       "word": "gather",
       "pos": "verb",
       "meanings": [
@@ -23164,7 +23165,7 @@
     },
     {
       "id": "yds-0776",
-      "band": "akademik",
+      "band": "temel",
       "word": "discuss",
       "pos": "verb",
       "meanings": [
@@ -23194,7 +23195,7 @@
     },
     {
       "id": "yds-0777",
-      "band": "akademik",
+      "band": "temel",
       "word": "politics",
       "pos": "noun",
       "meanings": [
@@ -23223,7 +23224,7 @@
     },
     {
       "id": "yds-0778",
-      "band": "akademik",
+      "band": "temel",
       "word": "gossip",
       "pos": "noun",
       "meanings": [
@@ -23254,26 +23255,27 @@
     },
     {
       "id": "yds-0779",
-      "band": "akademik",
-      "word": "authorities",
+      "band": "temel",
+      "word": "authority",
       "pos": "noun",
       "meanings": [
-        "yetkililer",
-        "makamlar"
+        "yetkili makam",
+        "otorite",
+        "yetki"
       ],
       "patterns": [
         {
-          "en": "the local authorities",
-          "tr": "yerel yetkililer"
+          "en": "the authorities",
+          "tr": "yetkililer"
         },
         {
-          "en": "the authorities warned",
-          "tr": "yetkililer uyardı"
+          "en": "local authority",
+          "tr": "yerel yönetim"
         }
       ],
       "example": {
-        "en": "The authorities closed the road.",
-        "tr": "Yetkililer yolu kapattı."
+        "en": "The local authority closed the road.",
+        "tr": "Yerel yönetim yolu kapattı."
       },
       "synonyms": [],
       "paragraphs": [
@@ -23314,7 +23316,7 @@
     },
     {
       "id": "yds-0781",
-      "band": "akademik",
+      "band": "temel",
       "word": "occasionally",
       "pos": "adverb",
       "meanings": [
@@ -23346,7 +23348,7 @@
     },
     {
       "id": "yds-0782",
-      "band": "akademik",
+      "band": "temel",
       "word": "attempt",
       "pos": "verb",
       "meanings": [
@@ -23378,7 +23380,7 @@
     },
     {
       "id": "yds-0783",
-      "band": "akademik",
+      "band": "temel",
       "word": "popularity",
       "pos": "noun",
       "meanings": [
@@ -23408,7 +23410,7 @@
     },
     {
       "id": "yds-0784",
-      "band": "akademik",
+      "band": "alan",
       "word": "public sphere",
       "pos": "noun",
       "meanings": [
@@ -23437,7 +23439,7 @@
     },
     {
       "id": "yds-0785",
-      "band": "akademik",
+      "band": "temel",
       "word": "stranger",
       "pos": "noun",
       "meanings": [
@@ -23467,7 +23469,7 @@
     },
     {
       "id": "yds-0786",
-      "band": "akademik",
+      "band": "temel",
       "word": "equal",
       "pos": "noun",
       "meanings": [
@@ -23496,7 +23498,7 @@
     },
     {
       "id": "yds-0787",
-      "band": "akademik",
+      "band": "temel",
       "word": "gathering",
       "pos": "noun",
       "meanings": [
@@ -23555,7 +23557,7 @@
     },
     {
       "id": "yds-0789",
-      "band": "akademik",
+      "band": "alan",
       "word": "turbine",
       "pos": "noun",
       "meanings": [
@@ -23584,7 +23586,7 @@
     },
     {
       "id": "yds-0790",
-      "band": "akademik",
+      "band": "alan",
       "word": "renewable",
       "pos": "adjective",
       "meanings": [
@@ -23613,7 +23615,7 @@
     },
     {
       "id": "yds-0791",
-      "band": "akademik",
+      "band": "temel",
       "word": "cost",
       "pos": "noun",
       "meanings": [
@@ -23642,7 +23644,7 @@
     },
     {
       "id": "yds-0792",
-      "band": "akademik",
+      "band": "temel",
       "word": "fall",
       "pos": "verb",
       "meanings": [
@@ -23702,7 +23704,7 @@
     },
     {
       "id": "yds-0794",
-      "band": "akademik",
+      "band": "alan",
       "word": "fossil fuel",
       "pos": "noun",
       "meanings": [
@@ -23763,7 +23765,7 @@
     },
     {
       "id": "yds-0796",
-      "band": "akademik",
+      "band": "temel",
       "word": "blow",
       "pos": "verb",
       "meanings": [
@@ -23792,7 +23794,7 @@
     },
     {
       "id": "yds-0797",
-      "band": "akademik",
+      "band": "alan",
       "word": "grid",
       "pos": "noun",
       "meanings": [
@@ -23821,7 +23823,7 @@
     },
     {
       "id": "yds-0798",
-      "band": "akademik",
+      "band": "temel",
       "word": "store",
       "pos": "verb",
       "meanings": [
@@ -23913,7 +23915,7 @@
     },
     {
       "id": "yds-0801",
-      "band": "akademik",
+      "band": "alan",
       "word": "offshore",
       "pos": "adjective",
       "meanings": [
@@ -24034,7 +24036,7 @@
     },
     {
       "id": "yds-0805",
-      "band": "akademik",
+      "band": "temel",
       "word": "rapid",
       "pos": "adjective",
       "meanings": [
@@ -24065,7 +24067,7 @@
     },
     {
       "id": "yds-0806",
-      "band": "akademik",
+      "band": "alan",
       "word": "eye movement",
       "pos": "noun",
       "meanings": [
@@ -24094,7 +24096,7 @@
     },
     {
       "id": "yds-0807",
-      "band": "akademik",
+      "band": "alan",
       "word": "rehearse",
       "pos": "verb",
       "meanings": [
@@ -24156,7 +24158,7 @@
     },
     {
       "id": "yds-0809",
-      "band": "akademik",
+      "band": "temel",
       "word": "emotional",
       "pos": "adjective",
       "meanings": [
@@ -24243,7 +24245,7 @@
     },
     {
       "id": "yds-0812",
-      "band": "akademik",
+      "band": "temel",
       "word": "mystery",
       "pos": "noun",
       "meanings": [
@@ -24332,7 +24334,7 @@
     },
     {
       "id": "yds-0815",
-      "band": "akademik",
+      "band": "alan",
       "word": "matriarch",
       "pos": "noun",
       "meanings": [
@@ -24362,7 +24364,7 @@
     },
     {
       "id": "yds-0816",
-      "band": "akademik",
+      "band": "temel",
       "word": "experienced",
       "pos": "adjective",
       "meanings": [
@@ -24422,7 +24424,7 @@
     },
     {
       "id": "yds-0818",
-      "band": "akademik",
+      "band": "alan",
       "word": "waterhole",
       "pos": "noun",
       "meanings": [
@@ -24482,7 +24484,7 @@
     },
     {
       "id": "yds-0820",
-      "band": "akademik",
+      "band": "alan",
       "word": "inaudible",
       "pos": "adjective",
       "meanings": [
@@ -24511,7 +24513,7 @@
     },
     {
       "id": "yds-0821",
-      "band": "akademik",
+      "band": "temel",
       "word": "kilometre",
       "pos": "noun",
       "meanings": [
@@ -24601,7 +24603,7 @@
     },
     {
       "id": "yds-0824",
-      "band": "akademik",
+      "band": "alan",
       "word": "poaching",
       "pos": "noun",
       "meanings": [
@@ -24630,7 +24632,7 @@
     },
     {
       "id": "yds-0825",
-      "band": "akademik",
+      "band": "temel",
       "word": "knowledge",
       "pos": "noun",
       "meanings": [
@@ -24659,7 +24661,7 @@
     },
     {
       "id": "yds-0826",
-      "band": "akademik",
+      "band": "temel",
       "word": "survival",
       "pos": "noun",
       "meanings": [
@@ -24688,7 +24690,7 @@
     },
     {
       "id": "yds-0827",
-      "band": "akademik",
+      "band": "temel",
       "word": "online",
       "pos": "adjective",
       "meanings": [
@@ -24717,7 +24719,7 @@
     },
     {
       "id": "yds-0828",
-      "band": "akademik",
+      "band": "temel",
       "word": "course",
       "pos": "noun",
       "meanings": [
@@ -24778,7 +24780,7 @@
     },
     {
       "id": "yds-0830",
-      "band": "akademik",
+      "band": "temel",
       "word": "university",
       "pos": "noun",
       "meanings": [
@@ -24807,7 +24809,7 @@
     },
     {
       "id": "yds-0831",
-      "band": "akademik",
+      "band": "alan",
       "word": "democratise",
       "pos": "verb",
       "meanings": [
@@ -24866,7 +24868,7 @@
     },
     {
       "id": "yds-0833",
-      "band": "akademik",
+      "band": "temel",
       "word": "degree",
       "pos": "noun",
       "meanings": [
@@ -24925,7 +24927,7 @@
     },
     {
       "id": "yds-0835",
-      "band": "akademik",
+      "band": "temel",
       "word": "instructor",
       "pos": "noun",
       "meanings": [
@@ -25337,7 +25339,7 @@
     },
     {
       "id": "yds-0849",
-      "band": "akademik",
+      "band": "alan",
       "word": "supersede",
       "pos": "verb",
       "meanings": [
@@ -25346,7 +25348,7 @@
       "patterns": [
         {
           "en": "be superseded by",
-          "tr": "...tarafından yerine geçilmek"
+          "tr": "yerini ...e bırakmak"
         },
         {
           "en": "supersede older models",
@@ -25599,7 +25601,7 @@
     },
     {
       "id": "yds-0858",
-      "band": "akademik",
+      "band": "alan",
       "word": "unify",
       "pos": "verb",
       "meanings": [
@@ -25628,7 +25630,7 @@
     },
     {
       "id": "yds-0859",
-      "band": "akademik",
+      "band": "alan",
       "word": "unveil",
       "pos": "verb",
       "meanings": [
@@ -25861,7 +25863,7 @@
     },
     {
       "id": "yds-0867",
-      "band": "akademik",
+      "band": "alan",
       "word": "yearn",
       "pos": "verb",
       "meanings": [
@@ -25891,7 +25893,7 @@
     },
     {
       "id": "yds-0868",
-      "band": "akademik",
+      "band": "alan",
       "word": "zeal",
       "pos": "noun",
       "meanings": [
@@ -25921,7 +25923,7 @@
     },
     {
       "id": "yds-0869",
-      "band": "akademik",
+      "band": "alan",
       "word": "acclaim",
       "pos": "noun",
       "meanings": [
@@ -25981,7 +25983,7 @@
     },
     {
       "id": "yds-0871",
-      "band": "akademik",
+      "band": "alan",
       "word": "aggravate",
       "pos": "verb",
       "meanings": [
@@ -26058,7 +26060,7 @@
       ],
       "example": {
         "en": "The money was allegedly stolen by an employee.",
-        "tr": "Paranın iddiaya göre bir çalışan tarafından çalındığı söyleniyor."
+        "tr": "Paranın bir çalışan tarafından çalındığı iddia ediliyor."
       },
       "synonyms": [
         "reportedly"
@@ -26127,7 +26129,7 @@
     },
     {
       "id": "yds-0876",
-      "band": "akademik",
+      "band": "alan",
       "word": "appraise",
       "pos": "verb",
       "meanings": [
@@ -26186,7 +26188,7 @@
     },
     {
       "id": "yds-0878",
-      "band": "akademik",
+      "band": "alan",
       "word": "augment",
       "pos": "verb",
       "meanings": [
@@ -26390,7 +26392,7 @@
     },
     {
       "id": "yds-0885",
-      "band": "akademik",
+      "band": "alan",
       "word": "complacent",
       "pos": "adjective",
       "meanings": [
@@ -26418,7 +26420,7 @@
     },
     {
       "id": "yds-0886",
-      "band": "akademik",
+      "band": "alan",
       "word": "concur",
       "pos": "verb",
       "meanings": [
@@ -26617,7 +26619,7 @@
     },
     {
       "id": "yds-0893",
-      "band": "akademik",
+      "band": "alan",
       "word": "discrepancy",
       "pos": "noun",
       "meanings": [
@@ -26744,7 +26746,7 @@
       "patterns": [
         {
           "en": "a dormant volcano",
-          "tr": "sönmüş yanardağ"
+          "tr": "uyuyan yanardağ"
         },
         {
           "en": "lie dormant",
@@ -26764,7 +26766,7 @@
     },
     {
       "id": "yds-0898",
-      "band": "akademik",
+      "band": "alan",
       "word": "elicit",
       "pos": "verb",
       "meanings": [
@@ -27114,7 +27116,7 @@
     },
     {
       "id": "yds-0910",
-      "band": "akademik",
+      "band": "alan",
       "word": "fatigue",
       "pos": "noun",
       "meanings": [
@@ -27143,7 +27145,7 @@
     },
     {
       "id": "yds-0911",
-      "band": "akademik",
+      "band": "alan",
       "word": "feeble",
       "pos": "adjective",
       "meanings": [
@@ -27232,7 +27234,7 @@
     },
     {
       "id": "yds-0914",
-      "band": "akademik",
+      "band": "alan",
       "word": "gradient",
       "pos": "noun",
       "meanings": [
@@ -27409,7 +27411,7 @@
     },
     {
       "id": "yds-0920",
-      "band": "akademik",
+      "band": "alan",
       "word": "impair",
       "pos": "verb",
       "meanings": [
@@ -27468,7 +27470,7 @@
     },
     {
       "id": "yds-0922",
-      "band": "akademik",
+      "band": "alan",
       "word": "impede",
       "pos": "verb",
       "meanings": [
@@ -27642,7 +27644,7 @@
     },
     {
       "id": "yds-0928",
-      "band": "akademik",
+      "band": "alan",
       "word": "jeopardise",
       "pos": "verb",
       "meanings": [
@@ -27701,7 +27703,7 @@
     },
     {
       "id": "yds-0930",
-      "band": "akademik",
+      "band": "alan",
       "word": "meticulous",
       "pos": "adjective",
       "meanings": [
@@ -27760,7 +27762,7 @@
     },
     {
       "id": "yds-0932",
-      "band": "akademik",
+      "band": "alan",
       "word": "oppress",
       "pos": "verb",
       "meanings": [
@@ -27904,7 +27906,7 @@
     },
     {
       "id": "yds-0937",
-      "band": "akademik",
+      "band": "alan",
       "word": "proliferation",
       "pos": "noun",
       "meanings": [
@@ -28083,7 +28085,7 @@
     },
     {
       "id": "yds-0943",
-      "band": "akademik",
+      "band": "alan",
       "word": "scrutinise",
       "pos": "verb",
       "meanings": [
@@ -28171,7 +28173,7 @@
     },
     {
       "id": "yds-0946",
-      "band": "akademik",
+      "band": "alan",
       "word": "tranquil",
       "pos": "adjective",
       "meanings": [
@@ -28288,7 +28290,7 @@
     },
     {
       "id": "yds-0950",
-      "band": "akademik",
+      "band": "alan",
       "word": "adversely",
       "pos": "adverb",
       "meanings": [
@@ -28315,7 +28317,7 @@
     },
     {
       "id": "yds-0951",
-      "band": "akademik",
+      "band": "alan",
       "word": "aftermath",
       "pos": "noun",
       "meanings": [
@@ -28401,7 +28403,7 @@
     },
     {
       "id": "yds-0954",
-      "band": "akademik",
+      "band": "alan",
       "word": "apprehensive",
       "pos": "adjective",
       "meanings": [
@@ -28431,7 +28433,7 @@
     },
     {
       "id": "yds-0955",
-      "band": "akademik",
+      "band": "alan",
       "word": "arduous",
       "pos": "adjective",
       "meanings": [
@@ -28461,7 +28463,7 @@
     },
     {
       "id": "yds-0956",
-      "band": "akademik",
+      "band": "alan",
       "word": "assimilate",
       "pos": "verb",
       "meanings": [
@@ -28491,7 +28493,7 @@
     },
     {
       "id": "yds-0957",
-      "band": "akademik",
+      "band": "alan",
       "word": "astute",
       "pos": "adjective",
       "meanings": [
@@ -28521,7 +28523,7 @@
     },
     {
       "id": "yds-0958",
-      "band": "akademik",
+      "band": "alan",
       "word": "attest",
       "pos": "verb",
       "meanings": [
@@ -28551,7 +28553,7 @@
     },
     {
       "id": "yds-0959",
-      "band": "akademik",
+      "band": "alan",
       "word": "bewildering",
       "pos": "adjective",
       "meanings": [
@@ -28639,7 +28641,7 @@
     },
     {
       "id": "yds-0962",
-      "band": "akademik",
+      "band": "alan",
       "word": "commensurate",
       "pos": "adjective",
       "meanings": [
@@ -28699,7 +28701,7 @@
     },
     {
       "id": "yds-0964",
-      "band": "akademik",
+      "band": "alan",
       "word": "conducive",
       "pos": "adjective",
       "meanings": [
@@ -28756,7 +28758,7 @@
     },
     {
       "id": "yds-0966",
-      "band": "akademik",
+      "band": "alan",
       "word": "cumbersome",
       "pos": "adjective",
       "meanings": [
@@ -28815,7 +28817,7 @@
     },
     {
       "id": "yds-0968",
-      "band": "akademik",
+      "band": "alan",
       "word": "debris",
       "pos": "noun",
       "meanings": [
@@ -28845,7 +28847,7 @@
     },
     {
       "id": "yds-0969",
-      "band": "akademik",
+      "band": "alan",
       "word": "deplete",
       "pos": "verb",
       "meanings": [
@@ -28862,8 +28864,8 @@
         }
       ],
       "example": {
-        "en": "Overfishing can deplete fish stocks.",
-        "tr": "Aşırı avlanma balık stoklarını tüketebilir."
+        "en": "Intensive farming can deplete the soil of nutrients.",
+        "tr": "Yoğun tarım topraktaki besin maddelerini tüketebilir."
       },
       "synonyms": [
         "exhaust"
@@ -28903,7 +28905,7 @@
     },
     {
       "id": "yds-0971",
-      "band": "akademik",
+      "band": "alan",
       "word": "diligent",
       "pos": "adjective",
       "meanings": [
@@ -29076,7 +29078,7 @@
     },
     {
       "id": "yds-0977",
-      "band": "akademik",
+      "band": "alan",
       "word": "exacerbate",
       "pos": "verb",
       "meanings": [
@@ -29133,7 +29135,7 @@
     },
     {
       "id": "yds-0979",
-      "band": "akademik",
+      "band": "alan",
       "word": "fervent",
       "pos": "adjective",
       "meanings": [
@@ -29251,7 +29253,7 @@
     },
     {
       "id": "yds-0983",
-      "band": "akademik",
+      "band": "alan",
       "word": "incessant",
       "pos": "adjective",
       "meanings": [
@@ -29310,7 +29312,7 @@
     },
     {
       "id": "yds-0985",
-      "band": "akademik",
+      "band": "alan",
       "word": "inextricably",
       "pos": "adverb",
       "meanings": [
@@ -29396,7 +29398,7 @@
     },
     {
       "id": "yds-0988",
-      "band": "akademik",
+      "band": "alan",
       "word": "lament",
       "pos": "verb",
       "meanings": [
@@ -29426,7 +29428,7 @@
     },
     {
       "id": "yds-0989",
-      "band": "akademik",
+      "band": "alan",
       "word": "lenient",
       "pos": "adjective",
       "meanings": [
@@ -29514,7 +29516,7 @@
     },
     {
       "id": "yds-0992",
-      "band": "akademik",
+      "band": "alan",
       "word": "onset",
       "pos": "noun",
       "meanings": [
@@ -29601,7 +29603,7 @@
     },
     {
       "id": "yds-0995",
-      "band": "akademik",
+      "band": "alan",
       "word": "plummet",
       "pos": "verb",
       "meanings": [
@@ -29687,7 +29689,7 @@
     },
     {
       "id": "yds-0998",
-      "band": "akademik",
+      "band": "alan",
       "word": "propensity",
       "pos": "noun",
       "meanings": [
@@ -29716,7 +29718,7 @@
     },
     {
       "id": "yds-0999",
-      "band": "akademik",
+      "band": "alan",
       "word": "reciprocate",
       "pos": "verb",
       "meanings": [
@@ -29743,7 +29745,7 @@
     },
     {
       "id": "yds-1000",
-      "band": "akademik",
+      "band": "alan",
       "word": "rejuvenate",
       "pos": "verb",
       "meanings": [
@@ -31738,8 +31740,8 @@
           "tr": "Dünyanın dört bir yanındaki dağ buzulları eriyor ve birçok bölgede süreç son on yıllarda hızlandı."
         },
         {
-          "en": "Glaciers act as natural water towers, storing snow in winter and releasing water in summer, so millions of people rely on them for their water supply, especially during the dry season.",
-          "tr": "Buzullar doğal su kuleleri gibi davranarak kışın karı depolar ve yazın suyu salar; bu yüzden milyonlarca insan, özellikle kurak mevsimde, su kaynakları için onlara dayanır."
+          "en": "Glaciers act as natural water towers, storing snow in winter and releasing water in summer, so millions of people depend on them for their water supply, especially during the dry season.",
+          "tr": "Buzullar doğal su kuleleri gibi davranarak kışın karı depolar ve yazın suyu salar; bu yüzden milyonlarca insan, özellikle kurak mevsimde, su kaynakları için onlara bağımlıdır."
         },
         {
           "en": "In the short term, faster melting can increase the risk of floods, but in the long run it may lead to water shortages.",
@@ -31769,7 +31771,7 @@
         },
         {
           "word": "yds-0401",
-          "form": "rely on"
+          "form": "depend on"
         },
         {
           "word": "yds-0400",
@@ -32997,7 +32999,7 @@
           "tr": "İki etken birbirini dengeler; bu yüzden incelenen bütün diller bilgiyi yaklaşık benzer bir hızda aktarır."
         },
         {
-          "en": "This surprisingly universal pattern may reflect cognitive constraints on how quickly the human brain can process speech, and a tradeoff between speed and efficiency.",
+          "en": "This surprisingly universal pattern may reflect cognitive constraints on how quickly the human brain can process speech, and a trade-off between speed and efficiency.",
           "tr": "Bu şaşırtıcı biçimde evrensel örüntü, insan beyninin konuşmayı ne kadar hızlı işleyebileceğine ilişkin bilişsel kısıtları ve hız ile verimlilik arasındaki bir ödünleşimi yansıtıyor olabilir."
         }
       ],
@@ -33056,7 +33058,7 @@
         },
         {
           "word": "yds-0700",
-          "form": "tradeoff"
+          "form": "trade-off"
         },
         {
           "word": "yds-0532",
@@ -33545,13 +33547,13 @@
       "paragraph": "yds-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Children cannot learn a language without formal instruction.",
-        "Linguists have agreed on a single theory of language learning.",
-        "Several explanations exist for how children learn language, and interaction plays an important role.",
-        "Hearing more words slows down language learning.",
-        "Adults learn languages faster than children."
+        "The number of words children hear has little effect on how fast they learn language.",
+        "Linguists now agree that children learn language mainly through formal instruction.",
+        "Children learn their first language slowly unless they are born with a grammar ability.",
+        "There are several explanations of how children learn language, and interaction matters.",
+        "Interaction with adults matters less than the ability to recognise grammatical patterns."
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin çocukların dil edinimine ilişkin farklı açıklamaları sunar ve etkileşimin önemini vurgular.",
       "approved": false
     },
@@ -33561,13 +33563,13 @@
       "paragraph": "yds-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "children are born knowing every word of their language",
-        "formal lessons are the main source of first-language learning",
-        "linguists are no longer interested in language acquisition",
-        "a child who rarely talks with adults may develop language more slowly",
-        "the quality of interaction has no effect on learning"
+        "the quality of interaction matters less than the number of words heard",
+        "a child who rarely talks with adults may learn language more slowly",
+        "formal lessons are the main source of learning a first language",
+        "children are born already knowing many of the words of their language",
+        "linguists have lost interest in how children acquire their language"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Yetişkinlerin karşılık vermesi dikkati ve başarıyı artırıyorsa, az etkileşim kuran bir çocuk daha yavaş gelişebilir.",
       "approved": false
     },
@@ -33578,12 +33580,12 @@
       "text": "The word 'sustain' in the passage is closest in meaning to ___.",
       "options": [
         "obtain",
+        "require",
         "maintain",
         "reveal",
-        "require",
         "decline"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'sustain attention' dikkati sürdürmek anlamındadır; en yakın seçenek 'maintain'.",
       "approved": false,
       "word": "yds-0018"
@@ -33594,13 +33596,13 @@
       "paragraph": "yds-p002",
       "text": "What is the passage mainly about?",
       "options": [
-        "Satellite images are the best way to protect animals.",
-        "Climate is the only cause of species loss.",
-        "Protected areas always fail.",
-        "Many species are declining, mainly because of habitat loss, and protecting them needs careful planning.",
-        "Farming has no effect on wildlife."
+        "Protected areas have failed to help species, so conservation should rely on short-term solutions.",
+        "Satellite images have shown that climate, not habitat loss, is the main cause of species decline.",
+        "Scientists have found that animal species are no longer declining as fast as they once were.",
+        "Farming and housing have little effect on wildlife compared with changes in the climate.",
+        "Many species are declining because of habitat loss, so protecting them needs long-term planning."
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Metin türlerin yaşam alanı kaybı nedeniyle azaldığını ve korumanın uzun vadeli planlama gerektirdiğini anlatır.",
       "approved": false
     },
@@ -33610,13 +33612,13 @@
       "paragraph": "yds-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "short-term solutions are enough for conservation",
-        "human activity always helps wildlife",
-        "species decline has stopped in recent years",
-        "small protected areas with little funding may fail to protect species",
-        "researchers do not use field observations"
+        "researchers rely only on satellite images rather than field work",
+        "small, poorly funded protected areas may fail to protect species",
+        "areas with more human activity tend to have more animal species",
+        "short-term solutions are usually enough to protect declining species",
+        "the decline of most animal species has stopped in recent years"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Korunan alanlar ancak büyük ve yeterince fonlanmışsa işe yarıyorsa, küçük ve az fonlu alanlar başarısız olabilir.",
       "approved": false
     },
@@ -33629,8 +33631,8 @@
         "sufficient",
         "common",
         "alarming",
-        "protected",
-        "crucial"
+        "crucial",
+        "protected"
       ],
       "answer": 0,
       "explanation": "'adequate funding' yeterli fon demektir; en yakın anlam 'sufficient'.",
@@ -33643,13 +33645,13 @@
       "paragraph": "yds-p003",
       "text": "What is the passage mainly about?",
       "options": [
+        "the main causes of poor sleep among students",
         "the role of sleep in forming long-term memories",
-        "how to fall asleep quickly",
-        "the causes of poor health",
-        "why students should study at night",
-        "how exams are designed"
+        "how deep sleep affects physical health",
+        "how exams are designed to test memory",
+        "why studying at night improves exam results"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin uykunun uzun süreli anıların oluşmasındaki rolünü anlatır.",
       "approved": false
     },
@@ -33659,13 +33661,13 @@
       "paragraph": "yds-p003",
       "text": "It can be inferred from the passage that a student who sleeps well after studying ___.",
       "options": [
-        "does not need to study again",
-        "will perform worse in tests",
-        "should avoid deep sleep",
-        "will forget most of the material",
-        "is likely to remember more of what was learned"
+        "will probably perform worse in later tests",
+        "should try to avoid deep sleep that night",
+        "is likely to remember more of what was learned",
+        "will forget most of the material by morning",
+        "will not need to review the material again"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Uyku bilgiyi uzun süreli belleğe aktarır; iyi uyuyan öğrenci daha fazlasını hatırlar.",
       "approved": false
     },
@@ -33675,13 +33677,13 @@
       "paragraph": "yds-p003",
       "text": "The word 'retain' in the passage is closest in meaning to ___.",
       "options": [
-        "explain",
-        "write down",
-        "forget",
         "repeat",
-        "keep in mind"
+        "forget",
+        "keep in mind",
+        "write down",
+        "explain"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'retain what they have studied' çalıştıklarını akılda tutmak demektir.",
       "approved": false,
       "word": "yds-0033"
@@ -33692,13 +33694,13 @@
       "paragraph": "yds-p004",
       "text": "What is the passage mainly about?",
       "options": [
-        "why people prefer to live in the countryside",
+        "how dark roofs help cities to reflect sunlight and stay cooler at night",
+        "why people who live in the countryside suffer more during a heatwave",
         "why cities are warmer than the countryside and how this can be reduced",
-        "how to paint a roof",
-        "the history of concrete",
-        "why heatwaves are becoming rare"
+        "why concrete and roads lose their heat quickly once the sun goes down",
+        "why heatwaves have become less dangerous for the elderly in large cities"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin kentlerin neden kırsaldan daha sıcak olduğunu ve bunun nasıl azaltılabileceğini anlatır.",
       "approved": false
     },
@@ -33708,13 +33710,13 @@
       "paragraph": "yds-p004",
       "text": "It can be inferred from the passage that a city with many parks and trees ___.",
       "options": [
-        "needs darker roofs",
-        "is warmer at night",
-        "will absorb more heat",
-        "is likely to be cooler than one without them",
-        "has more heatwaves"
+        "is likely to suffer from more heatwaves",
+        "is usually warmer at night than other cities",
+        "will need darker roofs to reflect sunlight",
+        "will absorb more heat during the day",
+        "is likely to be cooler than one without them"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Ağaçlar gölge sağlar ve sorunu hafifletir; parkı çok olan kent daha serin olur.",
       "approved": false
     },
@@ -33724,13 +33726,13 @@
       "paragraph": "yds-p004",
       "text": "The word 'mitigate' in the passage is closest in meaning to ___.",
       "options": [
-        "reduce",
         "describe",
-        "study",
         "ignore",
-        "cause"
+        "reduce",
+        "cause",
+        "study"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'mitigate the problem' sorunu hafifletmek, azaltmak demektir.",
       "approved": false,
       "word": "yds-0049"
@@ -33741,13 +33743,13 @@
       "paragraph": "yds-p005",
       "text": "What is the passage mainly about?",
       "options": [
-        "why pesticides are always safe",
-        "why farmers dislike insects",
-        "how honey is produced",
-        "the life cycle of flowers",
-        "the reasons for the decline of bees and responses to it"
+        "how the decline of bees has increased crop yields",
+        "how honey is produced by bees in wild flower meadows",
+        "why farmers prefer single crops to diverse meadows",
+        "the reasons for the decline of bees and responses to it",
+        "why pesticides are safe for bees but not for other insects"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin arıların azalmasının nedenlerini ve buna verilen tepkileri anlatır.",
       "approved": false
     },
@@ -33757,13 +33759,13 @@
       "paragraph": "yds-p005",
       "text": "It can be inferred from the passage that the decline of bees ___.",
       "options": [
-        "has no effect on food production",
-        "has been completely stopped",
-        "is caused only by pesticides",
-        "is good for crop yields",
-        "cannot be explained by a single cause"
+        "is caused only by the use of pesticides",
+        "has now been stopped in most countries",
+        "cannot be explained by a single cause",
+        "has led to higher yields for most crops",
+        "has no effect on the production of food"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Birkaç etken aynı anda etkili; düşüş tek bir nedenle açıklanamaz.",
       "approved": false
     },
@@ -33773,13 +33775,13 @@
       "paragraph": "yds-p005",
       "text": "The word 'simultaneously' in the passage is closest in meaning to ___.",
       "options": [
-        "at the same time",
         "in secret",
-        "rarely",
+        "one after another",
         "slowly",
-        "one after another"
+        "at the same time",
+        "rarely"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'acting simultaneously' aynı anda etkili olan demektir.",
       "approved": false,
       "word": "yds-0062"
@@ -33790,13 +33792,13 @@
       "paragraph": "yds-p006",
       "text": "What is the passage mainly about?",
       "options": [
-        "why landfill is the best option",
-        "how to sort food waste",
-        "the history of packaging",
-        "how plastic bottles are made",
-        "why recycling alone cannot solve the problem of plastic waste"
+        "how plastic can be recycled an unlimited number of times",
+        "how households can sort food waste from plastic packaging",
+        "why reusable bottles create more waste than recycled ones",
+        "why recycling alone cannot solve the problem of plastic waste",
+        "why landfill and incineration are the best options for plastic"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin geri dönüşümün tek başına plastik atık sorununu neden çözemeyeceğini anlatır.",
       "approved": false
     },
@@ -33806,13 +33808,13 @@
       "paragraph": "yds-p006",
       "text": "It can be inferred from the passage that the best way to deal with plastic waste is to ___.",
       "options": [
-        "produce less of it in the first place",
-        "burn all of it",
-        "mix different materials",
-        "send more of it to landfill",
-        "recycle every item many times"
+        "burn all of it rather than recycle it",
+        "send more of it to landfill sites",
+        "recycle every item as many times as possible",
+        "mix different materials in each product",
+        "produce less of it in the first place"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Uzmanlar tüketimi azaltmanın daha etkili olduğunu savunuyor; en iyi yol baştan daha az üretmektir.",
       "approved": false
     },
@@ -33822,13 +33824,13 @@
       "paragraph": "yds-p006",
       "text": "The word 'fraction' in the passage is closest in meaning to ___.",
       "options": [
+        "type",
+        "small part",
         "copy",
         "large amount",
-        "small part",
-        "price",
-        "type"
+        "price"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'a small fraction' küçük bir bölüm demektir.",
       "approved": false,
       "word": "yds-0069"
@@ -33839,13 +33841,13 @@
       "paragraph": "yds-p007",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of dictionaries",
-        "why idioms should be avoided",
-        "why human translators are no longer needed",
-        "how to learn grammar rules",
-        "the progress and remaining limitations of machine translation"
+        "why idioms should be avoided by people who write for translation",
+        "the progress and remaining limitations of machine translation",
+        "why human translators are no longer needed for most kinds of text",
+        "how early translation programs produced more fluent results",
+        "why modern programs still rely on grammar rules written by linguists"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin makine çevirisindeki ilerlemeyi ve kalan sınırlılıkları anlatır.",
       "approved": false
     },
@@ -33855,10 +33857,10 @@
       "paragraph": "yds-p007",
       "text": "It can be inferred from the passage that a text full of idioms ___.",
       "options": [
-        "is easy to translate literally",
-        "was used to train early programs",
-        "contains no ambiguity",
-        "is never translated by humans",
+        "is rarely translated by human translators",
+        "was used mainly to train early programs",
+        "contains almost no ambiguity of meaning",
+        "is easy to translate correctly word for word",
         "is likely to be difficult for machine translation"
       ],
       "answer": 4,
@@ -33871,11 +33873,11 @@
       "paragraph": "yds-p007",
       "text": "The word 'ambiguous' in the passage is closest in meaning to ___.",
       "options": [
-        "very long",
         "grammatically wrong",
         "very simple",
+        "old-fashioned",
         "having more than one meaning",
-        "old-fashioned"
+        "very long"
       ],
       "answer": 3,
       "explanation": "'a sentence is ambiguous' cümle birden fazla anlama gelebilir demektir.",
@@ -33888,10 +33890,10 @@
       "paragraph": "yds-p008",
       "text": "What is the passage mainly about?",
       "options": [
-        "why the Earth is getting colder",
-        "how to predict when a volcano will erupt",
-        "why famines are caused by farmers",
-        "the history of geoengineering",
+        "how geoengineering has already cooled the planet",
+        "why most famines in history were caused by farmers",
+        "how scientists predict when a volcano will erupt",
+        "why the Earth has been getting steadily colder",
         "how large volcanic eruptions can affect the climate"
       ],
       "answer": 4,
@@ -33904,11 +33906,11 @@
       "paragraph": "yds-p008",
       "text": "It can be inferred from the passage that the cooling caused by a volcanic eruption ___.",
       "options": [
-        "has never been recorded",
+        "causes global warming",
         "does not last permanently",
-        "is supported by all scientists as a solution",
-        "is the main cause of global warming",
-        "improves harvests"
+        "is a widely accepted solution",
+        "has never been recorded",
+        "usually improves harvests"
       ],
       "answer": 1,
       "explanation": "Gezegen geçici olarak soğur; etki kalıcı değildir.",
@@ -33920,10 +33922,10 @@
       "paragraph": "yds-p008",
       "text": "The word 'temporarily' in the passage is closest in meaning to ___.",
       "options": [
-        "slightly",
-        "forever",
-        "quickly",
         "dangerously",
+        "quickly",
+        "forever",
+        "slightly",
         "for a limited time"
       ],
       "answer": 4,
@@ -33937,13 +33939,13 @@
       "paragraph": "yds-p009",
       "text": "What is the passage mainly about?",
       "options": [
-        "the effects of phones on sleep",
+        "why anxiety helps people to complete tasks on time",
+        "how mobile phones affect the quality of sleep",
+        "why lazy people usually fail at work and school",
         "why people delay tasks and how they can stop",
-        "how to set deadlines for others",
-        "why lazy people fail",
-        "why anxiety is useful"
+        "how managers set deadlines for their employees"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin insanların işleri neden ertelediğini ve bunu nasıl bırakabileceklerini anlatır.",
       "approved": false
     },
@@ -33953,13 +33955,13 @@
       "paragraph": "yds-p009",
       "text": "It can be inferred from the passage that procrastination provides ___.",
       "options": [
-        "short-term comfort but long-term stress",
-        "better results in exams",
-        "no relief at all",
-        "less guilt over time",
-        "long-term happiness"
+        "less guilt as the deadline approaches",
+        "lasting happiness and less anxiety",
+        "better results in exams and tests",
+        "no relief from unpleasant feelings",
+        "short-term comfort but long-term stress"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Anında rahatlama sağlar, sonra suçluluk ve stres artar; kısa vadeli rahatlık, uzun vadeli stres.",
       "approved": false
     },
@@ -33969,13 +33971,13 @@
       "paragraph": "yds-p009",
       "text": "The word 'manageable' in the passage is closest in meaning to ___.",
       "options": [
+        "boring",
         "very difficult",
-        "possible to deal with",
         "unnecessary",
-        "expensive",
-        "boring"
+        "possible to deal with",
+        "expensive"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'manageable steps' üstesinden gelinebilir adımlar demektir.",
       "approved": false,
       "word": "yds-0122"
@@ -33986,13 +33988,13 @@
       "paragraph": "yds-p010",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to reduce pain without medicine",
-        "why doctors should not warn patients",
-        "why sugar pills are dangerous",
-        "the history of medicine",
-        "how expectations can change the way patients feel"
+        "why sugar pills are dangerous for patients in pain",
+        "how expectations can change the way patients feel",
+        "why doctors should never warn patients about risks",
+        "how new medicines are developed in laboratories",
+        "how patients can reduce pain without any medicine"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin beklentilerin hastaların hissettiklerini nasıl değiştirebileceğini anlatır.",
       "approved": false
     },
@@ -34002,13 +34004,13 @@
       "paragraph": "yds-p010",
       "text": "It can be inferred from the passage that without a placebo group, researchers ___.",
       "options": [
-        "would get more accurate results",
-        "would not need any patients",
-        "could not be sure that a new drug really works",
-        "would find more adverse effects",
-        "could ignore patients' expectations"
+        "would obtain more accurate results than before",
+        "would no longer need any patients in the trial",
+        "would find more adverse effects in patients",
+        "could safely ignore what patients expect",
+        "could not be sure that a new drug really works"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Plasebo da iyileşme sağlayabildiğinden, karşılaştırma olmadan ilacın gerçekten işe yarayıp yaramadığı bilinemez.",
       "approved": false
     },
@@ -34018,13 +34020,13 @@
       "paragraph": "yds-p010",
       "text": "The word 'trigger' in the passage is closest in meaning to ___.",
       "options": [
-        "prevent",
         "reduce",
+        "measure",
+        "prevent",
         "hide",
-        "cause",
-        "measure"
+        "cause"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'trigger changes in the brain' beyinde değişikliklere neden olmak demektir.",
       "approved": false,
       "word": "yds-0181"
@@ -34035,13 +34037,13 @@
       "paragraph": "yds-p011",
       "text": "What is the passage mainly about?",
       "options": [
-        "why literature is older than writing",
-        "the life of ancient scribes",
+        "what daily life was like for ancient scribes",
+        "how adults can learn a new alphabet quickly",
+        "why literature was written before any records",
         "how writing began and developed into alphabets",
-        "why ancient people did not need writing",
-        "how to learn a new alphabet"
+        "why the first alphabets were harder to learn"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin yazının nasıl başladığını ve alfabelere dönüştüğünü anlatır.",
       "approved": false
     },
@@ -34052,12 +34054,12 @@
       "text": "It can be inferred from the passage that picture-based writing systems ___.",
       "options": [
         "were invented by a single civilisation",
-        "were used only for literature",
         "were harder to learn than alphabets",
-        "were easy for everyone to read",
-        "had fewer signs than alphabets"
+        "were used mainly for literature",
+        "needed fewer signs than alphabets",
+        "were easy for everyone to read"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Alfabe çok daha az işaret gerektirir ve öğrenmeyi kolaylaştırdı; resim tabanlı sistemler öğrenmesi daha zordu.",
       "approved": false
     },
@@ -34067,13 +34069,13 @@
       "paragraph": "yds-p011",
       "text": "The word 'initially' in the passage is closest in meaning to ___.",
       "options": [
-        "rarely",
-        "secretly",
-        "at first",
         "officially",
-        "finally"
+        "rarely",
+        "finally",
+        "secretly",
+        "at first"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'Initially, it was used...' başlangıçta kullanıldı demektir.",
       "approved": false,
       "word": "yds-0193"
@@ -34084,13 +34086,13 @@
       "paragraph": "yds-p012",
       "text": "What is the passage mainly about?",
       "options": [
-        "why storms are becoming rare",
-        "why algae are harmful to corals",
-        "the history of tourism",
-        "how to catch fish near reefs",
-        "why coral reefs are important and how warming threatens them"
+        "why the algae that live in corals are harmful to them",
+        "why coral reefs are important and how warming threatens them",
+        "how corals produce food without the help of any algae",
+        "how tourism and fishing have increased the size of reefs",
+        "why storms have become less frequent along tropical coasts"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin mercan resiflerinin neden önemli olduğunu ve ısınmanın onları nasıl tehdit ettiğini anlatır.",
       "approved": false
     },
@@ -34100,13 +34102,13 @@
       "paragraph": "yds-p012",
       "text": "It can be inferred from the passage that bleaching is dangerous for corals because ___.",
       "options": [
-        "the water becomes too cold",
-        "it attracts tourists",
-        "they lose their main source of food",
-        "fishermen catch more fish",
-        "algae start to grow too quickly"
+        "the algae inside them grow too quickly",
+        "the water around them becomes too cold",
+        "it attracts more tourists to the reef",
+        "fishermen are able to catch more fish",
+        "they lose their main source of food"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca besin kaynaklarını yitirirler.",
       "approved": false
     },
@@ -34116,13 +34118,13 @@
       "paragraph": "yds-p012",
       "text": "The word 'prolonged' in the passage is closest in meaning to ___.",
       "options": [
-        "mild",
+        "rare",
+        "long-lasting",
         "sudden",
         "natural",
-        "rare",
-        "long-lasting"
+        "mild"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "'prolonged heat' uzun süren sıcaklık demektir.",
       "approved": false,
       "word": "yds-0213"
@@ -34133,13 +34135,13 @@
       "paragraph": "yds-p013",
       "text": "What is the passage mainly about?",
       "options": [
-        "how birds find food",
-        "how city noise affects birds and how they respond",
-        "why traffic is increasing",
-        "how to build quieter roads",
-        "why birds prefer cities to forests"
+        "how engineers build quieter road surfaces",
+        "how birds find food in busy urban areas",
+        "why birds prefer living in cities to forests",
+        "why traffic noise is increasing in cities",
+        "how city noise affects birds and how they respond"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin kent gürültüsünün kuşları nasıl etkilediğini ve kuşların nasıl tepki verdiğini anlatır.",
       "approved": false
     },
@@ -34149,13 +34151,13 @@
       "paragraph": "yds-p013",
       "text": "It can be inferred from the passage that birds singing at a higher pitch ___.",
       "options": [
-        "sing only at night",
+        "sing at the same frequency as traffic",
+        "usually sing only late at night",
         "are easier to hear above traffic noise",
-        "are trying to attract more traffic",
-        "cannot attract a mate",
+        "find it harder to attract a mate",
         "are less stressed than forest birds"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Trafik gürültüsü düşük frekanslarda; daha tiz ötüş gürültünün üstünde daha kolay duyulur.",
       "approved": false
     },
@@ -34165,13 +34167,13 @@
       "paragraph": "yds-p013",
       "text": "The word 'adapt' in the passage is closest in meaning to ___.",
       "options": [
-        "disappear",
+        "fight",
         "complain",
+        "disappear",
         "escape",
-        "adjust",
-        "fight"
+        "adjust"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'adapt by singing at a higher pitch' daha tiz öterek uyum sağlamak demektir.",
       "approved": false,
       "word": "yds-0226"
@@ -34182,11 +34184,11 @@
       "paragraph": "yds-p014",
       "text": "What is the passage mainly about?",
       "options": [
-        "how hospitals are managed",
-        "why productivity always falls",
-        "the history of the weekend",
+        "the reasons why people should work more hours for more pay",
+        "the way hospitals organise their staff during the week",
+        "the history of the weekend in different countries",
         "the possible benefits and limits of a shorter working week",
-        "why people should work more hours"
+        "the reasons why productivity always falls with shorter hours"
       ],
       "answer": 3,
       "explanation": "Metin daha kısa bir çalışma haftasının olası yararlarını ve sınırlarını anlatır.",
@@ -34198,13 +34200,13 @@
       "paragraph": "yds-p014",
       "text": "It can be inferred from the passage that a four-day week in a hospital would probably ___.",
       "options": [
-        "close the hospital one day a week",
-        "increase burnout",
         "require hiring more workers",
-        "lower wages",
-        "reduce the number of staff"
+        "reduce the number of staff",
+        "lead to lower wages for staff",
+        "close the hospital for a day",
+        "increase burnout among staff"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Hizmetler kesintisiz olmalı, daha fazla personel gerekir.",
       "approved": false
     },
@@ -34216,9 +34218,9 @@
       "options": [
         "practical",
         "illegal",
+        "expensive",
         "popular",
-        "dangerous",
-        "expensive"
+        "dangerous"
       ],
       "answer": 0,
       "explanation": "'may be feasible' uygulanabilir olabilir demektir.",
@@ -34231,10 +34233,10 @@
       "paragraph": "yds-p015",
       "text": "What is the passage mainly about?",
       "options": [
-        "why antibiotics kill viruses",
-        "why livestock farming should stop",
-        "how to treat a cold",
-        "the history of surgery",
+        "why new antibiotics are no longer needed for routine surgery",
+        "why farmers should stop keeping livestock to prevent resistance",
+        "how doctors decide which patients need surgery for an infection",
+        "why antibiotics are the most effective treatment for a common cold",
         "how bacteria become resistant to antibiotics and why this is dangerous"
       ],
       "answer": 4,
@@ -34247,11 +34249,11 @@
       "paragraph": "yds-p015",
       "text": "It can be inferred from the passage that taking antibiotics for a cold ___.",
       "options": [
-        "cures the virus quickly",
-        "reduces the need for new drugs",
-        "is recommended by experts",
-        "prevents surgery",
-        "does not help and may contribute to resistance"
+        "is what most experts recommend",
+        "makes routine surgery much safer",
+        "reduces the need for new antibiotics",
+        "cures the virus that causes the cold",
+        "does not help and may add to resistance"
       ],
       "answer": 4,
       "explanation": "Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve dirence katkıda bulunabilir.",
@@ -34266,8 +34268,8 @@
         "become weaker",
         "die",
         "increase in number",
-        "move away",
-        "change shape"
+        "change shape",
+        "move away"
       ],
       "answer": 2,
       "explanation": "'survive and multiply' hayatta kalıp sayıca artmak demektir.",
@@ -34280,13 +34282,13 @@
       "paragraph": "yds-p016",
       "text": "What is the passage mainly about?",
       "options": [
-        "why deserts are beautiful",
+        "how farmers grow vegetables successfully in sandy soil",
+        "why drought is the only real cause of desertification",
+        "the history of agriculture in the world's dry regions",
         "the causes of desertification and efforts to reverse it",
-        "the history of agriculture",
-        "how to grow vegetables in sand",
-        "why drought is the only cause of deserts"
+        "why planting trees makes the soil easier to erode"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin çölleşmenin nedenlerini ve onu tersine çevirme çabalarını anlatır.",
       "approved": false
     },
@@ -34296,13 +34298,13 @@
       "paragraph": "yds-p016",
       "text": "It can be inferred from the passage that tree-planting projects may fail when ___.",
       "options": [
-        "rain falls regularly",
-        "the soil is protected",
         "local people are not involved",
-        "residents care for the trees",
-        "there is a long-term commitment"
+        "the soil is protected by plants",
+        "there is a long-term commitment",
+        "rain falls regularly in the area",
+        "residents look after the trees"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Projeler yerel sakinler katıldığında en iyi sonucu verir; katılmadıklarında başarısız olabilir.",
       "approved": false
     },
@@ -34312,10 +34314,10 @@
       "paragraph": "yds-p016",
       "text": "The word 'restore' in the passage is closest in meaning to ___.",
       "options": [
-        "measure",
-        "divide",
         "abandon",
+        "divide",
         "sell",
+        "measure",
         "bring back to a good condition"
       ],
       "answer": 4,
@@ -34329,11 +34331,11 @@
       "paragraph": "yds-p017",
       "text": "What is the passage mainly about?",
       "options": [
-        "why sea travel was dangerous",
+        "how Chinese religions spread to Europe without any trade routes",
         "the role of the Silk Road in spreading goods, ideas and disease",
-        "how silk is produced",
-        "the history of Chinese religions",
-        "why trade always brings peace"
+        "why sea travel was more dangerous than the land routes to China",
+        "how silk was produced and traded by merchants in the Mediterranean",
+        "why the trade routes brought peace to every region they passed through"
       ],
       "answer": 1,
       "explanation": "Metin İpek Yolu'nun mal, fikir ve hastalık yayılmasındaki rolünü anlatır.",
@@ -34345,13 +34347,13 @@
       "paragraph": "yds-p017",
       "text": "It can be inferred from the passage that the Silk Road ___.",
       "options": [
-        "became more important after sea routes developed",
-        "was never used for ideas",
+        "carried only silk and no other goods",
+        "was safe from the spread of disease",
+        "grew more important after sea routes developed",
         "had both positive and negative effects",
-        "was safe from disease",
-        "carried only luxury goods"
+        "was never used to exchange ideas"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Fikir ve teknoloji yayıldı, ama hastalık da yayıldı; hem olumlu hem olumsuz etkileri oldu.",
       "approved": false
     },
@@ -34361,13 +34363,13 @@
       "paragraph": "yds-p017",
       "text": "The word 'transmitted' in the passage is closest in meaning to ___.",
       "options": [
-        "prevented",
-        "described",
-        "cured",
+        "passed on",
         "discovered",
-        "passed on"
+        "cured",
+        "described",
+        "prevented"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'the plague... transmitted partly through trade' veba kısmen ticaret yoluyla bulaştı, aktarıldı demektir.",
       "approved": false,
       "word": "yds-0339"
@@ -34378,13 +34380,13 @@
       "paragraph": "yds-p018",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of astronomy",
-        "why birds avoid cities",
-        "how sea turtles find food",
-        "why cities need more street lights",
-        "the effects of artificial light on the night sky and animals"
+        "the reasons why birds avoid cities with bright street lights",
+        "the effects of artificial light on the night sky and animals",
+        "the way young sea turtles find food on beaches at night",
+        "the reasons why cities need more street lights for safety",
+        "the history of astronomy and the discovery of distant stars"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin yapay ışığın gece gökyüzü ve hayvanlar üzerindeki etkilerini anlatır.",
       "approved": false
     },
@@ -34394,13 +34396,13 @@
       "paragraph": "yds-p018",
       "text": "It can be inferred from the passage that baby sea turtles normally ___.",
       "options": [
-        "hatch far from beaches",
-        "stay on the beach for years",
-        "use street lamps to navigate",
         "move towards the sea after hatching",
-        "prefer bright lights"
+        "are attracted to the darkest places",
+        "use street lamps to find their way",
+        "hatch far away from any beaches",
+        "stay on the beach for several years"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Parlak ışıklarla şaşırıp denizden uzaklaşabilirler; normalde yumurtadan çıkınca denize doğru giderler.",
       "approved": false
     },
@@ -34410,13 +34412,13 @@
       "paragraph": "yds-p018",
       "text": "The word 'disrupt' in the passage is closest in meaning to ___.",
       "options": [
-        "improve",
-        "create",
         "disturb",
+        "create",
+        "improve",
         "protect",
         "measure"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'disrupt the natural rhythm' doğal ritmi bozmak demektir.",
       "approved": false,
       "word": "yds-0159"
@@ -34427,13 +34429,13 @@
       "paragraph": "yds-p019",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to keep an octopus as a pet",
-        "the history of laboratories",
         "the intelligence of the octopus and why it interests scientists",
-        "why octopuses are dangerous",
-        "how octopuses catch fish"
+        "how octopuses use their arms to catch fish in the deep sea",
+        "how octopuses can be kept successfully as pets at home",
+        "why octopuses are dangerous to the scientists who study them",
+        "why the octopus is closely related to humans and other mammals"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin ahtapotun zekâsını ve bilim insanlarının neden ilgisini çektiğini anlatır.",
       "approved": false
     },
@@ -34443,13 +34445,13 @@
       "paragraph": "yds-p019",
       "text": "It can be inferred from the passage that intelligence ___.",
       "options": [
-        "exists only in animals close to humans",
-        "is always located in the brain",
+        "exists only in animals closely related to humans",
         "can develop in very different kinds of animals",
-        "cannot evolve more than once",
-        "is rare in sea animals"
+        "is always located in the brain rather than the body",
+        "cannot evolve more than once in the history of life",
+        "is rare among animals that live in the sea"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Ahtapot zekâsı insanlarınkinden ayrı evrimleşti; zekâ çok farklı hayvanlarda gelişebilir.",
       "approved": false
     },
@@ -34459,13 +34461,13 @@
       "paragraph": "yds-p019",
       "text": "The word 'separately' in the passage is closest in meaning to ___.",
       "options": [
-        "quickly",
-        "independently",
-        "partly",
         "recently",
+        "quickly",
+        "partly",
+        "independently",
         "together"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'evolved separately' ayrı, bağımsız olarak evrimleşti demektir.",
       "approved": false,
       "word": "yds-0369"
@@ -34476,11 +34478,11 @@
       "paragraph": "yds-p020",
       "text": "What is the passage mainly about?",
       "options": [
-        "why people stop reading",
-        "how to write a short story",
+        "why reading novels is more useful for empathy than watching films",
+        "why people who read a lot of fiction are less curious about other people",
         "whether reading fiction really makes people more understanding of others",
-        "the history of the novel",
-        "why novels are better than films"
+        "the history of the novel and its influence on modern readers",
+        "how writers create characters whose feelings differ from their own"
       ],
       "answer": 2,
       "explanation": "Metin kurgu okumanın insanları gerçekten başkalarını daha iyi anlayan kişiler yapıp yapmadığını tartışır.",
@@ -34492,13 +34494,13 @@
       "paragraph": "yds-p020",
       "text": "It can be inferred from the passage that the link between reading and empathy ___.",
       "options": [
-        "has been proven by many experiments",
-        "may partly reflect the type of people who choose to read",
-        "is caused only by curiosity",
-        "is stronger for short stories",
-        "does not exist at all"
+        "does not exist, according to most of the studies",
+        "has been clearly proven by many short-story experiments",
+        "is caused only by readers' curiosity about other people",
+        "is much stronger for short stories than for novels",
+        "may partly reflect the type of people who choose to read"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Meraklı kişiler daha çok okumayı seçiyor olabilir; bağ kısmen okuyan insanların özelliğini yansıtabilir.",
       "approved": false
     },
@@ -34508,13 +34510,13 @@
       "paragraph": "yds-p020",
       "text": "The word 'inconsistent' in the passage is closest in meaning to ___.",
       "options": [
+        "permanent",
         "expected",
         "strong",
         "varying",
-        "permanent",
         "harmful"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'modest and inconsistent effects' sınırlı ve birbirini tutmayan, değişken etkiler demektir.",
       "approved": false,
       "word": "yds-0382"
@@ -34525,13 +34527,13 @@
       "paragraph": "yds-p021",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of coal mining",
-        "why petrol cars are cleaner",
-        "how batteries are recycled",
+        "the reasons why electric cars are more expensive to buy",
         "the environmental costs and benefits of electric cars",
-        "why electric cars are expensive"
+        "the reasons why petrol cars are cleaner over their lifetime",
+        "the way car batteries are recycled to reduce mining",
+        "the history of coal mining and its effects on workers"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin elektrikli arabaların çevresel maliyetlerini ve yararlarını anlatır.",
       "approved": false
     },
@@ -34541,11 +34543,11 @@
       "paragraph": "yds-p021",
       "text": "It can be inferred from the passage that an electric car is most beneficial for the environment in a country that ___.",
       "options": [
-        "does not recycle batteries",
-        "uses petrol for electricity",
+        "has a large number of mines for minerals",
+        "does not recycle the batteries of electric cars",
         "produces electricity mainly from renewable sources",
-        "has many mines",
-        "burns a lot of coal"
+        "burns large amounts of coal to make electricity",
+        "generates most of its electricity from petrol"
       ],
       "answer": 2,
       "explanation": "Avantaj yenilenebilir enerji kullanılan yerlerde önemlidir.",
@@ -34558,12 +34560,12 @@
       "text": "The word 'generally' in the passage is closest in meaning to ___.",
       "options": [
         "rarely",
-        "in most cases",
-        "recently",
         "officially",
-        "never"
+        "in most cases",
+        "never",
+        "recently"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'generally find' çoğu durumda bulur demektir.",
       "approved": false,
       "word": "yds-0393"
@@ -34574,13 +34576,13 @@
       "paragraph": "yds-p022",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to store snow",
-        "how glaciers are formed",
+        "how people in mountain regions store snow for use in the dry season",
         "why melting glaciers are a problem for water supplies and sea levels",
-        "why floods are becoming rare",
-        "the history of mountain climbing"
+        "how glaciers are formed and why they grow faster in recent decades",
+        "why floods have become less common in regions that depend on glaciers",
+        "why the melting of glaciers can no longer be slowed by any measure"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin eriyen buzulların su kaynakları ve deniz seviyeleri için neden sorun olduğunu anlatır.",
       "approved": false
     },
@@ -34590,13 +34592,13 @@
       "paragraph": "yds-p022",
       "text": "It can be inferred from the passage that once a glacier has largely disappeared, nearby rivers ___.",
       "options": [
+        "will flood every single year",
+        "will freeze over completely",
+        "will no longer depend on rain",
         "may carry less water in summer",
-        "will flood every year",
-        "will freeze completely",
-        "will have more water than before",
-        "will no longer depend on rain"
+        "will carry more water than before"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Buzullar yazın su salar; buzul kaybolunca yazın nehirlerde daha az su olabilir.",
       "approved": false
     },
@@ -34606,13 +34608,13 @@
       "paragraph": "yds-p022",
       "text": "The word 'irreversible' in the passage is closest in meaning to ___.",
       "options": [
-        "surprising",
-        "temporary",
-        "easy to prevent",
+        "impossible to undo",
         "unimportant",
-        "impossible to undo"
+        "easy to prevent",
+        "temporary",
+        "surprising"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'now irreversible' artık geri döndürülemez demektir.",
       "approved": false,
       "word": "yds-0408"
@@ -34623,13 +34625,13 @@
       "paragraph": "yds-p023",
       "text": "What is the passage mainly about?",
       "options": [
-        "why wrestling is dangerous",
-        "why the modern Olympics are better",
-        "how to train for a running race",
+        "the reasons why the modern Olympics are better than the ancient ones",
+        "the reasons why wrestling was banned at the ancient Olympic Games",
         "the nature of the ancient Olympic Games and their later revival",
-        "the history of Greek religion"
+        "the way athletes trained for running races in ancient Greek cities",
+        "the history of Greek religion and the gods that people worshipped"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin antik Olimpiyat Oyunlarının niteliğini ve sonradan yeniden canlandırılmasını anlatır.",
       "approved": false
     },
@@ -34639,13 +34641,13 @@
       "paragraph": "yds-p023",
       "text": "It can be inferred from the passage that winning at the ancient games ___.",
       "options": [
-        "had no value for the athletes",
-        "was possible only for wrestlers",
-        "brought rewards beyond the official prize",
         "was rewarded with gold by the organisers",
-        "led to war between cities"
+        "had little value for the athletes themselves",
+        "was possible only for skilled wrestlers",
+        "often led to war between Greek cities",
+        "brought rewards beyond the official prize"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Resmî ödül çelenkti ama kentler kazananları cömertçe ödüllendirirdi; resmî ödülün ötesinde kazançlar vardı.",
       "approved": false
     },
@@ -34655,13 +34657,13 @@
       "paragraph": "yds-p023",
       "text": "The word 'truce' in the passage is closest in meaning to ___.",
       "options": [
-        "religious ceremony",
         "journey",
-        "agreement to stop fighting",
         "competition",
+        "religious ceremony",
+        "agreement to stop fighting",
         "tax"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'A truce was declared' ateşkes, yani savaşmayı durdurma anlaşması ilan edildi demektir.",
       "approved": false,
       "word": "yds-0418"
@@ -34672,11 +34674,11 @@
       "paragraph": "yds-p024",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of microscopes",
-        "how to cure obesity quickly",
+        "the evidence that all microbes in the gut are harmful",
+        "the reasons why commercial products can cure obesity quickly",
         "the role of gut microbes and the limits of current research",
-        "why vitamins are unnecessary",
-        "why all microbes are harmful"
+        "the history of the microscope and the discovery of microbes",
+        "the reasons why vitamins from food are no longer necessary"
       ],
       "answer": 2,
       "explanation": "Metin bağırsak mikroplarının rolünü ve mevcut araştırmaların sınırlarını anlatır.",
@@ -34688,13 +34690,13 @@
       "paragraph": "yds-p024",
       "text": "It can be inferred from the passage that claims made for some commercial products ___.",
       "options": [
-        "are supported by all researchers",
+        "are rejected by most consumers",
+        "are supported by all the researchers",
         "may go beyond what the evidence shows",
-        "are based only on human trials",
-        "have been proven in human studies",
-        "are illegal"
+        "have been proven in large human studies",
+        "are based only on trials with humans"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Bulguların çoğu hayvan çalışmalarından; ürünlerin sorunları iyileştireceği sonucuna varmak erken; iddialar kanıtın ötesine geçebilir.",
       "approved": false
     },
@@ -34706,9 +34708,9 @@
       "options": [
         "too early",
         "common",
+        "correct",
         "necessary",
-        "dangerous",
-        "correct"
+        "dangerous"
       ],
       "answer": 0,
       "explanation": "'it would be premature to conclude' sonuca varmak için çok erken olur demektir.",
@@ -34721,13 +34723,13 @@
       "paragraph": "yds-p025",
       "text": "What is the passage mainly about?",
       "options": [
-        "how steel is produced",
-        "why old buildings are always safe",
-        "the history of a famous earthquake",
-        "why earthquakes can be predicted",
-        "how good construction and preparation can reduce deaths in earthquakes"
+        "the history of a famous earthquake and the damage that it caused",
+        "why old buildings are usually safer than new ones in an earthquake",
+        "how good construction and preparation can reduce deaths in earthquakes",
+        "why scientists can now predict exactly when an earthquake will occur",
+        "how flexible steel is produced for use in modern building frames"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin iyi yapım ve hazırlığın depremlerdeki ölümleri nasıl azaltabileceğini anlatır.",
       "approved": false
     },
@@ -34737,11 +34739,11 @@
       "paragraph": "yds-p025",
       "text": "It can be inferred from the passage that strict building rules ___.",
       "options": [
-        "can stop earthquakes",
-        "make inspections unnecessary",
+        "have little effect on the number of casualties",
+        "are always followed by builders and engineers",
         "are not enough on their own without inspections",
-        "are always followed",
-        "have no effect on casualties"
+        "can prevent earthquakes from happening at all",
+        "make regular inspections of buildings unnecessary"
       ],
       "answer": 2,
       "explanation": "İyi yönetmelikler denetimle uygulanmadıkça işe yaramaz; tek başına yeterli değildir.",
@@ -34753,13 +34755,13 @@
       "paragraph": "yds-p025",
       "text": "The word 'enforced' in the passage is closest in meaning to ___.",
       "options": [
-        "discussed",
-        "cancelled",
         "made sure to be obeyed",
+        "ignored",
         "written",
-        "ignored"
+        "discussed",
+        "cancelled"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'unless they are enforced' uyulması sağlanmadıkça demektir.",
       "approved": false,
       "word": "yds-0501"
@@ -34770,13 +34772,13 @@
       "paragraph": "yds-p026",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of farming",
-        "how to train a dog",
-        "why wolves are dangerous",
-        "why hunters killed wolves",
-        "how wolves may have gradually become domestic dogs"
+        "how wolves may have gradually become domestic dogs",
+        "why hunters killed wolves that came near their camps",
+        "why wolves became more aggressive near human camps",
+        "how modern dogs are trained to guard homes and herds",
+        "how farmers first began to keep animals for food"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin kurtların nasıl yavaş yavaş evcil köpeklere dönüşmüş olabileceğini anlatır.",
       "approved": false
     },
@@ -34786,13 +34788,13 @@
       "paragraph": "yds-p026",
       "text": "It can be inferred from the passage that according to the theory, dogs ___.",
       "options": [
-        "descend from foxes",
-        "were first used for herding",
-        "have always been tame",
-        "were captured and trained by hunters",
-        "partly domesticated themselves by living near humans"
+        "partly domesticated themselves by living near humans",
+        "were first used to guard homes and herd animals",
+        "have always been tame and unafraid of people",
+        "were captured and trained by hunters from the start",
+        "descend from foxes rather than from the wolf"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Daha az saldırgan kurtlar kendiliğinden insanların yakınına yerleşti; kısmen kendilerini evcilleştirdiler.",
       "approved": false
     },
@@ -34802,13 +34804,13 @@
       "paragraph": "yds-p026",
       "text": "The word 'tame' in the passage is closest in meaning to ___.",
       "options": [
+        "hungry",
         "aggressive",
-        "lost",
-        "large",
         "not wild",
-        "hungry"
+        "large",
+        "lost"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "'became tame' evcilleşti, vahşi olmaktan çıktı demektir.",
       "approved": false,
       "word": "yds-0510"
@@ -34819,13 +34821,13 @@
       "paragraph": "yds-p027",
       "text": "What is the passage mainly about?",
       "options": [
-        "why seawater is safe to drink",
-        "how to save water at home",
-        "the history of water pipes",
         "how desalination works and what its drawbacks are",
-        "why desalination plants are cheap"
+        "how households can save water in dry regions",
+        "why desalination plants are cheap to run today",
+        "how brine is used to protect marine life",
+        "why seawater is safe to drink without any treatment"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin tuzdan arındırmanın nasıl işlediğini ve sakıncalarını anlatır.",
       "approved": false
     },
@@ -34835,10 +34837,10 @@
       "paragraph": "yds-p027",
       "text": "It can be inferred from the passage that the main factor limiting desalination today is ___.",
       "options": [
-        "low demand for water",
-        "a lack of seawater",
         "the absence of membranes",
-        "the cold climate",
+        "a lack of seawater",
+        "a lack of rainfall",
+        "low demand for water",
         "its high energy cost"
       ],
       "answer": 4,
@@ -34851,10 +34853,10 @@
       "paragraph": "yds-p027",
       "text": "The word 'arid' in the passage is closest in meaning to ___.",
       "options": [
-        "cold",
         "crowded",
-        "coastal",
         "rich",
+        "coastal",
+        "cold",
         "dry"
       ],
       "answer": 4,
@@ -34868,13 +34870,13 @@
       "paragraph": "yds-p028",
       "text": "What is the passage mainly about?",
       "options": [
-        "why laptops should be banned",
-        "the history of the pen",
+        "the history of the pen and its use in schools",
         "the possible learning benefits of writing by hand",
-        "how to type faster",
-        "why children dislike writing"
+        "the reasons why most children dislike handwriting",
+        "the reasons why laptops should be banned in lectures",
+        "the best way for students to type notes faster"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin elle yazmanın olası öğrenme yararlarını anlatır.",
       "approved": false
     },
@@ -34884,13 +34886,13 @@
       "paragraph": "yds-p028",
       "text": "It can be inferred from the passage that taking notes on a laptop ___.",
       "options": [
-        "forces students to summarise",
-        "develops fine motor skills",
-        "always improves memory",
-        "is slower than writing by hand",
-        "may lead to less thinking about the content"
+        "is slower than taking notes by hand",
+        "always improves students' memory of a lecture",
+        "helps young children develop fine motor skills",
+        "may lead to less thinking about the content",
+        "forces students to summarise what they hear"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Klavyeyle yazanlar kelimesi kelimesine kopyalıyor; içerik üzerinde daha az düşünmeye yol açabilir.",
       "approved": false
     },
@@ -34900,13 +34902,13 @@
       "paragraph": "yds-p028",
       "text": "The word 'summarise' in the passage is closest in meaning to ___.",
       "options": [
-        "give the main points",
-        "forget",
-        "translate",
         "read aloud",
-        "repeat exactly"
+        "repeat exactly",
+        "forget",
+        "give the main points",
+        "translate"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'forces students to summarise' öğrencileri ana noktaları vermeye zorlar demektir.",
       "approved": false,
       "word": "yds-0544"
@@ -34917,13 +34919,13 @@
       "paragraph": "yds-p029",
       "text": "What is the passage mainly about?",
       "options": [
-        "the life of a famous doctor",
-        "why smallpox still exists",
-        "how vaccination developed and its achievements and challenges",
-        "how cattle diseases spread",
-        "why vaccines are dangerous"
+        "the reasons why vaccines are more dangerous than the diseases",
+        "the reasons why smallpox still exists in parts of Asia and Africa",
+        "the life of a famous doctor who discovered the first vaccine",
+        "the way cattle diseases spread from animals to human beings",
+        "how vaccination developed and its achievements and challenges"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Metin aşılamanın nasıl geliştiğini, başarılarını ve güçlüklerini anlatır.",
       "approved": false
     },
@@ -34933,13 +34935,13 @@
       "paragraph": "yds-p029",
       "text": "It can be inferred from the passage that the idea behind vaccination ___.",
       "options": [
-        "was invented in the twentieth century",
-        "existed in some form before the first vaccine",
-        "came from Europe only",
-        "was based on cattle from the start",
-        "has never been successful"
+        "was based on a cattle disease from the very start",
+        "was first developed in the twentieth century",
+        "came only from European doctors and scientists",
+        "has never succeeded in removing any disease",
+        "existed in some form before the first vaccine"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Asya ve Afrika'da eski bir uygulama vardı; fikir ilk aşıdan önce bir biçimde mevcuttu.",
       "approved": false
     },
@@ -34949,13 +34951,13 @@
       "paragraph": "yds-p029",
       "text": "The word 'eradicated' in the passage is closest in meaning to ___.",
       "options": [
-        "spread",
+        "completely removed",
         "studied",
         "weakened",
-        "completely removed",
+        "spread",
         "described"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'eradicated smallpox' çiçek hastalığını tamamen ortadan kaldırdı demektir.",
       "approved": false,
       "word": "yds-0560"
@@ -34966,11 +34968,11 @@
       "paragraph": "yds-p030",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of volunteering",
+        "why loneliness and social isolation mean exactly the same thing",
         "what loneliness is, how it affects health, and how it can be reduced",
-        "why older people prefer to live alone",
-        "how to measure blood pressure",
-        "why retirement is good for health"
+        "how doctors measure blood pressure in people who live alone",
+        "why older people prefer to live alone after they have retired",
+        "why retirement usually protects people's health and wellbeing"
       ],
       "answer": 1,
       "explanation": "Metin yalnızlığın ne olduğunu, sağlığı nasıl etkilediğini ve nasıl azaltılabileceğini anlatır.",
@@ -34982,13 +34984,13 @@
       "paragraph": "yds-p030",
       "text": "It can be inferred from the passage that a person who lives with family ___.",
       "options": [
-        "has no risk of dementia",
-        "cannot feel lonely",
         "can still feel lonely",
-        "is socially isolated",
-        "does not need social contact"
+        "needs no social contact",
+        "cannot ever feel lonely",
+        "has no risk of dementia",
+        "is socially isolated"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Yalnızlık başkalarıyla çevrili olsa bile hissedilebilen öznel bir duygu; ailesiyle yaşayan biri de yalnız hissedebilir.",
       "approved": false
     },
@@ -34998,13 +35000,13 @@
       "paragraph": "yds-p030",
       "text": "The word 'subjective' in the passage is closest in meaning to ___.",
       "options": [
-        "based on personal feelings",
         "easy to measure",
         "permanent",
+        "rare",
         "physical",
-        "rare"
+        "based on personal feelings"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'a subjective feeling' kişisel duygulara dayalı bir his demektir.",
       "approved": false,
       "word": "yds-0568"
@@ -35015,13 +35017,13 @@
       "paragraph": "yds-p031",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to design a language app",
+        "how language apps are designed by memory researchers",
+        "the history of the first experiments on forgetting",
+        "why people eventually forget everything they learn",
         "how spacing and active recall help people remember",
-        "why rereading notes is the best method",
-        "the history of memory experiments",
-        "why people forget everything"
+        "why rereading notes is the most efficient way to study"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin aralıklı tekrar ve etkin hatırlamanın insanların hatırlamasına nasıl yardım ettiğini anlatır.",
       "approved": false
     },
@@ -35031,13 +35033,13 @@
       "paragraph": "yds-p031",
       "text": "It can be inferred from the passage that a student who studies all night before an exam ___.",
       "options": [
-        "will remember it longer than others",
-        "is using spaced review",
-        "does not need flashcards",
-        "is using the most efficient method",
-        "is likely to forget the material sooner"
+        "is likely to forget the material sooner",
+        "is testing themselves actively with flashcards",
+        "is using the most efficient study method",
+        "is making use of spaced review sessions",
+        "will remember it longer than other students"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Her şeyi bir kerede çalışmak daha az kalıcı anılar oluşturur; bilgi daha çabuk unutulur.",
       "approved": false
     },
@@ -35047,13 +35049,13 @@
       "paragraph": "yds-p031",
       "text": "The word 'durable' in the passage is closest in meaning to ___.",
       "options": [
-        "emotional",
-        "clear",
         "long-lasting",
         "recent",
-        "weak"
+        "emotional",
+        "weak",
+        "clear"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'more durable memories' daha uzun süre kalan anılar demektir.",
       "approved": false,
       "word": "yds-0639"
@@ -35064,13 +35066,13 @@
       "paragraph": "yds-p032",
       "text": "What is the passage mainly about?",
       "options": [
-        "how landfill sites are built",
         "the causes of food waste in poor and rich countries and some responses",
-        "why food prices are rising",
-        "how to grow vegetables at home",
-        "why supermarkets sell cheap food"
+        "the reasons why food prices are rising in both poor and rich countries",
+        "the way households in poor countries throw away most of their food",
+        "the way landfill sites are designed to reduce greenhouse gases",
+        "the reasons why supermarkets prefer imperfect fruit and vegetables"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin yoksul ve zengin ülkelerde gıda israfının nedenlerini ve bazı çözümleri anlatır.",
       "approved": false
     },
@@ -35080,11 +35082,11 @@
       "paragraph": "yds-p032",
       "text": "It can be inferred from the passage that better storage would mainly reduce food waste ___.",
       "options": [
-        "in rich households",
         "in restaurants",
-        "at landfill sites",
+        "in supermarkets",
+        "in rich households",
         "in poorer countries",
-        "in supermarkets"
+        "at landfill sites"
       ],
       "answer": 3,
       "explanation": "Kötü depolama sorunu yoksul ülkelerde; daha iyi depolama esas olarak orada israfı azaltır.",
@@ -35096,13 +35098,13 @@
       "paragraph": "yds-p032",
       "text": "The word 'edible' in the passage is closest in meaning to ___.",
       "options": [
-        "cooked",
-        "imported",
-        "fresh from the farm",
+        "expensive",
         "safe to eat",
-        "expensive"
+        "cooked",
+        "fresh from the farm",
+        "imported"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "'still edible' hâlâ yenilebilir demektir.",
       "approved": false,
       "word": "yds-0658"
@@ -35113,13 +35115,13 @@
       "paragraph": "yds-p033",
       "text": "What is the passage mainly about?",
       "options": [
+        "the reasons why people laugh more when alone",
+        "the way scientists measure pain thresholds",
+        "the reasons why other primates cannot laugh",
         "the social role and origins of laughter",
-        "how pain is measured",
-        "why people laugh alone",
-        "how to tell a good joke",
-        "why primates are funny"
+        "the best way to tell a good joke to friends"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin kahkahanın toplumsal rolünü ve kökenlerini anlatır.",
       "approved": false
     },
@@ -35129,13 +35131,13 @@
       "paragraph": "yds-p033",
       "text": "It can be inferred from the passage that laughter mainly serves to ___.",
       "options": [
-        "increase pain",
-        "frighten other animals",
-        "replace language",
         "build relationships between people",
-        "respond to clever jokes"
+        "show that a joke was clever",
+        "replace the need for language",
+        "make people more sensitive to pain",
+        "frighten other animals away"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Kahkaha öncelikle bağları güçlendiren toplumsal bir işarettir.",
       "approved": false
     },
@@ -35145,13 +35147,13 @@
       "paragraph": "yds-p033",
       "text": "The word 'contagious' in the passage is closest in meaning to ___.",
       "options": [
-        "dangerous",
-        "false",
         "loud",
         "rare",
-        "easily spread to others"
+        "easily spread to others",
+        "false",
+        "dangerous"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'highly contagious' başkalarına kolayca geçen demektir.",
       "approved": false,
       "word": "yds-0667"
@@ -35162,13 +35164,13 @@
       "paragraph": "yds-p034",
       "text": "What is the passage mainly about?",
       "options": [
-        "why fish are unhealthy to eat",
+        "why cosmetics have become the main source of microplastics in the ocean",
+        "why fish from remote mountain lakes are unhealthy to eat for most people",
         "where microplastics come from, where they are found and what is being done",
-        "the history of cosmetics",
-        "why plastic clothing is comfortable",
-        "how car tyres are made"
+        "how car tyres are designed so that they release fewer plastic fragments",
+        "how synthetic clothing is made comfortable by adding small plastic beads"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin mikroplastiklerin nereden geldiğini, nerede bulunduğunu ve neler yapıldığını anlatır.",
       "approved": false
     },
@@ -35178,13 +35180,13 @@
       "paragraph": "yds-p034",
       "text": "It can be inferred from the passage that the health effects of microplastics ___.",
       "options": [
-        "are known to be very serious",
         "have not yet been clearly established",
-        "come mainly from cosmetics",
-        "affect only fish",
-        "have been proven harmless"
+        "are already known to be very serious",
+        "come mainly from the use of cosmetics",
+        "have been proven harmless to people",
+        "affect only fish and other sea animals"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Etkiler belirsiz ve bilim insanları dikkat çağrısında bulunuyor; henüz kesinleşmedi.",
       "approved": false
     },
@@ -35196,9 +35198,9 @@
       "options": [
         "swallow",
         "clean",
-        "produce",
+        "detect",
         "avoid",
-        "detect"
+        "produce"
       ],
       "answer": 0,
       "explanation": "'Fish ... ingest them' balıklar onları yutar demektir.",
@@ -35211,13 +35213,13 @@
       "paragraph": "yds-p035",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to speak a language faster",
-        "the history of syllables",
-        "why some languages are more beautiful",
+        "why some languages are easier for the human brain to process than others",
         "why fast and slow languages transmit information at similar speeds",
-        "why Spanish is easier than Japanese"
+        "how speakers can learn to talk a foreign language much more quickly",
+        "why Spanish and Japanese convey more information than other languages",
+        "why languages with dense syllables are spoken faster than others"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin hızlı ve yavaş dillerin bilgiyi neden benzer hızlarda aktardığını anlatır.",
       "approved": false
     },
@@ -35227,13 +35229,13 @@
       "paragraph": "yds-p035",
       "text": "It can be inferred from the passage that a language spoken very quickly ___.",
       "options": [
-        "has no constraints",
-        "has more information in each syllable",
         "does not necessarily communicate more information per second",
-        "is harder for the brain to process",
-        "always conveys more information"
+        "is not limited by any constraints of the human brain",
+        "always conveys more information than a slow one",
+        "is much harder for the human brain to process",
+        "has more information in each of its syllables"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Hızlı konuşulan dillerde her hece daha az bilgi taşır; saniyede daha fazla bilgi aktarmaz.",
       "approved": false
     },
@@ -35243,13 +35245,13 @@
       "paragraph": "yds-p035",
       "text": "The word 'compensate' in the passage is closest in meaning to ___.",
       "options": [
-        "ignore",
-        "hide",
-        "increase",
         "explain",
-        "balance"
+        "increase",
+        "balance",
+        "hide",
+        "ignore"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'compensate for each other' birbirini dengeler demektir.",
       "approved": false,
       "word": "yds-0140"
@@ -35260,13 +35262,13 @@
       "paragraph": "yds-p036",
       "text": "What is the passage mainly about?",
       "options": [
-        "why authorities liked coffeehouses",
-        "the health effects of coffee",
-        "the history of newspapers",
+        "the history of newspapers in the Middle East",
         "the social and political role of early coffeehouses",
-        "how coffee is grown"
+        "the way coffee was grown and traded in Europe",
+        "the reasons why the authorities supported coffeehouses",
+        "the effects of coffee on health in early modern Europe"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin ilk kahvehanelerin toplumsal ve siyasal rolünü anlatır.",
       "approved": false
     },
@@ -35276,13 +35278,13 @@
       "paragraph": "yds-p036",
       "text": "It can be inferred from the passage that the authorities feared coffeehouses mainly because ___.",
       "options": [
+        "coffee was considered bad for people's health",
+        "they sold alcohol as well as coffee",
         "people discussed politics freely there",
-        "coffee was dangerous to health",
-        "they sold alcohol",
-        "they were too expensive",
-        "they were only for the rich"
+        "they were open only to the rich and powerful",
+        "they were too expensive for ordinary people"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Yetkililer onları dedikodu ve muhalefet merkezi olarak görüyordu; insanlar orada siyaseti serbestçe tartışıyordu.",
       "approved": false
     },
@@ -35292,13 +35294,13 @@
       "paragraph": "yds-p036",
       "text": "The word 'suspicious' in the passage is closest in meaning to ___.",
       "options": [
-        "proud",
-        "tired",
         "generous",
+        "distrustful",
         "careless",
-        "distrustful"
+        "tired",
+        "proud"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "'were occasionally suspicious of coffeehouses' zaman zaman kahvehanelere güvenmiyorlardı demektir.",
       "approved": false,
       "word": "yds-0780"
@@ -35309,13 +35311,13 @@
       "paragraph": "yds-p037",
       "text": "What is the passage mainly about?",
       "options": [
+        "how wind turbines are designed and built at sea",
         "the growth of wind power and the challenges it faces",
-        "how to build a turbine",
-        "why wind power is too expensive",
-        "the history of electricity",
-        "why coal is better than wind"
+        "the history of electricity grids and energy companies",
+        "why wind power remains too expensive in most places",
+        "why fossil fuels are more reliable than wind power"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin rüzgâr enerjisinin büyümesini ve karşılaştığı güçlükleri anlatır.",
       "approved": false
     },
@@ -35325,13 +35327,13 @@
       "paragraph": "yds-p037",
       "text": "It can be inferred from the passage that offshore wind farms ___.",
       "options": [
-        "produce no electricity",
-        "do not need the grid",
+        "are cheaper than fossil fuels everywhere",
+        "produce no electricity on calm days",
+        "do not need to be connected to the grid",
         "cause fewer complaints about the landscape",
-        "work even without wind",
-        "are cheaper than fossil fuels everywhere"
+        "work even when there is no wind at all"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Sakinler manzara nedeniyle itiraz ediyor; açık deniz santralleri manzara konusunda daha az şikâyete yol açar.",
       "approved": false
     },
@@ -35341,13 +35343,13 @@
       "paragraph": "yds-p037",
       "text": "The word 'intermittent' in the passage is closest in meaning to ___.",
       "options": [
-        "permanent",
         "not continuous",
-        "powerful",
+        "cheap",
         "dangerous",
-        "cheap"
+        "permanent",
+        "powerful"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'it is intermittent' kesintilidir, sürekli değildir demektir.",
       "approved": false,
       "word": "yds-0795"
@@ -35358,13 +35360,13 @@
       "paragraph": "yds-p038",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to remember your dreams",
+        "why dreams can be used to predict the future",
+        "how people can remember their dreams better",
         "different theories about why we dream",
-        "why eye movements are dangerous",
-        "how much sleep we need",
-        "why dreams predict the future"
+        "why rapid eye movement during sleep is harmful",
+        "how much sleep adults need each night"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin neden rüya gördüğümüze ilişkin farklı kuramları anlatır.",
       "approved": false
     },
@@ -35374,11 +35376,11 @@
       "paragraph": "yds-p038",
       "text": "It can be inferred from the passage that books claiming to explain the meaning of every dream ___.",
       "options": [
+        "rest on strong scientific evidence",
         "explain the purpose of sleep",
-        "are based on strong evidence",
-        "prove the random activity theory",
+        "are written by most sleep scientists",
         "should not be fully trusted",
-        "are written by most scientists"
+        "prove the random activity theory"
       ],
       "answer": 3,
       "explanation": "Tek tek rüyaların yorumuna ihtiyatla yaklaşılmalı; bu tür kitaplara tam güvenilmemeli.",
@@ -35390,13 +35392,13 @@
       "paragraph": "yds-p038",
       "text": "The word 'rehearse' in the passage is closest in meaning to ___.",
       "options": [
-        "record",
         "avoid",
-        "describe",
+        "practise",
         "forget",
-        "practise"
+        "describe",
+        "record"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "'rehearse responses' tepkileri prova etmek, alıştırma yapmak demektir.",
       "approved": false,
       "word": "yds-0807"
@@ -35407,13 +35409,13 @@
       "paragraph": "yds-p039",
       "text": "What is the passage mainly about?",
       "options": [
-        "how elephants find food in forests",
-        "the history of poaching",
-        "why elephants live alone",
-        "why elephants are dangerous to humans",
-        "the role of memory and older females in elephant groups"
+        "the history of poaching and laws against hunting",
+        "the reasons why elephants usually live alone",
+        "the reasons why elephants are dangerous to humans",
+        "the role of memory and older females in elephant groups",
+        "the way elephants find food in thick tropical forests"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin fil gruplarında bellek ve yaşlı dişilerin rolünü anlatır.",
       "approved": false
     },
@@ -35423,13 +35425,13 @@
       "paragraph": "yds-p039",
       "text": "It can be inferred from the passage that hunting older female elephants is especially harmful because ___.",
       "options": [
-        "males cannot find water at all",
-        "young elephants cannot hear",
-        "older females are the fastest runners",
-        "it makes droughts more frequent",
-        "it removes knowledge the herd needs to survive"
+        "it makes droughts in the region more frequent",
+        "young elephants cannot hear the low rumbles",
+        "it removes knowledge the herd needs to survive",
+        "older females are the fastest runners in the herd",
+        "males are unable to find water on their own"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Yaşlı dişilerle değerli bilgi kaybolur ve sürünün hayatta kalması tehlikeye girer.",
       "approved": false
     },
@@ -35439,13 +35441,13 @@
       "paragraph": "yds-p039",
       "text": "The word 'inaudible' in the passage is closest in meaning to ___.",
       "options": [
-        "impossible to hear",
         "very loud",
-        "frightening",
         "unclear in meaning",
-        "pleasant"
+        "frightening",
+        "pleasant",
+        "impossible to hear"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'largely inaudible to humans' insanlarca büyük ölçüde duyulamayan demektir.",
       "approved": false,
       "word": "yds-0820"
@@ -35456,13 +35458,13 @@
       "paragraph": "yds-p040",
       "text": "What is the passage mainly about?",
       "options": [
-        "why universities should close",
+        "the reasons why universities should close their campuses",
+        "the history of the internet and online education",
+        "the fastest way to get a degree through online study",
         "the promise and limits of free online courses",
-        "the history of the internet",
-        "why deadlines are unnecessary",
-        "how to get a degree quickly"
+        "the reasons why deadlines are unnecessary for learners"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin ücretsiz çevrimiçi kursların vaadini ve sınırlarını anlatır.",
       "approved": false
     },
@@ -35472,13 +35474,13 @@
       "paragraph": "yds-p040",
       "text": "It can be inferred from the passage that online courses have so far mainly benefited ___.",
       "options": [
-        "traditional universities only",
-        "those who dislike studying alone",
-        "people without any education",
-        "instructors rather than learners",
-        "people who were already well educated"
+        "instructors rather than the students",
+        "people who were already well educated",
+        "people who had no previous education",
+        "those who dislike studying on their own",
+        "traditional universities rather than learners"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Bitirenler orantısız biçimde zaten diploması olanlar; en çok iyi eğitimli kişilere yaradı.",
       "approved": false
     },
@@ -35488,13 +35490,13 @@
       "paragraph": "yds-p040",
       "text": "The word 'substitute' in the passage is closest in meaning to ___.",
       "options": [
-        "example",
+        "cause",
         "addition",
-        "improvement",
         "replacement",
-        "cause"
+        "example",
+        "improvement"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "'not yet a substitute for traditional teaching' henüz geleneksel öğretimin yerine geçecek bir şey değil demektir.",
       "approved": false,
       "word": "yds-0836"
@@ -35505,30 +35507,14 @@
       "word": "yds-0001",
       "text": "“achieve” kelimesinin anlamı nedir?",
       "options": [
-        "gerektirmek",
         "geliştirmek",
-        "muhtemel",
-        "mevcut",
+        "zorluk",
+        "amaç",
+        "gerektirmek",
         "başarmak"
       ],
       "answer": 4,
       "explanation": "achieve: başarmak, elde etmek",
-      "approved": false
-    },
-    {
-      "id": "yds-0002-lv",
-      "kind": "seviye",
-      "word": "yds-0002",
-      "text": "“available” kelimesinin anlamı nedir?",
-      "options": [
-        "geliştirmek",
-        "gerektirmek",
-        "başarmak",
-        "muhtemel",
-        "mevcut"
-      ],
-      "answer": 4,
-      "explanation": "available: mevcut, erişilebilir",
       "approved": false
     },
     {
@@ -35537,30 +35523,14 @@
       "word": "yds-0003",
       "text": "“require” kelimesinin anlamı nedir?",
       "options": [
-        "mevcut",
         "geliştirmek",
+        "zorluk",
         "gerektirmek",
         "başarmak",
-        "muhtemel"
+        "amaç"
       ],
       "answer": 2,
       "explanation": "require: gerektirmek",
-      "approved": false
-    },
-    {
-      "id": "yds-0004-lv",
-      "kind": "seviye",
-      "word": "yds-0004",
-      "text": "“likely” kelimesinin anlamı nedir?",
-      "options": [
-        "mevcut",
-        "muhtemel",
-        "başarmak",
-        "gerektirmek",
-        "geliştirmek"
-      ],
-      "answer": 1,
-      "explanation": "likely: muhtemel, olası",
       "approved": false
     },
     {
@@ -35570,29 +35540,13 @@
       "text": "“develop” kelimesinin anlamı nedir?",
       "options": [
         "geliştirmek",
-        "mevcut",
-        "muhtemel",
+        "gerektirmek",
+        "zorluk",
         "başarmak",
-        "gerektirmek"
+        "amaç"
       ],
       "answer": 0,
       "explanation": "develop: geliştirmek, gelişmek",
-      "approved": false
-    },
-    {
-      "id": "yds-0006-lv",
-      "kind": "seviye",
-      "word": "yds-0006",
-      "text": "“common” kelimesinin anlamı nedir?",
-      "options": [
-        "muhtemel",
-        "başarmak",
-        "yaygın",
-        "mevcut",
-        "gerektirmek"
-      ],
-      "answer": 2,
-      "explanation": "common: yaygın, ortak",
       "approved": false
     },
     {
@@ -35603,12 +35557,108 @@
       "options": [
         "amaç",
         "başarmak",
+        "geliştirmek",
         "gerektirmek",
-        "mevcut",
-        "muhtemel"
+        "zorluk"
       ],
       "answer": 0,
       "explanation": "purpose: amaç",
+      "approved": false
+    },
+    {
+      "id": "yds-0016-lv",
+      "kind": "seviye",
+      "word": "yds-0016",
+      "text": "“challenge” kelimesinin anlamı nedir?",
+      "options": [
+        "başarmak",
+        "gerektirmek",
+        "geliştirmek",
+        "zorluk",
+        "amaç"
+      ],
+      "answer": 3,
+      "explanation": "challenge: zorluk, meydan okuma",
+      "approved": false
+    },
+    {
+      "id": "yds-0022-lv",
+      "kind": "seviye",
+      "word": "yds-0022",
+      "text": "“species” kelimesinin anlamı nedir?",
+      "options": [
+        "başarmak",
+        "geliştirmek",
+        "amaç",
+        "gerektirmek",
+        "tür"
+      ],
+      "answer": 4,
+      "explanation": "species: tür",
+      "approved": false
+    },
+    {
+      "id": "yds-0026-lv",
+      "kind": "seviye",
+      "word": "yds-0026",
+      "text": "“memory” kelimesinin anlamı nedir?",
+      "options": [
+        "bellek",
+        "amaç",
+        "başarmak",
+        "geliştirmek",
+        "gerektirmek"
+      ],
+      "answer": 0,
+      "explanation": "memory: bellek, anı",
+      "approved": false
+    },
+    {
+      "id": "yds-0002-lv",
+      "kind": "seviye",
+      "word": "yds-0002",
+      "text": "“available” kelimesinin anlamı nedir?",
+      "options": [
+        "kurmak",
+        "yaygın",
+        "muhtemel",
+        "ancak",
+        "mevcut"
+      ],
+      "answer": 4,
+      "explanation": "available: mevcut, erişilebilir",
+      "approved": false
+    },
+    {
+      "id": "yds-0004-lv",
+      "kind": "seviye",
+      "word": "yds-0004",
+      "text": "“likely” kelimesinin anlamı nedir?",
+      "options": [
+        "yaygın",
+        "muhtemel",
+        "mevcut",
+        "ancak",
+        "kurmak"
+      ],
+      "answer": 1,
+      "explanation": "likely: muhtemel, olası",
+      "approved": false
+    },
+    {
+      "id": "yds-0006-lv",
+      "kind": "seviye",
+      "word": "yds-0006",
+      "text": "“common” kelimesinin anlamı nedir?",
+      "options": [
+        "kurmak",
+        "mevcut",
+        "yaygın",
+        "muhtemel",
+        "ancak"
+      ],
+      "answer": 2,
+      "explanation": "common: yaygın, ortak",
       "approved": false
     },
     {
@@ -35617,11 +35667,11 @@
       "word": "yds-0008",
       "text": "“however” kelimesinin anlamı nedir?",
       "options": [
-        "çok önemli",
+        "yaygın",
         "ancak",
-        "elde etmek",
-        "böylece",
-        "kurmak"
+        "muhtemel",
+        "kurmak",
+        "mevcut"
       ],
       "answer": 1,
       "explanation": "however: ancak, bununla birlikte",
@@ -35634,10 +35684,10 @@
       "text": "“establish” kelimesinin anlamı nedir?",
       "options": [
         "kurmak",
-        "çok önemli",
+        "yaygın",
+        "mevcut",
         "ancak",
-        "böylece",
-        "elde etmek"
+        "muhtemel"
       ],
       "answer": 0,
       "explanation": "establish: kurmak, ortaya koymak",
@@ -35649,11 +35699,11 @@
       "word": "yds-0010",
       "text": "“obtain” kelimesinin anlamı nedir?",
       "options": [
-        "çok önemli",
-        "ancak",
-        "kurmak",
+        "yaygın",
+        "mevcut",
+        "muhtemel",
         "elde etmek",
-        "böylece"
+        "ancak"
       ],
       "answer": 3,
       "explanation": "obtain: elde etmek, edinmek",
@@ -35665,62 +35715,14 @@
       "word": "yds-0011",
       "text": "“crucial” kelimesinin anlamı nedir?",
       "options": [
-        "kurmak",
-        "elde etmek",
-        "böylece",
+        "muhtemel",
+        "yaygın",
+        "ancak",
         "çok önemli",
-        "ancak"
+        "mevcut"
       ],
       "answer": 3,
       "explanation": "crucial: çok önemli, kritik",
-      "approved": false
-    },
-    {
-      "id": "yds-0012-lv",
-      "kind": "seviye",
-      "word": "yds-0012",
-      "text": "“thus” kelimesinin anlamı nedir?",
-      "options": [
-        "ancak",
-        "elde etmek",
-        "çok önemli",
-        "kurmak",
-        "böylece"
-      ],
-      "answer": 4,
-      "explanation": "thus: böylece, bu nedenle",
-      "approved": false
-    },
-    {
-      "id": "yds-0013-lv",
-      "kind": "seviye",
-      "word": "yds-0013",
-      "text": "“acquire” kelimesinin anlamı nedir?",
-      "options": [
-        "kurmak",
-        "elde etmek",
-        "edinmek",
-        "ancak",
-        "çok önemli"
-      ],
-      "answer": 2,
-      "explanation": "acquire: edinmek, kazanmak",
-      "approved": false
-    },
-    {
-      "id": "yds-0014-lv",
-      "kind": "seviye",
-      "word": "yds-0014",
-      "text": "“adequate” kelimesinin anlamı nedir?",
-      "options": [
-        "çok önemli",
-        "elde etmek",
-        "kurmak",
-        "yeterli",
-        "ancak"
-      ],
-      "answer": 3,
-      "explanation": "adequate: yeterli",
       "approved": false
     },
     {
@@ -35729,11 +35731,11 @@
       "word": "yds-0019",
       "text": "“hypothesis” kelimesinin anlamı nedir?",
       "options": [
-        "tür",
+        "yöntem bilimi",
         "hipotez",
         "olgu",
         "değişken",
-        "kuram"
+        "sınavdan önce yoğun çalışmak"
       ],
       "answer": 1,
       "explanation": "hypothesis: hipotez, varsayım",
@@ -35745,8 +35747,8 @@
       "word": "yds-0020",
       "text": "“phenomenon” kelimesinin anlamı nedir?",
       "options": [
-        "tür",
-        "kuram",
+        "yöntem bilimi",
+        "sınavdan önce yoğun çalışmak",
         "değişken",
         "olgu",
         "hipotez"
@@ -35763,44 +35765,12 @@
       "options": [
         "olgu",
         "hipotez",
-        "tür",
+        "yöntem bilimi",
         "değişken",
-        "kuram"
+        "sınavdan önce yoğun çalışmak"
       ],
       "answer": 3,
       "explanation": "variable: değişken",
-      "approved": false
-    },
-    {
-      "id": "yds-0022-lv",
-      "kind": "seviye",
-      "word": "yds-0022",
-      "text": "“species” kelimesinin anlamı nedir?",
-      "options": [
-        "hipotez",
-        "değişken",
-        "kuram",
-        "olgu",
-        "tür"
-      ],
-      "answer": 4,
-      "explanation": "species: tür",
-      "approved": false
-    },
-    {
-      "id": "yds-0023-lv",
-      "kind": "seviye",
-      "word": "yds-0023",
-      "text": "“theory” kelimesinin anlamı nedir?",
-      "options": [
-        "hipotez",
-        "tür",
-        "olgu",
-        "kuram",
-        "değişken"
-      ],
-      "answer": 3,
-      "explanation": "theory: kuram, teori",
       "approved": false
     },
     {
@@ -35812,11 +35782,43 @@
         "hipotez",
         "değişken",
         "yöntem bilimi",
-        "tür",
+        "sınavdan önce yoğun çalışmak",
         "olgu"
       ],
       "answer": 2,
       "explanation": "methodology: yöntem bilimi, yöntem",
+      "approved": false
+    },
+    {
+      "id": "yds-0036-lv",
+      "kind": "seviye",
+      "word": "yds-0036",
+      "text": "“cram” kelimesinin anlamı nedir?",
+      "options": [
+        "sınavdan önce yoğun çalışmak",
+        "değişken",
+        "olgu",
+        "yöntem bilimi",
+        "hipotez"
+      ],
+      "answer": 0,
+      "explanation": "cram: sınavdan önce yoğun çalışmak, tıkıştırmak",
+      "approved": false
+    },
+    {
+      "id": "yds-0037-lv",
+      "kind": "seviye",
+      "word": "yds-0037",
+      "text": "“counterproductive” kelimesinin anlamı nedir?",
+      "options": [
+        "olgu",
+        "ters etki yapan",
+        "hipotez",
+        "değişken",
+        "yöntem bilimi"
+      ],
+      "answer": 1,
+      "explanation": "counterproductive: ters etki yapan",
       "approved": false
     }
   ]

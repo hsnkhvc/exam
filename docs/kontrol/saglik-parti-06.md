@@ -13,7 +13,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0504 | **summer** | noun · temel | yaz | in summer — yazın<br>summer months — yaz ayları | Cases of food poisoning rise in summer.<br>*Gıda zehirlenmesi vakaları yazın artar.* |  | |
 | ☐ | sag-0505 | **outdoor** | adjective · temel | açık hava, dış mekân | outdoor activities — açık hava etkinlikleri<br>outdoor workers — dışarıda çalışanlar | Outdoor workers should drink water regularly.<br>*Dışarıda çalışanlar düzenli olarak su içmelidir.* |  | |
 | ☐ | sag-0506 | **shade** | noun · temel | gölge | in the shade — gölgede<br>seek shade — gölge aramak | Stay in the shade during the hottest hours.<br>*En sıcak saatlerde gölgede kalın.* |  | |
-| ☐ | sag-0507 | **income** | noun · temel | gelir | low income — düşük gelir<br>household income — hane geliri | Families on a low income often eat less fresh food.<br>*Düşük gelirli aileler çoğu zaman daha az taze gıda tüketir.* | earnings, salary | |
+| ☐ | sag-0507 | **income** | noun · temel | gelir | low income — düşük gelir<br>household income — hane geliri | Families on a low income often eat less fresh food.<br>*Düşük gelirli aileler çoğu zaman daha az taze gıda tüketir.* | earnings | |
 | ☐ | sag-0508 | **job** | noun · temel | iş | lose your job — işini kaybetmek<br>a stressful job — stresli bir iş | Losing a job can affect mental health.<br>*İş kaybetmek ruh sağlığını etkileyebilir.* | employment, work | |
 | ☐ | sag-0509 | **city** | noun · temel | şehir, kent | city centre — şehir merkezi<br>large cities — büyük şehirler | Air quality is often poor in a large city.<br>*Büyük bir şehirde hava kalitesi çoğu zaman kötüdür.* | town | |
 | ☐ | sag-0510 | **village** | noun · temel | köy | a small village — küçük bir köy<br>village clinic — köy sağlık ocağı | The nearest hospital is fifty kilometres from the village.<br>*En yakın hastane köye elli kilometre uzaklıkta.* |  | |
@@ -43,27 +43,27 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0534 | **inequality** | noun · akademik | eşitsizlik | health inequality — sağlıkta eşitsizlik<br>reduce inequality — eşitsizliği azaltmak | Health inequality between rich and poor areas is growing.<br>*Zengin ve yoksul bölgeler arasındaki sağlık eşitsizliği büyüyor.* | disparity | |
 | ☐ | sag-0535 | **disparity** | noun · akademik | fark, eşitsizlik | a disparity between — ...arasındaki fark<br>regional disparities — bölgesel farklar | There is a large disparity in life expectancy between regions.<br>*Bölgeler arasında beklenen yaşam süresinde büyük bir fark var.* | gap, inequality | |
 | ☐ | sag-0536 | **affordable** | adjective · akademik | uygun fiyatlı, karşılanabilir | affordable care — karşılanabilir sağlık hizmeti<br>affordable medicines — uygun fiyatlı ilaçlar | Many families cannot find affordable health care.<br>*Birçok aile karşılayabileceği bir sağlık hizmeti bulamıyor.* | inexpensive, reasonable | |
-| ☐ | sag-0537 | **rural** | adjective · akademik | kırsal | rural areas — kırsal bölgeler<br>rural population — kırsal nüfus | Doctors are scarce in rural areas.<br>*Kırsal bölgelerde doktor az.* | country | |
-| ☐ | sag-0538 | **urban** | adjective · akademik | kentsel | urban areas — kentsel alanlar<br>urban population — kent nüfusu | Urban air pollution is a major health risk.<br>*Kentsel hava kirliliği önemli bir sağlık riskidir.* | city | |
+| ☐ | sag-0537 | **rural** | adjective · akademik | kırsal | rural areas — kırsal bölgeler<br>rural population — kırsal nüfus | Doctors are scarce in rural areas.<br>*Kırsal bölgelerde doktor sayısı yetersizdir.* |  | |
+| ☐ | sag-0538 | **urban** | adjective · akademik | kentsel | urban areas — kentsel alanlar<br>urban population — kent nüfusu | Urban air pollution is a major health risk.<br>*Kentsel hava kirliliği önemli bir sağlık riskidir.* |  | |
 | ☐ | sag-0539 | **stigma** | noun · akademik | damgalama, toplumsal önyargı | stigma of mental illness — ruhsal hastalığa yönelik damgalama<br>reduce stigma — damgalamayı azaltmak | The stigma of mental illness prevents people from seeking help.<br>*Ruhsal hastalığa yönelik damgalama insanların yardım aramasını engeller.* | shame, disgrace | |
-| ☐ | sag-0540 | **isolation** | noun · akademik | yalnızlık, yalıtım | social isolation — toplumsal yalnızlık<br>in isolation — yalıtılmış halde | Social isolation is as harmful as smoking.<br>*Toplumsal yalnızlık sigara içmek kadar zararlıdır.* | loneliness, seclusion | |
+| ☐ | sag-0540 | **isolation** | noun · akademik | yalnızlık, yalıtım | social isolation — toplumsal yalnızlık<br>in isolation — yalıtılmış halde | Some studies suggest that social isolation is as harmful as smoking.<br>*Bazı araştırmalar toplumsal yalnızlığın sigara içmek kadar zararlı olduğunu düşündürmektedir.* | loneliness, seclusion | |
 | ☐ | sag-0541 | **seek** | verb · akademik | aramak, başvurmak | seek help — yardım aramak<br>seek medical advice — tıbbi yardıma başvurmak | Seek medical advice if the symptoms continue.<br>*Belirtiler sürerse tıbbi yardıma başvurun.* | look for, pursue | |
 | ☐ | sag-0542 | **reluctant** | adjective · akademik | isteksiz, gönülsüz | reluctant to — ...mekte isteksiz<br>reluctant patients — isteksiz hastalar | Men are often reluctant to see a doctor.<br>*Erkekler çoğu zaman doktora gitmekte isteksizdir.* | unwilling, hesitant | |
-| ☐ | sag-0543 | **discourage** | verb · akademik | caydırmak, vazgeçirmek | discourage from — ...den caydırmak<br>discourage smoking — sigarayı caydırmak | High taxes discourage people from smoking.<br>*Yüksek vergiler insanları sigaradan caydırır.* | deter, dissuade | |
+| ☐ | sag-0543 | **discourage** | verb · akademik | caydırmak, vazgeçirmek | discourage from — ...den caydırmak<br>discourage smoking — sigara içmeyi caydırmak | High taxes discourage people from smoking.<br>*Yüksek vergiler insanları sigaradan caydırır.* | deter, dissuade | |
 | ☐ | sag-0544 | **encourage** | verb · akademik | teşvik etmek, cesaretlendirmek | encourage someone to — birini ...meye teşvik etmek<br>strongly encourage — şiddetle teşvik etmek | Doctors encourage patients to stay active.<br>*Doktorlar hastaları hareketli kalmaya teşvik eder.* | promote, motivate | |
 | ☐ | sag-0545 | **consequence** | noun · akademik | sonuç, etki | as a consequence — bunun sonucunda<br>serious consequences — ciddi sonuçlar | Poor sleep has serious consequences for health.<br>*Kötü uykunun sağlık açısından ciddi sonuçları vardır.* | result, effect | |
 | ☐ | sag-0546 | **adhere** | verb · akademik | uymak, bağlı kalmak | adhere to — ...e uymak<br>adhere to treatment — tedaviye uymak | Patients who adhere to their treatment recover faster.<br>*Tedavilerine uyan hastalar daha hızlı iyileşir.* | follow, comply | |
 | ☐ | sag-0547 | **monitor** | verb · akademik | izlemek, takip etmek | monitor closely — yakından izlemek<br>monitor blood pressure — tansiyonu takip etmek | Nurses monitor the patient's heart rate.<br>*Hemşireler hastanın kalp atış hızını izler.* | track, observe | |
 | ☐ | sag-0548 | **adjust** | verb · akademik | ayarlamak, uyum sağlamak | adjust the dose — dozu ayarlamak<br>adjust to — ...e uyum sağlamak | The doctor adjusted the dose of insulin.<br>*Doktor insülin dozunu ayarladı.* | modify, adapt | |
-| ☐ | sag-0549 | **imbalance** | noun · akademik | dengesizlik | hormonal imbalance — hormon dengesizliği<br>an imbalance between — ...arasındaki dengesizlik | A chemical imbalance in the brain may cause depression.<br>*Beyindeki kimyasal bir dengesizlik depresyona yol açabilir.* |  | |
+| ☐ | sag-0549 | **imbalance** | noun · akademik | dengesizlik | hormonal imbalance — hormon dengesizliği<br>an imbalance between — ...arasındaki dengesizlik | Severe vomiting can cause an imbalance of salts in the blood.<br>*Şiddetli kusma kandaki tuzlarda dengesizliğe yol açabilir.* |  | |
 | ☐ | sag-0550 | **excessive** | adjective · akademik | aşırı | excessive drinking — aşırı içki içme<br>excessive use — aşırı kullanım | Excessive use of painkillers can damage the kidneys.<br>*Ağrı kesicilerin aşırı kullanımı böbreklere zarar verebilir.* | too much, extreme | |
 | ☐ | sag-0551 | **insufficient** | adjective · akademik | yetersiz | insufficient evidence — yetersiz kanıt<br>insufficient sleep — yetersiz uyku | Insufficient sleep affects concentration.<br>*Yetersiz uyku dikkati etkiler.* | inadequate | |
-| ☐ | sag-0552 | **mild** | adjective · akademik | hafif | mild symptoms — hafif belirtiler<br>a mild case — hafif bir vaka | Most people with the virus have only mild symptoms.<br>*Virüslü kişilerin çoğunda yalnızca hafif belirtiler görülür.* | slight, moderate | |
-| ☐ | sag-0553 | **persistent** | adjective · akademik | sürekli, inatçı | persistent pain — geçmeyen ağrı<br>persistent cough — inatçı öksürük | Persistent back pain should be investigated.<br>*Geçmeyen bel ağrısı araştırılmalıdır.* | continuous, constant | |
+| ☐ | sag-0552 | **mild** | adjective · temel | hafif | mild symptoms — hafif belirtiler<br>a mild case — hafif bir vaka | Most people with the virus have only mild symptoms.<br>*Virüslü kişilerin çoğunda yalnızca hafif belirtiler görülür.* | slight | |
+| ☐ | sag-0553 | **persistent** | adjective · temel | sürekli, inatçı | persistent pain — geçmeyen ağrı<br>persistent cough — inatçı öksürük | Persistent back pain should be investigated.<br>*Geçmeyen bel ağrısı araştırılmalıdır.* | continuous, constant | |
 | ☐ | sag-0554 | **prone** | adjective · akademik | yatkın, eğilimli | prone to — ...e yatkın<br>injury-prone — sakatlığa yatkın | Older people are more prone to falls.<br>*Yaşlılar düşmeye daha yatkındır.* | susceptible, liable | |
 | ☐ | sag-0555 | **strain** | noun · akademik | zorlanma, gerilme | muscle strain — kas gerilmesi<br>put a strain on — ...e yük bindirmek | Obesity puts a strain on the joints.<br>*Obezite eklemlere yük bindirir.* | pressure, stress | |
 | ☐ | sag-0556 | **considerable** | adjective · akademik | kayda değer, hatırı sayılır | a considerable amount — kayda değer miktar<br>considerable risk — hatırı sayılır risk | The treatment caused considerable pain.<br>*Tedavi kayda değer ağrıya yol açtı.* | substantial, significant | |
-| ☐ | sag-0557 | **equivalent** | adjective · akademik | eşdeğer | equivalent to — ...e eşdeğer<br>roughly equivalent — aşağı yukarı eşdeğer | One glass of wine is equivalent to about 100 calories.<br>*Bir kadeh şarap yaklaşık 100 kaloriye eşdeğerdir.* | equal, comparable | |
+| ☐ | sag-0557 | **equivalent** | adjective · akademik | eşdeğer | equivalent to — ...e eşdeğer<br>roughly equivalent — aşağı yukarı eşdeğer | The two treatments have an equivalent effect on blood pressure.<br>*İki tedavinin kan basıncı üzerinde eşdeğer etkisi vardır.* | equal, comparable | |
 | ☐ | sag-0558 | **trend** | noun · akademik | eğilim, gidişat | a growing trend — artan bir eğilim<br>trend towards — ...e doğru eğilim | There is a worrying trend towards childhood obesity.<br>*Çocukluk çağı obezitesine doğru endişe verici bir eğilim var.* | tendency, pattern | |
 | ☐ | sag-0559 | **correlate** | verb · akademik | ilişkili olmak, bağıntılı olmak | correlate with — ...ile ilişkili olmak<br>closely correlated — yakından ilişkili | Income correlates with life expectancy.<br>*Gelir beklenen yaşam süresiyle ilişkilidir.* | relate, correspond | |
 | ☐ | sag-0560 | **socioeconomic** | adjective · akademik | sosyoekonomik | socioeconomic status — sosyoekonomik durum<br>socioeconomic factors — sosyoekonomik etkenler | Socioeconomic status affects access to health care.<br>*Sosyoekonomik durum sağlık hizmetine erişimi etkiler.* |  | |
@@ -83,15 +83,15 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sag-0574 | **hyperglycaemia** | noun · alan | kan şekeri yüksekliği, hiperglisemi | persistent hyperglycaemia — sürekli hiperglisemi<br>symptoms of hyperglycaemia — hiperglisemi belirtileri | Thirst is a common sign of hyperglycaemia.<br>*Susama kan şekeri yüksekliğinin yaygın bir belirtisidir.* |  | |
 | ☐ | sag-0575 | **injection** | noun · alan | iğne, enjeksiyon | give an injection — iğne yapmak<br>insulin injection — insülin iğnesi | She needs an insulin injection before every meal.<br>*Her öğünden önce insülin iğnesi olması gerekiyor.* | shot | |
 | ☐ | sag-0576 | **syringe** | noun · alan | şırınga | disposable syringe — tek kullanımlık şırınga<br>fill a syringe — şırınga doldurmak | Each syringe should be used only once.<br>*Her şırınga yalnızca bir kez kullanılmalıdır.* |  | |
-| ☐ | sag-0577 | **pancreas** | noun · alan | pankreas | cancer of the pancreas — pankreas kanseri<br>the pancreas produces — pankreas üretir | In type 1 diabetes, the pancreas produces no insulin.<br>*Tip 1 diyabette pankreas hiç insülin üretmez.* |  | |
-| ☐ | sag-0578 | **diabetic** | adjective · alan | diyabetik, şeker hastası | diabetic patients — diyabet hastaları<br>diabetic foot — diyabetik ayak | Diabetic patients should check their feet every day.<br>*Diyabet hastaları ayaklarını her gün kontrol etmelidir.* |  | |
+| ☐ | sag-0577 | **pancreas** | noun · alan | pankreas | cancer of the pancreas — pankreas kanseri<br>the pancreas produces — pankreas üretir | In type 1 diabetes, the pancreas produces little or no insulin.<br>*Tip 1 diyabette pankreas çok az insülin üretir veya hiç üretmez.* |  | |
+| ☐ | sag-0578 | **diabetic** | adjective · alan | diyabetik, (isim) diyabet hastası | diabetic patients — diyabet hastaları<br>diabetic foot — diyabetik ayak | Diabetic patients should check their feet every day.<br>*Diyabet hastaları ayaklarını her gün kontrol etmelidir.* |  | |
 | ☐ | sag-0579 | **hormonal** | adjective · alan | hormonal | hormonal changes — hormonal değişiklikler<br>hormonal treatment — hormon tedavisi | Hormonal changes during pregnancy can affect mood.<br>*Gebelikteki hormonal değişiklikler ruh halini etkileyebilir.* |  | |
 | ☐ | sag-0580 | **counselling** | noun · alan | danışmanlık, psikolojik danışmanlık | receive counselling — danışmanlık almak<br>counselling service — danışmanlık hizmeti | The university offers free counselling to students.<br>*Üniversite öğrencilere ücretsiz psikolojik danışmanlık sunuyor.* |  | |
 | ☐ | sag-0581 | **psychotherapy** | noun · alan | psikoterapi | undergo psychotherapy — psikoterapi görmek<br>short-term psychotherapy — kısa süreli psikoterapi | Psychotherapy is effective for many types of depression.<br>*Psikoterapi birçok depresyon türünde etkilidir.* | therapy | |
 | ☐ | sag-0582 | **psychologist** | noun · alan | psikolog | clinical psychologist — klinik psikolog<br>see a psychologist — psikoloğa görünmek | A psychologist helped her cope with her fears.<br>*Bir psikolog korkularıyla başa çıkmasına yardım etti.* |  | |
 | ☐ | sag-0583 | **spine** | noun · alan | omurga, belkemiği | the lower spine — omurganın alt kısmı<br>curvature of the spine — omurga eğriliği | The spine protects the spinal cord.<br>*Omurga omuriliği korur.* | backbone | |
 | ☐ | sag-0584 | **vertebra** | noun · alan | omur | a fractured vertebra — kırık omur<br>cervical vertebra — boyun omuru | Osteoporosis can cause a vertebra to collapse.<br>*Kemik erimesi bir omurun çökmesine yol açabilir.* |  | |
-| ☐ | sag-0585 | **disc** | noun · alan | disk, omurlar arası disk | slipped disc — bel fıtığı<br>disc problems — disk sorunları | A slipped disc can press on a nerve.<br>*Bel fıtığı bir sinire baskı yapabilir.* |  | |
+| ☐ | sag-0585 | **disc** | noun · alan | disk, omurlar arası disk | slipped disc — disk kayması, fıtık<br>disc problems — disk sorunları | A slipped disc can press on a nerve.<br>*Disk kayması bir sinire baskı yapabilir.* |  | |
 | ☐ | sag-0586 | **sciatica** | noun · alan | siyatik | suffer from sciatica — siyatiği olmak<br>sciatica pain — siyatik ağrısı | Sciatica causes pain that runs down the leg.<br>*Siyatik bacağa doğru yayılan bir ağrıya yol açar.* |  | |
 | ☐ | sag-0587 | **posture** | noun · alan | duruş | good posture — doğru duruş<br>poor posture — kötü duruş | Poor posture can lead to back pain.<br>*Kötü duruş bel ağrısına yol açabilir.* | stance | |
 | ☐ | sag-0588 | **orthopaedic** | adjective · alan | ortopedik | orthopaedic surgeon — ortopedi cerrahı<br>orthopaedic surgery — ortopedik cerrahi | He was referred to an orthopaedic surgeon.<br>*Bir ortopedi cerrahına yönlendirildi.* |  | |
@@ -124,79 +124,79 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p037-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why outdoor work should be banned
-- B) the health risks of extreme heat and how to avoid them ✅
-- C) why summer is the healthiest season
-- D) the treatment of heatstroke in hospital
-- E) how electrolytes are produced
+- A) the reasons why outdoor work should be banned in summer
+- B) the reasons why summer is the healthiest season of the year
+- C) the way the body produces electrolytes when it sweats
+- D) the health risks of extreme heat and how to avoid them ✅
+- E) the treatment of heatstroke in hospital emergency units
 
 Açıklama: Metin aşırı sıcağın sağlık risklerini ve bunlardan korunma yollarını anlatır.
 
 **☐ sag-p037-q2 (cikarim)** It can be inferred from the passage that drinking enough water on hot days ___.
 
-- A) is not necessary in the shade
-- B) is only important for young people
-- C) can help to prevent dizziness and fainting ✅
-- D) causes heatstroke
-- E) makes people sweat less
+- A) can help to prevent dizziness and fainting ✅
+- B) is important mainly for young children
+- C) can itself cause heatstroke in some people
+- D) is unnecessary for people who stay in the shade
+- E) makes people sweat less during the day
 
 Açıklama: Susuz kalma baş dönmesi ve bayılmaya yol açar; yeterli su içmek bunu önleyebilir.
 
 **☐ sag-p037-q3 (baglam)** The word 'prone' in the passage is closest in meaning to ___.
 
-- A) unaware
+- A) responsible
 - B) protected
-- C) responsible
-- D) likely to suffer ✅
-- E) opposed
+- C) opposed
+- D) unaware
+- E) likely to suffer ✅
 
 Açıklama: 'prone to these problems' bu sorunlara yatkın, yakalanmaya eğilimli demektir.
 
 ### ☐ sag-p038 · Managing diabetes day by day
 
-89 kelime · hedefler: diabetes (diabetes), pancreas (pancreas), insulin (insulin), injection (injection), monitor (monitor), glucose (glucose), needle (needle), skip (skip), hypoglycaemia (hypoglycaemia), persistent (persistent), hyperglycaemia (hyperglycaemia), Diabetic (diabetic), adjust (adjust), adhere (adhere), consequences (consequence)
+100 kelime · hedefler: diabetes (diabetes), pancreas (pancreas), insulin (insulin), injection (injection), monitor (monitor), glucose (glucose), needle (needle), skip (skip), hypoglycaemia (hypoglycaemia), hyperglycaemia (hyperglycaemia), Diabetic (diabetic), adjust (adjust), adhere (adhere), consequences (consequence), foot (foot)
 
 | Cümle | Çeviri |
 | --- | --- |
-| In type 1 diabetes, the pancreas stops producing insulin, so patients must replace it by injection several times a day. | Tip 1 diyabette pankreas insülin üretmeyi bırakır; bu yüzden hastalar onu günde birkaç kez iğneyle yerine koymak zorundadır. |
+| In type 1 diabetes, the pancreas produces little or no insulin, so patients must replace it by injection several times a day. | Tip 1 diyabette pankreas çok az insülin üretir ya da hiç üretmez; bu yüzden hastalar eksik insülini günde birkaç kez iğneyle yerine koymak zorundadır. |
 | They also monitor their glucose levels, often with a small needle that takes a drop of blood from a finger. | Ayrıca glikoz düzeylerini genellikle parmaktan bir damla kan alan küçük bir iğneyle izlerler. |
 | If they skip a meal after an injection, hypoglycaemia may occur, causing sweating and confusion. | İğneden sonra bir öğünü atlarlarsa hipoglisemi gelişebilir ve terleme ile bilinç bulanıklığına yol açabilir. |
-| On the other hand, persistent hyperglycaemia damages the eyes, kidneys and nerves over many years. | Öte yandan sürekli hiperglisemi yıllar içinde gözlere, böbreklere ve sinirlere zarar verir. |
+| On the other hand, persistent hyperglycaemia damages the eyes, kidneys and nerves over many years, so patients are taught to check each foot daily. | Öte yandan sürekli hiperglisemi yıllar içinde gözlere, böbreklere ve sinirlere zarar verir; bu yüzden hastalara her gün iki ayağını da kontrol etmeleri öğretilir. |
 | Diabetic patients therefore learn to adjust their dose, and those who adhere to their plan avoid most serious consequences. | Bu nedenle diyabet hastaları dozlarını ayarlamayı öğrenir ve planlarına uyanlar ciddi sonuçların çoğundan kaçınır. |
 
 **☐ sag-p038-q1 (anaFikir)** The passage mainly explains ___.
 
-- A) why injections are dangerous
+- A) how the pancreas can be transplanted to cure type 1 diabetes
 - B) how people with type 1 diabetes control their blood sugar every day ✅
-- C) how the pancreas is transplanted
-- D) why diabetes can be cured with diet alone
-- E) the causes of type 2 diabetes
+- C) why type 1 diabetes can be controlled with diet alone
+- D) why insulin injections are dangerous for people with type 1 diabetes
+- E) the main causes of type 2 diabetes and how it can be prevented
 
 Açıklama: Metin tip 1 diyabet hastalarının kan şekerini her gün nasıl kontrol ettiğini açıklar.
 
 **☐ sag-p038-q2 (cikarim)** It can be inferred from the passage that both very low and very high blood sugar ___.
 
-- A) are caused only by skipping meals
-- B) can be ignored
-- C) can be harmful to patients ✅
-- D) never occur in type 1 diabetes
-- E) are signs of good control
+- A) are caused only by skipped meals
+- B) are signs of good daily control
+- C) never occur in type 1 diabetes
+- D) can be safely ignored by patients
+- E) can be harmful to patients ✅
 
 Açıklama: Hipoglisemi bilinç bulanıklığına, hiperglisemi organ hasarına yol açar; ikisi de zararlıdır.
 
 **☐ sag-p038-q3 (baglam)** The word 'adhere to' in the passage is closest in meaning to ___.
 
-- A) follow ✅
-- B) forget
-- C) change
-- D) criticise
+- A) forget
+- B) criticise
+- C) follow ✅
+- D) change
 - E) avoid
 
 Açıklama: 'those who adhere to their plan' planlarına uyanlar demektir.
 
 ### ☐ sag-p039 · Breaking the silence around mental illness
 
-85 kelime · hedefler: stigma (stigma), barrier (barrier), shame (shame), afraid (afraid), reluctant (reluctant), seek (seek), friends (friend), isolation (isolation), lonely (lonely), talk (talk), encourage (encourage), counselling (counselling), psychologist (psychologist), psychotherapy (psychotherapy), support (support)
+85 kelime · hedefler: stigma (stigma), barrier (barrier), shame (shame), afraid (afraid), reluctant (reluctant), seek (seek), friends (friend), isolation (isolation), lonely (lonely), talk (talk), encourage (encourage), counselling (counselling), psychologist (psychologist), psychotherapy (psychotherapy), support (support), mental (mental)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -208,31 +208,31 @@ Açıklama: 'those who adhere to their plan' planlarına uyanlar demektir.
 
 **☐ sag-p039-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Mental illness is rare among young people.
-- B) Psychologists only work in hospitals.
-- C) Stigma stops many people from getting help for mental illness, but support is available. ✅
-- D) Isolation helps people recover faster.
-- E) Talking about problems makes mental illness worse.
+- A) Isolation from friends and family helps people recover more quickly.
+- B) Stigma stops many people seeking help for mental illness, but support exists. ✅
+- C) Mental illness is now rare because schools offer counselling services.
+- D) Psychologists work only in hospitals, so most people cannot reach them.
+- E) Talking openly about mental illness usually makes the problem worse.
 
 Açıklama: Metin damgalamanın insanları yardım almaktan alıkoyduğunu ve desteğin mevcut olduğunu anlatır.
 
 **☐ sag-p039-q2 (cikarim)** It can be inferred from the passage that reducing stigma ___.
 
-- A) has no effect on recovery
-- B) is impossible in schools
-- C) would increase loneliness
-- D) would make counselling unnecessary
-- E) would make more people willing to seek treatment ✅
+- A) would make people feel more isolated and lonely
+- B) is impossible to achieve in schools and workplaces
+- C) would make more people willing to seek treatment ✅
+- D) would make counselling services unnecessary
+- E) would have no effect on how people recover
 
 Açıklama: Utanç ve yargılanma korkusu insanları yardım aramaktan alıkoyar; damgalama azalırsa daha çok kişi tedaviye başvurur.
 
 **☐ sag-p039-q3 (baglam)** The word 'reluctant' in the passage is closest in meaning to ___.
 
-- A) unwilling ✅
+- A) eager
 - B) able
-- C) afraid of others
+- C) unwilling ✅
 - D) lucky
-- E) eager
+- E) afraid of others
 
 Açıklama: 'reluctant to seek help' yardım aramakta isteksiz demektir.
 
@@ -250,42 +250,42 @@ Açıklama: 'reluctant to seek help' yardım aramakta isteksiz demektir.
 
 **☐ sag-p040-q1 (anaFikir)** The passage is mainly concerned with ___.
 
-- A) the cost of building hospitals in villages
-- B) why cities are unhealthy places to live
-- C) how specialists are trained
-- D) why rich people smoke more
-- E) the link between wealth, place of residence and health ✅
+- A) the link between wealth, place of residence and health ✅
+- B) the way medical specialists are trained in cities
+- C) the reasons why rich people smoke more than the poor
+- D) the reasons why cities are unhealthy places to live
+- E) the cost of building new hospitals in rural villages
 
 Açıklama: Metin gelir, yaşanılan yer ve sağlık arasındaki bağlantıyı anlatır.
 
 **☐ sag-p040-q2 (cikarim)** It can be inferred from the passage that people living in remote villages ___.
 
-- A) have higher incomes
-- B) do not need hospitals
-- C) may find it harder to get specialist care ✅
-- D) are healthier than people in cities
-- E) never suffer from chronic diseases
+- A) rarely need to go to hospital at all
+- B) may find it harder to get specialist care ✅
+- C) are generally healthier than people in cities
+- D) usually have higher incomes than city residents
+- E) seldom suffer from chronic diseases
 
 Açıklama: Köyler en yakın hastaneden saatlerce uzakta olabilir; uzman hizmetine erişim zordur.
 
 **☐ sag-p040-q3 (baglam)** The word 'disparity' in the passage is closest in meaning to ___.
 
-- A) increase
-- B) difference ✅
-- C) agreement
-- D) connection
-- E) similarity
+- A) connection
+- B) increase
+- C) difference ✅
+- D) similarity
+- E) agreement
 
 Açıklama: 'a considerable disparity between rural and urban areas' kırsal ve kentsel bölgeler arasındaki farkı anlatır.
 
 ### ☐ sag-p041 · Looking after your back
 
-100 kelime · hedefler: Back (back), spine (spine), vertebra (vertebra), disc (disc), posture (posture), heavy (heavy), strain (strain), sciatica (sciatica), leg (leg), bend (bend), lift (lift), carry (carry), ergonomic (ergonomic), Persistent (persistent), orthopaedic (orthopaedic)
+102 kelime · hedefler: Back (back), spine (spine), vertebra (vertebra), disc (disc), posture (posture), heavy (heavy), strain (strain), sciatica (sciatica), leg (leg), bend (bend), lift (lift), carry (carry), ergonomic (ergonomic), Persistent (persistent), orthopaedic (orthopaedic)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Back pain is one of the most common reasons people miss work. | Bel ağrısı insanların işe gidememesinin en yaygın nedenlerinden biridir. |
-| The spine is made up of 33 bones, each called a vertebra, with a soft disc between them that absorbs shocks. | Omurga her biri omur olarak adlandırılan 33 kemikten oluşur ve aralarında darbeleri emen yumuşak bir disk bulunur. |
+| The spine is made up of 33 bones, each called a vertebra, with a soft disc between most of them that absorbs shocks. | Omurga her biri omur olarak adlandırılan 33 kemikten oluşur ve çoğunun arasında darbeleri emen yumuşak bir disk bulunur. |
 | Poor posture, sitting for hours and lifting heavy objects all put a strain on these structures. | Kötü duruş, saatlerce oturmak ve ağır nesneler kaldırmak bu yapılara yük bindirir. |
 | If a disc presses on a nerve, the result may be sciatica, a sharp pain that runs down the leg. | Bir disk sinire baskı yaparsa sonuç, bacağa doğru yayılan keskin bir ağrı olan siyatik olabilir. |
 | To protect the back, people should bend their knees when they lift or carry something and use an ergonomic chair at work. | Belini korumak için insanlar bir şey kaldırırken ya da taşırken dizlerini bükmeli ve işte ergonomik bir sandalye kullanmalıdır. |
@@ -293,31 +293,31 @@ Açıklama: 'a considerable disparity between rural and urban areas' kırsal ve 
 
 **☐ sag-p041-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the causes of back pain and ways to prevent it ✅
-- B) why sciatica only affects the arms
-- C) the history of orthopaedic surgery
-- D) how to design an office
-- E) why the spine has 33 bones
+- A) the reasons why sciatica mainly affects the arms
+- B) the best way to design a comfortable office
+- C) the reasons why the human spine has 33 bones
+- D) the history of orthopaedic surgery on the spine
+- E) the causes of back pain and the ways to prevent it ✅
 
 Açıklama: Metin bel ağrısının nedenlerini ve önleme yollarını anlatır.
 
 **☐ sag-p041-q2 (cikarim)** It can be inferred from the passage that someone who bends from the waist to lift heavy boxes ___.
 
-- A) is improving their posture
-- B) does not need an ergonomic chair
+- A) is unlikely ever to develop sciatica
+- B) is improving the posture of the spine
 - C) is putting extra strain on the back ✅
-- D) will never develop sciatica
-- E) is using the correct technique
+- D) is using the technique the passage advises
+- E) does not need an ergonomic chair at work
 
 Açıklama: Ağır nesne kaldırırken diz bükmek önerilir; belden eğilmek omurgaya ek yük bindirir.
 
 **☐ sag-p041-q3 (baglam)** The word 'strain' in the passage is closest in meaning to ___.
 
-- A) rest
-- B) pressure ✅
+- A) shape
+- B) rest
 - C) support
 - D) balance
-- E) shape
+- E) pressure ✅
 
 Açıklama: 'put a strain on these structures' bu yapılara yük, baskı bindirmek demektir.
 
@@ -335,30 +335,30 @@ Açıklama: 'put a strain on these structures' bu yapılara yük, baskı bindirm
 
 **☐ sag-p042-q1 (anaFikir)** What is the main idea of the passage?
 
-- A) Every baby should be born by caesarean.
-- B) Ultrasound scans harm the foetus.
-- C) Hormonal changes during pregnancy are dangerous.
-- D) Regular care during pregnancy helps to find and manage problems early. ✅
-- E) Midwives cannot measure blood pressure.
+- A) Regular care during pregnancy helps to find and manage problems early. ✅
+- B) Ultrasound scans may harm the foetus if they are carried out too often.
+- C) Midwives cannot measure blood pressure, so an obstetrician is needed.
+- D) Hormonal changes during pregnancy are a sign of serious problems.
+- E) Most babies are now born by caesarean because it is the safest option.
 
 Açıklama: Metin gebelikte düzenli bakımın sorunları erken bulup yönetmeye yardım ettiğini anlatır.
 
 **☐ sag-p042-q2 (cikarim)** It can be inferred from the passage that a woman who skips her prenatal check-ups ___.
 
-- A) does not need an ultrasound
-- B) is protected from miscarriage
-- C) will have no hormonal changes
-- D) might not find out about gestational diabetes in time ✅
-- E) will certainly have a premature baby
+- A) will have fewer hormonal changes than other women
+- B) might not find out about gestational diabetes in time ✅
+- C) will certainly give birth to a premature baby
+- D) will not need an ultrasound scan later in pregnancy
+- E) is protected from miscarriage and heavy bleeding
 
 Açıklama: Gebelik diyabeti kontrollerde erken bulunur; kontrolleri atlayan biri bunu zamanında öğrenemeyebilir.
 
 **☐ sag-p042-q3 (baglam)** The word 'premature' in the passage is closest in meaning to ___.
 
-- A) born too early ✅
-- B) very large
+- A) very large
+- B) unhealthy
 - C) adopted
-- D) unhealthy
+- D) born too early ✅
 - E) late
 
 Açıklama: 'a premature baby' vaktinden önce, erken doğmuş bebek demektir.

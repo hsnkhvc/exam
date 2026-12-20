@@ -12,14 +12,14 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0027 | **process** | verb · akademik | işlemek | process information — bilgi işlemek<br>processed food — işlenmiş gıda | The brain processes visual information very quickly.<br>*Beyin görsel bilgiyi çok hızlı işler.* |  | |
 | ☐ | yds-0028 | **transfer** | verb · akademik | aktarmak, transfer etmek | transfer to — ...e aktarmak<br>transfer knowledge — bilgi aktarmak | Information is transferred from short-term to long-term memory.<br>*Bilgi kısa süreli bellekten uzun süreli belleğe aktarılır.* | move | |
 | ☐ | yds-0029 | **deprive** | verb · akademik | yoksun bırakmak | deprive of — ...den yoksun bırakmak<br>sleep-deprived — uykusuz kalmış | Prisoners were deprived of sleep.<br>*Mahkûmlar uykudan yoksun bırakıldı.* |  | |
-| ☐ | yds-0030 | **perform** | verb · akademik | performans göstermek, yerine getirmek | perform well — iyi performans göstermek<br>perform a task — bir görevi yerine getirmek | Students who sleep well perform better in exams.<br>*İyi uyuyan öğrenciler sınavlarda daha iyi performans gösterir.* |  | |
+| ☐ | yds-0030 | **perform** | verb · temel | performans göstermek, yerine getirmek | perform well — iyi performans göstermek<br>perform a task — bir görevi yerine getirmek | Students who sleep well perform better in exams.<br>*İyi uyuyan öğrenciler sınavlarda daha iyi performans gösterir.* |  | |
 | ☐ | yds-0031 | **considerably** | adverb · akademik | önemli ölçüde, epeyce | considerably higher — önemli ölçüde daha yüksek<br>vary considerably — epeyce değişmek | Prices have risen considerably.<br>*Fiyatlar önemli ölçüde arttı.* | significantly | |
-| ☐ | yds-0032 | **session** | noun · akademik | oturum, seans | a study session — bir çalışma oturumu<br>training session — eğitim seansı | Short study sessions are more effective than long ones.<br>*Kısa çalışma oturumları uzun olanlardan daha etkilidir.* |  | |
+| ☐ | yds-0032 | **session** | noun · temel | oturum, seans | a study session — bir çalışma oturumu<br>training session — eğitim seansı | Short study sessions are more effective than long ones.<br>*Kısa çalışma oturumları uzun olanlardan daha etkilidir.* |  | |
 | ☐ | yds-0033 | **retain** | verb · akademik | akılda tutmak, korumak | retain information — bilgiyi akılda tutmak<br>retain control — kontrolü korumak | Children retain new words more easily than adults.<br>*Çocuklar yeni kelimeleri yetişkinlerden daha kolay akılda tutar.* | keep | |
 | ☐ | yds-0034 | **implication** | noun · akademik | sonuç, çıkarım, anlam | implications for — ...açısından sonuçları<br>serious implications — ciddi sonuçlar | The findings have important implications for teachers.<br>*Bulguların öğretmenler açısından önemli sonuçları var.* |  | |
 | ☐ | yds-0035 | **night** | noun · temel | gece | at night — geceleyin<br>a good night's sleep — iyi bir gece uykusu | A good night's sleep improves concentration.<br>*İyi bir gece uykusu dikkati artırır.* |  | |
-| ☐ | yds-0036 | **cram** | verb · akademik | sınavdan önce yoğun çalışmak, tıkıştırmak | cram for an exam — sınava son dakika çalışmak<br>cram into — ...e tıkıştırmak | Many students cram the night before an exam.<br>*Birçok öğrenci sınavdan önceki gece yoğun çalışır.* |  | |
-| ☐ | yds-0037 | **counterproductive** | adjective · akademik | ters etki yapan | prove counterproductive — ters etki yapmak<br>a counterproductive policy — ters etki yaratan bir politika | Punishing children harshly can be counterproductive.<br>*Çocukları sert biçimde cezalandırmak ters etki yapabilir.* |  | |
+| ☐ | yds-0036 | **cram** | verb · alan | sınavdan önce yoğun çalışmak, tıkıştırmak | cram for an exam — sınava son dakika çalışmak<br>cram into — ...e tıkıştırmak | Many students cram the night before an exam.<br>*Birçok öğrenci sınavdan önceki gece yoğun çalışır.* |  | |
+| ☐ | yds-0037 | **counterproductive** | adjective · alan | ters etki yapan | prove counterproductive — ters etki yapmak<br>a counterproductive policy — ters etki yaratan bir politika | Punishing children harshly can be counterproductive.<br>*Çocukları sert biçimde cezalandırmak ters etki yapabilir.* |  | |
 | ☐ | yds-0038 | **stage** | verb · akademik | düzenlemek, sahnelemek | stage a protest — protesto düzenlemek<br>stage a comeback — geri dönüş yapmak | Workers staged a protest outside the factory.<br>*İşçiler fabrikanın önünde protesto düzenledi.* |  | |
 | ☐ | yds-0039 | **temperature** | noun · temel | sıcaklık | high temperatures — yüksek sıcaklıklar<br>room temperature — oda sıcaklığı | Temperatures can reach forty degrees in summer.<br>*Yazın sıcaklıklar kırk dereceye ulaşabilir.* |  | |
 | ☐ | yds-0040 | **surrounding** | adjective · akademik | çevredeki | the surrounding area — çevre bölge<br>surrounding countryside — çevredeki kırsal alan | The city is warmer than the surrounding countryside.<br>*Kent çevredeki kırsal alandan daha sıcaktır.* |  | |
@@ -34,7 +34,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0049 | **mitigate** | verb · akademik | hafifletmek, azaltmak | mitigate the effects — etkileri hafifletmek<br>mitigate risk — riski azaltmak | Trees can mitigate the effects of air pollution.<br>*Ağaçlar hava kirliliğinin etkilerini hafifletebilir.* | reduce, alleviate | |
 | ☐ | yds-0050 | **roof** | noun · temel | çatı | green roof — yeşil çatı<br>on the roof — çatıda | Solar panels were installed on the roof.<br>*Çatıya güneş panelleri kuruldu.* |  | |
 | ☐ | yds-0051 | **reflect** | verb · akademik | yansıtmak | reflect light — ışığı yansıtmak<br>reflect the view that — ...görüşünü yansıtmak | White surfaces reflect sunlight.<br>*Beyaz yüzeyler güneş ışığını yansıtır.* |  | |
-| ☐ | yds-0052 | **shade** | noun · akademik | gölge | in the shade — gölgede<br>provide shade — gölge sağlamak | The trees provide shade in summer.<br>*Ağaçlar yazın gölge sağlar.* |  | |
+| ☐ | yds-0052 | **shade** | noun · temel | gölge | in the shade — gölgede<br>provide shade — gölge sağlamak | The trees provide shade in summer.<br>*Ağaçlar yazın gölge sağlar.* |  | |
 | ☐ | yds-0053 | **vulnerable** | adjective · akademik | savunmasız, kırılgan | vulnerable to — ...e karşı savunmasız<br>the most vulnerable — en savunmasız olanlar | Babies are especially vulnerable to heat.<br>*Bebekler sıcağa karşı özellikle savunmasızdır.* |  | |
 | ☐ | yds-0054 | **pollinate** | verb · alan | tozlaştırmak | pollinate crops — ürünleri tozlaştırmak<br>pollinated by insects — böceklerce tozlaştırılan | Bees pollinate many fruit trees.<br>*Arılar birçok meyve ağacını tozlaştırır.* |  | |
 | ☐ | yds-0055 | **crop** | noun · temel | ürün, mahsul | food crops — gıda ürünleri<br>crop failure — ürün kaybı | Farmers grow a variety of crops.<br>*Çiftçiler çeşitli ürünler yetiştirir.* |  | |
@@ -47,61 +47,61 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0062 | **simultaneously** | adverb · akademik | aynı anda | occur simultaneously — aynı anda meydana gelmek<br>work simultaneously — aynı anda çalışmak | The two events happened simultaneously.<br>*İki olay aynı anda oldu.* |  | |
 | ☐ | yds-0063 | **yield** | noun · akademik | verim, ürün miktarı | crop yields — ürün verimi<br>high yield — yüksek verim | Better seeds have increased crop yields.<br>*Daha iyi tohumlar ürün verimini artırdı.* | output | |
 | ☐ | yds-0064 | **restrict** | verb · akademik | kısıtlamak | restrict the use of — ...in kullanımını kısıtlamak<br>restricted area — yasak bölge | Several countries have restricted the use of these chemicals.<br>*Birkaç ülke bu kimyasalların kullanımını kısıtladı.* | limit | |
-| ☐ | yds-0065 | **flower** | noun · temel | çiçek | wild flowers — kır çiçekleri<br>in flower — çiçek açmış | Bees collect nectar from flowers.<br>*Arılar çiçeklerden nektar toplar.* |  | |
+| ☐ | yds-0065 | **flower** | noun · temel | çiçek | wild flowers — kır çiçekleri<br>in flower — çiçek açmış | She picked some wild flowers in the meadow.<br>*Çayırdan birkaç kır çiçeği topladı.* |  | |
 | ☐ | yds-0066 | **margin** | noun · akademik | kenar, pay | field margins — tarla kenarları<br>a narrow margin — dar bir pay | Farmers plant wild flowers along the margins of fields.<br>*Çiftçiler tarla kenarlarına kır çiçekleri ekiyor.* |  | |
 | ☐ | yds-0067 | **plastic** | noun · temel | plastik | plastic bags — plastik poşetler<br>made of plastic — plastikten yapılmış | Plastic takes hundreds of years to break down.<br>*Plastiğin parçalanması yüzlerce yıl sürer.* |  | |
-| ☐ | yds-0068 | **recycle** | verb · akademik | geri dönüştürmek | recycle waste — atığı geri dönüştürmek<br>recycled paper — geri dönüştürülmüş kâğıt | Glass can be recycled many times.<br>*Cam defalarca geri dönüştürülebilir.* |  | |
+| ☐ | yds-0068 | **recycle** | verb · temel | geri dönüştürmek | recycle waste — atığı geri dönüştürmek<br>recycled paper — geri dönüştürülmüş kâğıt | Glass can be recycled many times.<br>*Cam defalarca geri dönüştürülebilir.* |  | |
 | ☐ | yds-0069 | **fraction** | noun · akademik | küçük bir bölüm, kesir | a small fraction of — ...in küçük bir bölümü<br>a fraction of the cost — maliyetin çok küçük bir kısmı | Only a fraction of the money reached the poor.<br>*Paranın yalnızca küçük bir kısmı yoksullara ulaştı.* | portion | |
 | ☐ | yds-0070 | **contaminate** | verb · akademik | kirletmek, bulaştırmak | contaminated water — kirlenmiş su<br>contaminate food — gıdaya bulaşmak | Chemicals from the factory contaminated the river.<br>*Fabrikadan gelen kimyasallar nehri kirletti.* | pollute | |
-| ☐ | yds-0071 | **sort** | verb · akademik | ayırmak, sınıflandırmak | sort waste — atıkları ayırmak<br>sort into — ...e ayırmak | Please sort your waste into paper, glass and plastic.<br>*Lütfen atıklarınızı kâğıt, cam ve plastik olarak ayırın.* |  | |
+| ☐ | yds-0071 | **sort** | verb · temel | ayırmak, sınıflandırmak | sort waste — atıkları ayırmak<br>sort into — ...e ayırmak | Please sort your waste into paper, glass and plastic.<br>*Lütfen atıklarınızı kâğıt, cam ve plastik olarak ayırın.* |  | |
 | ☐ | yds-0072 | **degrade** | verb · akademik | bozulmak, niteliğini yitirmek | degrade over time — zamanla bozulmak<br>environmentally degraded — çevresel olarak bozulmuş | Plastic degrades each time it is recycled.<br>*Plastik her geri dönüştürüldüğünde niteliğini yitirir.* |  | |
-| ☐ | yds-0073 | **landfill** | noun · akademik | çöp sahası | sent to landfill — çöp sahasına gönderilen<br>landfill sites — çöp depolama alanları | Most household waste still ends up in landfill.<br>*Evsel atıkların çoğu hâlâ çöp sahasında son buluyor.* |  | |
-| ☐ | yds-0074 | **incinerate** | verb · akademik | yakmak (atık) | incinerate waste — atık yakmak<br>be incinerated — yakılmak | Some cities incinerate their rubbish to produce energy.<br>*Bazı kentler enerji üretmek için çöplerini yakıyor.* | burn | |
+| ☐ | yds-0073 | **landfill** | noun · alan | çöp sahası | sent to landfill — çöp sahasına gönderilen<br>landfill sites — çöp depolama alanları | Most household waste still ends up in landfill.<br>*Evsel atıkların çoğu hâlâ çöp sahasında son buluyor.* |  | |
+| ☐ | yds-0074 | **incinerate** | verb · alan | yakmak (atık) | incinerate waste — atık yakmak<br>be incinerated — yakılmak | Some cities incinerate their rubbish to produce energy.<br>*Bazı kentler enerji üretmek için çöplerini yakıyor.* | burn | |
 | ☐ | yds-0075 | **ultimately** | adverb · akademik | sonuçta, nihayetinde | ultimately responsible — nihai olarak sorumlu<br>ultimately fail — sonunda başarısız olmak | Ultimately, the decision is yours.<br>*Sonuçta karar sizin.* | finally, eventually | |
 | ☐ | yds-0076 | **effective** | adjective · akademik | etkili | more effective — daha etkili<br>cost-effective — maliyet etkin | Prevention is more effective than cure.<br>*Önlemek tedavi etmekten daha etkilidir.* |  | |
-| ☐ | yds-0077 | **packaging** | noun · akademik | ambalaj | plastic packaging — plastik ambalaj<br>reduce packaging — ambalajı azaltmak | Supermarkets are trying to reduce packaging.<br>*Süpermarketler ambalajı azaltmaya çalışıyor.* |  | |
-| ☐ | yds-0078 | **reuse** | verb · akademik | yeniden kullanmak | reuse bottles — şişeleri yeniden kullanmak<br>reuse and recycle — yeniden kullanmak ve dönüştürmek | You can reuse glass jars for storage.<br>*Cam kavanozları saklama için yeniden kullanabilirsiniz.* |  | |
+| ☐ | yds-0077 | **packaging** | noun · temel | ambalaj | plastic packaging — plastik ambalaj<br>reduce packaging — ambalajı azaltmak | Supermarkets are trying to reduce packaging.<br>*Süpermarketler ambalajı azaltmaya çalışıyor.* |  | |
+| ☐ | yds-0078 | **reuse** | verb · temel | yeniden kullanmak | reuse bottles — şişeleri yeniden kullanmak<br>reuse and recycle — yeniden kullanmak ve dönüştürmek | You can reuse glass jars for storage.<br>*Cam kavanozları saklama için yeniden kullanabilirsiniz.* |  | |
 | ☐ | yds-0079 | **consumption** | noun · akademik | tüketim | energy consumption — enerji tüketimi<br>reduce consumption — tüketimi azaltmak | Water consumption increases in summer.<br>*Su tüketimi yazın artar.* |  | |
 | ☐ | yds-0080 | **bottle** | noun · temel | şişe | plastic bottle — plastik şişe<br>a bottle of water — bir şişe su | Millions of plastic bottles are sold every day.<br>*Her gün milyonlarca plastik şişe satılıyor.* |  | |
-| ☐ | yds-0081 | **translation** | noun · akademik | çeviri | machine translation — makine çevirisi<br>in translation — çeviride | The novel lost some of its humour in translation.<br>*Roman çeviride mizahının bir kısmını yitirdi.* |  | |
+| ☐ | yds-0081 | **translation** | noun · temel | çeviri | machine translation — makine çevirisi<br>in translation — çeviride | The novel lost some of its humour in translation.<br>*Roman çeviride mizahının bir kısmını yitirdi.* |  | |
 | ☐ | yds-0082 | **rely** | verb · akademik | güvenmek, dayanmak | rely on — ...e güvenmek<br>heavily rely — büyük ölçüde dayanmak | Many students rely on online dictionaries.<br>*Birçok öğrenci çevrimiçi sözlüklere güveniyor.* | depend | |
-| ☐ | yds-0083 | **rule** | noun · akademik | kural | grammar rules — dilbilgisi kuralları<br>follow the rules — kurallara uymak | Every language has its own grammar rules.<br>*Her dilin kendi dilbilgisi kuralları vardır.* |  | |
+| ☐ | yds-0083 | **rule** | noun · temel | kural | grammar rules — dilbilgisi kuralları<br>follow the rules — kurallara uymak | Every language has its own grammar rules.<br>*Her dilin kendi dilbilgisi kuralları vardır.* |  | |
 | ☐ | yds-0084 | **vast** | adjective · akademik | muazzam, çok geniş | vast amounts of — çok büyük miktarda<br>a vast area — çok geniş bir alan | The internet contains vast amounts of information.<br>*İnternet muazzam miktarda bilgi içerir.* | huge, enormous | |
-| ☐ | yds-0085 | **text** | noun · akademik | metin | a short text — kısa bir metin<br>text message — kısa mesaj | Read the text and answer the questions.<br>*Metni okuyup soruları yanıtlayın.* |  | |
+| ☐ | yds-0085 | **text** | noun · temel | metin | a short text — kısa bir metin<br>text message — kısa mesaj | Read the text and answer the questions.<br>*Metni okuyup soruları yanıtlayın.* |  | |
 | ☐ | yds-0086 | **fluent** | adjective · akademik | akıcı | fluent in — ...de akıcı<br>fluent English — akıcı İngilizce | She is fluent in three languages.<br>*Üç dili akıcı konuşuyor.* |  | |
 | ☐ | yds-0087 | **subtle** | adjective · akademik | ince, belli belirsiz | subtle differences — ince farklar<br>a subtle change — belli belirsiz bir değişiklik | There are subtle differences between the two words.<br>*İki kelime arasında ince farklar var.* |  | |
-| ☐ | yds-0088 | **nuance** | noun · akademik | nüans, ince ayrım | cultural nuances — kültürel nüanslar<br>nuance of meaning — anlam nüansı | A good translator understands cultural nuances.<br>*İyi bir çevirmen kültürel nüansları anlar.* | subtlety | |
+| ☐ | yds-0088 | **nuance** | noun · alan | nüans, ince ayrım | cultural nuances — kültürel nüanslar<br>nuance of meaning — anlam nüansı | A good translator understands cultural nuances.<br>*İyi bir çevirmen kültürel nüansları anlar.* | subtlety | |
 | ☐ | yds-0089 | **ambiguous** | adjective · akademik | belirsiz, çok anlamlı | an ambiguous sentence — çok anlamlı bir cümle<br>deliberately ambiguous — kasıtlı olarak belirsiz | The instructions were ambiguous.<br>*Talimatlar belirsizdi.* | unclear | |
 | ☐ | yds-0090 | **context** | noun · akademik | bağlam | in this context — bu bağlamda<br>out of context — bağlamından koparılmış | The meaning of a word depends on its context.<br>*Bir kelimenin anlamı bağlamına bağlıdır.* |  | |
 | ☐ | yds-0091 | **literal** | adjective · akademik | harfi harfine, gerçek (anlam) | literal meaning — gerçek anlam<br>a literal translation — harfi harfine çeviri | A literal translation often sounds strange.<br>*Harfi harfine bir çeviri çoğu zaman tuhaf durur.* |  | |
-| ☐ | yds-0092 | **idiom** | noun · akademik | deyim | an English idiom — bir İngilizce deyim<br>idioms and expressions — deyimler ve ifadeler | Idioms are difficult to translate.<br>*Deyimleri çevirmek zordur.* |  | |
+| ☐ | yds-0092 | **idiom** | noun · alan | deyim | an English idiom — bir İngilizce deyim<br>idioms and expressions — deyimler ve ifadeler | Idioms are difficult to translate.<br>*Deyimleri çevirmek zordur.* |  | |
 | ☐ | yds-0093 | **eliminate** | verb · akademik | ortadan kaldırmak, elemek | eliminate the need — ihtiyacı ortadan kaldırmak<br>eliminate errors — hataları gidermek | The new system eliminates the need for paper forms.<br>*Yeni sistem kâğıt formlara olan ihtiyacı ortadan kaldırıyor.* | remove | |
-| ☐ | yds-0094 | **replace** | verb · akademik | yerini almak | replace with — ...ile değiştirmek<br>be replaced by — ...in yerine geçmek | Computers will not completely replace teachers.<br>*Bilgisayarlar öğretmenlerin yerini tamamen almayacak.* |  | |
+| ☐ | yds-0094 | **replace** | verb · akademik | yerini almak | replace with — ...ile değiştirmek<br>be replaced by — yerini ...e bırakmak | Computers will not completely replace teachers.<br>*Bilgisayarlar öğretmenlerin yerini tamamen almayacak.* |  | |
 | ☐ | yds-0095 | **volcano** | noun · temel | yanardağ | active volcano — etkin yanardağ<br>volcano erupts — yanardağ püskürür | The volcano has been quiet for a century.<br>*Yanardağ bir yüzyıldır sessiz.* |  | |
 | ☐ | yds-0096 | **erupt** | verb · alan | püskürmek, patlak vermek | volcano erupts — yanardağ püskürür<br>violence erupted — şiddet patlak verdi | The volcano erupted without warning.<br>*Yanardağ uyarı vermeden püskürdü.* |  | |
 | ☐ | yds-0097 | **ash** | noun · temel | kül | volcanic ash — volkanik kül<br>cigarette ash — sigara külü | Ash covered the nearby villages.<br>*Kül yakındaki köyleri kapladı.* |  | |
 | ☐ | yds-0098 | **atmosphere** | noun · akademik | atmosfer, hava | the upper atmosphere — üst atmosfer<br>a friendly atmosphere — samimi bir hava | Carbon dioxide traps heat in the atmosphere.<br>*Karbondioksit ısıyı atmosferde hapseder.* |  | |
 | ☐ | yds-0099 | **particle** | noun · alan | parçacık | dust particles — toz parçacıkları<br>tiny particles — çok küçük parçacıklar | Tiny particles of dust float in the air.<br>*Havada küçük toz parçacıkları uçuşur.* |  | |
-| ☐ | yds-0100 | **block** | verb · akademik | engellemek, kapatmak | block sunlight — güneş ışığını engellemek<br>block the road — yolu kapatmak | Tall buildings block the sunlight.<br>*Yüksek binalar güneş ışığını engelliyor.* | obstruct | |
+| ☐ | yds-0100 | **block** | verb · temel | engellemek, kapatmak | block sunlight — güneş ışığını engellemek<br>block the road — yolu kapatmak | Tall buildings block the sunlight.<br>*Yüksek binalar güneş ışığını engelliyor.* | obstruct | |
 | ☐ | yds-0101 | **sunlight** | noun · temel | güneş ışığı | direct sunlight — doğrudan güneş ışığı<br>exposure to sunlight — güneş ışığına maruz kalma | Plants need sunlight to grow.<br>*Bitkilerin büyümek için güneş ışığına ihtiyacı vardır.* |  | |
 | ☐ | yds-0102 | **temporarily** | adverb · akademik | geçici olarak | temporarily closed — geçici olarak kapalı<br>temporarily unavailable — geçici olarak kullanılamaz | The museum is temporarily closed.<br>*Müze geçici olarak kapalı.* |  | |
-| ☐ | yds-0103 | **harvest** | noun · akademik | hasat | a poor harvest — kötü bir hasat<br>harvest time — hasat zamanı | A poor harvest led to food shortages.<br>*Kötü bir hasat gıda kıtlığına yol açtı.* |  | |
+| ☐ | yds-0103 | **harvest** | noun · temel | hasat | a poor harvest — kötü bir hasat<br>harvest time — hasat zamanı | A poor harvest led to food shortages.<br>*Kötü bir hasat gıda kıtlığına yol açtı.* |  | |
 | ☐ | yds-0104 | **fail** | verb · temel | başarısız olmak, tutmamak | crops fail — ürün tutmaz<br>fail to — ...yi başaramamak | The crops failed because of the drought.<br>*Kuraklık yüzünden ürün tutmadı.* |  | |
-| ☐ | yds-0105 | **famine** | noun · akademik | kıtlık | widespread famine — yaygın kıtlık<br>famine relief — kıtlık yardımı | Millions died in the famine.<br>*Kıtlıkta milyonlarca kişi öldü.* |  | |
-| ☐ | yds-0106 | **historical** | adjective · akademik | tarihsel, tarihî | historical records — tarihsel kayıtlar<br>historical evidence — tarihsel kanıt | Historical records describe a very cold summer.<br>*Tarihsel kayıtlar çok soğuk bir yazı anlatıyor.* |  | |
-| ☐ | yds-0107 | **record** | noun · akademik | kayıt | written records — yazılı kayıtlar<br>keep a record — kayıt tutmak | There are no written records from that period.<br>*O döneme ait yazılı kayıt yok.* |  | |
+| ☐ | yds-0105 | **famine** | noun · alan | kıtlık | widespread famine — yaygın kıtlık<br>famine relief — kıtlık yardımı | Millions died in the famine.<br>*Kıtlıkta milyonlarca kişi öldü.* |  | |
+| ☐ | yds-0106 | **historical** | adjective · temel | tarihsel, tarihî | historical records — tarihsel kayıtlar<br>historical evidence — tarihsel kanıt | Historical records describe a very cold summer.<br>*Tarihsel kayıtlar çok soğuk bir yazı anlatıyor.* |  | |
+| ☐ | yds-0107 | **record** | noun · temel | kayıt | written records — yazılı kayıtlar<br>keep a record — kayıt tutmak | There are no written records from that period.<br>*O döneme ait yazılı kayıt yok.* |  | |
 | ☐ | yds-0108 | **insight** | noun · akademik | kavrayış, içgörü | provide insight into — ...e ilişkin fikir vermek<br>valuable insights — değerli içgörüler | The study provides insight into how children learn.<br>*Çalışma çocukların nasıl öğrendiğine ilişkin fikir veriyor.* | understanding | |
-| ☐ | yds-0109 | **geoengineering** | noun · akademik | jeomühendislik | geoengineering proposals — jeomühendislik önerileri<br>solar geoengineering — güneş jeomühendisliği | Geoengineering is a controversial idea.<br>*Jeomühendislik tartışmalı bir fikir.* |  | |
-| ☐ | yds-0110 | **procrastinate** | verb · akademik | ertelemek, işi sürüncemede bırakmak | tend to procrastinate — erteleme eğiliminde olmak<br>stop procrastinating — ertelemeyi bırakmak | Many students procrastinate when a task seems difficult.<br>*Birçok öğrenci bir iş zor göründüğünde erteler.* | delay | |
+| ☐ | yds-0109 | **geoengineering** | noun · alan | jeomühendislik | geoengineering proposals — jeomühendislik önerileri<br>solar geoengineering — güneş jeomühendisliği | Geoengineering is a controversial idea.<br>*Jeomühendislik tartışmalı bir fikir.* |  | |
+| ☐ | yds-0110 | **procrastinate** | verb · alan | ertelemek, işi sürüncemede bırakmak | tend to procrastinate — erteleme eğiliminde olmak<br>stop procrastinating — ertelemeyi bırakmak | Many students procrastinate when a task seems difficult.<br>*Birçok öğrenci bir iş zor göründüğünde erteler.* | delay | |
 | ☐ | yds-0111 | **postpone** | verb · akademik | ertelemek | postpone a meeting — toplantıyı ertelemek<br>be postponed until — ...e kadar ertelenmek | The match was postponed because of rain.<br>*Maç yağmur nedeniyle ertelendi.* | delay, put off | |
-| ☐ | yds-0112 | **deadline** | noun · akademik | son teslim tarihi | meet a deadline — süreye yetişmek<br>a tight deadline — sıkışık bir teslim tarihi | The deadline for applications is next Friday.<br>*Başvurular için son tarih önümüzdeki cuma.* |  | |
-| ☐ | yds-0113 | **laziness** | noun · akademik | tembellik | sheer laziness — düpedüz tembellik<br>not laziness but fear — tembellik değil korku | His failure was due to laziness.<br>*Başarısızlığı tembellikten kaynaklanıyordu.* |  | |
+| ☐ | yds-0112 | **deadline** | noun · temel | son teslim tarihi | meet a deadline — süreye yetişmek<br>a tight deadline — sıkışık bir teslim tarihi | The deadline for applications is next Friday.<br>*Başvurular için son tarih önümüzdeki cuma.* |  | |
+| ☐ | yds-0113 | **laziness** | noun · temel | tembellik | sheer laziness — düpedüz tembellik<br>not laziness but fear — tembellik değil korku | His failure was due to laziness.<br>*Başarısızlığı tembellikten kaynaklanıyordu.* |  | |
 | ☐ | yds-0114 | **regulate** | verb · akademik | düzenlemek, denetlemek | regulate emotions — duyguları düzenlemek<br>strictly regulated — sıkı biçimde denetlenen | Children gradually learn to regulate their emotions.<br>*Çocuklar duygularını düzenlemeyi yavaş yavaş öğrenir.* | control | |
-| ☐ | yds-0115 | **unpleasant** | adjective · akademik | hoş olmayan, tatsız | an unpleasant task — tatsız bir iş<br>unpleasant feelings — hoş olmayan duygular | Cleaning is an unpleasant task for many people.<br>*Temizlik birçok kişi için tatsız bir iştir.* |  | |
-| ☐ | yds-0116 | **boredom** | noun · akademik | can sıkıntısı | out of boredom — can sıkıntısından<br>relieve boredom — can sıkıntısını gidermek | Many teenagers complain of boredom.<br>*Birçok genç can sıkıntısından yakınıyor.* |  | |
-| ☐ | yds-0117 | **anxiety** | noun · akademik | kaygı | exam anxiety — sınav kaygısı<br>cause anxiety — kaygıya neden olmak | Exam anxiety can affect performance.<br>*Sınav kaygısı performansı etkileyebilir.* | worry | |
-| ☐ | yds-0118 | **avoid** | verb · akademik | kaçınmak | avoid doing — yapmaktan kaçınmak<br>avoid mistakes — hatalardan kaçınmak | Try to avoid eating late at night.<br>*Gece geç saatte yemek yemekten kaçınmaya çalışın.* |  | |
-| ☐ | yds-0119 | **relief** | noun · akademik | rahatlama, ferahlama | a sense of relief — rahatlama duygusu<br>pain relief — ağrının dinmesi | She felt great relief when the exam was over.<br>*Sınav bitince büyük bir rahatlama hissetti.* |  | |
+| ☐ | yds-0115 | **unpleasant** | adjective · temel | hoş olmayan, tatsız | an unpleasant task — tatsız bir iş<br>unpleasant feelings — hoş olmayan duygular | Cleaning is an unpleasant task for many people.<br>*Temizlik birçok kişi için tatsız bir iştir.* |  | |
+| ☐ | yds-0116 | **boredom** | noun · temel | can sıkıntısı | out of boredom — can sıkıntısından<br>relieve boredom — can sıkıntısını gidermek | Many teenagers complain of boredom.<br>*Birçok genç can sıkıntısından yakınıyor.* |  | |
+| ☐ | yds-0117 | **anxiety** | noun · temel | kaygı | exam anxiety — sınav kaygısı<br>cause anxiety — kaygıya neden olmak | Exam anxiety can affect performance.<br>*Sınav kaygısı performansı etkileyebilir.* | worry | |
+| ☐ | yds-0118 | **avoid** | verb · temel | kaçınmak | avoid doing — yapmaktan kaçınmak<br>avoid mistakes — hatalardan kaçınmak | Try to avoid eating late at night.<br>*Gece geç saatte yemek yemekten kaçınmaya çalışın.* |  | |
+| ☐ | yds-0119 | **relief** | noun · temel | rahatlama, ferahlama | a sense of relief — rahatlama duygusu<br>pain relief — ağrının dinmesi | She felt great relief when the exam was over.<br>*Sınav bitince büyük bir rahatlama hissetti.* |  | |
 | ☐ | yds-0120 | **guilt** | noun · akademik | suçluluk | feelings of guilt — suçluluk duyguları<br>a sense of guilt — suçluluk duygusu | He was overcome by guilt.<br>*Suçluluk duygusuna kapıldı.* |  | |
 | ☐ | yds-0121 | **cycle** | noun · akademik | döngü | a vicious cycle — kısır döngü<br>break the cycle — döngüyü kırmak | Poverty and poor health form a vicious cycle.<br>*Yoksulluk ve kötü sağlık bir kısır döngü oluşturur.* |  | |
 | ☐ | yds-0122 | **manageable** | adjective · akademik | yönetilebilir, üstesinden gelinebilir | a manageable size — yönetilebilir bir boyut<br>manageable steps — üstesinden gelinebilir adımlar | Break the project into manageable parts.<br>*Projeyi yönetilebilir parçalara bölün.* |  | |
@@ -117,7 +117,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | yds-0132 | **anticipate** | verb · akademik | öngörmek, beklemek | anticipate problems — sorunları öngörmek<br>as anticipated — beklendiği gibi | We did not anticipate such a large demand.<br>*Bu kadar büyük bir talep öngörmedik.* | expect, foresee | |
 | ☐ | yds-0133 | **apparent** | adjective · akademik | belirgin, görünürdeki | for no apparent reason — görünür bir neden yokken<br>it became apparent that — ...olduğu anlaşıldı | It soon became apparent that the plan would fail.<br>*Planın başarısız olacağı kısa sürede anlaşıldı.* | evident, obvious | |
 | ☐ | yds-0134 | **arbitrary** | adjective · akademik | keyfî, gelişigüzel | an arbitrary decision — keyfî bir karar<br>arbitrary rules — gelişigüzel kurallar | The choice of date seems arbitrary.<br>*Tarih seçimi gelişigüzel görünüyor.* | random | |
-| ☐ | yds-0135 | **ascertain** | verb · akademik | saptamak, kesinleştirmek | ascertain the cause — nedeni saptamak<br>difficult to ascertain — saptaması zor | Police are trying to ascertain the cause of the fire.<br>*Polis yangının nedenini saptamaya çalışıyor.* | determine | |
+| ☐ | yds-0135 | **ascertain** | verb · alan | saptamak, kesinleştirmek | ascertain the cause — nedeni saptamak<br>difficult to ascertain — saptaması zor | Police are trying to ascertain the cause of the fire.<br>*Polis yangının nedenini saptamaya çalışıyor.* | determine | |
 | ☐ | yds-0136 | **attain** | verb · akademik | ulaşmak, elde etmek | attain a goal — bir hedefe ulaşmak<br>attain a level — bir düzeye erişmek | Few students attain such high scores.<br>*Çok az öğrenci bu kadar yüksek puanlara ulaşır.* | achieve, reach | |
 | ☐ | yds-0137 | **bias** | noun · akademik | önyargı, yanlılık | gender bias — cinsiyet yanlılığı<br>without bias — tarafsız biçimde | The study was criticised for its bias.<br>*Çalışma yanlılığı nedeniyle eleştirildi.* | prejudice | |
 | ☐ | yds-0138 | **cease** | verb · akademik | durmak, sona ermek | cease to exist — var olmaktan çıkmak<br>cease operations — faaliyetlerini durdurmak | The company ceased trading last year.<br>*Şirket geçen yıl faaliyetlerini durdurdu.* | stop | |
@@ -173,37 +173,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p003-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the role of sleep in forming long-term memories ✅
-- B) how to fall asleep quickly
-- C) the causes of poor health
-- D) why students should study at night
-- E) how exams are designed
+- A) the main causes of poor sleep among students
+- B) the role of sleep in forming long-term memories ✅
+- C) how deep sleep affects physical health
+- D) how exams are designed to test memory
+- E) why studying at night improves exam results
 
 Açıklama: Metin uykunun uzun süreli anıların oluşmasındaki rolünü anlatır.
 
 **☐ yds-p003-q2 (cikarim)** It can be inferred from the passage that a student who sleeps well after studying ___.
 
-- A) does not need to study again
-- B) will perform worse in tests
-- C) should avoid deep sleep
-- D) will forget most of the material
-- E) is likely to remember more of what was learned ✅
+- A) will probably perform worse in later tests
+- B) should try to avoid deep sleep that night
+- C) is likely to remember more of what was learned ✅
+- D) will forget most of the material by morning
+- E) will not need to review the material again
 
 Açıklama: Uyku bilgiyi uzun süreli belleğe aktarır; iyi uyuyan öğrenci daha fazlasını hatırlar.
 
 **☐ yds-p003-q3 (baglam)** The word 'retain' in the passage is closest in meaning to ___.
 
-- A) explain
-- B) write down
-- C) forget
-- D) repeat
-- E) keep in mind ✅
+- A) repeat
+- B) forget
+- C) keep in mind ✅
+- D) write down
+- E) explain
 
 Açıklama: 'retain what they have studied' çalıştıklarını akılda tutmak demektir.
 
 ### ☐ yds-p004 · Urban heat islands
 
-81 kelime · hedefler: surrounding (surrounding), phenomenon (phenomenon), heat island (heat island), Concrete (concrete), absorb (absorb), gradually (gradually), release (release), temperatures (temperature), intensify (intensify), heatwave (heatwave), poses (pose), vulnerable (vulnerable), mitigate (mitigate), shade (shade), reflect (reflect)
+81 kelime · hedefler: surrounding (surrounding), phenomenon (phenomenon), heat island (heat island), Concrete (concrete), absorb (absorb), gradually (gradually), release (release), temperatures (temperature), intensify (intensify), heatwave (heatwave), poses (pose), vulnerable (vulnerable), mitigate (mitigate), shade (shade), reflect (reflect), night (night)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -214,31 +214,31 @@ Açıklama: 'retain what they have studied' çalıştıklarını akılda tutmak 
 
 **☐ yds-p004-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why people prefer to live in the countryside
-- B) why cities are warmer than the countryside and how this can be reduced ✅
-- C) how to paint a roof
-- D) the history of concrete
-- E) why heatwaves are becoming rare
+- A) how dark roofs help cities to reflect sunlight and stay cooler at night
+- B) why people who live in the countryside suffer more during a heatwave
+- C) why cities are warmer than the countryside and how this can be reduced ✅
+- D) why concrete and roads lose their heat quickly once the sun goes down
+- E) why heatwaves have become less dangerous for the elderly in large cities
 
 Açıklama: Metin kentlerin neden kırsaldan daha sıcak olduğunu ve bunun nasıl azaltılabileceğini anlatır.
 
 **☐ yds-p004-q2 (cikarim)** It can be inferred from the passage that a city with many parks and trees ___.
 
-- A) needs darker roofs
-- B) is warmer at night
-- C) will absorb more heat
-- D) is likely to be cooler than one without them ✅
-- E) has more heatwaves
+- A) is likely to suffer from more heatwaves
+- B) is usually warmer at night than other cities
+- C) will need darker roofs to reflect sunlight
+- D) will absorb more heat during the day
+- E) is likely to be cooler than one without them ✅
 
 Açıklama: Ağaçlar gölge sağlar ve sorunu hafifletir; parkı çok olan kent daha serin olur.
 
 **☐ yds-p004-q3 (baglam)** The word 'mitigate' in the passage is closest in meaning to ___.
 
-- A) reduce ✅
-- B) describe
-- C) study
-- D) ignore
-- E) cause
+- A) describe
+- B) ignore
+- C) reduce ✅
+- D) cause
+- E) study
 
 Açıklama: 'mitigate the problem' sorunu hafifletmek, azaltmak demektir.
 
@@ -255,31 +255,31 @@ Açıklama: 'mitigate the problem' sorunu hafifletmek, azaltmak demektir.
 
 **☐ yds-p005-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why pesticides are always safe
-- B) why farmers dislike insects
-- C) how honey is produced
-- D) the life cycle of flowers
-- E) the reasons for the decline of bees and responses to it ✅
+- A) how the decline of bees has increased crop yields
+- B) how honey is produced by bees in wild flower meadows
+- C) why farmers prefer single crops to diverse meadows
+- D) the reasons for the decline of bees and responses to it ✅
+- E) why pesticides are safe for bees but not for other insects
 
 Açıklama: Metin arıların azalmasının nedenlerini ve buna verilen tepkileri anlatır.
 
 **☐ yds-p005-q2 (cikarim)** It can be inferred from the passage that the decline of bees ___.
 
-- A) has no effect on food production
-- B) has been completely stopped
-- C) is caused only by pesticides
-- D) is good for crop yields
-- E) cannot be explained by a single cause ✅
+- A) is caused only by the use of pesticides
+- B) has now been stopped in most countries
+- C) cannot be explained by a single cause ✅
+- D) has led to higher yields for most crops
+- E) has no effect on the production of food
 
 Açıklama: Birkaç etken aynı anda etkili; düşüş tek bir nedenle açıklanamaz.
 
 **☐ yds-p005-q3 (baglam)** The word 'simultaneously' in the passage is closest in meaning to ___.
 
-- A) at the same time ✅
-- B) in secret
-- C) rarely
-- D) slowly
-- E) one after another
+- A) in secret
+- B) one after another
+- C) slowly
+- D) at the same time ✅
+- E) rarely
 
 Açıklama: 'acting simultaneously' aynı anda etkili olan demektir.
 
@@ -297,37 +297,37 @@ Açıklama: 'acting simultaneously' aynı anda etkili olan demektir.
 
 **☐ yds-p006-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why landfill is the best option
-- B) how to sort food waste
-- C) the history of packaging
-- D) how plastic bottles are made
-- E) why recycling alone cannot solve the problem of plastic waste ✅
+- A) how plastic can be recycled an unlimited number of times
+- B) how households can sort food waste from plastic packaging
+- C) why reusable bottles create more waste than recycled ones
+- D) why recycling alone cannot solve the problem of plastic waste ✅
+- E) why landfill and incineration are the best options for plastic
 
 Açıklama: Metin geri dönüşümün tek başına plastik atık sorununu neden çözemeyeceğini anlatır.
 
 **☐ yds-p006-q2 (cikarim)** It can be inferred from the passage that the best way to deal with plastic waste is to ___.
 
-- A) produce less of it in the first place ✅
-- B) burn all of it
-- C) mix different materials
-- D) send more of it to landfill
-- E) recycle every item many times
+- A) burn all of it rather than recycle it
+- B) send more of it to landfill sites
+- C) recycle every item as many times as possible
+- D) mix different materials in each product
+- E) produce less of it in the first place ✅
 
 Açıklama: Uzmanlar tüketimi azaltmanın daha etkili olduğunu savunuyor; en iyi yol baştan daha az üretmektir.
 
 **☐ yds-p006-q3 (baglam)** The word 'fraction' in the passage is closest in meaning to ___.
 
-- A) copy
-- B) large amount
-- C) small part ✅
-- D) price
-- E) type
+- A) type
+- B) small part ✅
+- C) copy
+- D) large amount
+- E) price
 
 Açıklama: 'a small fraction' küçük bir bölüm demektir.
 
 ### ☐ yds-p007 · Can machines translate?
 
-91 kelime · hedefler: translation (translation), relied (rely), rules (rule), vast (vast), text (text), fluent (fluent), subtle (subtle), nuances (nuance), ambiguous (ambiguous), context (context), Idioms (idiom), literal (literal), eliminate (eliminate), replace (replace)
+91 kelime · hedefler: translation (translation), relied (rely), rules (rule), vast (vast), text (text), fluent (fluent), subtle (subtle), nuances (nuance), ambiguous (ambiguous), context (context), Idioms (idiom), literal (literal), eliminate (eliminate), replace (replace), However (however)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -339,31 +339,31 @@ Açıklama: 'a small fraction' küçük bir bölüm demektir.
 
 **☐ yds-p007-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of dictionaries
-- B) why idioms should be avoided
-- C) why human translators are no longer needed
-- D) how to learn grammar rules
-- E) the progress and remaining limitations of machine translation ✅
+- A) why idioms should be avoided by people who write for translation
+- B) the progress and remaining limitations of machine translation ✅
+- C) why human translators are no longer needed for most kinds of text
+- D) how early translation programs produced more fluent results
+- E) why modern programs still rely on grammar rules written by linguists
 
 Açıklama: Metin makine çevirisindeki ilerlemeyi ve kalan sınırlılıkları anlatır.
 
 **☐ yds-p007-q2 (cikarim)** It can be inferred from the passage that a text full of idioms ___.
 
-- A) is easy to translate literally
-- B) was used to train early programs
-- C) contains no ambiguity
-- D) is never translated by humans
+- A) is rarely translated by human translators
+- B) was used mainly to train early programs
+- C) contains almost no ambiguity of meaning
+- D) is easy to translate correctly word for word
 - E) is likely to be difficult for machine translation ✅
 
 Açıklama: Deyimler bilinen bir sorun; deyim dolu bir metin makine çevirisi için zordur.
 
 **☐ yds-p007-q3 (baglam)** The word 'ambiguous' in the passage is closest in meaning to ___.
 
-- A) very long
-- B) grammatically wrong
-- C) very simple
+- A) grammatically wrong
+- B) very simple
+- C) old-fashioned
 - D) having more than one meaning ✅
-- E) old-fashioned
+- E) very long
 
 Açıklama: 'a sentence is ambiguous' cümle birden fazla anlama gelebilir demektir.
 
@@ -381,30 +381,30 @@ Açıklama: 'a sentence is ambiguous' cümle birden fazla anlama gelebilir demek
 
 **☐ yds-p008-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why the Earth is getting colder
-- B) how to predict when a volcano will erupt
-- C) why famines are caused by farmers
-- D) the history of geoengineering
+- A) how geoengineering has already cooled the planet
+- B) why most famines in history were caused by farmers
+- C) how scientists predict when a volcano will erupt
+- D) why the Earth has been getting steadily colder
 - E) how large volcanic eruptions can affect the climate ✅
 
 Açıklama: Metin büyük yanardağ püskürmelerinin iklimi nasıl etkileyebileceğini anlatır.
 
 **☐ yds-p008-q2 (cikarim)** It can be inferred from the passage that the cooling caused by a volcanic eruption ___.
 
-- A) has never been recorded
+- A) causes global warming
 - B) does not last permanently ✅
-- C) is supported by all scientists as a solution
-- D) is the main cause of global warming
-- E) improves harvests
+- C) is a widely accepted solution
+- D) has never been recorded
+- E) usually improves harvests
 
 Açıklama: Gezegen geçici olarak soğur; etki kalıcı değildir.
 
 **☐ yds-p008-q3 (baglam)** The word 'temporarily' in the passage is closest in meaning to ___.
 
-- A) slightly
-- B) forever
-- C) quickly
-- D) dangerously
+- A) dangerously
+- B) quickly
+- C) forever
+- D) slightly
 - E) for a limited time ✅
 
 Açıklama: 'temporarily cool the planet' gezegeni bir süreliğine soğutmak demektir.
@@ -423,31 +423,31 @@ Açıklama: 'temporarily cool the planet' gezegeni bir süreliğine soğutmak de
 
 **☐ yds-p009-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the effects of phones on sleep
-- B) why people delay tasks and how they can stop ✅
-- C) how to set deadlines for others
-- D) why lazy people fail
-- E) why anxiety is useful
+- A) why anxiety helps people to complete tasks on time
+- B) how mobile phones affect the quality of sleep
+- C) why lazy people usually fail at work and school
+- D) why people delay tasks and how they can stop ✅
+- E) how managers set deadlines for their employees
 
 Açıklama: Metin insanların işleri neden ertelediğini ve bunu nasıl bırakabileceklerini anlatır.
 
 **☐ yds-p009-q2 (cikarim)** It can be inferred from the passage that procrastination provides ___.
 
-- A) short-term comfort but long-term stress ✅
-- B) better results in exams
-- C) no relief at all
-- D) less guilt over time
-- E) long-term happiness
+- A) less guilt as the deadline approaches
+- B) lasting happiness and less anxiety
+- C) better results in exams and tests
+- D) no relief from unpleasant feelings
+- E) short-term comfort but long-term stress ✅
 
 Açıklama: Anında rahatlama sağlar, sonra suçluluk ve stres artar; kısa vadeli rahatlık, uzun vadeli stres.
 
 **☐ yds-p009-q3 (baglam)** The word 'manageable' in the passage is closest in meaning to ___.
 
-- A) very difficult
-- B) possible to deal with ✅
+- A) boring
+- B) very difficult
 - C) unnecessary
-- D) expensive
-- E) boring
+- D) possible to deal with ✅
+- E) expensive
 
 Açıklama: 'manageable steps' üstesinden gelinebilir adımlar demektir.
 

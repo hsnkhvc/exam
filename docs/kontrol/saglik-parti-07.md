@@ -24,72 +24,72 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sag-p043-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why ice is the best treatment for injuries
-- B) why knives are dangerous at home
-- C) how hospitals train nurses
-- D) the long-term effects of burns
-- E) how to deal with common minor injuries ✅
+- A) how to deal with common minor injuries at home ✅
+- B) the long-term effects of burns on the skin
+- C) the way hospitals train nurses to treat wounds
+- D) the reasons why knives cause most accidents at home
+- E) the reasons why ice is the best treatment for a burn
 
 Açıklama: Metin evde sık görülen küçük yaralanmalara nasıl müdahale edileceğini anlatır.
 
 **☐ sag-p043-q2 (cikarim)** It can be inferred from the passage that putting ice on a burn ___.
 
-- A) is not recommended ✅
-- B) should be done by a nurse
-- C) stops the bleeding
-- D) is better than running water
-- E) heals it within a week
+- A) should be done by a nurse
+- B) heals it within a week
+- C) is better than running water
+- D) helps to stop the bleeding
+- E) is not recommended ✅
 
 Açıklama: Metin buzun cilde daha fazla zarar verebileceğini söyler; yani önerilmez.
 
 **☐ sag-p043-q3 (baglam)** The word 'heal' in the passage is closest in meaning to ___.
 
-- A) bleed
-- B) get worse
-- C) get better ✅
-- D) hurt
+- A) hurt
+- B) get better ✅
+- C) bleed
+- D) get worse
 - E) spread
 
 Açıklama: 'wounds heal' yaraların iyileşmesi, kapanması demektir.
 
 ### ☐ sag-p044 · Neck and shoulder pain at the desk
 
-89 kelime · hedefler: ache (ache), neck (neck), shoulder (shoulder), muscles (muscle), weak (weak), sore (sore), pain (pain), foot (foot), spinal (spinal), approach (approach), advice (advice), rest (rest), alleviate (alleviate)
+90 kelime · hedefler: ache (ache), neck (neck), shoulder (shoulder), muscles (muscle), weak (weak), sore (sore), pain (pain), hand (hand), spinal (spinal), approach (approach), advice (advice), rest (rest), alleviate (alleviate)
 
 | Cümle | Çeviri |
 | --- | --- |
 | Many office workers suffer from an ache in the neck or shoulder after long hours at a computer. | Pek çok ofis çalışanı bilgisayar başında geçen uzun saatlerin ardından boyun ya da omuz ağrısı çeker. |
 | Poor posture places constant strain on the muscles, which gradually become weak and sore. | Kötü duruş kaslara sürekli yük bindirir; kaslar zamanla zayıflar ve ağrır. |
-| In rare cases, the pain spreads down the arm or even reaches the foot, suggesting a spinal problem that needs medical attention. | Nadir durumlarda ağrı kola yayılır, hatta ayağa kadar ulaşır; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder. |
+| In rare cases, the pain spreads down the arm or causes numbness in the hand, suggesting a spinal problem that needs medical attention. | Nadir durumlarda ağrı kola yayılır ya da elde uyuşukluğa yol açar; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder. |
 | For most people, however, a simple combined approach works best. | Ancak çoğu insan için basit, birleşik bir yaklaşım en iyi sonucu verir. |
 | The advice of physiotherapists usually includes short periods of rest, regular stretching and a better chair, measures that often alleviate symptoms within a few weeks. | Fizyoterapistlerin tavsiyesi genellikle kısa dinlenme aralıklarını, düzenli esneme hareketlerini ve daha iyi bir sandalyeyi içerir; bu önlemler belirtileri çoğu zaman birkaç hafta içinde hafifletir. |
 
 **☐ sag-p044-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how physiotherapists are trained
-- B) surgery for spinal injuries
+- A) the use of surgery to treat serious injuries to the spine
+- B) the reasons why using a computer permanently damages the spine
 - C) desk-related neck and shoulder pain and how it can be managed ✅
-- D) why computers damage the spine
-- E) the advantages of office work
+- D) the way physiotherapists are trained to treat office workers
+- E) the health advantages of office work compared with manual work
 
 Açıklama: Metin masa başı çalışmaya bağlı boyun ve omuz ağrısını ve bununla nasıl başa çıkılacağını anlatır.
 
-**☐ sag-p044-q2 (cikarim)** According to the passage, pain that reaches the foot ___.
+**☐ sag-p044-q2 (cikarim)** According to the passage, pain that spreads down the arm or causes numbness in the hand ___.
 
-- A) may point to a more serious problem ✅
-- B) always disappears with rest
-- C) is completely harmless
-- D) is common among all office workers
-- E) is caused only by a poor chair
+- A) is caused only by a poor office chair
+- B) is completely harmless in most cases
+- C) always disappears after a short rest
+- D) may point to a more serious problem ✅
+- E) affects almost every office worker
 
-Açıklama: Ayağa ulaşan ağrı tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir.
+Açıklama: Kola yayılan ya da elde uyuşukluğa yol açan ağrı, tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir.
 
 **☐ sag-p044-q3 (baglam)** The word 'alleviate' in the passage is closest in meaning to ___.
 
-- A) relieve ✅
-- B) worsen
-- C) ignore
-- D) cause
+- A) worsen
+- B) relieve ✅
+- C) cause
+- D) ignore
 - E) diagnose
 
 Açıklama: 'alleviate symptoms' belirtileri hafifletmek demektir.
@@ -108,31 +108,31 @@ Açıklama: 'alleviate symptoms' belirtileri hafifletmek demektir.
 
 **☐ sag-p045-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how antibiotics were discovered
-- B) what sepsis is, who is at risk and how it is treated ✅
-- C) why babies rarely become ill
-- D) the history of scoring tools
-- E) why respiratory infections are rare
+- A) how antibiotics were discovered and first used in hospitals
+- B) why babies and older adults rarely develop serious infections
+- C) why sepsis follows only respiratory infections in adults
+- D) what sepsis is, who is at risk and how it is treated ✅
+- E) the history of the scoring tools used in hospital wards
 
 Açıklama: Metin sepsisin ne olduğunu, kimlerin risk altında olduğunu ve nasıl tedavi edildiğini anlatır.
 
 **☐ sag-p045-q2 (cikarim)** It can be inferred from the passage that clinical scoring tools are useful because ___.
 
-- A) they cure viral infections
-- B) sepsis has no symptoms
-- C) recognising sepsis early is important ✅
-- D) only babies develop sepsis
-- E) they replace antibiotics
+- A) only babies are at risk of developing sepsis
+- B) they can cure viral infections directly
+- C) they make antibiotic treatment unnecessary
+- D) sepsis usually develops without any symptoms
+- E) recognising sepsis early is important ✅
 
 Açıklama: Araçlar ağır vakaları erken fark etmek için kullanılır; demek ki erken tanı önemlidir.
 
 **☐ sag-p045-q3 (baglam)** The word 'susceptible' in the passage is closest in meaning to ___.
 
-- A) resistant
-- B) indifferent
-- C) unaware
-- D) vulnerable ✅
-- E) immune
+- A) vulnerable ✅
+- B) immune
+- C) resistant
+- D) unaware
+- E) indifferent
 
 Açıklama: 'especially susceptible' hastalığa özellikle yatkın, savunmasız demektir.
 
@@ -150,114 +150,114 @@ Açıklama: 'especially susceptible' hastalığa özellikle yatkın, savunmasız
 
 **☐ sag-p046-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the benefits of skipping meals
-- B) why people sweat more in winter
-- C) why sports drinks are unhealthy
-- D) how bacteria are studied in laboratories
-- E) how hot weather affects drinking, eating and food safety ✅
+- A) the way bacteria in dirty water are studied in laboratories
+- B) how hot weather affects drinking, eating and food safety ✅
+- C) the reasons why people sweat more in winter than in summer
+- D) the reasons why sports drinks are unhealthy for most people
+- E) the health benefits of skipping meals on hot summer days
 
 Açıklama: Metin sıcak havanın su içme, beslenme ve gıda güvenliği üzerindeki etkilerini anlatır.
 
 **☐ sag-p046-q2 (cikarim)** It can be inferred from the passage that waiting until you feel thirsty ___.
 
-- A) prevents diarrhoea
-- B) speeds up metabolism
-- C) is the best way to stay healthy
-- D) may be too late to avoid dehydration ✅
-- E) keeps food cool
+- A) is the best way to stay healthy in summer
+- B) keeps the salts in the blood balanced
+- C) may be too late to avoid dehydration ✅
+- D) speeds up the body's metabolism
+- E) helps to prevent diarrhoea in the heat
 
 Açıklama: Metin susamadan önce su içilmesini önerir; susamayı beklemek geç kalmak olabilir.
 
 **☐ sag-p046-q3 (baglam)** The word 'insufficient' in the passage is closest in meaning to ___.
 
-- A) not enough ✅
-- B) excessive
-- C) healthy
+- A) excessive
+- B) healthy
+- C) balanced
 - D) regular
-- E) balanced
+- E) not enough ✅
 
 Açıklama: 'insufficient intake' yetersiz alım demektir.
 
 ### ☐ sag-p047 · Preparing for surgery
 
-99 kelime · hedefler: sequence (sequence), pressure (pressure), temperature (temperature), allergy (allergy), swallow (swallow), anaesthesia (anaesthesia), tooth (tooth), pharmacist (pharmacist), syringe (syringe), care (care), subsequent (subsequent), determine (determine), outcome (outcome)
+105 kelime · hedefler: sequence (sequence), pressure (pressure), temperature (temperature), allergy (allergy), swallow (swallow), anaesthesia (anaesthesia), tooth (tooth), pharmacist (pharmacist), syringe (syringe), care (care), subsequent (subsequent), determine (determine), outcome (outcome)
 
 | Cümle | Çeviri |
 | --- | --- |
-| Before an operation, the medical team follows a careful sequence of safety checks. | Bir ameliyattan önce tıbbi ekip dikkatli bir güvenlik kontrolleri sırası izler. |
+| Before an operation, the medical team follows a careful sequence of checks to determine whether it is safe to proceed. | Bir ameliyattan önce tıbbi ekip, ameliyata geçmenin güvenli olup olmadığını belirlemek için dikkatli bir kontrol sırası izler. |
 | A nurse measures blood pressure and body temperature and asks whether the patient has any allergy, especially to antibiotics or latex. | Bir hemşire kan basıncını ve vücut sıcaklığını ölçer ve hastanın özellikle antibiyotiklere ya da latekse karşı herhangi bir alerjisi olup olmadığını sorar. |
 | Patients are told not to eat or swallow anything for several hours, since food in the stomach is risky under general anaesthesia. | Hastalara birkaç saat boyunca hiçbir şey yememeleri ve yutmamaları söylenir, çünkü genel anestezi altında midede yiyecek bulunması risklidir. |
 | A loose tooth is also noted, as it could be damaged when a breathing tube is inserted. | Sallanan bir diş de not edilir, çünkü solunum tüpü yerleştirilirken zarar görebilir. |
-| After surgery, a pharmacist prepares the medicines, which are often given by syringe, and good care in the subsequent days helps to determine the final outcome. | Ameliyattan sonra bir eczacı ilaçları hazırlar; bunlar çoğunlukla şırıngayla verilir ve sonraki günlerdeki iyi bakım nihai sonucun belirlenmesine yardımcı olur. |
+| After surgery, a pharmacist prepares the painkillers, some of which are given with a syringe, and good care in the subsequent days improves the outcome. | Ameliyattan sonra bir eczacı ağrı kesicileri hazırlar; bunların bir kısmı şırıngayla verilir ve sonraki günlerdeki iyi bakım sonucu iyileştirir. |
 
 **☐ sag-p047-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of anaesthesia
-- B) why pharmacists are more important than surgeons
+- A) the work of pharmacists in hospitals
+- B) the treatment of loose teeth before surgery
 - C) the steps taken to make surgery safe ✅
-- D) how to treat dental problems
-- E) why latex allergies are increasing
+- D) the history of general anaesthesia
+- E) the reasons why latex allergies are increasing
 
 Açıklama: Metin ameliyatı güvenli hâle getirmek için atılan adımları anlatır.
 
 **☐ sag-p047-q2 (cikarim)** It can be inferred from the passage that patients are asked not to eat before surgery because ___.
 
-- A) pharmacists require it
-- B) food causes allergies
-- C) eating lowers blood pressure
-- D) it prevents tooth damage
+- A) eating before surgery lowers the blood pressure
+- B) food in the stomach can cause a sudden allergy
+- C) an empty stomach prevents damage to loose teeth
+- D) pharmacists need time to prepare the painkillers
 - E) an empty stomach reduces the risks of anaesthesia ✅
 
 Açıklama: Genel anestezi altında midede yiyecek bulunması risklidir; mide boş olmalıdır.
 
 **☐ sag-p047-q3 (baglam)** The word 'subsequent' in the passage is closest in meaning to ___.
 
-- A) single
-- B) difficult
+- A) previous
+- B) single
 - C) early
 - D) following ✅
-- E) previous
+- E) difficult
 
 Açıklama: 'the subsequent days' ameliyatı izleyen, sonraki günler demektir.
 
 ### ☐ sag-p048 · Advances in chemotherapy
 
-104 kelime · hedefler: chemotherapy (chemotherapy), derived (derive), obtained (obtain), disrupt (disrupt), acquire (acquire), undertake (undertake), exhibit (exhibit), previous (previous), contributed (contribute), dramatically (dramatically), enable (enable), readily (readily), negligible (negligible)
+118 kelime · hedefler: chemotherapy (chemotherapy), derived (derive), obtained (obtain), disrupt (disrupt), acquire (acquire), undertake (undertake), exhibit (exhibit), previous (previous), contributed (contribute), dramatically (dramatically), enable (enable), readily (readily), negligible (negligible)
 
 | Cümle | Çeviri |
 | --- | --- |
-| For decades, chemotherapy has been a central part of cancer treatment. | Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır. |
+| For decades, chemotherapy has been a central part of cancer treatment, and researchers still undertake trials of new drugs. | Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır ve araştırmacılar hâlâ yeni ilaçlarla denemeler yürütmektedir. |
 | Many of these drugs are derived from plants; for example, one widely used medicine was first obtained from the bark of the Pacific yew tree. | Bu ilaçların çoğu bitkilerden elde edilir; örneğin yaygın kullanılan bir ilaç ilk kez Pasifik porsuk ağacının kabuğundan elde edilmiştir. |
-| The drugs disrupt the division of cancer cells, but they also damage healthy cells, which explains side effects such as hair loss. | Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu da saç dökülmesi gibi yan etkileri açıklar. |
-| Tumours can also acquire resistance, so patients who undertake a second course may exhibit a weaker response than in the previous one. | Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir. |
-| Newer combinations have contributed to dramatically better survival and enable doctors to lower doses, so side effects are readily managed and are sometimes negligible. | Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş ve doktorların dozları düşürmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır. |
+| The drugs disrupt the division of cancer cells, but they also damage healthy cells, so side effects such as hair loss are rarely negligible. | Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu yüzden saç dökülmesi gibi yan etkiler nadiren önemsizdir. |
+| Tumours can also acquire resistance, so patients who undergo a second course may exhibit a weaker response than in the previous one. | Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir. |
+| Newer combinations have contributed to dramatically better survival, and modern drugs enable doctors to control nausea readily, so side effects are easier to manage than in the past. | Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş, modern ilaçlar da doktorların bulantıyı kolayca kontrol etmesine olanak sağlamıştır; böylece yan etkiler geçmişe göre daha kolay yönetilebilmektedir. |
 
 **☐ sag-p048-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why plants cause cancer
-- B) why hair loss is permanent
-- C) how chemotherapy works and how it has improved ✅
-- D) the history of the Pacific yew tree
-- E) why chemotherapy is no longer used
+- A) why hair loss after chemotherapy is permanent
+- B) why chemotherapy is no longer used for cancer
+- C) why plant-based drugs are the main cause of cancer
+- D) how chemotherapy works and how it has improved ✅
+- E) how the Pacific yew tree was first discovered
 
 Açıklama: Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anlatır.
 
 **☐ sag-p048-q2 (cikarim)** It can be inferred from the passage that a second course of chemotherapy ___.
 
-- A) uses only plant-based drugs
-- B) always cures the cancer
-- C) is never offered to patients
-- D) may be less effective than the first ✅
-- E) has no side effects
+- A) may be less effective than the first ✅
+- B) causes no side effects such as hair loss
+- C) usually cures the cancer that the first did not
+- D) uses only drugs that are derived from plants
+- E) is rarely offered to patients with tumours
 
 Açıklama: Tümörler direnç kazanabildiği için ikinci kürde yanıt daha zayıf olabilir.
 
 **☐ sag-p048-q3 (baglam)** The word 'negligible' in the passage is closest in meaning to ___.
 
-- A) very small ✅
-- B) serious
-- C) growing
-- D) unexpected
+- A) serious
+- B) growing
+- C) unexpected
+- D) very small ✅
 - E) permanent
 
 Açıklama: 'sometimes negligible' bazen önemsiz, çok küçük demektir.
@@ -276,30 +276,30 @@ Açıklama: 'sometimes negligible' bazen önemsiz, çok küçük demektir.
 
 **☐ sag-p049-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how tobacco is produced
-- B) the reasons for the decline in smoking ✅
-- C) the history of lung cancer research
-- D) why taxes are unpopular
-- E) why nicotine patches are dangerous
+- A) the reasons for the decline in smoking ✅
+- B) the history of research into lung cancer
+- C) the way tobacco is grown and produced
+- D) the dangers of using nicotine patches
+- E) the reasons why higher taxes are unpopular
 
 Açıklama: Metin sigara içmenin azalmasının nedenlerini anlatır.
 
 **☐ sag-p049-q2 (cikarim)** It can be inferred from the passage that a single anti-smoking measure ___.
 
-- A) increases smoking
-- B) can replace nicotine patches
-- C) works best on its own
+- A) works best when it is used on its own
+- B) can replace nicotine patches for most smokers
+- C) tends to increase smoking among young people
 - D) is more effective when combined with others ✅
-- E) has no effect at all
+- E) has no measurable effect on smoking rates
 
 Açıklama: Önlemlerin etkileri birbirini güçlendirir; tek bir önlem diğerleriyle birlikte daha etkilidir.
 
 **☐ sag-p049-q3 (baglam)** The word 'quit' in the passage is closest in meaning to ___.
 
-- A) continue
-- B) reduce slightly
-- C) stop ✅
-- D) start
+- A) reduce slightly
+- B) start
+- C) continue
+- D) stop ✅
 - E) hide
 
 Açıklama: 'help smokers quit' sigara içenlerin bırakmasına yardım etmek demektir.
@@ -318,31 +318,31 @@ Açıklama: 'help smokers quit' sigara içenlerin bırakmasına yardım etmek de
 
 **☐ sag-p050-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the effects of sight and hearing loss and how they can be reduced ✅
-- B) why older people eat less
-- C) how hearing aids are manufactured
-- D) why cataract surgery is dangerous
-- E) the causes of blindness in children
+- A) the reasons why older people eat less and become thin and weak
+- B) the main causes of blindness and deafness among young children
+- C) the reasons why cataract surgery is dangerous for older adults
+- D) the way hearing aids are designed and manufactured for older people
+- E) the effects of sight and hearing loss and how they can be reduced ✅
 
 Açıklama: Metin görme ve işitme kaybının etkilerini ve bunların nasıl azaltılabileceğini anlatır.
 
 **☐ sag-p050-q2 (cikarim)** It can be inferred from the passage that treating hearing loss ___.
 
-- A) causes depression
-- B) may help to protect mental health ✅
-- C) is impossible in later life
-- D) makes people thin
-- E) is unnecessary for older adults
+- A) is impossible to achieve in later life
+- B) is one of the causes of depression
+- C) is unnecessary for most older adults
+- D) may help to protect mental health ✅
+- E) tends to make older people thin
 
 Açıklama: İşitme kaybı ile depresyon arasında bağlantı olduğuna göre tedavisi ruh sağlığını koruyabilir.
 
 **☐ sag-p050-q3 (baglam)** The word 'consistent' in the passage is closest in meaning to ___.
 
-- A) repeatedly observed ✅
-- B) temporary
-- C) unclear
-- D) accidental
-- E) occasional
+- A) temporary
+- B) unclear
+- C) repeatedly observed ✅
+- D) occasional
+- E) accidental
 
 Açıklama: 'a consistent link' araştırmalarda tekrar tekrar görülen, tutarlı bir bağlantı demektir.
 

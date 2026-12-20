@@ -35,12 +35,12 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0426 | **sea level** | noun · alan | deniz seviyesi | above sea level — deniz seviyesinin üstünde<br>rising sea levels — yükselen deniz seviyeleri | The city is only two metres above sea level.<br>*Kent deniz seviyesinin yalnızca iki metre üzerinde.* |  | |
 | ☐ | fen-0427 | **fraction** | noun · akademik | küçük bir kısım, kesir | a small fraction of — küçük bir kısmı<br>a fraction of a second — saniyenin bir kesri | Only a fraction of the Sun's energy reaches the Earth.<br>*Güneş enerjisinin yalnızca küçük bir kısmı Dünya'ya ulaşır.* | portion | |
 | ☐ | fen-0428 | **fresh** | adjective · temel | tatlı (su), taze | fresh water — tatlı su<br>fresh air — temiz hava | Most of the Earth's fresh water is frozen in ice sheets.<br>*Dünya'daki tatlı suyun çoğu buz örtülerinde donmuş hâldedir.* |  | |
-| ☐ | fen-0429 | **desalination** | noun · alan | tuzdan arındırma | desalination plant — arıtma tesisi<br>sea water desalination — deniz suyunun tuzdan arındırılması | Many Gulf countries rely on desalination for drinking water.<br>*Körfez ülkelerinin çoğu içme suyu için tuzdan arındırmaya bağımlıdır.* |  | |
+| ☐ | fen-0429 | **desalination** | noun · alan | tuzdan arındırma | desalination plant — tuzdan arındırma tesisi<br>sea water desalination — deniz suyunun tuzdan arındırılması | Many Gulf countries rely on desalination for drinking water.<br>*Körfez ülkelerinin çoğu içme suyu için tuzdan arındırmaya bağımlıdır.* |  | |
 | ☐ | fen-0430 | **removal** | noun · akademik | giderme, uzaklaştırma | the removal of — ...in giderilmesi<br>waste removal — atık uzaklaştırma | The removal of trees increased the risk of floods.<br>*Ağaçların kesilip kaldırılması sel riskini artırdı.* |  | |
 | ☐ | fen-0431 | **membrane** | noun · alan | zar, membran | cell membrane — hücre zarı<br>thin membrane — ince zar | The cell membrane controls what enters the cell.<br>*Hücre zarı hücreye neyin gireceğini denetler.* |  | |
 | ☐ | fen-0432 | **consume** | verb · akademik | tüketmek | consume energy — enerji tüketmek<br>consume less — daha az tüketmek | Data centres consume huge amounts of electricity.<br>*Veri merkezleri çok büyük miktarda elektrik tüketir.* | use | |
 | ☐ | fen-0433 | **concentrated** | adjective · akademik | derişik, yoğun | concentrated solution — derişik çözelti<br>highly concentrated — çok yoğun | Concentrated acid must be diluted before use.<br>*Derişik asit kullanılmadan önce seyreltilmelidir.* |  | |
-| ☐ | fen-0434 | **brine** | noun · alan | tuzlu su, salamura | concentrated brine — yoğun tuzlu su<br>brine disposal — tuzlu suyun bertarafı | Brine is much saltier than ordinary sea water.<br>*Salamura sıradan deniz suyundan çok daha tuzludur.* |  | |
+| ☐ | fen-0434 | **brine** | noun · alan | derişik tuzlu su, tuzlu su | concentrated brine — yoğun tuzlu su<br>brine disposal — tuzlu suyun bertarafı | Brine is much saltier than ordinary sea water.<br>*Derişik tuzlu su sıradan deniz suyundan çok daha tuzludur.* |  | |
 | ☐ | fen-0435 | **carelessly** | adverb · akademik | dikkatsizce | carelessly discarded — dikkatsizce atılmış<br>handle carelessly — özensizce kullanmak | Carelessly discarded batteries can leak toxic metals.<br>*Dikkatsizce atılan piller zehirli metaller sızdırabilir.* |  | |
 | ☐ | fen-0436 | **harm** | verb · temel | zarar vermek | harm the environment — çevreye zarar vermek<br>seriously harm — ciddi zarar vermek | Some pesticides harm bees.<br>*Bazı tarım ilaçları arılara zarar verir.* | damage, hurt | |
 | ☐ | fen-0437 | **minimise** | verb · akademik | en aza indirmek | minimise the risk — riski en aza indirmek<br>minimise waste — atığı en aza indirmek | Engineers try to minimise heat loss.<br>*Mühendisler ısı kaybını en aza indirmeye çalışır.* | reduce | |
@@ -62,9 +62,9 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0453 | **vacuum** | noun · alan | boşluk, vakum | in a vacuum — boşlukta<br>a perfect vacuum — kusursuz boşluk | Sound cannot travel through a vacuum.<br>*Ses boşlukta yayılamaz.* |  | |
 | ☐ | fen-0454 | **navigation** | noun · akademik | yön bulma, seyrüsefer | satellite navigation — uydu ile yön bulma<br>navigation system — seyrüsefer sistemi | Birds use the Earth's magnetic field for navigation.<br>*Kuşlar yön bulmak için Dünya'nın manyetik alanını kullanır.* |  | |
 | ☐ | fen-0455 | **dolphin** | noun · temel | yunus | a group of dolphins — bir yunus sürüsü<br>dolphins communicate — yunuslar iletişim kurar | A dolphin must come to the surface to breathe.<br>*Yunus nefes almak için yüzeye çıkmak zorundadır.* |  | |
-| ☐ | fen-0456 | **echo** | noun · alan | yankı | hear an echo — yankı duymak<br>echo location — yankıyla yer bulma | An echo is a sound that is reflected back to the listener.<br>*Yankı, dinleyiciye geri yansıyan bir sestir.* |  | |
+| ☐ | fen-0456 | **echo** | noun · alan | yankı | hear an echo — yankı duymak<br>echolocation — yankıyla yer bulma | An echo is a sound that is reflected back to the listener.<br>*Yankı, dinleyiciye geri yansıyan bir sestir.* |  | |
 | ☐ | fen-0457 | **bounce** | verb · temel | sekmek, yansımak | bounce off — ...den sekmek<br>bounce back — geri sekmek | Radio waves bounce off a layer of the upper atmosphere.<br>*Radyo dalgaları üst atmosferin bir katmanından yansır.* |  | |
-| ☐ | fen-0458 | **delay** | noun · akademik | gecikme | a short delay — kısa bir gecikme<br>time delay — zaman gecikmesi | There is a delay of about two seconds in messages from the Moon.<br>*Ay'dan gelen mesajlarda yaklaşık iki saniyelik bir gecikme olur.* |  | |
+| ☐ | fen-0458 | **delay** | noun · akademik | gecikme | a short delay — kısa bir gecikme<br>time delay — zaman gecikmesi | There is a delay of just over a second in radio signals from the Moon.<br>*Ay'dan gelen radyo sinyallerinde bir saniyeyi biraz aşan bir gecikme olur.* |  | |
 | ☐ | fen-0459 | **frequency** | noun · alan | frekans, sıklık | high frequency — yüksek frekans<br>the frequency of — ...in sıklığı | Dogs can hear sounds at a higher frequency than humans.<br>*Köpekler insanlardan daha yüksek frekanstaki sesleri duyabilir.* |  | |
 | ☐ | fen-0460 | **distance** | noun · temel | uzaklık, mesafe | at a distance of — ...uzaklıkta<br>measure the distance — mesafeyi ölçmek | Astronomers measure distance in light years.<br>*Gökbilimciler uzaklığı ışık yılı ile ölçer.* |  | |
 | ☐ | fen-0461 | **texture** | noun · akademik | doku, yüzey yapısı | rough texture — pürüzlü doku<br>soil texture — toprak dokusu | Sandy soil has a coarse texture.<br>*Kumlu toprağın dokusu iridir.* |  | |
@@ -112,33 +112,33 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ fen-p029 · How memories are formed
 
-100 kelime · hedefler: brain (brain), neurons (neuron), connected (connect), synapses (synapse), patterns (pattern), connections (connection), memories (memory), crucial (crucial), transfers (transfer), permanent (permanent), storage (storage), assume (assume), disorders (disorder), recall (recall), recent (recent)
+112 kelime · hedefler: brain (brain), neurons (neuron), connected (connect), synapses (synapse), patterns (pattern), connections (connection), memories (memory), crucial (crucial), transfers (transfer), permanent (permanent), storage (storage), assume (assume), disorders (disorder), recall (recall), recent (recent)
 
 | Cümle | Çeviri |
 | --- | --- |
 | The brain contains roughly 86 billion neurons, each connected to thousands of others through junctions called synapses. | Beyin, her biri sinaps denen bağlantı noktaları aracılığıyla binlerce başka nörona bağlanan yaklaşık 86 milyar nöron içerir. |
 | When we learn something new, specific patterns of neurons become active together, and the connections between them grow stronger. | Yeni bir şey öğrendiğimizde belirli nöron örüntüleri birlikte etkinleşir ve aralarındaki bağlantılar güçlenir. |
 | This process, which depends on repeated activity, allows the brain to store information as long-term memories. | Tekrarlanan etkinliğe dayanan bu süreç, beynin bilgiyi uzun süreli anılar olarak depolamasını sağlar. |
-| Sleep appears to play a crucial role: during deep sleep, the brain replays the events of the day and transfers them to more permanent storage. | Uykunun çok önemli bir rol oynadığı görülüyor: derin uyku sırasında beyin günün olaylarını yeniden oynatır ve onları daha kalıcı bir depolamaya aktarır. |
-| Researchers assume that disorders such as dementia damage these connections, which would explain why patients gradually lose the ability to recall recent events. | Araştırmacılar bunama gibi bozuklukların bu bağlantılara zarar verdiğini varsayıyor; bu da hastaların yakın zamandaki olayları hatırlama yeteneğini neden yavaş yavaş yitirdiğini açıklayabilir. |
+| Sleep appears to play a crucial role: during deep sleep, the brain replays the events of the day and transfers them to more permanent storage, so it would be wrong to assume that sleep is wasted time. | Uykunun çok önemli bir rol oynadığı görülüyor: derin uyku sırasında beyin günün olaylarını yeniden oynatır ve onları daha kalıcı bir depolamaya aktarır; bu yüzden uykunun boşa geçen zaman olduğunu varsaymak yanlış olur. |
+| Researchers believe that disorders such as dementia damage these connections, which would explain why patients gradually lose the ability to recall recent events. | Araştırmacılar bunama gibi bozuklukların bu bağlantılara zarar verdiğini düşünüyor; bu da hastaların yakın zamandaki olayları hatırlama yeteneğini neden yavaş yavaş yitirdiğini açıklayabilir. |
 
 **☐ fen-p029-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how dementia is treated
-- B) why people need eight hours of sleep
-- C) how the brain creates and stores memories ✅
-- D) the structure of a single neuron
-- E) why neurons never change
+- A) how dementia is diagnosed and treated
+- B) how the brain creates and stores memories ✅
+- C) why people need eight hours of sleep
+- D) the structure and function of one neuron
+- E) why connections between neurons never change
 
 Açıklama: Metin beynin anıları nasıl oluşturup depoladığını anlatır.
 
 **☐ fen-p029-q2 (cikarim)** It can be inferred from the passage that a student who sleeps very little before an exam ___.
 
-- A) is likely to develop dementia
-- B) will strengthen all their synapses
-- C) may remember less of what they studied ✅
-- D) will remember more
-- E) needs fewer neurons
+- A) will lose some of their neurons for good
+- B) will remember more of the material
+- C) is likely to develop dementia later
+- D) will strengthen all of their synapses
+- E) may remember less of what they studied ✅
 
 Açıklama: Derin uyku anıları kalıcı depolamaya aktarır; az uyuyan öğrenci çalıştığını daha az hatırlayabilir.
 
@@ -166,31 +166,31 @@ Açıklama: 'recall recent events' yakın zamandaki olayları hatırlamak demekt
 
 **☐ fen-p030-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the animals of the last ice age
-- B) why valleys are always formed by rivers
-- C) why snow falls in winter
-- D) how to predict the next ice age
-- E) how glaciers form, shape the land and are changing today ✅
+- A) how glaciers form, shape the land and are changing today ✅
+- B) how scientists predict when the next ice age will begin
+- C) why more snow falls in winter than melts in summer
+- D) why deep valleys are always formed by rivers, not ice
+- E) the animals that lived in Europe during the last ice age
 
 Açıklama: Metin buzulların nasıl oluştuğunu, araziyi nasıl biçimlendirdiğini ve bugün nasıl değiştiğini anlatır.
 
 **☐ fen-p030-q2 (cikarim)** It can be inferred from the passage that a valley carved by a glacier ___.
 
-- A) was created in the last few years
-- B) was formed by melting snow alone
-- C) cannot contain rocks or sand
-- D) is always found near the equator
-- E) may have been formed during an ice age ✅
+- A) cannot contain any rocks or sand
+- B) is usually found near the equator today
+- C) was formed by melting snow alone
+- D) may have been formed during an ice age ✅
+- E) was created within the last few years
 
 Açıklama: Buzullar ilerleyip geri çekilirken vadiler oymuştur; böyle bir vadi bir buzul çağında oluşmuş olabilir.
 
 **☐ fen-p030-q3 (baglam)** The word 'retreated' in the passage is closest in meaning to ___.
 
-- A) grew larger
-- B) froze
+- A) divided
+- B) melted completely
 - C) moved back ✅
-- D) melted completely
-- E) divided
+- D) froze
+- E) grew larger
 
 Açıklama: 'advanced and retreated' ilerleyip geri çekildi demektir.
 
@@ -208,29 +208,29 @@ Açıklama: 'advanced and retreated' ilerleyip geri çekildi demektir.
 
 **☐ fen-p031-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how salt is produced for cooking
+- A) how salt is produced from sea water for use in cooking
 - B) how sea water is made drinkable and what problems this causes ✅
-- C) why most of the Earth is covered by water
-- D) how rain forms over the ocean
-- E) why marine life needs brine
+- C) why most of the Earth's surface is covered by water
+- D) how rain forms over the ocean and then falls on dry inland regions
+- E) why marine life depends on brine from desalination
 
 Açıklama: Metin deniz suyunun nasıl içilebilir hâle getirildiğini ve bunun yol açtığı sorunları anlatır.
 
 **☐ fen-p031-q2 (cikarim)** It can be inferred from the passage that desalination would be more attractive if ___.
 
-- A) it produced more brine
-- B) membranes let salt pass
-- C) fresh water were more abundant
+- A) membranes let salt pass
+- B) it produced more brine
+- C) sea water were saltier
 - D) it used less energy ✅
-- E) sea water contained more salt
+- E) fresh water were more plentiful
 
 Açıklama: Sürecin temel sorunlarından biri çok enerji tüketmesidir; daha az enerji kullansa daha cazip olurdu.
 
 **☐ fen-p031-q3 (baglam)** The word 'minimises' in the passage is closest in meaning to ___.
 
-- A) reduces as much as possible ✅
-- B) hides
-- C) studies
+- A) hides
+- B) studies
+- C) reduces as much as possible ✅
 - D) increases
 - E) measures
 
@@ -250,31 +250,31 @@ Açıklama: 'minimises its impact' etkisini en aza indirir demektir.
 
 **☐ fen-p032-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how auroras damage the atmosphere
-- B) how compasses were invented
-- C) why molten iron is found on the surface
+- A) why Mars has a stronger magnetic field than the Earth
+- B) why molten iron is found on the Earth's surface
+- C) how auroras damage the upper layers of the atmosphere
 - D) how the Earth's magnetic field protects the planet ✅
-- E) why Mars has a strong magnetic field
+- E) how the first compasses were invented and used
 
 Açıklama: Metin Dünya'nın manyetik alanının gezegeni nasıl koruduğunu anlatır.
 
 **☐ fen-p032-q2 (cikarim)** It can be inferred from the passage that Mars ___.
 
-- A) is protected from the solar wind
-- B) has more auroras than the Earth
-- C) has a thicker atmosphere than the Earth
-- D) probably lacks a strong magnetic field today ✅
-- E) has a core of solid ice
+- A) has a magnetic field whose poles have never reversed
+- B) has more frequent auroras than the Earth
+- C) probably lacks a strong magnetic field today ✅
+- D) has a thicker atmosphere than the Earth
+- E) is well protected from the solar wind
 
 Açıklama: Mars'ta atmosferin sıyrılmış gibi görünmesi, güçlü bir manyetik kalkanının olmadığını düşündürür.
 
 **☐ fen-p032-q3 (baglam)** The word 'deflecting' in the passage is closest in meaning to ___.
 
 - A) absorbing
-- B) turning aside ✅
+- B) attracting
 - C) heating
-- D) creating
-- E) attracting
+- D) turning aside ✅
+- E) creating
 
 Açıklama: 'deflecting charged particles' yüklü parçacıkları saptırmak, yönünü değiştirmek demektir.
 
@@ -292,31 +292,31 @@ Açıklama: 'deflecting charged particles' yüklü parçacıkları saptırmak, y
 
 **☐ fen-p033-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how dolphins communicate with ships
-- B) why sound travels faster than light
-- C) how submarines are built
-- D) how some animals and machines use echoes to find objects ✅
-- E) why bats are blind
+- A) how some animals and machines use echoes to find objects ✅
+- B) why sound travels faster than light through a vacuum
+- C) how submarines are designed to avoid detection by modern sonar systems
+- D) how dolphins and bats communicate with ships at sea
+- E) why bats are blind and cannot hunt in the daylight
 
 Açıklama: Metin bazı hayvanların ve makinelerin cisimleri bulmak için yankıları nasıl kullandığını anlatır.
 
 **☐ fen-p033-q2 (cikarim)** It can be inferred from the passage that a longer delay before an echo returns means that the object is ___.
 
-- A) softer
+- A) closer
 - B) smaller
-- C) closer
+- C) faster
 - D) further away ✅
-- E) moving faster
+- E) softer
 
 Açıklama: Gecikme uzaklığa göre belirlenir; yankı ne kadar geç dönerse cisim o kadar uzaktadır.
 
 **☐ fen-p033-q3 (baglam)** The word 'bounce' in the passage is closest in meaning to ___.
 
-- A) slow down
-- B) disappear
-- C) stop
-- D) be reflected ✅
-- E) grow louder
+- A) stop
+- B) be reflected ✅
+- C) disappear
+- D) grow louder
+- E) slow down
 
 Açıklama: 'echoes that bounce back' geri sekip yansıyan yankılar demektir.
 
@@ -334,21 +334,21 @@ Açıklama: 'echoes that bounce back' geri sekip yansıyan yankılar demektir.
 
 **☐ fen-p034-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to clean a kitchen
-- B) how microorganisms are used to make and preserve food ✅
-- C) why yoghurt contains no bacteria
-- D) why all bacteria are harmful
-- E) how bread was invented
+- A) why yoghurt and cheese contain no living bacteria
+- B) how to keep a kitchen clean when making bread at home
+- C) how bread was invented long before people used yeast
+- D) how microorganisms are used to make and preserve food ✅
+- E) why all bacteria are harmful and must be removed from food
 
 Açıklama: Metin mikroorganizmaların yiyecek yapmak ve korumak için nasıl kullanıldığını anlatır.
 
 **☐ fen-p034-q2 (cikarim)** It can be inferred from the passage that yeast in dough ___.
 
-- A) produces carbon dioxide ✅
-- B) stops working before baking begins
+- A) produces carbon dioxide gas ✅
+- B) kills all the bacteria in the flour
 - C) makes the bread sour by adding salt
-- D) needs a lot of oxygen
-- E) kills all bacteria
+- D) stops working before baking begins
+- E) needs a large supply of oxygen
 
 Açıklama: Mayanın saldığı gaz hamuru kabartır; bu gaz karbondioksittir.
 
@@ -357,8 +357,8 @@ Açıklama: Mayanın saldığı gaz hamuru kabartır; bu gaz karbondioksittir.
 - A) supply
 - B) excess
 - C) presence
-- D) lack ✅
-- E) use
+- D) use
+- E) lack ✅
 
 Açıklama: 'in the absence of oxygen' oksijen yokluğunda demektir.
 
@@ -376,31 +376,31 @@ Açıklama: 'in the absence of oxygen' oksijen yokluğunda demektir.
 
 **☐ fen-p035-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to measure the depth of the ocean
-- B) why landslides happen at sea
-- C) how jet aircraft fly over oceans
-- D) why ships sink in tsunamis
-- E) what tsunamis are, how they behave and how people are warned ✅
+- A) why landslides at sea are more common than earthquakes
+- B) how jet aircraft are used to follow waves across oceans
+- C) what tsunamis are, how they behave and how people are warned ✅
+- D) why ships in the deep ocean are sunk by tsunamis
+- E) how scientists measure the depth of the ocean with sensors and buoys
 
 Açıklama: Metin tsunamilerin ne olduğunu, nasıl davrandığını ve insanların nasıl uyarıldığını anlatır.
 
 **☐ fen-p035-q2 (cikarim)** It can be inferred from the passage that people on a beach who see the sea suddenly withdraw ___.
 
-- A) are safe to walk on the seabed
+- A) can safely walk out on the seabed
 - B) should wait for the wave to arrive
-- C) should move to higher ground quickly ✅
-- D) will not be affected
-- E) are watching a normal tide
+- C) are simply watching a normal tide
+- D) should move to higher ground quickly ✅
+- E) will not be affected by the coming wave
 
 Açıklama: Denizin aniden çekilmesi doğal bir uyarı işaretidir; insanlar hızla yüksek yerlere gitmelidir.
 
 **☐ fen-p035-q3 (baglam)** The word 'unnoticed' in the passage is closest in meaning to ___.
 
-- A) dangerously
-- B) without being seen ✅
-- C) with great noise
+- A) with great noise
+- B) alone
+- C) without being seen ✅
 - D) very slowly
-- E) alone
+- E) dangerously
 
 Açıklama: 'pass unnoticed' fark edilmeden geçmek demektir.
 

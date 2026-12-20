@@ -20,7 +20,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0511 | **ultraviolet** | adjective · alan | morötesi | ultraviolet light — morötesi ışık<br>ultraviolet radiation — morötesi ışınım | Ultraviolet light can kill bacteria on surfaces.<br>*Morötesi ışık yüzeylerdeki bakterileri öldürebilir.* |  | |
 | ☐ | fen-0512 | **refrigerator** | noun · temel | buzdolabı | keep in the refrigerator — buzdolabında saklamak<br>refrigerator gases — buzdolabı gazları | A refrigerator moves heat from inside to outside.<br>*Buzdolabı ısıyı içeriden dışarıya taşır.* | fridge | |
 | ☐ | fen-0513 | **destroy** | verb · temel | yok etmek | completely destroy — tamamen yok etmek<br>be destroyed by — ...tarafından yok edilmek | The fire destroyed thousands of hectares of forest.<br>*Yangın binlerce hektar ormanı yok etti.* |  | |
-| ☐ | fen-0514 | **exposure** | noun · akademik | maruz kalma | exposure to — ...e maruz kalma<br>long-term exposure — uzun süreli maruz kalma | Long-term exposure to noise can damage hearing.<br>*Gürültüye uzun süre maruz kalmak işitmeye zarar verebilir.* |  | |
+| ☐ | fen-0514 | **exposure** | noun · akademik | maruz kalma | exposure to — ...e maruz kalma<br>long-term exposure — uzun süreli maruz kalma | Exposure to ultraviolet light can damage the skin.<br>*Morötesi ışığa maruz kalmak cilde zarar verebilir.* |  | |
 | ☐ | fen-0515 | **international** | adjective · akademik | uluslararası | international agreement — uluslararası anlaşma<br>international cooperation — uluslararası işbirliği | The space station is an international project.<br>*Uzay istasyonu uluslararası bir projedir.* |  | |
 | ☐ | fen-0516 | **recover** | verb · temel | iyileşmek, toparlanmak, geri kazanmak | recover from — ...den toparlanmak<br>recover quickly — hızla toparlanmak | Forests can recover from fire within a few decades.<br>*Ormanlar yangından birkaç on yıl içinde toparlanabilir.* |  | |
 | ☐ | fen-0517 | **expect** | verb · akademik | beklemek, ummak | be expected to — ...mesi beklenmek<br>as expected — beklendiği gibi | Sea levels are expected to rise further.<br>*Deniz seviyelerinin daha da yükselmesi bekleniyor.* | anticipate | |
@@ -72,7 +72,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0563 | **landfill** | noun · alan | çöp depolama alanı | landfill site — çöp depolama sahası<br>end up in landfill — çöplükte son bulmak | Plastic can stay in a landfill for centuries.<br>*Plastik bir çöp depolama alanında yüzyıllarca kalabilir.* |  | |
 | ☐ | fen-0564 | **informally** | adverb · akademik | kayıt dışı olarak, resmî olmayan biçimde | work informally — kayıt dışı çalışmak<br>informally recycled — kayıt dışı geri dönüştürülen | In many cities, waste is collected informally.<br>*Birçok kentte atıklar kayıt dışı yollarla toplanır.* |  | |
 | ☐ | fen-0565 | **cable** | noun · temel | kablo | power cable — güç kablosu<br>undersea cable — deniz altı kablosu | Copper cables carry electricity to homes.<br>*Bakır kablolar elektriği evlere taşır.* |  | |
-| ☐ | fen-0566 | **fume** | noun · alan | duman, zehirli gaz | toxic fumes — zehirli dumanlar<br>exhaust fumes — egzoz dumanı | Each toxic fume from the factory was measured.<br>*Fabrikadan çıkan her zehirli gaz ölçüldü.* |  | |
+| ☐ | fen-0566 | **fume** | noun · alan | duman, zehirli gaz | toxic fumes — zehirli dumanlar<br>exhaust fumes — egzoz dumanı | Toxic fumes from the factory were measured.<br>*Fabrikadan çıkan zehirli dumanlar ölçüldü.* |  | |
 | ☐ | fen-0567 | **dismantle** | verb · akademik | sökmek, parçalarına ayırmak | dismantle a machine — bir makineyi sökmek<br>easy to dismantle — kolay sökülebilen | Workers dismantle old ships to recover the steel.<br>*İşçiler çeliği geri kazanmak için eski gemileri söker.* | take apart | |
 | ☐ | fen-0568 | **law** | noun · temel | yasa, kanun | the laws of physics — fizik yasaları<br>pass a law — yasa çıkarmak | Nothing can break the laws of physics.<br>*Hiçbir şey fizik yasalarını çiğneyemez.* |  | |
 | ☐ | fen-0569 | **manufacturer** | noun · akademik | üretici | car manufacturer — otomobil üreticisi<br>leading manufacturer — önde gelen üretici | The manufacturer recalled the faulty batteries.<br>*Üretici arızalı pilleri geri çağırdı.* | producer | |
@@ -102,7 +102,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0593 | **furthermore** | adverb · akademik | ayrıca, bundan başka | furthermore, ... — ayrıca ...<br>furthermore it is — bundan başka ...dir | The method is cheap; furthermore, it produces little waste.<br>*Yöntem ucuz; ayrıca az atık üretiyor.* | moreover | |
 | ☐ | fen-0594 | **nevertheless** | adverb · akademik | yine de, bununla birlikte | but nevertheless — ama yine de<br>nevertheless, ... — bununla birlikte ... | The experiment failed; nevertheless, the team learned a lot.<br>*Deney başarısız oldu; yine de ekip çok şey öğrendi.* | nonetheless, however | |
 | ☐ | fen-0595 | **therefore** | adverb · akademik | bu nedenle | and therefore — ve bu nedenle<br>therefore, ... — bu nedenle ... | Light is faster than sound; therefore, we see lightning before we hear thunder.<br>*Işık sesten hızlıdır; bu nedenle şimşeği gök gürültüsünü duymadan önce görürüz.* | thus, consequently | |
-| ☐ | fen-0596 | **although** | conjunction · temel | -e rağmen, -dığı hâlde | although it is — ...olmasına rağmen<br>even although — ...sa bile | Although Venus is further from the Sun, it is hotter than Mercury.<br>*Venüs Güneş'e daha uzak olmasına rağmen Merkür'den daha sıcaktır.* | though | |
+| ☐ | fen-0596 | **although** | conjunction · temel | -e rağmen, -dığı hâlde | although it is — ...olmasına rağmen<br>even though — ...sa bile | Although Venus is further from the Sun, it is hotter than Mercury.<br>*Venüs Güneş'e daha uzak olmasına rağmen Merkür'den daha sıcaktır.* | though | |
 | ☐ | fen-0597 | **unless** | conjunction · akademik | -medikçe, -mezse | unless otherwise stated — aksi belirtilmedikçe<br>unless action is taken — önlem alınmazsa | Water will not boil unless it reaches 100 degrees at sea level.<br>*Su deniz seviyesinde 100 dereceye ulaşmadıkça kaynamaz.* |  | |
 | ☐ | fen-0598 | **whether** | conjunction · akademik | -ip -mediği | whether or not — olsun ya da olmasın<br>determine whether — ...ip ...mediğini belirlemek | Scientists want to know whether there is life on Mars.<br>*Bilim insanları Mars'ta yaşam olup olmadığını bilmek istiyor.* |  | |
 | ☐ | fen-0599 | **mainly** | adverb · akademik | başlıca, çoğunlukla | mainly because — çoğunlukla ... yüzünden<br>consist mainly of — çoğunlukla ...den oluşmak | The Sun consists mainly of hydrogen and helium.<br>*Güneş çoğunlukla hidrojen ve helyumdan oluşur.* | chiefly, primarily | |
@@ -124,37 +124,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p036-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why computers need less electricity today
-- B) why copper is used in computer chips
-- C) how transistors work and why making them smaller is becoming harder ✅
-- D) the history of the first computer
-- E) how insulators are produced
+- A) why modern computers need much less electricity than older ones did
+- B) why copper is used instead of silicon in modern computer chips
+- C) how insulators are produced from silicon and other elements
+- D) how transistors work and why making them smaller is getting harder ✅
+- E) the history of the first computer and the people who built it
 
 Açıklama: Metin transistörlerin nasıl çalıştığını ve onları küçültmenin neden zorlaştığını anlatır.
 
 **☐ fen-p036-q2 (cikarim)** It can be inferred from the passage that the rapid growth in the number of transistors per chip ___.
 
 - A) may not continue in the same way ✅
-- B) was caused by insulators
-- C) will speed up in the future
-- D) has never slowed down
+- B) was mainly caused by better insulators
+- C) has continued without ever slowing
+- D) is likely to speed up in the future
 - E) depends on using more copper
 
 Açıklama: Fiziksel sınırlar küçültmeyi zorlaştırıyor; hızlı artış aynı biçimde sürmeyebilir.
 
 **☐ fen-p036-q3 (baglam)** The word 'approximately' in the passage is closest in meaning to ___.
 
-- A) more than
-- B) less than
-- C) exactly
-- D) roughly ✅
-- E) never
+- A) roughly ✅
+- B) exactly
+- C) less than
+- D) never
+- E) more than
 
 Açıklama: 'approximately twice' yaklaşık iki katı demektir.
 
 ### ☐ fen-p037 · Repairing the ozone layer
 
-114 kelime · hedefler: ozone (ozone), ultraviolet (ultraviolet), frequently (frequently), refrigerators (refrigerator), destroying (destroy), consequences (consequence), exposure (exposure), international (international), community (community), agreement (agreement), recover (recover), expected (expect), cited (cite), cooperation (cooperation), benefit (benefit)
+114 kelime · hedefler: ozone (ozone), ultraviolet (ultraviolet), frequently (frequently), refrigerators (refrigerator), destroying (destroy), consequences (consequence), exposure (exposure), international (international), community (community), agreement (agreement), recover (recover), expected (expect), cited (cite), cooperation (cooperation), benefit (benefit), environment (environment)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -166,37 +166,37 @@ Açıklama: 'approximately twice' yaklaşık iki katı demektir.
 
 **☐ fen-p037-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why CFCs are still widely used
-- B) how the ozone layer was damaged and how international action is helping it recover ✅
-- C) why ultraviolet light is good for crops
-- D) how refrigerators work
-- E) the causes of skin cancer
+- A) the main causes of skin cancer and the best ways to prevent it
+- B) why CFCs are still widely used in modern refrigerators and spray cans today
+- C) how the ozone layer was damaged and how global action helps it recover ✅
+- D) why ultraviolet light from the Sun is beneficial for growing crops
+- E) how refrigerators work and why they need chemicals such as CFCs
 
 Açıklama: Metin ozon tabakasının nasıl zarar gördüğünü ve uluslararası eylemin onun toparlanmasına nasıl yardım ettiğini anlatır.
 
 **☐ fen-p037-q2 (cikarim)** It can be inferred from the passage that without the international agreement, ___.
 
-- A) crops would have grown faster
-- B) skin cancer would have disappeared
-- C) CFCs would have been banned anyway
-- D) ultraviolet radiation would have decreased
-- E) the ozone layer would probably have continued to thin ✅
+- A) CFCs would probably have been banned in any case
+- B) skin cancer would probably have disappeared entirely
+- C) the ozone layer would probably have continued to thin ✅
+- D) ultraviolet radiation at the surface would have fallen
+- E) crops would probably have grown faster than before
 
 Açıklama: Tabakanın toparlanması anlaşmadan sonra başladı; anlaşma olmasaydı incelmesi büyük olasılıkla sürerdi.
 
 **☐ fen-p037-q3 (baglam)** The word 'consequences' in the passage is closest in meaning to ___.
 
-- A) causes
+- A) costs
 - B) results ✅
-- C) costs
-- D) solutions
+- C) solutions
+- D) causes
 - E) reasons
 
 Açıklama: 'The consequences could have been serious' sonuçları ciddi olabilirdi demektir.
 
 ### ☐ fen-p038 · How cells release energy
 
-93 kelime · hedefler: supply (supply), organisms (organism), cellular (cellular), respiration (respiration), glucose (glucose), presence (presence), mitochondria (mitochondria), structures (structure), powerhouses (powerhouse), releases (release), immediately (immediately), muscles (muscle), efficient (efficient), reverse (reverse), photosynthesis (photosynthesis)
+93 kelime · hedefler: supply (supply), organisms (organism), cellular (cellular), respiration (respiration), glucose (glucose), presence (presence), mitochondria (mitochondria), structures (structure), powerhouses (powerhouse), releases (release), immediately (immediately), muscles (muscle), efficient (efficient), reverse (reverse), photosynthesis (photosynthesis), reactions (reaction)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -208,31 +208,31 @@ Açıklama: 'The consequences could have been serious' sonuçları ciddi olabili
 
 **☐ fen-p038-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how mitochondria were discovered
-- B) how cells obtain energy from glucose ✅
-- C) how glucose is made in the liver
-- D) why muscles do not need oxygen
+- A) why muscles can work without oxygen
+- B) how glucose is produced in the liver
+- C) how mitochondria were first discovered
+- D) how cells obtain energy from glucose ✅
 - E) why plants do not carry out respiration
 
 Açıklama: Metin hücrelerin glikozdan nasıl enerji elde ettiğini anlatır.
 
 **☐ fen-p038-q2 (cikarim)** It can be inferred from the passage that during intense exercise, muscles ___.
 
-- A) produce more oxygen
-- B) do not need energy
-- C) stop using glucose
-- D) may produce energy less efficiently ✅
-- E) carry out photosynthesis
+- A) stop breaking down glucose entirely
+- B) no longer need any energy at all
+- C) may produce energy less efficiently ✅
+- D) produce more oxygen than they use
+- E) carry out a form of photosynthesis
 
 Açıklama: Oksijeni yetersiz kalan kaslar daha az verimli bir sürece geçer; enerji daha az verimli üretilir.
 
 **☐ fen-p038-q3 (baglam)** The word 'presence' in the passage is closest in meaning to ___.
 
-- A) temperature
-- B) existence ✅
-- C) shortage
+- A) shortage
+- B) movement
+- C) existence ✅
 - D) absence
-- E) movement
+- E) temperature
 
 Açıklama: 'in the presence of oxygen' oksijen varken, oksijen varlığında demektir.
 
@@ -250,31 +250,31 @@ Açıklama: 'in the presence of oxygen' oksijen varken, oksijen varlığında de
 
 **☐ fen-p039-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how catalysts are used up in reactions
-- B) why water is a dangerous solvent
-- C) why the chemical industry should be closed
-- D) the history of toxic waste
-- E) how chemistry can be made cleaner and more efficient ✅
+- A) why the chemical industry should be closed down
+- B) why water is a dangerous solvent in most factories
+- C) the history of toxic waste from chemical factories
+- D) how chemistry can be made cleaner and more efficient ✅
+- E) how catalysts are used up during chemical reactions
 
 Açıklama: Metin kimyanın nasıl daha temiz ve verimli hâle getirilebileceğini anlatır.
 
 **☐ fen-p039-q2 (cikarim)** It can be inferred from the passage that a catalyst ___.
 
-- A) is a type of solvent
-- B) is destroyed in every reaction
-- C) always increases pollution
-- D) only works at high temperatures
+- A) works only at very high temperatures
+- B) usually increases the pollution produced
+- C) is destroyed in every reaction it speeds up
+- D) is a kind of harmless liquid solvent
 - E) can be used again after a reaction ✅
 
 Açıklama: Katalizör tükenmeden tepkimeyi hızlandırır; tepkimeden sonra yeniden kullanılabilir.
 
 **☐ fen-p039-q3 (baglam)** The word 'hazardous' in the passage is closest in meaning to ___.
 
-- A) cheap
-- B) liquid
-- C) dangerous ✅
-- D) useful
-- E) common
+- A) useful
+- B) common
+- C) cheap
+- D) dangerous ✅
+- E) liquid
 
 Açıklama: 'hazardous solvents' tehlikeli çözücüler demektir.
 
@@ -292,30 +292,30 @@ Açıklama: 'hazardous solvents' tehlikeli çözücüler demektir.
 
 **☐ fen-p040-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why Mars is colder than the Earth
-- B) how radio signals are produced
-- C) why laboratories cannot study Martian rocks
-- D) the history of human missions to Mars
-- E) how robotic rovers explore Mars and what they have discovered ✅
+- A) how robotic rovers explore Mars and what they have discovered ✅
+- B) how radio signals are sent between Earth and other planets
+- C) the history of human missions to the surface of Mars and the Moon
+- D) why laboratories on Earth cannot study rocks from Mars
+- E) why Mars is much colder and drier than the Earth today
 
 Açıklama: Metin robotik gezgin araçların Mars'ı nasıl keşfettiğini ve neler bulduğunu anlatır.
 
 **☐ fen-p040-q2 (cikarim)** It can be inferred from the passage that controlling a rover from Earth in real time ___.
 
-- A) is impossible because of the signal delay ✅
-- B) is easier than on the Moon
-- C) needs no radio signals
-- D) is how all decisions are made
-- E) takes less than a second
+- A) is easier than controlling one on the Moon
+- B) is impossible because of the signal delay ✅
+- C) can be done without any radio signals
+- D) is the way all of its decisions are made
+- E) takes less than a second for each command
 
 Açıklama: Sinyaller dakikalarca gecikir; aracı anlık olarak Dünya'dan yönetmek olanaksızdır.
 
 **☐ fen-p040-q3 (baglam)** The word 'examine' in the passage is closest in meaning to ___.
 
-- A) study carefully ✅
-- B) send
-- C) collect
-- D) clean
+- A) send
+- B) collect
+- C) clean
+- D) study carefully ✅
 - E) destroy
 
 Açıklama: 'laboratories can examine them' laboratuvarlar onları dikkatle inceleyebilir demektir.
@@ -334,31 +334,31 @@ Açıklama: 'laboratories can examine them' laboratuvarlar onları dikkatle ince
 
 **☐ fen-p041-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how forests grow back after fires
-- B) why wildfires never happen naturally
+- A) how firefighters are trained to control fires in strong winds
+- B) how forests grow back naturally in the years after a wildfire
 - C) why wildfires are becoming more dangerous and how authorities respond ✅
-- D) why smoke is harmless
-- E) how firefighters are trained
+- D) why wildfires never happen naturally and are always caused by people
+- E) why smoke from wildfires is harmless to people far away from them
 
 Açıklama: Metin orman yangınlarının neden daha tehlikeli hâle geldiğini ve yetkililerin nasıl karşılık verdiğini anlatır.
 
 **☐ fen-p041-q2 (cikarim)** It can be inferred from the passage that removing dry material from forests ___.
 
-- A) causes more wildfires
-- B) increases air pollution
-- C) makes droughts longer
-- D) can reduce the fuel available to a fire ✅
-- E) is the job of the wind
+- A) increases the amount of air pollution
+- B) can reduce the fuel available to a fire ✅
+- C) spreads the flames more rapidly
+- D) makes droughts longer and more severe
+- E) can cause more wildfires than it prevents
 
 Açıklama: Kuraklık ormanları yakıta dönüştürür; kuru malzemeyi temizlemek yangının yakıtını azaltır.
 
 **☐ fen-p041-q3 (baglam)** The word 'ignite' in the passage is closest in meaning to ___.
 
-- A) grow
-- B) dry out
+- A) cool down
+- B) grow
 - C) disappear
-- D) cool down
-- E) catch fire ✅
+- D) catch fire ✅
+- E) dry out
 
 Açıklama: 'can ignite from a single spark' tek bir kıvılcımla tutuşabilir demektir.
 
@@ -376,30 +376,30 @@ Açıklama: 'can ignite from a single spark' tek bir kıvılcımla tutuşabilir 
 
 **☐ fen-p042-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the growing problem of electronic waste and possible solutions ✅
-- B) why gold is used in washing machines
-- C) why landfill sites are the best solution
-- D) the dangers of mining copper
-- E) how mobile phones are manufactured
+- A) why gold and copper are used in modern washing machines
+- B) the growing problem of electronic waste and possible solutions ✅
+- C) the way mobile phones are designed and manufactured
+- D) the dangers of mining copper and other valuable metals
+- E) why landfill is the best way to deal with old phones and other electronics
 
 Açıklama: Metin büyüyen elektronik atık sorununu ve olası çözümleri anlatır.
 
 **☐ fen-p042-q2 (cikarim)** It can be inferred from the passage that informal recycling ___.
 
-- A) is required by law
-- B) produces no pollution
-- C) recovers all the valuable metals
-- D) is the safest way to recover metals
-- E) can be harmful to the health of workers ✅
+- A) produces no pollution at all
+- B) recovers all of the valuable metals
+- C) is the safest way to recover copper
+- D) is required by law in most countries
+- E) can harm the health of workers ✅
 
 Açıklama: Kayıt dışı işlemede işçiler zehirli dumanlar solur; bu sağlıklarına zararlıdır.
 
 **☐ fen-p042-q3 (baglam)** The word 'dismantle' in the passage is closest in meaning to ___.
 
 - A) sell
-- B) take apart ✅
-- C) charge
-- D) build
+- B) charge
+- C) build
+- D) take apart ✅
 - E) repair
 
 Açıklama: 'easier to dismantle' sökülmesi daha kolay demektir.
@@ -418,31 +418,31 @@ Açıklama: 'easier to dismantle' sökülmesi daha kolay demektir.
 
 **☐ fen-p043-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why medieval clocks were more accurate than modern ones
-- B) how clocks have become more and more accurate and why this matters ✅
-- C) why satellites do not need clocks
-- D) how quartz is mined
-- E) how to repair a mechanical watch
+- A) why satellite navigation systems no longer depend on precise clocks
+- B) why medieval clocks were more accurate than modern quartz watches
+- C) how to repair a mechanical watch that gains several minutes a day
+- D) how quartz crystals are mined and prepared for use in watches
+- E) how clocks have become ever more accurate and why this matters ✅
 
 Açıklama: Metin saatlerin nasıl giderek daha doğru hâle geldiğini ve bunun neden önemli olduğunu anlatır.
 
 **☐ fen-p043-q2 (cikarim)** It can be inferred from the passage that a satellite clock that was wrong by a few millionths of a second ___.
 
-- A) would vibrate faster
-- B) would stop the satellite
-- C) would have no effect on navigation
-- D) would be more accurate than an atomic clock
-- E) could give a position that is wrong by about a kilometre ✅
+- A) would be more accurate than an atomic clock
+- B) would have no noticeable effect on satellite navigation
+- C) could give a position wrong by about a kilometre ✅
+- D) would stop the satellite from working at all
+- E) would make its quartz crystals vibrate faster
 
 Açıklama: Saniyenin milyonda biri yaklaşık 300 metreye karşılık gelir; birkaç milyonda birlik hata yaklaşık bir kilometrelik konum hatası demektir.
 
 **☐ fen-p043-q3 (baglam)** The word 'merely' in the passage is closest in meaning to ___.
 
-- A) rarely
-- B) not
-- C) fully
-- D) very
-- E) only ✅
+- A) only ✅
+- B) very
+- C) not
+- D) rarely
+- E) fully
 
 Açıklama: 'not merely academic' yalnızca kuramsal değil demektir.
 

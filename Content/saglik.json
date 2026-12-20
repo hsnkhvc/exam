@@ -12756,7 +12756,8 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p043"
+        "sag-p043",
+        "sag-p044"
       ],
       "rank": 403,
       "approved": false
@@ -12844,7 +12845,7 @@
       },
       "synonyms": [],
       "paragraphs": [
-        "sag-p044"
+        "sag-p038"
       ],
       "rank": 406,
       "approved": false
@@ -17410,7 +17411,6 @@
         "constant"
       ],
       "paragraphs": [
-        "sag-p038",
         "sag-p041"
       ],
       "rank": 553,
@@ -22308,8 +22308,8 @@
           "tr": "İğneden sonra bir öğünü atlarlarsa hipoglisemi gelişebilir ve terleme ile bilinç bulanıklığına yol açabilir."
         },
         {
-          "en": "On the other hand, persistent hyperglycaemia damages the eyes, kidneys and nerves over many years.",
-          "tr": "Öte yandan sürekli hiperglisemi yıllar içinde gözlere, böbreklere ve sinirlere zarar verir."
+          "en": "On the other hand, persistent hyperglycaemia damages the eyes, kidneys and nerves over many years, so patients are taught to check each foot daily.",
+          "tr": "Öte yandan sürekli hiperglisemi yıllar içinde gözlere, böbreklere ve sinirlere zarar verir; bu yüzden hastalara her gün iki ayağını da kontrol etmeleri öğretilir."
         },
         {
           "en": "Diabetic patients therefore learn to adjust their dose, and those who adhere to their plan avoid most serious consequences.",
@@ -22354,10 +22354,6 @@
           "form": "hypoglycaemia"
         },
         {
-          "word": "sag-0553",
-          "form": "persistent"
-        },
-        {
           "word": "sag-0574",
           "form": "hyperglycaemia"
         },
@@ -22376,6 +22372,10 @@
         {
           "word": "sag-0545",
           "form": "consequences"
+        },
+        {
+          "word": "sag-0406",
+          "form": "foot"
         }
       ],
       "questions": [
@@ -22874,8 +22874,8 @@
           "tr": "Kötü duruş kaslara sürekli yük bindirir; kaslar zamanla zayıflar ve ağrır."
         },
         {
-          "en": "In rare cases, the pain spreads down the arm or even reaches the foot, suggesting a spinal problem that needs medical attention.",
-          "tr": "Nadir durumlarda ağrı kola yayılır, hatta ayağa kadar ulaşır; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder."
+          "en": "In rare cases, the pain spreads down the arm or causes numbness in the hand, suggesting a spinal problem that needs medical attention.",
+          "tr": "Nadir durumlarda ağrı kola yayılır ya da elde uyuşukluğa yol açar; bu da tıbbi müdahale gerektiren bir omurilik sorununa işaret eder."
         },
         {
           "en": "For most people, however, a simple combined approach works best.",
@@ -22916,8 +22916,8 @@
           "form": "pain"
         },
         {
-          "word": "sag-0406",
-          "form": "foot"
+          "word": "sag-0403",
+          "form": "hand"
         },
         {
           "word": "sag-0493",
@@ -23123,8 +23123,8 @@
       "title": "Preparing for surgery",
       "sentences": [
         {
-          "en": "Before an operation, the medical team follows a careful sequence of safety checks.",
-          "tr": "Bir ameliyattan önce tıbbi ekip dikkatli bir güvenlik kontrolleri sırası izler."
+          "en": "Before an operation, the medical team follows a careful sequence of checks to determine whether it is safe to proceed.",
+          "tr": "Bir ameliyattan önce tıbbi ekip, ameliyata geçmenin güvenli olup olmadığını belirlemek için dikkatli bir kontrol sırası izler."
         },
         {
           "en": "A nurse measures blood pressure and body temperature and asks whether the patient has any allergy, especially to antibiotics or latex.",
@@ -23139,8 +23139,8 @@
           "tr": "Sallanan bir diş de not edilir, çünkü solunum tüpü yerleştirilirken zarar görebilir."
         },
         {
-          "en": "After surgery, a pharmacist prepares the medicines, which are often given by syringe, and good care in the subsequent days helps to determine the final outcome.",
-          "tr": "Ameliyattan sonra bir eczacı ilaçları hazırlar; bunlar çoğunlukla şırıngayla verilir ve sonraki günlerdeki iyi bakım nihai sonucun belirlenmesine yardımcı olur."
+          "en": "After surgery, a pharmacist prepares the painkillers, some of which are given with a syringe, and good care in the subsequent days improves the outcome.",
+          "tr": "Ameliyattan sonra bir eczacı ağrı kesicileri hazırlar; bunların bir kısmı şırıngayla verilir ve sonraki günlerdeki iyi bakım sonucu iyileştirir."
         }
       ],
       "targets": [
@@ -23210,24 +23210,24 @@
       "title": "Advances in chemotherapy",
       "sentences": [
         {
-          "en": "For decades, chemotherapy has been a central part of cancer treatment.",
-          "tr": "Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır."
+          "en": "For decades, chemotherapy has been a central part of cancer treatment, and researchers still undertake trials of new drugs.",
+          "tr": "Kemoterapi onlarca yıldır kanser tedavisinin temel bir parçasıdır ve araştırmacılar hâlâ yeni ilaçlarla denemeler yürütmektedir."
         },
         {
           "en": "Many of these drugs are derived from plants; for example, one widely used medicine was first obtained from the bark of the Pacific yew tree.",
           "tr": "Bu ilaçların çoğu bitkilerden elde edilir; örneğin yaygın kullanılan bir ilaç ilk kez Pasifik porsuk ağacının kabuğundan elde edilmiştir."
         },
         {
-          "en": "The drugs disrupt the division of cancer cells, but they also damage healthy cells, which explains side effects such as hair loss.",
-          "tr": "Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu da saç dökülmesi gibi yan etkileri açıklar."
+          "en": "The drugs disrupt the division of cancer cells, but they also damage healthy cells, so side effects such as hair loss are rarely negligible.",
+          "tr": "Bu ilaçlar kanser hücrelerinin bölünmesini bozar; ancak sağlıklı hücrelere de zarar verir, bu yüzden saç dökülmesi gibi yan etkiler nadiren önemsizdir."
         },
         {
-          "en": "Tumours can also acquire resistance, so patients who undertake a second course may exhibit a weaker response than in the previous one.",
+          "en": "Tumours can also acquire resistance, so patients who undergo a second course may exhibit a weaker response than in the previous one.",
           "tr": "Tümörler ayrıca direnç kazanabilir; bu nedenle ikinci bir tedavi kürüne giren hastalar bir öncekine göre daha zayıf bir yanıt gösterebilir."
         },
         {
-          "en": "Newer combinations have contributed to dramatically better survival and modern anti-sickness drugs enable doctors to control nausea, so side effects are readily managed and are sometimes negligible.",
-          "tr": "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş, modern bulantı önleyici ilaçlar da doktorların bulantıyı kontrol etmesine olanak sağlamıştır; böylece yan etkiler kolayca yönetilebilmekte ve bazen önemsiz kalmaktadır."
+          "en": "Newer combinations have contributed to dramatically better survival, and modern drugs enable doctors to control nausea readily, so side effects are easier to manage than in the past.",
+          "tr": "Yeni kombinasyonlar sağkalımın büyük ölçüde iyileşmesine katkıda bulunmuş, modern ilaçlar da doktorların bulantıyı kolayca kontrol etmesine olanak sağlamıştır; böylece yan etkiler geçmişe göre daha kolay yönetilebilmektedir."
         }
       ],
       "targets": [
@@ -23425,13 +23425,13 @@
       "paragraph": "sag-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Intense training is more useful than moderate activity.",
-        "Regular exercise supports heart health, but only as long as it is continued.",
-        "Most adults exercise several times a week.",
-        "Body weight has little to do with heart problems.",
-        "Blood pressure cannot be changed by lifestyle."
+        "Intense training protects the heart far better than moderate daily activity.",
+        "Most adults already exercise enough to keep their blood pressure low.",
+        "Regular exercise protects the heart, but its benefits fade if it stops.",
+        "Exercise lowers blood pressure, but its effect on the heart is unclear.",
+        "Body weight matters more for heart health than physical activity does."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin düzenli egzersizin kalbe yararını anlatır ve son cümlelerde yararın sürekliliğe bağlı olduğunu vurgular.",
       "approved": false
     },
@@ -23441,13 +23441,13 @@
       "paragraph": "sag-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "only young people benefit from physical activity",
-        "daily walks are more effective than any other activity",
-        "a person who stops exercising may lose its protective effect on the heart",
-        "inactive adults never have high blood pressure",
-        "experts recommend training as hard as possible"
+        "people who stop exercising may lose its benefits for the heart",
+        "consistency matters less than the intensity of each training session",
+        "inactive adults usually have lower blood pressure than active ones",
+        "people who exercise intensely gain benefits that last for many years",
+        "a daily walk is too gentle to have any real effect on fitness"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metne göre antrenman bırakılınca yararlar birkaç ay içinde kaybolur; dolayısıyla koruyucu etki de azalabilir.",
       "approved": false
     },
@@ -23457,11 +23457,11 @@
       "paragraph": "sag-p001",
       "text": "The word 'maintain' in the passage is closest in meaning to ___.",
       "options": [
-        "prevent",
+        "indicate",
         "keep",
+        "prevent",
         "reduce",
-        "measure",
-        "indicate"
+        "measure"
       ],
       "answer": 1,
       "explanation": "Metinde 'maintain a healthy weight' sağlıklı kiloyu korumak/sürdürmek anlamındadır; en yakın seçenek 'keep'.",
@@ -23474,13 +23474,13 @@
       "paragraph": "sag-p002",
       "text": "The passage mainly focuses on ___.",
       "options": [
-        "the history of screening programmes",
-        "how the immune system fights infection",
-        "the cost of medical treatment in different countries",
-        "the symptoms of serious infections",
-        "why detecting chronic diseases early is important"
+        "why chronic diseases always cause serious symptoms very early",
+        "why regular check-ups are no longer needed in modern health care",
+        "how the immune system protects the body against chronic disease",
+        "why detecting chronic diseases at an early stage is important",
+        "how screening programmes have reduced the cost of health care"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metnin merkezinde kronik hastalıklarda erken tanının neden önemli olduğu vardır.",
       "approved": false
     },
@@ -23490,13 +23490,13 @@
       "paragraph": "sag-p002",
       "text": "According to the passage, why do patients often seek help late?",
       "options": [
-        "Because chronic diseases may show few symptoms in their early stages.",
-        "Because treatment is always simple.",
-        "Because screening programmes are free.",
-        "Because the immune system becomes stronger.",
-        "Because doctors refuse routine check-ups."
+        "Because screening programmes are too expensive for most of them.",
+        "Because chronic diseases may cause few symptoms at first.",
+        "Because treatment is simpler once the disease has become serious.",
+        "Because doctors rarely notice small changes during check-ups.",
+        "Because a weak immune system makes infections hard to detect."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "İlk iki cümleye göre kronik hastalıklar erken evrede az belirti verdiği için hastalar geç başvurur.",
       "approved": false
     },
@@ -23506,13 +23506,13 @@
       "paragraph": "sag-p002",
       "text": "The word 'assess' in the passage is closest in meaning to ___.",
       "options": [
-        "evaluate",
         "prevent",
         "ignore",
-        "treat",
-        "increase"
+        "evaluate",
+        "increase",
+        "treat"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'assess risk factors' risk etkenlerini değerlendirmek demektir; en yakın anlam 'evaluate'.",
       "approved": false,
       "word": "sag-0014"
@@ -23523,13 +23523,13 @@
       "paragraph": "sag-p003",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Type 2 diabetes is caused only by genetic factors.",
-        "Obesity is a rare problem in most countries.",
-        "Physical activity is less important than medication for diabetes.",
-        "Obesity is strongly linked to type 2 diabetes, but lifestyle changes can lower the risk.",
-        "Insulin has no effect on the level of sugar in the blood."
+        "Obesity is closely linked to type 2 diabetes, but weight loss can help.",
+        "Obesity causes type 2 diabetes by stopping the body producing insulin.",
+        "Obesity has become less common, so type 2 diabetes is also declining.",
+        "Type 2 diabetes is mainly genetic, so lifestyle changes rarely help.",
+        "Medication is now more important than diet in preventing diabetes."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin obezitenin tip 2 diyabetle bağlantısını açıklar ve beslenme ile fiziksel etkinliğin riski azaltabileceğini vurgular.",
       "approved": false
     },
@@ -23539,11 +23539,11 @@
       "paragraph": "sag-p003",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "diet has no influence on type 2 diabetes",
-        "excess weight improves the way cells respond to insulin",
-        "losing even a small amount of weight may help the body control blood sugar",
-        "genetic factors make prevention impossible",
-        "people with type 2 diabetes produce no insulin at all"
+        "excess weight improves the way the body's cells respond to insulin",
+        "genetic factors make it impossible to prevent type 2 diabetes",
+        "even a small weight loss may help the body control blood sugar",
+        "people with type 2 diabetes produce no insulin of their own at all",
+        "only a very large weight loss can change the body's response to insulin"
       ],
       "answer": 2,
       "explanation": "Son cümleye göre küçük bir kilo kaybı bile vücudun insüline yanıtını güçlendirir; bu da kan şekerinin daha iyi kontrol edilmesi demektir.",
@@ -23555,13 +23555,13 @@
       "paragraph": "sag-p003",
       "text": "The word 'impair' in the passage is closest in meaning to ___.",
       "options": [
-        "regulate",
         "weaken",
         "identify",
-        "enhance",
-        "measure"
+        "measure",
+        "regulate",
+        "enhance"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'impair the way cells respond' hücrelerin yanıtını bozmak, zayıflatmak anlamındadır; en yakın seçenek 'weaken'.",
       "approved": false,
       "word": "sag-0057"
@@ -23572,13 +23572,13 @@
       "paragraph": "sag-p004",
       "text": "What is the passage mainly about?",
       "options": [
-        "Vaccines protect both individuals and communities, but only when enough people are vaccinated.",
-        "Newborn babies should receive every vaccine immediately.",
-        "Epidemics can no longer occur in modern societies.",
-        "Bacteria are not affected by the immune system.",
-        "Vaccines are more dangerous than the diseases they prevent."
+        "Epidemics have disappeared now that most communities are fully vaccinated.",
+        "Accurate information about vaccines matters less than high vaccination rates.",
+        "Vaccines protect individuals and communities if enough people are vaccinated.",
+        "Vaccines protect the people who receive them but not the rest of the community.",
+        "Newborn babies are the group that benefits most from receiving vaccines directly."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Metin aşının hem bireyi hem topluluğu koruduğunu, ancak bunun yüksek aşılama oranına bağlı olduğunu anlatır.",
       "approved": false
     },
@@ -23588,13 +23588,13 @@
       "paragraph": "sag-p004",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "vaccinated people never become ill",
-        "patients with weak immune systems should receive extra doses",
-        "a virus spreads more easily when most people are immune",
-        "a fall in vaccination rates could put newborn babies at greater risk",
-        "trust in vaccines does not depend on information"
+        "patients with weak immune systems should receive extra vaccine doses",
+        "falling vaccination rates could put newborn babies at greater risk",
+        "trust in vaccination programmes does not depend on accurate information",
+        "vaccinated people never develop any illness after a real infection",
+        "a virus spreads more easily when most people in a community are immune"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Aşılar aşı olamayan bebekleri de korur; oranlar düşerse korunmasız gruplar yeniden açıkta kalır.",
       "approved": false
     },
@@ -23605,12 +23605,12 @@
       "text": "The word 'vulnerable' in the passage is closest in meaning to ___.",
       "options": [
         "widely known",
-        "fully recovered",
         "easily harmed",
+        "well protected",
         "highly educated",
-        "well protected"
+        "fully recovered"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'vulnerable groups' kolayca zarar görebilecek, korunmasız gruplar demektir.",
       "approved": false,
       "word": "sag-0063"
@@ -23621,13 +23621,13 @@
       "paragraph": "sag-p005",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Antibiotics are no longer useful in modern medicine.",
-        "Surgery is the best treatment for every infection.",
-        "The misuse of antibiotics is creating resistant bacteria, and several measures are needed to deal with this.",
-        "Viral illnesses should always be treated with antibiotics.",
-        "Resistant bacteria can only be found in hospitals."
+        "Surgery has replaced antibiotics as the main treatment for most serious infections.",
+        "The misuse of antibiotics creates resistant bacteria, which calls for several measures.",
+        "Antibiotics have lost their value because most bacteria are now resistant to them.",
+        "Resistant bacteria are found only in hospitals, so the problem is easy to control.",
+        "New antibiotics are being introduced quickly enough to solve the problem of resistance."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin antibiyotiklerin yanlış kullanımının dirence yol açtığını ve bununla mücadele için önlemler gerektiğini anlatır.",
       "approved": false
     },
@@ -23637,13 +23637,13 @@
       "paragraph": "sag-p005",
       "text": "The author suggests that ___.",
       "options": [
-        "bacteria cannot spread between patients",
-        "resistant infections are easier to treat than ordinary ones",
-        "many new antibiotics have been introduced recently",
-        "patients should stop their treatment as soon as they feel better",
-        "prescribing antibiotics for viral illnesses contributes to the problem of resistance"
+        "many effective new antibiotics have been introduced in recent decades",
+        "prescribing antibiotics for viral illnesses adds to the problem of resistance",
+        "resistant infections usually need shorter therapy than ordinary infections",
+        "patients should stop their treatment as soon as they start to feel better",
+        "resistant bacteria rarely spread from one patient to another in hospitals"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Uzmanların önerisi viral hastalıklarda antibiyotikten kaçınmaktır; demek ki bu kullanım direnç sorununu büyütür.",
       "approved": false
     },
@@ -23653,13 +23653,13 @@
       "paragraph": "sag-p005",
       "text": "The word 'survive' in the passage is closest in meaning to ___.",
       "options": [
-        "cause pain",
+        "become weaker",
         "multiply quickly",
-        "disappear completely",
         "stay alive",
-        "become weaker"
+        "disappear completely",
+        "cause pain"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "'some bacteria survive' bazı bakterilerin hayatta kaldığını anlatır; en yakın anlam 'stay alive'.",
       "approved": false,
       "word": "sag-0045"
@@ -23670,13 +23670,13 @@
       "paragraph": "sag-p006",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Memory problems are always caused by stress.",
-        "Depression has no effect on sleep.",
-        "Sleep is only important for physical health.",
-        "Most adults sleep more than they need.",
-        "Sleep and mental health influence each other, so improving sleep can support treatment."
+        "Most adults sleep more than they need, which can make depression worse.",
+        "Lack of sleep mainly causes tiredness and has little effect on mood or memory.",
+        "Sleep and mental health affect each other, so better sleep can support treatment.",
+        "Treatment for depression works best when sleep habits are left unchanged.",
+        "Poor sleep causes depression, but depression itself has no effect on sleep."
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin uyku ile ruh sağlığının birbirini etkilediğini ve uyku düzeninin tedavinin parçası olduğunu anlatır.",
       "approved": false
     },
@@ -23686,11 +23686,11 @@
       "paragraph": "sag-p006",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "tiredness is the only result of poor sleep",
-        "sleep has no role in controlling emotions",
-        "treatment plans rarely consider sleep",
-        "people with depression usually sleep very well",
-        "treating sleep problems may help reduce symptoms of depression"
+        "the brain does not need sleep in order to regulate the emotions",
+        "most treatment plans for depression do not take sleep into account",
+        "people with depression usually sleep longer and better than others",
+        "tiredness is the only real consequence of getting too little sleep",
+        "treating sleep problems may help reduce the symptoms of depression"
       ],
       "answer": 4,
       "explanation": "İlişki iki yönlü olduğuna göre uyku sorunlarını gidermek depresyon belirtilerini de hafifletebilir.",
@@ -23703,12 +23703,12 @@
       "text": "The word 'regulate' in the passage is closest in meaning to ___.",
       "options": [
         "ignore",
-        "control",
         "avoid",
         "increase",
+        "control",
         "measure"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'regulate emotions' duyguları düzenlemek, denetlemek demektir; en yakın anlam 'control'.",
       "approved": false,
       "word": "sag-0065"
@@ -23719,13 +23719,13 @@
       "paragraph": "sag-p007",
       "text": "What is the passage mainly about?",
       "options": [
-        "Although age is the main risk factor, lifestyle may also affect the risk of dementia.",
-        "Mental activity has no effect on memory.",
-        "Dementia can now be cured with a healthy diet.",
-        "Only older people with high cholesterol develop dementia.",
-        "Inflammation protects brain tissue from damage."
+        "Lifestyle is now known to be a stronger risk factor for dementia than age.",
+        "Dementia is caused mainly by high cholesterol rather than by ageing itself.",
+        "Age is the main risk factor, but lifestyle may also affect dementia risk.",
+        "A healthy diet and mental activity can reverse dementia in its early stages.",
+        "Chronic inflammation protects brain tissue from the damage seen in dementia."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Metin yaşın en güçlü etken olduğunu, ama yaşam tarzının da demans riskini etkileyebileceğini anlatır.",
       "approved": false
     },
@@ -23735,11 +23735,11 @@
       "paragraph": "sag-p007",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "smoking protects blood vessels in the brain",
-        "treatments can already reverse dementia",
-        "researchers no longer consider age important",
-        "dementia always begins at a young age",
-        "a healthy lifestyle may lower the risk of dementia even though it cannot cure it"
+        "smoking and lack of exercise have no link with damage to blood vessels",
+        "researchers no longer regard age as an important risk factor for dementia",
+        "mental activity is useful for the heart but has no effect on dementia",
+        "a healthy diet can reverse the changes that dementia causes in the brain",
+        "a healthy lifestyle may delay dementia even though it cannot cure it"
       ],
       "answer": 4,
       "explanation": "Metne göre tedavi hastalığı geri çeviremez, ama sağlıklı alışkanlıklar başlangıcı geciktirebilir.",
@@ -23751,10 +23751,10 @@
       "paragraph": "sag-p007",
       "text": "The word 'deteriorate' in the passage is closest in meaning to ___.",
       "options": [
-        "develop early",
         "recover fully",
         "stay the same",
         "improve slowly",
+        "develop early",
         "become worse"
       ],
       "answer": 4,
@@ -23768,13 +23768,13 @@
       "paragraph": "sag-p008",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Every tumour found by screening is malignant.",
-        "Screening is useful only after symptoms appear.",
-        "Physicians no longer need tissue samples to diagnose cancer.",
+        "Every tumour found by screening turns out to be malignant later.",
+        "Tissue samples are no longer needed to decide if a tumour is malignant.",
         "Screening helps to find cancer early, when it is easier to treat.",
-        "Regular screening has no effect on the number of deaths."
+        "Regular screening has little effect on the number of cancer deaths.",
+        "Screening is useful mainly after a patient has noticed symptoms."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin taramanın kanseri belirtiler çıkmadan, tedavisi daha kolayken bulmaya yaradığını anlatır.",
       "approved": false
     },
@@ -23784,11 +23784,11 @@
       "paragraph": "sag-p008",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "screening programmes are designed for people who already feel ill",
+        "screening programmes are mainly designed for people who already feel ill",
         "a patient whose cancer has not spread is likely to have a better prognosis",
-        "a positive screening result always confirms cancer",
-        "benign tumours spread more quickly than malignant ones",
-        "further tests are rarely needed after screening"
+        "a positive screening result is enough to confirm that a patient has cancer",
+        "benign tumours usually spread through the body faster than malignant ones",
+        "the prognosis depends more on the patient's age than on how far it spread"
       ],
       "answer": 1,
       "explanation": "Prognoz hastalığın ne kadar yayıldığına bağlıdır; yayılmamış kanserde prognoz daha iyidir.",
@@ -23801,12 +23801,12 @@
       "text": "The word 'crucial' in the passage is closest in meaning to ___.",
       "options": [
         "highly unusual",
-        "completely safe",
-        "very important",
+        "fairly easy",
         "rather painful",
-        "fairly easy"
+        "completely safe",
+        "very important"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'This initial step is crucial' ilk adımın çok önemli olduğunu söyler.",
       "approved": false,
       "word": "sag-0150"
@@ -23817,13 +23817,13 @@
       "paragraph": "sag-p009",
       "text": "The passage mainly discusses ___.",
       "options": [
-        "how to treat a cough with medicine",
-        "the harmful effects of smoking on the body and why quitting is difficult",
-        "the history of cigarette production",
-        "why stroke is more common in young people",
-        "the benefits of nicotine for the heart"
+        "why most smokers find it easy to stop once they know the dangers",
+        "the chemicals in cigarettes and how they are produced in factories",
+        "the reasons why smoking damages the lungs but not the heart",
+        "how nicotine helps the body recover from the damage of smoking",
+        "the harm smoking does to the body and why quitting is difficult"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin sigaranın akciğer, damar ve kalp üzerindeki zararlarını ve bağımlılık nedeniyle bırakmanın zorluğunu anlatır.",
       "approved": false
     },
@@ -23833,13 +23833,13 @@
       "paragraph": "sag-p009",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "only the lungs are affected by smoking",
-        "stopping smoking is beneficial even after many years of damage",
-        "nicotine makes it easier to quit smoking",
-        "smokers rarely have breathing problems",
-        "all the damage caused by smoking is permanent"
+        "the lungs are the only part of the body that smoking affects",
+        "smokers rarely have a cough or any difficulty in breathing",
+        "all the damage caused by smoking is permanent and cannot recover",
+        "nicotine addiction makes it easier for smokers to quit for good",
+        "stopping smoking is beneficial even after many years of damage"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Hasarın bir kısmı sürse de vücut son sigaradan sonra toparlanmaya başlar; yani bırakmak her zaman yararlıdır.",
       "approved": false
     },
@@ -23849,13 +23849,13 @@
       "paragraph": "sag-p009",
       "text": "The word 'persist' in the passage is closest in meaning to ___.",
       "options": [
+        "improve",
         "disappear",
         "begin",
-        "continue",
-        "improve",
-        "spread"
+        "spread",
+        "continue"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'Some of the damage may persist for years' hasarın yıllarca sürebileceğini anlatır.",
       "approved": false,
       "word": "sag-0163"
@@ -23866,13 +23866,13 @@
       "paragraph": "sag-p010",
       "text": "What is the passage mainly about?",
       "options": [
-        "how doctors choose which drug to prescribe",
-        "the cost of producing a new medication",
-        "the long and careful process of testing a new drug before it is used",
-        "the reasons why most drugs are dangerous",
-        "why animals are no longer used in research"
+        "the long and careful process of testing a new drug before use",
+        "the reasons why clinical trials no longer include animal studies",
+        "the high cost of producing a new medicine for ordinary patients",
+        "the way doctors decide which drug to prescribe for each patient",
+        "the reasons why most new drugs are found to be too dangerous"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin yeni bir ilacın hastalara ulaşmadan önce geçtiği araştırma aşamalarını anlatır.",
       "approved": false
     },
@@ -23882,13 +23882,13 @@
       "paragraph": "sag-p010",
       "text": "It can be inferred from the passage that a placebo is used in order to ___.",
       "options": [
-        "compare the real effect of the drug with no treatment",
-        "reduce the cost of the trial",
-        "increase the benefits of the drug",
-        "make the trial shorter",
-        "replace the drug if it fails"
+        "reduce the total cost of running the clinical trial",
+        "compare the drug's real effect with receiving no treatment",
+        "shorten the ten years that the approval process takes",
+        "increase the benefits that the new drug can provide",
+        "give patients a safe option if the new drug fails"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Plasebo, ilacın gerçek etkisini ölçmek için karşılaştırma grubu oluşturur.",
       "approved": false
     },
@@ -23898,13 +23898,13 @@
       "paragraph": "sag-p010",
       "text": "The word 'administered' in the passage is closest in meaning to ___.",
       "options": [
+        "banned",
         "sold",
         "given",
-        "banned",
-        "refused",
-        "produced"
+        "produced",
+        "refused"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'the drug is administered' ilacın verildiği, uygulandığı anlamındadır.",
       "approved": false,
       "word": "sag-0188"
@@ -23915,13 +23915,13 @@
       "paragraph": "sag-p011",
       "text": "The main purpose of the passage is to ___.",
       "options": [
-        "explain how infectious diseases spread and how their spread can be slowed",
-        "show that fever is the most dangerous symptom",
-        "argue that pandemics cannot be detected early",
-        "describe the structure of a virus in detail",
-        "prove that washing hands removes all danger of infection"
+        "argue that pandemics are impossible to detect at an early stage",
+        "explain why local outbreaks rarely turn into a global pandemic",
+        "describe how antibodies are produced after a person has a fever",
+        "show that washing hands can remove all danger of infection",
+        "explain how infectious diseases spread and how spread can be slowed"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin bulaşıcı hastalıkların nasıl yayıldığını ve yayılmanın nasıl yavaşlatılabileceğini açıklar.",
       "approved": false
     },
@@ -23931,13 +23931,13 @@
       "paragraph": "sag-p011",
       "text": "According to the passage, a new pathogen can spread very quickly because ___.",
       "options": [
-        "hospitals have too few patients",
-        "washing hands increases transmission",
-        "people have not yet developed antibodies against it",
-        "it is never contagious",
-        "fever prevents the virus from spreading"
+        "new pathogens spread only through direct physical contact",
+        "people with a fever cannot pass it on to other people",
+        "hospitals are not able to measure the incidence of fever",
+        "people have not yet developed any antibodies against it",
+        "washing hands increases the transmission of new viruses"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Yeni bir etkene karşı kimsede antikor olmadığından yerel salgın hızla pandemiye dönüşebilir.",
       "approved": false
     },
@@ -23949,9 +23949,9 @@
       "options": [
         "slowly developing",
         "easily passed on",
+        "easily cured",
         "rarely fatal",
-        "hardly noticed",
-        "easily cured"
+        "hardly noticed"
       ],
       "answer": 1,
       "explanation": "'highly contagious' bir hastalığın kolayca bulaştığı anlamına gelir.",
@@ -23964,11 +23964,11 @@
       "paragraph": "sag-p012",
       "text": "What is the passage mainly about?",
       "options": [
-        "why every mutation causes a serious illness",
-        "how changes in genes can lead to disease, and what is still unknown",
-        "the role of diet in kidney disease",
-        "why environment has no effect on health",
-        "how enzymes help the body process food"
+        "how enzymes help the body to process food and protect the kidneys",
+        "how changes in genes can lead to disease, and what remains unknown",
+        "why every mutation in a gene leads to a serious disease in the body",
+        "how scientists have identified the genes behind most common diseases",
+        "why the environment has no influence on diseases passed on in families"
       ],
       "answer": 1,
       "explanation": "Metin gen mutasyonlarının hastalığa nasıl yol açabileceğini ve henüz bilinmeyenleri anlatır.",
@@ -23980,13 +23980,13 @@
       "paragraph": "sag-p012",
       "text": "It can be inferred from the passage that most common conditions ___.",
       "options": [
-        "are never related to mutations",
-        "cannot be passed from parents to children",
-        "are caused by a single known gene",
-        "affect only the kidney",
-        "are caused by a combination of genes and the environment"
+        "are each caused by a single gene that is known",
+        "cannot be passed on from parents to children",
+        "mainly affect organs such as the kidney or liver",
+        "are caused by both genes and the environment",
+        "are never related to any kind of gene mutation"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Yaygın hastalıklarda ilgili genler henüz saptanamamıştır çünkü çevre de rol oynar; yani hem gen hem çevre etkilidir.",
       "approved": false
     },
@@ -23996,13 +23996,13 @@
       "paragraph": "sag-p012",
       "text": "The word 'alter' in the passage is closest in meaning to ___.",
       "options": [
-        "copy",
         "change",
         "repeat",
-        "protect",
-        "read"
+        "copy",
+        "read",
+        "protect"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'A mutation can alter these instructions' mutasyonun talimatları değiştirebileceğini anlatır.",
       "approved": false,
       "word": "sag-0155"
@@ -24013,11 +24013,11 @@
       "paragraph": "sag-p013",
       "text": "The passage is mainly concerned with ___.",
       "options": [
-        "the way neurons are formed in children",
-        "how the liver repairs itself",
-        "the benefits of moderate drinking for memory",
+        "the reasons why the liver is the only organ that alcohol damages",
+        "the ways in which alcohol helps neurons send signals more quickly",
+        "the benefits of moderate drinking for memory and cognitive function",
         "the short- and long-term effects of alcohol on the brain and body",
-        "laws about alcohol in different countries"
+        "the laws that different countries use to limit the sale of alcohol"
       ],
       "answer": 3,
       "explanation": "Metin alkolün beyin ve vücut üzerindeki kısa ve uzun vadeli etkilerini anlatır.",
@@ -24029,13 +24029,13 @@
       "paragraph": "sag-p013",
       "text": "It can be inferred from the passage that young people are more vulnerable to alcohol because ___.",
       "options": [
-        "alcohol does not affect neurons in young people",
-        "their brains have not finished developing",
         "their livers are stronger than those of adults",
-        "they drink less than adults",
-        "they react more quickly to danger"
+        "they usually drink much less than older adults",
+        "alcohol does not affect neurons in young people",
+        "their brains have not yet finished developing",
+        "they react more quickly to danger than adults"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Gençlerin beyni hâlâ geliştiği için alkolün zararına daha açıktırlar.",
       "approved": false
     },
@@ -24045,13 +24045,13 @@
       "paragraph": "sag-p013",
       "text": "The word 'primarily' in the passage is closest in meaning to ___.",
       "options": [
-        "slowly",
-        "rarely",
         "mainly",
         "suddenly",
+        "slowly",
+        "rarely",
         "partly"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'primarily damages the liver' esas olarak karaciğere zarar verdiğini anlatır.",
       "approved": false,
       "word": "sag-0158"
@@ -24062,11 +24062,11 @@
       "paragraph": "sag-p014",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Pregnant women should avoid all medication.",
-        "A mother's health habits during pregnancy can affect her baby.",
-        "Iron is more important than calcium during pregnancy.",
-        "Regular check-ups are unnecessary during pregnancy.",
-        "Stress has no effect on babies."
+        "Pregnant women should avoid all medication until the baby is born.",
+        "A mother's health and habits during pregnancy can affect her baby.",
+        "Iron is more important than calcium for the baby's bone development.",
+        "Regular check-ups are needed only when a pregnant woman feels unwell.",
+        "Stress and sleep during pregnancy have little effect on the baby."
       ],
       "answer": 1,
       "explanation": "Metin gebelikteki beslenme, uyku, stres ve ilaç kullanımının bebeği etkileyebileceğini anlatır.",
@@ -24078,13 +24078,13 @@
       "paragraph": "sag-p014",
       "text": "It can be inferred from the passage that ___.",
       "options": [
+        "most drugs are safe to take at any stage of pregnancy without advice",
+        "getting enough sleep matters little for the health of pregnant women",
+        "calcium is the mineral that carries oxygen in the mother's blood",
         "reducing stress during pregnancy may help the baby grow normally",
-        "calcium carries oxygen in the blood",
-        "sleep is not important for pregnant women",
-        "all drugs are safe during pregnancy",
-        "doctors do not check weight during pregnancy"
+        "doctors stop measuring weight once a pregnancy has been confirmed"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Araştırmalar sürekli stres altındaki annelerin küçük bebek doğurma olasılığının yüksek olduğunu düşündürür; stresi azaltmak bebeğin normal büyümesine yardım edebilir.",
       "approved": false
     },
@@ -24094,11 +24094,11 @@
       "paragraph": "sag-p014",
       "text": "The word 'adequate' in the passage is closest in meaning to ___.",
       "options": [
-        "expensive",
-        "enough",
         "unusual",
-        "special",
-        "limited"
+        "enough",
+        "expensive",
+        "limited",
+        "special"
       ],
       "answer": 1,
       "explanation": "'adequate nutrition' yeterli beslenme demektir.",
@@ -24111,13 +24111,13 @@
       "paragraph": "sag-p015",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Paracetamol is stronger than any opioid.",
-        "Opioids should never be prescribed after surgery.",
-        "Pain is a rare reason for visiting a doctor.",
-        "Withdrawal symptoms only occur with mild painkillers.",
-        "Painkillers are useful, but strong ones must be used carefully because of their risks."
+        "Opioids should never be prescribed to patients after surgery.",
+        "Withdrawal symptoms occur mainly with mild painkillers like paracetamol.",
+        "Painkillers are useful, but strong ones must be used with care.",
+        "Mild pain can only be relieved with strong medicine like opioids.",
+        "Paracetamol is usually stronger and safer than any type of opioid."
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin ağrı kesicilerin yararlı olduğunu, ancak güçlü olanların tolerans ve yoksunluk riski nedeniyle dikkatli kullanılması gerektiğini anlatır.",
       "approved": false
     },
@@ -24127,13 +24127,13 @@
       "paragraph": "sag-p015",
       "text": "It can be inferred from the passage that a patient who has developed tolerance ___.",
       "options": [
+        "can no longer experience any withdrawal symptoms",
+        "should stop taking the drug suddenly and fully",
+        "will soon stop feeling any pain at all",
         "may need a higher dose to get the same effect",
-        "cannot experience withdrawal symptoms",
-        "has been taking only paracetamol",
-        "should stop the drug suddenly",
-        "no longer feels any pain"
+        "has probably been taking only mild painkillers"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Tolerans aynı dozun zamanla daha az etki göstermesi demektir; aynı etki için daha yüksek doz gerekebilir.",
       "approved": false
     },
@@ -24143,13 +24143,13 @@
       "paragraph": "sag-p015",
       "text": "The word 'relieve' in the passage is closest in meaning to ___.",
       "options": [
-        "ease",
-        "increase",
-        "measure",
         "cause",
+        "measure",
+        "increase",
+        "ease",
         "hide"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'relieve mild pain' hafif ağrıyı gidermek, hafifletmek demektir.",
       "approved": false,
       "word": "sag-0234"
@@ -24160,13 +24160,13 @@
       "paragraph": "sag-p016",
       "text": "The passage mainly describes ___.",
       "options": [
-        "the side effects of antidepressants",
-        "the history of psychiatric hospitals",
-        "what an anxiety disorder is and how it can be treated",
-        "why everyone suffers from insomnia",
-        "how to avoid stressful situations completely"
+        "why everyone who feels nervous has an anxiety disorder",
+        "why antidepressants are the only effective treatment for anxiety",
+        "how insomnia and fatigue cause anxiety disorders to develop",
+        "how people can learn to avoid stressful situations completely",
+        "what an anxiety disorder is and how it can be treated"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Metin kaygı bozukluğunun ne olduğunu, belirtilerini ve tedavisini anlatır.",
       "approved": false
     },
@@ -24177,10 +24177,10 @@
       "text": "It can be inferred from the passage that patients with an anxiety disorder ___.",
       "options": [
         "should continue treatment even after they start to feel better",
-        "never need medication",
-        "rarely have problems with sleep",
-        "only feel worried occasionally",
-        "do not benefit from talking therapy"
+        "usually recover fully without any medication or talking therapy",
+        "rarely suffer from insomnia or fatigue in their daily lives",
+        "only feel worried on a few occasions during the year",
+        "can safely end their treatment as soon as they feel calm"
       ],
       "answer": 0,
       "explanation": "Tedavi erken biterse nüks sık görülür; yani iyileşme başladıktan sonra da tedaviyi sürdürmek gerekir.",
@@ -24192,13 +24192,13 @@
       "paragraph": "sag-p016",
       "text": "The word 'cope' in the passage is closest in meaning to ___.",
       "options": [
+        "deal successfully",
+        "talk loudly",
         "refuse to deal",
         "become ill",
-        "deal successfully",
-        "stay away",
-        "talk loudly"
+        "stay away"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'cope with stressful situations' stresli durumlarla başa çıkmak anlamındadır.",
       "approved": false,
       "word": "sag-0235"
@@ -24209,13 +24209,13 @@
       "paragraph": "sag-p017",
       "text": "What is the passage mainly about?",
       "options": [
-        "why young people suffer more fractures than the elderly",
-        "why calcium is harmful in large amounts",
-        "the causes of menopause",
-        "how arthritis is cured by surgery",
-        "how bones weaken with age and what can be done to protect them"
+        "why calcium alone is enough to prevent bone loss in later life",
+        "how menopause causes arthritis in most elderly women",
+        "how bones weaken with age and what can be done to protect them",
+        "why new drugs have made exercise unnecessary for older people",
+        "why young people suffer more fractures than elderly people do"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin kemiklerin yaşla zayıflamasını ve onları korumanın yollarını anlatır.",
       "approved": false
     },
@@ -24225,13 +24225,13 @@
       "paragraph": "sag-p017",
       "text": "It can be inferred from the passage that exercise helps to prevent fractures because it ___.",
       "options": [
-        "makes people less likely to fall",
-        "cures arthritis completely",
-        "stops the menopause",
-        "replaces the need for calcium",
-        "increases hormone levels in all women"
+        "cures arthritis completely in stiff joints",
+        "slows bone loss in the same way as new drugs",
+        "increases hormone levels after the menopause",
+        "makes people stronger and less likely to fall",
+        "replaces the need for an adequate calcium intake"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Egzersiz güç ve denge kazandırır; denge iyileşince düşme ve dolayısıyla kırık riski azalır.",
       "approved": false
     },
@@ -24241,13 +24241,13 @@
       "paragraph": "sag-p017",
       "text": "The word 'diminish' in the passage is closest in meaning to ___.",
       "options": [
-        "remain",
         "decrease",
         "appear",
+        "remain",
         "rise",
         "change colour"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'hormone levels diminish' hormon düzeylerinin azaldığını anlatır.",
       "approved": false,
       "word": "sag-0256"
@@ -24258,13 +24258,13 @@
       "paragraph": "sag-p018",
       "text": "The passage is mainly concerned with ___.",
       "options": [
+        "the ways in which monitoring stations reduce air pollution",
         "the harmful effects of air pollution on the lungs and heart",
-        "how to cure asthma with exercise",
-        "the design of monitoring stations",
-        "the benefits of living in large cities",
-        "why traffic is decreasing in cities"
+        "the benefits of living in large cities despite the traffic",
+        "the reasons why traffic emissions are falling in most cities",
+        "the reasons why asthma is more common in rural areas"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin hava kirliliğinin akciğer ve kalp üzerindeki zararlarını anlatır.",
       "approved": false
     },
@@ -24274,13 +24274,13 @@
       "paragraph": "sag-p018",
       "text": "It can be inferred from the passage that people with asthma ___.",
       "options": [
-        "produce more oxygen than others",
         "may need to be careful on days when pollution is high",
-        "should move to large cities",
-        "are not affected by air pollution",
-        "cause traffic emissions"
+        "are mainly harmed by carbon monoxide from traffic",
+        "are less affected by air pollution than other people",
+        "can ignore pollution warnings if they feel well",
+        "should move to large cities where hospitals are close"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Kirlilik astım krizlerini sıklaştırır; bu yüzden astımlılar kirliliğin yüksek olduğu günlerde dikkatli olmalıdır.",
       "approved": false
     },
@@ -24290,13 +24290,13 @@
       "paragraph": "sag-p018",
       "text": "The word 'exceed' in the passage is closest in meaning to ___.",
       "options": [
-        "measure",
-        "stay within",
         "go beyond",
+        "fall below",
         "reduce",
-        "fall below"
+        "measure",
+        "stay within"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "'exceed safe limits' güvenli sınırları aşmak demektir.",
       "approved": false,
       "word": "sag-0262"
@@ -24307,11 +24307,11 @@
       "paragraph": "sag-p019",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Probiotic products have been proven to cure most diseases.",
-        "All bacteria in the intestine are harmful.",
-        "Antibiotics have no effect on gut microbes.",
-        "Gut microbes play several useful roles, but much about them is still unknown.",
-        "The stomach can digest all types of food without help."
+        "Most bacteria in the intestine are harmful and should be removed.",
+        "The gut community is the same in almost every healthy individual.",
+        "Probiotic products have been proven to improve health in most people.",
+        "Gut microbes play several useful roles, but much is still unknown.",
+        "Scientists now fully understand how gut microbes inhibit bacteria."
       ],
       "answer": 3,
       "explanation": "Metin bağırsak mikroorganizmalarının yararlı işlevlerini anlatır ve hâlâ bilinmeyenlerin olduğunu vurgular.",
@@ -24323,13 +24323,13 @@
       "paragraph": "sag-p019",
       "text": "It can be inferred from the passage that taking antibiotics ___.",
       "options": [
-        "may change the community of microbes in the gut",
         "has no connection with the digestive system",
-        "always increases immunity",
-        "helps the stomach to digest more food",
-        "makes probiotic products unnecessary"
+        "may change the community of microbes in the gut",
+        "helps the stomach to digest fibre more easily",
+        "always increases the immunity of the patient",
+        "makes probiotic products completely unnecessary"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Bağırsaktaki topluluk antibiyotik kullanımına bağlı olarak değişir.",
       "approved": false
     },
@@ -24339,13 +24339,13 @@
       "paragraph": "sag-p019",
       "text": "The word 'inhibit' in the passage is closest in meaning to ___.",
       "options": [
+        "speed up",
+        "create",
         "examine",
         "feed",
-        "create",
-        "hold back",
-        "speed up"
+        "hold back"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'inhibit the growth of harmful bacteria' zararlı bakterilerin büyümesini engellemek demektir.",
       "approved": false,
       "word": "sag-0239"
@@ -24356,13 +24356,13 @@
       "paragraph": "sag-p020",
       "text": "The passage mainly explains ___.",
       "options": [
-        "how hospitals reduce the risk of infections among patients",
-        "why newborn infants are rarely infected",
-        "how bacteria cause disease in healthy people",
-        "the training of hospital staff",
-        "why surgery is always dangerous"
+        "why newborn infants are rarely infected in hospitals",
+        "why surgery is always dangerous for elderly patients",
+        "how hospital staff are trained to perform surgery safely",
+        "how hospitals reduce the risk of infection among patients",
+        "how bacteria cause disease in otherwise healthy people"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin hastanelerin hasta enfeksiyonlarını önlemek için aldığı önlemleri açıklar.",
       "approved": false
     },
@@ -24372,10 +24372,10 @@
       "paragraph": "sag-p020",
       "text": "It can be inferred from the passage that a patient receiving chemotherapy ___.",
       "options": [
-        "should avoid washing hands",
-        "does not need hygiene measures",
-        "has a stronger immune system than other patients",
-        "cannot be infected through a wound",
+        "could not be infected through an intravenous line",
+        "would have a stronger immune system than others",
+        "would be protected by sterile instruments alone",
+        "would need fewer hygiene measures than other patients",
         "would be especially at risk of infection in hospital"
       ],
       "answer": 4,
@@ -24388,13 +24388,13 @@
       "paragraph": "sag-p020",
       "text": "The word 'hence' in the passage is closest in meaning to ___.",
       "options": [
-        "meanwhile",
+        "although",
         "otherwise",
+        "meanwhile",
         "however",
-        "therefore",
-        "although"
+        "therefore"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'Good hygiene is hence the simplest form of protection' önceki cümleden çıkan sonucu bildirir: bu yüzden.",
       "approved": false,
       "word": "sag-0246"
@@ -24405,13 +24405,13 @@
       "paragraph": "sag-p021",
       "text": "What is the passage mainly about?",
       "options": [
-        "the difference between a heart attack and a stroke",
-        "why defibrillators are dangerous to use",
-        "the long-term treatment of hypertension",
-        "how ambulances are designed",
-        "why fast action by people nearby is essential when the heart stops"
+        "why cardiac arrest usually gives clear warning signs beforehand",
+        "why defibrillators should be used only by trained ambulance staff",
+        "the long-term treatment of hypertension with modern medicines",
+        "why fast action by people nearby matters when the heart stops",
+        "the difference between cardiac arrest and a stroke in the brain"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin kalp durmasında yakındakilerin hızlı davranmasının hayati olduğunu anlatır.",
       "approved": false
     },
@@ -24421,13 +24421,13 @@
       "paragraph": "sag-p021",
       "text": "It can be inferred from the passage that people with hypertension ___.",
       "options": [
-        "do not need to check their blood pressure",
-        "never suffer a heart attack",
+        "always notice clear warning signs before an arrest",
         "may not know that they are at risk of cardiac arrest",
-        "always notice warning signs before cardiac arrest",
-        "cannot be helped by a defibrillator"
+        "are less likely to have a cardiac arrest than others",
+        "do not need to have their blood pressure checked",
+        "cannot be helped by a defibrillator in an emergency"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Birçok kurbanın belirti vermeyen yüksek tansiyonu vardır; yani risk altında olduklarını bilmeyebilirler.",
       "approved": false
     },
@@ -24437,13 +24437,13 @@
       "paragraph": "sag-p021",
       "text": "The word 'facilitate' in the passage is closest in meaning to ___.",
       "options": [
-        "make slower",
-        "make easier",
         "prevent",
+        "make slower",
         "measure",
-        "delay"
+        "delay",
+        "make easier"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "'facilitate recovery' iyileşmeyi kolaylaştırmak demektir.",
       "approved": false,
       "word": "sag-0259"
@@ -24454,13 +24454,13 @@
       "paragraph": "sag-p022",
       "text": "What is the passage mainly about?",
       "options": [
-        "the benefits of eating more calories",
-        "the problem of vitamin and mineral deficiency, even among people who eat enough calories",
-        "why rich countries have no nutritional problems",
-        "why pregnant women should avoid vegetables",
-        "the treatment of anaemia with surgery"
+        "the health benefits of eating more calories in rich and poor countries",
+        "the reasons why malnutrition and hidden hunger are exactly the same",
+        "why rich countries no longer have any serious nutritional problems",
+        "why pregnant women and children need fewer vitamins than other adults",
+        "vitamin and mineral deficiency, even among people who eat enough calories"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin yeterli kalori alan insanlarda bile görülen vitamin ve mineral eksikliğini anlatır.",
       "approved": false
     },
@@ -24470,11 +24470,11 @@
       "paragraph": "sag-p022",
       "text": "It can be inferred from the passage that a person who is not underweight ___.",
       "options": [
-        "cannot develop anaemia",
-        "gets too much iron",
-        "may still suffer from a vitamin or mineral deficiency",
-        "does not need to improve their diet",
-        "always eats enough fruit and vegetables"
+        "always eats enough fruit and vegetables",
+        "cannot develop anaemia or iron deficiency",
+        "may still lack certain vitamins or minerals",
+        "usually gets far too much iron from food",
+        "does not need to change their diet at all"
       ],
       "answer": 2,
       "explanation": "\"Gizli açlık\"ta insanlar bol kalori alıp yine de vitamin eksikliği yaşayabilir.",
@@ -24486,13 +24486,13 @@
       "paragraph": "sag-p022",
       "text": "The word 'notably' in the passage is closest in meaning to ___.",
       "options": [
-        "recently",
+        "especially",
+        "partly",
         "slowly",
         "rarely",
-        "partly",
-        "especially"
+        "recently"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'notably frequent among pregnant women' özellikle gebe kadınlarda sık görüldüğünü anlatır.",
       "approved": false,
       "word": "sag-0355"
@@ -24503,13 +24503,13 @@
       "paragraph": "sag-p023",
       "text": "The passage mainly discusses ___.",
       "options": [
-        "the benefits of sweet drinks",
-        "why fibre causes weight gain",
-        "how to brush teeth correctly",
-        "the history of salt production",
-        "the health effects of too much sugar and salt in the modern diet"
+        "the reasons why salt is less harmful than sugar for the heart",
+        "the best way to brush teeth and prevent tooth decay",
+        "the reasons why fibre in food causes people to gain weight",
+        "the health effects of too much sugar and salt in modern diets",
+        "the benefits of sweet drinks for energy and concentration"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin modern beslenmedeki fazla şeker ve tuzun sağlık üzerindeki etkilerini anlatır.",
       "approved": false
     },
@@ -24519,13 +24519,13 @@
       "paragraph": "sag-p023",
       "text": "It can be inferred from the passage that meals high in fibre ___.",
       "options": [
-        "keep people feeling full for longer",
-        "cause tooth decay",
-        "make people gain weight faster",
-        "contain large amounts of salt",
-        "raise blood pressure"
+        "cause tooth decay more than sweet drinks",
+        "raise blood pressure and harm the kidneys",
+        "keep people feeling full for a longer time",
+        "make people gain weight more quickly",
+        "usually contain large amounts of salt"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Lif oranı düşük öğünler çabuk acıktırır; buradan lifli öğünlerin daha uzun tok tuttuğu çıkarılır.",
       "approved": false
     },
@@ -24535,10 +24535,10 @@
       "paragraph": "sag-p023",
       "text": "The word 'eventually' in the passage is closest in meaning to ___.",
       "options": [
-        "once",
-        "immediately",
-        "in the end",
         "never",
+        "once",
+        "in the end",
+        "immediately",
         "rarely"
       ],
       "answer": 2,
@@ -24552,13 +24552,13 @@
       "paragraph": "sag-p024",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Dialysis is more effective than a kidney transplant.",
-        "Only family members can donate kidneys.",
-        "Kidney transplants are always rejected by the body.",
-        "The demand for kidney transplants is falling.",
-        "Patients with kidney failure can be treated with dialysis or a transplant, but organs are scarce."
+        "Only members of the patient's family are allowed to donate a kidney.",
+        "Kidney failure is treated with dialysis or transplants, but organs are scarce.",
+        "Kidney transplants are usually rejected unless the donor is still alive.",
+        "The demand for kidney transplants is falling because dialysis has improved.",
+        "Dialysis offers a better quality of life than a kidney transplant for most."
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin böbrek yetmezliğinin diyaliz ya da nakille tedavi edildiğini ve organ sıkıntısını anlatır.",
       "approved": false
     },
@@ -24568,13 +24568,13 @@
       "paragraph": "sag-p024",
       "text": "It can be inferred from the passage that patients on dialysis ___.",
       "options": [
-        "do not have renal failure",
-        "take no medicine",
-        "are cured after one session",
+        "clean their blood at home without any machine",
         "have to spend a lot of time receiving treatment",
-        "never need a transplant"
+        "no longer need to wait for a kidney transplant",
+        "do not take any medicine between their sessions",
+        "are usually cured after a few weeks of sessions"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Diyaliz haftada birkaç kez yapılır; yani hastalar tedaviye çok zaman ayırmak zorundadır.",
       "approved": false
     },
@@ -24584,13 +24584,13 @@
       "paragraph": "sag-p024",
       "text": "The word 'outweigh' in the passage is closest in meaning to ___.",
       "options": [
+        "are equal to",
+        "replace",
         "are smaller than",
         "are greater than",
-        "replace",
-        "are equal to",
         "depend on"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'the benefits far outweigh the risks' yararların risklerden çok daha büyük olduğunu anlatır.",
       "approved": false,
       "word": "sag-0364"
@@ -24601,13 +24601,13 @@
       "paragraph": "sag-p025",
       "text": "What is the passage mainly about?",
       "options": [
-        "the dangers of eye surgery",
-        "how the brain produces sound",
-        "why young people lose their hearing",
-        "common problems with sight and hearing in older people, many of which can be treated",
-        "why older people should avoid tests"
+        "the reasons why older people should have fewer medical tests",
+        "common sight and hearing problems in old age, many of them treatable",
+        "the way the brain processes high and low sounds in older adults",
+        "the reasons why young people lose their hearing faster than adults",
+        "the dangers of eye surgery for patients with cataracts or glaucoma"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin yaşlılarda sık görülen görme ve işitme sorunlarını ve bunların tedavi edilebileceğini anlatır.",
       "approved": false
     },
@@ -24617,13 +24617,13 @@
       "paragraph": "sag-p025",
       "text": "It can be inferred from the passage that many older people ___.",
       "options": [
-        "do not seek treatment because they think their problems are normal",
-        "refuse to have cataract surgery",
-        "hear high sounds better than low sounds",
-        "have no problems with their eyes",
-        "are treated by paediatric doctors"
+        "refuse cataract surgery because they are afraid of the operation",
+        "do not seek treatment because they think the problems are normal",
+        "hear high sounds more clearly than they hear low sounds",
+        "are already tested regularly by geriatric specialists every year",
+        "lose their sight and hearing suddenly rather than gradually"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Bu değişikliklerin olağan olduğu varsayılır; bu yüzden birçok yaşlı tedavi aramayabilir.",
       "approved": false
     },
@@ -24633,13 +24633,13 @@
       "paragraph": "sag-p025",
       "text": "The word 'perceive' in the passage is closest in meaning to ___.",
       "options": [
-        "repeat",
-        "damage",
-        "produce",
         "notice",
-        "ignore"
+        "ignore",
+        "damage",
+        "repeat",
+        "produce"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'perceive high sounds less clearly' tiz sesleri daha az net fark etmek, algılamak demektir.",
       "approved": false,
       "word": "sag-0356"
@@ -24650,13 +24650,13 @@
       "paragraph": "sag-p026",
       "text": "The passage mainly discusses ___.",
       "options": [
-        "why doctors dislike video calls",
-        "the advantages and limits of telemedicine",
-        "how to build a hospital in a remote area",
-        "why clinics should be closed",
-        "the history of the pandemic"
+        "the advantages and the limits of telemedicine",
+        "the cost of building clinics in remote areas",
+        "the reasons why clinics should be closed completely",
+        "the reasons why doctors dislike video consultations",
+        "the history of health care during the pandemic"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin uzaktan sağlık hizmetinin yararlarını ve sınırlarını anlatır.",
       "approved": false
     },
@@ -24666,13 +24666,13 @@
       "paragraph": "sag-p026",
       "text": "It can be inferred from the passage that telemedicine ___.",
       "options": [
-        "was rarely used during the pandemic",
-        "makes all examinations unnecessary",
+        "makes every physical examination unnecessary",
+        "increases the cost of travel for most patients",
+        "was rarely used during the recent pandemic",
         "cannot completely replace face-to-face visits",
-        "is only used by young doctors",
-        "increases the cost of travel"
+        "is easier for older patients than for others"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Bazı muayeneler uzaktan yapılamadığı için yüz yüze görüşmenin yerini tamamen tutamaz.",
       "approved": false
     },
@@ -24682,13 +24682,13 @@
       "paragraph": "sag-p026",
       "text": "The word 'feasible' in the passage is closest in meaning to ___.",
       "options": [
-        "illegal",
         "practical",
+        "dangerous",
         "old-fashioned",
-        "expensive",
-        "dangerous"
+        "illegal",
+        "expensive"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'a feasible option' uygulanabilir, yapılabilir bir seçenek demektir.",
       "approved": false,
       "word": "sag-0349"
@@ -24699,13 +24699,13 @@
       "paragraph": "sag-p027",
       "text": "What is the main idea of the passage?",
       "options": [
-        "People live longer than before, but the aim now is to make those extra years healthy.",
-        "Life expectancy has fallen over the last century.",
-        "A sedentary lifestyle increases longevity.",
-        "Vaccines are the only reason for longer lives.",
-        "Governments do not care about older people."
+        "Life expectancy has fallen because sedentary lifestyles have become common.",
+        "Government policies have already solved the problem of poor health in old age.",
+        "People live longer, but the aim now is to make those extra years healthy.",
+        "Vaccines and clean water are the only reasons why people now live longer.",
+        "Older people today spend their final years in better health than ever before."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Metin ömrün uzadığını, ancak artık amacın bu yılları sağlıklı geçirmek olduğunu anlatır.",
       "approved": false
     },
@@ -24715,13 +24715,13 @@
       "paragraph": "sag-p027",
       "text": "It can be inferred from the passage that a more active population ___.",
       "options": [
-        "would cause more chronic diseases",
+        "would no longer need vaccines or clean water",
+        "would lead to more chronic diseases in old age",
         "could reduce the pressure on health systems",
-        "would not benefit from vaccines",
-        "would need more hospitals",
-        "would live shorter lives"
+        "would live shorter but much healthier lives",
+        "would need more hospitals and public services"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Kronik hastalıklar hareketsizlikle bağlantılı ve sisteme yük getiriyor; daha aktif bir toplum bu yükü azaltabilir.",
       "approved": false
     },
@@ -24733,9 +24733,9 @@
       "options": [
         "keep going",
         "close",
+        "replace",
         "reduce",
-        "criticise",
-        "replace"
+        "criticise"
       ],
       "answer": 0,
       "explanation": "'To sustain public services' kamu hizmetlerini sürdürmek demektir.",
@@ -24748,13 +24748,13 @@
       "paragraph": "sag-p028",
       "text": "The passage is mainly concerned with ___.",
       "options": [
-        "the cost of genetic tests",
-        "how adults should take medicine",
-        "why all childhood diseases are hereditary",
-        "different causes of illness in children and how doctors protect them",
-        "why vaccines are no longer needed"
+        "the reasons why vaccines are no longer needed against measles",
+        "the reasons why most childhood diseases are hereditary and not infectious",
+        "the correct way for adults to take medicine according to their weight",
+        "the high cost of genetic tests for hereditary diseases in children",
+        "different causes of illness in children and how doctors protect them"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Metin çocuklarda hastalık nedenlerini ve onları korumanın yollarını anlatır.",
       "approved": false
     },
@@ -24764,11 +24764,11 @@
       "paragraph": "sag-p028",
       "text": "It can be inferred from the passage that giving a child an adult dose of a drug ___.",
       "options": [
-        "could be harmful",
-        "is necessary for fast growth",
-        "replaces vaccination",
-        "prevents hereditary diseases",
-        "is always recommended"
+        "could be harmful to the child",
+        "would help the child to grow faster",
+        "is what paediatric doctors recommend",
+        "would prevent hereditary diseases",
+        "could replace the need for vaccination"
       ],
       "answer": 0,
       "explanation": "Çocuk doktorları dozu kiloya göre ayarlamak zorunda; yetişkin dozu çocuğa zararlı olabilir.",
@@ -24783,8 +24783,8 @@
         "copy",
         "ignore",
         "adjust",
-        "remove",
-        "double"
+        "double",
+        "remove"
       ],
       "answer": 2,
       "explanation": "'modify the dose' dozu ayarlamak, değiştirmek demektir.",
@@ -24797,13 +24797,13 @@
       "paragraph": "sag-p029",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Migraine cannot be treated.",
+        "Migraine is a bad headache that usually disappears within a few hours.",
+        "Migraine attacks are always the same in length and in intensity.",
+        "Every migraine attack is preceded by an aura such as flashing lights.",
         "Migraine is a neurological condition with typical symptoms and triggers.",
-        "Migraine is just a normal headache.",
-        "Every migraine is preceded by an aura.",
-        "Noise has no effect on migraine."
+        "Migraine is caused mainly by bright light and loud noise in the home."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin migrenin tipik belirtileri ve tetikleyicileri olan nörolojik bir hastalık olduğunu anlatır.",
       "approved": false
     },
@@ -24813,13 +24813,13 @@
       "paragraph": "sag-p029",
       "text": "It can be inferred from the passage that a person who often has migraines ___.",
       "options": [
+        "always sees flashing lights before the pain",
         "has attacks of the same length every time",
         "should spend more time in bright light",
-        "may benefit from getting enough sleep",
-        "never needs to see a doctor",
-        "always sees flashing lights"
+        "will never need to see a neurologist",
+        "may benefit from getting enough sleep"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Uykusuz kalmak yaygın bir tetikleyicidir; yeterli uyku atakları azaltabilir.",
       "approved": false
     },
@@ -24829,13 +24829,13 @@
       "paragraph": "sag-p029",
       "text": "The word 'fluctuate' in the passage is closest in meaning to ___.",
       "options": [
-        "remain stable",
+        "vary",
         "disappear",
         "improve",
-        "vary",
+        "remain stable",
         "double"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'The duration and intensity of attacks fluctuate' süre ve şiddetin değişkenlik gösterdiğini anlatır.",
       "approved": false,
       "word": "sag-0453"
@@ -24846,13 +24846,13 @@
       "paragraph": "sag-p030",
       "text": "The passage mainly describes ___.",
       "options": [
-        "why all seizures are dangerous",
-        "the history of brain research",
-        "how to stop a seizure with bright lights",
-        "why people with epilepsy cannot work",
-        "what epilepsy is and how most patients can live normal lives with treatment"
+        "how bright flashing lights can be used to stop a seizure once it starts",
+        "how scientists discovered the electrical activity of the human brain",
+        "what epilepsy is and how most patients can live normally with treatment",
+        "why people with epilepsy are usually unable to work or drive a car",
+        "why every seizure is dangerous and needs emergency treatment in hospital"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin epilepsinin ne olduğunu ve tedaviyle hastaların çoğunun normal yaşayabildiğini anlatır.",
       "approved": false
     },
@@ -24862,13 +24862,13 @@
       "paragraph": "sag-p030",
       "text": "It can be inferred from the passage that people with epilepsy ___.",
       "options": [
-        "are not allowed to have jobs",
-        "never regain consciousness after a seizure",
-        "may need to avoid flashing lights",
         "always know what causes their seizures",
-        "cannot take medication"
+        "may need to avoid flashing lights",
+        "are not allowed to work or drive",
+        "usually find medication ineffective",
+        "rarely regain full awareness quickly"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Yanıp sönen parlak ışıklar bazı hastalarda atağı tetikleyebilir; bu yüzden bunlardan kaçınmaları gerekebilir.",
       "approved": false
     },
@@ -24878,11 +24878,11 @@
       "paragraph": "sag-p030",
       "text": "The word 'cease' in the passage is closest in meaning to ___.",
       "options": [
+        "spread",
         "begin",
-        "return",
         "stop",
-        "worsen",
-        "spread"
+        "return",
+        "worsen"
       ],
       "answer": 2,
       "explanation": "'Most seizures cease on their own' nöbetlerin kendiliğinden durduğunu anlatır.",
@@ -24895,10 +24895,10 @@
       "paragraph": "sag-p031",
       "text": "What is the passage mainly about?",
       "options": [
-        "the structure of the arteries",
-        "how to prevent blood clots with exercise",
-        "why stroke patients never recover",
-        "why physiotherapy is dangerous after a stroke",
+        "the reasons why stroke patients rarely recover their strength",
+        "the use of exercise to prevent blood clots in older patients",
+        "the dangers of starting physiotherapy too soon after a stroke",
+        "the structure of the arteries and veins in the human brain",
         "the causes of stroke and the importance of early rehabilitation"
       ],
       "answer": 4,
@@ -24911,13 +24911,13 @@
       "paragraph": "sag-p031",
       "text": "It can be inferred from the passage that recovery after a stroke ___.",
       "options": [
-        "is impossible if the arm is paralysed",
-        "does not require any practice",
-        "is faster without physiotherapy",
-        "depends partly on how early treatment starts",
-        "is always complete within a few days"
+        "is usually faster without physiotherapy",
+        "is always complete within a few days",
+        "is impossible if an arm or a leg is paralysed",
+        "does not require any regular practice",
+        "depends partly on how early treatment starts"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Erken müdahale esastır; yani iyileşme kısmen tedavinin ne kadar erken başladığına bağlıdır.",
       "approved": false
     },
@@ -24927,13 +24927,13 @@
       "paragraph": "sag-p031",
       "text": "The word 'accelerate' in the passage is closest in meaning to ___.",
       "options": [
+        "prevent",
         "speed up",
-        "measure",
         "follow",
-        "slow down",
-        "prevent"
+        "measure",
+        "slow down"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'accelerate recovery' iyileşmeyi hızlandırmak demektir.",
       "approved": false,
       "word": "sag-0443"
@@ -24944,13 +24944,13 @@
       "paragraph": "sag-p032",
       "text": "The main purpose of the passage is to ___.",
       "options": [
-        "explain how sun exposure causes melanoma and how the risk can be reduced",
-        "prove that sunscreen causes cancer",
-        "argue that melanoma cannot be cured",
-        "describe the colours of different moles",
-        "show that only dark skin is affected by the sun"
+        "argue that sunscreen is the main cause of skin cancer in fair skin",
+        "prove that melanoma cannot be cured even when it is found early",
+        "show that people with dark skin are most at risk from the sun",
+        "explain how sun exposure causes melanoma and how to reduce the risk",
+        "describe how the colour of a mole changes as a person gets older"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin güneşin melanoma nasıl yol açtığını ve riskin nasıl azaltılabileceğini açıklar.",
       "approved": false
     },
@@ -24960,13 +24960,13 @@
       "paragraph": "sag-p032",
       "text": "It can be inferred from the passage that sunburn in childhood ___.",
       "options": [
+        "is harmless if it happens only once or twice",
+        "protects the skin against sun damage in adulthood",
+        "reduces the number of moles that a person has",
         "may increase the risk of skin cancer later in life",
-        "protects the skin in adulthood",
-        "is harmless if it happens rarely",
-        "has no long-term effect",
-        "reduces the number of moles"
+        "matters less than sun exposure in later years"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Hasar ömür boyu birikir; çocuklukta yaşanan güneş hasarı ileride riski artırabilir.",
       "approved": false
     },
@@ -24976,13 +24976,13 @@
       "paragraph": "sag-p032",
       "text": "The word 'minimise' in the passage is closest in meaning to ___.",
       "options": [
-        "increase",
+        "reduce as much as possible",
+        "ignore",
         "explain",
         "measure",
-        "ignore",
-        "reduce as much as possible"
+        "increase"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'To minimise the risk' riski en aza indirmek demektir.",
       "approved": false,
       "word": "sag-0458"
@@ -24993,13 +24993,13 @@
       "paragraph": "sag-p033",
       "text": "What is the passage mainly about?",
       "options": [
-        "why all hormones are produced in the neck",
-        "how to lose weight by eating less",
-        "how the thyroid controls metabolism and what happens when it does not work properly",
-        "why the thyroid is the largest gland in the body",
-        "the side effects of blood tests"
+        "how people can lose weight simply by eating less and exercising more",
+        "why the thyroid is the largest and most important gland in the body",
+        "why all the hormones in the body are produced by glands in the neck",
+        "how the thyroid controls metabolism and what happens when it fails",
+        "the side effects of the blood tests used to check thyroid hormones"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin tiroidin metabolizmayı nasıl denetlediğini ve düzgün çalışmadığında neler olduğunu anlatır.",
       "approved": false
     },
@@ -25009,13 +25009,13 @@
       "paragraph": "sag-p033",
       "text": "It can be inferred from the passage that a person who gains weight without eating more ___.",
       "options": [
-        "has a thyroid that produces too much hormone",
-        "does not need a blood test",
         "may have a thyroid that produces too little hormone",
-        "sweats more than other people",
-        "has an ideal metabolic rate"
+        "probably sweats more heavily than other people",
+        "does not need a blood test to find the cause",
+        "has a thyroid that produces too much hormone",
+        "has a metabolic rate that is faster than normal"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Az hormon üretildiğinde kişi daha fazla yemese bile kilo alabilir.",
       "approved": false
     },
@@ -25025,13 +25025,13 @@
       "paragraph": "sag-p033",
       "text": "The word 'compensates for' in the passage is closest in meaning to ___.",
       "options": [
+        "tests",
+        "causes",
         "increases",
         "hides",
-        "tests",
-        "makes up for",
-        "causes"
+        "makes up for"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'a daily tablet compensates for a slow thyroid' eksik hormonu telafi ettiğini anlatır.",
       "approved": false,
       "word": "sag-0441"
@@ -25042,13 +25042,13 @@
       "paragraph": "sag-p034",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Anyone can donate blood without any conditions.",
-        "Blood can be stored for many years.",
-        "Plasma is the most dangerous part of the blood.",
-        "Different parts of donated blood help different patients, so regular donors are needed.",
-        "Only accident victims need blood transfusions."
+        "Plasma is the most useful part of the blood for patients with leukaemia.",
+        "Blood components can be stored for years, so hospitals keep large supplies.",
+        "Different parts of donated blood help different patients, so donors are needed.",
+        "Anyone can give blood, because donors do not have to meet any criteria.",
+        "Only accident victims need blood, while other patients need medicines instead."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin bağışlanan kanın farklı bileşenlerinin farklı hastalara yardım ettiğini ve düzenli bağışçıya ihtiyaç olduğunu anlatır.",
       "approved": false
     },
@@ -25058,13 +25058,13 @@
       "paragraph": "sag-p034",
       "text": "It can be inferred from the passage that a person who weighs very little ___.",
       "options": [
+        "must donate platelets every few days",
+        "will probably need a transfusion soon",
         "may not be allowed to donate blood",
-        "must donate platelets every day",
-        "is the ideal blood donor",
-        "needs a transfusion",
-        "does not have any plasma"
+        "is considered the ideal blood donor",
+        "can donate more often than other people"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Bağışçılar en düşük vücut ağırlığı ölçütünü karşılamalıdır; çok zayıf biri bağış yapamayabilir.",
       "approved": false
     },
@@ -25075,12 +25075,12 @@
       "text": "The word 'retain' in the passage is closest in meaning to ___.",
       "options": [
         "test",
-        "sell",
         "keep",
-        "produce",
-        "destroy"
+        "sell",
+        "destroy",
+        "produce"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'hospitals cannot retain large supplies' hastanelerin büyük stok tutamadığını anlatır.",
       "approved": false,
       "word": "sag-0463"
@@ -25091,11 +25091,11 @@
       "paragraph": "sag-p035",
       "text": "The passage mainly explains ___.",
       "options": [
-        "why placebos are dangerous",
+        "the dangers of giving a placebo to patients in clinical trials",
         "the methods used to make clinical trials fair and trustworthy",
-        "why consent is unnecessary in research",
-        "the history of the first antibiotic",
-        "how doctors choose which patients to treat"
+        "the reasons why consent is no longer necessary in research",
+        "the way doctors choose which patients should receive treatment",
+        "the history of the first antibiotic and how it was tested"
       ],
       "answer": 1,
       "explanation": "Metin klinik araştırmaları adil ve güvenilir kılmak için kullanılan yöntemleri açıklar.",
@@ -25107,13 +25107,13 @@
       "paragraph": "sag-p035",
       "text": "It can be inferred from the passage that if doctors knew which patients received the new drug, ___.",
       "options": [
-        "the protocol would be unnecessary",
-        "consent would not be needed",
-        "placebos would become more effective",
-        "the trial would be more valid",
-        "the results might be less reliable"
+        "the results might be less reliable",
+        "the placebo would become more effective",
+        "consent from patients would not be needed",
+        "the trial would become more valid",
+        "the protocol would no longer be needed"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Çift kör tasarım yanlılığı önlemek içindir; doktorlar bilirse sonuçlar daha az güvenilir olabilir.",
       "approved": false
     },
@@ -25123,13 +25123,13 @@
       "paragraph": "sag-p035",
       "text": "The word 'deliberately' in the passage is closest in meaning to ___.",
       "options": [
-        "rarely",
         "accidentally",
+        "rarely",
         "quickly",
-        "intentionally",
-        "cheaply"
+        "cheaply",
+        "intentionally"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'deliberately designed' bilerek, kasıtlı olarak tasarlanmış demektir.",
       "approved": false,
       "word": "sag-0448"
@@ -25140,13 +25140,13 @@
       "paragraph": "sag-p036",
       "text": "What is the passage mainly about?",
       "options": [
-        "the benefits of sitting for long periods",
         "the effects of long screen time on children's eyesight and weight",
-        "how screens are manufactured",
-        "why children should not play outdoors",
-        "why myopia is becoming less common"
+        "the reasons why myopia is becoming less common among children",
+        "the benefits of sitting for long periods for children's concentration",
+        "the reasons why children should spend less time playing outdoors",
+        "the way screens are designed to protect children's eyes from damage"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin uzun ekran süresinin çocukların görme ve kilosu üzerindeki etkilerini anlatır.",
       "approved": false
     },
@@ -25156,13 +25156,13 @@
       "paragraph": "sag-p036",
       "text": "It can be inferred from the passage that playing outdoors ___.",
       "options": [
-        "makes children less active",
-        "causes myopia",
-        "has no effect on weight",
         "may help to protect children's eyesight",
-        "should be limited to twenty minutes"
+        "has no effect on children's body weight",
+        "is one of the main causes of myopia",
+        "should be limited to twenty minutes a day",
+        "makes children less active during the day"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Dışarıda az zaman geçirmek miyopinin nedenlerinden biridir; açık havada oyun görmeyi korumaya yardım edebilir.",
       "approved": false
     },
@@ -25174,11 +25174,11 @@
       "options": [
         "name",
         "cost",
-        "size",
         "history",
-        "cause"
+        "cause",
+        "size"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'the magnitude of these risks' risklerin boyutu, büyüklüğü demektir.",
       "approved": false,
       "word": "sag-0457"
@@ -25189,13 +25189,13 @@
       "paragraph": "sag-p037",
       "text": "What is the passage mainly about?",
       "options": [
-        "why outdoor work should be banned",
+        "the reasons why outdoor work should be banned in summer",
+        "the reasons why summer is the healthiest season of the year",
+        "the way the body produces electrolytes when it sweats",
         "the health risks of extreme heat and how to avoid them",
-        "why summer is the healthiest season",
-        "the treatment of heatstroke in hospital",
-        "how electrolytes are produced"
+        "the treatment of heatstroke in hospital emergency units"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin aşırı sıcağın sağlık risklerini ve bunlardan korunma yollarını anlatır.",
       "approved": false
     },
@@ -25205,13 +25205,13 @@
       "paragraph": "sag-p037",
       "text": "It can be inferred from the passage that drinking enough water on hot days ___.",
       "options": [
-        "is not necessary in the shade",
-        "is only important for young people",
         "can help to prevent dizziness and fainting",
-        "causes heatstroke",
-        "makes people sweat less"
+        "is important mainly for young children",
+        "can itself cause heatstroke in some people",
+        "is unnecessary for people who stay in the shade",
+        "makes people sweat less during the day"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Susuz kalma baş dönmesi ve bayılmaya yol açar; yeterli su içmek bunu önleyebilir.",
       "approved": false
     },
@@ -25221,13 +25221,13 @@
       "paragraph": "sag-p037",
       "text": "The word 'prone' in the passage is closest in meaning to ___.",
       "options": [
-        "unaware",
-        "protected",
         "responsible",
-        "likely to suffer",
-        "opposed"
+        "protected",
+        "opposed",
+        "unaware",
+        "likely to suffer"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'prone to these problems' bu sorunlara yatkın, yakalanmaya eğilimli demektir.",
       "approved": false,
       "word": "sag-0554"
@@ -25238,11 +25238,11 @@
       "paragraph": "sag-p038",
       "text": "The passage mainly explains ___.",
       "options": [
-        "why injections are dangerous",
+        "how the pancreas can be transplanted to cure type 1 diabetes",
         "how people with type 1 diabetes control their blood sugar every day",
-        "how the pancreas is transplanted",
-        "why diabetes can be cured with diet alone",
-        "the causes of type 2 diabetes"
+        "why type 1 diabetes can be controlled with diet alone",
+        "why insulin injections are dangerous for people with type 1 diabetes",
+        "the main causes of type 2 diabetes and how it can be prevented"
       ],
       "answer": 1,
       "explanation": "Metin tip 1 diyabet hastalarının kan şekerini her gün nasıl kontrol ettiğini açıklar.",
@@ -25254,13 +25254,13 @@
       "paragraph": "sag-p038",
       "text": "It can be inferred from the passage that both very low and very high blood sugar ___.",
       "options": [
-        "are caused only by skipping meals",
-        "can be ignored",
-        "can be harmful to patients",
+        "are caused only by skipped meals",
+        "are signs of good daily control",
         "never occur in type 1 diabetes",
-        "are signs of good control"
+        "can be safely ignored by patients",
+        "can be harmful to patients"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Hipoglisemi bilinç bulanıklığına, hiperglisemi organ hasarına yol açar; ikisi de zararlıdır.",
       "approved": false
     },
@@ -25270,13 +25270,13 @@
       "paragraph": "sag-p038",
       "text": "The word 'adhere to' in the passage is closest in meaning to ___.",
       "options": [
-        "follow",
         "forget",
-        "change",
         "criticise",
+        "follow",
+        "change",
         "avoid"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'those who adhere to their plan' planlarına uyanlar demektir.",
       "approved": false,
       "word": "sag-0546"
@@ -25287,13 +25287,13 @@
       "paragraph": "sag-p039",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Mental illness is rare among young people.",
-        "Psychologists only work in hospitals.",
-        "Stigma stops many people from getting help for mental illness, but support is available.",
-        "Isolation helps people recover faster.",
-        "Talking about problems makes mental illness worse."
+        "Isolation from friends and family helps people recover more quickly.",
+        "Stigma stops many people seeking help for mental illness, but support exists.",
+        "Mental illness is now rare because schools offer counselling services.",
+        "Psychologists work only in hospitals, so most people cannot reach them.",
+        "Talking openly about mental illness usually makes the problem worse."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin damgalamanın insanları yardım almaktan alıkoyduğunu ve desteğin mevcut olduğunu anlatır.",
       "approved": false
     },
@@ -25303,13 +25303,13 @@
       "paragraph": "sag-p039",
       "text": "It can be inferred from the passage that reducing stigma ___.",
       "options": [
-        "has no effect on recovery",
-        "is impossible in schools",
-        "would increase loneliness",
-        "would make counselling unnecessary",
-        "would make more people willing to seek treatment"
+        "would make people feel more isolated and lonely",
+        "is impossible to achieve in schools and workplaces",
+        "would make more people willing to seek treatment",
+        "would make counselling services unnecessary",
+        "would have no effect on how people recover"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Utanç ve yargılanma korkusu insanları yardım aramaktan alıkoyar; damgalama azalırsa daha çok kişi tedaviye başvurur.",
       "approved": false
     },
@@ -25319,13 +25319,13 @@
       "paragraph": "sag-p039",
       "text": "The word 'reluctant' in the passage is closest in meaning to ___.",
       "options": [
-        "unwilling",
+        "eager",
         "able",
-        "afraid of others",
+        "unwilling",
         "lucky",
-        "eager"
+        "afraid of others"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'reluctant to seek help' yardım aramakta isteksiz demektir.",
       "approved": false,
       "word": "sag-0542"
@@ -25336,13 +25336,13 @@
       "paragraph": "sag-p040",
       "text": "The passage is mainly concerned with ___.",
       "options": [
-        "the cost of building hospitals in villages",
-        "why cities are unhealthy places to live",
-        "how specialists are trained",
-        "why rich people smoke more",
-        "the link between wealth, place of residence and health"
+        "the link between wealth, place of residence and health",
+        "the way medical specialists are trained in cities",
+        "the reasons why rich people smoke more than the poor",
+        "the reasons why cities are unhealthy places to live",
+        "the cost of building new hospitals in rural villages"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin gelir, yaşanılan yer ve sağlık arasındaki bağlantıyı anlatır.",
       "approved": false
     },
@@ -25352,13 +25352,13 @@
       "paragraph": "sag-p040",
       "text": "It can be inferred from the passage that people living in remote villages ___.",
       "options": [
-        "have higher incomes",
-        "do not need hospitals",
+        "rarely need to go to hospital at all",
         "may find it harder to get specialist care",
-        "are healthier than people in cities",
-        "never suffer from chronic diseases"
+        "are generally healthier than people in cities",
+        "usually have higher incomes than city residents",
+        "seldom suffer from chronic diseases"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Köyler en yakın hastaneden saatlerce uzakta olabilir; uzman hizmetine erişim zordur.",
       "approved": false
     },
@@ -25368,13 +25368,13 @@
       "paragraph": "sag-p040",
       "text": "The word 'disparity' in the passage is closest in meaning to ___.",
       "options": [
+        "connection",
         "increase",
         "difference",
-        "agreement",
-        "connection",
-        "similarity"
+        "similarity",
+        "agreement"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'a considerable disparity between rural and urban areas' kırsal ve kentsel bölgeler arasındaki farkı anlatır.",
       "approved": false,
       "word": "sag-0535"
@@ -25385,13 +25385,13 @@
       "paragraph": "sag-p041",
       "text": "What is the passage mainly about?",
       "options": [
-        "the causes of back pain and ways to prevent it",
-        "why sciatica only affects the arms",
-        "the history of orthopaedic surgery",
-        "how to design an office",
-        "why the spine has 33 bones"
+        "the reasons why sciatica mainly affects the arms",
+        "the best way to design a comfortable office",
+        "the reasons why the human spine has 33 bones",
+        "the history of orthopaedic surgery on the spine",
+        "the causes of back pain and the ways to prevent it"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin bel ağrısının nedenlerini ve önleme yollarını anlatır.",
       "approved": false
     },
@@ -25401,11 +25401,11 @@
       "paragraph": "sag-p041",
       "text": "It can be inferred from the passage that someone who bends from the waist to lift heavy boxes ___.",
       "options": [
-        "is improving their posture",
-        "does not need an ergonomic chair",
+        "is unlikely ever to develop sciatica",
+        "is improving the posture of the spine",
         "is putting extra strain on the back",
-        "will never develop sciatica",
-        "is using the correct technique"
+        "is using the technique the passage advises",
+        "does not need an ergonomic chair at work"
       ],
       "answer": 2,
       "explanation": "Ağır nesne kaldırırken diz bükmek önerilir; belden eğilmek omurgaya ek yük bindirir.",
@@ -25417,13 +25417,13 @@
       "paragraph": "sag-p041",
       "text": "The word 'strain' in the passage is closest in meaning to ___.",
       "options": [
+        "shape",
         "rest",
-        "pressure",
         "support",
         "balance",
-        "shape"
+        "pressure"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "'put a strain on these structures' bu yapılara yük, baskı bindirmek demektir.",
       "approved": false,
       "word": "sag-0555"
@@ -25434,13 +25434,13 @@
       "paragraph": "sag-p042",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Every baby should be born by caesarean.",
-        "Ultrasound scans harm the foetus.",
-        "Hormonal changes during pregnancy are dangerous.",
         "Regular care during pregnancy helps to find and manage problems early.",
-        "Midwives cannot measure blood pressure."
+        "Ultrasound scans may harm the foetus if they are carried out too often.",
+        "Midwives cannot measure blood pressure, so an obstetrician is needed.",
+        "Hormonal changes during pregnancy are a sign of serious problems.",
+        "Most babies are now born by caesarean because it is the safest option."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin gebelikte düzenli bakımın sorunları erken bulup yönetmeye yardım ettiğini anlatır.",
       "approved": false
     },
@@ -25450,13 +25450,13 @@
       "paragraph": "sag-p042",
       "text": "It can be inferred from the passage that a woman who skips her prenatal check-ups ___.",
       "options": [
-        "does not need an ultrasound",
-        "is protected from miscarriage",
-        "will have no hormonal changes",
+        "will have fewer hormonal changes than other women",
         "might not find out about gestational diabetes in time",
-        "will certainly have a premature baby"
+        "will certainly give birth to a premature baby",
+        "will not need an ultrasound scan later in pregnancy",
+        "is protected from miscarriage and heavy bleeding"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Gebelik diyabeti kontrollerde erken bulunur; kontrolleri atlayan biri bunu zamanında öğrenemeyebilir.",
       "approved": false
     },
@@ -25466,13 +25466,13 @@
       "paragraph": "sag-p042",
       "text": "The word 'premature' in the passage is closest in meaning to ___.",
       "options": [
-        "born too early",
         "very large",
-        "adopted",
         "unhealthy",
+        "adopted",
+        "born too early",
         "late"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'a premature baby' vaktinden önce, erken doğmuş bebek demektir.",
       "approved": false,
       "word": "sag-0590"
@@ -25483,13 +25483,13 @@
       "paragraph": "sag-p043",
       "text": "What is the passage mainly about?",
       "options": [
-        "why ice is the best treatment for injuries",
-        "why knives are dangerous at home",
-        "how hospitals train nurses",
-        "the long-term effects of burns",
-        "how to deal with common minor injuries"
+        "how to deal with common minor injuries at home",
+        "the long-term effects of burns on the skin",
+        "the way hospitals train nurses to treat wounds",
+        "the reasons why knives cause most accidents at home",
+        "the reasons why ice is the best treatment for a burn"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin evde sık görülen küçük yaralanmalara nasıl müdahale edileceğini anlatır.",
       "approved": false
     },
@@ -25499,13 +25499,13 @@
       "paragraph": "sag-p043",
       "text": "It can be inferred from the passage that putting ice on a burn ___.",
       "options": [
-        "is not recommended",
         "should be done by a nurse",
-        "stops the bleeding",
+        "heals it within a week",
         "is better than running water",
-        "heals it within a week"
+        "helps to stop the bleeding",
+        "is not recommended"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin buzun cilde daha fazla zarar verebileceğini söyler; yani önerilmez.",
       "approved": false
     },
@@ -25515,13 +25515,13 @@
       "paragraph": "sag-p043",
       "text": "The word 'heal' in the passage is closest in meaning to ___.",
       "options": [
+        "hurt",
+        "get better",
         "bleed",
         "get worse",
-        "get better",
-        "hurt",
         "spread"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'wounds heal' yaraların iyileşmesi, kapanması demektir.",
       "approved": false,
       "word": "sag-0110"
@@ -25532,11 +25532,11 @@
       "paragraph": "sag-p044",
       "text": "What is the passage mainly about?",
       "options": [
-        "how physiotherapists are trained",
-        "surgery for spinal injuries",
+        "the use of surgery to treat serious injuries to the spine",
+        "the reasons why using a computer permanently damages the spine",
         "desk-related neck and shoulder pain and how it can be managed",
-        "why computers damage the spine",
-        "the advantages of office work"
+        "the way physiotherapists are trained to treat office workers",
+        "the health advantages of office work compared with manual work"
       ],
       "answer": 2,
       "explanation": "Metin masa başı çalışmaya bağlı boyun ve omuz ağrısını ve bununla nasıl başa çıkılacağını anlatır.",
@@ -25546,16 +25546,16 @@
       "id": "sag-p044-q2",
       "kind": "cikarim",
       "paragraph": "sag-p044",
-      "text": "According to the passage, pain that reaches the foot ___.",
+      "text": "According to the passage, pain that spreads down the arm or causes numbness in the hand ___.",
       "options": [
+        "is caused only by a poor office chair",
+        "is completely harmless in most cases",
+        "always disappears after a short rest",
         "may point to a more serious problem",
-        "always disappears with rest",
-        "is completely harmless",
-        "is common among all office workers",
-        "is caused only by a poor chair"
+        "affects almost every office worker"
       ],
-      "answer": 0,
-      "explanation": "Ayağa ulaşan ağrı tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir.",
+      "answer": 3,
+      "explanation": "Kola yayılan ya da elde uyuşukluğa yol açan ağrı, tıbbi müdahale gerektiren bir omurilik sorununa işaret edebilir.",
       "approved": false
     },
     {
@@ -25564,13 +25564,13 @@
       "paragraph": "sag-p044",
       "text": "The word 'alleviate' in the passage is closest in meaning to ___.",
       "options": [
-        "relieve",
         "worsen",
-        "ignore",
+        "relieve",
         "cause",
+        "ignore",
         "diagnose"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'alleviate symptoms' belirtileri hafifletmek demektir.",
       "approved": false,
       "word": "sag-0064"
@@ -25581,13 +25581,13 @@
       "paragraph": "sag-p045",
       "text": "What is the passage mainly about?",
       "options": [
-        "how antibiotics were discovered",
+        "how antibiotics were discovered and first used in hospitals",
+        "why babies and older adults rarely develop serious infections",
+        "why sepsis follows only respiratory infections in adults",
         "what sepsis is, who is at risk and how it is treated",
-        "why babies rarely become ill",
-        "the history of scoring tools",
-        "why respiratory infections are rare"
+        "the history of the scoring tools used in hospital wards"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin sepsisin ne olduğunu, kimlerin risk altında olduğunu ve nasıl tedavi edildiğini anlatır.",
       "approved": false
     },
@@ -25597,13 +25597,13 @@
       "paragraph": "sag-p045",
       "text": "It can be inferred from the passage that clinical scoring tools are useful because ___.",
       "options": [
-        "they cure viral infections",
-        "sepsis has no symptoms",
-        "recognising sepsis early is important",
-        "only babies develop sepsis",
-        "they replace antibiotics"
+        "only babies are at risk of developing sepsis",
+        "they can cure viral infections directly",
+        "they make antibiotic treatment unnecessary",
+        "sepsis usually develops without any symptoms",
+        "recognising sepsis early is important"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Araçlar ağır vakaları erken fark etmek için kullanılır; demek ki erken tanı önemlidir.",
       "approved": false
     },
@@ -25613,13 +25613,13 @@
       "paragraph": "sag-p045",
       "text": "The word 'susceptible' in the passage is closest in meaning to ___.",
       "options": [
-        "resistant",
-        "indifferent",
-        "unaware",
         "vulnerable",
-        "immune"
+        "immune",
+        "resistant",
+        "unaware",
+        "indifferent"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'especially susceptible' hastalığa özellikle yatkın, savunmasız demektir.",
       "approved": false,
       "word": "sag-0074"
@@ -25630,13 +25630,13 @@
       "paragraph": "sag-p046",
       "text": "What is the passage mainly about?",
       "options": [
-        "the benefits of skipping meals",
-        "why people sweat more in winter",
-        "why sports drinks are unhealthy",
-        "how bacteria are studied in laboratories",
-        "how hot weather affects drinking, eating and food safety"
+        "the way bacteria in dirty water are studied in laboratories",
+        "how hot weather affects drinking, eating and food safety",
+        "the reasons why people sweat more in winter than in summer",
+        "the reasons why sports drinks are unhealthy for most people",
+        "the health benefits of skipping meals on hot summer days"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin sıcak havanın su içme, beslenme ve gıda güvenliği üzerindeki etkilerini anlatır.",
       "approved": false
     },
@@ -25646,13 +25646,13 @@
       "paragraph": "sag-p046",
       "text": "It can be inferred from the passage that waiting until you feel thirsty ___.",
       "options": [
-        "prevents diarrhoea",
-        "speeds up metabolism",
-        "is the best way to stay healthy",
+        "is the best way to stay healthy in summer",
+        "keeps the salts in the blood balanced",
         "may be too late to avoid dehydration",
-        "keeps food cool"
+        "speeds up the body's metabolism",
+        "helps to prevent diarrhoea in the heat"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin susamadan önce su içilmesini önerir; susamayı beklemek geç kalmak olabilir.",
       "approved": false
     },
@@ -25662,13 +25662,13 @@
       "paragraph": "sag-p046",
       "text": "The word 'insufficient' in the passage is closest in meaning to ___.",
       "options": [
-        "not enough",
         "excessive",
         "healthy",
+        "balanced",
         "regular",
-        "balanced"
+        "not enough"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'insufficient intake' yetersiz alım demektir.",
       "approved": false,
       "word": "sag-0551"
@@ -25679,11 +25679,11 @@
       "paragraph": "sag-p047",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of anaesthesia",
-        "why pharmacists are more important than surgeons",
+        "the work of pharmacists in hospitals",
+        "the treatment of loose teeth before surgery",
         "the steps taken to make surgery safe",
-        "how to treat dental problems",
-        "why latex allergies are increasing"
+        "the history of general anaesthesia",
+        "the reasons why latex allergies are increasing"
       ],
       "answer": 2,
       "explanation": "Metin ameliyatı güvenli hâle getirmek için atılan adımları anlatır.",
@@ -25695,10 +25695,10 @@
       "paragraph": "sag-p047",
       "text": "It can be inferred from the passage that patients are asked not to eat before surgery because ___.",
       "options": [
-        "pharmacists require it",
-        "food causes allergies",
-        "eating lowers blood pressure",
-        "it prevents tooth damage",
+        "eating before surgery lowers the blood pressure",
+        "food in the stomach can cause a sudden allergy",
+        "an empty stomach prevents damage to loose teeth",
+        "pharmacists need time to prepare the painkillers",
         "an empty stomach reduces the risks of anaesthesia"
       ],
       "answer": 4,
@@ -25711,11 +25711,11 @@
       "paragraph": "sag-p047",
       "text": "The word 'subsequent' in the passage is closest in meaning to ___.",
       "options": [
+        "previous",
         "single",
-        "difficult",
         "early",
         "following",
-        "previous"
+        "difficult"
       ],
       "answer": 3,
       "explanation": "'the subsequent days' ameliyatı izleyen, sonraki günler demektir.",
@@ -25728,13 +25728,13 @@
       "paragraph": "sag-p048",
       "text": "What is the passage mainly about?",
       "options": [
-        "why plants cause cancer",
-        "why hair loss is permanent",
+        "why hair loss after chemotherapy is permanent",
+        "why chemotherapy is no longer used for cancer",
+        "why plant-based drugs are the main cause of cancer",
         "how chemotherapy works and how it has improved",
-        "the history of the Pacific yew tree",
-        "why chemotherapy is no longer used"
+        "how the Pacific yew tree was first discovered"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin kemoterapinin nasıl işlediğini ve nasıl geliştiğini anlatır.",
       "approved": false
     },
@@ -25744,13 +25744,13 @@
       "paragraph": "sag-p048",
       "text": "It can be inferred from the passage that a second course of chemotherapy ___.",
       "options": [
-        "uses only plant-based drugs",
-        "always cures the cancer",
-        "is never offered to patients",
         "may be less effective than the first",
-        "has no side effects"
+        "causes no side effects such as hair loss",
+        "usually cures the cancer that the first did not",
+        "uses only drugs that are derived from plants",
+        "is rarely offered to patients with tumours"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Tümörler direnç kazanabildiği için ikinci kürde yanıt daha zayıf olabilir.",
       "approved": false
     },
@@ -25760,13 +25760,13 @@
       "paragraph": "sag-p048",
       "text": "The word 'negligible' in the passage is closest in meaning to ___.",
       "options": [
-        "very small",
         "serious",
         "growing",
         "unexpected",
+        "very small",
         "permanent"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'sometimes negligible' bazen önemsiz, çok küçük demektir.",
       "approved": false,
       "word": "sag-0354"
@@ -25777,13 +25777,13 @@
       "paragraph": "sag-p049",
       "text": "What is the passage mainly about?",
       "options": [
-        "how tobacco is produced",
         "the reasons for the decline in smoking",
-        "the history of lung cancer research",
-        "why taxes are unpopular",
-        "why nicotine patches are dangerous"
+        "the history of research into lung cancer",
+        "the way tobacco is grown and produced",
+        "the dangers of using nicotine patches",
+        "the reasons why higher taxes are unpopular"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin sigara içmenin azalmasının nedenlerini anlatır.",
       "approved": false
     },
@@ -25793,11 +25793,11 @@
       "paragraph": "sag-p049",
       "text": "It can be inferred from the passage that a single anti-smoking measure ___.",
       "options": [
-        "increases smoking",
-        "can replace nicotine patches",
-        "works best on its own",
+        "works best when it is used on its own",
+        "can replace nicotine patches for most smokers",
+        "tends to increase smoking among young people",
         "is more effective when combined with others",
-        "has no effect at all"
+        "has no measurable effect on smoking rates"
       ],
       "answer": 3,
       "explanation": "Önlemlerin etkileri birbirini güçlendirir; tek bir önlem diğerleriyle birlikte daha etkilidir.",
@@ -25809,13 +25809,13 @@
       "paragraph": "sag-p049",
       "text": "The word 'quit' in the passage is closest in meaning to ___.",
       "options": [
-        "continue",
         "reduce slightly",
-        "stop",
         "start",
+        "continue",
+        "stop",
         "hide"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'help smokers quit' sigara içenlerin bırakmasına yardım etmek demektir.",
       "approved": false,
       "word": "sag-0323"
@@ -25826,13 +25826,13 @@
       "paragraph": "sag-p050",
       "text": "What is the passage mainly about?",
       "options": [
-        "the effects of sight and hearing loss and how they can be reduced",
-        "why older people eat less",
-        "how hearing aids are manufactured",
-        "why cataract surgery is dangerous",
-        "the causes of blindness in children"
+        "the reasons why older people eat less and become thin and weak",
+        "the main causes of blindness and deafness among young children",
+        "the reasons why cataract surgery is dangerous for older adults",
+        "the way hearing aids are designed and manufactured for older people",
+        "the effects of sight and hearing loss and how they can be reduced"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin görme ve işitme kaybının etkilerini ve bunların nasıl azaltılabileceğini anlatır.",
       "approved": false
     },
@@ -25842,13 +25842,13 @@
       "paragraph": "sag-p050",
       "text": "It can be inferred from the passage that treating hearing loss ___.",
       "options": [
-        "causes depression",
+        "is impossible to achieve in later life",
+        "is one of the causes of depression",
+        "is unnecessary for most older adults",
         "may help to protect mental health",
-        "is impossible in later life",
-        "makes people thin",
-        "is unnecessary for older adults"
+        "tends to make older people thin"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "İşitme kaybı ile depresyon arasında bağlantı olduğuna göre tedavisi ruh sağlığını koruyabilir.",
       "approved": false
     },
@@ -25858,13 +25858,13 @@
       "paragraph": "sag-p050",
       "text": "The word 'consistent' in the passage is closest in meaning to ___.",
       "options": [
-        "repeatedly observed",
         "temporary",
         "unclear",
-        "accidental",
-        "occasional"
+        "repeatedly observed",
+        "occasional",
+        "accidental"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'a consistent link' araştırmalarda tekrar tekrar görülen, tutarlı bir bağlantı demektir.",
       "approved": false,
       "word": "sag-0054"

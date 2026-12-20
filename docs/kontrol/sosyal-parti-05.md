@@ -48,7 +48,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | sos-0427 | **region** | noun · akademik | bölge | rural regions — kırsal bölgeler<br>the region's economy — bölge ekonomisi | Wages are lower in rural regions.<br>*Kırsal bölgelerde ücretler daha düşük.* | area | |
 | ☐ | sos-0428 | **refugee** | noun · alan | mülteci | refugee camp — mülteci kampı<br>political refugee — siyasi mülteci | The country hosts millions of refugees.<br>*Ülke milyonlarca mülteciye ev sahipliği yapıyor.* |  | |
 | ☐ | sos-0429 | **flee** | verb · akademik | kaçmak | flee the country — ülkeden kaçmak<br>flee from war — savaştan kaçmak | Many families had to flee the fighting.<br>*Birçok aile çatışmalardan kaçmak zorunda kaldı.* | escape | |
-| ☐ | sos-0430 | **persecution** | noun · alan | zulüm, kovuşturma | fear of persecution — zulüm korkusu<br>religious persecution — dinî zulüm | They left their country to escape persecution.<br>*Zulümden kaçmak için ülkelerini terk ettiler.* |  | |
+| ☐ | sos-0430 | **persecution** | noun · alan | zulüm, baskı | fear of persecution — zulüm korkusu<br>religious persecution — dinî zulüm | They left their country to escape persecution.<br>*Zulümden kaçmak için ülkelerini terk ettiler.* |  | |
 | ☐ | sos-0431 | **war** | noun · temel | savaş | civil war — iç savaş<br>at war — savaş hâlinde | The civil war lasted for years.<br>*İç savaş yıllarca sürdü.* |  | |
 | ☐ | sos-0432 | **international** | adjective · akademik | uluslararası | international law — uluslararası hukuk<br>international trade — uluslararası ticaret | International law protects the rights of refugees.<br>*Uluslararası hukuk mültecilerin haklarını korur.* |  | |
 | ☐ | sos-0433 | **asylum** | noun · alan | sığınma | seek asylum — sığınma talep etmek<br>asylum seekers — sığınmacılar | More than a thousand people applied for asylum last month.<br>*Geçen ay binden fazla kişi sığınma başvurusunda bulundu.* |  | |
@@ -102,7 +102,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sos-p029 · The cost of corruption
 
-82 kelime · hedefler: Corruption (corruption), officials (official), bribe (bribe), permit (permit), contract (contract), wastes (waste), investors (investor), accountable (accountable), undermines (undermine), institutions (institution), transparency (transparency), independent (independent), judiciary (judiciary), press (press), expose (expose)
+82 kelime · hedefler: Corruption (corruption), officials (official), bribe (bribe), permit (permit), contract (contract), wastes (waste), investors (investor), accountable (accountable), undermines (undermine), institutions (institution), transparency (transparency), independent (independent), judiciary (judiciary), press (press), expose (expose), public (public)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -113,31 +113,31 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p029-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of public budgets
-- B) the harm caused by corruption and how transparency can reduce it ✅
-- C) how to apply for a building permit
-- D) why officials should be paid more
-- E) why the press is often wrong
+- A) how companies apply for building permits and government contracts
+- B) why a free press often makes corruption harder to investigate
+- C) why public officials should be paid more to prevent corruption
+- D) the reasons why corruption mainly harms rich people and investors
+- E) the harm caused by corruption and how transparency can reduce it ✅
 
 Açıklama: Metin yolsuzluğun verdiği zararı ve şeffaflığın onu nasıl azaltabileceğini anlatır.
 
 **☐ sos-p029-q2 (cikarim)** It can be inferred from the passage that in a country without a free press ___.
 
-- A) investors feel more confident
-- B) corruption is more likely to remain hidden ✅
-- C) budgets are always published
-- D) inequality decreases
-- E) officials never accept bribes
+- A) investors usually feel more confident
+- B) inequality tends to decrease over time
+- C) officials rarely ask for or accept bribes
+- D) corruption is more likely to remain hidden ✅
+- E) budgets are always published in full
 
 Açıklama: Özgür basın usulsüzlükleri ortaya çıkarır; o olmadan yolsuzluk gizli kalabilir.
 
 **☐ sos-p029-q3 (baglam)** The word 'undermines' in the passage is closest in meaning to ___.
 
-- A) weakens ✅
-- B) builds
+- A) builds
+- B) proves
 - C) measures
 - D) ignores
-- E) proves
+- E) weakens ✅
 
 Açıklama: 'undermines trust' güveni zayıflatır demektir.
 
@@ -155,37 +155,37 @@ Açıklama: 'undermines trust' güveni zayıflatır demektir.
 
 **☐ sos-p030-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why farmers prefer cities
-- B) what the informal economy is and why many people work in it ✅
-- C) why street vendors are rich
-- D) how to pay taxes online
-- E) the history of trade unions
+- A) what the informal economy is and why many people work in it ✅
+- B) how trade unions protect informal workers against accidents
+- C) why street vendors and domestic workers earn more than others
+- D) how governments collect taxes from unregistered businesses
+- E) why most workers in developing countries prefer the formal sector
 
 Açıklama: Metin kayıt dışı ekonominin ne olduğunu ve neden birçok kişinin orada çalıştığını anlatır.
 
 **☐ sos-p030-q2 (cikarim)** It can be inferred from the passage that a large informal economy means that the government ___.
 
-- A) has simple procedures
-- B) protects all workers equally
-- C) collects less tax revenue ✅
-- D) employs most workers
-- E) has no bureaucracy
+- A) employs most of the workers
+- B) has simple and cheap procedures
+- C) has no bureaucracy to speak of
+- D) protects all workers equally
+- E) collects less tax revenue ✅
 
 Açıklama: Gelirler vergilendirilmediğinden hükümet daha az vergi geliri toplar.
 
 **☐ sos-p030-q3 (baglam)** The word 'simplify' in the passage is closest in meaning to ___.
 
-- A) remove completely
-- B) make easier ✅
-- C) make more expensive
-- D) make longer
-- E) hide
+- A) make longer
+- B) remove completely
+- C) hide
+- D) make easier ✅
+- E) make more expensive
 
 Açıklama: 'simplify registration procedures' kayıt işlemlerini kolaylaştırmak demektir.
 
 ### ☐ sos-p031 · The minimum wage debate
 
-89 kelime · hedefler: controversy (controversy), minimum (minimum), predicts (predict), hire (hire), empirical (empirical), moderate (moderate), raises (raise), job losses (job loss), turnover (turnover), productive (productive), threshold (threshold), harm (harm), employment (employment), precisely (precisely), regions (region)
+89 kelime · hedefler: controversy (controversy), minimum (minimum), predicts (predict), hire (hire), empirical (empirical), moderate (moderate), raises (raise), job losses (job loss), turnover (turnover), productive (productive), threshold (threshold), harm (harm), employment (employment), precisely (precisely), regions (region), disagree (disagree)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -197,31 +197,31 @@ Açıklama: 'simplify registration procedures' kayıt işlemlerini kolaylaştır
 
 **☐ sos-p031-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to calculate taxes
-- B) the debate about how the minimum wage affects jobs ✅
-- C) why workers should earn less
-- D) why employers hire more workers every year
-- E) the history of trade
+- A) the evidence that any minimum wage destroys many jobs
+- B) the reasons why employers always hire more workers
+- C) the way the minimum wage is calculated in each region
+- D) the debate about how the minimum wage affects jobs ✅
+- E) the reasons why higher pay makes workers less productive
 
 Açıklama: Metin asgari ücretin işleri nasıl etkilediğine ilişkin tartışmayı anlatır.
 
 **☐ sos-p031-q2 (cikarim)** It can be inferred from the passage that a very large increase in the minimum wage ___.
 
-- A) is supported by all economists
-- B) would certainly create jobs
-- C) has been proven harmless everywhere
-- D) would reduce productivity
+- A) would reduce staff turnover without any risk
+- B) would certainly create many new jobs in every region
+- C) has been shown to be harmless in every country
+- D) is supported by all economists who study the issue
 - E) might lead to more job losses than a moderate one ✅
 
 Açıklama: Belirli bir eşiğin üstünde istihdama zarar verebilir; büyük bir artış ılımlı olandan daha fazla iş kaybına yol açabilir.
 
 **☐ sos-p031-q3 (baglam)** The word 'threshold' in the passage is closest in meaning to ___.
 
-- A) method
-- B) agreement
-- C) limit ✅
+- A) limit ✅
+- B) method
+- C) reward
 - D) tax
-- E) reward
+- E) agreement
 
 Açıklama: 'above a certain threshold' belirli bir sınırın üstünde demektir.
 
@@ -238,31 +238,31 @@ Açıklama: 'above a certain threshold' belirli bir sınırın üstünde demekti
 
 **☐ sos-p032-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to apply for a passport
-- B) the causes of every war
-- C) who refugees are, where they go, and what helps them integrate ✅
-- D) why refugees prefer rich countries
-- E) why language classes are expensive
+- A) how neighbouring host countries have ended the burden of refugees
+- B) why professional qualifications are easy to transfer to a new country
+- C) why refugees and economic migrants have the same rights in law
+- D) who refugees are, where they go, and what helps them integrate ✅
+- E) why most refugees travel to rich countries far from their homes
 
 Açıklama: Metin mültecilerin kim olduğunu, nereye gittiklerini ve uyumlarına neyin yardım ettiğini anlatır.
 
 **☐ sos-p032-q2 (cikarim)** It can be inferred from the passage that a refugee doctor in a new country ___.
 
-- A) may be unable to work as a doctor at first ✅
-- B) must return to their own country
-- C) is considered an economic migrant
-- D) will immediately find a job in a hospital
-- E) does not need language classes
+- A) does not need to attend language classes
+- B) is treated by law as an economic migrant
+- C) must return to their own country after a year
+- D) may be unable to work as a doctor at first ✅
+- E) will immediately find a job in a hospital
 
 Açıklama: Diplomalar çoğu zaman tanınmadığından mülteci bir doktor başlangıçta doktor olarak çalışamayabilir.
 
 **☐ sos-p032-q3 (baglam)** The word 'flee' in the passage is closest in meaning to ___.
 
-- A) describe
-- B) defend
+- A) govern
+- B) describe
 - C) escape ✅
-- D) govern
-- E) visit
+- D) visit
+- E) defend
 
 Açıklama: 'forced to flee their country' ülkelerinden kaçmak zorunda kalmış demektir.
 
@@ -279,21 +279,21 @@ Açıklama: 'forced to flee their country' ülkelerinden kaçmak zorunda kalmı�
 
 **☐ sos-p033-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why newspapers are disappearing
-- B) how journalists are trained
-- C) why migration is a threat
-- D) how the media influence which issues the public considers important ✅
-- E) the history of television news
+- A) why the public decides which issues newspapers should report on
+- B) how the media influence which issues the public considers important ✅
+- C) why the way a story is framed has no effect on how audiences respond
+- D) why newspapers are disappearing and being replaced by television news
+- E) how journalists are trained to write headlines for national newspapers
 
 Açıklama: Metin medyanın kamuoyunun hangi konuları önemli gördüğünü nasıl etkilediğini anlatır.
 
 **☐ sos-p033-q2 (cikarim)** It can be inferred from the passage that if newspapers stopped reporting on a problem, ___.
 
-- A) the problem would disappear
-- B) the government would solve it
-- C) journalists would lose their jobs
-- D) people would think about it more
-- E) the public might consider it less important ✅
+- A) people would think about it even more
+- B) the government would be forced to solve it
+- C) many journalists would lose their jobs
+- D) the public might consider it less important ✅
+- E) the problem would soon disappear completely
 
 Açıklama: En çok yer alan konular öncelik olarak algılanır; haber yapılmazsa kamuoyu onu daha az önemli görebilir.
 
@@ -301,8 +301,8 @@ Açıklama: En çok yer alan konular öncelik olarak algılanır; haber yapılma
 
 - A) regards ✅
 - B) measures
-- C) rejects
-- D) creates
+- C) creates
+- D) rejects
 - E) publishes
 
 Açıklama: 'the public perceives as national priorities' kamuoyunun ulusal öncelik olarak gördüğü demektir.
@@ -321,31 +321,31 @@ Açıklama: 'the public perceives as national priorities' kamuoyunun ulusal önc
 
 **☐ sos-p034-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of villages
-- B) how to catch more fish
-- C) why shared resources can be overused and how communities can prevent this ✅
-- D) why the state should own everything
-- E) why farmers should sell their land
+- A) why shared resources can be overused and how communities can prevent this ✅
+- B) why private ownership is the only solution to the tragedy of the commons
+- C) why the state should own all land and lakes to stop them from being overused
+- D) why every farmer in a village should take as much from the field as possible
+- E) how the costs of overusing a resource fall only on the people who overuse it
 
 Açıklama: Metin ortak kaynakların neden aşırı kullanılabileceğini ve toplulukların bunu nasıl önleyebileceğini anlatır.
 
 **☐ sos-p034-q2 (cikarim)** It can be inferred from the passage that local communities ___.
 
-- A) always destroy shared resources
-- B) cannot set their own rules
-- C) need private owners to survive
-- D) never punish rule-breakers
-- E) can sometimes manage shared resources successfully without outside control ✅
+- A) are unable to set or enforce their own rules for using resources
+- B) need private owners in order to keep resources from being used up
+- C) rarely punish members who break the rules on using resources
+- D) usually destroy shared resources unless the state takes control
+- E) can sometimes manage shared resources well without outside control ✅
 
 Açıklama: Kullanıcılar kurallar koyup birbirini izleyerek iş birliği yapabilir; dış denetim olmadan da başarılı olabilirler.
 
 **☐ sos-p034-q3 (baglam)** The word 'depleted' in the passage is closest in meaning to ___.
 
-- A) protected
-- B) improved
-- C) used up ✅
-- D) sold
-- E) shared
+- A) shared
+- B) used up ✅
+- C) protected
+- D) improved
+- E) sold
 
 Açıklama: 'the resource is depleted' kaynak tükenir demektir.
 
@@ -363,31 +363,31 @@ Açıklama: 'the resource is depleted' kaynak tükenir demektir.
 
 **☐ sos-p035-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how electric shocks are used in medicine
-- B) an experiment showing how far people will obey authority ✅
-- C) why scientists always behave ethically
-- D) how to answer difficult questions
-- E) the history of psychology departments
+- A) the reasons why scientists always behave ethically
+- B) the use of electric shocks in medicine in the 1960s
+- C) the way the experiment caused real physical harm
+- D) the reasons why only unusual people obey authority
+- E) an experiment showing how far people will obey authority ✅
 
 Açıklama: Metin insanların otoriteye ne ölçüde itaat edeceğini gösteren bir deneyi anlatır.
 
 **☐ sos-p035-q2 (cikarim)** It can be inferred from the passage that the participants continued mainly because ___.
 
 - A) they did not see themselves as responsible ✅
-- B) they were not ordinary people
-- C) they were paid more for each shock
-- D) they wanted to hurt the other person
-- E) they knew the shocks were not real
+- B) they were paid more for each shock they gave
+- C) they were not ordinary members of the public
+- D) they knew that the shocks were not real
+- E) they wanted to hurt the person answering
 
 Açıklama: Sorumluluğun otorite figüründe olduğunu hissettiler; kendilerini sorumlu görmüyorlardı.
 
 **☐ sos-p035-q3 (baglam)** The word 'disturbing' in the passage is closest in meaning to ___.
 
-- A) boring
-- B) unclear
+- A) encouraging
+- B) worrying ✅
 - C) expected
-- D) worrying ✅
-- E) encouraging
+- D) boring
+- E) unclear
 
 Açıklama: 'The disturbing finding' kaygı verici bulgu demektir.
 

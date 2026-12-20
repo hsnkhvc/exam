@@ -102,7 +102,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ sos-p022 · Social mobility
 
-99 kelime · hedefler: Social mobility (social mobility), extent (extent), parents (parent), correlation (correlation), occupation (occupation), generation (generation), advantaged (advantage), tutors (tutor), networks (network), merit (merit), persist (persist), economists (economist), opportunity (opportunity), inherit (inherit), income (income)
+99 kelime · hedefler: Social mobility (social mobility), extent (extent), parents (parent), correlation (correlation), occupation (occupation), generation (generation), advantaged (advantage), tutors (tutor), networks (network), merit (merit), persist (persist), economists (economist), opportunity (opportunity), inherit (inherit), income (income), societies (society)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -114,37 +114,37 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p022-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why private tutors are expensive
-- B) the history of social classes
-- C) how schools choose their pupils
+- A) how schools in modern societies choose which pupils to accept
+- B) why modern societies have succeeded in rewarding merit alone
+- C) why private tutors are too expensive for most wealthy families to use
 - D) how family background affects people's chances of moving up in society ✅
-- E) why parents should change jobs
+- E) why parents' networks have little effect on children's careers
 
 Açıklama: Metin aile geçmişinin insanların toplumda yükselme şansını nasıl etkilediğini anlatır.
 
 **☐ sos-p022-q2 (cikarim)** It can be inferred from the passage that in a society with high social mobility ___.
 
-- A) incomes would be identical
-- B) parents' income would predict less about their children's income ✅
-- C) all children would attend the same school
-- D) private tutors would be banned
-- E) nobody would inherit anything
+- A) all people would eventually earn exactly the same income
+- B) children would no longer inherit anything from parents
+- C) every child would be required to attend the same school
+- D) private tutors would be banned by the government
+- E) parents' income would predict less about their children's ✅
 
 Açıklama: Düşük hareketlilikte kuşaklar arasında güçlü bağıntı var; yüksek hareketlilikte ebeveyn geliri çocuğun gelirini daha az belirler.
 
 **☐ sos-p022-q3 (baglam)** The word 'persist' in the passage is closest in meaning to ___.
 
 - A) change direction
-- B) continue to exist ✅
+- B) grow quickly
 - C) disappear
-- D) become illegal
-- E) grow quickly
+- D) continue to exist ✅
+- E) become illegal
 
 Açıklama: 'such differences persist' bu farklılıklar sürüyor demektir.
 
 ### ☐ sos-p023 · The gig economy
 
-90 kelime · hedefler: gig economy (gig economy), drivers (driver), delivery (delivery), tasks (task), legislation (legislation), emphasise (emphasise), flexibility (flexibility), schedule (schedule), classified (classify), self-employed (self-employed), employees (employee), entitled (entitle), holiday (holiday), minimum (minimum), insecure (insecure)
+90 kelime · hedefler: gig economy (gig economy), drivers (driver), delivery (delivery), tasks (task), legislation (legislation), emphasise (emphasise), flexibility (flexibility), schedule (schedule), classified (classify), self-employed (self-employed), employees (employee), entitled (entitle), holiday (holiday), minimum (minimum), insecure (insecure), wage (wage)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -156,37 +156,37 @@ Açıklama: 'such differences persist' bu farklılıklar sürüyor demektir.
 
 **☐ sos-p023-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the history of taxis
-- B) how to become a delivery driver
-- C) how to set up an online business
-- D) the advantages and disadvantages of work found through online platforms ✅
-- E) why platforms pay high wages
+- A) the advantages and disadvantages of work found through online platforms ✅
+- B) the reasons why gig workers are entitled to paid holiday and sick pay
+- C) the steps people must take to become self-employed delivery drivers
+- D) the reasons why online platforms pay higher wages than permanent jobs
+- E) the way platforms set the schedules that their workers must follow
 
 Açıklama: Metin çevrimiçi platformlar üzerinden bulunan işlerin avantaj ve dezavantajlarını anlatır.
 
 **☐ sos-p023-q2 (cikarim)** It can be inferred from the passage that if gig workers were classified as employees, they would probably ___.
 
-- A) no longer use online platforms
-- B) earn less than the minimum wage
-- C) lose all their flexibility immediately
-- D) pay no taxes
-- E) receive more legal protection ✅
+- A) lose all of their flexibility
+- B) receive more legal protection ✅
+- C) earn less than the minimum wage
+- D) pay no taxes on their income
+- E) stop using online platforms
 
 Açıklama: İşçi sayılsalar ücretli izin ve asgari ücret gibi haklardan yararlanır, daha fazla yasal koruma alırlardı.
 
 **☐ sos-p023-q3 (baglam)** The word 'insecure' in the passage is closest in meaning to ___.
 
-- A) uncertain and unprotected ✅
-- B) dangerous to health
+- A) dangerous to health
+- B) well paid
 - C) boring
-- D) well paid
-- E) illegal
+- D) illegal
+- E) uncertain and unprotected ✅
 
 Açıklama: 'makes their situation insecure' durumlarını belirsiz ve güvencesiz kılar demektir.
 
 ### ☐ sos-p024 · Advertising and happiness
 
-85 kelime · hedefler: advertising (advertising), products (product), persuade (persuade), consumption (consumption), associate (associate), goods (goods), lifestyle (lifestyle), happiness (happiness), possessions (possession), materialism (materialism), satisfaction (satisfaction), temporary (temporary), restrict (restrict), vulnerable (vulnerable), influence (influence)
+85 kelime · hedefler: advertising (advertising), products (product), persuade (persuade), consumption (consumption), associate (associate), goods (goods), lifestyle (lifestyle), happiness (happiness), possessions (possession), materialism (materialism), satisfaction (satisfaction), temporary (temporary), restrict (restrict), vulnerable (vulnerable), influence (influence), considered (consider)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -198,29 +198,29 @@ Açıklama: 'makes their situation insecure' durumlarını belirsiz ve güvences
 
 **☐ sos-p024-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to design a successful advertisement
-- B) why children should buy more toys
-- C) why materialism makes people richer
-- D) the history of television
-- E) how advertising links buying with happiness, and evidence that challenges this ✅
+- A) why materialism leads to greater satisfaction with life in the long run
+- B) how advertising links buying with happiness, and evidence against this ✅
+- C) why the pleasure of buying something new usually lasts for many years
+- D) why children are less influenced by advertising than adults are
+- E) how companies design advertisements that give useful information only
 
 Açıklama: Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğini ve buna karşı çıkan kanıtları anlatır.
 
 **☐ sos-p024-q2 (cikarim)** It can be inferred from the passage that the message of many advertisements ___.
 
-- A) is designed mainly for researchers
-- B) aims to reduce consumption
-- C) is not supported by psychological research ✅
-- D) has no effect on children
-- E) is scientifically proven
+- A) has been proven true by scientists
+- B) is designed mainly for psychologists
+- C) has no effect at all on children
+- D) usually aims to reduce consumption
+- E) is not supported by psychological research ✅
 
 Açıklama: Araştırmalar maddeci kişilerin daha az memnun olduğunu gösteriyor; reklamların mesajı araştırmayla desteklenmiyor.
 
 **☐ sos-p024-q3 (baglam)** The word 'temporary' in the passage is closest in meaning to ___.
 
 - A) short-lived ✅
-- B) common
-- C) expensive
+- B) expensive
+- C) common
 - D) permanent
 - E) strong
 
@@ -228,7 +228,7 @@ Açıklama: 'usually temporary' genellikle kısa sürelidir demektir.
 
 ### ☐ sos-p025 · Surveillance and privacy
 
-94 kelime · hedefler: collect (collect), personal (personal), location (location), purchases (purchase), profiles (profile), customers (customer), justify (justify), surveillance (surveillance), security (security), citizens (citizen), hide (hide), privacy (privacy), abuse (abuse), opinions (opinion), chilling (chilling)
+94 kelime · hedefler: collect (collect), personal (personal), location (location), purchases (purchase), profiles (profile), customers (customer), justify (justify), surveillance (surveillance), security (security), citizens (citizen), hide (hide), privacy (privacy), abuse (abuse), opinions (opinion), chilling (chilling), accept (accept)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -240,31 +240,31 @@ Açıklama: 'usually temporary' genellikle kısa sürelidir demektir.
 
 **☐ sos-p025-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how governments fight crime
-- B) the history of the internet
-- C) the collection of personal data and the debate between security and privacy ✅
-- D) why advertisements are illegal
-- E) how to protect your computer from viruses
+- A) the methods governments use to fight crime with the help of personal data
+- B) the collection of personal data and the debate between security and privacy ✅
+- C) the ways people can protect their computers from viruses and theft
+- D) the reasons why citizens who have nothing to hide oppose surveillance
+- E) the reasons why targeted advertisements have been made illegal online
 
 Açıklama: Metin kişisel verilerin toplanmasını ve güvenlik ile mahremiyet arasındaki tartışmayı anlatır.
 
 **☐ sos-p025-q2 (cikarim)** It can be inferred from the passage that a chilling effect could ___.
 
-- A) encourage people to share opinions
-- B) make data safer
-- C) increase online shopping
-- D) improve national security
-- E) weaken public debate ✅
+- A) weaken public debate ✅
+- B) make personal data safer
+- C) improve national security
+- D) increase online shopping
+- E) encourage people to speak openly
 
 Açıklama: İnsanlar görüş bildirmekten kaçınırsa kamusal tartışma zayıflar.
 
 **☐ sos-p025-q3 (baglam)** The word 'justify' in the passage is closest in meaning to ___.
 
-- A) criticise
-- B) hide
-- C) give reasons to defend ✅
-- D) pay for
-- E) reduce
+- A) give reasons to defend ✅
+- B) criticise
+- C) hide
+- D) reduce
+- E) pay for
 
 Açıklama: 'justify surveillance on grounds of security' gözetimi güvenlik gerekçesiyle savunmak demektir.
 
@@ -281,31 +281,31 @@ Açıklama: 'justify surveillance on grounds of security' gözetimi güvenlik ge
 
 **☐ sos-p026-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how contraception works
-- B) the history of immigration
-- C) why families should have more children
-- D) the cost of housing in big cities
-- E) why birth rates have fallen and how governments respond ✅
+- A) why housing has become cheaper in most big cities
+- B) why governments want families to have fewer children
+- C) how immigration has caused fertility rates to fall
+- D) why birth rates have fallen and how governments respond ✅
+- E) how cash payments for babies have doubled birth rates
 
 Açıklama: Metin doğum oranlarının neden düştüğünü ve hükümetlerin nasıl tepki verdiğini anlatır.
 
 **☐ sos-p026-q2 (cikarim)** It can be inferred from the passage that cash payments for babies ___.
 
-- A) have increased housing costs
-- B) are no longer offered anywhere
-- C) have doubled birth rates
-- D) are the main cause of falling fertility
-- E) are unlikely to solve the problem on their own ✅
+- A) are unlikely to solve the problem on their own ✅
+- B) are the main reason why fertility has fallen
+- C) have doubled birth rates in most countries
+- D) are no longer offered by any government
+- E) have pushed up the cost of housing for families
 
 Açıklama: Çoğu çalışma yalnızca sınırlı etki buluyor ve bir politika bileşimi gerekiyor; nakit ödemeler tek başına sorunu çözmez.
 
 **☐ sos-p026-q3 (baglam)** The word 'modest' in the passage is closest in meaning to ___.
 
-- A) immediate
+- A) large
 - B) harmful
-- C) large
+- C) small ✅
 - D) surprising
-- E) small ✅
+- E) immediate
 
 Açıklama: 'only a modest effect' yalnızca küçük bir etki demektir.
 
@@ -323,30 +323,30 @@ Açıklama: 'only a modest effect' yalnızca küçük bir etki demektir.
 
 **☐ sos-p027-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why tourism has declined
-- B) why cruise ships are dangerous
-- C) how to plan a cheap holiday
-- D) the benefits and problems that large numbers of tourists bring to popular places ✅
-- E) the history of souvenir shops
+- A) the dangers of cruise ships for visitors and local residents
+- B) the reasons why tourism has declined in popular destinations
+- C) the way tourism helps traditional shops to survive in cities
+- D) the reasons why short-term rentals have lowered rents for locals
+- E) the benefits and problems that large numbers of tourists bring ✅
 
 Açıklama: Metin çok sayıda turistin popüler yerlere getirdiği yararları ve sorunları anlatır.
 
 **☐ sos-p027-q2 (cikarim)** It can be inferred from the passage that overtourism can ___.
 
-- A) destroy the very qualities that make a place attractive ✅
-- B) make streets quieter
-- C) be solved only by building more hotels
-- D) lower rents for local people
+- A) destroy the qualities that make a place attractive ✅
+- B) be solved only by building many more hotels
+- C) make the streets of a city quieter and safer
+- D) lower the rents that local people have to pay
 - E) increase the number of traditional shops
 
 Açıklama: Ziyaretçileri çeken özgün atmosfer kaybolabilir; aşırı turizm bir yeri çekici kılan nitelikleri yok edebilir.
 
 **☐ sos-p027-q3 (baglam)** The word 'authentic' in the passage is closest in meaning to ___.
 
-- A) modern
-- B) foreign
-- C) genuine ✅
-- D) expensive
+- A) expensive
+- B) genuine ✅
+- C) modern
+- D) foreign
 - E) noisy
 
 Açıklama: 'the authentic atmosphere' gerçek, sahici atmosfer demektir.
@@ -364,21 +364,21 @@ Açıklama: 'the authentic atmosphere' gerçek, sahici atmosfer demektir.
 
 **☐ sos-p028-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how to learn a new language quickly
-- B) how linguists record speech
-- C) why English is easy to learn
-- D) the history of writing
-- E) why many languages are disappearing and what is lost with them ✅
+- A) why schools have successfully revived most endangered languages
+- B) why many languages are disappearing and what is lost with them ✅
+- C) why languages with a long tradition of writing are disappearing
+- D) how linguists record the speech of elderly speakers in villages
+- E) how people can learn a dominant language quickly and easily
 
 Açıklama: Metin birçok dilin neden kaybolduğunu ve onlarla neyin yitirildiğini anlatır.
 
 **☐ sos-p028-q2 (cikarim)** It can be inferred from the passage that young people abandon their native language mainly for ___.
 
-- A) because their parents forbid it
-- B) religious reasons
-- C) social and economic reasons ✅
-- D) because it is difficult to write
-- E) reasons of health
+- A) social and economic reasons ✅
+- B) because their parents forbid it
+- C) religious and traditional reasons
+- D) reasons of health and family
+- E) because it is too hard to write
 
 Açıklama: Daha fazla saygınlık ve olanak sunan dili tercih ediyorlar; nedenler toplumsal ve ekonomiktir.
 
@@ -387,8 +387,8 @@ Açıklama: Daha fazla saygınlık ve olanak sunan dili tercih ediyorlar; nedenl
 - A) record
 - B) learn
 - C) give up ✅
-- D) teach
-- E) protect
+- D) protect
+- E) teach
 
 Açıklama: 'young people abandon them' gençler onları bırakıyor demektir.
 

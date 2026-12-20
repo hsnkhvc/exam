@@ -62,7 +62,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0153 | **solution** | noun · akademik | çözelti, çözüm | salt solution — tuz çözeltisi<br>a solution to the problem — soruna bir çözüm | The nurse cleaned the wound with a salt solution.<br>*Hemşire yarayı tuzlu bir çözeltiyle temizledi.* |  | |
 | ☐ | fen-0154 | **range** | verb · akademik | arasında değişmek | range from ... to — ...den ...e kadar değişmek<br>range widely — geniş ölçüde değişmek | Temperatures in the desert range from below zero to over 40 degrees.<br>*Çölde sıcaklıklar sıfırın altından 40 derecenin üstüne kadar değişir.* | vary | |
 | ☐ | fen-0155 | **pure** | adjective · temel | saf, arı | pure water — saf su<br>pure gold — saf altın | Pure water does not conduct electricity well.<br>*Saf su elektriği iyi iletmez.* |  | |
-| ☐ | fen-0156 | **neutral** | adjective · akademik | nötr, yansız | chemically neutral — kimyasal olarak nötr<br>neutral charge — nötr yük | A neutron has a neutral charge.<br>*Nötronun yükü nötrdür.* |  | |
+| ☐ | fen-0156 | **neutral** | adjective · akademik | nötr, yansız | chemically neutral — kimyasal olarak nötr<br>neutral charge — nötr yük | A neutron has a neutral charge.<br>*Nötron elektrik yükü taşımaz.* |  | |
 | ☐ | fen-0157 | **acidic** | adjective · alan | asitli, asidik | acidic soil — asitli toprak<br>highly acidic — çok asidik | Oceans are becoming more acidic as they absorb carbon dioxide.<br>*Okyanuslar karbondioksit emdikçe daha asidik hâle geliyor.* |  | |
 | ☐ | fen-0158 | **corrosive** | adjective · alan | aşındırıcı | corrosive substance — aşındırıcı madde<br>highly corrosive — son derece aşındırıcı | Sulphuric acid is highly corrosive.<br>*Sülfürik asit son derece aşındırıcıdır.* |  | |
 | ☐ | fen-0159 | **consist** | verb · akademik | oluşmak | consist of — ...den oluşmak<br>consist mainly of — çoğunlukla ...den oluşmak | Air consists mainly of nitrogen and oxygen.<br>*Hava çoğunlukla azot ve oksijenden oluşur.* | be made up of | |
@@ -83,7 +83,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 | ☐ | fen-0174 | **nucleus** | noun · alan | çekirdek | atomic nucleus — atom çekirdeği<br>cell nucleus — hücre çekirdeği | The nucleus of an atom contains protons and neutrons.<br>*Atomun çekirdeği proton ve nötronları içerir.* |  | |
 | ☐ | fen-0175 | **atom** | noun · alan | atom | carbon atom — karbon atomu<br>split the atom — atomu parçalamak | A water molecule contains three atoms.<br>*Bir su molekülü üç atom içerir.* |  | |
 | ☐ | fen-0176 | **reactor** | noun · alan | reaktör | nuclear reactor — nükleer reaktör<br>reactor core — reaktör çekirdeği | The reactor was shut down for safety checks.<br>*Reaktör güvenlik denetimleri için kapatıldı.* |  | |
-| ☐ | fen-0177 | **split** | verb · temel | bölmek, ayırmak | split into — ...e ayırmak<br>split the atom — atomu parçalamak | A prism can split white light into different colours.<br>*Prizma beyaz ışığı farklı renklere ayırabilir.* | divide | |
+| ☐ | fen-0177 | **split** | verb · temel | bölmek, ayırmak | split into — ...e ayırmak<br>split the atom — atomu parçalamak | During division, the cell splits into two identical cells.<br>*Bölünme sırasında hücre iki özdeş hücreye ayrılır.* | divide | |
 | ☐ | fen-0178 | **fission** | noun · alan | fisyon, çekirdek bölünmesi | nuclear fission — nükleer fisyon<br>fission reaction — fisyon tepkimesi | Fission releases energy by splitting heavy atoms.<br>*Fisyon ağır atomları bölerek enerji açığa çıkarır.* |  | |
 | ☐ | fen-0179 | **steam** | noun · temel | buhar, buğu | steam engine — buhar makinesi<br>turn into steam — buhara dönüşmek | Early trains were powered by steam.<br>*İlk trenler buharla çalışıyordu.* |  | |
 | ☐ | fen-0180 | **turbine** | noun · alan | türbin | wind turbine — rüzgâr türbini<br>steam turbine — buhar türbini | The wind turns the blades of the turbine.<br>*Rüzgâr türbinin kanatlarını döndürür.* |  | |
@@ -112,7 +112,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 ### ☐ fen-p008 · How science tests ideas
 
-93 kelime · hedefler: method (method), observes (observe), phenomenon (phenomenon), hypothesis (hypothesis), experiment (experiment), laboratory (laboratory), variable (variable), control (control), Accurate (accurate), data (data), analysis (analysis), significant (significant), reproduce (reproduce), evidence (evidence), theory (theory)
+93 kelime · hedefler: method (method), observes (observe), phenomenon (phenomenon), hypothesis (hypothesis), experiment (experiment), laboratory (laboratory), variable (variable), control (control), Accurate (accurate), data (data), analysis (analysis), significant (significant), reproduce (reproduce), evidence (evidence), theory (theory), changed (change)
 
 | Cümle | Çeviri |
 | --- | --- |
@@ -124,28 +124,28 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ fen-p008-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why laboratories are expensive
-- B) how statistics were invented
-- C) why most hypotheses are wrong
-- D) the history of a famous theory
-- E) the steps scientists follow to test an idea ✅
+- A) the way statistical analysis was first invented
+- B) the steps scientists follow to test an idea ✅
+- C) the reasons why most hypotheses turn out wrong
+- D) the history of a famous scientific theory
+- E) the reasons why laboratory research is expensive
 
 Açıklama: Metin bilim insanlarının bir fikri sınarken izlediği adımları anlatır.
 
 **☐ fen-p008-q2 (cikarim)** It can be inferred from the passage that a result which no other team can reproduce ___.
 
-- A) provides weak evidence ✅
-- B) proves the hypothesis
-- C) immediately becomes a theory
-- D) is always accurate
-- E) does not need analysis
+- A) provides only weak evidence ✅
+- B) proves that the hypothesis is true
+- C) is usually more accurate than others
+- D) immediately becomes an accepted theory
+- E) does not need any statistical analysis
 
 Açıklama: Sonuçlar yinelenebildikçe kanıt güçlenir; yinelenemeyen sonuç zayıf kanıttır.
 
 **☐ fen-p008-q3 (baglam)** The word 'reproduce' in the passage is closest in meaning to ___.
 
-- A) reject
-- B) repeat ✅
+- A) repeat ✅
+- B) reject
 - C) invent
 - D) publish
 - E) ignore
@@ -166,21 +166,21 @@ Açıklama: 'reproduce the results' sonuçları yinelemek, tekrar elde etmek dem
 
 **☐ fen-p009-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how proteins are digested
-- B) how to read a genetic test
-- C) why mutations are always harmful
-- D) what DNA is and how it is passed on and changed ✅
-- E) why cells never divide
+- A) how doctors read the results of a genetic test
+- B) what DNA is and how it is passed on and changed ✅
+- C) how proteins are broken down and digested in cells
+- D) why mutations are always harmful to an organism
+- E) why cells copy only part of their DNA before dividing
 
 Açıklama: Metin DNA'nın ne olduğunu, nasıl aktarıldığını ve nasıl değiştiğini anlatır.
 
 **☐ fen-p009-q2 (cikarim)** It can be inferred from the passage that without any mutations, ___.
 
-- A) cells could not divide
-- B) species would show much less variation ✅
-- C) proteins could not be made
-- D) DNA would have no code
-- E) organisms would grow faster
+- A) proteins could not be made in the cell
+- B) cells would no longer be able to divide
+- C) species would show much less variation ✅
+- D) organisms would evolve more quickly
+- E) DNA would contain no code for genes
 
 Açıklama: Mutasyonlar çeşitliliğin başlıca kaynağıdır; olmasalar çeşitlilik çok daha az olurdu.
 
@@ -188,9 +188,9 @@ Açıklama: Mutasyonlar çeşitliliğin başlıca kaynağıdır; olmasalar çeş
 
 - A) reduction
 - B) similarity
-- C) difference ✅
-- D) stability
-- E) damage
+- C) stability
+- D) damage
+- E) difference ✅
 
 Açıklama: 'a major source of variation' çeşitliliğin, farklılığın başlıca kaynağı demektir.
 
@@ -208,31 +208,31 @@ Açıklama: 'a major source of variation' çeşitliliğin, farklılığın başl
 
 **☐ fen-p010-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the design of modern spacecraft
-- B) how spacecraft burn fuel continuously
-- C) why the Moon produces its own light
-- D) why heavy objects have no mass in space
-- E) how gravity and other forces affect the movement of objects ✅
+- A) how gravity and other forces affect the movement of objects ✅
+- B) why heavy objects lose all of their mass in outer space
+- C) why the Moon produces its own light as it moves in orbit
+- D) why spacecraft must burn fuel continuously during travel
+- E) how modern spacecraft are designed to carry enough fuel for long trips
 
 Açıklama: Metin kütleçekimi ve diğer kuvvetlerin cisimlerin hareketini nasıl etkilediğini anlatır.
 
 **☐ fen-p010-q2 (cikarim)** It can be inferred from the passage that if Earth's gravity suddenly disappeared, the Moon would ___.
 
-- A) gain more mass
-- B) stop moving completely
-- C) begin to produce air resistance
-- D) fall towards the Earth faster
+- A) stop moving completely
+- B) begin to orbit more closely
+- C) fall towards the Earth faster
+- D) gain more mass than before
 - E) stop following its curved path ✅
 
 Açıklama: Ay'ı yörüngede tutan, yolunu büken Dünya'nın kütleçekimidir; o olmasa Ay eğri yolunu izlemezdi.
 
 **☐ fen-p010-q3 (baglam)** The word 'vast' in the passage is closest in meaning to ___.
 
-- A) very large ✅
-- B) dangerous
-- C) straight
-- D) short
-- E) unknown
+- A) dangerous
+- B) straight
+- C) short
+- D) unknown
+- E) very large ✅
 
 Açıklama: 'vast distances' çok büyük mesafeler demektir.
 
@@ -250,29 +250,29 @@ Açıklama: 'vast distances' çok büyük mesafeler demektir.
 
 **☐ fen-p011-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why pure water is dangerous
-- B) the history of the pH scale
-- C) the differences between acids and bases and how they are measured ✅
-- D) how soap is made
-- E) why lemon juice is healthy
+- A) the process by which soap is made from strong acids and bases
+- B) the reasons why pure water is dangerous to drink in large amounts
+- C) the health benefits of lemon juice, vinegar and other sour foods
+- D) the history of the pH scale and the scientists who developed it
+- E) the differences between acids and bases and how they are measured ✅
 
 Açıklama: Metin asit ve bazların farklarını ve nasıl ölçüldüklerini anlatır.
 
 **☐ fen-p011-q2 (cikarim)** It can be inferred from the passage that a solution with a pH of 2 ___.
 
-- A) is more acidic than one with a pH of 5 ✅
-- B) contains no hydrogen ions
-- C) is less acidic than pure water
-- D) is neutral
-- E) is a strong base
+- A) contains no hydrogen ions at all
+- B) is neutral like ordinary pure water
+- C) is a strong base, such as soap
+- D) is more acidic than one with a pH of 5 ✅
+- E) is less acidic than ordinary pure water
 
 Açıklama: pH düştükçe asitlik artar; pH 2 olan çözelti pH 5 olandan daha asidiktir.
 
 **☐ fen-p011-q3 (baglam)** The word 'neutralise' in the passage is closest in meaning to ___.
 
 - A) dissolve completely
-- B) cancel the effect of ✅
-- C) measure
+- B) measure
+- C) cancel the effect of ✅
 - D) produce
 - E) increase the strength of
 
@@ -292,29 +292,29 @@ Açıklama: 'neutralise acids' asitlerin etkisini ortadan kaldırmak demektir.
 
 **☐ fen-p012-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the main objects that make up the Solar System ✅
-- B) why comets are dangerous to Earth
-- C) how the Sun produces energy
-- D) how space probes are built
-- E) why Mars has no moons
+- A) the reasons why comets are dangerous to the Earth
+- B) the reasons why the outer planets are rocky
+- C) the way the Sun produces its light and heat
+- D) the main objects that make up the Solar System ✅
+- E) the way space probes are built and launched
 
 Açıklama: Metin Güneş Sistemi'ni oluşturan başlıca cisimleri anlatır.
 
 **☐ fen-p012-q2 (cikarim)** It can be inferred from the passage that the asteroid belt ___.
 
-- A) consists mainly of gas
-- B) was formed very recently
-- C) is made of liquid water
-- D) lies beyond the outer planets
-- E) is about as old as the planets ✅
+- A) contains large amounts of liquid water
+- B) is about as old as the planets ✅
+- C) lies beyond the outer planets
+- D) was formed quite recently
+- E) consists mainly of gas and ice
 
 Açıklama: Asteroitler gezegenlerin oluşumundan arta kalmış parçalardır; dolayısıyla gezegenler kadar eskidir.
 
 **☐ fen-p012-q3 (baglam)** The word 'countless' in the passage is closest in meaning to ___.
 
 - A) very few
-- B) too many to count ✅
-- C) very bright
+- B) very bright
+- C) too many to count ✅
 - D) identical
 - E) invisible
 
@@ -334,30 +334,30 @@ Açıklama: 'countless smaller bodies' sayılamayacak kadar çok küçük cisim 
 
 **☐ fen-p013-q1 (anaFikir)** What is the passage mainly about?
 
-- A) how steam engines were invented
-- B) why fusion is already widely used
-- C) how nuclear power works and what its advantages and dangers are ✅
-- D) why carbon dioxide is radioactive
-- E) the history of a famous nuclear accident
+- A) why carbon dioxide from power stations is radioactive
+- B) why fusion is already widely used in most modern power stations
+- C) how nuclear power works and what its benefits and dangers are ✅
+- D) how the first steam engines were invented and later improved
+- E) the history of a famous accident at a nuclear power station
 
 Açıklama: Metin nükleer enerjinin nasıl çalıştığını, yararlarını ve tehlikelerini anlatır.
 
 **☐ fen-p013-q2 (cikarim)** It can be inferred from the passage that nuclear power ___.
 
-- A) cannot generate electricity
-- B) produces no waste at all
-- C) uses fusion in today's power stations
-- D) contributes little to global warming ✅
-- E) is completely free of risk
+- A) contributes little to global warming ✅
+- B) produces no dangerous waste at all
+- C) is completely free of any risk
+- D) cannot be used to generate electricity
+- E) already relies on fusion in its reactors
 
 Açıklama: Nükleer enerji çok az karbondioksit üretir; dolayısıyla küresel ısınmaya katkısı azdır.
 
 **☐ fen-p013-q3 (baglam)** The word 'contaminate' in the passage is closest in meaning to ___.
 
-- A) heat
-- B) protect
-- C) pollute ✅
-- D) clean
+- A) clean
+- B) pollute ✅
+- C) heat
+- D) protect
 - E) divide
 
 Açıklama: 'contaminate large areas' geniş alanları kirletmek demektir.
@@ -376,21 +376,21 @@ Açıklama: 'contaminate large areas' geniş alanları kirletmek demektir.
 
 **☐ fen-p014-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the causes of climate change
-- B) why predators should be removed from forests
-- C) how insects pollinate flowers
-- D) how coral reefs are formed
+- A) why predators should be removed to protect forests and wetlands
+- B) how coral reefs are formed and why they attract so many species
+- C) how insects pollinate flowers and help plants capture energy
+- D) how climate change has become the main cause of habitat loss
 - E) why a wide variety of life is important for nature and people ✅
 
 Açıklama: Metin canlı çeşitliliğinin doğa ve insanlar için neden önemli olduğunu anlatır.
 
 **☐ fen-p014-q2 (cikarim)** It can be inferred from the passage that if a predator disappeared from an ecosystem, ___.
 
-- A) pollution would decrease
-- B) the ecosystem would not change
-- C) new species would appear immediately
-- D) plants would capture more energy
-- E) the number of its prey might grow out of control ✅
+- A) the number of its prey might grow out of control ✅
+- B) plants would start to capture more of the energy
+- C) the rest of the ecosystem would remain unchanged
+- D) new predators would appear almost immediately
+- E) pollution in the ecosystem would quickly decrease
 
 Açıklama: Yırtıcılar avlarının sayısını dengede tutar; ortadan kalkarlarsa av sayısı kontrolsüz artabilir.
 

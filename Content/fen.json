@@ -928,8 +928,8 @@
         }
       ],
       "example": {
-        "en": "Solar panels convert sunlight into electricity.",
-        "tr": "Güneş panelleri güneş ışığını elektriğe dönüştürür."
+        "en": "Plants convert light energy into chemical energy.",
+        "tr": "Bitkiler ışık enerjisini kimyasal enerjiye dönüştürür."
       },
       "synonyms": [
         "transform",
@@ -1593,8 +1593,8 @@
         }
       ],
       "example": {
-        "en": "A prism splits white light into a spectrum of colours.",
-        "tr": "Prizma beyaz ışığı renklerden oluşan bir tayfa ayırır."
+        "en": "Radio waves and X-rays lie at opposite ends of the electromagnetic spectrum.",
+        "tr": "Radyo dalgaları ve X ışınları elektromanyetik tayfın zıt uçlarında yer alır."
       },
       "synonyms": [],
       "paragraphs": [
@@ -4821,7 +4821,7 @@
       ],
       "example": {
         "en": "A neutron has a neutral charge.",
-        "tr": "Nötronun yükü nötrdür."
+        "tr": "Nötron elektrik yükü taşımaz."
       },
       "synonyms": [],
       "paragraphs": [
@@ -5458,8 +5458,8 @@
         }
       ],
       "example": {
-        "en": "A prism can split white light into different colours.",
-        "tr": "Prizma beyaz ışığı farklı renklere ayırabilir."
+        "en": "During division, the cell splits into two identical cells.",
+        "tr": "Bölünme sırasında hücre iki özdeş hücreye ayrılır."
       },
       "synonyms": [
         "divide"
@@ -13099,7 +13099,7 @@
       "patterns": [
         {
           "en": "desalination plant",
-          "tr": "arıtma tesisi"
+          "tr": "tuzdan arındırma tesisi"
         },
         {
           "en": "sea water desalination",
@@ -13244,8 +13244,8 @@
       "word": "brine",
       "pos": "noun",
       "meanings": [
-        "tuzlu su",
-        "salamura"
+        "derişik tuzlu su",
+        "tuzlu su"
       ],
       "patterns": [
         {
@@ -13259,7 +13259,7 @@
       ],
       "example": {
         "en": "Brine is much saltier than ordinary sea water.",
-        "tr": "Salamura sıradan deniz suyundan çok daha tuzludur."
+        "tr": "Derişik tuzlu su sıradan deniz suyundan çok daha tuzludur."
       },
       "synonyms": [],
       "paragraphs": [
@@ -13918,7 +13918,7 @@
           "tr": "yankı duymak"
         },
         {
-          "en": "echo location",
+          "en": "echolocation",
           "tr": "yankıyla yer bulma"
         }
       ],
@@ -13982,8 +13982,8 @@
         }
       ],
       "example": {
-        "en": "There is a delay of about two seconds in messages from the Moon.",
-        "tr": "Ay'dan gelen mesajlarda yaklaşık iki saniyelik bir gecikme olur."
+        "en": "There is a delay of just over a second in radio signals from the Moon.",
+        "tr": "Ay'dan gelen radyo sinyallerinde bir saniyeyi biraz aşan bir gecikme olur."
       },
       "synonyms": [],
       "paragraphs": [
@@ -15669,8 +15669,8 @@
         }
       ],
       "example": {
-        "en": "Long-term exposure to noise can damage hearing.",
-        "tr": "Gürültüye uzun süre maruz kalmak işitmeye zarar verebilir."
+        "en": "Exposure to ultraviolet light can damage the skin.",
+        "tr": "Morötesi ışığa maruz kalmak cilde zarar verebilir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -17233,8 +17233,8 @@
         }
       ],
       "example": {
-        "en": "Each toxic fume from the factory was measured.",
-        "tr": "Fabrikadan çıkan her zehirli gaz ölçüldü."
+        "en": "Toxic fumes from the factory were measured.",
+        "tr": "Fabrikadan çıkan zehirli dumanlar ölçüldü."
       },
       "synonyms": [],
       "paragraphs": [
@@ -18131,7 +18131,7 @@
           "tr": "...olmasına rağmen"
         },
         {
-          "en": "even although",
+          "en": "even though",
           "tr": "...sa bile"
         }
       ],
@@ -20185,12 +20185,12 @@
           "tr": "Krom eklemek korozyona dayanıklı paslanmaz çeliği verir; genel olarak bir alaşımın amaçlanan işlevi bileşimini belirler: uçaklar hafif ama sağlam malzemelere, elektrik telleri ise yüksek iletkenliğe gereksinim duyar."
         },
         {
-          "en": "Many metals can be recycled again and again without losing their quality, which saves energy and reduces the need for mining.",
-          "tr": "Birçok metal niteliğini yitirmeden tekrar tekrar geri dönüştürülebilir; bu da enerji tasarrufu sağlar ve madencilik gereksinimini azaltır."
+          "en": "Many metals can be recycled again and again without losing their quality; as a result, recycling saves energy and reduces the need for mining.",
+          "tr": "Birçok metal niteliğini yitirmeden tekrar tekrar geri dönüştürülebilir; sonuç olarak geri dönüşüm enerji tasarrufu sağlar ve madencilik gereksinimini azaltır."
         },
         {
-          "en": "As a result, recycling aluminium uses about 95 per cent less energy than producing it from ore.",
-          "tr": "Sonuç olarak alüminyumu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji harcar."
+          "en": "For example, recycling aluminium uses about 95 per cent less energy than producing it from ore.",
+          "tr": "Örneğin alüminyumu geri dönüştürmek, onu cevherden üretmekten yaklaşık yüzde 95 daha az enerji harcar."
         }
       ],
       "targets": [
@@ -20953,12 +20953,12 @@
           "tr": "Tekrarlanan etkinliğe dayanan bu süreç, beynin bilgiyi uzun süreli anılar olarak depolamasını sağlar."
         },
         {
-          "en": "Sleep appears to play a crucial role: during deep sleep, the brain replays the events of the day and transfers them to more permanent storage.",
-          "tr": "Uykunun çok önemli bir rol oynadığı görülüyor: derin uyku sırasında beyin günün olaylarını yeniden oynatır ve onları daha kalıcı bir depolamaya aktarır."
+          "en": "Sleep appears to play a crucial role: during deep sleep, the brain replays the events of the day and transfers them to more permanent storage, so it would be wrong to assume that sleep is wasted time.",
+          "tr": "Uykunun çok önemli bir rol oynadığı görülüyor: derin uyku sırasında beyin günün olaylarını yeniden oynatır ve onları daha kalıcı bir depolamaya aktarır; bu yüzden uykunun boşa geçen zaman olduğunu varsaymak yanlış olur."
         },
         {
-          "en": "Researchers assume that disorders such as dementia damage these connections, which would explain why patients gradually lose the ability to recall recent events.",
-          "tr": "Araştırmacılar bunama gibi bozuklukların bu bağlantılara zarar verdiğini varsayıyor; bu da hastaların yakın zamandaki olayları hatırlama yeteneğini neden yavaş yavaş yitirdiğini açıklayabilir."
+          "en": "Researchers believe that disorders such as dementia damage these connections, which would explain why patients gradually lose the ability to recall recent events.",
+          "tr": "Araştırmacılar bunama gibi bozuklukların bu bağlantılara zarar verdiğini düşünüyor; bu da hastaların yakın zamandaki olayları hatırlama yeteneğini neden yavaş yavaş yitirdiğini açıklayabilir."
         }
       ],
       "targets": [
@@ -22376,13 +22376,13 @@
       "paragraph": "fen-p001",
       "text": "What is the main idea of the passage?",
       "options": [
-        "Solar power is a clean and improving energy source, although it has some limits.",
-        "Solar panels have not changed since they were invented.",
-        "Engineers have stopped researching solar technology.",
-        "Coal is still the most efficient source of energy.",
-        "Weather conditions have no effect on solar power."
+        "Solar power could meet global demand today because it never depends on weather.",
+        "Solar power is a clean and improving energy source, though it has limits.",
+        "Solar panels produce carbon emissions in the same way as coal does.",
+        "Solar power was efficient from the start, so engineers no longer improve it.",
+        "Engineers have found that solar panels absorb only a small part of light."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin güneş enerjisinin temiz ve gelişen bir kaynak olduğunu, ancak hava koşullarına bağlı olduğunu anlatır.",
       "approved": false
     },
@@ -22392,13 +22392,13 @@
       "paragraph": "fen-p001",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "solar energy is too expensive to use",
-        "solar panels release more carbon than coal",
-        "modern panels no longer need sunlight",
         "the output of solar panels may vary with the weather",
-        "early panels absorbed all the light reaching them"
+        "modern panels release more carbon than early ones did",
+        "solar energy is too expensive for most countries to use",
+        "early panels absorbed almost all the light reaching them",
+        "modern panels can produce electricity without sunlight"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Son cümle teknolojinin hâlâ hava koşullarına bağlı olduğunu söyler; üretim havaya göre değişebilir.",
       "approved": false
     },
@@ -22425,13 +22425,13 @@
       "paragraph": "fen-p002",
       "text": "The passage is mainly about ___.",
       "options": [
-        "why brakes are the most important part of a vehicle",
-        "how to build a car without moving parts",
-        "the history of engine design",
-        "the chemical structure of oil",
-        "how friction can be both useful and harmful, so it must be controlled"
+        "oil increases friction and is therefore used in vehicle brakes",
+        "friction can be useful or harmful, so engineers must control it",
+        "friction is always harmful and should be removed from machines",
+        "engines need as much friction as possible to work efficiently",
+        "brakes would work more safely if there were less friction in them"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin sürtünmenin frenlerde yararlı, motorlarda zararlı olduğunu ve dengelenmesi gerektiğini anlatır.",
       "approved": false
     },
@@ -22441,13 +22441,13 @@
       "paragraph": "fen-p002",
       "text": "It can be inferred from the passage that ___.",
       "options": [
-        "engines work best with as much friction as possible",
-        "a lubricant that breaks down at high temperatures would be a poor choice for engines",
-        "brakes do not need any friction",
-        "oil increases the energy lost as heat",
-        "engineers never test different lubricants"
+        "brakes stop a vehicle most safely when friction is very low",
+        "engines work best when friction between parts is very high",
+        "thin layers of oil increase the energy that is lost as heat",
+        "an oil that breaks down when hot would suit engines badly",
+        "engineers choose lubricants without testing them in engines"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Mühendisler yüksek sıcaklıkta bozulmayan yağlayıcıları aradığına göre, bozulan bir yağlayıcı motor için uygun olmaz.",
       "approved": false
     },
@@ -22457,13 +22457,13 @@
       "paragraph": "fen-p002",
       "text": "The word 'demonstrated' in the passage is closest in meaning to ___.",
       "options": [
-        "shown",
         "produced",
-        "denied",
         "measured",
-        "compared"
+        "shown",
+        "compared",
+        "denied"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'Experiments have demonstrated that...' deneylerin bir şeyi gösterdiğini/kanıtladığını anlatır; en yakın anlam 'shown'.",
       "approved": false,
       "word": "fen-0013"
@@ -22474,13 +22474,13 @@
       "paragraph": "fen-p003",
       "text": "What is the passage mainly about?",
       "options": [
-        "why the sun is becoming hotter",
-        "why sea levels have always been stable",
-        "how methane is produced in factories",
-        "the history of the industrial revolution",
-        "how greenhouse gases are warming the Earth"
+        "how greenhouse gases are warming the Earth",
+        "how methane is produced by modern factories",
+        "why sea levels have stayed stable for centuries",
+        "why the greenhouse effect is harmful to all life",
+        "why the sun is sending more energy to Earth"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin sera gazlarının Dünya'yı nasıl ısıttığını anlatır.",
       "approved": false
     },
@@ -22490,13 +22490,13 @@
       "paragraph": "fen-p003",
       "text": "It can be inferred from the passage that without any greenhouse effect, the Earth ___.",
       "options": [
-        "would have no sea",
-        "would receive no energy from the sun",
+        "would become much warmer than now",
         "would be too cold for most life",
         "would have more extreme weather",
-        "would be much warmer"
+        "would have much higher sea levels",
+        "would receive no energy from the sun"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Sera etkisi gezegeni yaşam için yeterince sıcak tutar; o olmasa Dünya çok soğuk olurdu.",
       "approved": false
     },
@@ -22523,13 +22523,13 @@
       "paragraph": "fen-p004",
       "text": "What is the passage mainly about?",
       "options": [
-        "why the mantle is hot",
-        "why buildings collapse in storms",
-        "how mountains are formed",
-        "what causes earthquakes and how their effects can be reduced",
-        "how to predict the exact time of an earthquake"
+        "why buildings collapse more often in storms than in earthquakes",
+        "how scientists can now predict the exact time of earthquakes",
+        "why the mantle beneath the plates is so extremely hot",
+        "how mountains are formed when two tectonic plates meet",
+        "what causes earthquakes and how their effects can be reduced"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "Metin depremlerin nedenini ve etkilerinin nasıl azaltılabileceğini anlatır.",
       "approved": false
     },
@@ -22540,10 +22540,10 @@
       "text": "It can be inferred from the passage that an earthquake of magnitude 7 ___.",
       "options": [
         "releases much more energy than one of magnitude 6",
-        "is slightly weaker than one of magnitude 6",
-        "only occurs far from faults",
-        "can be predicted to the minute",
-        "does not produce seismic waves"
+        "releases slightly less energy than one of magnitude 6",
+        "occurs only in places that are far from any fault",
+        "can be predicted to the minute by modern scientists",
+        "shakes the ground without producing seismic waves"
       ],
       "answer": 0,
       "explanation": "Ölçekteki her basamak yaklaşık 32 kat fazla enerji demektir; 7 büyüklüğündeki deprem çok daha fazla enerji açığa çıkarır.",
@@ -22555,13 +22555,13 @@
       "paragraph": "fen-p004",
       "text": "The word 'enormous' in the passage is closest in meaning to ___.",
       "options": [
-        "very large",
         "limited",
+        "very large",
+        "sudden",
         "constant",
-        "hidden",
-        "sudden"
+        "hidden"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'enormous pressure' muazzam, çok büyük basınç demektir.",
       "approved": false,
       "word": "fen-0043"
@@ -22572,13 +22572,13 @@
       "paragraph": "fen-p005",
       "text": "What is the passage mainly about?",
       "options": [
-        "why leaves change colour in autumn",
-        "why oxygen is harmful to plants",
-        "the structure of plant roots",
         "how plants use sunlight to make food",
-        "how animals digest starch"
+        "why oxygen is harmful to green plants",
+        "how animals digest the starch in plants",
+        "why leaves change colour in the autumn",
+        "how roots take up carbon dioxide from soil"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin bitkilerin güneş ışığını kullanarak nasıl besin ürettiğini anlatır.",
       "approved": false
     },
@@ -22588,11 +22588,11 @@
       "paragraph": "fen-p005",
       "text": "It can be inferred from the passage that a plant kept in complete darkness ___.",
       "options": [
-        "would grow faster",
+        "would grow faster than in sunlight",
         "could not carry out photosynthesis",
-        "would produce more oxygen",
-        "would absorb more sunlight",
-        "would store more starch"
+        "would store more glucose as starch",
+        "would produce more oxygen than usual",
+        "would absorb more carbon dioxide"
       ],
       "answer": 1,
       "explanation": "Fotosentez ışık enerjisine dayanır; karanlıkta gerçekleşemez.",
@@ -22606,11 +22606,11 @@
       "options": [
         "waste",
         "reflect",
-        "change",
         "measure",
-        "store"
+        "store",
+        "change"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'convert light energy into chemical energy' ışık enerjisini kimyasal enerjiye dönüştürmek demektir.",
       "approved": false,
       "word": "fen-0029"
@@ -22621,11 +22621,11 @@
       "paragraph": "fen-p006",
       "text": "What is the passage mainly about?",
       "options": [
-        "why oceans are salty",
-        "why rivers flow towards the sea",
-        "how to store rainwater at home",
+        "why rivers always flow from the mountains to the sea",
+        "why the water in the oceans is salty but rain is not",
+        "how clouds form only above oceans and large lakes",
         "how water moves around the Earth in a continuous cycle",
-        "how clouds produce electricity"
+        "how people can store rainwater at home for long periods"
       ],
       "answer": 3,
       "explanation": "Metin suyun Dünya üzerinde sürekli bir döngü içinde nasıl hareket ettiğini anlatır.",
@@ -22637,13 +22637,13 @@
       "paragraph": "fen-p006",
       "text": "It can be inferred from the passage that if the air did not cool, ___.",
       "options": [
-        "the oceans would freeze",
         "clouds would not form easily",
         "precipitation would increase",
-        "rivers would flow faster",
-        "more water would be stored underground"
+        "the oceans would soon freeze",
+        "more water would stay underground",
+        "rivers would flow much faster"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Buhar hava soğudukça yoğuşur ve bulut oluşturur; hava soğumasa bulut kolay oluşmaz.",
       "approved": false
     },
@@ -22655,9 +22655,9 @@
       "options": [
         "all the time",
         "rarely",
-        "suddenly",
         "once",
-        "slowly"
+        "slowly",
+        "suddenly"
       ],
       "answer": 0,
       "explanation": "'moves constantly' sürekli, durmadan hareket eder demektir.",
@@ -22670,13 +22670,13 @@
       "paragraph": "fen-p007",
       "text": "What is the passage mainly about?",
       "options": [
-        "why phones need to be switched off",
-        "why electric cars are expensive",
-        "how lithium is formed in nature",
+        "why lithium-ion batteries cannot be recharged many times",
+        "why electric cars are more expensive than ordinary ones",
         "how batteries store energy and how they might be improved",
-        "the history of electricity"
+        "how lithium forms in nature and where it can be found",
+        "why phones should be switched off at night to save battery power"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Metin pillerin enerjiyi nasıl depoladığını ve nasıl geliştirilebileceğini anlatır.",
       "approved": false
     },
@@ -22686,13 +22686,13 @@
       "paragraph": "fen-p007",
       "text": "It can be inferred from the passage that an old lithium-ion battery ___.",
       "options": [
-        "produces more electricity",
+        "produces more electricity than a new one",
+        "is lighter than a new battery",
+        "can no longer be recharged at all",
         "holds less energy than a new one",
-        "cannot be recharged at all",
-        "contains no electrodes",
-        "damages the phone"
+        "contains fewer electrodes than a new one"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Pillerin kapasitesi zamanla azalır; eski bir pil yeni bir pilden daha az enerji tutar.",
       "approved": false
     },
@@ -22702,13 +22702,13 @@
       "paragraph": "fen-p007",
       "text": "The word 'abundant' in the passage is closest in meaning to ___.",
       "options": [
-        "plentiful",
         "heavy",
+        "expensive",
         "rare",
         "dangerous",
-        "expensive"
+        "plentiful"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'more abundant materials' daha bol bulunan malzemeler demektir.",
       "approved": false,
       "word": "fen-0047"
@@ -22719,13 +22719,13 @@
       "paragraph": "fen-p008",
       "text": "What is the passage mainly about?",
       "options": [
-        "why laboratories are expensive",
-        "how statistics were invented",
-        "why most hypotheses are wrong",
-        "the history of a famous theory",
-        "the steps scientists follow to test an idea"
+        "the way statistical analysis was first invented",
+        "the steps scientists follow to test an idea",
+        "the reasons why most hypotheses turn out wrong",
+        "the history of a famous scientific theory",
+        "the reasons why laboratory research is expensive"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Metin bilim insanlarının bir fikri sınarken izlediği adımları anlatır.",
       "approved": false
     },
@@ -22735,11 +22735,11 @@
       "paragraph": "fen-p008",
       "text": "It can be inferred from the passage that a result which no other team can reproduce ___.",
       "options": [
-        "provides weak evidence",
-        "proves the hypothesis",
-        "immediately becomes a theory",
-        "is always accurate",
-        "does not need analysis"
+        "provides only weak evidence",
+        "proves that the hypothesis is true",
+        "is usually more accurate than others",
+        "immediately becomes an accepted theory",
+        "does not need any statistical analysis"
       ],
       "answer": 0,
       "explanation": "Sonuçlar yinelenebildikçe kanıt güçlenir; yinelenemeyen sonuç zayıf kanıttır.",
@@ -22751,13 +22751,13 @@
       "paragraph": "fen-p008",
       "text": "The word 'reproduce' in the passage is closest in meaning to ___.",
       "options": [
-        "reject",
         "repeat",
+        "reject",
         "invent",
         "publish",
         "ignore"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'reproduce the results' sonuçları yinelemek, tekrar elde etmek demektir.",
       "approved": false,
       "word": "fen-0117"
@@ -22768,13 +22768,13 @@
       "paragraph": "fen-p009",
       "text": "What is the passage mainly about?",
       "options": [
-        "how proteins are digested",
-        "how to read a genetic test",
-        "why mutations are always harmful",
+        "how doctors read the results of a genetic test",
         "what DNA is and how it is passed on and changed",
-        "why cells never divide"
+        "how proteins are broken down and digested in cells",
+        "why mutations are always harmful to an organism",
+        "why cells copy only part of their DNA before dividing"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin DNA'nın ne olduğunu, nasıl aktarıldığını ve nasıl değiştiğini anlatır.",
       "approved": false
     },
@@ -22784,13 +22784,13 @@
       "paragraph": "fen-p009",
       "text": "It can be inferred from the passage that without any mutations, ___.",
       "options": [
-        "cells could not divide",
+        "proteins could not be made in the cell",
+        "cells would no longer be able to divide",
         "species would show much less variation",
-        "proteins could not be made",
-        "DNA would have no code",
-        "organisms would grow faster"
+        "organisms would evolve more quickly",
+        "DNA would contain no code for genes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Mutasyonlar çeşitliliğin başlıca kaynağıdır; olmasalar çeşitlilik çok daha az olurdu.",
       "approved": false
     },
@@ -22802,11 +22802,11 @@
       "options": [
         "reduction",
         "similarity",
-        "difference",
         "stability",
-        "damage"
+        "damage",
+        "difference"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "'a major source of variation' çeşitliliğin, farklılığın başlıca kaynağı demektir.",
       "approved": false,
       "word": "fen-0128"
@@ -22817,13 +22817,13 @@
       "paragraph": "fen-p010",
       "text": "What is the passage mainly about?",
       "options": [
-        "the design of modern spacecraft",
-        "how spacecraft burn fuel continuously",
-        "why the Moon produces its own light",
-        "why heavy objects have no mass in space",
-        "how gravity and other forces affect the movement of objects"
+        "how gravity and other forces affect the movement of objects",
+        "why heavy objects lose all of their mass in outer space",
+        "why the Moon produces its own light as it moves in orbit",
+        "why spacecraft must burn fuel continuously during travel",
+        "how modern spacecraft are designed to carry enough fuel for long trips"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin kütleçekimi ve diğer kuvvetlerin cisimlerin hareketini nasıl etkilediğini anlatır.",
       "approved": false
     },
@@ -22833,10 +22833,10 @@
       "paragraph": "fen-p010",
       "text": "It can be inferred from the passage that if Earth's gravity suddenly disappeared, the Moon would ___.",
       "options": [
-        "gain more mass",
         "stop moving completely",
-        "begin to produce air resistance",
+        "begin to orbit more closely",
         "fall towards the Earth faster",
+        "gain more mass than before",
         "stop following its curved path"
       ],
       "answer": 4,
@@ -22849,13 +22849,13 @@
       "paragraph": "fen-p010",
       "text": "The word 'vast' in the passage is closest in meaning to ___.",
       "options": [
-        "very large",
         "dangerous",
         "straight",
         "short",
-        "unknown"
+        "unknown",
+        "very large"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "'vast distances' çok büyük mesafeler demektir.",
       "approved": false,
       "word": "fen-0142"
@@ -22866,13 +22866,13 @@
       "paragraph": "fen-p011",
       "text": "What is the passage mainly about?",
       "options": [
-        "why pure water is dangerous",
-        "the history of the pH scale",
-        "the differences between acids and bases and how they are measured",
-        "how soap is made",
-        "why lemon juice is healthy"
+        "the process by which soap is made from strong acids and bases",
+        "the reasons why pure water is dangerous to drink in large amounts",
+        "the health benefits of lemon juice, vinegar and other sour foods",
+        "the history of the pH scale and the scientists who developed it",
+        "the differences between acids and bases and how they are measured"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Metin asit ve bazların farklarını ve nasıl ölçüldüklerini anlatır.",
       "approved": false
     },
@@ -22882,13 +22882,13 @@
       "paragraph": "fen-p011",
       "text": "It can be inferred from the passage that a solution with a pH of 2 ___.",
       "options": [
+        "contains no hydrogen ions at all",
+        "is neutral like ordinary pure water",
+        "is a strong base, such as soap",
         "is more acidic than one with a pH of 5",
-        "contains no hydrogen ions",
-        "is less acidic than pure water",
-        "is neutral",
-        "is a strong base"
+        "is less acidic than ordinary pure water"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "pH düştükçe asitlik artar; pH 2 olan çözelti pH 5 olandan daha asidiktir.",
       "approved": false
     },
@@ -22899,12 +22899,12 @@
       "text": "The word 'neutralise' in the passage is closest in meaning to ___.",
       "options": [
         "dissolve completely",
-        "cancel the effect of",
         "measure",
+        "cancel the effect of",
         "produce",
         "increase the strength of"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'neutralise acids' asitlerin etkisini ortadan kaldırmak demektir.",
       "approved": false,
       "word": "fen-0152"
@@ -22915,13 +22915,13 @@
       "paragraph": "fen-p012",
       "text": "What is the passage mainly about?",
       "options": [
+        "the reasons why comets are dangerous to the Earth",
+        "the reasons why the outer planets are rocky",
+        "the way the Sun produces its light and heat",
         "the main objects that make up the Solar System",
-        "why comets are dangerous to Earth",
-        "how the Sun produces energy",
-        "how space probes are built",
-        "why Mars has no moons"
+        "the way space probes are built and launched"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Metin Güneş Sistemi'ni oluşturan başlıca cisimleri anlatır.",
       "approved": false
     },
@@ -22931,13 +22931,13 @@
       "paragraph": "fen-p012",
       "text": "It can be inferred from the passage that the asteroid belt ___.",
       "options": [
-        "consists mainly of gas",
-        "was formed very recently",
-        "is made of liquid water",
+        "contains large amounts of liquid water",
+        "is about as old as the planets",
         "lies beyond the outer planets",
-        "is about as old as the planets"
+        "was formed quite recently",
+        "consists mainly of gas and ice"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "Asteroitler gezegenlerin oluşumundan arta kalmış parçalardır; dolayısıyla gezegenler kadar eskidir.",
       "approved": false
     },
@@ -22948,12 +22948,12 @@
       "text": "The word 'countless' in the passage is closest in meaning to ___.",
       "options": [
         "very few",
-        "too many to count",
         "very bright",
+        "too many to count",
         "identical",
         "invisible"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'countless smaller bodies' sayılamayacak kadar çok küçük cisim demektir.",
       "approved": false,
       "word": "fen-0161"
@@ -22964,11 +22964,11 @@
       "paragraph": "fen-p013",
       "text": "What is the passage mainly about?",
       "options": [
-        "how steam engines were invented",
-        "why fusion is already widely used",
-        "how nuclear power works and what its advantages and dangers are",
-        "why carbon dioxide is radioactive",
-        "the history of a famous nuclear accident"
+        "why carbon dioxide from power stations is radioactive",
+        "why fusion is already widely used in most modern power stations",
+        "how nuclear power works and what its benefits and dangers are",
+        "how the first steam engines were invented and later improved",
+        "the history of a famous accident at a nuclear power station"
       ],
       "answer": 2,
       "explanation": "Metin nükleer enerjinin nasıl çalıştığını, yararlarını ve tehlikelerini anlatır.",
@@ -22980,13 +22980,13 @@
       "paragraph": "fen-p013",
       "text": "It can be inferred from the passage that nuclear power ___.",
       "options": [
-        "cannot generate electricity",
-        "produces no waste at all",
-        "uses fusion in today's power stations",
         "contributes little to global warming",
-        "is completely free of risk"
+        "produces no dangerous waste at all",
+        "is completely free of any risk",
+        "cannot be used to generate electricity",
+        "already relies on fusion in its reactors"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Nükleer enerji çok az karbondioksit üretir; dolayısıyla küresel ısınmaya katkısı azdır.",
       "approved": false
     },
@@ -22996,13 +22996,13 @@
       "paragraph": "fen-p013",
       "text": "The word 'contaminate' in the passage is closest in meaning to ___.",
       "options": [
+        "clean",
+        "pollute",
         "heat",
         "protect",
-        "pollute",
-        "clean",
         "divide"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'contaminate large areas' geniş alanları kirletmek demektir.",
       "approved": false,
       "word": "fen-0184"
@@ -23013,10 +23013,10 @@
       "paragraph": "fen-p014",
       "text": "What is the passage mainly about?",
       "options": [
-        "the causes of climate change",
-        "why predators should be removed from forests",
-        "how insects pollinate flowers",
-        "how coral reefs are formed",
+        "why predators should be removed to protect forests and wetlands",
+        "how coral reefs are formed and why they attract so many species",
+        "how insects pollinate flowers and help plants capture energy",
+        "how climate change has become the main cause of habitat loss",
         "why a wide variety of life is important for nature and people"
       ],
       "answer": 4,
@@ -23029,13 +23029,13 @@
       "paragraph": "fen-p014",
       "text": "It can be inferred from the passage that if a predator disappeared from an ecosystem, ___.",
       "options": [
-        "pollution would decrease",
-        "the ecosystem would not change",
-        "new species would appear immediately",
-        "plants would capture more energy",
-        "the number of its prey might grow out of control"
+        "the number of its prey might grow out of control",
+        "plants would start to capture more of the energy",
+        "the rest of the ecosystem would remain unchanged",
+        "new predators would appear almost immediately",
+        "pollution in the ecosystem would quickly decrease"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Yırtıcılar avlarının sayısını dengede tutar; ortadan kalkarlarsa av sayısı kontrolsüz artabilir.",
       "approved": false
     },
@@ -23062,13 +23062,13 @@
       "paragraph": "fen-p015",
       "text": "What is the passage mainly about?",
       "options": [
-        "why corals are plants rather than animals",
-        "how to build artificial reefs",
         "how warming and acidic water are damaging coral reefs",
-        "why reefs cover most of the ocean floor",
-        "how algae produce calcium carbonate"
+        "how the algae inside corals produce calcium carbonate",
+        "why corals are classified as plants rather than animals",
+        "how scientists build artificial reefs on the ocean floor",
+        "why coral reefs cover most of the tropical ocean floor"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin ısınma ve asitleşen suyun mercan resiflerine nasıl zarar verdiğini anlatır.",
       "approved": false
     },
@@ -23078,13 +23078,13 @@
       "paragraph": "fen-p015",
       "text": "It can be inferred from the passage that the loss of coral reefs would ___.",
       "options": [
-        "make the water less acidic",
+        "make the ocean water much less acidic",
+        "help to lower the temperature of the sea",
+        "have little effect on life in the ocean",
         "threaten a large number of marine species",
-        "have little effect on ocean life",
-        "cool the oceans",
-        "increase the number of algae in corals"
+        "increase the number of algae in the water"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Resifler deniz türlerinin yaklaşık dörtte birine ev sahipliği yapar; kaybolmaları pek çok türü tehdit eder.",
       "approved": false
     },
@@ -23094,13 +23094,13 @@
       "paragraph": "fen-p015",
       "text": "The word 'expel' in the passage is closest in meaning to ___.",
       "options": [
-        "protect",
-        "grow",
         "attract",
+        "force out",
         "feed",
-        "force out"
+        "protect",
+        "grow"
       ],
-      "answer": 4,
+      "answer": 1,
       "explanation": "'expel the algae' algleri dışarı atmak demektir.",
       "approved": false,
       "word": "fen-0211"
@@ -23111,13 +23111,13 @@
       "paragraph": "fen-p016",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of air travel",
-        "why all volcanoes explode violently",
-        "why lava is cooler than magma",
+        "why all volcanoes explode violently when they erupt",
         "how volcanoes form and erupt, and why people live near them",
-        "how to predict volcanic eruptions"
+        "how volcanic ash has changed the history of air travel",
+        "how scientists can now predict the exact time of each eruption",
+        "why lava is much cooler than the magma below the ground"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Metin yanardağların nasıl oluşup püskürdüğünü ve insanların neden yakınlarında yaşadığını anlatır.",
       "approved": false
     },
@@ -23127,13 +23127,13 @@
       "paragraph": "fen-p016",
       "text": "It can be inferred from the passage that a volcano with thin, runny magma ___.",
       "options": [
-        "makes the soil less fertile",
-        "is less likely to explode violently",
-        "cannot produce lava",
-        "will always produce ash clouds",
-        "is found only under the sea"
+        "cannot produce any lava at all",
+        "will always produce clouds of ash",
+        "makes the nearby soil less fertile",
+        "is found only under the ocean floor",
+        "is less likely to explode violently"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Patlamalar gaz yoğun ve yapışkan magmada hapsolduğunda olur; akışkan magmalı yanardağın şiddetle patlama olasılığı daha düşüktür.",
       "approved": false
     },
@@ -23143,13 +23143,13 @@
       "paragraph": "fen-p016",
       "text": "The word 'disrupt' in the passage is closest in meaning to ___.",
       "options": [
-        "interrupt",
         "improve",
         "speed up",
+        "interrupt",
         "protect",
         "measure"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'disrupt air travel' hava yolculuğunu aksatmak demektir.",
       "approved": false,
       "word": "fen-0226"
@@ -23160,13 +23160,13 @@
       "paragraph": "fen-p017",
       "text": "What is the passage mainly about?",
       "options": [
-        "why all atoms of an element are identical",
-        "the parts that make up an atom",
-        "how electrons were discovered",
+        "why atoms cannot be divided further",
         "the uses of radioactive isotopes",
-        "why atoms cannot be divided"
+        "why all atoms of an element are identical",
+        "how the electron was first discovered",
+        "the parts that make up an atom"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin atomu oluşturan parçaları anlatır.",
       "approved": false
     },
@@ -23176,13 +23176,13 @@
       "paragraph": "fen-p017",
       "text": "It can be inferred from the passage that two atoms with the same number of protons ___.",
       "options": [
-        "are different elements",
-        "are always isotopes",
         "belong to the same element",
+        "must always be isotopes",
+        "belong to different elements",
         "must have the same mass",
-        "have no electrons"
+        "have no electrons around them"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Proton sayısı elementi belirler; aynı proton sayısına sahip atomlar aynı elemente aittir.",
       "approved": false
     },
@@ -23209,10 +23209,10 @@
       "paragraph": "fen-p018",
       "text": "What is the passage mainly about?",
       "options": [
-        "the dangers of looking at the sun",
-        "why mirrors are made of glass",
-        "how cameras were invented",
-        "why light travels more slowly in space",
+        "the reasons why light travels more slowly in space than in water",
+        "the way cameras and microscopes were invented",
+        "the reasons why mirrors are made of glass",
+        "the dangers of looking directly at the sun",
         "how light is reflected, bent and split into colours"
       ],
       "answer": 4,
@@ -23225,13 +23225,13 @@
       "paragraph": "fen-p018",
       "text": "It can be inferred from the passage that if light did not change speed in water, ___.",
       "options": [
-        "it would travel in curved lines",
-        "lenses would focus light better",
-        "mirrors would not work",
+        "white light would contain no colours",
+        "lenses would focus light more sharply",
         "it would not bend when entering water",
-        "white light would have no colours"
+        "it would travel in curved lines in air",
+        "mirrors would no longer reflect light"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Işık hız değiştirdiği için kırılır; hız değişmeseydi suya girerken kırılmazdı.",
       "approved": false
     },
@@ -23241,11 +23241,11 @@
       "paragraph": "fen-p018",
       "text": "The word 'strikes' in the passage is closest in meaning to ___.",
       "options": [
-        "enters slowly",
         "follows",
-        "creates",
+        "enters slowly",
+        "avoids",
         "hits",
-        "avoids"
+        "creates"
       ],
       "answer": 3,
       "explanation": "'When it strikes a smooth surface' pürüzsüz bir yüzeye çarptığında demektir.",
@@ -23258,13 +23258,13 @@
       "paragraph": "fen-p019",
       "text": "What is the passage mainly about?",
       "options": [
-        "how magnetism and electricity work together in motors",
-        "the history of electric trains",
-        "how washing machines were invented",
-        "why opposite poles repel each other",
-        "why magnets lose their power"
+        "the history of electric trains in the nineteenth century",
+        "the reasons why opposite magnetic poles repel each other",
+        "the reasons why magnets slowly lose their force over time",
+        "the way washing machines and fans were first invented",
+        "how magnetism and electricity work together in motors"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin manyetizma ve elektriğin motorlarda nasıl birlikte çalıştığını anlatır.",
       "approved": false
     },
@@ -23274,13 +23274,13 @@
       "paragraph": "fen-p019",
       "text": "It can be inferred from the passage that electric motors could not have been built ___.",
       "options": [
-        "if magnets had only one pole",
-        "without fans",
-        "before trains were invented",
+        "before copper wire was used in coils inside machines",
         "before it was known that a current produces a magnetic field",
-        "without washing machines"
+        "if scientists had not first learned how to make permanent magnets",
+        "until scientists had learned how to build electric trains",
+        "without first designing fans, trains and washing machines"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Motorları mümkün kılan, akımın manyetik alan oluşturduğunun keşfidir.",
       "approved": false
     },
@@ -23290,13 +23290,13 @@
       "paragraph": "fen-p019",
       "text": "The word 'repel' in the passage is closest in meaning to ___.",
       "options": [
-        "break",
-        "heat",
-        "connect",
         "push away",
-        "pull together"
+        "heat",
+        "break",
+        "pull together",
+        "connect"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'similar poles repel each other' benzer kutuplar birbirini iter demektir.",
       "approved": false,
       "word": "fen-0260"
@@ -23307,13 +23307,13 @@
       "paragraph": "fen-p020",
       "text": "What is the passage mainly about?",
       "options": [
-        "how plastic is produced from oil",
-        "why fish prefer plastic to food",
         "how plastic pollutes the oceans and why action is needed",
-        "why plastic decomposes quickly in sea water",
-        "how waves are formed"
+        "why plastic decomposes quickly once it reaches salty sea water",
+        "how plastic is produced from oil and natural gas",
+        "why fish and shellfish prefer plastic to natural food",
+        "how waves and sunlight clean plastic from the oceans"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Metin plastiğin okyanusları nasıl kirlettiğini ve neden önlem gerektiğini anlatır.",
       "approved": false
     },
@@ -23323,13 +23323,13 @@
       "paragraph": "fen-p020",
       "text": "It can be inferred from the passage that the health effects of microplastics ___.",
       "options": [
-        "need further research",
-        "have been eliminated",
-        "are well understood",
-        "are entirely harmless",
-        "only affect fish"
+        "have already been eliminated",
+        "are now well understood",
+        "still need further research",
+        "are known to be entirely harmless",
+        "affect only fish and shellfish"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Etkileri hâlâ belirsiz olduğuna göre daha fazla araştırma gerekir.",
       "approved": false
     },
@@ -23339,13 +23339,13 @@
       "paragraph": "fen-p020",
       "text": "The word 'durable' in the passage is closest in meaning to ___.",
       "options": [
-        "light",
-        "soft",
         "cheap",
+        "light",
         "long-lasting",
+        "soft",
         "colourful"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "'plastic is durable' plastik dayanıklıdır, uzun ömürlüdür demektir.",
       "approved": false,
       "word": "fen-0274"
@@ -23356,11 +23356,11 @@
       "paragraph": "fen-p021",
       "text": "What is the passage mainly about?",
       "options": [
-        "the history of stainless steel",
-        "why aircraft are made of iron",
+        "why aircraft are mainly made of pure iron and steel",
+        "why pure metals are stronger than any kind of alloy",
         "why alloys are made and why recycling metals is useful",
-        "how iron is mined",
-        "why pure metals are the strongest materials"
+        "the history of stainless steel and its use in aircraft",
+        "how iron ore is mined and turned into pure metal"
       ],
       "answer": 2,
       "explanation": "Metin alaşımların neden yapıldığını ve metallerin geri dönüştürülmesinin neden yararlı olduğunu anlatır.",
@@ -23372,13 +23372,13 @@
       "paragraph": "fen-p021",
       "text": "It can be inferred from the passage that recycled aluminium ___.",
       "options": [
-        "contains a lot of iron",
-        "is weaker than new aluminium",
-        "requires more mining",
-        "is much cheaper in energy terms than new aluminium",
-        "cannot be used in aircraft"
+        "is weaker than aluminium produced from ore",
+        "contains a large amount of iron and carbon",
+        "needs far less energy than new aluminium",
+        "cannot be used to make aircraft parts",
+        "increases the need for mining new ore"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Geri dönüşüm yaklaşık yüzde 95 daha az enerji harcar; enerji açısından çok daha ucuzdur.",
       "approved": false
     },
@@ -23388,13 +23388,13 @@
       "paragraph": "fen-p021",
       "text": "The word 'composition' in the passage is closest in meaning to ___.",
       "options": [
-        "price",
-        "colour",
-        "weight",
         "shape",
-        "make-up"
+        "price",
+        "make-up",
+        "weight",
+        "colour"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "'determines its composition' bileşimini, neyden oluştuğunu belirler demektir.",
       "approved": false,
       "word": "fen-0291"
@@ -23405,13 +23405,13 @@
       "paragraph": "fen-p022",
       "text": "What is the passage mainly about?",
       "options": [
-        "why buses should not use hydrogen",
         "the promise of hydrogen fuel and the problems of producing it cleanly",
-        "why hydrogen is dangerous to store",
-        "how natural gas is formed",
-        "the history of the fuel cell"
+        "the history of the fuel cell and the scientists who invented it",
+        "the reasons why buses and trucks should not be powered by hydrogen",
+        "the dangers of storing hydrogen in fuel cells for long periods of time",
+        "the way natural gas is formed and extracted from under the ground"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Metin hidrojen yakıtının vaadini ve onu temiz biçimde üretmenin güçlüklerini anlatır.",
       "approved": false
     },
@@ -23421,13 +23421,13 @@
       "paragraph": "fen-p022",
       "text": "It can be inferred from the passage that hydrogen made from natural gas ___.",
       "options": [
-        "is found pure in nature",
         "cannot be used in fuel cells",
-        "produces no carbon dioxide",
         "is not completely clean",
-        "is the most expensive kind"
+        "is found pure in nature",
+        "costs more than other kinds",
+        "produces no carbon dioxide"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Doğal gazdan üretim karbondioksit salar; bu yüzden tamamen temiz değildir.",
       "approved": false
     },
@@ -23438,12 +23438,12 @@
       "text": "The word 'obtained' in the passage is closest in meaning to ___.",
       "options": [
         "sold",
-        "got",
         "wasted",
         "stored",
+        "got",
         "burned"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'must be obtained from other substances' başka maddelerden elde edilmeli demektir.",
       "approved": false,
       "word": "fen-0206"
@@ -23454,13 +23454,13 @@
       "paragraph": "fen-p023",
       "text": "What is the passage mainly about?",
       "options": [
-        "how stars form, shine and eventually die",
         "how astronomers measure the distance to stars",
-        "why the Sun will become a black hole",
-        "the discovery of helium",
-        "why nebulae are dangerous"
+        "how helium was first discovered in the Sun",
+        "why the Sun will one day become a black hole",
+        "why nebulae are dangerous to nearby planets",
+        "how stars form, shine and eventually die"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin yıldızların nasıl oluştuğunu, parladığını ve sonunda öldüğünü anlatır.",
       "approved": false
     },
@@ -23470,10 +23470,10 @@
       "paragraph": "fen-p023",
       "text": "It can be inferred from the passage that the Sun ___.",
       "options": [
-        "produces no helium",
-        "has already used up its fuel",
-        "will explode as a supernova",
-        "is still a nebula",
+        "is still part of a cloud of gas and dust",
+        "will end its life in a violent supernova explosion",
+        "has already used up most of its fuel",
+        "does not produce any helium in its core",
         "is not massive enough to become a black hole"
       ],
       "answer": 4,
@@ -23486,13 +23486,13 @@
       "paragraph": "fen-p023",
       "text": "The word 'collapse' in the passage is closest in meaning to ___.",
       "options": [
+        "fall in on itself",
         "shine brightly",
         "cool slowly",
         "move away",
-        "fall in on itself",
         "grow larger"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'the core may collapse' çekirdek kendi üzerine çökebilir demektir.",
       "approved": false,
       "word": "fen-0320"
@@ -23503,11 +23503,11 @@
       "paragraph": "fen-p024",
       "text": "What is the passage mainly about?",
       "options": [
-        "how rivers are formed",
+        "how rivers are formed by wind and heavy rain",
         "why soil is lost and how farmers can protect it",
-        "how fertiliser is manufactured",
-        "the benefits of overgrazing",
-        "why trees grow better on steep slopes"
+        "how fertiliser is manufactured from plant residue",
+        "why trees grow better on steep, bare slopes",
+        "why overgrazing helps to keep the soil fertile"
       ],
       "answer": 1,
       "explanation": "Metin toprağın neden kaybolduğunu ve çiftçilerin onu nasıl koruyabileceğini anlatır.",
@@ -23519,13 +23519,13 @@
       "paragraph": "fen-p024",
       "text": "It can be inferred from the passage that soil lost through erosion ___.",
       "options": [
-        "makes crops grow faster",
-        "is replaced by fertiliser",
+        "makes crops grow more quickly",
         "cannot be replaced quickly",
-        "is good for rivers",
-        "grows back within a year"
+        "grows back within a single year",
+        "is beneficial for nearby rivers",
+        "is easily replaced by fertiliser"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Toprak çok yavaş oluşur; erozyonla kaybedilen toprak hızla yerine konamaz.",
       "approved": false
     },
@@ -23536,10 +23536,10 @@
       "text": "The word 'bare' in the passage is closest in meaning to ___.",
       "options": [
         "uncovered",
-        "wet",
-        "fertile",
         "frozen",
-        "rocky"
+        "fertile",
+        "rocky",
+        "wet"
       ],
       "answer": 0,
       "explanation": "'when the ground is left bare' toprak çıplak, örtüsüz bırakıldığında demektir.",
@@ -23552,13 +23552,13 @@
       "paragraph": "fen-p025",
       "text": "What is the passage mainly about?",
       "options": [
-        "why aluminium is no longer used anywhere",
-        "the history of the first aeroplane",
-        "the materials used to make aircraft lighter and their advantages and drawbacks",
-        "how pilots save fuel",
-        "why planes cannot withstand stress"
+        "the history of the first aeroplane and the materials it was made of",
+        "the reasons why composite aircraft cannot withstand repeated stress",
+        "the reasons why aluminium is no longer used in any kind of aircraft",
+        "the methods pilots use to save fuel during long international flights",
+        "the materials used to make aircraft lighter, with their pros and cons"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Metin uçakları hafifletmek için kullanılan malzemeleri, yararlarını ve sakıncalarını anlatır.",
       "approved": false
     },
@@ -23568,13 +23568,13 @@
       "paragraph": "fen-p025",
       "text": "It can be inferred from the passage that a lighter aircraft ___.",
       "options": [
-        "cannot carry passengers",
+        "needs more fuel on each flight",
+        "cannot carry as many passengers",
         "costs less to operate over time",
-        "needs more fuel",
-        "is more likely to suffer from corrosion",
-        "is easier to repair"
+        "is more likely to suffer corrosion",
+        "is always easier to repair"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Her kilogram yakıt tüketimini azaltır; daha hafif uçak zamanla daha az yakıtla çalışır.",
       "approved": false
     },
@@ -23584,13 +23584,13 @@
       "paragraph": "fen-p025",
       "text": "The word 'withstand' in the passage is closest in meaning to ___.",
       "options": [
-        "cause",
-        "resist",
         "increase",
         "avoid",
-        "measure"
+        "cause",
+        "measure",
+        "resist"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "'withstand repeated stress' tekrarlanan gerilmeye dayanmak demektir.",
       "approved": false,
       "word": "fen-0345"
@@ -23601,13 +23601,13 @@
       "paragraph": "fen-p026",
       "text": "What is the passage mainly about?",
       "options": [
-        "why rain falls at sunset",
-        "how prisms are made",
-        "how the scattering and bending of sunlight create the colours of the sky",
-        "the dangers of looking at a rainbow",
-        "why the Sun is actually blue"
+        "why red light is scattered more strongly than blue light in air",
+        "why the light of the Sun is actually blue rather than white",
+        "why rain falls more often at sunset than at other times of the day in summer",
+        "how scattering and bending of sunlight create the colours of the sky",
+        "how glass prisms are made and why they produce so many colours"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin güneş ışığının saçılması ve kırılmasının gökyüzü renklerini nasıl oluşturduğunu anlatır.",
       "approved": false
     },
@@ -23617,11 +23617,11 @@
       "paragraph": "fen-p026",
       "text": "It can be inferred from the passage that on a planet with no atmosphere, the sky during the day would ___.",
       "options": [
-        "look white",
+        "look white all day long",
         "look dark rather than blue",
-        "be full of rainbows",
-        "turn red all day",
-        "be even bluer"
+        "be even bluer than ours",
+        "appear red all day",
+        "be full of rainbows"
       ],
       "answer": 1,
       "explanation": "Mavi renk ışığın gaz molekülleriyle saçılmasından gelir; atmosfer olmasa gökyüzü mavi görünmez.",
@@ -23634,12 +23634,12 @@
       "text": "The word 'scatter' in the passage is closest in meaning to ___.",
       "options": [
         "absorb completely",
-        "spread in many directions",
         "slow down",
+        "spread in many directions",
         "create",
         "collect"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'scatter blue light' mavi ışığı her yöne saçmak demektir.",
       "approved": false,
       "word": "fen-0352"
@@ -23650,11 +23650,11 @@
       "paragraph": "fen-p027",
       "text": "What is the passage mainly about?",
       "options": [
-        "why embryos cannot be studied",
-        "the history of DNA research",
-        "why genetic engineering has been banned everywhere",
-        "how modern gene editing works, how it is used and why it is controversial",
-        "how crops survive without water"
+        "the history of DNA research from its beginnings to the present day",
+        "why scientists are not allowed to study human embryos in any country",
+        "how crops are able to survive for long periods without any water",
+        "how modern gene editing works, how it is used and why it is debated",
+        "why genetic engineering has been banned in almost every country"
       ],
       "answer": 3,
       "explanation": "Metin modern gen düzenlemenin nasıl çalıştığını, nasıl kullanıldığını ve neden tartışmalı olduğunu anlatır.",
@@ -23666,13 +23666,13 @@
       "paragraph": "fen-p027",
       "text": "It can be inferred from the passage that changes made to an adult's ordinary body cells, unlike changes to embryos, ___.",
       "options": [
-        "raise more ethical questions",
-        "are impossible to make",
-        "would probably not be passed on to their children",
-        "always cause disease",
-        "would affect all future generations"
+        "would be passed on to all of their future generations",
+        "would raise more ethical questions than embryos",
+        "would always cause an inherited disorder",
+        "are impossible to make with modern techniques",
+        "would probably not be passed on to their children"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Etik kaygı, embriyodaki değişikliklerin gelecek kuşaklara aktarılabilmesinden doğar; vücut hücrelerindeki değişiklikler aktarılmaz.",
       "approved": false
     },
@@ -23682,13 +23682,13 @@
       "paragraph": "fen-p027",
       "text": "The word 'imprecise' in the passage is closest in meaning to ___.",
       "options": [
-        "very fast",
-        "modern",
+        "dangerous",
         "expensive",
-        "not exact",
-        "dangerous"
+        "modern",
+        "very fast",
+        "not exact"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'slow and imprecise' yavaş ve kesinlikten uzak demektir.",
       "approved": false,
       "word": "fen-0361"
@@ -23699,13 +23699,13 @@
       "paragraph": "fen-p028",
       "text": "What is the passage mainly about?",
       "options": [
-        "how weather forecasts are made and why they have limits",
-        "how balloons measure humidity",
-        "why forecasts were better in the 1980s",
-        "why satellites cause bad weather",
-        "how to become a meteorologist"
+        "how weather balloons measure humidity and wind speed",
+        "why satellites in space can cause changes in the weather",
+        "how people are trained to become professional forecasters",
+        "why forecasts were more accurate in the 1980s than today",
+        "how weather forecasts are made and why they have limits"
       ],
-      "answer": 0,
+      "answer": 4,
       "explanation": "Metin hava tahminlerinin nasıl yapıldığını ve neden sınırları olduğunu anlatır.",
       "approved": false
     },
@@ -23715,13 +23715,13 @@
       "paragraph": "fen-p028",
       "text": "It can be inferred from the passage that a forecast for three weeks ahead ___.",
       "options": [
-        "does not depend on computers",
-        "needs no initial data",
-        "would be perfectly accurate",
+        "would be just as accurate as a forecast for two days",
         "would be much less reliable than one for tomorrow",
-        "is easier to make than a one-day forecast"
+        "could be made without any initial observations",
+        "would not need powerful computers or any models",
+        "would be easier to make than a one-day forecast"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Hatalar zamanla büyür ve bir haftadan sonra güvenilirlik düşer; üç hafta sonrası için tahmin çok daha az güvenilirdir.",
       "approved": false
     },
@@ -23731,10 +23731,10 @@
       "paragraph": "fen-p028",
       "text": "The word 'initial' in the passage is closest in meaning to ___.",
       "options": [
-        "final",
-        "accurate",
         "missing",
         "numerical",
+        "final",
+        "accurate",
         "starting"
       ],
       "answer": 4,
@@ -23748,13 +23748,13 @@
       "paragraph": "fen-p029",
       "text": "What is the passage mainly about?",
       "options": [
-        "how dementia is treated",
-        "why people need eight hours of sleep",
+        "how dementia is diagnosed and treated",
         "how the brain creates and stores memories",
-        "the structure of a single neuron",
-        "why neurons never change"
+        "why people need eight hours of sleep",
+        "the structure and function of one neuron",
+        "why connections between neurons never change"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Metin beynin anıları nasıl oluşturup depoladığını anlatır.",
       "approved": false
     },
@@ -23764,13 +23764,13 @@
       "paragraph": "fen-p029",
       "text": "It can be inferred from the passage that a student who sleeps very little before an exam ___.",
       "options": [
-        "is likely to develop dementia",
-        "will strengthen all their synapses",
-        "may remember less of what they studied",
-        "will remember more",
-        "needs fewer neurons"
+        "will lose some of their neurons for good",
+        "will remember more of the material",
+        "is likely to develop dementia later",
+        "will strengthen all of their synapses",
+        "may remember less of what they studied"
       ],
-      "answer": 2,
+      "answer": 4,
       "explanation": "Derin uyku anıları kalıcı depolamaya aktarır; az uyuyan öğrenci çalıştığını daha az hatırlayabilir.",
       "approved": false
     },
@@ -23797,13 +23797,13 @@
       "paragraph": "fen-p030",
       "text": "What is the passage mainly about?",
       "options": [
-        "the animals of the last ice age",
-        "why valleys are always formed by rivers",
-        "why snow falls in winter",
-        "how to predict the next ice age",
-        "how glaciers form, shape the land and are changing today"
+        "how glaciers form, shape the land and are changing today",
+        "how scientists predict when the next ice age will begin",
+        "why more snow falls in winter than melts in summer",
+        "why deep valleys are always formed by rivers, not ice",
+        "the animals that lived in Europe during the last ice age"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin buzulların nasıl oluştuğunu, araziyi nasıl biçimlendirdiğini ve bugün nasıl değiştiğini anlatır.",
       "approved": false
     },
@@ -23813,13 +23813,13 @@
       "paragraph": "fen-p030",
       "text": "It can be inferred from the passage that a valley carved by a glacier ___.",
       "options": [
-        "was created in the last few years",
+        "cannot contain any rocks or sand",
+        "is usually found near the equator today",
         "was formed by melting snow alone",
-        "cannot contain rocks or sand",
-        "is always found near the equator",
-        "may have been formed during an ice age"
+        "may have been formed during an ice age",
+        "was created within the last few years"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Buzullar ilerleyip geri çekilirken vadiler oymuştur; böyle bir vadi bir buzul çağında oluşmuş olabilir.",
       "approved": false
     },
@@ -23829,11 +23829,11 @@
       "paragraph": "fen-p030",
       "text": "The word 'retreated' in the passage is closest in meaning to ___.",
       "options": [
-        "grew larger",
-        "froze",
-        "moved back",
+        "divided",
         "melted completely",
-        "divided"
+        "moved back",
+        "froze",
+        "grew larger"
       ],
       "answer": 2,
       "explanation": "'advanced and retreated' ilerleyip geri çekildi demektir.",
@@ -23846,11 +23846,11 @@
       "paragraph": "fen-p031",
       "text": "What is the passage mainly about?",
       "options": [
-        "how salt is produced for cooking",
+        "how salt is produced from sea water for use in cooking",
         "how sea water is made drinkable and what problems this causes",
-        "why most of the Earth is covered by water",
-        "how rain forms over the ocean",
-        "why marine life needs brine"
+        "why most of the Earth's surface is covered by water",
+        "how rain forms over the ocean and then falls on dry inland regions",
+        "why marine life depends on brine from desalination"
       ],
       "answer": 1,
       "explanation": "Metin deniz suyunun nasıl içilebilir hâle getirildiğini ve bunun yol açtığı sorunları anlatır.",
@@ -23862,11 +23862,11 @@
       "paragraph": "fen-p031",
       "text": "It can be inferred from the passage that desalination would be more attractive if ___.",
       "options": [
-        "it produced more brine",
         "membranes let salt pass",
-        "fresh water were more abundant",
+        "it produced more brine",
+        "sea water were saltier",
         "it used less energy",
-        "sea water contained more salt"
+        "fresh water were more plentiful"
       ],
       "answer": 3,
       "explanation": "Sürecin temel sorunlarından biri çok enerji tüketmesidir; daha az enerji kullansa daha cazip olurdu.",
@@ -23878,13 +23878,13 @@
       "paragraph": "fen-p031",
       "text": "The word 'minimises' in the passage is closest in meaning to ___.",
       "options": [
-        "reduces as much as possible",
         "hides",
         "studies",
+        "reduces as much as possible",
         "increases",
         "measures"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'minimises its impact' etkisini en aza indirir demektir.",
       "approved": false,
       "word": "fen-0437"
@@ -23895,11 +23895,11 @@
       "paragraph": "fen-p032",
       "text": "What is the passage mainly about?",
       "options": [
-        "how auroras damage the atmosphere",
-        "how compasses were invented",
-        "why molten iron is found on the surface",
+        "why Mars has a stronger magnetic field than the Earth",
+        "why molten iron is found on the Earth's surface",
+        "how auroras damage the upper layers of the atmosphere",
         "how the Earth's magnetic field protects the planet",
-        "why Mars has a strong magnetic field"
+        "how the first compasses were invented and used"
       ],
       "answer": 3,
       "explanation": "Metin Dünya'nın manyetik alanının gezegeni nasıl koruduğunu anlatır.",
@@ -23911,13 +23911,13 @@
       "paragraph": "fen-p032",
       "text": "It can be inferred from the passage that Mars ___.",
       "options": [
-        "is protected from the solar wind",
-        "has more auroras than the Earth",
-        "has a thicker atmosphere than the Earth",
+        "has a magnetic field whose poles have never reversed",
+        "has more frequent auroras than the Earth",
         "probably lacks a strong magnetic field today",
-        "has a core of solid ice"
+        "has a thicker atmosphere than the Earth",
+        "is well protected from the solar wind"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Mars'ta atmosferin sıyrılmış gibi görünmesi, güçlü bir manyetik kalkanının olmadığını düşündürür.",
       "approved": false
     },
@@ -23928,12 +23928,12 @@
       "text": "The word 'deflecting' in the passage is closest in meaning to ___.",
       "options": [
         "absorbing",
-        "turning aside",
+        "attracting",
         "heating",
-        "creating",
-        "attracting"
+        "turning aside",
+        "creating"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'deflecting charged particles' yüklü parçacıkları saptırmak, yönünü değiştirmek demektir.",
       "approved": false,
       "word": "fen-0442"
@@ -23944,13 +23944,13 @@
       "paragraph": "fen-p033",
       "text": "What is the passage mainly about?",
       "options": [
-        "how dolphins communicate with ships",
-        "why sound travels faster than light",
-        "how submarines are built",
         "how some animals and machines use echoes to find objects",
-        "why bats are blind"
+        "why sound travels faster than light through a vacuum",
+        "how submarines are designed to avoid detection by modern sonar systems",
+        "how dolphins and bats communicate with ships at sea",
+        "why bats are blind and cannot hunt in the daylight"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metin bazı hayvanların ve makinelerin cisimleri bulmak için yankıları nasıl kullandığını anlatır.",
       "approved": false
     },
@@ -23960,11 +23960,11 @@
       "paragraph": "fen-p033",
       "text": "It can be inferred from the passage that a longer delay before an echo returns means that the object is ___.",
       "options": [
-        "softer",
-        "smaller",
         "closer",
+        "smaller",
+        "faster",
         "further away",
-        "moving faster"
+        "softer"
       ],
       "answer": 3,
       "explanation": "Gecikme uzaklığa göre belirlenir; yankı ne kadar geç dönerse cisim o kadar uzaktadır.",
@@ -23976,13 +23976,13 @@
       "paragraph": "fen-p033",
       "text": "The word 'bounce' in the passage is closest in meaning to ___.",
       "options": [
-        "slow down",
-        "disappear",
         "stop",
         "be reflected",
-        "grow louder"
+        "disappear",
+        "grow louder",
+        "slow down"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "'echoes that bounce back' geri sekip yansıyan yankılar demektir.",
       "approved": false,
       "word": "fen-0457"
@@ -23993,13 +23993,13 @@
       "paragraph": "fen-p034",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to clean a kitchen",
+        "why yoghurt and cheese contain no living bacteria",
+        "how to keep a kitchen clean when making bread at home",
+        "how bread was invented long before people used yeast",
         "how microorganisms are used to make and preserve food",
-        "why yoghurt contains no bacteria",
-        "why all bacteria are harmful",
-        "how bread was invented"
+        "why all bacteria are harmful and must be removed from food"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin mikroorganizmaların yiyecek yapmak ve korumak için nasıl kullanıldığını anlatır.",
       "approved": false
     },
@@ -24009,11 +24009,11 @@
       "paragraph": "fen-p034",
       "text": "It can be inferred from the passage that yeast in dough ___.",
       "options": [
-        "produces carbon dioxide",
-        "stops working before baking begins",
+        "produces carbon dioxide gas",
+        "kills all the bacteria in the flour",
         "makes the bread sour by adding salt",
-        "needs a lot of oxygen",
-        "kills all bacteria"
+        "stops working before baking begins",
+        "needs a large supply of oxygen"
       ],
       "answer": 0,
       "explanation": "Mayanın saldığı gaz hamuru kabartır; bu gaz karbondioksittir.",
@@ -24028,10 +24028,10 @@
         "supply",
         "excess",
         "presence",
-        "lack",
-        "use"
+        "use",
+        "lack"
       ],
-      "answer": 3,
+      "answer": 4,
       "explanation": "'in the absence of oxygen' oksijen yokluğunda demektir.",
       "approved": false,
       "word": "fen-0468"
@@ -24042,13 +24042,13 @@
       "paragraph": "fen-p035",
       "text": "What is the passage mainly about?",
       "options": [
-        "how to measure the depth of the ocean",
-        "why landslides happen at sea",
-        "how jet aircraft fly over oceans",
-        "why ships sink in tsunamis",
-        "what tsunamis are, how they behave and how people are warned"
+        "why landslides at sea are more common than earthquakes",
+        "how jet aircraft are used to follow waves across oceans",
+        "what tsunamis are, how they behave and how people are warned",
+        "why ships in the deep ocean are sunk by tsunamis",
+        "how scientists measure the depth of the ocean with sensors and buoys"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Metin tsunamilerin ne olduğunu, nasıl davrandığını ve insanların nasıl uyarıldığını anlatır.",
       "approved": false
     },
@@ -24058,13 +24058,13 @@
       "paragraph": "fen-p035",
       "text": "It can be inferred from the passage that people on a beach who see the sea suddenly withdraw ___.",
       "options": [
-        "are safe to walk on the seabed",
+        "can safely walk out on the seabed",
         "should wait for the wave to arrive",
+        "are simply watching a normal tide",
         "should move to higher ground quickly",
-        "will not be affected",
-        "are watching a normal tide"
+        "will not be affected by the coming wave"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Denizin aniden çekilmesi doğal bir uyarı işaretidir; insanlar hızla yüksek yerlere gitmelidir.",
       "approved": false
     },
@@ -24074,13 +24074,13 @@
       "paragraph": "fen-p035",
       "text": "The word 'unnoticed' in the passage is closest in meaning to ___.",
       "options": [
-        "dangerously",
-        "without being seen",
         "with great noise",
+        "alone",
+        "without being seen",
         "very slowly",
-        "alone"
+        "dangerously"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'pass unnoticed' fark edilmeden geçmek demektir.",
       "approved": false,
       "word": "fen-0484"
@@ -24091,13 +24091,13 @@
       "paragraph": "fen-p036",
       "text": "What is the passage mainly about?",
       "options": [
-        "why computers need less electricity today",
-        "why copper is used in computer chips",
-        "how transistors work and why making them smaller is becoming harder",
-        "the history of the first computer",
-        "how insulators are produced"
+        "why modern computers need much less electricity than older ones did",
+        "why copper is used instead of silicon in modern computer chips",
+        "how insulators are produced from silicon and other elements",
+        "how transistors work and why making them smaller is getting harder",
+        "the history of the first computer and the people who built it"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Metin transistörlerin nasıl çalıştığını ve onları küçültmenin neden zorlaştığını anlatır.",
       "approved": false
     },
@@ -24108,9 +24108,9 @@
       "text": "It can be inferred from the passage that the rapid growth in the number of transistors per chip ___.",
       "options": [
         "may not continue in the same way",
-        "was caused by insulators",
-        "will speed up in the future",
-        "has never slowed down",
+        "was mainly caused by better insulators",
+        "has continued without ever slowing",
+        "is likely to speed up in the future",
         "depends on using more copper"
       ],
       "answer": 0,
@@ -24123,13 +24123,13 @@
       "paragraph": "fen-p036",
       "text": "The word 'approximately' in the passage is closest in meaning to ___.",
       "options": [
-        "more than",
-        "less than",
-        "exactly",
         "roughly",
-        "never"
+        "exactly",
+        "less than",
+        "never",
+        "more than"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "'approximately twice' yaklaşık iki katı demektir.",
       "approved": false,
       "word": "fen-0014"
@@ -24140,13 +24140,13 @@
       "paragraph": "fen-p037",
       "text": "What is the passage mainly about?",
       "options": [
-        "why CFCs are still widely used",
-        "how the ozone layer was damaged and how international action is helping it recover",
-        "why ultraviolet light is good for crops",
-        "how refrigerators work",
-        "the causes of skin cancer"
+        "the main causes of skin cancer and the best ways to prevent it",
+        "why CFCs are still widely used in modern refrigerators and spray cans today",
+        "how the ozone layer was damaged and how global action helps it recover",
+        "why ultraviolet light from the Sun is beneficial for growing crops",
+        "how refrigerators work and why they need chemicals such as CFCs"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Metin ozon tabakasının nasıl zarar gördüğünü ve uluslararası eylemin onun toparlanmasına nasıl yardım ettiğini anlatır.",
       "approved": false
     },
@@ -24156,13 +24156,13 @@
       "paragraph": "fen-p037",
       "text": "It can be inferred from the passage that without the international agreement, ___.",
       "options": [
-        "crops would have grown faster",
-        "skin cancer would have disappeared",
-        "CFCs would have been banned anyway",
-        "ultraviolet radiation would have decreased",
-        "the ozone layer would probably have continued to thin"
+        "CFCs would probably have been banned in any case",
+        "skin cancer would probably have disappeared entirely",
+        "the ozone layer would probably have continued to thin",
+        "ultraviolet radiation at the surface would have fallen",
+        "crops would probably have grown faster than before"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Tabakanın toparlanması anlaşmadan sonra başladı; anlaşma olmasaydı incelmesi büyük olasılıkla sürerdi.",
       "approved": false
     },
@@ -24172,10 +24172,10 @@
       "paragraph": "fen-p037",
       "text": "The word 'consequences' in the passage is closest in meaning to ___.",
       "options": [
-        "causes",
-        "results",
         "costs",
+        "results",
         "solutions",
+        "causes",
         "reasons"
       ],
       "answer": 1,
@@ -24189,13 +24189,13 @@
       "paragraph": "fen-p038",
       "text": "What is the passage mainly about?",
       "options": [
-        "how mitochondria were discovered",
+        "why muscles can work without oxygen",
+        "how glucose is produced in the liver",
+        "how mitochondria were first discovered",
         "how cells obtain energy from glucose",
-        "how glucose is made in the liver",
-        "why muscles do not need oxygen",
         "why plants do not carry out respiration"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Metin hücrelerin glikozdan nasıl enerji elde ettiğini anlatır.",
       "approved": false
     },
@@ -24205,13 +24205,13 @@
       "paragraph": "fen-p038",
       "text": "It can be inferred from the passage that during intense exercise, muscles ___.",
       "options": [
-        "produce more oxygen",
-        "do not need energy",
-        "stop using glucose",
+        "stop breaking down glucose entirely",
+        "no longer need any energy at all",
         "may produce energy less efficiently",
-        "carry out photosynthesis"
+        "produce more oxygen than they use",
+        "carry out a form of photosynthesis"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Oksijeni yetersiz kalan kaslar daha az verimli bir sürece geçer; enerji daha az verimli üretilir.",
       "approved": false
     },
@@ -24221,13 +24221,13 @@
       "paragraph": "fen-p038",
       "text": "The word 'presence' in the passage is closest in meaning to ___.",
       "options": [
-        "temperature",
-        "existence",
         "shortage",
+        "movement",
+        "existence",
         "absence",
-        "movement"
+        "temperature"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'in the presence of oxygen' oksijen varken, oksijen varlığında demektir.",
       "approved": false,
       "word": "fen-0524"
@@ -24238,13 +24238,13 @@
       "paragraph": "fen-p039",
       "text": "What is the passage mainly about?",
       "options": [
-        "how catalysts are used up in reactions",
-        "why water is a dangerous solvent",
-        "why the chemical industry should be closed",
-        "the history of toxic waste",
-        "how chemistry can be made cleaner and more efficient"
+        "why the chemical industry should be closed down",
+        "why water is a dangerous solvent in most factories",
+        "the history of toxic waste from chemical factories",
+        "how chemistry can be made cleaner and more efficient",
+        "how catalysts are used up during chemical reactions"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Metin kimyanın nasıl daha temiz ve verimli hâle getirilebileceğini anlatır.",
       "approved": false
     },
@@ -24254,10 +24254,10 @@
       "paragraph": "fen-p039",
       "text": "It can be inferred from the passage that a catalyst ___.",
       "options": [
-        "is a type of solvent",
-        "is destroyed in every reaction",
-        "always increases pollution",
-        "only works at high temperatures",
+        "works only at very high temperatures",
+        "usually increases the pollution produced",
+        "is destroyed in every reaction it speeds up",
+        "is a kind of harmless liquid solvent",
         "can be used again after a reaction"
       ],
       "answer": 4,
@@ -24270,13 +24270,13 @@
       "paragraph": "fen-p039",
       "text": "The word 'hazardous' in the passage is closest in meaning to ___.",
       "options": [
-        "cheap",
-        "liquid",
-        "dangerous",
         "useful",
-        "common"
+        "common",
+        "cheap",
+        "dangerous",
+        "liquid"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "'hazardous solvents' tehlikeli çözücüler demektir.",
       "approved": false,
       "word": "fen-0535"
@@ -24287,13 +24287,13 @@
       "paragraph": "fen-p040",
       "text": "What is the passage mainly about?",
       "options": [
-        "why Mars is colder than the Earth",
-        "how radio signals are produced",
-        "why laboratories cannot study Martian rocks",
-        "the history of human missions to Mars",
-        "how robotic rovers explore Mars and what they have discovered"
+        "how robotic rovers explore Mars and what they have discovered",
+        "how radio signals are sent between Earth and other planets",
+        "the history of human missions to the surface of Mars and the Moon",
+        "why laboratories on Earth cannot study rocks from Mars",
+        "why Mars is much colder and drier than the Earth today"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "Metin robotik gezgin araçların Mars'ı nasıl keşfettiğini ve neler bulduğunu anlatır.",
       "approved": false
     },
@@ -24303,13 +24303,13 @@
       "paragraph": "fen-p040",
       "text": "It can be inferred from the passage that controlling a rover from Earth in real time ___.",
       "options": [
+        "is easier than controlling one on the Moon",
         "is impossible because of the signal delay",
-        "is easier than on the Moon",
-        "needs no radio signals",
-        "is how all decisions are made",
-        "takes less than a second"
+        "can be done without any radio signals",
+        "is the way all of its decisions are made",
+        "takes less than a second for each command"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Sinyaller dakikalarca gecikir; aracı anlık olarak Dünya'dan yönetmek olanaksızdır.",
       "approved": false
     },
@@ -24319,13 +24319,13 @@
       "paragraph": "fen-p040",
       "text": "The word 'examine' in the passage is closest in meaning to ___.",
       "options": [
-        "study carefully",
         "send",
         "collect",
         "clean",
+        "study carefully",
         "destroy"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'laboratories can examine them' laboratuvarlar onları dikkatle inceleyebilir demektir.",
       "approved": false,
       "word": "fen-0547"
@@ -24336,11 +24336,11 @@
       "paragraph": "fen-p041",
       "text": "What is the passage mainly about?",
       "options": [
-        "how forests grow back after fires",
-        "why wildfires never happen naturally",
+        "how firefighters are trained to control fires in strong winds",
+        "how forests grow back naturally in the years after a wildfire",
         "why wildfires are becoming more dangerous and how authorities respond",
-        "why smoke is harmless",
-        "how firefighters are trained"
+        "why wildfires never happen naturally and are always caused by people",
+        "why smoke from wildfires is harmless to people far away from them"
       ],
       "answer": 2,
       "explanation": "Metin orman yangınlarının neden daha tehlikeli hâle geldiğini ve yetkililerin nasıl karşılık verdiğini anlatır.",
@@ -24352,13 +24352,13 @@
       "paragraph": "fen-p041",
       "text": "It can be inferred from the passage that removing dry material from forests ___.",
       "options": [
-        "causes more wildfires",
-        "increases air pollution",
-        "makes droughts longer",
+        "increases the amount of air pollution",
         "can reduce the fuel available to a fire",
-        "is the job of the wind"
+        "spreads the flames more rapidly",
+        "makes droughts longer and more severe",
+        "can cause more wildfires than it prevents"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Kuraklık ormanları yakıta dönüştürür; kuru malzemeyi temizlemek yangının yakıtını azaltır.",
       "approved": false
     },
@@ -24368,13 +24368,13 @@
       "paragraph": "fen-p041",
       "text": "The word 'ignite' in the passage is closest in meaning to ___.",
       "options": [
-        "grow",
-        "dry out",
-        "disappear",
         "cool down",
-        "catch fire"
+        "grow",
+        "disappear",
+        "catch fire",
+        "dry out"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "'can ignite from a single spark' tek bir kıvılcımla tutuşabilir demektir.",
       "approved": false,
       "word": "fen-0553"
@@ -24385,13 +24385,13 @@
       "paragraph": "fen-p042",
       "text": "What is the passage mainly about?",
       "options": [
+        "why gold and copper are used in modern washing machines",
         "the growing problem of electronic waste and possible solutions",
-        "why gold is used in washing machines",
-        "why landfill sites are the best solution",
-        "the dangers of mining copper",
-        "how mobile phones are manufactured"
+        "the way mobile phones are designed and manufactured",
+        "the dangers of mining copper and other valuable metals",
+        "why landfill is the best way to deal with old phones and other electronics"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Metin büyüyen elektronik atık sorununu ve olası çözümleri anlatır.",
       "approved": false
     },
@@ -24401,11 +24401,11 @@
       "paragraph": "fen-p042",
       "text": "It can be inferred from the passage that informal recycling ___.",
       "options": [
-        "is required by law",
-        "produces no pollution",
-        "recovers all the valuable metals",
-        "is the safest way to recover metals",
-        "can be harmful to the health of workers"
+        "produces no pollution at all",
+        "recovers all of the valuable metals",
+        "is the safest way to recover copper",
+        "is required by law in most countries",
+        "can harm the health of workers"
       ],
       "answer": 4,
       "explanation": "Kayıt dışı işlemede işçiler zehirli dumanlar solur; bu sağlıklarına zararlıdır.",
@@ -24418,12 +24418,12 @@
       "text": "The word 'dismantle' in the passage is closest in meaning to ___.",
       "options": [
         "sell",
-        "take apart",
         "charge",
         "build",
+        "take apart",
         "repair"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'easier to dismantle' sökülmesi daha kolay demektir.",
       "approved": false,
       "word": "fen-0567"
@@ -24434,13 +24434,13 @@
       "paragraph": "fen-p043",
       "text": "What is the passage mainly about?",
       "options": [
-        "why medieval clocks were more accurate than modern ones",
-        "how clocks have become more and more accurate and why this matters",
-        "why satellites do not need clocks",
-        "how quartz is mined",
-        "how to repair a mechanical watch"
+        "why satellite navigation systems no longer depend on precise clocks",
+        "why medieval clocks were more accurate than modern quartz watches",
+        "how to repair a mechanical watch that gains several minutes a day",
+        "how quartz crystals are mined and prepared for use in watches",
+        "how clocks have become ever more accurate and why this matters"
       ],
-      "answer": 1,
+      "answer": 4,
       "explanation": "Metin saatlerin nasıl giderek daha doğru hâle geldiğini ve bunun neden önemli olduğunu anlatır.",
       "approved": false
     },
@@ -24450,13 +24450,13 @@
       "paragraph": "fen-p043",
       "text": "It can be inferred from the passage that a satellite clock that was wrong by a few millionths of a second ___.",
       "options": [
-        "would vibrate faster",
-        "would stop the satellite",
-        "would have no effect on navigation",
         "would be more accurate than an atomic clock",
-        "could give a position that is wrong by about a kilometre"
+        "would have no noticeable effect on satellite navigation",
+        "could give a position wrong by about a kilometre",
+        "would stop the satellite from working at all",
+        "would make its quartz crystals vibrate faster"
       ],
-      "answer": 4,
+      "answer": 2,
       "explanation": "Saniyenin milyonda biri yaklaşık 300 metreye karşılık gelir; birkaç milyonda birlik hata yaklaşık bir kilometrelik konum hatası demektir.",
       "approved": false
     },
@@ -24466,13 +24466,13 @@
       "paragraph": "fen-p043",
       "text": "The word 'merely' in the passage is closest in meaning to ___.",
       "options": [
-        "rarely",
-        "not",
-        "fully",
+        "only",
         "very",
-        "only"
+        "not",
+        "rarely",
+        "fully"
       ],
-      "answer": 4,
+      "answer": 0,
       "explanation": "'not merely academic' yalnızca kuramsal değil demektir.",
       "approved": false,
       "word": "fen-0583"
