@@ -71,12 +71,16 @@ final class SmokeTests: XCTestCase {
             if app.buttons["add-personal-word"].waitForExistence(timeout: 5) {
                 shot("05b-kelime-ekle")
                 tap(app.buttons["Kapat"], "Ekleme penceresini kapat")
+                let closed = NSPredicate(format: "exists == false")
+                expectation(for: closed, evaluatedWith: app.buttons["add-personal-word"])
+                waitForExpectations(timeout: 5)
             } else {
                 print("Paragraftan kelime ekleme penceresi açılmadı (dokunuş kelimeye denk gelmemiş olabilir).")
             }
         }
         let chip = app.buttons["peek-evidence"]
-        if !chip.waitForExistence(timeout: 3) || !chip.isHittable { app.swipeUp() }
+        XCTAssertTrue(chip.waitForExistence(timeout: 5), "Kelime düğmesi")
+        for _ in 0..<3 where !chip.isHittable { app.swipeUp() }
         let start = Date()
         tap(chip, "Kelime düğmesi")
         XCTAssertTrue(app.buttons["Kelime kartının tamamı"].waitForExistence(timeout: 5), "Kelime paneli")
