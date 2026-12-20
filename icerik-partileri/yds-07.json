@@ -1,0 +1,1031 @@
+{
+ "section": "yds",
+ "batch": "07",
+ "words": [],
+ "paragraphs": [
+  {
+   "title": "How scientific findings are checked",
+   "sentences": [
+    [
+     "When a study reports a remarkable result, other scientists do not accept it at once.",
+     "Bir çalışma dikkate değer bir sonuç bildirdiğinde, diğer bilim insanları onu hemen kabul etmez."
+    ],
+    [
+     "A preliminary finding is treated as an assumption that still has to be tested, and it is prudent to replicate the experiment in another laboratory.",
+     "Ön bulgu henüz sınanması gereken bir varsayım olarak görülür; deneyi başka bir laboratuvarda tekrarlamak akıllıca olur."
+    ],
+    [
+     "If the new results contradict the original ones, researchers try to pinpoint the cause of the discrepancy.",
+     "Yeni sonuçlar ilkiyle çelişirse araştırmacılar tutarsızlığın nedenini tam olarak belirlemeye çalışır."
+    ],
+    [
+     "Sometimes the flaw turns out to be trivial, such as a badly adjusted instrument; in other cases it reveals an underlying problem with the method.",
+     "Bazen kusurun kötü ayarlanmış bir cihaz gibi önemsiz bir şey olduğu ortaya çıkar; başka durumlarda ise yöntemdeki temel bir soruna işaret eder."
+    ],
+    [
+     "A claim is regarded as valid only when independent teams can verify it, because a single experiment seldom suffices.",
+     "Bir iddia ancak bağımsız ekipler onu doğrulayabildiğinde geçerli sayılır, çünkü tek bir deney nadiren yeterlidir."
+    ]
+   ],
+   "targets": [
+    [
+     "trivial",
+     "trivial"
+    ],
+    [
+     "contradict",
+     "contradict"
+    ],
+    [
+     "flaw",
+     "flaw"
+    ],
+    [
+     "preliminary",
+     "preliminary"
+    ],
+    [
+     "remarkable",
+     "remarkable"
+    ],
+    [
+     "suffice",
+     "suffices"
+    ],
+    [
+     "underlying",
+     "underlying"
+    ],
+    [
+     "valid",
+     "valid"
+    ],
+    [
+     "verify",
+     "verify"
+    ],
+    [
+     "turn out",
+     "turns out"
+    ],
+    [
+     "assumption",
+     "assumption"
+    ],
+    [
+     "pinpoint",
+     "pinpoint"
+    ],
+    [
+     "replicate",
+     "replicate"
+    ],
+    [
+     "discrepancy",
+     "discrepancy"
+    ],
+    [
+     "prudent",
+     "prudent"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why new scientific findings must be checked before they are accepted",
+      "why most laboratory instruments are badly adjusted and unreliable",
+      "how scientists choose which laboratory they want to work in",
+      "why one remarkable experiment is usually enough to prove a claim",
+      "how researchers hide discrepancies between their sets of results"
+     ],
+     "answer": 0,
+     "explanation": "Metin yeni bulguların kabul edilmeden önce tekrarlanıp doğrulanması gerektiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a result which no other laboratory can reproduce ___.",
+     "options": [
+      "is unlikely to be regarded as valid",
+      "is accepted at once by most scientists",
+      "must have come from a faulty instrument",
+      "proves that the original method was sound",
+      "is more reliable than repeated results"
+     ],
+     "answer": 0,
+     "explanation": "Bir iddia ancak bağımsız ekipler doğrulayabildiğinde geçerli sayılır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'trivial' in the passage is closest in meaning to ___.",
+     "options": [
+      "unimportant",
+      "serious",
+      "hidden",
+      "expensive",
+      "frequent"
+     ],
+     "answer": 0,
+     "explanation": "'trivial' önemsiz, küçük demektir.",
+     "word": "trivial"
+    }
+   ]
+  },
+  {
+   "title": "How vaccines protect the body",
+   "sentences": [
+    [
+     "Some people are more susceptible to infection than others, for example because of a vitamin deficiency or an illness that impairs the immune system, and stress can aggravate the problem.",
+     "Bazı insanlar enfeksiyona diğerlerinden daha yatkındır; örneğin bir vitamin eksikliği ya da bağışıklık sistemini bozan bir hastalık nedeniyle; stres de sorunu ağırlaştırabilir."
+    ],
+    [
+     "For these groups, vaccination is an important precaution, because it induces a response before a real infection enters the bloodstream.",
+     "Bu gruplar için aşılama önemli bir önlemdir, çünkü gerçek bir enfeksiyon kan dolaşımına girmeden önce bir yanıt oluşturur."
+    ],
+    [
+     "Some viruses can remain dormant in the body for years and cause disease again later, so preventing infection is better than searching for a remedy afterwards.",
+     "Bazı virüsler vücutta yıllarca uykuda kalıp daha sonra yeniden hastalığa yol açabilir; bu yüzden enfeksiyonu önlemek, sonradan bir çare aramaktan iyidir."
+    ],
+    [
+     "After an injection, mild fatigue may occur, but it usually passes within a day.",
+     "Aşıdan sonra hafif bir yorgunluk görülebilir, ancak genellikle bir gün içinde geçer."
+    ],
+    [
+     "Where vaccination rates are high, the incidence of many diseases falls sharply, which helps to alleviate pressure on hospitals.",
+     "Aşılama oranlarının yüksek olduğu yerlerde birçok hastalığın görülme sıklığı keskin biçimde düşer; bu da hastaneler üzerindeki baskıyı hafifletir."
+    ]
+   ],
+   "targets": [
+    [
+     "dormant",
+     "dormant"
+    ],
+    [
+     "occur",
+     "occur"
+    ],
+    [
+     "susceptible",
+     "susceptible"
+    ],
+    [
+     "vaccination",
+     "vaccination"
+    ],
+    [
+     "bloodstream",
+     "bloodstream"
+    ],
+    [
+     "deficiency",
+     "deficiency"
+    ],
+    [
+     "incidence",
+     "incidence"
+    ],
+    [
+     "induce",
+     "induces"
+    ],
+    [
+     "aggravate",
+     "aggravate"
+    ],
+    [
+     "alleviate",
+     "alleviate"
+    ],
+    [
+     "fatigue",
+     "fatigue"
+    ],
+    [
+     "impair",
+     "impairs"
+    ],
+    [
+     "precaution",
+     "precaution"
+    ],
+    [
+     "remedy",
+     "remedy"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why vaccination is an important way to protect people from infection",
+      "why a lack of vitamins is the main cause of infection in most people",
+      "how viruses become dormant in the body after an injection",
+      "why hospitals no longer need to treat patients with infections",
+      "how fatigue after an injection damages the immune system"
+     ],
+     "answer": 0,
+     "explanation": "Metin aşılamanın özellikle yatkın gruplar için neden önemli bir önlem olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person whose immune system is weak ___.",
+     "options": [
+      "may benefit greatly from vaccination",
+      "cannot be infected by dormant viruses",
+      "should avoid vaccination because of fatigue",
+      "is less susceptible to infection than others",
+      "needs no precautions against disease"
+     ],
+     "answer": 0,
+     "explanation": "Bağışıklığı zayıf kişiler enfeksiyona yatkındır; aşılama onlar için önemli bir önlemdir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'dormant' in the passage is closest in meaning to ___.",
+     "options": [
+      "inactive",
+      "deadly",
+      "visible",
+      "rapid",
+      "harmless"
+     ],
+     "answer": 0,
+     "explanation": "'dormant' uykuda, etkin olmayan demektir.",
+     "word": "dormant"
+    }
+   ]
+  },
+  {
+   "title": "Living within the planet's limits",
+   "sentences": [
+    [
+     "Many natural resources are not as abundant as they once seemed.",
+     "Birçok doğal kaynak bir zamanlar göründüğü kadar bol değildir."
+    ],
+    [
+     "Overfishing has depleted stocks in several seas, and in dry regions fresh water is becoming scarce.",
+     "Aşırı avlanma birçok denizde stokları tüketti; kurak bölgelerde de tatlı su kıtlaşıyor."
+    ],
+    [
+     "At the same time, factories and vehicles emit gases that warm the climate and make a severe storm more likely.",
+     "Aynı zamanda fabrikalar ve araçlar iklimi ısıtan gazlar salıyor ve şiddetli bir fırtınayı daha olası kılıyor."
+    ],
+    [
+     "Some companies try to offset their pollution by planting trees, but critics argue that drastic cuts are needed instead.",
+     "Bazı şirketler kirliliklerini ağaç dikerek dengelemeye çalışıyor; ancak eleştirmenler bunun yerine sert kesintiler gerektiğini savunuyor."
+    ],
+    [
+     "A sustainable economy would curb waste, treat hazardous materials safely and clear debris from coasts and rivers.",
+     "Sürdürülebilir bir ekonomi atıkları dizginler, tehlikeli maddeleri güvenle işler ve kıyılardan ve nehirlerden enkazı temizler."
+    ],
+    [
+     "Such mitigation is expensive, yet the cost of doing nothing could be unprecedented.",
+     "Bu tür bir hafifletme pahalıdır, ama hiçbir şey yapmamanın maliyeti eşi görülmemiş boyutta olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "scarce",
+     "scarce"
+    ],
+    [
+     "abundant",
+     "abundant"
+    ],
+    [
+     "storm",
+     "storm"
+    ],
+    [
+     "offset",
+     "offset"
+    ],
+    [
+     "emit",
+     "emit"
+    ],
+    [
+     "severe",
+     "severe"
+    ],
+    [
+     "sustainable",
+     "sustainable"
+    ],
+    [
+     "unprecedented",
+     "unprecedented"
+    ],
+    [
+     "waste",
+     "waste"
+    ],
+    [
+     "drastic",
+     "drastic"
+    ],
+    [
+     "curb",
+     "curb"
+    ],
+    [
+     "hazardous",
+     "hazardous"
+    ],
+    [
+     "debris",
+     "debris"
+    ],
+    [
+     "deplete",
+     "depleted"
+    ],
+    [
+     "mitigation",
+     "mitigation"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the pressure humans put on natural resources and possible responses",
+      "why fresh water is becoming more abundant in the world's dry regions",
+      "how planting trees has already solved the problem of pollution",
+      "why severe storms have become much less common in recent years",
+      "how factories can treat hazardous materials at very low cost"
+     ],
+     "answer": 0,
+     "explanation": "Metin doğal kaynaklar üzerindeki baskıyı ve olası çözümleri anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the critics mentioned believe that planting trees ___.",
+     "options": [
+      "is not enough on its own to deal with pollution",
+      "is the most drastic step that companies can take",
+      "causes more severe storms than factories do",
+      "has already depleted the world's remaining forests",
+      "should replace every other form of mitigation"
+     ],
+     "answer": 0,
+     "explanation": "Eleştirmenler ağaç dikmek yerine sert kesintiler gerektiğini savunur; yani ağaç dikmek tek başına yetmez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'scarce' in the passage is closest in meaning to ___.",
+     "options": [
+      "in short supply",
+      "badly polluted",
+      "costly to clean",
+      "widely available",
+      "frozen solid"
+     ],
+     "answer": 0,
+     "explanation": "'scarce' kıt, az bulunan demektir.",
+     "word": "scarce"
+    }
+   ]
+  },
+  {
+   "title": "Why governments pay subsidies",
+   "sentences": [
+    [
+     "Governments often use a subsidy as an incentive for businesses to invest in new industries.",
+     "Hükümetler, işletmeleri yeni sektörlere yatırım yapmaya özendirmek için çoğu zaman sübvansiyonu bir teşvik olarak kullanır."
+    ],
+    [
+     "A new venture may not be lucrative at first, so public money can provide substantial help until it becomes profitable.",
+     "Yeni bir girişim başta kazançlı olmayabilir; bu yüzden kamu parası, kâr etmeye başlayana kadar önemli bir destek sağlayabilir."
+    ],
+    [
+     "However, such support has to be allocated carefully, since a large budget deficit can harm the economy.",
+     "Ancak bu tür destek dikkatle tahsis edilmelidir, çünkü büyük bir bütçe açığı ekonomiye zarar verebilir."
+    ],
+    [
+     "Critics also note that the bulk of the money sometimes goes to affluent firms, which widens the disparity between rich and poor regions.",
+     "Eleştirmenler ayrıca paranın büyük kısmının bazen varlıklı şirketlere gittiğini ve bunun zengin ile yoksul bölgeler arasındaki eşitsizliği artırdığını belirtir."
+    ],
+    [
+     "When prices fluctuate or demand plummets, the effect of a subsidy may be marginal, and in a stagnant economy its benefits can be negligible.",
+     "Fiyatlar dalgalandığında ya da talep hızla düştüğünde sübvansiyonun etkisi küçük kalabilir; durgun bir ekonomide ise faydası önemsiz olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "lucrative",
+     "lucrative"
+    ],
+    [
+     "fluctuate",
+     "fluctuate"
+    ],
+    [
+     "incentive",
+     "incentive"
+    ],
+    [
+     "marginal",
+     "marginal"
+    ],
+    [
+     "negligible",
+     "negligible"
+    ],
+    [
+     "substantial",
+     "substantial"
+    ],
+    [
+     "affluent",
+     "affluent"
+    ],
+    [
+     "allocate",
+     "allocated"
+    ],
+    [
+     "bulk",
+     "bulk"
+    ],
+    [
+     "subsidy",
+     "subsidy"
+    ],
+    [
+     "venture",
+     "venture"
+    ],
+    [
+     "deficit",
+     "deficit"
+    ],
+    [
+     "stagnant",
+     "stagnant"
+    ],
+    [
+     "disparity",
+     "disparity"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the reasons for subsidies and their possible weaknesses",
+      "why new businesses are always lucrative from the start",
+      "how affluent firms manage to avoid paying any taxes",
+      "why budget deficits help stagnant economies to grow",
+      "how governments fix prices in the poorest regions"
+     ],
+     "answer": 0,
+     "explanation": "Metin sübvansiyonların neden verildiğini ve zayıf yönlerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a subsidy is most likely to be effective when ___.",
+     "options": [
+      "the economy is growing and demand is stable",
+      "demand for the product suddenly plummets",
+      "the economy as a whole is stagnant",
+      "most of the money goes to affluent firms",
+      "the budget deficit is already very large"
+     ],
+     "answer": 0,
+     "explanation": "Talep düştüğünde ya da ekonomi durgunken etki küçük kalır; dolayısıyla istikrarlı bir ortamda daha etkilidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'lucrative' in the passage is closest in meaning to ___.",
+     "options": [
+      "profitable",
+      "risky",
+      "popular",
+      "public",
+      "temporary"
+     ],
+     "answer": 0,
+     "explanation": "'lucrative' kazançlı, kârlı demektir.",
+     "word": "lucrative"
+    }
+   ]
+  },
+  {
+   "title": "Making and changing laws",
+   "sentences": [
+    [
+     "In a democracy, parliament may enact a law to prohibit a harmful practice or to make a safety measure mandatory.",
+     "Demokraside parlamento zararlı bir uygulamayı yasaklamak ya da bir güvenlik önlemini zorunlu kılmak için yasa çıkarabilir."
+    ],
+    [
+     "Some groups may be exempt, and a law can later be amended if it proves unfair.",
+     "Bazı gruplar muaf tutulabilir; bir yasa adaletsiz çıkarsa sonradan değiştirilebilir."
+    ],
+    [
+     "Courts must be impartial when they uphold such rules, whether the penalties they impose are stringent or lenient.",
+     "Mahkemeler bu kuralları uygularken tarafsız olmalıdır; verdikleri cezalar ister sıkı ister hoşgörülü olsun."
+    ],
+    [
+     "In free societies, peaceful dissent is regarded as legitimate, and citizens may condemn a law openly without fear.",
+     "Özgür toplumlarda barışçıl muhalefet meşru sayılır ve yurttaşlar bir yasayı korkmadan açıkça kınayabilir."
+    ],
+    [
+     "By contrast, regimes that oppress their people demand complete allegiance and punish any criticism.",
+     "Buna karşılık halkını ezen rejimler tam bağlılık ister ve her eleştiriyi cezalandırır."
+    ]
+   ],
+   "targets": [
+    [
+     "lenient",
+     "lenient"
+    ],
+    [
+     "impose",
+     "impose"
+    ],
+    [
+     "mandatory",
+     "mandatory"
+    ],
+    [
+     "prohibit",
+     "prohibit"
+    ],
+    [
+     "legitimate",
+     "legitimate"
+    ],
+    [
+     "uphold",
+     "uphold"
+    ],
+    [
+     "amend",
+     "amended"
+    ],
+    [
+     "condemn",
+     "condemn"
+    ],
+    [
+     "dissent",
+     "dissent"
+    ],
+    [
+     "exempt",
+     "exempt"
+    ],
+    [
+     "impartial",
+     "impartial"
+    ],
+    [
+     "oppress",
+     "oppress"
+    ],
+    [
+     "stringent",
+     "stringent"
+    ],
+    [
+     "allegiance",
+     "allegiance"
+    ],
+    [
+     "enact",
+     "enact"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how laws are made and applied, and the place of criticism in free societies",
+      "why courts in free societies should always impose stringent penalties",
+      "how oppressive regimes encourage peaceful dissent and open criticism",
+      "why a law can never be amended once parliament has enacted it",
+      "how citizens in a democracy are exempt from most safety measures"
+     ],
+     "answer": 0,
+     "explanation": "Metin yasaların nasıl çıkarılıp uygulandığını ve özgür toplumlarda eleştirinin yerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that in an oppressive regime, a citizen who openly criticises a law ___.",
+     "options": [
+      "is likely to be punished",
+      "is seen as legitimate",
+      "is exempt from that law",
+      "will see the law amended",
+      "is protected by the courts"
+     ],
+     "answer": 0,
+     "explanation": "Halkını ezen rejimler her eleştiriyi cezalandırır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'lenient' in the passage is closest in meaning to ___.",
+     "options": [
+      "mild",
+      "strict",
+      "fair",
+      "recent",
+      "costly"
+     ],
+     "answer": 0,
+     "explanation": "'lenient' hoşgörülü, hafif demektir.",
+     "word": "lenient"
+    }
+   ]
+  },
+  {
+   "title": "Writing a good essay",
+   "sentences": [
+    [
+     "Becoming proficient in academic writing takes time, even for diligent students.",
+     "Akademik yazıda yetkin olmak çalışkan öğrenciler için bile zaman alır."
+    ],
+    [
+     "A good essay is concise and coherent: it states the main argument clearly and then elaborates on it with evidence.",
+     "İyi bir deneme özlü ve tutarlıdır: ana savı açıkça belirtir, sonra onu kanıtlarla ayrıntılandırır."
+    ],
+    [
+     "Many students find it tedious to reread their drafts, yet this is often how they clarify ideas that seemed obvious while writing.",
+     "Birçok öğrenci taslaklarını yeniden okumayı sıkıcı bulur, oysa yazarken apaçık görünen fikirleri çoğu zaman bu şekilde netleştirirler."
+    ],
+    [
+     "Before writing, it helps to compile notes from several sources and to decide how to articulate each point.",
+     "Yazmadan önce birkaç kaynaktan not derlemek ve her noktanın nasıl ifade edileceğine karar vermek yardımcı olur."
+    ],
+    [
+     "Some people seem to have an innate talent for writing, but most adept writers have simply assimilated good habits through practice, and their proficiency grows with each text.",
+     "Bazı insanların yazmaya doğuştan yetenekli olduğu görülür, ama usta yazarların çoğu iyi alışkanlıkları alıştırmayla özümsemiştir ve her metinde yeterlikleri artar."
+    ]
+   ],
+   "targets": [
+    [
+     "concise",
+     "concise"
+    ],
+    [
+     "coherent",
+     "coherent"
+    ],
+    [
+     "elaborate",
+     "elaborates"
+    ],
+    [
+     "tedious",
+     "tedious"
+    ],
+    [
+     "reread",
+     "reread"
+    ],
+    [
+     "clarify",
+     "clarify"
+    ],
+    [
+     "compile",
+     "compile"
+    ],
+    [
+     "proficient",
+     "proficient"
+    ],
+    [
+     "articulate",
+     "articulate"
+    ],
+    [
+     "adept",
+     "adept"
+    ],
+    [
+     "assimilate",
+     "assimilated"
+    ],
+    [
+     "diligent",
+     "diligent"
+    ],
+    [
+     "innate",
+     "innate"
+    ],
+    [
+     "proficiency",
+     "proficiency"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what makes academic writing good and how students can improve it",
+      "why diligent students rarely need to reread their own essays",
+      "why a talent for writing is innate and cannot be learned",
+      "how teachers compile notes from sources for their students",
+      "why concise essays are less convincing than very long ones"
+     ],
+     "answer": 0,
+     "explanation": "Metin iyi bir akademik metnin özelliklerini ve öğrencilerin nasıl gelişebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that rereading a draft ___.",
+     "options": [
+      "can help a writer express ideas more clearly",
+      "is useful only for students with innate talent",
+      "makes an essay less concise and less coherent",
+      "should be avoided because it is so tedious",
+      "is unnecessary once notes have been compiled"
+     ],
+     "answer": 0,
+     "explanation": "Taslağı yeniden okumak fikirleri netleştirmenin yoludur."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'concise' in the passage is closest in meaning to ___.",
+     "options": [
+      "brief and clear",
+      "long and detailed",
+      "hard to follow",
+      "full of errors",
+      "richly illustrated"
+     ],
+     "answer": 0,
+     "explanation": "'concise' özlü, kısa ve net demektir.",
+     "word": "concise"
+    }
+   ]
+  },
+  {
+   "title": "Why we misjudge risks",
+   "sentences": [
+    [
+     "People rarely perceive risks in a fully rational way.",
+     "İnsanlar riskleri nadiren tamamen akılcı bir biçimde algılar."
+    ],
+    [
+     "A common bias is the inclination to fear dramatic but unusual dangers, such as plane crashes, more than everyday ones.",
+     "Yaygın bir önyargı, uçak kazaları gibi çarpıcı ama olağan dışı tehlikelerden gündelik olanlardan daha çok korkma eğilimidir."
+    ],
+    [
+     "Some individuals have a propensity to worry and feel apprehensive about almost everything, whereas others become complacent and take reckless decisions.",
+     "Bazı kişilerin neredeyse her şey için kaygılanma ve endişelenme eğilimi vardır; oysa başkaları rehavete kapılıp pervasız kararlar verir."
+    ],
+    [
+     "When information is overwhelming or the choices are bewildering, many people are reluctant to decide at all, or they simply become indifferent.",
+     "Bilgi ezici olduğunda ya da seçenekler şaşırtıcı geldiğinde birçok kişi karar vermekte isteksiz davranır ya da kayıtsızlaşır."
+    ],
+    [
+     "Psychologists suggest that we ponder the actual figures and stay cautious, rather than trusting our first feelings.",
+     "Psikologlar ilk duygularımıza güvenmek yerine gerçek rakamlar üzerinde düşünmemizi ve temkinli olmamızı önerir."
+    ]
+   ],
+   "targets": [
+    [
+     "reluctant",
+     "reluctant"
+    ],
+    [
+     "bias",
+     "bias"
+    ],
+    [
+     "perceive",
+     "perceive"
+    ],
+    [
+     "rarely",
+     "rarely"
+    ],
+    [
+     "whereas",
+     "whereas"
+    ],
+    [
+     "cautious",
+     "cautious"
+    ],
+    [
+     "complacent",
+     "complacent"
+    ],
+    [
+     "indifferent",
+     "indifferent"
+    ],
+    [
+     "overwhelming",
+     "overwhelming"
+    ],
+    [
+     "reckless",
+     "reckless"
+    ],
+    [
+     "apprehensive",
+     "apprehensive"
+    ],
+    [
+     "bewildering",
+     "bewildering"
+    ],
+    [
+     "inclination",
+     "inclination"
+    ],
+    [
+     "ponder",
+     "ponder"
+    ],
+    [
+     "propensity",
+     "propensity"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the ways in which people misjudge risks and how to judge them better",
+      "why plane crashes are more common than ordinary everyday dangers",
+      "why psychologists advise people to trust their very first feelings",
+      "how complacent people tend to make the safest possible decisions",
+      "why overwhelming information helps people to decide more quickly"
+     ],
+     "answer": 0,
+     "explanation": "Metin insanların riskleri nasıl yanlış değerlendirdiğini ve nasıl daha iyi değerlendirebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person who fears flying but drives carelessly every day ___.",
+     "options": [
+      "may be showing the bias described in the passage",
+      "has a rational view of the risks that are involved",
+      "is indifferent to every kind of possible danger",
+      "has carefully pondered the actual figures first",
+      "is far too cautious about everyday risks"
+     ],
+     "answer": 0,
+     "explanation": "Çarpıcı ama nadir tehlikeden korkup gündelik riski küçümsemek metindeki önyargının örneğidir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'reluctant' in the passage is closest in meaning to ___.",
+     "options": [
+      "unwilling",
+      "eager",
+      "unable",
+      "careful",
+      "quick"
+     ],
+     "answer": 0,
+     "explanation": "'reluctant' isteksiz demektir.",
+     "word": "reluctant"
+    }
+   ]
+  },
+  {
+   "title": "Old and new technologies",
+   "sentences": [
+    [
+     "Every innovative technology eventually becomes obsolete.",
+     "Her yenilikçi teknoloji sonunda eskir."
+    ],
+    [
+     "The invention of the smartphone, for example, superseded many separate devices, because a single versatile machine could replace a camera, a map and a music player.",
+     "Örneğin akıllı telefonun icadı birçok ayrı cihazın yerini aldı; çünkü tek bir çok yönlü cihaz fotoğraf makinesinin, haritanın ve müzik çaların yerini tutabiliyordu."
+    ],
+    [
+     "Older equipment often seems cumbersome by comparison, and new software may be incompatible with it.",
+     "Eski donanım kıyasla çoğu zaman hantal görünür ve yeni yazılım onunla uyumsuz olabilir."
+    ],
+    [
+     "Companies unveil sophisticated products every year, and features that were once a breakthrough soon become ubiquitous.",
+     "Şirketler her yıl gelişmiş ürünler tanıtır ve bir zamanlar çığır açan özellikler kısa sürede her yerde bulunur hâle gelir."
+    ],
+    [
+     "Yet many devices are replaced long before their capability has been fully utilised, which adds to the growing problem of electronic rubbish.",
+     "Yine de pek çok cihaz, yetenekleri tam olarak kullanılmadan çok önce değiştirilir; bu da büyüyen elektronik çöp sorununu ağırlaştırır."
+    ]
+   ],
+   "targets": [
+    [
+     "cumbersome",
+     "cumbersome"
+    ],
+    [
+     "eventually",
+     "eventually"
+    ],
+    [
+     "invention",
+     "invention"
+    ],
+    [
+     "feature",
+     "features"
+    ],
+    [
+     "innovative",
+     "innovative"
+    ],
+    [
+     "sophisticated",
+     "sophisticated"
+    ],
+    [
+     "utilise",
+     "utilised"
+    ],
+    [
+     "capability",
+     "capability"
+    ],
+    [
+     "obsolete",
+     "obsolete"
+    ],
+    [
+     "supersede",
+     "superseded"
+    ],
+    [
+     "ubiquitous",
+     "ubiquitous"
+    ],
+    [
+     "unveil",
+     "unveil"
+    ],
+    [
+     "versatile",
+     "versatile"
+    ],
+    [
+     "breakthrough",
+     "breakthrough"
+    ],
+    [
+     "incompatible",
+     "incompatible"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how new technologies replace older ones and become common",
+      "why older equipment is more versatile than modern devices",
+      "how companies make sure that all software stays compatible",
+      "why smartphones have failed to replace cameras and maps",
+      "why sophisticated products appear only every few decades"
+     ],
+     "answer": 0,
+     "explanation": "Metin yeni teknolojilerin eskilerin yerini alıp nasıl yaygınlaştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a feature which is ubiquitous today ___.",
+     "options": [
+      "may once have been seen as a breakthrough",
+      "has never been included in a smartphone",
+      "is likely to be incompatible with software",
+      "was designed for cumbersome older machines",
+      "is always used fully before devices change"
+     ],
+     "answer": 0,
+     "explanation": "Bir zamanlar çığır açan özellikler kısa sürede her yerde bulunur hâle gelir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'cumbersome' in the passage is closest in meaning to ___.",
+     "options": [
+      "large and awkward to use",
+      "cheap and very reliable",
+      "light and easy to carry",
+      "modern and attractive",
+      "fast and efficient"
+     ],
+     "answer": 0,
+     "explanation": "'cumbersome' hantal, kullanışsız demektir.",
+     "word": "cumbersome"
+    }
+   ]
+  }
+ ]
+}

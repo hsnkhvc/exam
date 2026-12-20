@@ -50,9 +50,9 @@ Raporun 4. bölümündeki önerilerin hepsi uygulandı. Aşağıda yalnızca ön
 - **sag-p048:** "undergo" yazıldı. Yan etki cümlesi "side effects are easier to manage than in the past" oldu. **undertake**, **readily** ve **negligible** yalnızca bu paragrafa bağlıydı; negligible'ın bağlam sorusu da var. Bu yüzden üç kelime doğal kullanımlarla korundu: "researchers still undertake trials of new drugs", "control nausea readily" ve "side effects such as hair loss are rarely negligible".
 - **sag-p047 (isteğe bağlı):** Son cümle sadeleştirildi: "a pharmacist prepares the painkillers, some of which are given with a syringe, and good care in the subsequent days improves the outcome". **determine** ilk cümleye taşındı: "…a careful sequence of checks to determine whether it is safe to proceed."
 
-## Açık konu: YDS'de paragrafsız kelimeler
+## YDS'de paragrafsız kelimeler (kapandı)
 
-YDS'de 446 kelime hiçbir paragrafta geçmiyor. İş analizi YDS için bunu kabul ediyor; bu kelimeler örnek cümle ve iki kalıpla öğretiliyor. Sağlık'taki "bağlansın" kararı YDS için de alınırsa 20 kadar yeni paragraf ve 60 soru yazılır. Karar ürün sahibinde.
+YDS'de 446 kelime hiçbir paragrafta geçmiyordu. Ürün sahibi bunların da bağlanmasını istedi. Bunun için 30 yeni paragraf (yds-p041–p070) ve 90 anlama sorusu yazıldı. Artık 1.000 kelimenin her biri en az bir paragrafta hedef. Yeni kayıtlar `yds-parti-07.md` … `yds-parti-10.md` listelerinde onay bekliyor.
 
 ## Doğrulama
 

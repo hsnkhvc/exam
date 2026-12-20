@@ -1,0 +1,789 @@
+{
+ "section": "yds",
+ "batch": "10",
+ "words": [],
+ "paragraphs": [
+  {
+   "title": "Cooperation among animals",
+   "sentences": [
+    [
+     "Cooperation is a common trait in the animal world, although its forms are very distinct.",
+     "İş birliği hayvanlar âleminde yaygın bir özelliktir, ancak biçimleri birbirinden çok farklıdır."
+    ],
+    [
+     "In some species, a dominant individual controls the group, yet even it may reciprocate favours by sharing food with those who have groomed it.",
+     "Bazı türlerde baskın bir birey grubu yönetir, ama o bile kendisini tımar edenlerle yiyecek paylaşarak iyiliklere karşılık verebilir."
+    ],
+    [
+     "Some birds appear benevolent, feeding the young of others, but researchers suspect that such behaviour derives from the benefits of living in a group.",
+     "Bazı kuşlar başkalarının yavrularını besleyerek iyiliksever görünür, ama araştırmacılar bu davranışın grup hâlinde yaşamanın yararlarından kaynaklandığını düşünür."
+    ],
+    [
+     "Many acts that resemble kindness may be spontaneous, while others seem astute, as when an animal exploits the work of a neighbour.",
+     "İyiliğe benzeyen birçok davranış kendiliğinden olabilir, başkaları ise kurnazca görünür; örneğin bir hayvanın komşusunun emeğinden yararlanması gibi."
+    ],
+    [
+     "Experiments that elicit cooperation show that animals in identical situations may behave in an erratic way, and the occasional anomaly reminds scientists that no simple rule prevails.",
+     "İş birliğini ortaya çıkaran deneyler, aynı durumdaki hayvanların düzensiz davranabildiğini gösterir; ara sıra görülen bir anormallik de bilim insanlarına tek ve basit bir kuralın geçerli olmadığını hatırlatır."
+    ]
+   ],
+   "targets": [
+    [
+     "reciprocate",
+     "reciprocate"
+    ],
+    [
+     "distinct",
+     "distinct"
+    ],
+    [
+     "dominant",
+     "dominant"
+    ],
+    [
+     "identical",
+     "identical"
+    ],
+    [
+     "prevail",
+     "prevails"
+    ],
+    [
+     "resemble",
+     "resemble"
+    ],
+    [
+     "derive",
+     "derives"
+    ],
+    [
+     "exploit",
+     "exploits"
+    ],
+    [
+     "spontaneous",
+     "spontaneous"
+    ],
+    [
+     "trait",
+     "trait"
+    ],
+    [
+     "benevolent",
+     "benevolent"
+    ],
+    [
+     "elicit",
+     "elicit"
+    ],
+    [
+     "erratic",
+     "erratic"
+    ],
+    [
+     "anomaly",
+     "anomaly"
+    ],
+    [
+     "astute",
+     "astute"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the different forms of cooperation among animals and their causes",
+      "why dominant animals never share food with the rest of the group",
+      "how birds teach their young to feed the chicks of other birds",
+      "why all cooperation in animals follows one simple rule",
+      "how scientists train animals to behave in identical ways"
+     ],
+     "answer": 0,
+     "explanation": "Metin hayvanlardaki farklı iş birliği biçimlerini ve nedenlerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a bird that feeds another bird's young ___.",
+     "options": [
+      "may also gain something for itself",
+      "is acting against its own interests",
+      "is always the dominant bird in the group",
+      "has been trained to do so by scientists",
+      "is showing an anomaly in its species"
+     ],
+     "answer": 0,
+     "explanation": "Araştırmacılar bu davranışın grup hâlinde yaşamanın yararlarından kaynaklandığını düşünür."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'reciprocate' in the passage is closest in meaning to ___.",
+     "options": [
+      "return",
+      "refuse",
+      "steal",
+      "hide",
+      "forget"
+     ],
+     "answer": 0,
+     "explanation": "'reciprocate' karşılık vermek demektir.",
+     "word": "reciprocate"
+    }
+   ]
+  },
+  {
+   "title": "Fighting a widespread disease",
+   "sentences": [
+    [
+     "In some regions, a disease carried by mosquitoes is so widespread that almost every family has been affected.",
+     "Bazı bölgelerde sivrisineklerin taşıdığı bir hastalık öyle yaygındır ki neredeyse her aile ondan etkilenmiştir."
+    ],
+    [
+     "Where poverty is pervasive, the plight of patients is especially serious, and infection remains prevalent among children.",
+     "Yoksulluğun her yere yayıldığı yerlerde hastaların durumu özellikle ağırdır ve enfeksiyon çocuklar arasında yaygın kalır."
+    ],
+    [
+     "Crowded housing and poor drainage exacerbate the problem, while the proliferation of resistant insects makes old methods less effective.",
+     "Kalabalık konutlar ve kötü drenaj sorunu şiddetlendirir; dirençli böceklerin çoğalması da eski yöntemleri daha az etkili kılar."
+    ],
+    [
+     "To tackle the disease, health authorities implement a comprehensive programme that incorporates bed nets, spraying and early treatment.",
+     "Hastalığı ele almak için sağlık yetkilileri cibinlik, ilaçlama ve erken tedaviyi kapsayan kapsamlı bir program uygular."
+    ],
+    [
+     "Volunteers undertake home visits to ensure that every eligible family receives a net.",
+     "Gönüllüler, hak sahibi her ailenin bir cibinlik almasını sağlamak için ev ziyaretleri üstlenir."
+    ],
+    [
+     "When infections become rampant, the disease can inflict heavy costs on local economies, because sick adults cannot work.",
+     "Enfeksiyonlar kontrolsüz yayıldığında hastalık yerel ekonomilere ağır maliyetler yükleyebilir, çünkü hasta yetişkinler çalışamaz."
+    ]
+   ],
+   "targets": [
+    [
+     "rampant",
+     "rampant"
+    ],
+    [
+     "comprehensive",
+     "comprehensive"
+    ],
+    [
+     "eligible",
+     "eligible"
+    ],
+    [
+     "ensure",
+     "ensure"
+    ],
+    [
+     "pervasive",
+     "pervasive"
+    ],
+    [
+     "prevalent",
+     "prevalent"
+    ],
+    [
+     "tackle",
+     "tackle"
+    ],
+    [
+     "undertake",
+     "undertake"
+    ],
+    [
+     "widespread",
+     "widespread"
+    ],
+    [
+     "implement",
+     "implement"
+    ],
+    [
+     "incorporate",
+     "incorporates"
+    ],
+    [
+     "inflict",
+     "inflict"
+    ],
+    [
+     "plight",
+     "plight"
+    ],
+    [
+     "proliferation",
+     "proliferation"
+    ],
+    [
+     "exacerbate",
+     "exacerbate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how a widespread disease affects poor regions and how it is fought",
+      "why mosquitoes have stopped spreading disease in poor regions",
+      "how bed nets alone have removed the disease from every region",
+      "why sick adults are the main group affected by the disease",
+      "how crowded housing protects families from infection"
+     ],
+     "answer": 0,
+     "explanation": "Metin yaygın bir hastalığın yoksul bölgeleri nasıl etkilediğini ve onunla nasıl mücadele edildiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that using only one old method against the disease ___.",
+     "options": [
+      "would probably be less effective today",
+      "would be the most comprehensive approach",
+      "would stop insects from becoming resistant",
+      "is what health authorities recommend",
+      "would remove the need for volunteers"
+     ],
+     "answer": 0,
+     "explanation": "Dirençli böceklerin çoğalması eski yöntemleri daha az etkili kılar; bu yüzden kapsamlı bir program uygulanır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'rampant' in the passage is closest in meaning to ___.",
+     "options": [
+      "spreading out of control",
+      "slowly disappearing",
+      "carefully monitored",
+      "easily treated",
+      "limited to children"
+     ],
+     "answer": 0,
+     "explanation": "'rampant' kontrolsüz yayılan demektir.",
+     "word": "rampant"
+    }
+   ]
+  },
+  {
+   "title": "Racing up a mountain",
+   "sentences": [
+    [
+     "Professional cycling races attract a huge audience, especially when they climb into the mountains.",
+     "Profesyonel bisiklet yarışları, özellikle dağlara tırmandıklarında büyük bir izleyici kitlesi çeker."
+    ],
+    [
+     "On a steep gradient, riders must exert great effort, and a small mistake in pacing can be costly.",
+     "Dik bir eğimde sporcular büyük çaba harcamak zorundadır ve tempodaki küçük bir hata pahalıya patlayabilir."
+    ],
+    [
+     "Teams therefore undergo meticulous preparation: they study the intricate details of each climb and place great emphasis on nutrition.",
+     "Bu yüzden takımlar titiz bir hazırlıktan geçer: her tırmanışın karmaşık ayrıntılarını inceler ve beslenmeye büyük önem verirler."
+    ],
+    [
+     "Bicycles carry sensors that must be compatible with team computers, so coaches can reinforce good habits with accurate data, and strength training is used to complement long rides and bolster confidence.",
+     "Bisikletlerde takım bilgisayarlarıyla uyumlu olması gereken sensörler bulunur; böylece antrenörler iyi alışkanlıkları doğru verilerle pekiştirebilir; kuvvet antrenmanı da uzun sürüşleri tamamlamak ve özgüveni desteklemek için kullanılır."
+    ],
+    [
+     "The most compelling moments come when a rider exceeds expectations and surpasses a rival who seemed unbeatable, because even a thorough plan cannot guarantee victory.",
+     "En etkileyici anlar, bir sporcunun beklentileri aşıp yenilmez görünen bir rakibini geçtiği anlardır, çünkü en ayrıntılı plan bile zaferi garanti edemez."
+    ]
+   ],
+   "targets": [
+    [
+     "meticulous",
+     "meticulous"
+    ],
+    [
+     "exceed",
+     "exceeds"
+    ],
+    [
+     "thorough",
+     "thorough"
+    ],
+    [
+     "undergo",
+     "undergo"
+    ],
+    [
+     "audience",
+     "audience"
+    ],
+    [
+     "compatible",
+     "compatible"
+    ],
+    [
+     "complement",
+     "complement"
+    ],
+    [
+     "reinforce",
+     "reinforce"
+    ],
+    [
+     "surpass",
+     "surpasses"
+    ],
+    [
+     "bolster",
+     "bolster"
+    ],
+    [
+     "emphasis",
+     "emphasis"
+    ],
+    [
+     "exert",
+     "exert"
+    ],
+    [
+     "gradient",
+     "gradient"
+    ],
+    [
+     "compelling",
+     "compelling"
+    ],
+    [
+     "intricate",
+     "intricate"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how cyclists prepare for mountain races and why the outcome is uncertain",
+      "why mountain stages attract smaller audiences than flat races",
+      "how sensors have made human effort unnecessary in cycling",
+      "why nutrition is unimportant for riders in mountain races",
+      "how a single rider can win every race with a good plan"
+     ],
+     "answer": 0,
+     "explanation": "Metin bisikletçilerin dağ yarışlarına nasıl hazırlandığını ve sonucun neden belirsiz olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that careful preparation ___.",
+     "options": [
+      "improves a rider's chances but does not ensure a win",
+      "guarantees that the strongest team always wins",
+      "is less important than the size of the audience",
+      "makes long rides and strength training unnecessary",
+      "is used only by riders who seem unbeatable"
+     ],
+     "answer": 0,
+     "explanation": "En ayrıntılı plan bile zaferi garanti edemez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'meticulous' in the passage is closest in meaning to ___.",
+     "options": [
+      "very careful",
+      "very fast",
+      "very costly",
+      "very simple",
+      "very risky"
+     ],
+     "answer": 0,
+     "explanation": "'meticulous' titiz demektir.",
+     "word": "meticulous"
+    }
+   ]
+  },
+  {
+   "title": "Planning for the future of cities",
+   "sentences": [
+    [
+     "Planners try to anticipate how cities will change, but no one can foresee every development.",
+     "Planlamacılar kentlerin nasıl değişeceğini öngörmeye çalışır, ama kimse her gelişmeyi önceden göremez."
+    ],
+    [
+     "Current trends suggest that urban populations will grow, and many presume that this will generate more traffic.",
+     "Mevcut eğilimler kent nüfuslarının artacağını gösteriyor ve pek çok kişi bunun daha fazla trafik yaratacağını varsayıyor."
+    ],
+    [
+     "However, the magnitude of future changes depends on circumstances that are hard to predict.",
+     "Ancak gelecekteki değişimlerin büyüklüğü öngörülmesi zor koşullara bağlıdır."
+    ],
+    [
+     "A sudden crisis may prompt people to leave cities, and housing prices can plummet, rendering earlier forecasts useless.",
+     "Ani bir kriz insanları kentleri terk etmeye sevk edebilir, konut fiyatları da hızla düşerek önceki tahminleri işe yaramaz kılabilir."
+    ],
+    [
+     "When several events coincide, their effects become even harder to model.",
+     "Birkaç olay aynı zamana denk geldiğinde etkilerini modellemek daha da zorlaşır."
+    ],
+    [
+     "From a long-term perspective, the prospect of better public transport may outweigh the cost of building it, yet such benefits are easy to overlook.",
+     "Uzun vadeli bir bakış açısından, daha iyi bir toplu taşıma olasılığı onu yapmanın maliyetine ağır basabilir; yine de bu tür yararlar kolayca gözden kaçırılır."
+    ]
+   ],
+   "targets": [
+    [
+     "plummet",
+     "plummet"
+    ],
+    [
+     "anticipate",
+     "anticipate"
+    ],
+    [
+     "generate",
+     "generate"
+    ],
+    [
+     "magnitude",
+     "magnitude"
+    ],
+    [
+     "outweigh",
+     "outweigh"
+    ],
+    [
+     "overlook",
+     "overlook"
+    ],
+    [
+     "perspective",
+     "perspective"
+    ],
+    [
+     "presume",
+     "presume"
+    ],
+    [
+     "prompt",
+     "prompt"
+    ],
+    [
+     "prospect",
+     "prospect"
+    ],
+    [
+     "render",
+     "rendering"
+    ],
+    [
+     "trend",
+     "trends"
+    ],
+    [
+     "circumstance",
+     "circumstances"
+    ],
+    [
+     "coincide",
+     "coincide"
+    ],
+    [
+     "foresee",
+     "foresee"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the difficulty of predicting how cities will change",
+      "why urban populations are certain to fall in the future",
+      "how housing prices are fixed by city planners",
+      "why public transport always costs more than it saves",
+      "how planners have foreseen every recent development"
+     ],
+     "answer": 0,
+     "explanation": "Metin kentlerin nasıl değişeceğini öngörmenin zorluğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a forecast made before an unexpected crisis ___.",
+     "options": [
+      "may quickly become out of date",
+      "will become more accurate over time",
+      "already took the crisis into account",
+      "is not affected by housing prices",
+      "can never be useful to planners"
+     ],
+     "answer": 0,
+     "explanation": "Ani bir kriz önceki tahminleri işe yaramaz kılabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'plummet' in the passage is closest in meaning to ___.",
+     "options": [
+      "fall sharply",
+      "rise slowly",
+      "stay stable",
+      "change often",
+      "be fixed"
+     ],
+     "answer": 0,
+     "explanation": "'plummet' hızla düşmek demektir.",
+     "word": "plummet"
+    }
+   ]
+  },
+  {
+   "title": "Language and identity",
+   "sentences": [
+    [
+     "For many communities, language does more than represent ideas; it constitutes a central part of their identity.",
+     "Birçok topluluk için dil, fikirleri temsil etmekten fazlasını yapar; kimliklerinin merkezî bir parçasını oluşturur."
+    ],
+    [
+     "Minority groups may embrace their language to foster belonging and adhere to traditions with parallels in nearby cultures.",
+     "Azınlık grupları aidiyet duygusunu beslemek için dillerini benimseyebilir ve yakın kültürlerde benzerleri bulunan geleneklere bağlı kalabilir."
+    ],
+    [
+     "Older speakers lament that the young speak it poorly, and emigrants yearn for the sounds of home.",
+     "Yaşlı konuşucular gençlerin dili kötü konuştuğundan yakınır, göç edenler de evin seslerini özler."
+    ],
+    [
+     "In some states, a minority language enjoys only nominal recognition: it is official on paper, but the scope of its use is narrow.",
+     "Bazı devletlerde bir azınlık dili yalnızca göstermelik bir tanınırlığa sahiptir: kâğıt üzerinde resmîdir, ama kullanım alanı dardır."
+    ],
+    [
+     "Pride in the language may manifest itself in festivals and songs, while radical groups demand that the region become a separate political entity.",
+     "Dile duyulan gurur şenliklerde ve şarkılarda kendini gösterebilir; köklü değişim isteyen gruplar ise bölgenin ayrı bir siyasi varlık olmasını talep eder."
+    ],
+    [
+     "The borders of a language seldom correspond to those of a country, and a single nation may encompass many linguistic groups.",
+     "Bir dilin sınırları nadiren bir ülkenin sınırlarına karşılık gelir ve tek bir ulus birçok dil grubunu kapsayabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "nominal",
+     "nominal"
+    ],
+    [
+     "constitute",
+     "constitutes"
+    ],
+    [
+     "embrace",
+     "embrace"
+    ],
+    [
+     "encompass",
+     "encompass"
+    ],
+    [
+     "represent",
+     "represent"
+    ],
+    [
+     "foster",
+     "foster"
+    ],
+    [
+     "manifest",
+     "manifest"
+    ],
+    [
+     "radical",
+     "radical"
+    ],
+    [
+     "correspond",
+     "correspond"
+    ],
+    [
+     "parallel",
+     "parallels"
+    ],
+    [
+     "scope",
+     "scope"
+    ],
+    [
+     "yearn",
+     "yearn"
+    ],
+    [
+     "adhere",
+     "adhere"
+    ],
+    [
+     "entity",
+     "entity"
+    ],
+    [
+     "lament",
+     "lament"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the role of language in the identity of communities",
+      "why minority languages are always fully protected by law",
+      "how emigrants learn the languages of their new countries",
+      "why the borders of languages match the borders of states",
+      "how festivals are organised in neighbouring cultures"
+     ],
+     "answer": 0,
+     "explanation": "Metin dilin toplulukların kimliğindeki rolünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a language that is official only on paper ___.",
+     "options": [
+      "may still be little used in public life",
+      "is spoken by everyone in the country",
+      "has the same scope as the main language",
+      "is no longer part of anyone's identity",
+      "always leads to demands for independence"
+     ],
+     "answer": 0,
+     "explanation": "Göstermelik tanınan bir dil kâğıt üzerinde resmîdir, ama kullanım alanı dardır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'nominal' in the passage is closest in meaning to ___.",
+     "options": [
+      "existing in name only",
+      "widely respected",
+      "legally required",
+      "newly invented",
+      "carefully planned"
+     ],
+     "answer": 0,
+     "explanation": "'nominal' göstermelik, yalnızca adı olan demektir.",
+     "word": "nominal"
+    }
+   ]
+  },
+  {
+   "title": "Writing up a research project",
+   "sentences": [
+    [
+     "After researchers conceive an idea for a project, they must justify it in a proposal that they submit to a funding body.",
+     "Araştırmacılar bir proje fikri tasarladıktan sonra onu bir fon kuruluşuna sundukları öneride gerekçelendirmek zorundadır."
+    ],
+    [
+     "The study is then conducted according to a precise schedule, and the results are evaluated carefully.",
+     "Ardından çalışma kesin bir takvime göre yürütülür ve sonuçlar dikkatle değerlendirilir."
+    ],
+    [
+     "In the final report, authors should acknowledge the limitations of their work and avoid any deliberate attempt to exaggerate its importance.",
+     "Son raporda yazarlar çalışmalarının sınırlılıklarını kabul etmeli ve önemini abartmaya yönelik her türlü kasıtlı girişimden kaçınmalıdır."
+    ],
+    [
+     "A superficial analysis may lead to a hasty conclusion, whereas careful work can resolve earlier disagreements.",
+     "Yüzeysel bir çözümleme aceleci bir sonuca götürebilir; özenli bir çalışma ise önceki anlaşmazlıkları çözebilir."
+    ],
+    [
+     "Clear writing facilitates communication with other scientists, and reviewers look for tangible evidence that the findings are sound.",
+     "Açık bir yazım diğer bilim insanlarıyla iletişimi kolaylaştırır ve hakemler bulguların sağlam olduğuna dair somut kanıt arar."
+    ]
+   ],
+   "targets": [
+    [
+     "superficial",
+     "superficial"
+    ],
+    [
+     "conceive",
+     "conceive"
+    ],
+    [
+     "conduct",
+     "conducted"
+    ],
+    [
+     "deliberate",
+     "deliberate"
+    ],
+    [
+     "evaluate",
+     "evaluated"
+    ],
+    [
+     "exaggerate",
+     "exaggerate"
+    ],
+    [
+     "facilitate",
+     "facilitates"
+    ],
+    [
+     "justify",
+     "justify"
+    ],
+    [
+     "precise",
+     "precise"
+    ],
+    [
+     "resolve",
+     "resolve"
+    ],
+    [
+     "conclusion",
+     "conclusion"
+    ],
+    [
+     "acknowledge",
+     "acknowledge"
+    ],
+    [
+     "submit",
+     "submit"
+    ],
+    [
+     "tangible",
+     "tangible"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the steps of a research project from the proposal to the final report",
+      "why researchers should exaggerate the importance of their findings",
+      "how funding bodies conduct research on behalf of scientists",
+      "why reviewers prefer superficial analysis to careful work",
+      "how scientists avoid writing a final report at all"
+     ],
+     "answer": 0,
+     "explanation": "Metin bir araştırma projesinin öneriden son rapora kadar aşamalarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a report that hides the limitations of a study ___.",
+     "options": [
+      "goes against good research practice",
+      "is more likely to be accepted",
+      "contains more tangible evidence",
+      "has been evaluated more carefully",
+      "resolves earlier disagreements"
+     ],
+     "answer": 0,
+     "explanation": "Yazarların çalışmalarının sınırlılıklarını kabul etmesi gerekir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'superficial' in the passage is closest in meaning to ___.",
+     "options": [
+      "shallow",
+      "thorough",
+      "official",
+      "original",
+      "costly"
+     ],
+     "answer": 0,
+     "explanation": "'superficial' yüzeysel demektir.",
+     "word": "superficial"
+    }
+   ]
+  }
+ ]
+}
