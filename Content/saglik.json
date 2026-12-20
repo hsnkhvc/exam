@@ -294,8 +294,7 @@
         "tr": "Uykunun belleği etkilediğine dair artan kanıtlar var."
       },
       "synonyms": [
-        "proof",
-        "indication"
+        "proof"
       ],
       "paragraphs": [
         "sag-p001",
@@ -656,9 +655,7 @@
         "en": "Sleep helps the immune system fight infection.",
         "tr": "Uyku, bağışıklık sisteminin enfeksiyonla savaşmasına yardım eder."
       },
-      "synonyms": [
-        "resistant"
-      ],
+      "synonyms": [],
       "paragraphs": [
         "sag-p002",
         "sag-p004"
@@ -689,8 +686,7 @@
         "tr": "Yeni astım tedavisi yetişkin hastalarda denendi."
       },
       "synonyms": [
-        "therapy",
-        "cure"
+        "therapy"
       ],
       "paragraphs": [
         "sag-p002",
@@ -740,7 +736,8 @@
       "pos": "verb",
       "meanings": [
         "neden olmak",
-        "yol açmak"
+        "yol açmak",
+        "(isim) neden"
       ],
       "patterns": [
         {
@@ -748,8 +745,8 @@
           "tr": "...e zarar vermek"
         },
         {
-          "en": "be caused by",
-          "tr": "...den kaynaklanmak"
+          "en": "a common cause of",
+          "tr": "...yaygın bir nedeni"
         }
       ],
       "example": {
@@ -806,7 +803,8 @@
       "word": "patient",
       "pos": "noun",
       "meanings": [
-        "hasta"
+        "hasta",
+        "(sıfat) sabırlı"
       ],
       "patterns": [
         {
@@ -879,7 +877,7 @@
         },
         {
           "en": "suffer a stroke",
-          "tr": "felç geçirmek"
+          "tr": "inme geçirmek"
         }
       ],
       "example": {
@@ -1090,7 +1088,7 @@
       },
       "synonyms": [
         "evade",
-        "escape"
+        "keep away from"
       ],
       "paragraphs": [
         "sag-p005",
@@ -2470,7 +2468,8 @@
         "tr": "Bilim insanları hastalığa karşı bir aşı geliştirdi."
       },
       "synonyms": [
-        "immunisation"
+        "jab",
+        "inoculation"
       ],
       "paragraphs": [
         "sag-p004",
@@ -2657,9 +2656,7 @@
         "en": "Some foods may help reduce inflammation.",
         "tr": "Bazı besinler iltihabı azaltmaya yardımcı olabilir."
       },
-      "synonyms": [
-        "swelling"
-      ],
+      "synonyms": [],
       "paragraphs": [
         "sag-p007",
         "sag-p018"
@@ -2687,7 +2684,7 @@
       ],
       "example": {
         "en": "Red blood cells carry oxygen around the body.",
-        "tr": "Alyuvarlar oksijeni vücutta taşır."
+        "tr": "Alyuvarlar (kırmızı kan hücreleri) oksijeni vücutta taşır."
       },
       "synonyms": [],
       "paragraphs": [
@@ -2719,7 +2716,7 @@
         "tr": "Doktor ilacın günlük dozunu azalttı."
       },
       "synonyms": [
-        "quantity"
+        "dosage"
       ],
       "paragraphs": [
         "sag-p005",
@@ -2869,8 +2866,8 @@
           "tr": "virüs yaymak"
         },
         {
-          "en": "a virus infection",
-          "tr": "virüs enfeksiyonu"
+          "en": "catch a virus",
+          "tr": "virüs kapmak"
         }
       ],
       "example": {
@@ -3367,7 +3364,7 @@
         },
         {
           "en": "drug abuse",
-          "tr": "madde bağımlılığı, uyuşturucu kullanımı"
+          "tr": "madde kötüye kullanımı"
         }
       ],
       "example": {
@@ -3454,12 +3451,13 @@
       "word": "cure",
       "pos": "verb",
       "meanings": [
-        "tedavi edip iyileştirmek"
+        "iyileştirmek",
+        "şifa vermek"
       ],
       "patterns": [
         {
           "en": "cure a disease",
-          "tr": "bir hastalığı tedavi edip iyileştirmek"
+          "tr": "bir hastalığı iyileştirmek"
         },
         {
           "en": "be cured of",
@@ -3468,7 +3466,7 @@
       ],
       "example": {
         "en": "Antibiotics can cure most bacterial infections.",
-        "tr": "Antibiyotikler bakteriyel enfeksiyonların çoğunu tedavi edip iyileştirebilir."
+        "tr": "Antibiyotikler bakteriyel enfeksiyonların çoğunu iyileştirebilir."
       },
       "synonyms": [
         "remedy"
@@ -7184,9 +7182,7 @@
         "en": "Doctors measure pressure inside the eye to check for glaucoma.",
         "tr": "Doktorlar glokom kontrolü için göz içi basıncını ölçer."
       },
-      "synonyms": [
-        "stress"
-      ],
+      "synonyms": [],
       "paragraphs": [],
       "rank": 228,
       "approved": false
@@ -7214,9 +7210,7 @@
         "en": "Normal body temperature is about 37 degrees.",
         "tr": "Normal vücut ısısı yaklaşık 37 derecedir."
       },
-      "synonyms": [
-        "fever"
-      ],
+      "synonyms": [],
       "paragraphs": [],
       "rank": 229,
       "approved": false
@@ -7857,8 +7851,8 @@
         }
       ],
       "example": {
-        "en": "Water is vital for every cell in the body.",
-        "tr": "Su vücuttaki her hücre için hayatidir."
+        "en": "The heart and lungs are vital organs.",
+        "tr": "Kalp ve akciğerler hayati organlardır."
       },
       "synonyms": [
         "crucial",
@@ -9272,7 +9266,7 @@
         },
         {
           "en": "suffer a relapse",
-          "tr": "hastalığı yinelemek"
+          "tr": "(hastalık) nüksetmek"
         }
       ],
       "example": {
@@ -9583,9 +9577,7 @@
         "en": "Processed food often contains too much salt.",
         "tr": "İşlenmiş gıdalar çoğu zaman fazla tuz içerir."
       },
-      "synonyms": [
-        "nutrition"
-      ],
+      "synonyms": [],
       "paragraphs": [
         "sag-p023"
       ],
@@ -14014,7 +14006,7 @@
       ],
       "example": {
         "en": "The trial was deliberately designed to be fair.",
-        "tr": "Araştırma bilerek adil olacak şekilde tasarlandı."
+        "tr": "Araştırma bilinçli olarak adil olacak şekilde tasarlandı."
       },
       "synonyms": [
         "intentionally",
@@ -15831,8 +15823,7 @@
         "tr": "Düşük gelirli aileler çoğu zaman daha az taze gıda tüketir."
       },
       "synonyms": [
-        "earnings",
-        "salary"
+        "earnings"
       ],
       "paragraphs": [
         "sag-p040"
@@ -16734,11 +16725,9 @@
       ],
       "example": {
         "en": "Doctors are scarce in rural areas.",
-        "tr": "Kırsal bölgelerde doktor az."
+        "tr": "Kırsal bölgelerde doktor sayısı yetersizdir."
       },
-      "synonyms": [
-        "country"
-      ],
+      "synonyms": [],
       "paragraphs": [
         "sag-p040"
       ],
@@ -16767,9 +16756,7 @@
         "en": "Urban air pollution is a major health risk.",
         "tr": "Kentsel hava kirliliği önemli bir sağlık riskidir."
       },
-      "synonyms": [
-        "city"
-      ],
+      "synonyms": [],
       "paragraphs": [
         "sag-p040"
       ],
@@ -16924,7 +16911,7 @@
         },
         {
           "en": "discourage smoking",
-          "tr": "sigarayı caydırmak"
+          "tr": "sigara içmeyi caydırmak"
         }
       ],
       "example": {
@@ -17215,8 +17202,7 @@
         "tr": "Virüslü kişilerin çoğunda yalnızca hafif belirtiler görülür."
       },
       "synonyms": [
-        "slight",
-        "moderate"
+        "slight"
       ],
       "paragraphs": [
         "sag-p037"
@@ -17376,8 +17362,8 @@
         }
       ],
       "example": {
-        "en": "One glass of wine is equivalent to about 100 calories.",
-        "tr": "Bir kadeh şarap yaklaşık 100 kaloriye eşdeğerdir."
+        "en": "The two treatments have an equivalent effect on blood pressure.",
+        "tr": "İki tedavinin kan basıncı üzerinde eşdeğer etkisi vardır."
       },
       "synonyms": [
         "equal",
@@ -17986,8 +17972,8 @@
         }
       ],
       "example": {
-        "en": "In type 1 diabetes, the pancreas produces no insulin.",
-        "tr": "Tip 1 diyabette pankreas hiç insülin üretmez."
+        "en": "In type 1 diabetes, the pancreas produces little or no insulin.",
+        "tr": "Tip 1 diyabette pankreas çok az insülin üretir veya hiç üretmez."
       },
       "synonyms": [],
       "paragraphs": [
@@ -18003,7 +17989,7 @@
       "pos": "adjective",
       "meanings": [
         "diyabetik",
-        "şeker hastası"
+        "(isim) diyabet hastası"
       ],
       "patterns": [
         {
@@ -18218,7 +18204,7 @@
       "patterns": [
         {
           "en": "slipped disc",
-          "tr": "bel fıtığı"
+          "tr": "disk kayması, fıtık"
         },
         {
           "en": "disc problems",
@@ -18227,7 +18213,7 @@
       ],
       "example": {
         "en": "A slipped disc can press on a nerve.",
-        "tr": "Bel fıtığı bir sinire baskı yapabilir."
+        "tr": "Disk kayması bir sinire baskı yapabilir."
       },
       "synonyms": [],
       "paragraphs": [
@@ -22128,8 +22114,8 @@
       "title": "Managing diabetes day by day",
       "sentences": [
         {
-          "en": "In type 1 diabetes, the pancreas stops producing insulin, so patients must replace it by injection several times a day.",
-          "tr": "Tip 1 diyabette pankreas insülin üretmeyi bırakır; bu yüzden hastalar onu günde birkaç kez iğneyle yerine koymak zorundadır."
+          "en": "In type 1 diabetes, the pancreas produces little or no insulin, so patients must replace it by injection several times a day.",
+          "tr": "Tip 1 diyabette pankreas çok az insülin üretir ya da hiç üretmez; bu yüzden hastalar eksik insülini günde birkaç kez iğneyle yerine koymak zorundadır."
         },
         {
           "en": "They also monitor their glucose levels, often with a small needle that takes a drop of blood from a finger.",
