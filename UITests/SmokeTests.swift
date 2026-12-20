@@ -68,15 +68,12 @@ final class SmokeTests: XCTestCase {
         let sentence = app.descendants(matching: .any)["sentence-0"]
         if sentence.waitForExistence(timeout: 3) {
             sentence.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: 0.15)).tap()
-            if app.buttons["add-personal-word"].waitForExistence(timeout: 5) {
-                shot("05b-kelime-ekle")
-                tap(app.buttons["Kapat"], "Ekleme penceresini kapat")
-                let closed = NSPredicate(format: "exists == false")
-                expectation(for: closed, evaluatedWith: app.buttons["add-personal-word"])
-                waitForExpectations(timeout: 5)
-            } else {
-                print("Paragraftan kelime ekleme penceresi açılmadı (dokunuş kelimeye denk gelmemiş olabilir).")
-            }
+            XCTAssertTrue(app.buttons["add-personal-word"].waitForExistence(timeout: 5), "Paragraftan kelime ekleme penceresi")
+            shot("05b-kelime-ekle")
+            tap(app.buttons["Kapat"], "Ekleme penceresini kapat")
+            let closed = NSPredicate(format: "exists == false")
+            expectation(for: closed, evaluatedWith: app.buttons["add-personal-word"])
+            waitForExpectations(timeout: 5)
         }
         let chip = app.buttons["peek-evidence"]
         XCTAssertTrue(chip.waitForExistence(timeout: 5), "Kelime düğmesi")

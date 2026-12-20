@@ -204,21 +204,33 @@ struct AddWordSheet: View {
                 }
             }
             Section {
-                let alreadyAdded = model.personalWord(lemma: lemma) != nil
-                Button(saved ? "Eklendi" : alreadyAdded ? "Listende zaten var" : "Listeme ve tekrara ekle") {
-                    model.addPersonalWord(text: token.text, lemma: lemma.trimmingCharacters(in: .whitespaces),
-                                          meaning: meaning.trimmingCharacters(in: .whitespacesAndNewlines),
-                                          source: sentence == nil ? "fotograf" : "paragraf",
-                                          sentence: sentence)
-                    saved = true
-                    dismiss()
-                }
-                .disabled(lemma.trimmingCharacters(in: .whitespaces).isEmpty || saved || alreadyAdded)
-                .accessibilityIdentifier("add-personal-word")
+                Button(saved ? "Eklendi" : alreadyAdded ? "Listende zaten var" : "Listeme ve tekrara ekle", action: save)
+                    .disabled(!canSave)
+            }
+        }
+        .toolbar {
+            // Yarım yükseklikteki pencerede de kaydırmadan görünsün.
+            ToolbarItem(placement: .confirmationAction) {
+                Button(alreadyAdded ? "Listede" : "Ekle", action: save)
+                    .disabled(!canSave)
+                    .accessibilityIdentifier("add-personal-word")
             }
         }
         .navigationTitle(lemma)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var alreadyAdded: Bool { model.personalWord(lemma: lemma) != nil }
+    private var canSave: Bool { !lemma.trimmingCharacters(in: .whitespaces).isEmpty && !saved && !alreadyAdded }
+
+    private func save() {
+        guard canSave else { return }
+        model.addPersonalWord(text: token.text, lemma: lemma.trimmingCharacters(in: .whitespaces),
+                              meaning: meaning.trimmingCharacters(in: .whitespacesAndNewlines),
+                              source: sentence == nil ? "fotograf" : "paragraf",
+                              sentence: sentence)
+        saved = true
+        dismiss()
     }
 
     /// iOS 18: cihaz içi çeviri; iOS 17.4–17.x: Apple çeviri penceresi; daha eskisi: kullanıcı yazar (T-07).
