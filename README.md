@@ -72,7 +72,7 @@ Her bölüm dosyası `version`, `section`, `words`, `paragraphs`, `questions` al
 
 Seviye testi taslak soruları: `python3 tools/generate_level_questions.py` (onaylanmış soruları korur).
 
-Depodaki içerik: **YÖKDİL Sağlık** iki partisi tamam (200 kelime, 14 paragraf, 42 anlama sorusu); diğer üç bölümde tohum
+Depodaki içerik: **YÖKDİL Sağlık** dört partisi tamam (400 kelime, 28 paragraf, 84 anlama sorusu); diğer üç bölümde tohum
 içerik var (21–24 kelime, 2 paragraf). Her bölümde 20 seviye sorusu var. Hedef 2.800 kelime / 160 paragraf / 480 anlama / 80 seviye sorusudur
 ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 

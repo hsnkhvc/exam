@@ -1,0 +1,3388 @@
+{
+ "section": "saglik",
+ "batch": "04",
+ "words": [
+  {
+   "band": "temel",
+   "word": "eye",
+   "pos": "noun",
+   "meanings": [
+    "göz"
+   ],
+   "patterns": [
+    [
+     "eye test",
+     "göz muayenesi"
+    ],
+    [
+     "eye drops",
+     "göz damlası"
+    ]
+   ],
+   "example": [
+    "Regular eye tests can detect problems early.",
+    "Düzenli göz muayeneleri sorunları erken saptayabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "ear",
+   "pos": "noun",
+   "meanings": [
+    "kulak"
+   ],
+   "patterns": [
+    [
+     "ear infection",
+     "kulak enfeksiyonu"
+    ],
+    [
+     "inner ear",
+     "iç kulak"
+    ]
+   ],
+   "example": [
+    "Ear infections are common in young children.",
+    "Kulak enfeksiyonları küçük çocuklarda yaygındır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tooth",
+   "pos": "noun",
+   "meanings": [
+    "diş"
+   ],
+   "patterns": [
+    [
+     "tooth decay",
+     "diş çürüğü"
+    ],
+    [
+     "brush your teeth",
+     "dişlerini fırçalamak"
+    ]
+   ],
+   "example": [
+    "Brush your teeth twice a day to prevent tooth decay.",
+    "Diş çürüğünü önlemek için dişlerinizi günde iki kez fırçalayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "food",
+   "pos": "noun",
+   "meanings": [
+    "yiyecek",
+    "besin"
+   ],
+   "patterns": [
+    [
+     "processed food",
+     "işlenmiş gıda"
+    ],
+    [
+     "food poisoning",
+     "gıda zehirlenmesi"
+    ]
+   ],
+   "example": [
+    "Processed food often contains too much salt.",
+    "İşlenmiş gıdalar çoğu zaman fazla tuz içerir."
+   ],
+   "synonyms": [
+    "nutrition"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "fruit",
+   "pos": "noun",
+   "meanings": [
+    "meyve"
+   ],
+   "patterns": [
+    [
+     "fresh fruit",
+     "taze meyve"
+    ],
+    [
+     "fruit juice",
+     "meyve suyu"
+    ]
+   ],
+   "example": [
+    "Fresh fruit is a good source of vitamins.",
+    "Taze meyve iyi bir vitamin kaynağıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "vegetable",
+   "pos": "noun",
+   "meanings": [
+    "sebze"
+   ],
+   "patterns": [
+    [
+     "green vegetables",
+     "yeşil sebzeler"
+    ],
+    [
+     "fruit and vegetables",
+     "meyve ve sebzeler"
+    ]
+   ],
+   "example": [
+    "Green vegetables are rich in iron.",
+    "Yeşil sebzeler demir açısından zengindir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "salt",
+   "pos": "noun",
+   "meanings": [
+    "tuz"
+   ],
+   "patterns": [
+    [
+     "salt intake",
+     "tuz alımı"
+    ],
+    [
+     "reduce salt",
+     "tuzu azaltmak"
+    ]
+   ],
+   "example": [
+    "Reducing salt intake lowers blood pressure.",
+    "Tuz alımını azaltmak kan basıncını düşürür."
+   ],
+   "synonyms": [
+    "sodium"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "sugar",
+   "pos": "noun",
+   "meanings": [
+    "şeker"
+   ],
+   "patterns": [
+    [
+     "added sugar",
+     "ilave şeker"
+    ],
+    [
+     "blood sugar",
+     "kan şekeri"
+    ]
+   ],
+   "example": [
+    "Soft drinks contain large amounts of added sugar.",
+    "Gazlı içecekler büyük miktarda ilave şeker içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "fat",
+   "pos": "noun",
+   "meanings": [
+    "yağ"
+   ],
+   "patterns": [
+    [
+     "saturated fat",
+     "doymuş yağ"
+    ],
+    [
+     "body fat",
+     "vücut yağı"
+    ]
+   ],
+   "example": [
+    "Foods high in saturated fat raise cholesterol.",
+    "Doymuş yağ oranı yüksek besinler kolesterolü yükseltir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "meal",
+   "pos": "noun",
+   "meanings": [
+    "öğün",
+    "yemek"
+   ],
+   "patterns": [
+    [
+     "a balanced meal",
+     "dengeli bir öğün"
+    ],
+    [
+     "skip a meal",
+     "öğün atlamak"
+    ]
+   ],
+   "example": [
+    "Take the tablet with a meal.",
+    "Tableti yemekle birlikte alın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "cost",
+   "pos": "noun",
+   "meanings": [
+    "maliyet",
+    "bedel"
+   ],
+   "patterns": [
+    [
+     "the cost of treatment",
+     "tedavinin maliyeti"
+    ],
+    [
+     "at low cost",
+     "düşük maliyetle"
+    ]
+   ],
+   "example": [
+    "The cost of cancer drugs has risen sharply.",
+    "Kanser ilaçlarının maliyeti hızla arttı."
+   ],
+   "synonyms": [
+    "price",
+    "expense"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "family",
+   "pos": "noun",
+   "meanings": [
+    "aile"
+   ],
+   "patterns": [
+    [
+     "family history",
+     "aile öyküsü"
+    ],
+    [
+     "family doctor",
+     "aile hekimi"
+    ]
+   ],
+   "example": [
+    "A family history of heart disease increases your risk.",
+    "Ailede kalp hastalığı öyküsü riskinizi artırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "doctor",
+   "pos": "noun",
+   "meanings": [
+    "doktor",
+    "hekim"
+   ],
+   "patterns": [
+    [
+     "see a doctor",
+     "doktora görünmek"
+    ],
+    [
+     "family doctor",
+     "aile hekimi"
+    ]
+   ],
+   "example": [
+    "See a doctor if the pain gets worse.",
+    "Ağrı artarsa doktora görünün."
+   ],
+   "synonyms": [
+    "physician"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "sick",
+   "pos": "adjective",
+   "meanings": [
+    "hasta"
+   ],
+   "patterns": [
+    [
+     "feel sick",
+     "midesi bulanmak, kendini hasta hissetmek"
+    ],
+    [
+     "sick leave",
+     "hastalık izni"
+    ]
+   ],
+   "example": [
+    "She stayed at home because she felt sick.",
+    "Kendini hasta hissettiği için evde kaldı."
+   ],
+   "synonyms": [
+    "ill",
+    "unwell"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "die",
+   "pos": "verb",
+   "meanings": [
+    "ölmek"
+   ],
+   "patterns": [
+    [
+     "die of",
+     "...den ölmek"
+    ],
+    [
+     "die young",
+     "genç yaşta ölmek"
+    ]
+   ],
+   "example": [
+    "Thousands of people die of malaria every year.",
+    "Her yıl binlerce kişi sıtmadan ölüyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "birth",
+   "pos": "noun",
+   "meanings": [
+    "doğum"
+   ],
+   "patterns": [
+    [
+     "give birth",
+     "doğum yapmak"
+    ],
+    [
+     "at birth",
+     "doğumda"
+    ]
+   ],
+   "example": [
+    "The baby weighed three kilos at birth.",
+    "Bebek doğumda üç kilo geliyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "grow",
+   "pos": "verb",
+   "meanings": [
+    "büyümek",
+    "artmak"
+   ],
+   "patterns": [
+    [
+     "grow up",
+     "büyümek, yetişmek"
+    ],
+    [
+     "grow rapidly",
+     "hızla büyümek"
+    ]
+   ],
+   "example": [
+    "Children grow rapidly in their first year.",
+    "Çocuklar ilk yıllarında hızla büyür."
+   ],
+   "synonyms": [
+    "develop",
+    "increase"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "age",
+   "pos": "noun",
+   "meanings": [
+    "yaş"
+   ],
+   "patterns": [
+    [
+     "old age",
+     "yaşlılık"
+    ],
+    [
+     "at the age of",
+     "...yaşında"
+    ]
+   ],
+   "example": [
+    "The risk of dementia rises with age.",
+    "Demans riski yaşla birlikte artar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "poor",
+   "pos": "adjective",
+   "meanings": [
+    "yoksul",
+    "zayıf, kötü"
+   ],
+   "patterns": [
+    [
+     "poor diet",
+     "kötü beslenme"
+    ],
+    [
+     "poor countries",
+     "yoksul ülkeler"
+    ]
+   ],
+   "example": [
+    "A poor diet can lead to many health problems.",
+    "Kötü beslenme birçok sağlık sorununa yol açabilir."
+   ],
+   "synonyms": [
+    "inadequate"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "lose",
+   "pos": "verb",
+   "meanings": [
+    "kaybetmek"
+   ],
+   "patterns": [
+    [
+     "lose weight",
+     "kilo vermek"
+    ],
+    [
+     "lose your sight",
+     "görme yetisini kaybetmek"
+    ]
+   ],
+   "example": [
+    "Some patients lose their hair during treatment.",
+    "Bazı hastalar tedavi sırasında saçlarını kaybeder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "gain",
+   "pos": "verb",
+   "meanings": [
+    "kazanmak",
+    "almak (kilo)"
+   ],
+   "patterns": [
+    [
+     "gain weight",
+     "kilo almak"
+    ],
+    [
+     "gain access to",
+     "...e erişim kazanmak"
+    ]
+   ],
+   "example": [
+    "People who sleep too little tend to gain weight.",
+    "Çok az uyuyan kişiler kilo alma eğilimindedir."
+   ],
+   "synonyms": [
+    "put on",
+    "acquire"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "fit",
+   "pos": "adjective",
+   "meanings": [
+    "formda",
+    "zinde"
+   ],
+   "patterns": [
+    [
+     "keep fit",
+     "formda kalmak"
+    ],
+    [
+     "physically fit",
+     "fiziksel olarak zinde"
+    ]
+   ],
+   "example": [
+    "Walking every day helps you keep fit.",
+    "Her gün yürümek formda kalmanıza yardım eder."
+   ],
+   "synonyms": [
+    "healthy"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "quit",
+   "pos": "verb",
+   "meanings": [
+    "bırakmak"
+   ],
+   "patterns": [
+    [
+     "quit smoking",
+     "sigarayı bırakmak"
+    ],
+    [
+     "help someone quit",
+     "birinin bırakmasına yardım etmek"
+    ]
+   ],
+   "example": [
+    "It is never too late to quit smoking.",
+    "Sigarayı bırakmak için hiçbir zaman geç değildir."
+   ],
+   "synonyms": [
+    "stop",
+    "give up"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "cut",
+   "pos": "noun",
+   "meanings": [
+    "kesik",
+    "azaltma"
+   ],
+   "patterns": [
+    [
+     "a deep cut",
+     "derin bir kesik"
+    ],
+    [
+     "cuts in funding",
+     "ödenek kesintileri"
+    ]
+   ],
+   "example": [
+    "Clean the cut with water before covering it.",
+    "Kesiği kapatmadan önce suyla temizleyin."
+   ],
+   "synonyms": [
+    "wound"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "burn",
+   "pos": "noun",
+   "meanings": [
+    "yanık"
+   ],
+   "patterns": [
+    [
+     "a minor burn",
+     "küçük bir yanık"
+    ],
+    [
+     "severe burns",
+     "ağır yanıklar"
+    ]
+   ],
+   "example": [
+    "Cool a minor burn under running water.",
+    "Küçük bir yanığı akan suyun altında soğutun."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "rest",
+   "pos": "noun",
+   "meanings": [
+    "dinlenme",
+    "istirahat"
+   ],
+   "patterns": [
+    [
+     "get some rest",
+     "biraz dinlenmek"
+    ],
+    [
+     "bed rest",
+     "yatak istirahati"
+    ]
+   ],
+   "example": [
+    "The doctor advised two days of bed rest.",
+    "Doktor iki gün yatak istirahati önerdi."
+   ],
+   "synonyms": [
+    "relaxation"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "advice",
+   "pos": "noun",
+   "meanings": [
+    "tavsiye",
+    "öğüt"
+   ],
+   "patterns": [
+    [
+     "medical advice",
+     "tıbbi tavsiye"
+    ],
+    [
+     "follow advice",
+     "tavsiyeye uymak"
+    ]
+   ],
+   "example": [
+    "Always follow your doctor's advice.",
+    "Doktorunuzun tavsiyesine her zaman uyun."
+   ],
+   "synonyms": [
+    "guidance",
+    "recommendation"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "appointment",
+   "pos": "noun",
+   "meanings": [
+    "randevu"
+   ],
+   "patterns": [
+    [
+     "make an appointment",
+     "randevu almak"
+    ],
+    [
+     "miss an appointment",
+     "randevuyu kaçırmak"
+    ]
+   ],
+   "example": [
+    "I made an appointment with a dentist.",
+    "Bir diş hekiminden randevu aldım."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "hurt",
+   "pos": "verb",
+   "meanings": [
+    "acıtmak",
+    "incitmek"
+   ],
+   "patterns": [
+    [
+     "it hurts",
+     "acıyor"
+    ],
+    [
+     "hurt your back",
+     "belini incitmek"
+    ]
+   ],
+   "example": [
+    "My knee hurts when I climb stairs.",
+    "Merdiven çıkarken dizim acıyor."
+   ],
+   "synonyms": [
+    "ache",
+    "injure"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "fall",
+   "pos": "noun",
+   "meanings": [
+    "düşme"
+   ],
+   "patterns": [
+    [
+     "a bad fall",
+     "kötü bir düşme"
+    ],
+    [
+     "prevent falls",
+     "düşmeleri önlemek"
+    ]
+   ],
+   "example": [
+    "A fall can be very serious for an elderly person.",
+    "Düşme yaşlı biri için çok ciddi olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "drink",
+   "pos": "verb",
+   "meanings": [
+    "içmek"
+   ],
+   "patterns": [
+    [
+     "drink water",
+     "su içmek"
+    ],
+    [
+     "drink heavily",
+     "aşırı içki içmek"
+    ]
+   ],
+   "example": [
+    "Patients should drink plenty of fluids.",
+    "Hastalar bol sıvı içmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "clinic",
+   "pos": "noun",
+   "meanings": [
+    "klinik",
+    "poliklinik"
+   ],
+   "patterns": [
+    [
+     "a local clinic",
+     "semt polikliniği"
+    ],
+    [
+     "clinic visit",
+     "klinik ziyareti"
+    ]
+   ],
+   "example": [
+    "The clinic is open every day except Sunday.",
+    "Klinik pazar dışında her gün açıktır."
+   ],
+   "synonyms": [
+    "health centre"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "staff",
+   "pos": "noun",
+   "meanings": [
+    "personel",
+    "çalışanlar"
+   ],
+   "patterns": [
+    [
+     "medical staff",
+     "sağlık personeli"
+    ],
+    [
+     "staff shortage",
+     "personel eksikliği"
+    ]
+   ],
+   "example": [
+    "The hospital does not have enough staff at night.",
+    "Hastanenin gece yeterli personeli yok."
+   ],
+   "synonyms": [
+    "personnel",
+    "employees"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "access",
+   "pos": "noun",
+   "meanings": [
+    "erişim"
+   ],
+   "patterns": [
+    [
+     "access to",
+     "...e erişim"
+    ],
+    [
+     "have access to",
+     "...e erişimi olmak"
+    ]
+   ],
+   "example": [
+    "Millions of people still lack access to clean water.",
+    "Milyonlarca insan hâlâ temiz suya erişemiyor."
+   ],
+   "synonyms": [
+    "availability"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "demand",
+   "pos": "noun",
+   "meanings": [
+    "talep",
+    "istek"
+   ],
+   "patterns": [
+    [
+     "demand for",
+     "...e talep"
+    ],
+    [
+     "meet demand",
+     "talebi karşılamak"
+    ]
+   ],
+   "example": [
+    "Demand for health services rises every winter.",
+    "Sağlık hizmetlerine talep her kış artar."
+   ],
+   "synonyms": [
+    "need",
+    "request"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "provide",
+   "pos": "verb",
+   "meanings": [
+    "sağlamak"
+   ],
+   "patterns": [
+    [
+     "provide with",
+     "...ile donatmak, sağlamak"
+    ],
+    [
+     "provide care",
+     "bakım sağlamak"
+    ]
+   ],
+   "example": [
+    "Vegetables provide the body with fibre and vitamins.",
+    "Sebzeler vücuda lif ve vitamin sağlar."
+   ],
+   "synonyms": [
+    "supply",
+    "offer"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "implement",
+   "pos": "verb",
+   "meanings": [
+    "uygulamak",
+    "hayata geçirmek"
+   ],
+   "patterns": [
+    [
+     "implement a policy",
+     "bir politikayı uygulamak"
+    ],
+    [
+     "implement changes",
+     "değişiklikleri hayata geçirmek"
+    ]
+   ],
+   "example": [
+    "The government implemented a new screening programme.",
+    "Hükümet yeni bir tarama programını hayata geçirdi."
+   ],
+   "synonyms": [
+    "carry out",
+    "execute"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "policy",
+   "pos": "noun",
+   "meanings": [
+    "politika"
+   ],
+   "patterns": [
+    [
+     "health policy",
+     "sağlık politikası"
+    ],
+    [
+     "public policy",
+     "kamu politikası"
+    ]
+   ],
+   "example": [
+    "Health policy should be based on evidence.",
+    "Sağlık politikası kanıta dayanmalıdır."
+   ],
+   "synonyms": [
+    "strategy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "resource",
+   "pos": "noun",
+   "meanings": [
+    "kaynak"
+   ],
+   "patterns": [
+    [
+     "limited resources",
+     "sınırlı kaynaklar"
+    ],
+    [
+     "allocate resources",
+     "kaynak ayırmak"
+    ]
+   ],
+   "example": [
+    "Hospitals must use limited resources efficiently.",
+    "Hastaneler sınırlı kaynakları verimli kullanmalıdır."
+   ],
+   "synonyms": [
+    "supply",
+    "asset"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "allocate",
+   "pos": "verb",
+   "meanings": [
+    "ayırmak",
+    "tahsis etmek"
+   ],
+   "patterns": [
+    [
+     "allocate funds",
+     "fon ayırmak"
+    ],
+    [
+     "allocate to",
+     "...e tahsis etmek"
+    ]
+   ],
+   "example": [
+    "More money was allocated to mental health services.",
+    "Ruh sağlığı hizmetlerine daha fazla para ayrıldı."
+   ],
+   "synonyms": [
+    "assign",
+    "distribute"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "shortage",
+   "pos": "noun",
+   "meanings": [
+    "eksiklik",
+    "kıtlık"
+   ],
+   "patterns": [
+    [
+     "a shortage of",
+     "...sıkıntısı, eksikliği"
+    ],
+    [
+     "staff shortage",
+     "personel eksikliği"
+    ]
+   ],
+   "example": [
+    "There is a serious shortage of nurses in rural areas.",
+    "Kırsal bölgelerde ciddi bir hemşire eksikliği var."
+   ],
+   "synonyms": [
+    "lack",
+    "scarcity"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "burden",
+   "pos": "noun",
+   "meanings": [
+    "yük"
+   ],
+   "patterns": [
+    [
+     "a burden on",
+     "...üzerinde bir yük"
+    ],
+    [
+     "disease burden",
+     "hastalık yükü"
+    ]
+   ],
+   "example": [
+    "Chronic diseases place a heavy burden on health systems.",
+    "Kronik hastalıklar sağlık sistemlerine ağır bir yük getirir."
+   ],
+   "synonyms": [
+    "load",
+    "strain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sustain",
+   "pos": "verb",
+   "meanings": [
+    "sürdürmek",
+    "devam ettirmek"
+   ],
+   "patterns": [
+    [
+     "sustain an injury",
+     "yaralanmak"
+    ],
+    [
+     "sustain growth",
+     "büyümeyi sürdürmek"
+    ]
+   ],
+   "example": [
+    "It is difficult to sustain a healthy diet for many years.",
+    "Sağlıklı beslenmeyi yıllarca sürdürmek zordur."
+   ],
+   "synonyms": [
+    "maintain",
+    "continue"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "adopt",
+   "pos": "verb",
+   "meanings": [
+    "benimsemek",
+    "uygulamaya koymak"
+   ],
+   "patterns": [
+    [
+     "adopt a healthy lifestyle",
+     "sağlıklı bir yaşam tarzı benimsemek"
+    ],
+    [
+     "widely adopted",
+     "yaygın olarak benimsenmiş"
+    ]
+   ],
+   "example": [
+    "Many hospitals have adopted electronic records.",
+    "Birçok hastane elektronik kayıtları benimsedi."
+   ],
+   "synonyms": [
+    "embrace",
+    "take up"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "assume",
+   "pos": "verb",
+   "meanings": [
+    "varsaymak",
+    "üstlenmek"
+   ],
+   "patterns": [
+    [
+     "it is assumed that",
+     "...varsayılır"
+    ],
+    [
+     "assume responsibility",
+     "sorumluluk üstlenmek"
+    ]
+   ],
+   "example": [
+    "It is often assumed that older people cannot learn new skills.",
+    "Yaşlıların yeni beceriler öğrenemeyeceği sık sık varsayılır."
+   ],
+   "synonyms": [
+    "suppose",
+    "presume"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "derive",
+   "pos": "verb",
+   "meanings": [
+    "elde etmek",
+    "türemek"
+   ],
+   "patterns": [
+    [
+     "derive from",
+     "...den elde edilmek, türemek"
+    ],
+    [
+     "derive benefit from",
+     "...den yarar sağlamak"
+    ]
+   ],
+   "example": [
+    "Aspirin is derived from a substance found in willow trees.",
+    "Aspirin söğüt ağaçlarında bulunan bir maddeden elde edilir."
+   ],
+   "synonyms": [
+    "obtain",
+    "originate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "eventually",
+   "pos": "adverb",
+   "meanings": [
+    "sonunda",
+    "zamanla"
+   ],
+   "patterns": [
+    [
+     "eventually lead to",
+     "sonunda ...e yol açmak"
+    ],
+    [
+     "eventually recover",
+     "sonunda iyileşmek"
+    ]
+   ],
+   "example": [
+    "Untreated high blood pressure can eventually damage the kidneys.",
+    "Tedavi edilmeyen yüksek tansiyon sonunda böbreklere zarar verebilir."
+   ],
+   "synonyms": [
+    "finally",
+    "ultimately"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "extent",
+   "pos": "noun",
+   "meanings": [
+    "ölçü",
+    "kapsam"
+   ],
+   "patterns": [
+    [
+     "to some extent",
+     "bir dereceye kadar"
+    ],
+    [
+     "the extent of",
+     "...boyutu, kapsamı"
+    ]
+   ],
+   "example": [
+    "Doctors are still assessing the extent of the damage.",
+    "Doktorlar hasarın boyutunu hâlâ değerlendiriyor."
+   ],
+   "synonyms": [
+    "degree",
+    "scale"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "feasible",
+   "pos": "adjective",
+   "meanings": [
+    "uygulanabilir",
+    "yapılabilir"
+   ],
+   "patterns": [
+    [
+     "technically feasible",
+     "teknik olarak uygulanabilir"
+    ],
+    [
+     "a feasible option",
+     "uygulanabilir bir seçenek"
+    ]
+   ],
+   "example": [
+    "Home treatment is a feasible option for many patients.",
+    "Evde tedavi birçok hasta için uygulanabilir bir seçenektir."
+   ],
+   "synonyms": [
+    "practical",
+    "viable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fundamental",
+   "pos": "adjective",
+   "meanings": [
+    "temel",
+    "esaslı"
+   ],
+   "patterns": [
+    [
+     "a fundamental right",
+     "temel bir hak"
+    ],
+    [
+     "fundamental change",
+     "köklü değişiklik"
+    ]
+   ],
+   "example": [
+    "Access to health care is a fundamental right.",
+    "Sağlık hizmetine erişim temel bir haktır."
+   ],
+   "synonyms": [
+    "basic",
+    "essential"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "impact",
+   "pos": "noun",
+   "meanings": [
+    "etki"
+   ],
+   "patterns": [
+    [
+     "an impact on",
+     "...üzerinde etki"
+    ],
+    [
+     "a major impact",
+     "büyük bir etki"
+    ]
+   ],
+   "example": [
+    "Diet has a major impact on heart health.",
+    "Beslenmenin kalp sağlığı üzerinde büyük bir etkisi vardır."
+   ],
+   "synonyms": [
+    "effect",
+    "influence"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "likelihood",
+   "pos": "noun",
+   "meanings": [
+    "olasılık"
+   ],
+   "patterns": [
+    [
+     "the likelihood of",
+     "...olasılığı"
+    ],
+    [
+     "increase the likelihood",
+     "olasılığı artırmak"
+    ]
+   ],
+   "example": [
+    "Smoking increases the likelihood of lung cancer.",
+    "Sigara içmek akciğer kanseri olasılığını artırır."
+   ],
+   "synonyms": [
+    "probability",
+    "chance"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "modify",
+   "pos": "verb",
+   "meanings": [
+    "değiştirmek",
+    "uyarlamak"
+   ],
+   "patterns": [
+    [
+     "modify behaviour",
+     "davranışı değiştirmek"
+    ],
+    [
+     "genetically modified",
+     "genetiği değiştirilmiş"
+    ]
+   ],
+   "example": [
+    "Doctors may need to modify the dose for children.",
+    "Doktorların çocuklar için dozu uyarlaması gerekebilir."
+   ],
+   "synonyms": [
+    "adjust",
+    "alter"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "negligible",
+   "pos": "adjective",
+   "meanings": [
+    "önemsiz",
+    "ihmal edilebilir"
+   ],
+   "patterns": [
+    [
+     "a negligible risk",
+     "ihmal edilebilir bir risk"
+    ],
+    [
+     "negligible effect",
+     "önemsiz etki"
+    ]
+   ],
+   "example": [
+    "The risk of side effects is negligible.",
+    "Yan etki riski ihmal edilebilir düzeydedir."
+   ],
+   "synonyms": [
+    "insignificant",
+    "minor"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "notably",
+   "pos": "adverb",
+   "meanings": [
+    "özellikle",
+    "dikkat çekici biçimde"
+   ],
+   "patterns": [
+    [
+     "most notably",
+     "en başta, özellikle"
+    ],
+    [
+     "notably higher",
+     "dikkat çekici biçimde daha yüksek"
+    ]
+   ],
+   "example": [
+    "Some groups, notably pregnant women, need more iron.",
+    "Bazı gruplar, özellikle gebe kadınlar, daha fazla demire ihtiyaç duyar."
+   ],
+   "synonyms": [
+    "particularly",
+    "especially"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "perceive",
+   "pos": "verb",
+   "meanings": [
+    "algılamak",
+    "fark etmek"
+   ],
+   "patterns": [
+    [
+     "perceive as",
+     "...olarak algılamak"
+    ],
+    [
+     "perceive sound",
+     "sesi algılamak"
+    ]
+   ],
+   "example": [
+    "Older people may perceive high sounds less clearly.",
+    "Yaşlılar tiz sesleri daha az net algılayabilir."
+   ],
+   "synonyms": [
+    "notice",
+    "sense"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "proportion",
+   "pos": "noun",
+   "meanings": [
+    "oran",
+    "pay"
+   ],
+   "patterns": [
+    [
+     "a large proportion of",
+     "...büyük bir kısmı"
+    ],
+    [
+     "in proportion to",
+     "...ile orantılı olarak"
+    ]
+   ],
+   "example": [
+    "A large proportion of adults do not get enough exercise.",
+    "Yetişkinlerin büyük bir kısmı yeterince egzersiz yapmıyor."
+   ],
+   "synonyms": [
+    "percentage",
+    "share"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "rely",
+   "pos": "verb",
+   "meanings": [
+    "güvenmek",
+    "bağımlı olmak"
+   ],
+   "patterns": [
+    [
+     "rely on",
+     "...e güvenmek, bağlı olmak"
+    ],
+    [
+     "rely heavily on",
+     "büyük ölçüde ...e bağlı olmak"
+    ]
+   ],
+   "example": [
+    "Many patients rely on dialysis to stay alive.",
+    "Birçok hasta hayatta kalmak için diyalize bağlıdır."
+   ],
+   "synonyms": [
+    "depend"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reveal",
+   "pos": "verb",
+   "meanings": [
+    "ortaya koymak",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "reveal that",
+     "...olduğunu ortaya koymak"
+    ],
+    [
+     "reveal the cause",
+     "nedeni ortaya çıkarmak"
+    ]
+   ],
+   "example": [
+    "The scan revealed a small tumour.",
+    "Tarama küçük bir tümör olduğunu ortaya koydu."
+   ],
+   "synonyms": [
+    "show",
+    "disclose"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "shift",
+   "pos": "noun",
+   "meanings": [
+    "kayma",
+    "değişim"
+   ],
+   "patterns": [
+    [
+     "a shift towards",
+     "...e doğru kayma"
+    ],
+    [
+     "night shift",
+     "gece vardiyası"
+    ]
+   ],
+   "example": [
+    "There has been a shift towards treating patients at home.",
+    "Hastaları evde tedavi etmeye doğru bir kayma oldu."
+   ],
+   "synonyms": [
+    "change",
+    "move"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "tend",
+   "pos": "verb",
+   "meanings": [
+    "eğiliminde olmak"
+   ],
+   "patterns": [
+    [
+     "tend to",
+     "...eğiliminde olmak"
+    ],
+    [
+     "tend to be",
+     "genellikle ...olmak"
+    ]
+   ],
+   "example": [
+    "Women tend to live longer than men.",
+    "Kadınlar erkeklerden daha uzun yaşama eğilimindedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ultimately",
+   "pos": "adverb",
+   "meanings": [
+    "sonuçta",
+    "nihayetinde"
+   ],
+   "patterns": [
+    [
+     "ultimately lead to",
+     "nihayetinde ...e yol açmak"
+    ],
+    [
+     "ultimately responsible",
+     "nihai olarak sorumlu"
+    ]
+   ],
+   "example": [
+    "Poor sleep can ultimately lead to serious illness.",
+    "Kötü uyku nihayetinde ciddi hastalıklara yol açabilir."
+   ],
+   "synonyms": [
+    "eventually",
+    "finally"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "undertake",
+   "pos": "verb",
+   "meanings": [
+    "üstlenmek",
+    "girişmek"
+   ],
+   "patterns": [
+    [
+     "undertake research",
+     "araştırma yapmak"
+    ],
+    [
+     "undertake a task",
+     "bir görevi üstlenmek"
+    ]
+   ],
+   "example": [
+    "The team will undertake a study of 5,000 patients.",
+    "Ekip 5.000 hastayı kapsayan bir araştırma yapacak."
+   ],
+   "synonyms": [
+    "carry out",
+    "conduct"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "outweigh",
+   "pos": "verb",
+   "meanings": [
+    "ağır basmak"
+   ],
+   "patterns": [
+    [
+     "outweigh the risks",
+     "risklerden ağır basmak"
+    ],
+    [
+     "far outweigh",
+     "çok daha ağır basmak"
+    ]
+   ],
+   "example": [
+    "The benefits of the vaccine outweigh the risks.",
+    "Aşının yararları risklerinden ağır basar."
+   ],
+   "synonyms": [
+    "exceed"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "simultaneously",
+   "pos": "adverb",
+   "meanings": [
+    "aynı anda",
+    "eşzamanlı olarak"
+   ],
+   "patterns": [
+    [
+     "occur simultaneously",
+     "aynı anda olmak"
+    ],
+    [
+     "treated simultaneously",
+     "eşzamanlı tedavi edilmiş"
+    ]
+   ],
+   "example": [
+    "The two infections were treated simultaneously.",
+    "İki enfeksiyon aynı anda tedavi edildi."
+   ],
+   "synonyms": [
+    "at the same time",
+    "concurrently"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "constitute",
+   "pos": "verb",
+   "meanings": [
+    "oluşturmak",
+    "teşkil etmek"
+   ],
+   "patterns": [
+    [
+     "constitute a risk",
+     "risk oluşturmak"
+    ],
+    [
+     "constitute a large part of",
+     "...büyük bir kısmını oluşturmak"
+    ]
+   ],
+   "example": [
+    "Women constitute the majority of nurses.",
+    "Hemşirelerin çoğunluğunu kadınlar oluşturur."
+   ],
+   "synonyms": [
+    "form",
+    "make up"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "vitamin",
+   "pos": "noun",
+   "meanings": [
+    "vitamin"
+   ],
+   "patterns": [
+    [
+     "vitamin D",
+     "D vitamini"
+    ],
+    [
+     "vitamin supplements",
+     "vitamin takviyeleri"
+    ]
+   ],
+   "example": [
+    "Vitamin C helps the body absorb iron.",
+    "C vitamini vücudun demiri emmesine yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "deficiency",
+   "pos": "noun",
+   "meanings": [
+    "eksiklik",
+    "yetersizlik"
+   ],
+   "patterns": [
+    [
+     "iron deficiency",
+     "demir eksikliği"
+    ],
+    [
+     "vitamin deficiency",
+     "vitamin eksikliği"
+    ]
+   ],
+   "example": [
+    "Iron deficiency is the most common nutritional problem in the world.",
+    "Demir eksikliği dünyadaki en yaygın beslenme sorunudur."
+   ],
+   "synonyms": [
+    "shortage",
+    "lack"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "anaemia",
+   "pos": "noun",
+   "meanings": [
+    "kansızlık",
+    "anemi"
+   ],
+   "patterns": [
+    [
+     "iron-deficiency anaemia",
+     "demir eksikliği anemisi"
+    ],
+    [
+     "suffer from anaemia",
+     "kansızlığı olmak"
+    ]
+   ],
+   "example": [
+    "Anaemia can make people feel tired and weak.",
+    "Kansızlık insanların yorgun ve halsiz hissetmesine yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "iron",
+   "pos": "noun",
+   "meanings": [
+    "demir"
+   ],
+   "patterns": [
+    [
+     "iron tablets",
+     "demir hapları"
+    ],
+    [
+     "rich in iron",
+     "demirden zengin"
+    ]
+   ],
+   "example": [
+    "Red meat and spinach contain iron.",
+    "Kırmızı et ve ıspanak demir içerir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fibre",
+   "pos": "noun",
+   "meanings": [
+    "lif",
+    "posa"
+   ],
+   "patterns": [
+    [
+     "dietary fibre",
+     "diyet lifi"
+    ],
+    [
+     "high in fibre",
+     "lif oranı yüksek"
+    ]
+   ],
+   "example": [
+    "Whole grains are high in fibre.",
+    "Tam tahıllar lif açısından zengindir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "carbohydrate",
+   "pos": "noun",
+   "meanings": [
+    "karbonhidrat"
+   ],
+   "patterns": [
+    [
+     "complex carbohydrates",
+     "kompleks karbonhidratlar"
+    ],
+    [
+     "low-carbohydrate diet",
+     "düşük karbonhidratlı diyet"
+    ]
+   ],
+   "example": [
+    "Bread and rice are rich in carbohydrates.",
+    "Ekmek ve pirinç karbonhidrattan zengindir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "transplant",
+   "pos": "noun",
+   "meanings": [
+    "nakil"
+   ],
+   "patterns": [
+    [
+     "kidney transplant",
+     "böbrek nakli"
+    ],
+    [
+     "transplant surgery",
+     "nakil ameliyatı"
+    ]
+   ],
+   "example": [
+    "He is waiting for a kidney transplant.",
+    "Böbrek nakli bekliyor."
+   ],
+   "synonyms": [
+    "graft"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "donor",
+   "pos": "noun",
+   "meanings": [
+    "bağışçı",
+    "verici"
+   ],
+   "patterns": [
+    [
+     "organ donor",
+     "organ bağışçısı"
+    ],
+    [
+     "blood donor",
+     "kan bağışçısı"
+    ]
+   ],
+   "example": [
+    "The kidney came from a living donor.",
+    "Böbrek canlı bir vericiden geldi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "rejection",
+   "pos": "noun",
+   "meanings": [
+    "(organ) reddi",
+    "ret"
+   ],
+   "patterns": [
+    [
+     "organ rejection",
+     "organ reddi"
+    ],
+    [
+     "risk of rejection",
+     "ret riski"
+    ]
+   ],
+   "example": [
+    "Patients take drugs to prevent rejection of the new organ.",
+    "Hastalar yeni organın reddini önlemek için ilaç kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "dialysis",
+   "pos": "noun",
+   "meanings": [
+    "diyaliz"
+   ],
+   "patterns": [
+    [
+     "on dialysis",
+     "diyalize giren"
+    ],
+    [
+     "dialysis machine",
+     "diyaliz makinesi"
+    ]
+   ],
+   "example": [
+    "Patients on dialysis visit the hospital three times a week.",
+    "Diyaliz hastaları haftada üç kez hastaneye gider."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "renal",
+   "pos": "adjective",
+   "meanings": [
+    "böbrekle ilgili",
+    "renal"
+   ],
+   "patterns": [
+    [
+     "renal failure",
+     "böbrek yetmezliği"
+    ],
+    [
+     "renal function",
+     "böbrek işlevi"
+    ]
+   ],
+   "example": [
+    "Diabetes is a leading cause of renal failure.",
+    "Diyabet böbrek yetmezliğinin başlıca nedenlerinden biridir."
+   ],
+   "synonyms": [
+    "kidney"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "cataract",
+   "pos": "noun",
+   "meanings": [
+    "katarakt",
+    "perde"
+   ],
+   "patterns": [
+    [
+     "cataract surgery",
+     "katarakt ameliyatı"
+    ],
+    [
+     "develop a cataract",
+     "katarakt gelişmek"
+    ]
+   ],
+   "example": [
+    "Cataract surgery is quick and usually very successful.",
+    "Katarakt ameliyatı kısadır ve genellikle çok başarılıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "glaucoma",
+   "pos": "noun",
+   "meanings": [
+    "glokom",
+    "göz tansiyonu"
+   ],
+   "patterns": [
+    [
+     "treat glaucoma",
+     "glokomu tedavi etmek"
+    ],
+    [
+     "glaucoma screening",
+     "glokom taraması"
+    ]
+   ],
+   "example": [
+    "Glaucoma can cause blindness if it is not treated.",
+    "Glokom tedavi edilmezse körlüğe yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "retina",
+   "pos": "noun",
+   "meanings": [
+    "retina",
+    "ağ tabaka"
+   ],
+   "patterns": [
+    [
+     "damage to the retina",
+     "retina hasarı"
+    ],
+    [
+     "detached retina",
+     "retina dekolmanı"
+    ]
+   ],
+   "example": [
+    "Diabetes can damage the retina.",
+    "Diyabet retinaya zarar verebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "deafness",
+   "pos": "noun",
+   "meanings": [
+    "sağırlık",
+    "işitme kaybı"
+   ],
+   "patterns": [
+    [
+     "partial deafness",
+     "kısmi işitme kaybı"
+    ],
+    [
+     "cause deafness",
+     "sağırlığa yol açmak"
+    ]
+   ],
+   "example": [
+    "Loud music can cause permanent deafness.",
+    "Yüksek sesli müzik kalıcı işitme kaybına yol açabilir."
+   ],
+   "synonyms": [
+    "hearing loss"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "telemedicine",
+   "pos": "noun",
+   "meanings": [
+    "uzaktan sağlık hizmeti",
+    "tele-tıp"
+   ],
+   "patterns": [
+    [
+     "telemedicine services",
+     "uzaktan sağlık hizmetleri"
+    ],
+    [
+     "via telemedicine",
+     "uzaktan görüşmeyle"
+    ]
+   ],
+   "example": [
+    "Telemedicine allows patients to see a doctor from home.",
+    "Uzaktan sağlık hizmeti hastaların evden doktora görünmesini sağlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "epidemiology",
+   "pos": "noun",
+   "meanings": [
+    "epidemiyoloji"
+   ],
+   "patterns": [
+    [
+     "cancer epidemiology",
+     "kanser epidemiyolojisi"
+    ],
+    [
+     "in epidemiology",
+     "epidemiyolojide"
+    ]
+   ],
+   "example": [
+    "Epidemiology studies how diseases are distributed in a population.",
+    "Epidemiyoloji hastalıkların bir toplumda nasıl dağıldığını inceler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "longevity",
+   "pos": "noun",
+   "meanings": [
+    "uzun ömür"
+   ],
+   "patterns": [
+    [
+     "human longevity",
+     "insanın uzun ömürlülüğü"
+    ],
+    [
+     "increase longevity",
+     "ömrü uzatmak"
+    ]
+   ],
+   "example": [
+    "Diet and exercise both contribute to longevity.",
+    "Beslenme ve egzersizin her ikisi de uzun ömre katkıda bulunur."
+   ],
+   "synonyms": [
+    "long life"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "geriatric",
+   "pos": "adjective",
+   "meanings": [
+    "yaşlılık hekimliğiyle ilgili",
+    "geriatrik"
+   ],
+   "patterns": [
+    [
+     "geriatric care",
+     "yaşlı bakımı"
+    ],
+    [
+     "geriatric medicine",
+     "geriatri"
+    ]
+   ],
+   "example": [
+    "Geriatric care focuses on the needs of older patients.",
+    "Geriatrik bakım yaşlı hastaların ihtiyaçlarına odaklanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "paediatric",
+   "pos": "adjective",
+   "meanings": [
+    "çocuk hekimliğiyle ilgili",
+    "pediatrik"
+   ],
+   "patterns": [
+    [
+     "paediatric ward",
+     "çocuk servisi"
+    ],
+    [
+     "paediatric dose",
+     "çocuk dozu"
+    ]
+   ],
+   "example": [
+    "The child was treated in the paediatric ward.",
+    "Çocuk, çocuk servisinde tedavi edildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vaccination",
+   "pos": "noun",
+   "meanings": [
+    "aşılama"
+   ],
+   "patterns": [
+    [
+     "vaccination programme",
+     "aşılama programı"
+    ],
+    [
+     "vaccination rate",
+     "aşılama oranı"
+    ]
+   ],
+   "example": [
+    "Vaccination has saved millions of lives.",
+    "Aşılama milyonlarca hayat kurtardı."
+   ],
+   "synonyms": [
+    "immunisation"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "malnutrition",
+   "pos": "noun",
+   "meanings": [
+    "yetersiz beslenme"
+   ],
+   "patterns": [
+    [
+     "suffer from malnutrition",
+     "yetersiz beslenmekten muzdarip olmak"
+    ],
+    [
+     "child malnutrition",
+     "çocuklarda yetersiz beslenme"
+    ]
+   ],
+   "example": [
+    "Malnutrition weakens the immune system.",
+    "Yetersiz beslenme bağışıklık sistemini zayıflatır."
+   ],
+   "synonyms": [
+    "undernourishment"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "congenital",
+   "pos": "adjective",
+   "meanings": [
+    "doğuştan"
+   ],
+   "patterns": [
+    [
+     "congenital heart disease",
+     "doğuştan kalp hastalığı"
+    ],
+    [
+     "congenital defect",
+     "doğuştan kusur"
+    ]
+   ],
+   "example": [
+    "The baby was born with a congenital heart defect.",
+    "Bebek doğuştan bir kalp kusuruyla dünyaya geldi."
+   ],
+   "synonyms": [
+    "inborn"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hereditary",
+   "pos": "adjective",
+   "meanings": [
+    "kalıtsal"
+   ],
+   "patterns": [
+    [
+     "hereditary disease",
+     "kalıtsal hastalık"
+    ],
+    [
+     "hereditary factors",
+     "kalıtsal etkenler"
+    ]
+   ],
+   "example": [
+    "Some forms of breast cancer are hereditary.",
+    "Meme kanserinin bazı türleri kalıtsaldır."
+   ],
+   "synonyms": [
+    "inherited",
+    "genetic"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "sedentary",
+   "pos": "adjective",
+   "meanings": [
+    "hareketsiz",
+    "yerleşik"
+   ],
+   "patterns": [
+    [
+     "sedentary lifestyle",
+     "hareketsiz yaşam tarzı"
+    ],
+    [
+     "sedentary work",
+     "masa başı iş"
+    ]
+   ],
+   "example": [
+    "A sedentary lifestyle increases the risk of obesity.",
+    "Hareketsiz yaşam tarzı obezite riskini artırır."
+   ],
+   "synonyms": [
+    "inactive"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "hepatitis",
+   "pos": "noun",
+   "meanings": [
+    "hepatit",
+    "karaciğer iltihabı"
+   ],
+   "patterns": [
+    [
+     "hepatitis B",
+     "hepatit B"
+    ],
+    [
+     "viral hepatitis",
+     "viral hepatit"
+    ]
+   ],
+   "example": [
+    "Hepatitis B can be prevented by vaccination.",
+    "Hepatit B aşıyla önlenebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "sepsis",
+   "pos": "noun",
+   "meanings": [
+    "sepsis",
+    "kan zehirlenmesi"
+   ],
+   "patterns": [
+    [
+     "develop sepsis",
+     "sepsis gelişmek"
+    ],
+    [
+     "signs of sepsis",
+     "sepsis belirtileri"
+    ]
+   ],
+   "example": [
+    "Sepsis is a life-threatening reaction to infection.",
+    "Sepsis enfeksiyona karşı gelişen, hayatı tehdit eden bir tepkidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "surgeon",
+   "pos": "noun",
+   "meanings": [
+    "cerrah"
+   ],
+   "patterns": [
+    [
+     "heart surgeon",
+     "kalp cerrahı"
+    ],
+    [
+     "consultant surgeon",
+     "uzman cerrah"
+    ]
+   ],
+   "example": [
+    "The surgeon explained the risks of the operation.",
+    "Cerrah ameliyatın risklerini açıkladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "anaesthesia",
+   "pos": "noun",
+   "meanings": [
+    "anestezi",
+    "uyuşturma"
+   ],
+   "patterns": [
+    [
+     "general anaesthesia",
+     "genel anestezi"
+    ],
+    [
+     "local anaesthesia",
+     "lokal anestezi"
+    ]
+   ],
+   "example": [
+    "The operation was performed under general anaesthesia.",
+    "Ameliyat genel anestezi altında yapıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "outpatient",
+   "pos": "noun",
+   "meanings": [
+    "ayakta tedavi gören hasta"
+   ],
+   "patterns": [
+    [
+     "outpatient clinic",
+     "poliklinik"
+    ],
+    [
+     "treated as an outpatient",
+     "ayakta tedavi edilmek"
+    ]
+   ],
+   "example": [
+    "Most patients are treated as outpatients.",
+    "Hastaların çoğu ayakta tedavi edilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pharmacist",
+   "pos": "noun",
+   "meanings": [
+    "eczacı"
+   ],
+   "patterns": [
+    [
+     "ask your pharmacist",
+     "eczacınıza danışın"
+    ],
+    [
+     "local pharmacist",
+     "mahalle eczacısı"
+    ]
+   ],
+   "example": [
+    "Ask your pharmacist if you are unsure about the dose.",
+    "Dozdan emin değilseniz eczacınıza danışın."
+   ],
+   "synonyms": [
+    "chemist"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "dental",
+   "pos": "adjective",
+   "meanings": [
+    "dişle ilgili",
+    "dental"
+   ],
+   "patterns": [
+    [
+     "dental care",
+     "diş bakımı"
+    ],
+    [
+     "dental check-up",
+     "diş kontrolü"
+    ]
+   ],
+   "example": [
+    "Children should have a dental check-up every six months.",
+    "Çocuklar altı ayda bir diş kontrolünden geçmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "antiviral",
+   "pos": "adjective",
+   "meanings": [
+    "antiviral",
+    "virüse karşı"
+   ],
+   "patterns": [
+    [
+     "antiviral drugs",
+     "antiviral ilaçlar"
+    ],
+    [
+     "antiviral treatment",
+     "antiviral tedavi"
+    ]
+   ],
+   "example": [
+    "Antiviral drugs can shorten the illness.",
+    "Antiviral ilaçlar hastalığın süresini kısaltabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "decay",
+   "pos": "noun",
+   "meanings": [
+    "çürüme",
+    "bozulma"
+   ],
+   "patterns": [
+    [
+     "tooth decay",
+     "diş çürüğü"
+    ],
+    [
+     "cause decay",
+     "çürümeye yol açmak"
+    ]
+   ],
+   "example": [
+    "Sugary drinks are a major cause of tooth decay.",
+    "Şekerli içecekler diş çürüğünün başlıca nedenlerindendir."
+   ],
+   "synonyms": [
+    "rot",
+    "deterioration"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Hidden hunger: vitamin and mineral deficiency",
+   "sentences": [
+    [
+     "Even in rich countries, a surprising proportion of people do not get enough vitamins and minerals.",
+     "Zengin ülkelerde bile şaşırtıcı oranda insan yeterli vitamin ve mineral almıyor."
+    ],
+    [
+     "Iron deficiency is the most common example, and it is notably frequent among pregnant women and young children.",
+     "Demir eksikliği en yaygın örnektir ve özellikle gebe kadınlar ile küçük çocuklar arasında sık görülür."
+    ],
+    [
+     "It can lead to anaemia, a condition in which the blood cannot provide the tissues with enough oxygen.",
+     "Bu durum, kanın dokulara yeterli oksijen sağlayamadığı bir hastalık olan kansızlığa yol açabilir."
+    ],
+    [
+     "Such \"hidden hunger\" is not the same as malnutrition, because people may eat plenty of calories while consuming little fruit or few vegetables.",
+     "Bu tür \"gizli açlık\" yetersiz beslenmeyle aynı şey değildir, çünkü insanlar bol kalori alırken çok az meyve ya da sebze tüketiyor olabilir."
+    ],
+    [
+     "A poor diet therefore increases the likelihood of deficiency, and improving it is fundamental to prevention.",
+     "Bu nedenle kötü beslenme eksiklik olasılığını artırır ve beslenmeyi iyileştirmek önlemenin temelidir."
+    ]
+   ],
+   "targets": [
+    [
+     "proportion",
+     "proportion"
+    ],
+    [
+     "vitamin",
+     "vitamins"
+    ],
+    [
+     "iron",
+     "Iron"
+    ],
+    [
+     "deficiency",
+     "deficiency"
+    ],
+    [
+     "notably",
+     "notably"
+    ],
+    [
+     "anaemia",
+     "anaemia"
+    ],
+    [
+     "provide",
+     "provide"
+    ],
+    [
+     "oxygen",
+     "oxygen"
+    ],
+    [
+     "malnutrition",
+     "malnutrition"
+    ],
+    [
+     "fruit",
+     "fruit"
+    ],
+    [
+     "vegetable",
+     "vegetables"
+    ],
+    [
+     "poor",
+     "poor"
+    ],
+    [
+     "likelihood",
+     "likelihood"
+    ],
+    [
+     "fundamental",
+     "fundamental"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the problem of vitamin and mineral deficiency, even among people who eat enough calories",
+      "why rich countries have no nutritional problems",
+      "the treatment of anaemia with surgery",
+      "the benefits of eating more calories",
+      "why pregnant women should avoid vegetables"
+     ],
+     "answer": 0,
+     "explanation": "Metin yeterli kalori alan insanlarda bile görülen vitamin ve mineral eksikliğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a person who is not underweight ___.",
+     "options": [
+      "may still suffer from a vitamin or mineral deficiency",
+      "cannot develop anaemia",
+      "always eats enough fruit and vegetables",
+      "gets too much iron",
+      "does not need to improve their diet"
+     ],
+     "answer": 0,
+     "explanation": "\"Gizli açlık\"ta insanlar bol kalori alıp yine de vitamin eksikliği yaşayabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'notably' in the passage is closest in meaning to ___.",
+     "options": [
+      "especially",
+      "rarely",
+      "slowly",
+      "partly",
+      "recently"
+     ],
+     "answer": 0,
+     "explanation": "'notably frequent among pregnant women' özellikle gebe kadınlarda sık görüldüğünü anlatır.",
+     "word": "notably"
+    }
+   ]
+  },
+  {
+   "title": "Sugar, salt and the modern diet",
+   "sentences": [
+    [
+     "Modern food tends to contain far more sugar and salt than our bodies need.",
+     "Modern yiyecekler vücudumuzun ihtiyacından çok daha fazla şeker ve tuz içerme eğilimindedir."
+    ],
+    [
+     "Sweet drinks have a direct impact on dental health, because bacteria in the mouth turn sugar into acid that causes tooth decay.",
+     "Tatlı içecekler diş sağlığını doğrudan etkiler, çünkü ağızdaki bakteriler şekeri diş çürüğüne yol açan aside dönüştürür."
+    ],
+    [
+     "People who drink them every day also tend to gain weight more easily.",
+     "Bunları her gün içen kişiler ayrıca daha kolay kilo alma eğilimindedir."
+    ],
+    [
+     "Meals based on refined carbohydrates and fat, but low in fibre, leave us hungry again soon after eating.",
+     "Rafine karbonhidrat ve yağa dayanan, ancak lif oranı düşük öğünler yemekten kısa süre sonra yeniden acıkmamıza yol açar."
+    ],
+    [
+     "Too much salt, meanwhile, raises blood pressure and may eventually damage the heart and kidneys.",
+     "Fazla tuz ise kan basıncını yükseltir ve sonunda kalbe ve böbreklere zarar verebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "food",
+     "food"
+    ],
+    [
+     "tend",
+     "tends"
+    ],
+    [
+     "sugar",
+     "sugar"
+    ],
+    [
+     "salt",
+     "salt"
+    ],
+    [
+     "impact",
+     "impact"
+    ],
+    [
+     "dental",
+     "dental"
+    ],
+    [
+     "decay",
+     "decay"
+    ],
+    [
+     "drink",
+     "drink"
+    ],
+    [
+     "gain",
+     "gain"
+    ],
+    [
+     "meal",
+     "Meals"
+    ],
+    [
+     "carbohydrate",
+     "carbohydrates"
+    ],
+    [
+     "fat",
+     "fat"
+    ],
+    [
+     "fibre",
+     "fibre"
+    ],
+    [
+     "eventually",
+     "eventually"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly discusses ___.",
+     "options": [
+      "the health effects of too much sugar and salt in the modern diet",
+      "how to brush teeth correctly",
+      "why fibre causes weight gain",
+      "the history of salt production",
+      "the benefits of sweet drinks"
+     ],
+     "answer": 0,
+     "explanation": "Metin modern beslenmedeki fazla şeker ve tuzun sağlık üzerindeki etkilerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that meals high in fibre ___.",
+     "options": [
+      "keep people feeling full for longer",
+      "cause tooth decay",
+      "raise blood pressure",
+      "contain large amounts of salt",
+      "make people gain weight faster"
+     ],
+     "answer": 0,
+     "explanation": "Lif oranı düşük öğünler çabuk acıktırır; buradan lifli öğünlerin daha uzun tok tuttuğu çıkarılır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'eventually' in the passage is closest in meaning to ___.",
+     "options": [
+      "in the end",
+      "immediately",
+      "never",
+      "rarely",
+      "once"
+     ],
+     "answer": 0,
+     "explanation": "'may eventually damage the heart' sonunda, zamanla zarar verebileceğini anlatır.",
+     "word": "eventually"
+    }
+   ]
+  },
+  {
+   "title": "Kidney failure and the gift of a transplant",
+   "sentences": [
+    [
+     "When the kidneys stop working, waste products build up in the blood, and the patient may die without treatment.",
+     "Böbrekler çalışmayı bıraktığında atık maddeler kanda birikir ve hasta tedavi görmezse ölebilir."
+    ],
+    [
+     "Many people with renal failure rely on dialysis, a process that cleans the blood with a machine several times a week.",
+     "Böbrek yetmezliği olan birçok kişi, kanı haftada birkaç kez bir makineyle temizleyen diyalize bağlıdır."
+    ],
+    [
+     "A transplant offers a better quality of life, but there is a serious shortage of organs, and demand grows every year.",
+     "Nakil daha iyi bir yaşam kalitesi sunar, ancak ciddi bir organ eksikliği vardır ve talep her yıl artar."
+    ],
+    [
+     "A kidney can come from a deceased donor or from a living member of the patient's family.",
+     "Böbrek ölmüş bir bağışçıdan ya da hastanın ailesinden yaşayan bir kişiden gelebilir."
+    ],
+    [
+     "After the operation, patients must take medicine for life to prevent rejection; nevertheless, most surgeons agree that the benefits far outweigh the risks.",
+     "Ameliyattan sonra hastalar organ reddini önlemek için ömür boyu ilaç almalıdır; yine de cerrahların çoğu yararların risklerden çok daha ağır bastığı konusunda hemfikirdir."
+    ]
+   ],
+   "targets": [
+    [
+     "kidney",
+     "kidneys"
+    ],
+    [
+     "die",
+     "die"
+    ],
+    [
+     "renal",
+     "renal"
+    ],
+    [
+     "rely",
+     "rely"
+    ],
+    [
+     "dialysis",
+     "dialysis"
+    ],
+    [
+     "transplant",
+     "transplant"
+    ],
+    [
+     "shortage",
+     "shortage"
+    ],
+    [
+     "demand",
+     "demand"
+    ],
+    [
+     "grow",
+     "grows"
+    ],
+    [
+     "donor",
+     "donor"
+    ],
+    [
+     "family",
+     "family"
+    ],
+    [
+     "rejection",
+     "rejection"
+    ],
+    [
+     "surgeon",
+     "surgeons"
+    ],
+    [
+     "outweigh",
+     "outweigh"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Patients with kidney failure can be treated with dialysis or a transplant, but organs are scarce.",
+      "Dialysis is more effective than a kidney transplant.",
+      "Kidney transplants are always rejected by the body.",
+      "Only family members can donate kidneys.",
+      "The demand for kidney transplants is falling."
+     ],
+     "answer": 0,
+     "explanation": "Metin böbrek yetmezliğinin diyaliz ya da nakille tedavi edildiğini ve organ sıkıntısını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that patients on dialysis ___.",
+     "options": [
+      "have to spend a lot of time receiving treatment",
+      "never need a transplant",
+      "do not have renal failure",
+      "are cured after one session",
+      "take no medicine"
+     ],
+     "answer": 0,
+     "explanation": "Diyaliz haftada birkaç kez yapılır; yani hastalar tedaviye çok zaman ayırmak zorundadır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'outweigh' in the passage is closest in meaning to ___.",
+     "options": [
+      "are greater than",
+      "are equal to",
+      "are smaller than",
+      "depend on",
+      "replace"
+     ],
+     "answer": 0,
+     "explanation": "'the benefits far outweigh the risks' yararların risklerden çok daha büyük olduğunu anlatır.",
+     "word": "outweigh"
+    }
+   ]
+  },
+  {
+   "title": "Sight and hearing in older age",
+   "sentences": [
+    [
+     "As people age, many gradually lose some of their ability to see and hear.",
+     "İnsanlar yaşlandıkça birçoğu görme ve işitme yetisinin bir kısmını yavaş yavaş kaybeder."
+    ],
+    [
+     "In the eye, a cataract makes the lens cloudy, while glaucoma slowly damages the nerve that connects the retina to the brain.",
+     "Gözde katarakt merceği bulanıklaştırır; glokom ise retinayı beyne bağlayan siniri yavaş yavaş hasara uğratır."
+    ],
+    [
+     "In the ear, tiny hair cells die over time, so older adults perceive high sounds less clearly, and partial deafness is common.",
+     "Kulakta küçük tüy hücreleri zamanla ölür; bu yüzden yaşlılar tiz sesleri daha az net algılar ve kısmi işitme kaybı yaygındır."
+    ],
+    [
+     "These changes are often assumed to be a normal part of ageing, yet many can be treated.",
+     "Bu değişikliklerin yaşlanmanın olağan bir parçası olduğu sık sık varsayılır, ancak birçoğu tedavi edilebilir."
+    ],
+    [
+     "Geriatric specialists therefore advise older patients to make a regular appointment for eye and hearing tests.",
+     "Bu nedenle geriatri uzmanları yaşlı hastalara düzenli olarak göz ve işitme testi randevusu almalarını önerir."
+    ]
+   ],
+   "targets": [
+    [
+     "age",
+     "age"
+    ],
+    [
+     "lose",
+     "lose"
+    ],
+    [
+     "eye",
+     "eye"
+    ],
+    [
+     "cataract",
+     "cataract"
+    ],
+    [
+     "glaucoma",
+     "glaucoma"
+    ],
+    [
+     "retina",
+     "retina"
+    ],
+    [
+     "ear",
+     "ear"
+    ],
+    [
+     "perceive",
+     "perceive"
+    ],
+    [
+     "deafness",
+     "deafness"
+    ],
+    [
+     "assume",
+     "assumed"
+    ],
+    [
+     "geriatric",
+     "Geriatric"
+    ],
+    [
+     "appointment",
+     "appointment"
+    ],
+    [
+     "adult",
+     "adults"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "common problems with sight and hearing in older people, many of which can be treated",
+      "why young people lose their hearing",
+      "how the brain produces sound",
+      "the dangers of eye surgery",
+      "why older people should avoid tests"
+     ],
+     "answer": 0,
+     "explanation": "Metin yaşlılarda sık görülen görme ve işitme sorunlarını ve bunların tedavi edilebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that many older people ___.",
+     "options": [
+      "do not seek treatment because they think their problems are normal",
+      "refuse to have cataract surgery",
+      "hear high sounds better than low sounds",
+      "have no problems with their eyes",
+      "are treated by paediatric doctors"
+     ],
+     "answer": 0,
+     "explanation": "Bu değişikliklerin olağan olduğu varsayılır; bu yüzden birçok yaşlı tedavi aramayabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'perceive' in the passage is closest in meaning to ___.",
+     "options": [
+      "notice",
+      "produce",
+      "ignore",
+      "repeat",
+      "damage"
+     ],
+     "answer": 0,
+     "explanation": "'perceive high sounds less clearly' tiz sesleri daha az net fark etmek, algılamak demektir.",
+     "word": "perceive"
+    }
+   ]
+  },
+  {
+   "title": "Seeing the doctor from home",
+   "sentences": [
+    [
+     "Telemedicine allows patients to speak to a doctor by video instead of travelling to a clinic.",
+     "Uzaktan sağlık hizmeti, hastaların bir kliniğe gitmek yerine doktorla görüntülü konuşmasını sağlar."
+    ],
+    [
+     "During the pandemic, many health systems adopted it quickly, and it is now a feasible option for routine outpatient care.",
+     "Pandemi sırasında birçok sağlık sistemi bunu hızla benimsedi ve artık rutin ayakta tedavi için uygulanabilir bir seçenektir."
+    ],
+    [
+     "This shift has improved access for people in remote areas and reduced the cost of travel.",
+     "Bu değişim uzak bölgelerdeki insanların erişimini iyileştirdi ve yol masraflarını azalttı."
+    ],
+    [
+     "It also helps hospitals allocate their resources more efficiently, since staff can see more patients in less time.",
+     "Ayrıca hastanelerin kaynaklarını daha verimli kullanmasına yardım eder, çünkü personel daha kısa sürede daha çok hastaya bakabilir."
+    ],
+    [
+     "However, some examinations cannot be done remotely, and older patients may find the technology difficult to use.",
+     "Ancak bazı muayeneler uzaktan yapılamaz ve yaşlı hastalar teknolojiyi kullanmakta zorlanabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "telemedicine",
+     "Telemedicine"
+    ],
+    [
+     "doctor",
+     "doctor"
+    ],
+    [
+     "clinic",
+     "clinic"
+    ],
+    [
+     "pandemic",
+     "pandemic"
+    ],
+    [
+     "adopt",
+     "adopted"
+    ],
+    [
+     "feasible",
+     "feasible"
+    ],
+    [
+     "outpatient",
+     "outpatient"
+    ],
+    [
+     "shift",
+     "shift"
+    ],
+    [
+     "access",
+     "access"
+    ],
+    [
+     "cost",
+     "cost"
+    ],
+    [
+     "allocate",
+     "allocate"
+    ],
+    [
+     "resource",
+     "resources"
+    ],
+    [
+     "staff",
+     "staff"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly discusses ___.",
+     "options": [
+      "the advantages and limits of telemedicine",
+      "why clinics should be closed",
+      "how to build a hospital in a remote area",
+      "the history of the pandemic",
+      "why doctors dislike video calls"
+     ],
+     "answer": 0,
+     "explanation": "Metin uzaktan sağlık hizmetinin yararlarını ve sınırlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that telemedicine ___.",
+     "options": [
+      "cannot completely replace face-to-face visits",
+      "is only used by young doctors",
+      "increases the cost of travel",
+      "was rarely used during the pandemic",
+      "makes all examinations unnecessary"
+     ],
+     "answer": 0,
+     "explanation": "Bazı muayeneler uzaktan yapılamadığı için yüz yüze görüşmenin yerini tamamen tutamaz."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'feasible' in the passage is closest in meaning to ___.",
+     "options": [
+      "practical",
+      "expensive",
+      "dangerous",
+      "old-fashioned",
+      "illegal"
+     ],
+     "answer": 0,
+     "explanation": "'a feasible option' uygulanabilir, yapılabilir bir seçenek demektir.",
+     "word": "feasible"
+    }
+   ]
+  },
+  {
+   "title": "Living longer, living better",
+   "sentences": [
+    [
+     "Human longevity has increased dramatically over the last century, mainly because of vaccines, clean water and better nutrition.",
+     "İnsan ömrü son yüzyılda, özellikle aşılar, temiz su ve daha iyi beslenme sayesinde büyük ölçüde uzadı."
+    ],
+    [
+     "Epidemiology shows, however, that many older people spend their final years in poor health.",
+     "Ancak epidemiyoloji birçok yaşlının son yıllarını kötü sağlık içinde geçirdiğini gösteriyor."
+    ],
+    [
+     "Chronic diseases linked to a sedentary lifestyle place a growing burden on health systems.",
+     "Hareketsiz yaşam tarzıyla bağlantılı kronik hastalıklar sağlık sistemlerine giderek artan bir yük getiriyor."
+    ],
+    [
+     "To sustain public services, many governments have implemented policies that encourage people to stay fit and active.",
+     "Kamu hizmetlerini sürdürebilmek için birçok hükümet insanları zinde ve aktif kalmaya teşvik eden politikalar uyguladı."
+    ],
+    [
+     "The extent to which these policies work is still unclear, but the goal is ultimately to add healthy years to life, not just years.",
+     "Bu politikaların ne ölçüde işe yaradığı henüz belirsiz, ama nihai amaç hayata yalnızca yıl değil sağlıklı yıllar eklemektir."
+    ]
+   ],
+   "targets": [
+    [
+     "longevity",
+     "longevity"
+    ],
+    [
+     "vaccine",
+     "vaccines"
+    ],
+    [
+     "epidemiology",
+     "Epidemiology"
+    ],
+    [
+     "poor",
+     "poor"
+    ],
+    [
+     "sedentary",
+     "sedentary"
+    ],
+    [
+     "burden",
+     "burden"
+    ],
+    [
+     "sustain",
+     "sustain"
+    ],
+    [
+     "implement",
+     "implemented"
+    ],
+    [
+     "policy",
+     "policies"
+    ],
+    [
+     "fit",
+     "fit"
+    ],
+    [
+     "extent",
+     "extent"
+    ],
+    [
+     "ultimately",
+     "ultimately"
+    ],
+    [
+     "chronic",
+     "Chronic"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "People live longer than before, but the aim now is to make those extra years healthy.",
+      "Life expectancy has fallen over the last century.",
+      "Vaccines are the only reason for longer lives.",
+      "Governments do not care about older people.",
+      "A sedentary lifestyle increases longevity."
+     ],
+     "answer": 0,
+     "explanation": "Metin ömrün uzadığını, ancak artık amacın bu yılları sağlıklı geçirmek olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a more active population ___.",
+     "options": [
+      "could reduce the pressure on health systems",
+      "would need more hospitals",
+      "would live shorter lives",
+      "would not benefit from vaccines",
+      "would cause more chronic diseases"
+     ],
+     "answer": 0,
+     "explanation": "Kronik hastalıklar hareketsizlikle bağlantılı ve sisteme yük getiriyor; daha aktif bir toplum bu yükü azaltabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'sustain' in the passage is closest in meaning to ___.",
+     "options": [
+      "keep going",
+      "reduce",
+      "replace",
+      "criticise",
+      "close"
+     ],
+     "answer": 0,
+     "explanation": "'To sustain public services' kamu hizmetlerini sürdürmek demektir.",
+     "word": "sustain"
+    }
+   ]
+  },
+  {
+   "title": "Protecting children's health",
+   "sentences": [
+    [
+     "Some health problems are present from birth: congenital heart defects, for example, constitute the most common type of birth defect.",
+     "Bazı sağlık sorunları doğumdan itibaren vardır: örneğin doğuştan kalp kusurları en yaygın doğum kusuru türünü oluşturur."
+    ],
+    [
+     "Others are hereditary, and genetic tests can reveal them before symptoms appear.",
+     "Diğerleri kalıtsaldır ve genetik testler bunları belirtiler ortaya çıkmadan önce gösterebilir."
+    ],
+    [
+     "However, most childhood illnesses are caused by infections, which is why vaccination programmes are so important.",
+     "Ancak çocukluk hastalıklarının çoğu enfeksiyonlardan kaynaklanır; aşılama programlarının bu kadar önemli olmasının nedeni budur."
+    ],
+    [
+     "Vaccines against hepatitis B and measles, for instance, have greatly reduced the number of children who die young.",
+     "Örneğin hepatit B ve kızamık aşıları genç yaşta ölen çocukların sayısını büyük ölçüde azalttı."
+    ],
+    [
+     "Because children grow quickly, paediatric doctors must also modify the dose of every drug according to the child's weight.",
+     "Çocuklar hızlı büyüdüğü için çocuk doktorları her ilacın dozunu da çocuğun kilosuna göre ayarlamak zorundadır."
+    ]
+   ],
+   "targets": [
+    [
+     "birth",
+     "birth"
+    ],
+    [
+     "congenital",
+     "congenital"
+    ],
+    [
+     "constitute",
+     "constitute"
+    ],
+    [
+     "hereditary",
+     "hereditary"
+    ],
+    [
+     "genetic",
+     "genetic"
+    ],
+    [
+     "reveal",
+     "reveal"
+    ],
+    [
+     "vaccination",
+     "vaccination"
+    ],
+    [
+     "hepatitis",
+     "hepatitis"
+    ],
+    [
+     "die",
+     "die"
+    ],
+    [
+     "grow",
+     "grow"
+    ],
+    [
+     "paediatric",
+     "paediatric"
+    ],
+    [
+     "modify",
+     "modify"
+    ],
+    [
+     "dose",
+     "dose"
+    ],
+    [
+     "weight",
+     "weight"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage is mainly concerned with ___.",
+     "options": [
+      "different causes of illness in children and how doctors protect them",
+      "why all childhood diseases are hereditary",
+      "how adults should take medicine",
+      "the cost of genetic tests",
+      "why vaccines are no longer needed"
+     ],
+     "answer": 0,
+     "explanation": "Metin çocuklarda hastalık nedenlerini ve onları korumanın yollarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that giving a child an adult dose of a drug ___.",
+     "options": [
+      "could be harmful",
+      "is always recommended",
+      "prevents hereditary diseases",
+      "replaces vaccination",
+      "is necessary for fast growth"
+     ],
+     "answer": 0,
+     "explanation": "Çocuk doktorları dozu kiloya göre ayarlamak zorunda; yetişkin dozu çocuğa zararlı olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'modify' in the passage is closest in meaning to ___.",
+     "options": [
+      "adjust",
+      "ignore",
+      "double",
+      "remove",
+      "copy"
+     ],
+     "answer": 0,
+     "explanation": "'modify the dose' dozu ayarlamak, değiştirmek demektir.",
+     "word": "modify"
+    }
+   ]
+  }
+ ]
+}
