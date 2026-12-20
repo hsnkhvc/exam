@@ -12,7 +12,7 @@
           "locale" : "tr"
         }
       ],
-      "productID" : "com.example.akademikkelime.quarterly",
+      "productID" : "com.hkahveci.akademikkelime.quarterly",
       "referenceName" : "3 aylik paket",
       "type" : "NonRenewingSubscription"
     }
@@ -29,7 +29,7 @@
           "locale" : "tr"
         }
       ],
-      "productID" : "com.example.akademikkelime.lifetime",
+      "productID" : "com.hkahveci.akademikkelime.lifetime",
       "referenceName" : "Omur boyu",
       "type" : "NonConsumable"
     }

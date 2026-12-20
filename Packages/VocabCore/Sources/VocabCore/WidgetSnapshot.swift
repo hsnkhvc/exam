@@ -34,7 +34,7 @@ public struct WidgetSnapshot: Codable, Equatable, Sendable {
         self.wordOfDay = wordOfDay
     }
 
-    public static let appGroup = "group.com.example.akademikkelime"
+    public static let appGroup = "group.com.hkahveci.akademikkelime"
     public static let storageKey = "widgetSnapshot"
 
     /// Widget gece yarısından sonra eski özeti gösterirse tamamlanma sıfır sayılır.

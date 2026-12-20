@@ -78,6 +78,6 @@ ve henüz hiçbir kayıt kontrolcü onayından geçmemiştir.
 
 ## Yer tutucular (yayından önce değişmeli)
 
-- Paket kimliği `com.example.akademikkelime`, iCloud kapsayıcısı, App Group ve ürün kimlikleri (`StoreProductID`).
+- Paket kimliği `com.hkahveci.akademikkelime`, iCloud kapsayıcısı, App Group ve ürün kimlikleri (`StoreProductID`).
 - Hata bildirimi adresi (`ErrorReport.recipient`), gizlilik ve kullanım şartları adresleri (`LegalLinks`).
 - Uygulama adı ve simgesi (açık soru).

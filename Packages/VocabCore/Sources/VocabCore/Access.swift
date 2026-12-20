@@ -2,8 +2,8 @@ import Foundation
 
 /// Mağaza ürünleri (FR-18). Kimlikler App Store Connect'teki ürünlerle aynı olmalı.
 public enum StoreProductID {
-    public static let quarterly = "com.example.akademikkelime.quarterly"
-    public static let lifetime = "com.example.akademikkelime.lifetime"
+    public static let quarterly = "com.hkahveci.akademikkelime.quarterly"
+    public static let lifetime = "com.hkahveci.akademikkelime.lifetime"
     public static let all = [quarterly, lifetime]
 
     public static func title(_ id: String) -> String {

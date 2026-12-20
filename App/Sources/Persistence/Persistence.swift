@@ -3,7 +3,7 @@ import SwiftData
 import VocabCore
 
 enum Persistence {
-    static let cloudContainerID = "iCloud.com.example.akademikkelime"
+    static let cloudContainerID = "iCloud.com.hkahveci.akademikkelime"
 
     static let schema = Schema([
         WordProgress.self, PersonalWord.self, ParagraphProgress.self, UserSettings.self, SectionSettings.self,
