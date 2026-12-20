@@ -67,16 +67,29 @@ jobs:
           python3 - <<'PY'
           import os, time, jwt, urllib.request, urllib.error, json
           key = open(os.environ["RUNNER_TEMP"] + "/asc/AuthKey.p8").read()
-          now = int(time.time())
-          token = jwt.encode({"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": now + 600, "aud": "appstoreconnect-v1"},
-                             key, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"})
-          req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps?fields[apps]=bundleId,name",
-                                       headers={"Authorization": "Bearer " + token})
-          try:
-              data = json.load(urllib.request.urlopen(req))
-              print("Giriş başarılı. Uygulamalar:", [(a["attributes"]["name"], a["attributes"]["bundleId"]) for a in data["data"]])
-          except urllib.error.HTTPError as e:
-              print(f"::error::App Store Connect girişi başarısız (HTTP {e.code}): {e.read().decode()[:300]}")
+          def attempt(team):
+              now = int(time.time())
+              claims = {"iat": now, "exp": now + 600, "aud": "appstoreconnect-v1"}
+              if team: claims["iss"] = os.environ["ASC_ISSUER_ID"]
+              else: claims["sub"] = "user"
+              token = jwt.encode(claims, key, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"})
+              req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps?fields[apps]=bundleId,name",
+                                           headers={"Authorization": "Bearer " + token})
+              try:
+                  data = json.load(urllib.request.urlopen(req))
+                  return True, [(a["attributes"]["name"], a["attributes"]["bundleId"]) for a in data["data"]]
+              except urllib.error.HTTPError as e:
+                  body = json.loads(e.read().decode() or "{}")
+                  return False, f"HTTP {e.code} " + "; ".join(x.get("detail", "") for x in body.get("errors", []))
+          ok, info = attempt(True)
+          print("Ekip anahtarı (Team key) olarak:", "başarılı" if ok else info, info if ok else "")
+          if not ok:
+              ok2, info2 = attempt(False)
+              print("Kişisel anahtar (Individual key) olarak:", "başarılı" if ok2 else info2, info2 if ok2 else "")
+              if ok2:
+                  print("::error::Bu bir Individual key. xcodebuild ekip anahtarı (Team Keys, Admin) istiyor.")
+              else:
+                  print("::error::Anahtar reddedildi: .p8 dosyası bu Key ID'ye ait değil, Issuer ID yanlış ya da anahtar iptal edilmiş.")
               raise SystemExit(1)
           PY
       - name: Derleme numarası
