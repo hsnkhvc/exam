@@ -1,0 +1,3449 @@
+{
+ "section": "saglik",
+ "batch": "03",
+ "words": [
+  {
+   "band": "temel",
+   "word": "adult",
+   "pos": "noun",
+   "meanings": [
+    "yetişkin"
+   ],
+   "patterns": [
+    [
+     "young adults",
+     "genç yetişkinler"
+    ],
+    [
+     "adults over 65",
+     "65 yaş üstü yetişkinler"
+    ]
+   ],
+   "example": [
+    "Most adults need between seven and nine hours of sleep.",
+    "Çoğu yetişkinin yedi ile dokuz saat arası uykuya ihtiyacı vardır."
+   ],
+   "synonyms": [
+    "grown-up"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "elderly",
+   "pos": "adjective",
+   "meanings": [
+    "yaşlı"
+   ],
+   "patterns": [
+    [
+     "elderly people",
+     "yaşlı insanlar"
+    ],
+    [
+     "elderly patients",
+     "yaşlı hastalar"
+    ]
+   ],
+   "example": [
+    "Elderly people are more likely to fall at home.",
+    "Yaşlı insanların evde düşme olasılığı daha yüksektir."
+   ],
+   "synonyms": [
+    "aged",
+    "old"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "infant",
+   "pos": "noun",
+   "meanings": [
+    "bebek",
+    "süt çocuğu"
+   ],
+   "patterns": [
+    [
+     "newborn infants",
+     "yeni doğan bebekler"
+    ],
+    [
+     "infant mortality",
+     "bebek ölümleri"
+    ]
+   ],
+   "example": [
+    "Breast milk protects infants against many infections.",
+    "Anne sütü bebekleri birçok enfeksiyona karşı korur."
+   ],
+   "synonyms": [
+    "baby"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "stomach",
+   "pos": "noun",
+   "meanings": [
+    "mide"
+   ],
+   "patterns": [
+    [
+     "stomach ache",
+     "mide ağrısı"
+    ],
+    [
+     "on an empty stomach",
+     "aç karnına"
+    ]
+   ],
+   "example": [
+    "Take this tablet on an empty stomach.",
+    "Bu tableti aç karnına alın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "oxygen",
+   "pos": "noun",
+   "meanings": [
+    "oksijen"
+   ],
+   "patterns": [
+    [
+     "oxygen levels",
+     "oksijen düzeyleri"
+    ],
+    [
+     "lack of oxygen",
+     "oksijen yetersizliği"
+    ]
+   ],
+   "example": [
+    "The blood carries oxygen to every part of the body.",
+    "Kan, oksijeni vücudun her yerine taşır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "emergency",
+   "pos": "noun",
+   "meanings": [
+    "acil durum"
+   ],
+   "patterns": [
+    [
+     "in an emergency",
+     "acil bir durumda"
+    ],
+    [
+     "emergency department",
+     "acil servis"
+    ]
+   ],
+   "example": [
+    "He was taken to the emergency department after the accident.",
+    "Kazadan sonra acil servise götürüldü."
+   ],
+   "synonyms": [
+    "crisis"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "ambulance",
+   "pos": "noun",
+   "meanings": [
+    "ambulans"
+   ],
+   "patterns": [
+    [
+     "call an ambulance",
+     "ambulans çağırmak"
+    ],
+    [
+     "by ambulance",
+     "ambulansla"
+    ]
+   ],
+   "example": [
+    "The patient was taken to hospital by ambulance.",
+    "Hasta hastaneye ambulansla götürüldü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "medicine",
+   "pos": "noun",
+   "meanings": [
+    "ilaç",
+    "tıp"
+   ],
+   "patterns": [
+    [
+     "take medicine",
+     "ilaç almak"
+    ],
+    [
+     "modern medicine",
+     "modern tıp"
+    ]
+   ],
+   "example": [
+    "Keep all medicine out of the reach of children.",
+    "Bütün ilaçları çocukların erişemeyeceği yerde saklayın."
+   ],
+   "synonyms": [
+    "drug",
+    "medication"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "pill",
+   "pos": "noun",
+   "meanings": [
+    "hap",
+    "tablet"
+   ],
+   "patterns": [
+    [
+     "take a pill",
+     "hap almak"
+    ],
+    [
+     "sleeping pill",
+     "uyku hapı"
+    ]
+   ],
+   "example": [
+    "She takes a pill every morning for her blood pressure.",
+    "Tansiyonu için her sabah bir hap alıyor."
+   ],
+   "synonyms": [
+    "tablet"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "wound",
+   "pos": "noun",
+   "meanings": [
+    "yara"
+   ],
+   "patterns": [
+    [
+     "an open wound",
+     "açık yara"
+    ],
+    [
+     "clean a wound",
+     "yarayı temizlemek"
+    ]
+   ],
+   "example": [
+    "The nurse cleaned the wound and covered it.",
+    "Hemşire yarayı temizleyip üstünü kapattı."
+   ],
+   "synonyms": [
+    "injury",
+    "cut"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "bleed",
+   "pos": "verb",
+   "meanings": [
+    "kanamak"
+   ],
+   "patterns": [
+    [
+     "bleed heavily",
+     "çok kanamak"
+    ],
+    [
+     "stop bleeding",
+     "kanamayı durdurmak"
+    ]
+   ],
+   "example": [
+    "Press on the cut until it stops bleeding.",
+    "Kanama durana kadar kesiğin üstüne bastırın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "swallow",
+   "pos": "verb",
+   "meanings": [
+    "yutmak"
+   ],
+   "patterns": [
+    [
+     "difficulty swallowing",
+     "yutma güçlüğü"
+    ],
+    [
+     "swallow a tablet",
+     "tablet yutmak"
+    ]
+   ],
+   "example": [
+    "Some children find it hard to swallow tablets.",
+    "Bazı çocuklar tablet yutmakta zorlanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "chest",
+   "pos": "noun",
+   "meanings": [
+    "göğüs"
+   ],
+   "patterns": [
+    [
+     "chest pain",
+     "göğüs ağrısı"
+    ],
+    [
+     "chest X-ray",
+     "akciğer grafisi"
+    ]
+   ],
+   "example": [
+    "Chest pain can be a sign of a heart attack.",
+    "Göğüs ağrısı kalp krizinin belirtisi olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "throat",
+   "pos": "noun",
+   "meanings": [
+    "boğaz"
+   ],
+   "patterns": [
+    [
+     "sore throat",
+     "boğaz ağrısı"
+    ],
+    [
+     "throat infection",
+     "boğaz enfeksiyonu"
+    ]
+   ],
+   "example": [
+    "A sore throat is usually caused by a virus.",
+    "Boğaz ağrısına genellikle bir virüs yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tired",
+   "pos": "adjective",
+   "meanings": [
+    "yorgun"
+   ],
+   "patterns": [
+    [
+     "feel tired",
+     "yorgun hissetmek"
+    ],
+    [
+     "tired all the time",
+     "sürekli yorgun"
+    ]
+   ],
+   "example": [
+    "Patients with anaemia often feel tired.",
+    "Kansızlığı olan hastalar sık sık yorgun hisseder."
+   ],
+   "synonyms": [
+    "exhausted",
+    "weary"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "exercise",
+   "pos": "noun",
+   "meanings": [
+    "egzersiz",
+    "idman"
+   ],
+   "patterns": [
+    [
+     "regular exercise",
+     "düzenli egzersiz"
+    ],
+    [
+     "take exercise",
+     "egzersiz yapmak"
+    ]
+   ],
+   "example": [
+    "Regular exercise lowers the risk of heart disease.",
+    "Düzenli egzersiz kalp hastalığı riskini azaltır."
+   ],
+   "synonyms": [
+    "activity",
+    "training"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "strength",
+   "pos": "noun",
+   "meanings": [
+    "güç",
+    "kuvvet"
+   ],
+   "patterns": [
+    [
+     "muscle strength",
+     "kas gücü"
+    ],
+    [
+     "build strength",
+     "güç kazanmak"
+    ]
+   ],
+   "example": [
+    "Swimming builds strength without hurting the joints.",
+    "Yüzme eklemlere zarar vermeden güç kazandırır."
+   ],
+   "synonyms": [
+    "power"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "balance",
+   "pos": "noun",
+   "meanings": [
+    "denge"
+   ],
+   "patterns": [
+    [
+     "lose your balance",
+     "dengesini kaybetmek"
+    ],
+    [
+     "balance problems",
+     "denge sorunları"
+    ]
+   ],
+   "example": [
+    "Some drugs can affect your balance.",
+    "Bazı ilaçlar dengenizi etkileyebilir."
+   ],
+   "synonyms": [
+    "stability"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "clean",
+   "pos": "adjective",
+   "meanings": [
+    "temiz"
+   ],
+   "patterns": [
+    [
+     "clean water",
+     "temiz su"
+    ],
+    [
+     "keep something clean",
+     "bir şeyi temiz tutmak"
+    ]
+   ],
+   "example": [
+    "Access to clean water prevents many diseases.",
+    "Temiz suya erişim birçok hastalığı önler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "wash",
+   "pos": "verb",
+   "meanings": [
+    "yıkamak"
+   ],
+   "patterns": [
+    [
+     "wash your hands",
+     "ellerini yıkamak"
+    ],
+    [
+     "wash thoroughly",
+     "iyice yıkamak"
+    ]
+   ],
+   "example": [
+    "Wash your hands before preparing food.",
+    "Yemek hazırlamadan önce ellerinizi yıkayın."
+   ],
+   "synonyms": [
+    "clean"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "dirty",
+   "pos": "adjective",
+   "meanings": [
+    "kirli"
+   ],
+   "patterns": [
+    [
+     "dirty water",
+     "kirli su"
+    ],
+    [
+     "dirty hands",
+     "kirli eller"
+    ]
+   ],
+   "example": [
+    "Dirty water can spread cholera.",
+    "Kirli su koleranın yayılmasına yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "water",
+   "pos": "noun",
+   "meanings": [
+    "su"
+   ],
+   "patterns": [
+    [
+     "drinking water",
+     "içme suyu"
+    ],
+    [
+     "a glass of water",
+     "bir bardak su"
+    ]
+   ],
+   "example": [
+    "Drink plenty of water when you have a fever.",
+    "Ateşiniz olduğunda bol su için."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "safe",
+   "pos": "adjective",
+   "meanings": [
+    "güvenli"
+   ],
+   "patterns": [
+    [
+     "safe to use",
+     "kullanımı güvenli"
+    ],
+    [
+     "safe limits",
+     "güvenli sınırlar"
+    ]
+   ],
+   "example": [
+    "The vaccine is safe for pregnant women.",
+    "Aşı gebe kadınlar için güvenlidir."
+   ],
+   "synonyms": [
+    "harmless",
+    "secure"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "dangerous",
+   "pos": "adjective",
+   "meanings": [
+    "tehlikeli"
+   ],
+   "patterns": [
+    [
+     "dangerous to health",
+     "sağlık için tehlikeli"
+    ],
+    [
+     "potentially dangerous",
+     "tehlikeli olabilecek"
+    ]
+   ],
+   "example": [
+    "Mixing alcohol and painkillers can be dangerous.",
+    "Alkolü ve ağrı kesicileri birlikte almak tehlikeli olabilir."
+   ],
+   "synonyms": [
+    "hazardous",
+    "risky"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "protect",
+   "pos": "verb",
+   "meanings": [
+    "korumak"
+   ],
+   "patterns": [
+    [
+     "protect against",
+     "...e karşı korumak"
+    ],
+    [
+     "protect your skin",
+     "cildinizi korumak"
+    ]
+   ],
+   "example": [
+    "Sunscreen protects the skin against harmful rays.",
+    "Güneş kremi cildi zararlı ışınlara karşı korur."
+   ],
+   "synonyms": [
+    "shield",
+    "guard"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "damage",
+   "pos": "noun",
+   "meanings": [
+    "hasar",
+    "zarar"
+   ],
+   "patterns": [
+    [
+     "cause damage to",
+     "...e zarar vermek"
+    ],
+    [
+     "brain damage",
+     "beyin hasarı"
+    ]
+   ],
+   "example": [
+    "Smoking causes damage to the blood vessels.",
+    "Sigara kan damarlarına zarar verir."
+   ],
+   "synonyms": [
+    "harm",
+    "injury"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "spread",
+   "pos": "verb",
+   "meanings": [
+    "yayılmak",
+    "yaymak"
+   ],
+   "patterns": [
+    [
+     "spread to",
+     "...e yayılmak"
+    ],
+    [
+     "spread quickly",
+     "hızla yayılmak"
+    ]
+   ],
+   "example": [
+    "The infection spread to the other lung.",
+    "Enfeksiyon diğer akciğere yayıldı."
+   ],
+   "synonyms": [
+    "extend"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "pressure",
+   "pos": "noun",
+   "meanings": [
+    "basınç",
+    "baskı"
+   ],
+   "patterns": [
+    [
+     "blood pressure",
+     "kan basıncı"
+    ],
+    [
+     "under pressure",
+     "baskı altında"
+    ]
+   ],
+   "example": [
+    "Doctors measure pressure inside the eye to check for glaucoma.",
+    "Doktorlar glokom kontrolü için göz içi basıncını ölçer."
+   ],
+   "synonyms": [
+    "stress"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "temperature",
+   "pos": "noun",
+   "meanings": [
+    "sıcaklık",
+    "vücut ısısı"
+   ],
+   "patterns": [
+    [
+     "body temperature",
+     "vücut ısısı"
+    ],
+    [
+     "take someone's temperature",
+     "birinin ateşini ölçmek"
+    ]
+   ],
+   "example": [
+    "Normal body temperature is about 37 degrees.",
+    "Normal vücut ısısı yaklaşık 37 derecedir."
+   ],
+   "synonyms": [
+    "fever"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "visit",
+   "pos": "noun",
+   "meanings": [
+    "ziyaret",
+    "muayene"
+   ],
+   "patterns": [
+    [
+     "a visit to the doctor",
+     "doktora gitme, muayene"
+    ],
+    [
+     "home visit",
+     "ev ziyareti"
+    ]
+   ],
+   "example": [
+    "A visit to the doctor once a year is recommended.",
+    "Yılda bir kez doktora gidilmesi önerilir."
+   ],
+   "synonyms": [
+    "appointment"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "worry",
+   "pos": "noun",
+   "meanings": [
+    "endişe",
+    "kaygı"
+   ],
+   "patterns": [
+    [
+     "a cause for worry",
+     "endişe nedeni"
+    ],
+    [
+     "constant worry",
+     "sürekli kaygı"
+    ]
+   ],
+   "example": [
+    "Constant worry can affect your sleep.",
+    "Sürekli kaygı uykunuzu etkileyebilir."
+   ],
+   "synonyms": [
+    "concern",
+    "anxiety"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "feeling",
+   "pos": "noun",
+   "meanings": [
+    "duygu",
+    "his"
+   ],
+   "patterns": [
+    [
+     "a feeling of",
+     "...duygusu, hissi"
+    ],
+    [
+     "feelings of sadness",
+     "üzüntü duyguları"
+    ]
+   ],
+   "example": [
+    "Exercise can reduce feelings of sadness.",
+    "Egzersiz üzüntü duygularını azaltabilir."
+   ],
+   "synonyms": [
+    "emotion",
+    "sensation"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "daily",
+   "pos": "adjective",
+   "meanings": [
+    "günlük"
+   ],
+   "patterns": [
+    [
+     "daily life",
+     "günlük yaşam"
+    ],
+    [
+     "daily dose",
+     "günlük doz"
+    ]
+   ],
+   "example": [
+    "Pain can make daily life very difficult.",
+    "Ağrı günlük yaşamı çok zorlaştırabilir."
+   ],
+   "synonyms": [
+    "everyday"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "relieve",
+   "pos": "verb",
+   "meanings": [
+    "hafifletmek",
+    "gidermek"
+   ],
+   "patterns": [
+    [
+     "relieve pain",
+     "ağrıyı hafifletmek"
+    ],
+    [
+     "relieve symptoms",
+     "belirtileri gidermek"
+    ]
+   ],
+   "example": [
+    "Rest and ice can relieve the pain of a sprained ankle.",
+    "Dinlenme ve buz burkulan bir bileğin ağrısını hafifletebilir."
+   ],
+   "synonyms": [
+    "ease",
+    "soothe"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cope",
+   "pos": "verb",
+   "meanings": [
+    "başa çıkmak"
+   ],
+   "patterns": [
+    [
+     "cope with",
+     "...ile başa çıkmak"
+    ],
+    [
+     "learn to cope",
+     "başa çıkmayı öğrenmek"
+    ]
+   ],
+   "example": [
+    "Support groups help patients cope with cancer.",
+    "Destek grupları hastaların kanserle başa çıkmasına yardım eder."
+   ],
+   "synonyms": [
+    "manage",
+    "deal with"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "encounter",
+   "pos": "verb",
+   "meanings": [
+    "karşılaşmak"
+   ],
+   "patterns": [
+    [
+     "encounter a problem",
+     "bir sorunla karşılaşmak"
+    ],
+    [
+     "commonly encountered",
+     "sık karşılaşılan"
+    ]
+   ],
+   "example": [
+    "Doctors in rural areas encounter many cases of malaria.",
+    "Kırsal bölgelerdeki doktorlar birçok sıtma vakasıyla karşılaşır."
+   ],
+   "synonyms": [
+    "meet",
+    "face"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "undergo",
+   "pos": "verb",
+   "meanings": [
+    "geçirmek",
+    "(tedavi vb.) görmek"
+   ],
+   "patterns": [
+    [
+     "undergo surgery",
+     "ameliyat olmak"
+    ],
+    [
+     "undergo treatment",
+     "tedavi görmek"
+    ]
+   ],
+   "example": [
+    "She had to undergo surgery on her knee.",
+    "Dizinden ameliyat olması gerekti."
+   ],
+   "synonyms": [
+    "experience",
+    "go through"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "promote",
+   "pos": "verb",
+   "meanings": [
+    "desteklemek",
+    "teşvik etmek"
+   ],
+   "patterns": [
+    [
+     "promote health",
+     "sağlığı desteklemek"
+    ],
+    [
+     "promote healing",
+     "iyileşmeyi hızlandırmak"
+    ]
+   ],
+   "example": [
+    "A good diet can promote healing after surgery.",
+    "İyi beslenme ameliyattan sonra iyileşmeyi destekleyebilir."
+   ],
+   "synonyms": [
+    "encourage",
+    "foster"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inhibit",
+   "pos": "verb",
+   "meanings": [
+    "engellemek",
+    "baskılamak"
+   ],
+   "patterns": [
+    [
+     "inhibit the growth of",
+     "...büyümesini engellemek"
+    ],
+    [
+     "inhibit an enzyme",
+     "bir enzimi baskılamak"
+    ]
+   ],
+   "example": [
+    "This drug inhibits the growth of cancer cells.",
+    "Bu ilaç kanser hücrelerinin büyümesini engeller."
+   ],
+   "synonyms": [
+    "suppress",
+    "block"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "trigger",
+   "pos": "verb",
+   "meanings": [
+    "tetiklemek"
+   ],
+   "patterns": [
+    [
+     "trigger an attack",
+     "bir krizi tetiklemek"
+    ],
+    [
+     "trigger a reaction",
+     "bir tepkiyi tetiklemek"
+    ]
+   ],
+   "example": [
+    "Pollen can trigger an allergic reaction.",
+    "Polen alerjik bir tepkiyi tetikleyebilir."
+   ],
+   "synonyms": [
+    "cause",
+    "provoke"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vary",
+   "pos": "verb",
+   "meanings": [
+    "değişmek",
+    "farklılık göstermek"
+   ],
+   "patterns": [
+    [
+     "vary between",
+     "...arasında değişmek"
+    ],
+    [
+     "vary widely",
+     "büyük farklılık göstermek"
+    ]
+   ],
+   "example": [
+    "Symptoms vary from one patient to another.",
+    "Belirtiler hastadan hastaya değişir."
+   ],
+   "synonyms": [
+    "differ",
+    "range"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "substantial",
+   "pos": "adjective",
+   "meanings": [
+    "önemli",
+    "kayda değer, büyük"
+   ],
+   "patterns": [
+    [
+     "a substantial number of",
+     "kayda değer sayıda"
+    ],
+    [
+     "substantial evidence",
+     "önemli kanıt"
+    ]
+   ],
+   "example": [
+    "The new treatment led to a substantial improvement.",
+    "Yeni tedavi kayda değer bir iyileşme sağladı."
+   ],
+   "synonyms": [
+    "considerable",
+    "significant"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "aspect",
+   "pos": "noun",
+   "meanings": [
+    "yön",
+    "boyut"
+   ],
+   "patterns": [
+    [
+     "every aspect of",
+     "...her yönü"
+    ],
+    [
+     "an important aspect",
+     "önemli bir boyut"
+    ]
+   ],
+   "example": [
+    "Sleep affects every aspect of our health.",
+    "Uyku sağlığımızın her yönünü etkiler."
+   ],
+   "synonyms": [
+    "feature",
+    "dimension"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "decade",
+   "pos": "noun",
+   "meanings": [
+    "on yıl"
+   ],
+   "patterns": [
+    [
+     "over the past decade",
+     "son on yılda"
+    ],
+    [
+     "for decades",
+     "onlarca yıl boyunca"
+    ]
+   ],
+   "example": [
+    "Life expectancy has risen over the past decade.",
+    "Beklenen yaşam süresi son on yılda arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "frequent",
+   "pos": "adjective",
+   "meanings": [
+    "sık",
+    "sık görülen"
+   ],
+   "patterns": [
+    [
+     "frequent use",
+     "sık kullanım"
+    ],
+    [
+     "a frequent cause of",
+     "...sık görülen bir nedeni"
+    ]
+   ],
+   "example": [
+    "Frequent use of painkillers can damage the stomach.",
+    "Ağrı kesicilerin sık kullanımı mideye zarar verebilir."
+   ],
+   "synonyms": [
+    "regular",
+    "common"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hence",
+   "pos": "adverb",
+   "meanings": [
+    "bu yüzden",
+    "dolayısıyla"
+   ],
+   "patterns": [
+    [
+     "and hence",
+     "ve dolayısıyla"
+    ],
+    [
+     "hence the need for",
+     "...ihtiyacı da bu yüzden"
+    ]
+   ],
+   "example": [
+    "The virus changes every year; hence a new vaccine is needed.",
+    "Virüs her yıl değişir; bu yüzden yeni bir aşı gerekir."
+   ],
+   "synonyms": [
+    "therefore",
+    "thus"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "accumulate",
+   "pos": "verb",
+   "meanings": [
+    "birikmek",
+    "biriktirmek"
+   ],
+   "patterns": [
+    [
+     "accumulate in",
+     "...de birikmek"
+    ],
+    [
+     "accumulate over time",
+     "zamanla birikmek"
+    ]
+   ],
+   "example": [
+    "Fat can accumulate in the liver over time.",
+    "Yağ zamanla karaciğerde birikebilir."
+   ],
+   "synonyms": [
+    "build up",
+    "collect"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "expose",
+   "pos": "verb",
+   "meanings": [
+    "maruz bırakmak"
+   ],
+   "patterns": [
+    [
+     "be exposed to",
+     "...e maruz kalmak"
+    ],
+    [
+     "expose someone to risk",
+     "birini riske maruz bırakmak"
+    ]
+   ],
+   "example": [
+    "Workers were exposed to high levels of noise.",
+    "İşçiler yüksek düzeyde gürültüye maruz kaldı."
+   ],
+   "synonyms": [
+    "subject"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vital",
+   "pos": "adjective",
+   "meanings": [
+    "hayati",
+    "çok önemli"
+   ],
+   "patterns": [
+    [
+     "vital organs",
+     "hayati organlar"
+    ],
+    [
+     "vital for",
+     "...için hayati"
+    ]
+   ],
+   "example": [
+    "Water is vital for every cell in the body.",
+    "Su vücuttaki her hücre için hayatidir."
+   ],
+   "synonyms": [
+    "crucial",
+    "essential"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ensure",
+   "pos": "verb",
+   "meanings": [
+    "sağlamak",
+    "güvence altına almak"
+   ],
+   "patterns": [
+    [
+     "ensure that",
+     "...olmasını sağlamak"
+    ],
+    [
+     "ensure safety",
+     "güvenliği sağlamak"
+    ]
+   ],
+   "example": [
+    "Nurses ensure that patients take the correct dose.",
+    "Hemşireler hastaların doğru dozu almasını sağlar."
+   ],
+   "synonyms": [
+    "guarantee",
+    "secure"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "overall",
+   "pos": "adjective",
+   "meanings": [
+    "genel",
+    "bütüncül"
+   ],
+   "patterns": [
+    [
+     "overall health",
+     "genel sağlık"
+    ],
+    [
+     "overall survival",
+     "genel sağkalım"
+    ]
+   ],
+   "example": [
+    "Regular exercise improves overall health.",
+    "Düzenli egzersiz genel sağlığı iyileştirir."
+   ],
+   "synonyms": [
+    "general",
+    "total"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "contrast",
+   "pos": "noun",
+   "meanings": [
+    "karşıtlık",
+    "fark"
+   ],
+   "patterns": [
+    [
+     "in contrast to",
+     "...in aksine"
+    ],
+    [
+     "by contrast",
+     "buna karşılık"
+    ]
+   ],
+   "example": [
+    "In contrast to adults, children recover quickly from this infection.",
+    "Yetişkinlerin aksine çocuklar bu enfeksiyonu çabuk atlatır."
+   ],
+   "synonyms": [
+    "difference"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "although",
+   "pos": "conjunction",
+   "meanings": [
+    "...e rağmen",
+    "her ne kadar ...se de"
+   ],
+   "patterns": [
+    [
+     "although it is",
+     "...olmasına rağmen"
+    ],
+    [
+     "although rare",
+     "nadir olsa da"
+    ]
+   ],
+   "example": [
+    "Although the disease is rare, it can be fatal.",
+    "Hastalık nadir olsa da ölümcül olabilir."
+   ],
+   "synonyms": [
+    "though",
+    "even though"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "interact",
+   "pos": "verb",
+   "meanings": [
+    "etkileşmek"
+   ],
+   "patterns": [
+    [
+     "interact with",
+     "...ile etkileşmek"
+    ],
+    [
+     "drugs that interact",
+     "etkileşen ilaçlar"
+    ]
+   ],
+   "example": [
+    "Some herbal products interact with prescription drugs.",
+    "Bazı bitkisel ürünler reçeteli ilaçlarla etkileşir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "prolonged",
+   "pos": "adjective",
+   "meanings": [
+    "uzun süreli"
+   ],
+   "patterns": [
+    [
+     "prolonged use",
+     "uzun süreli kullanım"
+    ],
+    [
+     "prolonged exposure",
+     "uzun süreli maruz kalma"
+    ]
+   ],
+   "example": [
+    "Prolonged exposure to the sun increases the risk of skin cancer.",
+    "Güneşe uzun süre maruz kalmak cilt kanseri riskini artırır."
+   ],
+   "synonyms": [
+    "extended",
+    "lengthy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "diminish",
+   "pos": "verb",
+   "meanings": [
+    "azalmak",
+    "azaltmak"
+   ],
+   "patterns": [
+    [
+     "diminish the risk",
+     "riski azaltmak"
+    ],
+    [
+     "diminish with age",
+     "yaşla azalmak"
+    ]
+   ],
+   "example": [
+    "Hearing tends to diminish with age.",
+    "İşitme yaşla birlikte azalma eğilimindedir."
+   ],
+   "synonyms": [
+    "decrease",
+    "reduce"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "restore",
+   "pos": "verb",
+   "meanings": [
+    "eski haline getirmek",
+    "yeniden kazandırmak"
+   ],
+   "patterns": [
+    [
+     "restore function",
+     "işlevi geri kazandırmak"
+    ],
+    [
+     "restore balance",
+     "dengeyi yeniden sağlamak"
+    ]
+   ],
+   "example": [
+    "Physiotherapy can restore movement after a stroke.",
+    "Fizik tedavi inmeden sonra hareket yeteneğini geri kazandırabilir."
+   ],
+   "synonyms": [
+    "recover",
+    "renew"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "profound",
+   "pos": "adjective",
+   "meanings": [
+    "derin",
+    "çok büyük"
+   ],
+   "patterns": [
+    [
+     "a profound effect on",
+     "...üzerinde derin bir etki"
+    ],
+    [
+     "profound changes",
+     "köklü değişiklikler"
+    ]
+   ],
+   "example": [
+    "Losing a parent can have a profound effect on a child.",
+    "Bir ebeveyni kaybetmek çocuk üzerinde derin bir etki bırakabilir."
+   ],
+   "synonyms": [
+    "deep",
+    "intense"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "facilitate",
+   "pos": "verb",
+   "meanings": [
+    "kolaylaştırmak"
+   ],
+   "patterns": [
+    [
+     "facilitate recovery",
+     "iyileşmeyi kolaylaştırmak"
+    ],
+    [
+     "facilitate access to",
+     "...e erişimi kolaylaştırmak"
+    ]
+   ],
+   "example": [
+    "Online booking facilitates access to health services.",
+    "Çevrimiçi randevu sağlık hizmetlerine erişimi kolaylaştırır."
+   ],
+   "synonyms": [
+    "ease",
+    "assist"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "compromise",
+   "pos": "verb",
+   "meanings": [
+    "zayıflatmak",
+    "tehlikeye atmak"
+   ],
+   "patterns": [
+    [
+     "compromised immune system",
+     "zayıflamış bağışıklık sistemi"
+    ],
+    [
+     "compromise safety",
+     "güvenliği tehlikeye atmak"
+    ]
+   ],
+   "example": [
+    "Chemotherapy can compromise the immune system.",
+    "Kemoterapi bağışıklık sistemini zayıflatabilir."
+   ],
+   "synonyms": [
+    "weaken",
+    "undermine"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "detect",
+   "pos": "verb",
+   "meanings": [
+    "saptamak",
+    "tespit etmek"
+   ],
+   "patterns": [
+    [
+     "detect early",
+     "erken saptamak"
+    ],
+    [
+     "difficult to detect",
+     "saptaması zor"
+    ]
+   ],
+   "example": [
+    "Blood tests can detect the disease at an early stage.",
+    "Kan tahlilleri hastalığı erken bir evrede saptayabilir."
+   ],
+   "synonyms": [
+    "identify",
+    "discover"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "exceed",
+   "pos": "verb",
+   "meanings": [
+    "aşmak"
+   ],
+   "patterns": [
+    [
+     "exceed the limit",
+     "sınırı aşmak"
+    ],
+    [
+     "exceed the recommended dose",
+     "önerilen dozu aşmak"
+    ]
+   ],
+   "example": [
+    "Do not exceed the recommended dose.",
+    "Önerilen dozu aşmayın."
+   ],
+   "synonyms": [
+    "surpass"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "widespread",
+   "pos": "adjective",
+   "meanings": [
+    "yaygın"
+   ],
+   "patterns": [
+    [
+     "widespread use",
+     "yaygın kullanım"
+    ],
+    [
+     "widespread among",
+     "...arasında yaygın"
+    ]
+   ],
+   "example": [
+    "Vitamin D deficiency is widespread in northern countries.",
+    "D vitamini eksikliği kuzey ülkelerinde yaygındır."
+   ],
+   "synonyms": [
+    "common",
+    "prevalent"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mechanism",
+   "pos": "noun",
+   "meanings": [
+    "mekanizma",
+    "işleyiş"
+   ],
+   "patterns": [
+    [
+     "the mechanism of",
+     "...mekanizması"
+    ],
+    [
+     "defence mechanism",
+     "savunma mekanizması"
+    ]
+   ],
+   "example": [
+    "Scientists do not fully understand the mechanism of the disease.",
+    "Bilim insanları hastalığın mekanizmasını tam olarak anlamıyor."
+   ],
+   "synonyms": [
+    "process"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "component",
+   "pos": "noun",
+   "meanings": [
+    "bileşen",
+    "öğe"
+   ],
+   "patterns": [
+    [
+     "a key component of",
+     "...temel bir bileşeni"
+    ],
+    [
+     "main component",
+     "ana bileşen"
+    ]
+   ],
+   "example": [
+    "Exercise is a key component of a healthy lifestyle.",
+    "Egzersiz sağlıklı yaşam tarzının temel bir bileşenidir."
+   ],
+   "synonyms": [
+    "element",
+    "part"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "range",
+   "pos": "noun",
+   "meanings": [
+    "aralık",
+    "yelpaze"
+   ],
+   "patterns": [
+    [
+     "a range of",
+     "çeşitli, bir dizi"
+    ],
+    [
+     "normal range",
+     "normal aralık"
+    ]
+   ],
+   "example": [
+    "His blood sugar is within the normal range.",
+    "Kan şekeri normal aralıkta."
+   ],
+   "synonyms": [
+    "variety",
+    "scope"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "analgesic",
+   "pos": "noun",
+   "meanings": [
+    "ağrı kesici",
+    "analjezik"
+   ],
+   "patterns": [
+    [
+     "a mild analgesic",
+     "hafif bir ağrı kesici"
+    ],
+    [
+     "analgesic effect",
+     "ağrı kesici etki"
+    ]
+   ],
+   "example": [
+    "Paracetamol is a common analgesic.",
+    "Parasetamol yaygın bir ağrı kesicidir."
+   ],
+   "synonyms": [
+    "painkiller"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "opioid",
+   "pos": "noun",
+   "meanings": [
+    "opioid"
+   ],
+   "patterns": [
+    [
+     "opioid addiction",
+     "opioid bağımlılığı"
+    ],
+    [
+     "opioid painkillers",
+     "opioid ağrı kesiciler"
+    ]
+   ],
+   "example": [
+    "Opioids are prescribed for severe pain.",
+    "Opioidler şiddetli ağrı için reçete edilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "anxiety",
+   "pos": "noun",
+   "meanings": [
+    "kaygı",
+    "anksiyete"
+   ],
+   "patterns": [
+    [
+     "anxiety disorder",
+     "kaygı bozukluğu"
+    ],
+    [
+     "feelings of anxiety",
+     "kaygı duyguları"
+    ]
+   ],
+   "example": [
+    "Breathing exercises can reduce anxiety.",
+    "Nefes egzersizleri kaygıyı azaltabilir."
+   ],
+   "synonyms": [
+    "worry",
+    "unease"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "disorder",
+   "pos": "noun",
+   "meanings": [
+    "bozukluk",
+    "rahatsızlık"
+   ],
+   "patterns": [
+    [
+     "a sleep disorder",
+     "uyku bozukluğu"
+    ],
+    [
+     "eating disorder",
+     "yeme bozukluğu"
+    ]
+   ],
+   "example": [
+    "Depression is a common mental disorder.",
+    "Depresyon yaygın bir ruhsal bozukluktur."
+   ],
+   "synonyms": [
+    "condition",
+    "illness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "psychiatric",
+   "pos": "adjective",
+   "meanings": [
+    "psikiyatrik"
+   ],
+   "patterns": [
+    [
+     "psychiatric treatment",
+     "psikiyatrik tedavi"
+    ],
+    [
+     "psychiatric hospital",
+     "ruh sağlığı hastanesi"
+    ]
+   ],
+   "example": [
+    "He received psychiatric treatment for depression.",
+    "Depresyon için psikiyatrik tedavi gördü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "antidepressant",
+   "pos": "noun",
+   "meanings": [
+    "antidepresan"
+   ],
+   "patterns": [
+    [
+     "take antidepressants",
+     "antidepresan kullanmak"
+    ],
+    [
+     "antidepressant medication",
+     "antidepresan ilaç"
+    ]
+   ],
+   "example": [
+    "Antidepressants usually take a few weeks to work.",
+    "Antidepresanların etki göstermesi genellikle birkaç hafta sürer."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "osteoporosis",
+   "pos": "noun",
+   "meanings": [
+    "kemik erimesi",
+    "osteoporoz"
+   ],
+   "patterns": [
+    [
+     "risk of osteoporosis",
+     "kemik erimesi riski"
+    ],
+    [
+     "prevent osteoporosis",
+     "kemik erimesini önlemek"
+    ]
+   ],
+   "example": [
+    "Osteoporosis is more common in older women.",
+    "Kemik erimesi yaşlı kadınlarda daha yaygındır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fracture",
+   "pos": "noun",
+   "meanings": [
+    "kırık"
+   ],
+   "patterns": [
+    [
+     "hip fracture",
+     "kalça kırığı"
+    ],
+    [
+     "suffer a fracture",
+     "kırık geçirmek"
+    ]
+   ],
+   "example": [
+    "A hip fracture is a serious injury for elderly people.",
+    "Kalça kırığı yaşlılar için ciddi bir yaralanmadır."
+   ],
+   "synonyms": [
+    "break"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "calcium",
+   "pos": "noun",
+   "meanings": [
+    "kalsiyum"
+   ],
+   "patterns": [
+    [
+     "calcium intake",
+     "kalsiyum alımı"
+    ],
+    [
+     "rich in calcium",
+     "kalsiyumdan zengin"
+    ]
+   ],
+   "example": [
+    "Milk and cheese are rich in calcium.",
+    "Süt ve peynir kalsiyumdan zengindir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "joint",
+   "pos": "noun",
+   "meanings": [
+    "eklem"
+   ],
+   "patterns": [
+    [
+     "joint pain",
+     "eklem ağrısı"
+    ],
+    [
+     "knee joint",
+     "diz eklemi"
+    ]
+   ],
+   "example": [
+    "Swimming is good exercise for people with joint pain.",
+    "Yüzme eklem ağrısı olanlar için iyi bir egzersizdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "arthritis",
+   "pos": "noun",
+   "meanings": [
+    "artrit",
+    "eklem iltihabı"
+   ],
+   "patterns": [
+    [
+     "rheumatoid arthritis",
+     "romatoid artrit"
+    ],
+    [
+     "suffer from arthritis",
+     "artritten muzdarip olmak"
+    ]
+   ],
+   "example": [
+    "Arthritis causes stiffness in the hands.",
+    "Artrit ellerde tutukluğa neden olur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pollutant",
+   "pos": "noun",
+   "meanings": [
+    "kirletici"
+   ],
+   "patterns": [
+    [
+     "air pollutants",
+     "hava kirleticileri"
+    ],
+    [
+     "toxic pollutants",
+     "zehirli kirleticiler"
+    ]
+   ],
+   "example": [
+    "Air pollutants can damage the lungs.",
+    "Hava kirleticileri akciğerlere zarar verebilir."
+   ],
+   "synonyms": [
+    "contaminant"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "emission",
+   "pos": "noun",
+   "meanings": [
+    "salım",
+    "emisyon"
+   ],
+   "patterns": [
+    [
+     "traffic emissions",
+     "trafik kaynaklı salımlar"
+    ],
+    [
+     "reduce emissions",
+     "salımları azaltmak"
+    ]
+   ],
+   "example": [
+    "Diesel emissions contain harmful particles.",
+    "Dizel salımları zararlı parçacıklar içerir."
+   ],
+   "synonyms": [
+    "discharge"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "microbe",
+   "pos": "noun",
+   "meanings": [
+    "mikrop",
+    "mikroorganizma"
+   ],
+   "patterns": [
+    [
+     "harmful microbes",
+     "zararlı mikroplar"
+    ],
+    [
+     "gut microbes",
+     "bağırsak mikroorganizmaları"
+    ]
+   ],
+   "example": [
+    "Not all microbes cause disease.",
+    "Mikropların hepsi hastalığa yol açmaz."
+   ],
+   "synonyms": [
+    "germ",
+    "microorganism"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "intestine",
+   "pos": "noun",
+   "meanings": [
+    "bağırsak"
+   ],
+   "patterns": [
+    [
+     "small intestine",
+     "ince bağırsak"
+    ],
+    [
+     "large intestine",
+     "kalın bağırsak"
+    ]
+   ],
+   "example": [
+    "Most nutrients are absorbed in the small intestine.",
+    "Besin öğelerinin çoğu ince bağırsakta emilir."
+   ],
+   "synonyms": [
+    "gut",
+    "bowel"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "digestive",
+   "pos": "adjective",
+   "meanings": [
+    "sindirimle ilgili",
+    "sindirim"
+   ],
+   "patterns": [
+    [
+     "digestive system",
+     "sindirim sistemi"
+    ],
+    [
+     "digestive problems",
+     "sindirim sorunları"
+    ]
+   ],
+   "example": [
+    "Fibre keeps the digestive system healthy.",
+    "Lif sindirim sistemini sağlıklı tutar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "probiotic",
+   "pos": "adjective",
+   "meanings": [
+    "probiyotik"
+   ],
+   "patterns": [
+    [
+     "probiotic yoghurt",
+     "probiyotik yoğurt"
+    ],
+    [
+     "probiotic bacteria",
+     "probiyotik bakteriler"
+    ]
+   ],
+   "example": [
+    "Probiotic yoghurt may help after a course of antibiotics.",
+    "Probiyotik yoğurt bir antibiyotik tedavisinden sonra yardımcı olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "hygiene",
+   "pos": "noun",
+   "meanings": [
+    "hijyen",
+    "temizlik"
+   ],
+   "patterns": [
+    [
+     "hand hygiene",
+     "el hijyeni"
+    ],
+    [
+     "poor hygiene",
+     "yetersiz hijyen"
+    ]
+   ],
+   "example": [
+    "Poor hygiene helps diseases to spread.",
+    "Yetersiz hijyen hastalıkların yayılmasına yardım eder."
+   ],
+   "synonyms": [
+    "cleanliness",
+    "sanitation"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "sterile",
+   "pos": "adjective",
+   "meanings": [
+    "steril",
+    "mikropsuz"
+   ],
+   "patterns": [
+    [
+     "sterile equipment",
+     "steril ekipman"
+    ],
+    [
+     "sterile conditions",
+     "steril koşullar"
+    ]
+   ],
+   "example": [
+    "Surgery must be performed under sterile conditions.",
+    "Ameliyat steril koşullarda yapılmalıdır."
+   ],
+   "synonyms": [
+    "germ-free"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "contaminate",
+   "pos": "verb",
+   "meanings": [
+    "kirletmek",
+    "bulaştırmak"
+   ],
+   "patterns": [
+    [
+     "contaminated water",
+     "kirlenmiş su"
+    ],
+    [
+     "contaminate food",
+     "yiyeceğe bulaşmak"
+    ]
+   ],
+   "example": [
+    "Bacteria can contaminate food if it is not stored properly.",
+    "Yiyecek düzgün saklanmazsa bakteriler ona bulaşabilir."
+   ],
+   "synonyms": [
+    "pollute",
+    "infect"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "disinfect",
+   "pos": "verb",
+   "meanings": [
+    "dezenfekte etmek"
+   ],
+   "patterns": [
+    [
+     "disinfect a wound",
+     "yarayı dezenfekte etmek"
+    ],
+    [
+     "disinfect surfaces",
+     "yüzeyleri dezenfekte etmek"
+    ]
+   ],
+   "example": [
+    "Hospitals disinfect beds after every patient.",
+    "Hastaneler her hastadan sonra yatakları dezenfekte eder."
+   ],
+   "synonyms": [
+    "sterilise"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "cardiac",
+   "pos": "adjective",
+   "meanings": [
+    "kalple ilgili",
+    "kardiyak"
+   ],
+   "patterns": [
+    [
+     "cardiac arrest",
+     "kalp durması"
+    ],
+    [
+     "cardiac surgery",
+     "kalp ameliyatı"
+    ]
+   ],
+   "example": [
+    "He was admitted to the cardiac unit.",
+    "Kalp ünitesine yatırıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "resuscitation",
+   "pos": "noun",
+   "meanings": [
+    "canlandırma",
+    "resüsitasyon"
+   ],
+   "patterns": [
+    [
+     "cardiopulmonary resuscitation",
+     "kalp-akciğer canlandırması"
+    ],
+    [
+     "attempt resuscitation",
+     "canlandırmaya çalışmak"
+    ]
+   ],
+   "example": [
+    "Quick resuscitation can save a life.",
+    "Hızlı canlandırma bir hayat kurtarabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "defibrillator",
+   "pos": "noun",
+   "meanings": [
+    "defibrilatör",
+    "şok cihazı"
+   ],
+   "patterns": [
+    [
+     "use a defibrillator",
+     "defibrilatör kullanmak"
+    ],
+    [
+     "public defibrillator",
+     "halka açık defibrilatör"
+    ]
+   ],
+   "example": [
+    "There is a defibrillator at the entrance of the station.",
+    "İstasyonun girişinde bir defibrilatör var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "hypertension",
+   "pos": "noun",
+   "meanings": [
+    "yüksek tansiyon",
+    "hipertansiyon"
+   ],
+   "patterns": [
+    [
+     "treat hypertension",
+     "yüksek tansiyonu tedavi etmek"
+    ],
+    [
+     "risk of hypertension",
+     "hipertansiyon riski"
+    ]
+   ],
+   "example": [
+    "Too much salt can lead to hypertension.",
+    "Fazla tuz yüksek tansiyona yol açabilir."
+   ],
+   "synonyms": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "fatigue",
+   "pos": "noun",
+   "meanings": [
+    "yorgunluk",
+    "bitkinlik"
+   ],
+   "patterns": [
+    [
+     "chronic fatigue",
+     "kronik yorgunluk"
+    ],
+    [
+     "suffer from fatigue",
+     "bitkinlik çekmek"
+    ]
+   ],
+   "example": [
+    "Fatigue is a common side effect of chemotherapy.",
+    "Yorgunluk kemoterapinin yaygın bir yan etkisidir."
+   ],
+   "synonyms": [
+    "exhaustion",
+    "tiredness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "insomnia",
+   "pos": "noun",
+   "meanings": [
+    "uykusuzluk"
+   ],
+   "patterns": [
+    [
+     "suffer from insomnia",
+     "uykusuzluk çekmek"
+    ],
+    [
+     "chronic insomnia",
+     "kronik uykusuzluk"
+    ]
+   ],
+   "example": [
+    "Stress is a common cause of insomnia.",
+    "Stres uykusuzluğun yaygın bir nedenidir."
+   ],
+   "synonyms": [
+    "sleeplessness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "relapse",
+   "pos": "noun",
+   "meanings": [
+    "nüks",
+    "hastalığın yinelemesi"
+   ],
+   "patterns": [
+    [
+     "risk of relapse",
+     "nüks riski"
+    ],
+    [
+     "suffer a relapse",
+     "hastalığı yinelemek"
+    ]
+   ],
+   "example": [
+    "Regular check-ups reduce the risk of relapse.",
+    "Düzenli kontroller nüks riskini azaltır."
+   ],
+   "synonyms": [
+    "recurrence"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "withdrawal",
+   "pos": "noun",
+   "meanings": [
+    "yoksunluk",
+    "bırakma"
+   ],
+   "patterns": [
+    [
+     "withdrawal symptoms",
+     "yoksunluk belirtileri"
+    ],
+    [
+     "alcohol withdrawal",
+     "alkol yoksunluğu"
+    ]
+   ],
+   "example": [
+    "Withdrawal symptoms can last for several days.",
+    "Yoksunluk belirtileri birkaç gün sürebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "tolerance",
+   "pos": "noun",
+   "meanings": [
+    "tolerans",
+    "alışma"
+   ],
+   "patterns": [
+    [
+     "develop tolerance",
+     "tolerans geliştirmek"
+    ],
+    [
+     "drug tolerance",
+     "ilaca tolerans"
+    ]
+   ],
+   "example": [
+    "Patients may develop tolerance to sleeping pills.",
+    "Hastalar uyku haplarına tolerans geliştirebilir."
+   ],
+   "synonyms": [
+    "resistance"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "nausea",
+   "pos": "noun",
+   "meanings": [
+    "bulantı"
+   ],
+   "patterns": [
+    [
+     "nausea and vomiting",
+     "bulantı ve kusma"
+    ],
+    [
+     "cause nausea",
+     "bulantıya yol açmak"
+    ]
+   ],
+   "example": [
+    "Nausea is a common side effect of this drug.",
+    "Bulantı bu ilacın yaygın bir yan etkisidir."
+   ],
+   "synonyms": [
+    "sickness"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "intravenous",
+   "pos": "adjective",
+   "meanings": [
+    "damar içi",
+    "intravenöz"
+   ],
+   "patterns": [
+    [
+     "intravenous fluids",
+     "damar yoluyla verilen sıvılar"
+    ],
+    [
+     "intravenous line",
+     "damar yolu"
+    ]
+   ],
+   "example": [
+    "The patient was given intravenous antibiotics.",
+    "Hastaya damar yoluyla antibiyotik verildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "immunity",
+   "pos": "noun",
+   "meanings": [
+    "bağışıklık"
+   ],
+   "patterns": [
+    [
+     "immunity to",
+     "...e karşı bağışıklık"
+    ],
+    [
+     "herd immunity",
+     "toplumsal bağışıklık"
+    ]
+   ],
+   "example": [
+    "Vaccination gives long-term immunity to measles.",
+    "Aşılama kızamığa karşı uzun süreli bağışıklık sağlar."
+   ],
+   "synonyms": [
+    "resistance",
+    "protection"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "asymptomatic",
+   "pos": "adjective",
+   "meanings": [
+    "belirtisiz",
+    "asemptomatik"
+   ],
+   "patterns": [
+    [
+     "asymptomatic patients",
+     "belirtisiz hastalar"
+    ],
+    [
+     "remain asymptomatic",
+     "belirti göstermemek"
+    ]
+   ],
+   "example": [
+    "Many people with the virus remain asymptomatic.",
+    "Virüsü taşıyan birçok kişi belirti göstermez."
+   ],
+   "synonyms": [
+    "symptomless"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Managing pain safely",
+   "sentences": [
+    [
+     "Pain is one of the most frequent reasons why adults visit a doctor.",
+     "Ağrı, yetişkinlerin doktora gitmesinin en sık nedenlerinden biridir."
+    ],
+    [
+     "Simple analgesics such as paracetamol can relieve mild pain, but stronger medicine is sometimes required after surgery.",
+     "Parasetamol gibi basit ağrı kesiciler hafif ağrıyı giderebilir, ancak ameliyattan sonra bazen daha güçlü ilaçlar gerekir."
+    ],
+    [
+     "Opioids are very effective; however, prolonged use can lead to tolerance, which means that the same dose has less effect over time.",
+     "Opioidler çok etkilidir; ancak uzun süreli kullanım toleransa yol açabilir, yani aynı doz zamanla daha az etki gösterir."
+    ],
+    [
+     "Patients who stop suddenly may experience withdrawal symptoms such as nausea and anxiety.",
+     "Birden bırakan hastalarda bulantı ve kaygı gibi yoksunluk belirtileri görülebilir."
+    ],
+    [
+     "For this reason, doctors try to ensure that each pill is taken only as long as necessary.",
+     "Bu nedenle doktorlar her hapın yalnızca gerektiği kadar kullanılmasını sağlamaya çalışır."
+    ]
+   ],
+   "targets": [
+    [
+     "frequent",
+     "frequent"
+    ],
+    [
+     "adult",
+     "adults"
+    ],
+    [
+     "visit",
+     "visit"
+    ],
+    [
+     "analgesic",
+     "analgesics"
+    ],
+    [
+     "relieve",
+     "relieve"
+    ],
+    [
+     "medicine",
+     "medicine"
+    ],
+    [
+     "opioid",
+     "Opioids"
+    ],
+    [
+     "prolonged",
+     "prolonged"
+    ],
+    [
+     "tolerance",
+     "tolerance"
+    ],
+    [
+     "withdrawal",
+     "withdrawal"
+    ],
+    [
+     "nausea",
+     "nausea"
+    ],
+    [
+     "anxiety",
+     "anxiety"
+    ],
+    [
+     "ensure",
+     "ensure"
+    ],
+    [
+     "pill",
+     "pill"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Painkillers are useful, but strong ones must be used carefully because of their risks.",
+      "Opioids should never be prescribed after surgery.",
+      "Paracetamol is stronger than any opioid.",
+      "Pain is a rare reason for visiting a doctor.",
+      "Withdrawal symptoms only occur with mild painkillers."
+     ],
+     "answer": 0,
+     "explanation": "Metin ağrı kesicilerin yararlı olduğunu, ancak güçlü olanların tolerans ve yoksunluk riski nedeniyle dikkatli kullanılması gerektiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a patient who has developed tolerance ___.",
+     "options": [
+      "may need a higher dose to get the same effect",
+      "no longer feels any pain",
+      "should stop the drug suddenly",
+      "cannot experience withdrawal symptoms",
+      "has been taking only paracetamol"
+     ],
+     "answer": 0,
+     "explanation": "Tolerans aynı dozun zamanla daha az etki göstermesi demektir; aynı etki için daha yüksek doz gerekebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'relieve' in the passage is closest in meaning to ___.",
+     "options": [
+      "ease",
+      "cause",
+      "measure",
+      "hide",
+      "increase"
+     ],
+     "answer": 0,
+     "explanation": "'relieve mild pain' hafif ağrıyı gidermek, hafifletmek demektir.",
+     "word": "relieve"
+    }
+   ]
+  },
+  {
+   "title": "Living with an anxiety disorder",
+   "sentences": [
+    [
+     "Everyone feels nervous from time to time, but in an anxiety disorder the worry is constant and affects every aspect of daily life.",
+     "Herkes zaman zaman gergin hisseder, ancak kaygı bozukluğunda endişe süreklidir ve günlük yaşamın her yönünü etkiler."
+    ],
+    [
+     "Many patients also suffer from insomnia and fatigue, because their feelings of fear make it hard to relax.",
+     "Birçok hasta ayrıca uykusuzluk ve bitkinlik çeker, çünkü korku duyguları rahatlamayı zorlaştırır."
+    ],
+    [
+     "Psychiatric treatment usually combines talking therapy with medication such as antidepressants.",
+     "Psikiyatrik tedavi genellikle konuşma terapisini antidepresan gibi ilaçlarla birleştirir."
+    ],
+    [
+     "These approaches help people cope with stressful situations and can have a profound effect on their quality of life.",
+     "Bu yaklaşımlar insanların stresli durumlarla başa çıkmasına yardım eder ve yaşam kaliteleri üzerinde derin bir etki yaratabilir."
+    ],
+    [
+     "However, relapse is common if treatment ends too early, so regular follow-up visits are recommended.",
+     "Ancak tedavi çok erken biterse nüks sık görülür; bu yüzden düzenli kontrol ziyaretleri önerilir."
+    ]
+   ],
+   "targets": [
+    [
+     "anxiety",
+     "anxiety"
+    ],
+    [
+     "disorder",
+     "disorder"
+    ],
+    [
+     "worry",
+     "worry"
+    ],
+    [
+     "aspect",
+     "aspect"
+    ],
+    [
+     "daily",
+     "daily"
+    ],
+    [
+     "insomnia",
+     "insomnia"
+    ],
+    [
+     "fatigue",
+     "fatigue"
+    ],
+    [
+     "feeling",
+     "feelings"
+    ],
+    [
+     "psychiatric",
+     "Psychiatric"
+    ],
+    [
+     "antidepressant",
+     "antidepressants"
+    ],
+    [
+     "cope",
+     "cope"
+    ],
+    [
+     "profound",
+     "profound"
+    ],
+    [
+     "relapse",
+     "relapse"
+    ],
+    [
+     "recommend",
+     "recommended"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly describes ___.",
+     "options": [
+      "what an anxiety disorder is and how it can be treated",
+      "why everyone suffers from insomnia",
+      "the side effects of antidepressants",
+      "how to avoid stressful situations completely",
+      "the history of psychiatric hospitals"
+     ],
+     "answer": 0,
+     "explanation": "Metin kaygı bozukluğunun ne olduğunu, belirtilerini ve tedavisini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that patients with an anxiety disorder ___.",
+     "options": [
+      "should continue treatment even after they start to feel better",
+      "never need medication",
+      "rarely have problems with sleep",
+      "only feel worried occasionally",
+      "do not benefit from talking therapy"
+     ],
+     "answer": 0,
+     "explanation": "Tedavi erken biterse nüks sık görülür; yani iyileşme başladıktan sonra da tedaviyi sürdürmek gerekir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'cope' in the passage is closest in meaning to ___.",
+     "options": [
+      "deal successfully",
+      "refuse to deal",
+      "talk loudly",
+      "become ill",
+      "stay away"
+     ],
+     "answer": 0,
+     "explanation": "'cope with stressful situations' stresli durumlarla başa çıkmak anlamındadır.",
+     "word": "cope"
+    }
+   ]
+  },
+  {
+   "title": "Keeping bones strong in later life",
+   "sentences": [
+    [
+     "As people age, their bones slowly lose density, and this process speeds up after the age of fifty.",
+     "İnsanlar yaşlandıkça kemikleri yavaş yavaş yoğunluk kaybeder ve bu süreç elli yaşından sonra hızlanır."
+    ],
+    [
+     "In osteoporosis, bones become so weak that even a minor fall can cause a fracture.",
+     "Kemik erimesinde kemikler o kadar zayıflar ki küçük bir düşme bile kırığa yol açabilir."
+    ],
+    [
+     "Elderly women are at greater risk, because certain hormone levels diminish after menopause.",
+     "Yaşlı kadınlar daha büyük risk altındadır, çünkü bazı hormonların düzeyi menopozdan sonra azalır."
+    ],
+    [
+     "An adequate intake of calcium is vital, but exercise is equally important, since it builds strength and improves balance.",
+     "Yeterli kalsiyum alımı hayatidir, ancak egzersiz de aynı ölçüde önemlidir, çünkü güç kazandırır ve dengeyi iyileştirir."
+    ],
+    [
+     "Arthritis may make movement painful; nevertheless, gentle activity can help to restore some mobility in stiff joints.",
+     "Artrit hareket etmeyi ağrılı hale getirebilir; yine de hafif etkinlik tutuk eklemlerde hareketliliğin bir kısmını geri kazandırabilir."
+    ],
+    [
+     "Over the past decade, new drugs that slow bone loss have also become available.",
+     "Son on yılda kemik kaybını yavaşlatan yeni ilaçlar da kullanıma girmiştir."
+    ]
+   ],
+   "targets": [
+    [
+     "osteoporosis",
+     "osteoporosis"
+    ],
+    [
+     "fracture",
+     "fracture"
+    ],
+    [
+     "elderly",
+     "Elderly"
+    ],
+    [
+     "diminish",
+     "diminish"
+    ],
+    [
+     "adequate",
+     "adequate"
+    ],
+    [
+     "calcium",
+     "calcium"
+    ],
+    [
+     "vital",
+     "vital"
+    ],
+    [
+     "exercise",
+     "exercise"
+    ],
+    [
+     "strength",
+     "strength"
+    ],
+    [
+     "balance",
+     "balance"
+    ],
+    [
+     "arthritis",
+     "Arthritis"
+    ],
+    [
+     "restore",
+     "restore"
+    ],
+    [
+     "joint",
+     "joints"
+    ],
+    [
+     "decade",
+     "decade"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how bones weaken with age and what can be done to protect them",
+      "why young people suffer more fractures than the elderly",
+      "the causes of menopause",
+      "why calcium is harmful in large amounts",
+      "how arthritis is cured by surgery"
+     ],
+     "answer": 0,
+     "explanation": "Metin kemiklerin yaşla zayıflamasını ve onları korumanın yollarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that exercise helps to prevent fractures because it ___.",
+     "options": [
+      "makes people less likely to fall",
+      "replaces the need for calcium",
+      "stops the menopause",
+      "cures arthritis completely",
+      "increases hormone levels in all women"
+     ],
+     "answer": 0,
+     "explanation": "Egzersiz güç ve denge kazandırır; denge iyileşince düşme ve dolayısıyla kırık riski azalır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'diminish' in the passage is closest in meaning to ___.",
+     "options": [
+      "decrease",
+      "rise",
+      "remain",
+      "change colour",
+      "appear"
+     ],
+     "answer": 0,
+     "explanation": "'hormone levels diminish' hormon düzeylerinin azaldığını anlatır.",
+     "word": "diminish"
+    }
+   ]
+  },
+  {
+   "title": "What polluted air does to the body",
+   "sentences": [
+    [
+     "Air pollution is now widespread in large cities, where traffic emissions are the main source of harmful gases.",
+     "Hava kirliliği artık büyük şehirlerde yaygındır; buralarda zararlı gazların başlıca kaynağı trafik salımlarıdır."
+    ],
+    [
+     "When people are exposed to these pollutants, tiny particles enter the lungs and trigger inflammation.",
+     "İnsanlar bu kirleticilere maruz kaldığında küçük parçacıklar akciğerlere girer ve iltihabı tetikler."
+    ],
+    [
+     "This can cause chest pain, a sore throat and difficulty breathing, and it makes asthma attacks more common.",
+     "Bu durum göğüs ağrısına, boğaz ağrısına ve nefes darlığına yol açabilir; astım krizlerini de sıklaştırır."
+    ],
+    [
+     "Monitoring stations detect pollution levels every hour, and warnings are issued when they exceed safe limits.",
+     "İzleme istasyonları kirlilik düzeylerini her saat ölçer ve bu düzeyler güvenli sınırları aştığında uyarı yapılır."
+    ],
+    [
+     "Long-term exposure also does substantial damage to the heart, because it reduces the amount of oxygen that reaches the tissues.",
+     "Uzun süreli maruz kalma kalbe de ciddi zarar verir, çünkü dokulara ulaşan oksijen miktarını azaltır."
+    ]
+   ],
+   "targets": [
+    [
+     "widespread",
+     "widespread"
+    ],
+    [
+     "emission",
+     "emissions"
+    ],
+    [
+     "expose",
+     "exposed"
+    ],
+    [
+     "pollutant",
+     "pollutants"
+    ],
+    [
+     "trigger",
+     "trigger"
+    ],
+    [
+     "inflammation",
+     "inflammation"
+    ],
+    [
+     "chest",
+     "chest"
+    ],
+    [
+     "throat",
+     "throat"
+    ],
+    [
+     "asthma",
+     "asthma"
+    ],
+    [
+     "detect",
+     "detect"
+    ],
+    [
+     "exceed",
+     "exceed"
+    ],
+    [
+     "safe",
+     "safe"
+    ],
+    [
+     "substantial",
+     "substantial"
+    ],
+    [
+     "damage",
+     "damage"
+    ],
+    [
+     "oxygen",
+     "oxygen"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage is mainly concerned with ___.",
+     "options": [
+      "the harmful effects of air pollution on the lungs and heart",
+      "the benefits of living in large cities",
+      "how to cure asthma with exercise",
+      "the design of monitoring stations",
+      "why traffic is decreasing in cities"
+     ],
+     "answer": 0,
+     "explanation": "Metin hava kirliliğinin akciğer ve kalp üzerindeki zararlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that people with asthma ___.",
+     "options": [
+      "may need to be careful on days when pollution is high",
+      "are not affected by air pollution",
+      "should move to large cities",
+      "produce more oxygen than others",
+      "cause traffic emissions"
+     ],
+     "answer": 0,
+     "explanation": "Kirlilik astım krizlerini sıklaştırır; bu yüzden astımlılar kirliliğin yüksek olduğu günlerde dikkatli olmalıdır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'exceed' in the passage is closest in meaning to ___.",
+     "options": [
+      "go beyond",
+      "fall below",
+      "stay within",
+      "measure",
+      "reduce"
+     ],
+     "answer": 0,
+     "explanation": "'exceed safe limits' güvenli sınırları aşmak demektir.",
+     "word": "exceed"
+    }
+   ]
+  },
+  {
+   "title": "The microbes in our gut",
+   "sentences": [
+    [
+     "The human intestine contains trillions of microbes, and together they form an important component of the digestive system.",
+     "İnsan bağırsağı trilyonlarca mikroorganizma barındırır ve bunlar birlikte sindirim sisteminin önemli bir bileşenini oluşturur."
+    ],
+    [
+     "These organisms help to break down food that the stomach cannot digest, and they promote the development of immunity.",
+     "Bu canlılar midenin sindiremediği besinleri parçalamaya yardım eder ve bağışıklığın gelişimini destekler."
+    ],
+    [
+     "Some species inhibit the growth of harmful bacteria, although the exact mechanism is still not fully understood.",
+     "Bazı türler zararlı bakterilerin büyümesini engeller, ancak bunun tam mekanizması henüz tam olarak anlaşılmamıştır."
+    ],
+    [
+     "The gut community varies widely between individuals, depending on diet, age and the use of antibiotics.",
+     "Bağırsaktaki topluluk beslenmeye, yaşa ve antibiyotik kullanımına bağlı olarak kişiden kişiye büyük farklılık gösterir."
+    ],
+    [
+     "Researchers are testing a range of probiotic products, but the evidence for their benefits remains limited.",
+     "Araştırmacılar çeşitli probiyotik ürünleri test ediyor, ancak yararlarına ilişkin kanıtlar hâlâ sınırlı."
+    ]
+   ],
+   "targets": [
+    [
+     "intestine",
+     "intestine"
+    ],
+    [
+     "microbe",
+     "microbes"
+    ],
+    [
+     "component",
+     "component"
+    ],
+    [
+     "digestive",
+     "digestive"
+    ],
+    [
+     "stomach",
+     "stomach"
+    ],
+    [
+     "promote",
+     "promote"
+    ],
+    [
+     "immunity",
+     "immunity"
+    ],
+    [
+     "inhibit",
+     "inhibit"
+    ],
+    [
+     "although",
+     "although"
+    ],
+    [
+     "mechanism",
+     "mechanism"
+    ],
+    [
+     "vary",
+     "varies"
+    ],
+    [
+     "antibiotic",
+     "antibiotics"
+    ],
+    [
+     "range",
+     "range"
+    ],
+    [
+     "probiotic",
+     "probiotic"
+    ],
+    [
+     "evidence",
+     "evidence"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the main idea of the passage?",
+     "options": [
+      "Gut microbes play several useful roles, but much about them is still unknown.",
+      "All bacteria in the intestine are harmful.",
+      "Probiotic products have been proven to cure most diseases.",
+      "The stomach can digest all types of food without help.",
+      "Antibiotics have no effect on gut microbes."
+     ],
+     "answer": 0,
+     "explanation": "Metin bağırsak mikroorganizmalarının yararlı işlevlerini anlatır ve hâlâ bilinmeyenlerin olduğunu vurgular."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that taking antibiotics ___.",
+     "options": [
+      "may change the community of microbes in the gut",
+      "always increases immunity",
+      "has no connection with the digestive system",
+      "makes probiotic products unnecessary",
+      "helps the stomach to digest more food"
+     ],
+     "answer": 0,
+     "explanation": "Bağırsaktaki topluluk antibiyotik kullanımına bağlı olarak değişir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'inhibit' in the passage is closest in meaning to ___.",
+     "options": [
+      "hold back",
+      "speed up",
+      "create",
+      "feed",
+      "examine"
+     ],
+     "answer": 0,
+     "explanation": "'inhibit the growth of harmful bacteria' zararlı bakterilerin büyümesini engellemek demektir.",
+     "word": "inhibit"
+    }
+   ]
+  },
+  {
+   "title": "Preventing infections in hospital",
+   "sentences": [
+    [
+     "Patients who undergo surgery are at risk of infections that they encounter in the hospital itself.",
+     "Ameliyat olan hastalar, hastanenin kendisinde karşılaştıkları enfeksiyonlar açısından risk altındadır."
+    ],
+    [
+     "Bacteria can spread from the hands of staff to an open wound or an intravenous line, and people whose immune systems are compromised are especially vulnerable.",
+     "Bakteriler personelin ellerinden açık bir yaraya ya da damar yoluna geçebilir ve bağışıklık sistemi zayıflamış kişiler özellikle korunmasızdır."
+    ],
+    [
+     "Good hygiene is hence the simplest form of protection: staff must wash their hands before and after every contact with a patient.",
+     "Bu yüzden iyi hijyen en basit korunma yoludur: personel her hasta temasından önce ve sonra ellerini yıkamalıdır."
+    ],
+    [
+     "Surgical instruments are kept sterile, and surfaces that may be contaminated are disinfected regularly.",
+     "Cerrahi aletler steril tutulur ve kirlenmiş olabilecek yüzeyler düzenli olarak dezenfekte edilir."
+    ],
+    [
+     "Such measures protect everyone, from newborn infants to elderly patients.",
+     "Bu tür önlemler yeni doğan bebeklerden yaşlı hastalara kadar herkesi korur."
+    ]
+   ],
+   "targets": [
+    [
+     "undergo",
+     "undergo"
+    ],
+    [
+     "encounter",
+     "encounter"
+    ],
+    [
+     "spread",
+     "spread"
+    ],
+    [
+     "wound",
+     "wound"
+    ],
+    [
+     "intravenous",
+     "intravenous"
+    ],
+    [
+     "compromise",
+     "compromised"
+    ],
+    [
+     "vulnerable",
+     "vulnerable"
+    ],
+    [
+     "hygiene",
+     "hygiene"
+    ],
+    [
+     "hence",
+     "hence"
+    ],
+    [
+     "wash",
+     "wash"
+    ],
+    [
+     "sterile",
+     "sterile"
+    ],
+    [
+     "contaminate",
+     "contaminated"
+    ],
+    [
+     "disinfect",
+     "disinfected"
+    ],
+    [
+     "protect",
+     "protect"
+    ],
+    [
+     "infant",
+     "infants"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "The passage mainly explains ___.",
+     "options": [
+      "how hospitals reduce the risk of infections among patients",
+      "why surgery is always dangerous",
+      "how bacteria cause disease in healthy people",
+      "the training of hospital staff",
+      "why newborn infants are rarely infected"
+     ],
+     "answer": 0,
+     "explanation": "Metin hastanelerin hasta enfeksiyonlarını önlemek için aldığı önlemleri açıklar."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a patient receiving chemotherapy ___.",
+     "options": [
+      "would be especially at risk of infection in hospital",
+      "cannot be infected through a wound",
+      "does not need hygiene measures",
+      "has a stronger immune system than other patients",
+      "should avoid washing hands"
+     ],
+     "answer": 0,
+     "explanation": "Bağışıklık sistemi zayıflamış kişiler özellikle korunmasızdır; kemoterapi alan hasta da bu gruptadır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'hence' in the passage is closest in meaning to ___.",
+     "options": [
+      "therefore",
+      "however",
+      "although",
+      "meanwhile",
+      "otherwise"
+     ],
+     "answer": 0,
+     "explanation": "'Good hygiene is hence the simplest form of protection' önceki cümleden çıkan sonucu bildirir: bu yüzden.",
+     "word": "hence"
+    }
+   ]
+  },
+  {
+   "title": "Acting quickly in a cardiac emergency",
+   "sentences": [
+    [
+     "Cardiac arrest is an emergency in which the heart suddenly stops pumping blood.",
+     "Kalp durması, kalbin aniden kan pompalamayı bıraktığı acil bir durumdur."
+    ],
+    [
+     "Without oxygen, the brain begins to suffer damage within minutes, so the first person on the scene should call an ambulance immediately.",
+     "Oksijensiz kalan beyin birkaç dakika içinde hasar görmeye başlar; bu yüzden olay yerine ilk ulaşan kişi hemen ambulans çağırmalıdır."
+    ],
+    [
+     "Resuscitation, which involves pressing hard on the chest, keeps blood moving until help arrives.",
+     "Göğse güçlü bastırmayı içeren canlandırma, yardım gelene kadar kanın dolaşmasını sağlar."
+    ],
+    [
+     "Many public places now have a defibrillator, a device that can restart the heart and facilitate recovery.",
+     "Artık birçok halka açık yerde, kalbi yeniden çalıştırabilen ve iyileşmeyi kolaylaştıran bir cihaz olan defibrilatör bulunuyor."
+    ],
+    [
+     "In contrast to a heart attack, cardiac arrest often occurs without warning, and many victims had hypertension that was asymptomatic.",
+     "Kalp krizinin aksine kalp durması çoğu zaman uyarı vermeden olur ve birçok kurbanda belirti vermeyen bir yüksek tansiyon vardır."
+    ],
+    [
+     "Overall, the chance of survival is much higher when people nearby act quickly.",
+     "Genel olarak, yakındakiler hızlı davrandığında hayatta kalma şansı çok daha yüksektir."
+    ]
+   ],
+   "targets": [
+    [
+     "cardiac",
+     "Cardiac"
+    ],
+    [
+     "emergency",
+     "emergency"
+    ],
+    [
+     "suffer",
+     "suffer"
+    ],
+    [
+     "ambulance",
+     "ambulance"
+    ],
+    [
+     "resuscitation",
+     "Resuscitation"
+    ],
+    [
+     "involve",
+     "involves"
+    ],
+    [
+     "defibrillator",
+     "defibrillator"
+    ],
+    [
+     "facilitate",
+     "facilitate"
+    ],
+    [
+     "contrast",
+     "contrast"
+    ],
+    [
+     "occur",
+     "occurs"
+    ],
+    [
+     "hypertension",
+     "hypertension"
+    ],
+    [
+     "asymptomatic",
+     "asymptomatic"
+    ],
+    [
+     "overall",
+     "Overall"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why fast action by people nearby is essential when the heart stops",
+      "the long-term treatment of hypertension",
+      "how ambulances are designed",
+      "the difference between a heart attack and a stroke",
+      "why defibrillators are dangerous to use"
+     ],
+     "answer": 0,
+     "explanation": "Metin kalp durmasında yakındakilerin hızlı davranmasının hayati olduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that people with hypertension ___.",
+     "options": [
+      "may not know that they are at risk of cardiac arrest",
+      "always notice warning signs before cardiac arrest",
+      "do not need to check their blood pressure",
+      "cannot be helped by a defibrillator",
+      "never suffer a heart attack"
+     ],
+     "answer": 0,
+     "explanation": "Birçok kurbanın belirti vermeyen yüksek tansiyonu vardır; yani risk altında olduklarını bilmeyebilirler."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'facilitate' in the passage is closest in meaning to ___.",
+     "options": [
+      "make easier",
+      "make slower",
+      "prevent",
+      "measure",
+      "delay"
+     ],
+     "answer": 0,
+     "explanation": "'facilitate recovery' iyileşmeyi kolaylaştırmak demektir.",
+     "word": "facilitate"
+    }
+   ]
+  }
+ ]
+}
