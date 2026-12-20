@@ -1,0 +1,3108 @@
+{
+ "section": "sosyal",
+ "batch": "04",
+ "words": [
+  {
+   "band": "alan",
+   "word": "social mobility",
+   "pos": "noun",
+   "meanings": [
+    "toplumsal hareketlilik"
+   ],
+   "patterns": [
+    [
+     "upward social mobility",
+     "yukarı yönlü toplumsal hareketlilik"
+    ],
+    [
+     "low social mobility",
+     "düşük toplumsal hareketlilik"
+    ]
+   ],
+   "example": [
+    "Education is often seen as the key to social mobility.",
+    "Eğitim çoğu zaman toplumsal hareketliliğin anahtarı olarak görülür."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "extent",
+   "pos": "noun",
+   "meanings": [
+    "ölçü",
+    "derece"
+   ],
+   "patterns": [
+    [
+     "to some extent",
+     "bir ölçüde"
+    ],
+    [
+     "the extent to which",
+     "...in ne ölçüde"
+    ]
+   ],
+   "example": [
+    "To some extent, the problem was caused by poor planning.",
+    "Sorun bir ölçüde kötü planlamadan kaynaklandı."
+   ],
+   "synonyms": [
+    "degree"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "parent",
+   "pos": "noun",
+   "meanings": [
+    "ebeveyn",
+    "anne ya da baba"
+   ],
+   "patterns": [
+    [
+     "single parent",
+     "yalnız ebeveyn"
+    ],
+    [
+     "parents' income",
+     "ebeveynlerin geliri"
+    ]
+   ],
+   "example": [
+    "Parents want the best for their children.",
+    "Ebeveynler çocukları için en iyisini ister."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "occupation",
+   "pos": "noun",
+   "meanings": [
+    "meslek",
+    "iş"
+   ],
+   "patterns": [
+    [
+     "parents' occupation",
+     "ebeveynlerin mesleği"
+    ],
+    [
+     "a skilled occupation",
+     "nitelikli bir meslek"
+    ]
+   ],
+   "example": [
+    "Please state your name and occupation.",
+    "Lütfen adınızı ve mesleğinizi belirtin."
+   ],
+   "synonyms": [
+    "job",
+    "profession"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "correlation",
+   "pos": "noun",
+   "meanings": [
+    "bağıntı",
+    "korelasyon"
+   ],
+   "patterns": [
+    [
+     "a strong correlation",
+     "güçlü bir bağıntı"
+    ],
+    [
+     "correlation between",
+     "...arasındaki bağıntı"
+    ]
+   ],
+   "example": [
+    "There is a correlation between education and health.",
+    "Eğitim ile sağlık arasında bir bağıntı vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "generation",
+   "pos": "noun",
+   "meanings": [
+    "kuşak",
+    "nesil"
+   ],
+   "patterns": [
+    [
+     "the next generation",
+     "gelecek kuşak"
+    ],
+    [
+     "from generation to generation",
+     "kuşaktan kuşağa"
+    ]
+   ],
+   "example": [
+    "The younger generation uses technology differently.",
+    "Genç kuşak teknolojiyi farklı biçimde kullanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "opportunity",
+   "pos": "noun",
+   "meanings": [
+    "fırsat",
+    "olanak"
+   ],
+   "patterns": [
+    [
+     "equal opportunity",
+     "fırsat eşitliği"
+    ],
+    [
+     "job opportunities",
+     "iş olanakları"
+    ]
+   ],
+   "example": [
+    "Every child deserves the opportunity to go to school.",
+    "Her çocuk okula gitme fırsatını hak eder."
+   ],
+   "synonyms": [
+    "chance"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "network",
+   "pos": "noun",
+   "meanings": [
+    "ağ",
+    "çevre"
+   ],
+   "patterns": [
+    [
+     "social network",
+     "sosyal ağ"
+    ],
+    [
+     "professional network",
+     "profesyonel çevre"
+    ]
+   ],
+   "example": [
+    "A strong professional network helps people find jobs.",
+    "Güçlü bir profesyonel çevre insanların iş bulmasına yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tutor",
+   "pos": "noun",
+   "meanings": [
+    "özel öğretmen"
+   ],
+   "patterns": [
+    [
+     "private tutor",
+     "özel ders öğretmeni"
+    ],
+    [
+     "hire a tutor",
+     "özel öğretmen tutmak"
+    ]
+   ],
+   "example": [
+    "Some families pay for private tutors.",
+    "Bazı aileler özel ders öğretmenlerine para ödüyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "persist",
+   "pos": "verb",
+   "meanings": [
+    "sürmek",
+    "kalıcı olmak"
+   ],
+   "patterns": [
+    [
+     "inequalities persist",
+     "eşitsizlikler sürüyor"
+    ],
+    [
+     "persist over time",
+     "zamanla sürmek"
+    ]
+   ],
+   "example": [
+    "Despite reforms, these differences persist.",
+    "Reformlara rağmen bu farklılıklar sürüyor."
+   ],
+   "synonyms": [
+    "continue",
+    "remain"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "merit",
+   "pos": "noun",
+   "meanings": [
+    "liyakat",
+    "hak ediş"
+   ],
+   "patterns": [
+    [
+     "on merit",
+     "liyakate göre"
+    ],
+    [
+     "based on merit",
+     "liyakate dayalı"
+    ]
+   ],
+   "example": [
+    "Jobs should be given on merit.",
+    "İşler liyakate göre verilmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "inherit",
+   "pos": "verb",
+   "meanings": [
+    "miras almak",
+    "devralmak"
+   ],
+   "patterns": [
+    [
+     "inherit wealth",
+     "servet miras almak"
+    ],
+    [
+     "inherit a problem",
+     "bir sorunu devralmak"
+    ]
+   ],
+   "example": [
+    "She inherited a house from her grandmother.",
+    "Büyükannesinden bir ev miras aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "gig economy",
+   "pos": "noun",
+   "meanings": [
+    "platform ekonomisi",
+    "gig ekonomisi"
+   ],
+   "patterns": [
+    [
+     "work in the gig economy",
+     "gig ekonomisinde çalışmak"
+    ],
+    [
+     "the rise of the gig economy",
+     "gig ekonomisinin yükselişi"
+    ]
+   ],
+   "example": [
+    "Many young people earn money in the gig economy.",
+    "Birçok genç gig ekonomisinde para kazanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "driver",
+   "pos": "noun",
+   "meanings": [
+    "sürücü"
+   ],
+   "patterns": [
+    [
+     "taxi driver",
+     "taksi şoförü"
+    ],
+    [
+     "delivery driver",
+     "kurye"
+    ]
+   ],
+   "example": [
+    "The driver was paid for each delivery.",
+    "Sürücüye her teslimat için ödeme yapıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "delivery",
+   "pos": "noun",
+   "meanings": [
+    "teslimat"
+   ],
+   "patterns": [
+    [
+     "home delivery",
+     "eve teslim"
+    ],
+    [
+     "delivery service",
+     "teslimat hizmeti"
+    ]
+   ],
+   "example": [
+    "Online shopping increased the demand for home delivery.",
+    "Çevrimiçi alışveriş eve teslim talebini artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "task",
+   "pos": "noun",
+   "meanings": [
+    "görev",
+    "iş"
+   ],
+   "patterns": [
+    [
+     "a simple task",
+     "basit bir iş"
+    ],
+    [
+     "perform a task",
+     "bir görevi yerine getirmek"
+    ]
+   ],
+   "example": [
+    "Machines can now perform many routine tasks.",
+    "Makineler artık birçok rutin işi yapabiliyor."
+   ],
+   "synonyms": [
+    "job"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "flexibility",
+   "pos": "noun",
+   "meanings": [
+    "esneklik"
+   ],
+   "patterns": [
+    [
+     "flexibility of working hours",
+     "çalışma saatlerinin esnekliği"
+    ],
+    [
+     "greater flexibility",
+     "daha fazla esneklik"
+    ]
+   ],
+   "example": [
+    "Many workers value flexibility more than high pay.",
+    "Birçok çalışan esnekliğe yüksek ücretten daha çok değer verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "schedule",
+   "pos": "noun",
+   "meanings": [
+    "program",
+    "çizelge"
+   ],
+   "patterns": [
+    [
+     "a busy schedule",
+     "yoğun bir program"
+    ],
+    [
+     "on schedule",
+     "planlandığı gibi"
+    ]
+   ],
+   "example": [
+    "Gig workers can set their own schedule.",
+    "Gig çalışanları kendi programlarını belirleyebilir."
+   ],
+   "synonyms": [
+    "timetable"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "self-employed",
+   "pos": "adjective",
+   "meanings": [
+    "serbest çalışan"
+   ],
+   "patterns": [
+    [
+     "self-employed workers",
+     "serbest çalışanlar"
+    ],
+    [
+     "become self-employed",
+     "serbest çalışmaya başlamak"
+    ]
+   ],
+   "example": [
+    "Self-employed workers must pay their own taxes.",
+    "Serbest çalışanlar vergilerini kendileri ödemelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "employee",
+   "pos": "noun",
+   "meanings": [
+    "çalışan",
+    "işçi"
+   ],
+   "patterns": [
+    [
+     "full-time employee",
+     "tam zamanlı çalışan"
+    ],
+    [
+     "employees' rights",
+     "çalışan hakları"
+    ]
+   ],
+   "example": [
+    "The company has over two thousand employees.",
+    "Şirketin iki binden fazla çalışanı var."
+   ],
+   "synonyms": [
+    "worker"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "entitle",
+   "pos": "verb",
+   "meanings": [
+    "hak tanımak",
+    "yetki vermek"
+   ],
+   "patterns": [
+    [
+     "be entitled to",
+     "...e hakkı olmak"
+    ],
+    [
+     "entitle someone to",
+     "birine ...hakkı vermek"
+    ]
+   ],
+   "example": [
+    "Employees are entitled to paid holidays.",
+    "Çalışanların ücretli tatil hakkı vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "holiday",
+   "pos": "noun",
+   "meanings": [
+    "tatil",
+    "izin"
+   ],
+   "patterns": [
+    [
+     "paid holiday",
+     "ücretli izin"
+    ],
+    [
+     "on holiday",
+     "tatilde"
+    ]
+   ],
+   "example": [
+    "Workers get four weeks of paid holiday a year.",
+    "İşçiler yılda dört hafta ücretli izin alır."
+   ],
+   "synonyms": [
+    "vacation"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "minimum",
+   "pos": "adjective",
+   "meanings": [
+    "asgari",
+    "en düşük"
+   ],
+   "patterns": [
+    [
+     "minimum wage",
+     "asgari ücret"
+    ],
+    [
+     "a minimum of",
+     "en az"
+    ]
+   ],
+   "example": [
+    "The minimum wage was increased last year.",
+    "Asgari ücret geçen yıl artırıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "insecure",
+   "pos": "adjective",
+   "meanings": [
+    "güvencesiz"
+   ],
+   "patterns": [
+    [
+     "insecure jobs",
+     "güvencesiz işler"
+    ],
+    [
+     "financially insecure",
+     "maddi açıdan güvencesiz"
+    ]
+   ],
+   "example": [
+    "Many young people are in insecure jobs.",
+    "Birçok genç güvencesiz işlerde çalışıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "legislation",
+   "pos": "noun",
+   "meanings": [
+    "mevzuat",
+    "yasa"
+   ],
+   "patterns": [
+    [
+     "new legislation",
+     "yeni yasa"
+    ],
+    [
+     "introduce legislation",
+     "yasa çıkarmak"
+    ]
+   ],
+   "example": [
+    "The government introduced legislation to protect workers.",
+    "Hükümet işçileri korumak için yasa çıkardı."
+   ],
+   "synonyms": [
+    "law"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "classify",
+   "pos": "verb",
+   "meanings": [
+    "sınıflandırmak"
+   ],
+   "patterns": [
+    [
+     "classify as",
+     "...olarak sınıflandırmak"
+    ],
+    [
+     "be classified into",
+     "...e ayrılmak"
+    ]
+   ],
+   "example": [
+    "Researchers classify jobs into skilled and unskilled.",
+    "Araştırmacılar işleri nitelikli ve niteliksiz olarak sınıflandırır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "advertising",
+   "pos": "noun",
+   "meanings": [
+    "reklamcılık",
+    "reklam"
+   ],
+   "patterns": [
+    [
+     "advertising campaign",
+     "reklam kampanyası"
+    ],
+    [
+     "television advertising",
+     "televizyon reklamları"
+    ]
+   ],
+   "example": [
+    "Companies spend billions on advertising.",
+    "Şirketler reklama milyarlar harcıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "product",
+   "pos": "noun",
+   "meanings": [
+    "ürün"
+   ],
+   "patterns": [
+    [
+     "a new product",
+     "yeni bir ürün"
+    ],
+    [
+     "product range",
+     "ürün yelpazesi"
+    ]
+   ],
+   "example": [
+    "The company launched a new product last month.",
+    "Şirket geçen ay yeni bir ürün piyasaya sürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "persuade",
+   "pos": "verb",
+   "meanings": [
+    "ikna etmek"
+   ],
+   "patterns": [
+    [
+     "persuade someone to",
+     "birini ...e ikna etmek"
+    ],
+    [
+     "try to persuade",
+     "ikna etmeye çalışmak"
+    ]
+   ],
+   "example": [
+    "She persuaded her parents to let her study abroad.",
+    "Ailesini yurt dışında okumasına izin vermeye ikna etti."
+   ],
+   "synonyms": [
+    "convince"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "consumption",
+   "pos": "noun",
+   "meanings": [
+    "tüketim"
+   ],
+   "patterns": [
+    [
+     "energy consumption",
+     "enerji tüketimi"
+    ],
+    [
+     "mass consumption",
+     "kitlesel tüketim"
+    ]
+   ],
+   "example": [
+    "Household consumption rose by three per cent.",
+    "Hane tüketimi yüzde üç arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "lifestyle",
+   "pos": "noun",
+   "meanings": [
+    "yaşam tarzı"
+   ],
+   "patterns": [
+    [
+     "a healthy lifestyle",
+     "sağlıklı bir yaşam tarzı"
+    ],
+    [
+     "lifestyle choices",
+     "yaşam tarzı tercihleri"
+    ]
+   ],
+   "example": [
+    "Advertisements often sell a lifestyle rather than a product.",
+    "Reklamlar çoğu zaman bir üründen çok bir yaşam tarzı satar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "associate",
+   "pos": "verb",
+   "meanings": [
+    "ilişkilendirmek"
+   ],
+   "patterns": [
+    [
+     "associate with",
+     "...ile ilişkilendirmek"
+    ],
+    [
+     "be closely associated",
+     "yakından ilişkili olmak"
+    ]
+   ],
+   "example": [
+    "Many people associate the brand with quality.",
+    "Birçok kişi markayı kaliteyle ilişkilendiriyor."
+   ],
+   "synonyms": [
+    "link",
+    "connect"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "happiness",
+   "pos": "noun",
+   "meanings": [
+    "mutluluk"
+   ],
+   "patterns": [
+    [
+     "pursuit of happiness",
+     "mutluluk arayışı"
+    ],
+    [
+     "bring happiness",
+     "mutluluk getirmek"
+    ]
+   ],
+   "example": [
+    "Money alone does not bring happiness.",
+    "Para tek başına mutluluk getirmez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "possession",
+   "pos": "noun",
+   "meanings": [
+    "mülk",
+    "sahip olunan şey"
+   ],
+   "patterns": [
+    [
+     "personal possessions",
+     "kişisel eşyalar"
+    ],
+    [
+     "material possessions",
+     "maddi varlıklar"
+    ]
+   ],
+   "example": [
+    "Refugees often lose all their possessions.",
+    "Mülteciler çoğu zaman tüm eşyalarını kaybeder."
+   ],
+   "synonyms": [
+    "belongings"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "materialism",
+   "pos": "noun",
+   "meanings": [
+    "maddecilik",
+    "materyalizm"
+   ],
+   "patterns": [
+    [
+     "consumer materialism",
+     "tüketici maddeciliği"
+    ],
+    [
+     "reject materialism",
+     "maddeciliği reddetmek"
+    ]
+   ],
+   "example": [
+    "Some critics blame advertising for growing materialism.",
+    "Bazı eleştirmenler artan maddecilikten reklamcılığı sorumlu tutuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "satisfaction",
+   "pos": "noun",
+   "meanings": [
+    "memnuniyet",
+    "tatmin"
+   ],
+   "patterns": [
+    [
+     "life satisfaction",
+     "yaşam memnuniyeti"
+    ],
+    [
+     "job satisfaction",
+     "iş tatmini"
+    ]
+   ],
+   "example": [
+    "Job satisfaction is linked to good health.",
+    "İş tatmini sağlıkla bağlantılıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "temporary",
+   "pos": "adjective",
+   "meanings": [
+    "geçici"
+   ],
+   "patterns": [
+    [
+     "a temporary job",
+     "geçici bir iş"
+    ],
+    [
+     "temporary measures",
+     "geçici önlemler"
+    ]
+   ],
+   "example": [
+    "The pleasure of buying something new is usually temporary.",
+    "Yeni bir şey almanın verdiği zevk genellikle geçicidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "restrict",
+   "pos": "verb",
+   "meanings": [
+    "kısıtlamak",
+    "sınırlamak"
+   ],
+   "patterns": [
+    [
+     "restrict access",
+     "erişimi kısıtlamak"
+    ],
+    [
+     "strictly restricted",
+     "sıkı biçimde sınırlanmış"
+    ]
+   ],
+   "example": [
+    "The law restricts advertising aimed at children.",
+    "Yasa çocuklara yönelik reklamları kısıtlıyor."
+   ],
+   "synonyms": [
+    "limit"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "vulnerable",
+   "pos": "adjective",
+   "meanings": [
+    "savunmasız",
+    "kırılgan"
+   ],
+   "patterns": [
+    [
+     "vulnerable groups",
+     "savunmasız gruplar"
+    ],
+    [
+     "vulnerable to",
+     "...e karşı savunmasız"
+    ]
+   ],
+   "example": [
+    "Older people are particularly vulnerable to fraud.",
+    "Yaşlılar dolandırıcılığa karşı özellikle savunmasızdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "surveillance",
+   "pos": "noun",
+   "meanings": [
+    "gözetim"
+   ],
+   "patterns": [
+    [
+     "surveillance cameras",
+     "güvenlik kameraları"
+    ],
+    [
+     "mass surveillance",
+     "kitlesel gözetim"
+    ]
+   ],
+   "example": [
+    "The city has installed thousands of surveillance cameras.",
+    "Kent binlerce güvenlik kamerası kurdu."
+   ],
+   "synonyms": [
+    "monitoring"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "privacy",
+   "pos": "noun",
+   "meanings": [
+    "mahremiyet",
+    "gizlilik"
+   ],
+   "patterns": [
+    [
+     "right to privacy",
+     "mahremiyet hakkı"
+    ],
+    [
+     "privacy concerns",
+     "gizlilik kaygıları"
+    ]
+   ],
+   "example": [
+    "Many users worry about their privacy online.",
+    "Birçok kullanıcı çevrimiçi gizliliği konusunda kaygılanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "collect",
+   "pos": "verb",
+   "meanings": [
+    "toplamak"
+   ],
+   "patterns": [
+    [
+     "collect data",
+     "veri toplamak"
+    ],
+    [
+     "collect information",
+     "bilgi toplamak"
+    ]
+   ],
+   "example": [
+    "Apps collect large amounts of data about their users.",
+    "Uygulamalar kullanıcıları hakkında büyük miktarda veri topluyor."
+   ],
+   "synonyms": [
+    "gather"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "personal",
+   "pos": "adjective",
+   "meanings": [
+    "kişisel"
+   ],
+   "patterns": [
+    [
+     "personal data",
+     "kişisel veriler"
+    ],
+    [
+     "personal information",
+     "kişisel bilgiler"
+    ]
+   ],
+   "example": [
+    "Never share your personal information with strangers.",
+    "Kişisel bilgilerinizi asla yabancılarla paylaşmayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "location",
+   "pos": "noun",
+   "meanings": [
+    "konum",
+    "yer"
+   ],
+   "patterns": [
+    [
+     "location data",
+     "konum verisi"
+    ],
+    [
+     "a central location",
+     "merkezi bir konum"
+    ]
+   ],
+   "example": [
+    "The app tracks the user's location.",
+    "Uygulama kullanıcının konumunu izliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "purchase",
+   "pos": "noun",
+   "meanings": [
+    "satın alma",
+    "alım"
+   ],
+   "patterns": [
+    [
+     "make a purchase",
+     "satın alma yapmak"
+    ],
+    [
+     "online purchases",
+     "çevrimiçi alışverişler"
+    ]
+   ],
+   "example": [
+    "Your recent purchases are shown in your account.",
+    "Son alışverişleriniz hesabınızda gösteriliyor."
+   ],
+   "synonyms": [
+    "buy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "profile",
+   "pos": "noun",
+   "meanings": [
+    "profil"
+   ],
+   "patterns": [
+    [
+     "build a profile",
+     "profil oluşturmak"
+    ],
+    [
+     "a detailed profile",
+     "ayrıntılı bir profil"
+    ]
+   ],
+   "example": [
+    "Companies build detailed profiles of their customers.",
+    "Şirketler müşterilerinin ayrıntılı profillerini oluşturur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "customer",
+   "pos": "noun",
+   "meanings": [
+    "müşteri"
+   ],
+   "patterns": [
+    [
+     "customer service",
+     "müşteri hizmetleri"
+    ],
+    [
+     "regular customers",
+     "düzenli müşteriler"
+    ]
+   ],
+   "example": [
+    "The shop has many regular customers.",
+    "Dükkânın birçok düzenli müşterisi var."
+   ],
+   "synonyms": [
+    "client"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "justify",
+   "pos": "verb",
+   "meanings": [
+    "haklı çıkarmak",
+    "gerekçelendirmek"
+   ],
+   "patterns": [
+    [
+     "justify a decision",
+     "bir kararı gerekçelendirmek"
+    ],
+    [
+     "be justified",
+     "haklı olmak"
+    ]
+   ],
+   "example": [
+    "How can the government justify such high spending?",
+    "Hükümet bu kadar yüksek harcamayı nasıl gerekçelendirebilir?"
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "security",
+   "pos": "noun",
+   "meanings": [
+    "güvenlik"
+   ],
+   "patterns": [
+    [
+     "national security",
+     "ulusal güvenlik"
+    ],
+    [
+     "security measures",
+     "güvenlik önlemleri"
+    ]
+   ],
+   "example": [
+    "Security at the airport has been increased.",
+    "Havalimanındaki güvenlik artırıldı."
+   ],
+   "synonyms": [
+    "safety"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "hide",
+   "pos": "verb",
+   "meanings": [
+    "saklamak",
+    "gizlemek"
+   ],
+   "patterns": [
+    [
+     "have nothing to hide",
+     "saklayacak bir şeyi olmamak"
+    ],
+    [
+     "hide the truth",
+     "gerçeği saklamak"
+    ]
+   ],
+   "example": [
+    "He tried to hide his mistake from his boss.",
+    "Hatasını patronundan saklamaya çalıştı."
+   ],
+   "synonyms": [
+    "conceal"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "abuse",
+   "pos": "noun",
+   "meanings": [
+    "kötüye kullanım",
+    "istismar"
+   ],
+   "patterns": [
+    [
+     "abuse of power",
+     "yetkinin kötüye kullanılması"
+    ],
+    [
+     "child abuse",
+     "çocuk istismarı"
+    ]
+   ],
+   "example": [
+    "Strong laws are needed to prevent the abuse of power.",
+    "Yetkinin kötüye kullanılmasını önlemek için güçlü yasalar gerekir."
+   ],
+   "synonyms": [
+    "misuse"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "chilling",
+   "pos": "adjective",
+   "meanings": [
+    "caydırıcı",
+    "ürkütücü"
+   ],
+   "patterns": [
+    [
+     "a chilling effect",
+     "caydırıcı etki"
+    ],
+    [
+     "chilling effect on free speech",
+     "ifade özgürlüğü üzerinde caydırıcı etki"
+    ]
+   ],
+   "example": [
+    "Surveillance may have a chilling effect on free speech.",
+    "Gözetimin ifade özgürlüğü üzerinde caydırıcı bir etkisi olabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "fertility",
+   "pos": "noun",
+   "meanings": [
+    "doğurganlık"
+   ],
+   "patterns": [
+    [
+     "fertility rate",
+     "doğurganlık hızı"
+    ],
+    [
+     "falling fertility",
+     "düşen doğurganlık"
+    ]
+   ],
+   "example": [
+    "The fertility rate has fallen below two children per woman.",
+    "Doğurganlık hızı kadın başına iki çocuğun altına düştü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "replacement",
+   "pos": "noun",
+   "meanings": [
+    "yerine koyma",
+    "ikame"
+   ],
+   "patterns": [
+    [
+     "replacement level",
+     "yenilenme düzeyi"
+    ],
+    [
+     "a replacement for",
+     "...in yerine geçen"
+    ]
+   ],
+   "example": [
+    "The fertility rate is below replacement level.",
+    "Doğurganlık hızı yenilenme düzeyinin altında."
+   ],
+   "synonyms": [
+    "substitute"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shrink",
+   "pos": "verb",
+   "meanings": [
+    "küçülmek",
+    "azalmak"
+   ],
+   "patterns": [
+    [
+     "shrink rapidly",
+     "hızla küçülmek"
+    ],
+    [
+     "a shrinking population",
+     "küçülen nüfus"
+    ]
+   ],
+   "example": [
+    "Villages shrink when young people move to the cities.",
+    "Gençler kentlere taşındığında köyler küçülür."
+   ],
+   "synonyms": [
+    "decrease"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "contraception",
+   "pos": "noun",
+   "meanings": [
+    "doğum kontrolü"
+   ],
+   "patterns": [
+    [
+     "access to contraception",
+     "doğum kontrolüne erişim"
+    ],
+    [
+     "modern contraception",
+     "modern doğum kontrolü yöntemleri"
+    ]
+   ],
+   "example": [
+    "Access to contraception has improved women's health.",
+    "Doğum kontrolüne erişim kadın sağlığını iyileştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "raise",
+   "pos": "verb",
+   "meanings": [
+    "yetiştirmek",
+    "artırmak"
+   ],
+   "patterns": [
+    [
+     "raise children",
+     "çocuk yetiştirmek"
+    ],
+    [
+     "raise money",
+     "para toplamak"
+    ]
+   ],
+   "example": [
+    "It is expensive to raise children in big cities.",
+    "Büyük kentlerde çocuk yetiştirmek pahalıdır."
+   ],
+   "synonyms": [
+    "bring up"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "housing",
+   "pos": "noun",
+   "meanings": [
+    "konut"
+   ],
+   "patterns": [
+    [
+     "affordable housing",
+     "uygun fiyatlı konut"
+    ],
+    [
+     "housing shortage",
+     "konut sıkıntısı"
+    ]
+   ],
+   "example": [
+    "There is a serious shortage of affordable housing.",
+    "Ciddi bir uygun fiyatlı konut sıkıntısı var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "incentive",
+   "pos": "noun",
+   "meanings": [
+    "teşvik"
+   ],
+   "patterns": [
+    [
+     "financial incentives",
+     "mali teşvikler"
+    ],
+    [
+     "an incentive to",
+     "...için bir teşvik"
+    ]
+   ],
+   "example": [
+    "Tax cuts can be an incentive to invest.",
+    "Vergi indirimleri yatırım için bir teşvik olabilir."
+   ],
+   "synonyms": [
+    "encouragement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cash",
+   "pos": "noun",
+   "meanings": [
+    "nakit",
+    "para"
+   ],
+   "patterns": [
+    [
+     "cash payments",
+     "nakit ödemeler"
+    ],
+    [
+     "cash transfer",
+     "nakit transferi"
+    ]
+   ],
+   "example": [
+    "Families receive a cash payment for each new baby.",
+    "Aileler her yeni bebek için nakit ödeme alıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "modest",
+   "pos": "adjective",
+   "meanings": [
+    "mütevazı",
+    "sınırlı"
+   ],
+   "patterns": [
+    [
+     "a modest increase",
+     "küçük bir artış"
+    ],
+    [
+     "modest effect",
+     "sınırlı etki"
+    ]
+   ],
+   "example": [
+    "The policy had only a modest effect.",
+    "Politikanın yalnızca sınırlı bir etkisi oldu."
+   ],
+   "synonyms": [
+    "small",
+    "limited"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "workforce",
+   "pos": "noun",
+   "meanings": [
+    "işgücü"
+   ],
+   "patterns": [
+    [
+     "a skilled workforce",
+     "nitelikli işgücü"
+    ],
+    [
+     "enter the workforce",
+     "işgücüne katılmak"
+    ]
+   ],
+   "example": [
+    "The country needs a more educated workforce.",
+    "Ülkenin daha eğitimli bir işgücüne ihtiyacı var."
+   ],
+   "synonyms": [
+    "labour force"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "decade",
+   "pos": "noun",
+   "meanings": [
+    "on yıl"
+   ],
+   "patterns": [
+    [
+     "over the past decade",
+     "son on yılda"
+    ],
+    [
+     "for decades",
+     "on yıllardır"
+    ]
+   ],
+   "example": [
+    "Prices have doubled over the past decade.",
+    "Fiyatlar son on yılda iki katına çıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "combination",
+   "pos": "noun",
+   "meanings": [
+    "bileşim",
+    "birleşim"
+   ],
+   "patterns": [
+    [
+     "a combination of",
+     "...in birleşimi"
+    ],
+    [
+     "in combination with",
+     "...ile birlikte"
+    ]
+   ],
+   "example": [
+    "A combination of factors led to the crisis.",
+    "Bir dizi etkenin birleşimi krize yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "tourism",
+   "pos": "noun",
+   "meanings": [
+    "turizm"
+   ],
+   "patterns": [
+    [
+     "mass tourism",
+     "kitle turizmi"
+    ],
+    [
+     "tourism industry",
+     "turizm sektörü"
+    ]
+   ],
+   "example": [
+    "Tourism is the main source of income on the island.",
+    "Turizm adadaki temel gelir kaynağıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "visitor",
+   "pos": "noun",
+   "meanings": [
+    "ziyaretçi"
+   ],
+   "patterns": [
+    [
+     "foreign visitors",
+     "yabancı ziyaretçiler"
+    ],
+    [
+     "attract visitors",
+     "ziyaretçi çekmek"
+    ]
+   ],
+   "example": [
+    "The museum attracts millions of visitors every year.",
+    "Müze her yıl milyonlarca ziyaretçi çekiyor."
+   ],
+   "synonyms": [
+    "tourist"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "revenue",
+   "pos": "noun",
+   "meanings": [
+    "gelir",
+    "hasılat"
+   ],
+   "patterns": [
+    [
+     "tax revenue",
+     "vergi geliri"
+    ],
+    [
+     "generate revenue",
+     "gelir elde etmek"
+    ]
+   ],
+   "example": [
+    "Tourism generates a large share of the country's revenue.",
+    "Turizm ülkenin gelirinin büyük bir payını sağlıyor."
+   ],
+   "synonyms": [
+    "income"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "heritage",
+   "pos": "noun",
+   "meanings": [
+    "miras"
+   ],
+   "patterns": [
+    [
+     "cultural heritage",
+     "kültürel miras"
+    ],
+    [
+     "heritage site",
+     "miras alanı"
+    ]
+   ],
+   "example": [
+    "The old town is part of the world's cultural heritage.",
+    "Eski kent dünyanın kültürel mirasının bir parçasıdır."
+   ],
+   "synonyms": [
+    "legacy"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "overtourism",
+   "pos": "noun",
+   "meanings": [
+    "aşırı turizm"
+   ],
+   "patterns": [
+    [
+     "problems of overtourism",
+     "aşırı turizmin sorunları"
+    ],
+    [
+     "tackle overtourism",
+     "aşırı turizmle mücadele etmek"
+    ]
+   ],
+   "example": [
+    "Several cities have taken measures against overtourism.",
+    "Birkaç kent aşırı turizme karşı önlemler aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "crowded",
+   "pos": "adjective",
+   "meanings": [
+    "kalabalık"
+   ],
+   "patterns": [
+    [
+     "crowded streets",
+     "kalabalık sokaklar"
+    ],
+    [
+     "overcrowded",
+     "aşırı kalabalık"
+    ]
+   ],
+   "example": [
+    "The beaches are crowded in August.",
+    "Plajlar ağustosta kalabalıktır."
+   ],
+   "synonyms": [
+    "busy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "local",
+   "pos": "noun",
+   "meanings": [
+    "yerli",
+    "yöre halkı"
+   ],
+   "patterns": [
+    [
+     "locals and tourists",
+     "yöre halkı ve turistler"
+    ],
+    [
+     "ask the locals",
+     "yerlilere sormak"
+    ]
+   ],
+   "example": [
+    "Many locals cannot afford to live in the old town.",
+    "Birçok yerli eski kentte yaşayamayacak kadar yoksul."
+   ],
+   "synonyms": [
+    "resident"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "short-term",
+   "pos": "adjective",
+   "meanings": [
+    "kısa süreli"
+   ],
+   "patterns": [
+    [
+     "short-term rentals",
+     "kısa süreli kiralamalar"
+    ],
+    [
+     "short-term goals",
+     "kısa vadeli hedefler"
+    ]
+   ],
+   "example": [
+    "Short-term rentals have reduced the supply of homes.",
+    "Kısa süreli kiralamalar konut arzını azalttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "authentic",
+   "pos": "adjective",
+   "meanings": [
+    "özgün",
+    "sahici"
+   ],
+   "patterns": [
+    [
+     "authentic culture",
+     "özgün kültür"
+    ],
+    [
+     "an authentic experience",
+     "sahici bir deneyim"
+    ]
+   ],
+   "example": [
+    "Tourists look for authentic local food.",
+    "Turistler özgün yerel yemekler arıyor."
+   ],
+   "synonyms": [
+    "genuine"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "souvenir",
+   "pos": "noun",
+   "meanings": [
+    "hatıra eşyası"
+   ],
+   "patterns": [
+    [
+     "souvenir shop",
+     "hediyelik eşya dükkânı"
+    ],
+    [
+     "buy souvenirs",
+     "hatıra eşyası almak"
+    ]
+   ],
+   "example": [
+    "Traditional shops have been replaced by souvenir shops.",
+    "Geleneksel dükkânların yerini hediyelik eşya dükkânları aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "limit",
+   "pos": "verb",
+   "meanings": [
+    "sınırlamak"
+   ],
+   "patterns": [
+    [
+     "limit the number of",
+     "...in sayısını sınırlamak"
+    ],
+    [
+     "strictly limited",
+     "sıkı biçimde sınırlandırılmış"
+    ]
+   ],
+   "example": [
+    "The city decided to limit the number of cruise ships.",
+    "Kent kruvaziyer gemilerinin sayısını sınırlamaya karar verdi."
+   ],
+   "synonyms": [
+    "restrict"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "fee",
+   "pos": "noun",
+   "meanings": [
+    "ücret",
+    "harç"
+   ],
+   "patterns": [
+    [
+     "entrance fee",
+     "giriş ücreti"
+    ],
+    [
+     "pay a fee",
+     "ücret ödemek"
+    ]
+   ],
+   "example": [
+    "Visitors must pay a small entrance fee.",
+    "Ziyaretçilerin küçük bir giriş ücreti ödemesi gerekir."
+   ],
+   "synonyms": [
+    "charge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "balance",
+   "pos": "verb",
+   "meanings": [
+    "dengelemek"
+   ],
+   "patterns": [
+    [
+     "balance the needs of",
+     "...in ihtiyaçlarını dengelemek"
+    ],
+    [
+     "balance against",
+     "...e karşı dengelemek"
+    ]
+   ],
+   "example": [
+    "It is difficult to balance work and family life.",
+    "İş ve aile yaşamını dengelemek zordur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "endangered",
+   "pos": "adjective",
+   "meanings": [
+    "tehlike altındaki",
+    "yok olma tehlikesindeki"
+   ],
+   "patterns": [
+    [
+     "endangered languages",
+     "yok olma tehlikesindeki diller"
+    ],
+    [
+     "endangered species",
+     "nesli tehlikedeki türler"
+    ]
+   ],
+   "example": [
+    "Nearly half of the world's languages are considered endangered.",
+    "Dünya dillerinin neredeyse yarısı yok olma tehlikesinde kabul ediliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "speaker",
+   "pos": "noun",
+   "meanings": [
+    "konuşur",
+    "konuşmacı"
+   ],
+   "patterns": [
+    [
+     "native speaker",
+     "anadili konuşuru"
+    ],
+    [
+     "the last speakers",
+     "son konuşurlar"
+    ]
+   ],
+   "example": [
+    "The language has fewer than a thousand speakers.",
+    "Dilin binden az konuşuru var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "elderly",
+   "pos": "adjective",
+   "meanings": [
+    "yaşlı"
+   ],
+   "patterns": [
+    [
+     "elderly people",
+     "yaşlı insanlar"
+    ],
+    [
+     "care for the elderly",
+     "yaşlı bakımı"
+    ]
+   ],
+   "example": [
+    "Many elderly people live alone.",
+    "Birçok yaşlı yalnız yaşıyor."
+   ],
+   "synonyms": [
+    "old"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "dominant",
+   "pos": "adjective",
+   "meanings": [
+    "baskın",
+    "egemen"
+   ],
+   "patterns": [
+    [
+     "the dominant language",
+     "baskın dil"
+    ],
+    [
+     "a dominant position",
+     "egemen bir konum"
+    ]
+   ],
+   "example": [
+    "English has become the dominant language of science.",
+    "İngilizce bilimin baskın dili hâline geldi."
+   ],
+   "synonyms": [
+    "main",
+    "leading"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "prestige",
+   "pos": "noun",
+   "meanings": [
+    "saygınlık",
+    "prestij"
+   ],
+   "patterns": [
+    [
+     "social prestige",
+     "toplumsal saygınlık"
+    ],
+    [
+     "high prestige",
+     "yüksek prestij"
+    ]
+   ],
+   "example": [
+    "Some jobs carry more prestige than others.",
+    "Bazı işler diğerlerinden daha fazla saygınlık taşır."
+   ],
+   "synonyms": [
+    "status"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "abandon",
+   "pos": "verb",
+   "meanings": [
+    "terk etmek",
+    "bırakmak"
+   ],
+   "patterns": [
+    [
+     "abandon a plan",
+     "bir plandan vazgeçmek"
+    ],
+    [
+     "be abandoned",
+     "terk edilmek"
+    ]
+   ],
+   "example": [
+    "Many villages were abandoned after the war.",
+    "Savaştan sonra birçok köy terk edildi."
+   ],
+   "synonyms": [
+    "give up"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "linguist",
+   "pos": "noun",
+   "meanings": [
+    "dilbilimci"
+   ],
+   "patterns": [
+    [
+     "linguists estimate",
+     "dilbilimciler tahmin ediyor"
+    ],
+    [
+     "a field linguist",
+     "saha dilbilimcisi"
+    ]
+   ],
+   "example": [
+    "Linguists have recorded the last speakers of the language.",
+    "Dilbilimciler dilin son konuşurlarını kayda aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unique",
+   "pos": "adjective",
+   "meanings": [
+    "eşsiz",
+    "benzersiz"
+   ],
+   "patterns": [
+    [
+     "unique features",
+     "benzersiz özellikler"
+    ],
+    [
+     "unique to",
+     "...e özgü"
+    ]
+   ],
+   "example": [
+    "Each language offers a unique way of seeing the world.",
+    "Her dil dünyayı görmenin eşsiz bir yolunu sunar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "knowledge",
+   "pos": "noun",
+   "meanings": [
+    "bilgi"
+   ],
+   "patterns": [
+    [
+     "local knowledge",
+     "yerel bilgi"
+    ],
+    [
+     "scientific knowledge",
+     "bilimsel bilgi"
+    ]
+   ],
+   "example": [
+    "Farmers have deep knowledge of local plants.",
+    "Çiftçilerin yerel bitkiler hakkında derin bilgisi vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "oral",
+   "pos": "adjective",
+   "meanings": [
+    "sözlü"
+   ],
+   "patterns": [
+    [
+     "oral tradition",
+     "sözlü gelenek"
+    ],
+    [
+     "oral history",
+     "sözlü tarih"
+    ]
+   ],
+   "example": [
+    "The stories survived through oral tradition.",
+    "Hikâyeler sözlü gelenek sayesinde ayakta kaldı."
+   ],
+   "synonyms": [
+    "spoken"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "revive",
+   "pos": "verb",
+   "meanings": [
+    "canlandırmak",
+    "yeniden hayata geçirmek"
+   ],
+   "patterns": [
+    [
+     "revive a language",
+     "bir dili canlandırmak"
+    ],
+    [
+     "revive the economy",
+     "ekonomiyi canlandırmak"
+    ]
+   ],
+   "example": [
+    "The community is trying to revive its traditional music.",
+    "Topluluk geleneksel müziğini canlandırmaya çalışıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "medium",
+   "pos": "noun",
+   "meanings": [
+    "araç",
+    "ortam"
+   ],
+   "patterns": [
+    [
+     "medium of instruction",
+     "eğitim dili"
+    ],
+    [
+     "a medium of communication",
+     "bir iletişim aracı"
+    ]
+   ],
+   "example": [
+    "English is the medium of instruction at the university.",
+    "Üniversitede eğitim dili İngilizcedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "instruction",
+   "pos": "noun",
+   "meanings": [
+    "öğretim",
+    "talimat"
+   ],
+   "patterns": [
+    [
+     "medium of instruction",
+     "öğretim dili"
+    ],
+    [
+     "follow instructions",
+     "talimatlara uymak"
+    ]
+   ],
+   "example": [
+    "Instruction is given in both languages.",
+    "Öğretim her iki dilde de yapılıyor."
+   ],
+   "synonyms": [
+    "teaching"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Social mobility",
+   "sentences": [
+    [
+     "Social mobility refers to the extent to which people can move to a different economic position from that of their parents.",
+     "Toplumsal hareketlilik, insanların ebeveynlerininkinden farklı bir ekonomik konuma ne ölçüde geçebildiğini ifade eder."
+    ],
+    [
+     "In societies with low mobility, there is a strong correlation between the income or occupation of one generation and the next.",
+     "Hareketliliğin düşük olduğu toplumlarda bir kuşağın geliri ya da mesleğiyle bir sonrakininki arasında güçlü bir bağıntı vardır."
+    ],
+    [
+     "Children from wealthy families are advantaged in many ways: they can attend better schools, pay for private tutors and use their parents' networks to find jobs.",
+     "Varlıklı ailelerden gelen çocuklar birçok bakımdan avantajlıdır: daha iyi okullara gidebilir, özel öğretmenlere para ödeyebilir ve iş bulmak için ebeveynlerinin çevrelerini kullanabilirler."
+    ],
+    [
+     "Although modern societies claim to reward merit, such differences persist.",
+     "Modern toplumlar liyakati ödüllendirdiklerini ileri sürse de bu tür farklılıklar sürüyor."
+    ],
+    [
+     "Many economists therefore argue that equal opportunity cannot be achieved by schools alone, because children also inherit advantages from their families.",
+     "Bu nedenle birçok iktisatçı, çocuklar ailelerinden avantajlar da miras aldığı için fırsat eşitliğinin yalnızca okullarla sağlanamayacağını savunur."
+    ]
+   ],
+   "targets": [
+    [
+     "social mobility",
+     "Social mobility"
+    ],
+    [
+     "extent",
+     "extent"
+    ],
+    [
+     "parent",
+     "parents"
+    ],
+    [
+     "correlation",
+     "correlation"
+    ],
+    [
+     "occupation",
+     "occupation"
+    ],
+    [
+     "generation",
+     "generation"
+    ],
+    [
+     "advantage",
+     "advantaged"
+    ],
+    [
+     "tutor",
+     "tutors"
+    ],
+    [
+     "network",
+     "networks"
+    ],
+    [
+     "merit",
+     "merit"
+    ],
+    [
+     "persist",
+     "persist"
+    ],
+    [
+     "economist",
+     "economists"
+    ],
+    [
+     "opportunity",
+     "opportunity"
+    ],
+    [
+     "inherit",
+     "inherit"
+    ],
+    [
+     "income",
+     "income"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how family background affects people's chances of moving up in society",
+      "why private tutors are expensive",
+      "how schools choose their pupils",
+      "why parents should change jobs",
+      "the history of social classes"
+     ],
+     "answer": 0,
+     "explanation": "Metin aile geçmişinin insanların toplumda yükselme şansını nasıl etkilediğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that in a society with high social mobility ___.",
+     "options": [
+      "parents' income would predict less about their children's income",
+      "all children would attend the same school",
+      "nobody would inherit anything",
+      "private tutors would be banned",
+      "incomes would be identical"
+     ],
+     "answer": 0,
+     "explanation": "Düşük hareketlilikte kuşaklar arasında güçlü bağıntı var; yüksek hareketlilikte ebeveyn geliri çocuğun gelirini daha az belirler."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'persist' in the passage is closest in meaning to ___.",
+     "options": [
+      "continue to exist",
+      "disappear",
+      "grow quickly",
+      "change direction",
+      "become illegal"
+     ],
+     "answer": 0,
+     "explanation": "'such differences persist' bu farklılıklar sürüyor demektir.",
+     "word": "persist"
+    }
+   ]
+  },
+  {
+   "title": "The gig economy",
+   "sentences": [
+    [
+     "In the gig economy, people work as drivers, delivery riders or freelancers, finding individual tasks through online platforms rather than holding a permanent job.",
+     "Gig ekonomisinde insanlar kalıcı bir işte çalışmak yerine çevrimiçi platformlar aracılığıyla tek tek işler bularak sürücü, kurye ya da serbest çalışan olarak çalışır."
+    ],
+    [
+     "Supporters emphasise the flexibility it offers, since workers can choose their own schedule.",
+     "Destekleyenler, çalışanlar kendi programlarını seçebildiği için sunduğu esnekliği vurgular."
+    ],
+    [
+     "However, because these workers are usually classified as self-employed rather than as employees, they are often not entitled to paid holiday, sick pay or the minimum wage.",
+     "Ancak bu çalışanlar genellikle işçi değil serbest çalışan olarak sınıflandırıldığından çoğu zaman ücretli izin, hastalık ödeneği ya da asgari ücret hakları yoktur."
+    ],
+    [
+     "Their income can also change greatly from week to week, which makes their situation insecure.",
+     "Gelirleri de haftadan haftaya büyük ölçüde değişebilir; bu da durumlarını güvencesiz kılar."
+    ],
+    [
+     "Several countries have introduced legislation to give platform workers more protection.",
+     "Birkaç ülke platform çalışanlarına daha fazla koruma sağlamak için yasa çıkardı."
+    ]
+   ],
+   "targets": [
+    [
+     "gig economy",
+     "gig economy"
+    ],
+    [
+     "driver",
+     "drivers"
+    ],
+    [
+     "delivery",
+     "delivery"
+    ],
+    [
+     "task",
+     "tasks"
+    ],
+    [
+     "legislation",
+     "legislation"
+    ],
+    [
+     "emphasise",
+     "emphasise"
+    ],
+    [
+     "flexibility",
+     "flexibility"
+    ],
+    [
+     "schedule",
+     "schedule"
+    ],
+    [
+     "classify",
+     "classified"
+    ],
+    [
+     "self-employed",
+     "self-employed"
+    ],
+    [
+     "employee",
+     "employees"
+    ],
+    [
+     "entitle",
+     "entitled"
+    ],
+    [
+     "holiday",
+     "holiday"
+    ],
+    [
+     "minimum",
+     "minimum"
+    ],
+    [
+     "insecure",
+     "insecure"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the advantages and disadvantages of work found through online platforms",
+      "how to become a delivery driver",
+      "why platforms pay high wages",
+      "the history of taxis",
+      "how to set up an online business"
+     ],
+     "answer": 0,
+     "explanation": "Metin çevrimiçi platformlar üzerinden bulunan işlerin avantaj ve dezavantajlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if gig workers were classified as employees, they would probably ___.",
+     "options": [
+      "receive more legal protection",
+      "lose all their flexibility immediately",
+      "earn less than the minimum wage",
+      "no longer use online platforms",
+      "pay no taxes"
+     ],
+     "answer": 0,
+     "explanation": "İşçi sayılsalar ücretli izin ve asgari ücret gibi haklardan yararlanır, daha fazla yasal koruma alırlardı."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'insecure' in the passage is closest in meaning to ___.",
+     "options": [
+      "uncertain and unprotected",
+      "dangerous to health",
+      "well paid",
+      "illegal",
+      "boring"
+     ],
+     "answer": 0,
+     "explanation": "'makes their situation insecure' durumlarını belirsiz ve güvencesiz kılar demektir.",
+     "word": "insecure"
+    }
+   ]
+  },
+  {
+   "title": "Advertising and happiness",
+   "sentences": [
+    [
+     "Modern advertising does more than provide information about products; it tries to persuade people that consumption will improve their lives.",
+     "Modern reklamcılık ürünler hakkında bilgi vermekten fazlasını yapar; insanları tüketimin yaşamlarını iyileştireceğine ikna etmeye çalışır."
+    ],
+    [
+     "Advertisements often associate goods with a desirable lifestyle, suggesting that happiness can be bought.",
+     "Reklamlar çoğu zaman malları arzu edilen bir yaşam tarzıyla ilişkilendirerek mutluluğun satın alınabileceğini ima eder."
+    ],
+    [
+     "Research in psychology, however, suggests that people who place great value on possessions, a tendency known as materialism, report lower satisfaction with their lives.",
+     "Ancak psikoloji araştırmaları, maddecilik olarak bilinen bir eğilimle eşyalara büyük değer veren kişilerin yaşamlarından daha düşük memnuniyet bildirdiğini gösteriyor."
+    ],
+    [
+     "The pleasure of buying something new is usually temporary.",
+     "Yeni bir şey almanın verdiği zevk genellikle geçicidir."
+    ],
+    [
+     "For this reason, some countries restrict advertising aimed at children, who are considered especially vulnerable to its influence.",
+     "Bu nedenle bazı ülkeler, etkisine karşı özellikle savunmasız kabul edilen çocuklara yönelik reklamları kısıtlıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "advertising",
+     "advertising"
+    ],
+    [
+     "product",
+     "products"
+    ],
+    [
+     "persuade",
+     "persuade"
+    ],
+    [
+     "consumption",
+     "consumption"
+    ],
+    [
+     "associate",
+     "associate"
+    ],
+    [
+     "goods",
+     "goods"
+    ],
+    [
+     "lifestyle",
+     "lifestyle"
+    ],
+    [
+     "happiness",
+     "happiness"
+    ],
+    [
+     "possession",
+     "possessions"
+    ],
+    [
+     "materialism",
+     "materialism"
+    ],
+    [
+     "satisfaction",
+     "satisfaction"
+    ],
+    [
+     "temporary",
+     "temporary"
+    ],
+    [
+     "restrict",
+     "restrict"
+    ],
+    [
+     "vulnerable",
+     "vulnerable"
+    ],
+    [
+     "influence",
+     "influence"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how advertising links buying with happiness, and evidence that challenges this",
+      "how to design a successful advertisement",
+      "why children should buy more toys",
+      "the history of television",
+      "why materialism makes people richer"
+     ],
+     "answer": 0,
+     "explanation": "Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğini ve buna karşı çıkan kanıtları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the message of many advertisements ___.",
+     "options": [
+      "is not supported by psychological research",
+      "is scientifically proven",
+      "aims to reduce consumption",
+      "is designed mainly for researchers",
+      "has no effect on children"
+     ],
+     "answer": 0,
+     "explanation": "Araştırmalar maddeci kişilerin daha az memnun olduğunu gösteriyor; reklamların mesajı araştırmayla desteklenmiyor."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'temporary' in the passage is closest in meaning to ___.",
+     "options": [
+      "short-lived",
+      "permanent",
+      "expensive",
+      "strong",
+      "common"
+     ],
+     "answer": 0,
+     "explanation": "'usually temporary' genellikle kısa sürelidir demektir.",
+     "word": "temporary"
+    }
+   ]
+  },
+  {
+   "title": "Surveillance and privacy",
+   "sentences": [
+    [
+     "Today, governments and companies collect enormous amounts of personal data, from our location and online searches to our purchases and contacts.",
+     "Bugün hükümetler ve şirketler konumumuzdan ve çevrimiçi aramalarımızdan alışverişlerimize ve bağlantılarımıza kadar muazzam miktarda kişisel veri topluyor."
+    ],
+    [
+     "Companies use this information to build detailed profiles of customers and show them targeted advertisements.",
+     "Şirketler bu bilgileri müşterilerin ayrıntılı profillerini oluşturmak ve onlara hedefli reklamlar göstermek için kullanıyor."
+    ],
+    [
+     "Governments often justify surveillance on grounds of security, and some citizens accept it, saying that they have nothing to hide.",
+     "Hükümetler gözetimi çoğu zaman güvenlik gerekçesiyle haklı çıkarır ve bazı vatandaşlar saklayacak bir şeyleri olmadığını söyleyerek bunu kabul eder."
+    ],
+    [
+     "Critics reply that privacy is a basic right and that collected data can be stolen or used for abuse.",
+     "Eleştirmenler mahremiyetin temel bir hak olduğunu ve toplanan verilerin çalınabileceğini ya da kötüye kullanılabileceğini söyleyerek karşılık verir."
+    ],
+    [
+     "They also warn that people who know they are being watched may avoid expressing opinions, a so-called chilling effect.",
+     "Ayrıca izlendiğini bilen insanların görüş bildirmekten kaçınabileceği konusunda uyarıyorlar; buna caydırıcı etki deniyor."
+    ]
+   ],
+   "targets": [
+    [
+     "collect",
+     "collect"
+    ],
+    [
+     "personal",
+     "personal"
+    ],
+    [
+     "location",
+     "location"
+    ],
+    [
+     "purchase",
+     "purchases"
+    ],
+    [
+     "profile",
+     "profiles"
+    ],
+    [
+     "customer",
+     "customers"
+    ],
+    [
+     "justify",
+     "justify"
+    ],
+    [
+     "surveillance",
+     "surveillance"
+    ],
+    [
+     "security",
+     "security"
+    ],
+    [
+     "citizen",
+     "citizens"
+    ],
+    [
+     "hide",
+     "hide"
+    ],
+    [
+     "privacy",
+     "privacy"
+    ],
+    [
+     "abuse",
+     "abuse"
+    ],
+    [
+     "opinion",
+     "opinions"
+    ],
+    [
+     "chilling",
+     "chilling"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the collection of personal data and the debate between security and privacy",
+      "how to protect your computer from viruses",
+      "why advertisements are illegal",
+      "the history of the internet",
+      "how governments fight crime"
+     ],
+     "answer": 0,
+     "explanation": "Metin kişisel verilerin toplanmasını ve güvenlik ile mahremiyet arasındaki tartışmayı anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a chilling effect could ___.",
+     "options": [
+      "weaken public debate",
+      "improve national security",
+      "increase online shopping",
+      "make data safer",
+      "encourage people to share opinions"
+     ],
+     "answer": 0,
+     "explanation": "İnsanlar görüş bildirmekten kaçınırsa kamusal tartışma zayıflar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'justify' in the passage is closest in meaning to ___.",
+     "options": [
+      "give reasons to defend",
+      "hide",
+      "reduce",
+      "criticise",
+      "pay for"
+     ],
+     "answer": 0,
+     "explanation": "'justify surveillance on grounds of security' gözetimi güvenlik gerekçesiyle savunmak demektir.",
+     "word": "justify"
+    }
+   ]
+  },
+  {
+   "title": "Falling birth rates",
+   "sentences": [
+    [
+     "In many countries, the fertility rate has fallen below the replacement level of about 2.1 children per woman, which means that, without migration, the population will eventually shrink.",
+     "Birçok ülkede doğurganlık hızı kadın başına yaklaşık 2,1 çocuk olan yenilenme düzeyinin altına düştü; bu da göç olmadan nüfusun sonunda küçüleceği anlamına gelir."
+    ],
+    [
+     "The reasons include wider access to contraception, more women in higher education and the workforce, and the high cost of raising children and of housing.",
+     "Nedenler arasında doğum kontrolüne daha geniş erişim, yükseköğretimde ve işgücünde daha fazla kadın bulunması ve çocuk yetiştirmenin ve konutun yüksek maliyeti yer alır."
+    ],
+    [
+     "Some governments offer incentives such as cash payments for each new baby, but most studies find only a modest effect.",
+     "Bazı hükümetler her yeni bebek için nakit ödeme gibi teşvikler sunuyor, ancak çoğu çalışma yalnızca sınırlı bir etki buluyor."
+    ],
+    [
+     "Over the coming decades, countries may need a combination of policies, including better childcare and immigration.",
+     "Önümüzdeki on yıllarda ülkelerin daha iyi çocuk bakımı ve göç dahil bir dizi politikanın birleşimine ihtiyacı olabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "fertility",
+     "fertility"
+    ],
+    [
+     "replacement",
+     "replacement"
+    ],
+    [
+     "migration",
+     "migration"
+    ],
+    [
+     "shrink",
+     "shrink"
+    ],
+    [
+     "contraception",
+     "contraception"
+    ],
+    [
+     "workforce",
+     "workforce"
+    ],
+    [
+     "raise",
+     "raising"
+    ],
+    [
+     "housing",
+     "housing"
+    ],
+    [
+     "incentive",
+     "incentives"
+    ],
+    [
+     "cash",
+     "cash"
+    ],
+    [
+     "modest",
+     "modest"
+    ],
+    [
+     "decade",
+     "decades"
+    ],
+    [
+     "combination",
+     "combination"
+    ],
+    [
+     "childcare",
+     "childcare"
+    ],
+    [
+     "population",
+     "population"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why birth rates have fallen and how governments respond",
+      "why families should have more children",
+      "how contraception works",
+      "the cost of housing in big cities",
+      "the history of immigration"
+     ],
+     "answer": 0,
+     "explanation": "Metin doğum oranlarının neden düştüğünü ve hükümetlerin nasıl tepki verdiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that cash payments for babies ___.",
+     "options": [
+      "are unlikely to solve the problem on their own",
+      "have doubled birth rates",
+      "are the main cause of falling fertility",
+      "are no longer offered anywhere",
+      "have increased housing costs"
+     ],
+     "answer": 0,
+     "explanation": "Çoğu çalışma yalnızca sınırlı etki buluyor ve bir politika bileşimi gerekiyor; nakit ödemeler tek başına sorunu çözmez."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'modest' in the passage is closest in meaning to ___.",
+     "options": [
+      "small",
+      "large",
+      "harmful",
+      "immediate",
+      "surprising"
+     ],
+     "answer": 0,
+     "explanation": "'only a modest effect' yalnızca küçük bir etki demektir.",
+     "word": "modest"
+    }
+   ]
+  },
+  {
+   "title": "The costs of tourism",
+   "sentences": [
+    [
+     "Tourism brings revenue and jobs, and it can help to protect cultural heritage by giving people a reason to preserve it.",
+     "Turizm gelir ve iş getirir; insanlara kültürel mirası korumak için bir neden vererek onun korunmasına da yardım edebilir."
+    ],
+    [
+     "Yet in some popular destinations, the number of visitors has grown so large that residents now complain of overtourism.",
+     "Ancak bazı popüler yerlerde ziyaretçi sayısı o kadar büyüdü ki sakinler artık aşırı turizmden yakınıyor."
+    ],
+    [
+     "Streets become crowded, and short-term rentals for tourists push up rents, forcing locals to move out.",
+     "Sokaklar kalabalıklaşıyor ve turistlere yönelik kısa süreli kiralamalar kiraları yükselterek yerlileri taşınmaya zorluyor."
+    ],
+    [
+     "Ironically, the authentic atmosphere that attracted visitors may disappear as traditional shops are replaced by souvenir shops.",
+     "İronik olarak, geleneksel dükkânların yerini hediyelik eşya dükkânları aldıkça ziyaretçileri çeken özgün atmosfer kaybolabilir."
+    ],
+    [
+     "Some cities now limit the number of cruise ships or charge entry fees, trying to balance the needs of residents and tourists.",
+     "Bazı kentler artık sakinlerin ve turistlerin ihtiyaçlarını dengelemeye çalışarak kruvaziyer gemilerinin sayısını sınırlıyor ya da giriş ücreti alıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "tourism",
+     "Tourism"
+    ],
+    [
+     "revenue",
+     "revenue"
+    ],
+    [
+     "heritage",
+     "heritage"
+    ],
+    [
+     "visitor",
+     "visitors"
+    ],
+    [
+     "resident",
+     "residents"
+    ],
+    [
+     "overtourism",
+     "overtourism"
+    ],
+    [
+     "crowded",
+     "crowded"
+    ],
+    [
+     "short-term",
+     "short-term"
+    ],
+    [
+     "rent",
+     "rents"
+    ],
+    [
+     "local",
+     "locals"
+    ],
+    [
+     "authentic",
+     "authentic"
+    ],
+    [
+     "souvenir",
+     "souvenir"
+    ],
+    [
+     "limit",
+     "limit"
+    ],
+    [
+     "fee",
+     "fees"
+    ],
+    [
+     "balance",
+     "balance"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the benefits and problems that large numbers of tourists bring to popular places",
+      "how to plan a cheap holiday",
+      "why cruise ships are dangerous",
+      "the history of souvenir shops",
+      "why tourism has declined"
+     ],
+     "answer": 0,
+     "explanation": "Metin çok sayıda turistin popüler yerlere getirdiği yararları ve sorunları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that overtourism can ___.",
+     "options": [
+      "destroy the very qualities that make a place attractive",
+      "lower rents for local people",
+      "make streets quieter",
+      "increase the number of traditional shops",
+      "be solved only by building more hotels"
+     ],
+     "answer": 0,
+     "explanation": "Ziyaretçileri çeken özgün atmosfer kaybolabilir; aşırı turizm bir yeri çekici kılan nitelikleri yok edebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'authentic' in the passage is closest in meaning to ___.",
+     "options": [
+      "genuine",
+      "modern",
+      "expensive",
+      "noisy",
+      "foreign"
+     ],
+     "answer": 0,
+     "explanation": "'the authentic atmosphere' gerçek, sahici atmosfer demektir.",
+     "word": "authentic"
+    }
+   ]
+  },
+  {
+   "title": "Disappearing languages",
+   "sentences": [
+    [
+     "Linguists estimate that around seven thousand languages are spoken today, but nearly half of them are endangered.",
+     "Dilbilimciler bugün yaklaşık yedi bin dil konuşulduğunu, ancak bunların neredeyse yarısının yok olma tehlikesinde olduğunu tahmin ediyor."
+    ],
+    [
+     "Many have only a few elderly speakers, as young people abandon them in favour of a dominant language that offers greater prestige and better opportunities.",
+     "Gençler daha fazla saygınlık ve daha iyi olanaklar sunan baskın bir dil uğruna onları bıraktığından, birçoğunun yalnızca birkaç yaşlı konuşuru kaldı."
+    ],
+    [
+     "When a language disappears, a unique body of knowledge may be lost with it, particularly in communities that rely on oral tradition rather than writing.",
+     "Bir dil kaybolduğunda, özellikle yazı yerine sözlü geleneğe dayanan topluluklarda, onunla birlikte eşsiz bir bilgi birikimi de yitebilir."
+    ],
+    [
+     "Some communities have tried to revive their languages by using them as the medium of instruction in schools, with mixed results.",
+     "Bazı topluluklar dillerini okullarda öğretim dili olarak kullanarak canlandırmaya çalıştı; sonuçlar karışık oldu."
+    ]
+   ],
+   "targets": [
+    [
+     "linguist",
+     "Linguists"
+    ],
+    [
+     "estimate",
+     "estimate"
+    ],
+    [
+     "endangered",
+     "endangered"
+    ],
+    [
+     "elderly",
+     "elderly"
+    ],
+    [
+     "speaker",
+     "speakers"
+    ],
+    [
+     "abandon",
+     "abandon"
+    ],
+    [
+     "dominant",
+     "dominant"
+    ],
+    [
+     "prestige",
+     "prestige"
+    ],
+    [
+     "opportunity",
+     "opportunities"
+    ],
+    [
+     "unique",
+     "unique"
+    ],
+    [
+     "knowledge",
+     "knowledge"
+    ],
+    [
+     "oral",
+     "oral"
+    ],
+    [
+     "revive",
+     "revive"
+    ],
+    [
+     "medium",
+     "medium"
+    ],
+    [
+     "instruction",
+     "instruction"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why many languages are disappearing and what is lost with them",
+      "how to learn a new language quickly",
+      "why English is easy to learn",
+      "the history of writing",
+      "how linguists record speech"
+     ],
+     "answer": 0,
+     "explanation": "Metin birçok dilin neden kaybolduğunu ve onlarla neyin yitirildiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that young people abandon their native language mainly for ___.",
+     "options": [
+      "social and economic reasons",
+      "religious reasons",
+      "reasons of health",
+      "because their parents forbid it",
+      "because it is difficult to write"
+     ],
+     "answer": 0,
+     "explanation": "Daha fazla saygınlık ve olanak sunan dili tercih ediyorlar; nedenler toplumsal ve ekonomiktir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'abandon' in the passage is closest in meaning to ___.",
+     "options": [
+      "give up",
+      "learn",
+      "protect",
+      "teach",
+      "record"
+     ],
+     "answer": 0,
+     "explanation": "'young people abandon them' gençler onları bırakıyor demektir.",
+     "word": "abandon"
+    }
+   ]
+  }
+ ]
+}

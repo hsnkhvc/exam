@@ -1,0 +1,3122 @@
+{
+ "section": "sosyal",
+ "batch": "06",
+ "words": [
+  {
+   "band": "alan",
+   "word": "GDP",
+   "pos": "noun",
+   "meanings": [
+    "GSYH",
+    "gayri safi yurt içi hasıla"
+   ],
+   "patterns": [
+    [
+     "GDP growth",
+     "GSYH büyümesi"
+    ],
+    [
+     "GDP per person",
+     "kişi başına GSYH"
+    ]
+   ],
+   "example": [
+    "GDP grew by two per cent last year.",
+    "GSYH geçen yıl yüzde iki büyüdü."
+   ],
+   "synonyms": [
+    "gross domestic product"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "measure",
+   "pos": "noun",
+   "meanings": [
+    "ölçüt",
+    "önlem"
+   ],
+   "patterns": [
+    [
+     "a measure of",
+     "...in ölçütü"
+    ],
+    [
+     "take measures",
+     "önlem almak"
+    ]
+   ],
+   "example": [
+    "Income is not the only measure of success.",
+    "Gelir başarının tek ölçütü değildir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "value",
+   "pos": "noun",
+   "meanings": [
+    "değer"
+   ],
+   "patterns": [
+    [
+     "market value",
+     "piyasa değeri"
+    ],
+    [
+     "the value of",
+     "...in değeri"
+    ]
+   ],
+   "example": [
+    "The value of the house has doubled.",
+    "Evin değeri iki katına çıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "pollution",
+   "pos": "noun",
+   "meanings": [
+    "kirlilik"
+   ],
+   "patterns": [
+    [
+     "air pollution",
+     "hava kirliliği"
+    ],
+    [
+     "reduce pollution",
+     "kirliliği azaltmak"
+    ]
+   ],
+   "example": [
+    "Air pollution is a serious problem in large cities.",
+    "Hava kirliliği büyük kentlerde ciddi bir sorundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "leisure",
+   "pos": "noun",
+   "meanings": [
+    "boş zaman"
+   ],
+   "patterns": [
+    [
+     "leisure time",
+     "boş zaman"
+    ],
+    [
+     "leisure activities",
+     "boş zaman etkinlikleri"
+    ]
+   ],
+   "example": [
+    "People today have more leisure time than in the past.",
+    "İnsanların bugün geçmişe göre daha çok boş zamanı var."
+   ],
+   "synonyms": [
+    "free time"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "wellbeing",
+   "pos": "noun",
+   "meanings": [
+    "iyi oluş",
+    "refah"
+   ],
+   "patterns": [
+    [
+     "mental wellbeing",
+     "ruhsal iyi oluş"
+    ],
+    [
+     "measure wellbeing",
+     "iyi oluşu ölçmek"
+    ]
+   ],
+   "example": [
+    "Exercise improves both physical health and wellbeing.",
+    "Egzersiz hem bedensel sağlığı hem iyi oluşu iyileştirir."
+   ],
+   "synonyms": [
+    "welfare"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "indicator",
+   "pos": "noun",
+   "meanings": [
+    "gösterge"
+   ],
+   "patterns": [
+    [
+     "economic indicators",
+     "ekonomik göstergeler"
+    ],
+    [
+     "a key indicator",
+     "temel bir gösterge"
+    ]
+   ],
+   "example": [
+    "Unemployment is an important economic indicator.",
+    "İşsizlik önemli bir ekonomik göstergedir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "expectancy",
+   "pos": "noun",
+   "meanings": [
+    "beklenti"
+   ],
+   "patterns": [
+    [
+     "life expectancy",
+     "yaşam beklentisi"
+    ],
+    [
+     "average expectancy",
+     "ortalama beklenti"
+    ]
+   ],
+   "example": [
+    "Life expectancy has risen in almost every country.",
+    "Yaşam beklentisi neredeyse her ülkede arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "free",
+   "pos": "adjective",
+   "meanings": [
+    "özgür",
+    "ücretsiz"
+   ],
+   "patterns": [
+    [
+     "free time",
+     "boş zaman"
+    ],
+    [
+     "free of charge",
+     "ücretsiz"
+    ]
+   ],
+   "example": [
+    "Museums are free on Sundays.",
+    "Müzeler pazar günleri ücretsizdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "happy",
+   "pos": "adjective",
+   "meanings": [
+    "mutlu"
+   ],
+   "patterns": [
+    [
+     "feel happy",
+     "mutlu hissetmek"
+    ],
+    [
+     "happy with",
+     "...den memnun"
+    ]
+   ],
+   "example": [
+    "People who have close friends are usually happy.",
+    "Yakın arkadaşları olan insanlar genellikle mutludur."
+   ],
+   "synonyms": [
+    "content"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "beyond",
+   "pos": "preposition",
+   "meanings": [
+    "ötesinde"
+   ],
+   "patterns": [
+    [
+     "beyond a certain point",
+     "belirli bir noktanın ötesinde"
+    ],
+    [
+     "beyond control",
+     "kontrol dışı"
+    ]
+   ],
+   "example": [
+    "Beyond a certain level, more money adds little happiness.",
+    "Belirli bir düzeyin ötesinde daha fazla para mutluluğa çok az katkı yapar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "element",
+   "pos": "noun",
+   "meanings": [
+    "öğe",
+    "unsur"
+   ],
+   "patterns": [
+    [
+     "a key element",
+     "temel bir unsur"
+    ],
+    [
+     "elements of",
+     "...in unsurları"
+    ]
+   ],
+   "example": [
+    "Trust is an essential element of any relationship.",
+    "Güven her ilişkinin vazgeçilmez bir unsurudur."
+   ],
+   "synonyms": [
+    "part",
+    "component"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "growth",
+   "pos": "noun",
+   "meanings": [
+    "büyüme"
+   ],
+   "patterns": [
+    [
+     "economic growth",
+     "ekonomik büyüme"
+    ],
+    [
+     "population growth",
+     "nüfus artışı"
+    ]
+   ],
+   "example": [
+    "Economic growth slowed last year.",
+    "Ekonomik büyüme geçen yıl yavaşladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "misinformation",
+   "pos": "noun",
+   "meanings": [
+    "yanlış bilgi"
+   ],
+   "patterns": [
+    [
+     "spread misinformation",
+     "yanlış bilgi yaymak"
+    ],
+    [
+     "health misinformation",
+     "sağlıkla ilgili yanlış bilgi"
+    ]
+   ],
+   "example": [
+    "Misinformation about vaccines spreads quickly online.",
+    "Aşılarla ilgili yanlış bilgi internette hızla yayılıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "false",
+   "pos": "adjective",
+   "meanings": [
+    "yanlış",
+    "asılsız"
+   ],
+   "patterns": [
+    [
+     "false information",
+     "yanlış bilgi"
+    ],
+    [
+     "true or false",
+     "doğru ya da yanlış"
+    ]
+   ],
+   "example": [
+    "The rumour turned out to be false.",
+    "Söylentinin asılsız olduğu ortaya çıktı."
+   ],
+   "synonyms": [
+    "untrue"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deliberately",
+   "pos": "adverb",
+   "meanings": [
+    "kasıtlı olarak"
+   ],
+   "patterns": [
+    [
+     "deliberately mislead",
+     "kasıtlı olarak yanıltmak"
+    ],
+    [
+     "deliberately ignore",
+     "bilerek görmezden gelmek"
+    ]
+   ],
+   "example": [
+    "He deliberately gave the wrong answer.",
+    "Kasıtlı olarak yanlış yanıt verdi."
+   ],
+   "synonyms": [
+    "intentionally"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mislead",
+   "pos": "verb",
+   "meanings": [
+    "yanıltmak"
+   ],
+   "patterns": [
+    [
+     "mislead the public",
+     "kamuoyunu yanıltmak"
+    ],
+    [
+     "be misled by",
+     "...tarafından yanıltılmak"
+    ]
+   ],
+   "example": [
+    "The advertisement may mislead consumers.",
+    "Reklam tüketicileri yanıltabilir."
+   ],
+   "synonyms": [
+    "deceive"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "share",
+   "pos": "verb",
+   "meanings": [
+    "paylaşmak"
+   ],
+   "patterns": [
+    [
+     "share information",
+     "bilgi paylaşmak"
+    ],
+    [
+     "share a post",
+     "gönderi paylaşmak"
+    ]
+   ],
+   "example": [
+    "Please do not share this message without checking it.",
+    "Lütfen bu mesajı kontrol etmeden paylaşmayın."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "accurate",
+   "pos": "adjective",
+   "meanings": [
+    "doğru",
+    "kesin"
+   ],
+   "patterns": [
+    [
+     "accurate information",
+     "doğru bilgi"
+    ],
+    [
+     "highly accurate",
+     "son derece kesin"
+    ]
+   ],
+   "example": [
+    "It is important to give accurate information.",
+    "Doğru bilgi vermek önemlidir."
+   ],
+   "synonyms": [
+    "correct",
+    "precise"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "check",
+   "pos": "verb",
+   "meanings": [
+    "kontrol etmek",
+    "doğrulamak"
+   ],
+   "patterns": [
+    [
+     "check the facts",
+     "gerçekleri doğrulamak"
+    ],
+    [
+     "double-check",
+     "iki kez kontrol etmek"
+    ]
+   ],
+   "example": [
+    "Always check the source of a story.",
+    "Bir haberin kaynağını her zaman kontrol edin."
+   ],
+   "synonyms": [
+    "verify"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "source",
+   "pos": "noun",
+   "meanings": [
+    "kaynak"
+   ],
+   "patterns": [
+    [
+     "a reliable source",
+     "güvenilir bir kaynak"
+    ],
+    [
+     "news sources",
+     "haber kaynakları"
+    ]
+   ],
+   "example": [
+    "The journalist refused to name her source.",
+    "Gazeteci kaynağının adını vermeyi reddetti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "novelty",
+   "pos": "noun",
+   "meanings": [
+    "yenilik",
+    "alışılmadıklık"
+   ],
+   "patterns": [
+    [
+     "the novelty of",
+     "...in yeniliği"
+    ],
+    [
+     "novelty value",
+     "yenilik değeri"
+    ]
+   ],
+   "example": [
+    "People are attracted by novelty.",
+    "İnsanlar yeniliğe ilgi duyar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "correction",
+   "pos": "noun",
+   "meanings": [
+    "düzeltme"
+   ],
+   "patterns": [
+    [
+     "publish a correction",
+     "düzeltme yayımlamak"
+    ],
+    [
+     "make corrections",
+     "düzeltmeler yapmak"
+    ]
+   ],
+   "example": [
+    "The newspaper published a correction the next day.",
+    "Gazete ertesi gün bir düzeltme yayımladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "literate",
+   "pos": "adjective",
+   "meanings": [
+    "okuryazar",
+    "bilgili"
+   ],
+   "patterns": [
+    [
+     "media literate",
+     "medya okuryazarı"
+    ],
+    [
+     "computer literate",
+     "bilgisayar okuryazarı"
+    ]
+   ],
+   "example": [
+    "Schools aim to make pupils media literate.",
+    "Okullar öğrencileri medya okuryazarı yapmayı amaçlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "teach",
+   "pos": "verb",
+   "meanings": [
+    "öğretmek"
+   ],
+   "patterns": [
+    [
+     "teach someone to",
+     "birine ...meyi öğretmek"
+    ],
+    [
+     "be taught",
+     "öğretilmek"
+    ]
+   ],
+   "example": [
+    "Teachers should teach pupils to think critically.",
+    "Öğretmenler öğrencilere eleştirel düşünmeyi öğretmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "critically",
+   "pos": "adverb",
+   "meanings": [
+    "eleştirel biçimde"
+   ],
+   "patterns": [
+    [
+     "think critically",
+     "eleştirel düşünmek"
+    ],
+    [
+     "critically important",
+     "son derece önemli"
+    ]
+   ],
+   "example": [
+    "Students must learn to read critically.",
+    "Öğrenciler eleştirel okumayı öğrenmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "claim",
+   "pos": "noun",
+   "meanings": [
+    "iddia"
+   ],
+   "patterns": [
+    [
+     "make a claim",
+     "iddiada bulunmak"
+    ],
+    [
+     "false claims",
+     "asılsız iddialar"
+    ]
+   ],
+   "example": [
+    "There is no evidence to support the claim.",
+    "İddiayı destekleyecek bir kanıt yok."
+   ],
+   "synonyms": [
+    "assertion"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "volunteer",
+   "pos": "verb",
+   "meanings": [
+    "gönüllü olmak"
+   ],
+   "patterns": [
+    [
+     "volunteer for",
+     "...e gönüllü olmak"
+    ],
+    [
+     "volunteer at",
+     "...de gönüllü çalışmak"
+    ]
+   ],
+   "example": [
+    "Many students volunteer at local hospitals.",
+    "Birçok öğrenci yerel hastanelerde gönüllü çalışıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "charity",
+   "pos": "noun",
+   "meanings": [
+    "hayır kurumu",
+    "yardım"
+   ],
+   "patterns": [
+    [
+     "give to charity",
+     "hayır kurumuna bağış yapmak"
+    ],
+    [
+     "a children's charity",
+     "bir çocuk yardım kuruluşu"
+    ]
+   ],
+   "example": [
+    "She works for a charity that helps homeless people.",
+    "Evsizlere yardım eden bir hayır kurumunda çalışıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "civil society",
+   "pos": "noun",
+   "meanings": [
+    "sivil toplum"
+   ],
+   "patterns": [
+    [
+     "civil society organisations",
+     "sivil toplum kuruluşları"
+    ],
+    [
+     "a strong civil society",
+     "güçlü bir sivil toplum"
+    ]
+   ],
+   "example": [
+    "Civil society plays an important role in a democracy.",
+    "Sivil toplum demokraside önemli bir rol oynar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "organisation",
+   "pos": "noun",
+   "meanings": [
+    "kuruluş",
+    "örgüt"
+   ],
+   "patterns": [
+    [
+     "a non-profit organisation",
+     "kâr amacı gütmeyen kuruluş"
+    ],
+    [
+     "international organisations",
+     "uluslararası kuruluşlar"
+    ]
+   ],
+   "example": [
+    "The organisation provides food for refugees.",
+    "Kuruluş mültecilere yiyecek sağlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "club",
+   "pos": "noun",
+   "meanings": [
+    "kulüp",
+    "dernek"
+   ],
+   "patterns": [
+    [
+     "sports club",
+     "spor kulübü"
+    ],
+    [
+     "join a club",
+     "bir kulübe katılmak"
+    ]
+   ],
+   "example": [
+    "He joined the local football club.",
+    "Yerel futbol kulübüne katıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "association",
+   "pos": "noun",
+   "meanings": [
+    "dernek",
+    "birlik"
+   ],
+   "patterns": [
+    [
+     "residents' association",
+     "mahalle sakinleri derneği"
+    ],
+    [
+     "in association with",
+     "...ile birlikte"
+    ]
+   ],
+   "example": [
+    "The residents' association meets every month.",
+    "Mahalle sakinleri derneği her ay toplanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fill",
+   "pos": "verb",
+   "meanings": [
+    "doldurmak"
+   ],
+   "patterns": [
+    [
+     "fill the gap",
+     "boşluğu doldurmak"
+    ],
+    [
+     "fill a position",
+     "bir pozisyonu doldurmak"
+    ]
+   ],
+   "example": [
+    "Volunteers help to fill gaps in public services.",
+    "Gönüllüler kamu hizmetlerindeki boşlukları doldurmaya yardım eder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "lonely",
+   "pos": "adjective",
+   "meanings": [
+    "yalnız",
+    "yalnızlık çeken"
+   ],
+   "patterns": [
+    [
+     "feel lonely",
+     "yalnız hissetmek"
+    ],
+    [
+     "lonely old people",
+     "yalnız yaşlılar"
+    ]
+   ],
+   "example": [
+    "Many old people feel lonely during the holidays.",
+    "Birçok yaşlı tatil dönemlerinde yalnız hisseder."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "purpose",
+   "pos": "noun",
+   "meanings": [
+    "amaç",
+    "anlam"
+   ],
+   "patterns": [
+    [
+     "a sense of purpose",
+     "amaç duygusu"
+    ],
+    [
+     "for the purpose of",
+     "...amacıyla"
+    ]
+   ],
+   "example": [
+    "Volunteering gives people a sense of purpose.",
+    "Gönüllülük insanlara bir amaç duygusu verir."
+   ],
+   "synonyms": [
+    "aim"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "mutual",
+   "pos": "adjective",
+   "meanings": [
+    "karşılıklı"
+   ],
+   "patterns": [
+    [
+     "mutual trust",
+     "karşılıklı güven"
+    ],
+    [
+     "mutual benefit",
+     "karşılıklı yarar"
+    ]
+   ],
+   "example": [
+    "The agreement is based on mutual respect.",
+    "Anlaşma karşılıklı saygıya dayanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "social capital",
+   "pos": "noun",
+   "meanings": [
+    "sosyal sermaye"
+   ],
+   "patterns": [
+    [
+     "build social capital",
+     "sosyal sermaye oluşturmak"
+    ],
+    [
+     "high social capital",
+     "yüksek sosyal sermaye"
+    ]
+   ],
+   "example": [
+    "Communities with high social capital recover faster from disasters.",
+    "Sosyal sermayesi yüksek topluluklar felaketlerden daha hızlı toparlanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "replace",
+   "pos": "verb",
+   "meanings": [
+    "yerini almak",
+    "değiştirmek"
+   ],
+   "patterns": [
+    [
+     "replace with",
+     "...ile değiştirmek"
+    ],
+    [
+     "be replaced by",
+     "...tarafından yerine geçilmek"
+    ]
+   ],
+   "example": [
+    "Machines have replaced many workers.",
+    "Makineler birçok işçinin yerini aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "commute",
+   "pos": "verb",
+   "meanings": [
+    "işe gidip gelmek"
+   ],
+   "patterns": [
+    [
+     "commute to work",
+     "işe gidip gelmek"
+    ],
+    [
+     "commute by train",
+     "trenle gidip gelmek"
+    ]
+   ],
+   "example": [
+    "She commutes to the city every day.",
+    "Her gün kente gidip geliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "suburb",
+   "pos": "noun",
+   "meanings": [
+    "banliyö",
+    "kenar semt"
+   ],
+   "patterns": [
+    [
+     "live in the suburbs",
+     "banliyöde yaşamak"
+    ],
+    [
+     "a quiet suburb",
+     "sakin bir banliyö"
+    ]
+   ],
+   "example": [
+    "Many families moved to the suburbs.",
+    "Birçok aile banliyölere taşındı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "car",
+   "pos": "noun",
+   "meanings": [
+    "araba",
+    "otomobil"
+   ],
+   "patterns": [
+    [
+     "car ownership",
+     "araba sahipliği"
+    ],
+    [
+     "travel by car",
+     "arabayla seyahat etmek"
+    ]
+   ],
+   "example": [
+    "Car ownership has increased rapidly.",
+    "Araba sahipliği hızla arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "traffic",
+   "pos": "noun",
+   "meanings": [
+    "trafik"
+   ],
+   "patterns": [
+    [
+     "traffic jam",
+     "trafik sıkışıklığı"
+    ],
+    [
+     "heavy traffic",
+     "yoğun trafik"
+    ]
+   ],
+   "example": [
+    "Traffic is heavy in the morning.",
+    "Sabahları trafik yoğundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "journey",
+   "pos": "noun",
+   "meanings": [
+    "yolculuk"
+   ],
+   "patterns": [
+    [
+     "a long journey",
+     "uzun bir yolculuk"
+    ],
+    [
+     "journey to work",
+     "işe yolculuk"
+    ]
+   ],
+   "example": [
+    "The journey to work takes an hour.",
+    "İşe yolculuk bir saat sürüyor."
+   ],
+   "synonyms": [
+    "trip"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "congestion",
+   "pos": "noun",
+   "meanings": [
+    "sıkışıklık",
+    "tıkanıklık"
+   ],
+   "patterns": [
+    [
+     "traffic congestion",
+     "trafik sıkışıklığı"
+    ],
+    [
+     "reduce congestion",
+     "sıkışıklığı azaltmak"
+    ]
+   ],
+   "example": [
+    "The new tax aims to reduce congestion in the city centre.",
+    "Yeni vergi kent merkezindeki sıkışıklığı azaltmayı amaçlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "spread out",
+   "pos": "verb",
+   "meanings": [
+    "yayılmak"
+   ],
+   "patterns": [
+    [
+     "spread out over",
+     "...e yayılmak"
+    ],
+    [
+     "spread out widely",
+     "geniş alana yayılmak"
+    ]
+   ],
+   "example": [
+    "The city has spread out over a huge area.",
+    "Kent çok geniş bir alana yayıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dense",
+   "pos": "adjective",
+   "meanings": [
+    "yoğun",
+    "sık"
+   ],
+   "patterns": [
+    [
+     "densely populated",
+     "yoğun nüfuslu"
+    ],
+    [
+     "dense cities",
+     "yoğun kentler"
+    ]
+   ],
+   "example": [
+    "Dense cities make public transport more efficient.",
+    "Yoğun kentler toplu taşımayı daha verimli kılar."
+   ],
+   "synonyms": [
+    "crowded"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "walk",
+   "pos": "verb",
+   "meanings": [
+    "yürümek"
+   ],
+   "patterns": [
+    [
+     "walk to school",
+     "okula yürümek"
+    ],
+    [
+     "within walking distance",
+     "yürüme mesafesinde"
+    ]
+   ],
+   "example": [
+    "Children used to walk to school.",
+    "Çocuklar eskiden okula yürüyerek giderdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "bicycle",
+   "pos": "noun",
+   "meanings": [
+    "bisiklet"
+   ],
+   "patterns": [
+    [
+     "ride a bicycle",
+     "bisiklete binmek"
+    ],
+    [
+     "bicycle lanes",
+     "bisiklet yolları"
+    ]
+   ],
+   "example": [
+    "More people travel by bicycle in summer.",
+    "Yazın daha çok kişi bisikletle seyahat ediyor."
+   ],
+   "synonyms": [
+    "bike"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "neighbour",
+   "pos": "noun",
+   "meanings": [
+    "komşu"
+   ],
+   "patterns": [
+    [
+     "next-door neighbour",
+     "yan komşu"
+    ],
+    [
+     "get to know the neighbours",
+     "komşuları tanımak"
+    ]
+   ],
+   "example": [
+    "We rarely see our neighbours.",
+    "Komşularımızı nadiren görüyoruz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "convenience",
+   "pos": "noun",
+   "meanings": [
+    "kolaylık",
+    "rahatlık"
+   ],
+   "patterns": [
+    [
+     "for convenience",
+     "kolaylık olsun diye"
+    ],
+    [
+     "the convenience of",
+     "...in rahatlığı"
+    ]
+   ],
+   "example": [
+    "People value the convenience of shopping online.",
+    "İnsanlar çevrimiçi alışverişin kolaylığına değer veriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "redesign",
+   "pos": "verb",
+   "meanings": [
+    "yeniden tasarlamak"
+   ],
+   "patterns": [
+    [
+     "redesign the city",
+     "kenti yeniden tasarlamak"
+    ],
+    [
+     "completely redesigned",
+     "tamamen yeniden tasarlanmış"
+    ]
+   ],
+   "example": [
+    "The town redesigned its centre for pedestrians.",
+    "Kasaba merkezini yayalar için yeniden tasarladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pedestrian",
+   "pos": "noun",
+   "meanings": [
+    "yaya"
+   ],
+   "patterns": [
+    [
+     "pedestrian zone",
+     "yaya bölgesi"
+    ],
+    [
+     "pedestrian crossing",
+     "yaya geçidi"
+    ]
+   ],
+   "example": [
+    "The street is now open only to pedestrians.",
+    "Cadde artık yalnızca yayalara açık."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "grandparent",
+   "pos": "noun",
+   "meanings": [
+    "büyükanne ya da büyükbaba"
+   ],
+   "patterns": [
+    [
+     "live with grandparents",
+     "büyükanne ve büyükbabayla yaşamak"
+    ],
+    [
+     "grandparents' role",
+     "büyükanne ve büyükbabaların rolü"
+    ]
+   ],
+   "example": [
+    "My grandparents live in a small village.",
+    "Büyükannemle büyükbabam küçük bir köyde yaşıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "extended family",
+   "pos": "noun",
+   "meanings": [
+    "geniş aile"
+   ],
+   "patterns": [
+    [
+     "live in an extended family",
+     "geniş ailede yaşamak"
+    ],
+    [
+     "the extended family network",
+     "geniş aile ağı"
+    ]
+   ],
+   "example": [
+    "In the past, most people lived in an extended family.",
+    "Geçmişte çoğu insan geniş ailede yaşardı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "nuclear family",
+   "pos": "noun",
+   "meanings": [
+    "çekirdek aile"
+   ],
+   "patterns": [
+    [
+     "the modern nuclear family",
+     "modern çekirdek aile"
+    ],
+    [
+     "a typical nuclear family",
+     "tipik bir çekirdek aile"
+    ]
+   ],
+   "example": [
+    "The nuclear family consists of parents and their children.",
+    "Çekirdek aile ebeveynler ve çocuklarından oluşur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "roof",
+   "pos": "noun",
+   "meanings": [
+    "çatı"
+   ],
+   "patterns": [
+    [
+     "under one roof",
+     "tek çatı altında"
+    ],
+    [
+     "a roof over your head",
+     "başını sokacak bir yer"
+    ]
+   ],
+   "example": [
+    "Three generations lived under one roof.",
+    "Üç kuşak tek çatı altında yaşıyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "industrialisation",
+   "pos": "noun",
+   "meanings": [
+    "sanayileşme"
+   ],
+   "patterns": [
+    [
+     "rapid industrialisation",
+     "hızlı sanayileşme"
+    ],
+    [
+     "the process of industrialisation",
+     "sanayileşme süreci"
+    ]
+   ],
+   "example": [
+    "Industrialisation drew workers from villages to cities.",
+    "Sanayileşme işçileri köylerden kentlere çekti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "care",
+   "pos": "noun",
+   "meanings": [
+    "bakım"
+   ],
+   "patterns": [
+    [
+     "take care of",
+     "...e bakmak"
+    ],
+    [
+     "elderly care",
+     "yaşlı bakımı"
+    ]
+   ],
+   "example": [
+    "The cost of elderly care is rising.",
+    "Yaşlı bakımının maliyeti artıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "grandchild",
+   "pos": "noun",
+   "meanings": [
+    "torun"
+   ],
+   "patterns": [
+    [
+     "look after grandchildren",
+     "torunlara bakmak"
+    ],
+    [
+     "their first grandchild",
+     "ilk torunları"
+    ]
+   ],
+   "example": [
+    "Many grandparents look after their grandchildren.",
+    "Birçok büyükanne ve büyükbaba torunlarına bakıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "assistance",
+   "pos": "noun",
+   "meanings": [
+    "yardım",
+    "destek"
+   ],
+   "patterns": [
+    [
+     "financial assistance",
+     "mali yardım"
+    ],
+    [
+     "provide assistance",
+     "destek sağlamak"
+    ]
+   ],
+   "example": [
+    "The family received financial assistance from the state.",
+    "Aile devletten mali yardım aldı."
+   ],
+   "synonyms": [
+    "help",
+    "support"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "reciprocal",
+   "pos": "adjective",
+   "meanings": [
+    "karşılıklı"
+   ],
+   "patterns": [
+    [
+     "reciprocal help",
+     "karşılıklı yardım"
+    ],
+    [
+     "a reciprocal relationship",
+     "karşılıklı bir ilişki"
+    ]
+   ],
+   "example": [
+    "The two countries signed a reciprocal agreement.",
+    "İki ülke karşılıklı bir anlaşma imzaladı."
+   ],
+   "synonyms": [
+    "mutual"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "longevity",
+   "pos": "noun",
+   "meanings": [
+    "uzun ömür"
+   ],
+   "patterns": [
+    [
+     "increased longevity",
+     "artan ömür"
+    ],
+    [
+     "the secret of longevity",
+     "uzun ömrün sırrı"
+    ]
+   ],
+   "example": [
+    "Increased longevity means that families now include four generations.",
+    "Artan ömür ailelerin artık dört kuşağı kapsaması anlamına geliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "coexist",
+   "pos": "verb",
+   "meanings": [
+    "bir arada var olmak"
+   ],
+   "patterns": [
+    [
+     "coexist peacefully",
+     "barış içinde bir arada yaşamak"
+    ],
+    [
+     "coexist with",
+     "...ile bir arada var olmak"
+    ]
+   ],
+   "example": [
+    "Different religions have coexisted in the city for centuries.",
+    "Farklı dinler kentte yüzyıllardır bir arada var oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pattern",
+   "pos": "noun",
+   "meanings": [
+    "örüntü",
+    "düzen"
+   ],
+   "patterns": [
+    [
+     "family patterns",
+     "aile düzenleri"
+    ],
+    [
+     "a pattern of behaviour",
+     "davranış örüntüsü"
+    ]
+   ],
+   "example": [
+    "Researchers noticed a pattern in the data.",
+    "Araştırmacılar verilerde bir örüntü fark etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "vary",
+   "pos": "verb",
+   "meanings": [
+    "değişmek",
+    "farklılık göstermek"
+   ],
+   "patterns": [
+    [
+     "vary from ... to ...",
+     "...den ...e değişmek"
+    ],
+    [
+     "vary widely",
+     "büyük farklılık göstermek"
+    ]
+   ],
+   "example": [
+    "Customs vary from one region to another.",
+    "Gelenekler bölgeden bölgeye değişir."
+   ],
+   "synonyms": [
+    "differ"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "poll",
+   "pos": "noun",
+   "meanings": [
+    "anket",
+    "kamuoyu yoklaması"
+   ],
+   "patterns": [
+    [
+     "opinion poll",
+     "kamuoyu yoklaması"
+    ],
+    [
+     "exit poll",
+     "sandık çıkış anketi"
+    ]
+   ],
+   "example": [
+    "The latest poll shows the two parties level.",
+    "Son anket iki partiyi başa baş gösteriyor."
+   ],
+   "synonyms": [
+    "survey"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sample",
+   "pos": "noun",
+   "meanings": [
+    "örneklem"
+   ],
+   "patterns": [
+    [
+     "a random sample",
+     "rastgele örneklem"
+    ],
+    [
+     "sample size",
+     "örneklem büyüklüğü"
+    ]
+   ],
+   "example": [
+    "The survey used a sample of two thousand adults.",
+    "Anket iki bin yetişkinden oluşan bir örneklem kullandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "represent",
+   "pos": "verb",
+   "meanings": [
+    "temsil etmek"
+   ],
+   "patterns": [
+    [
+     "represent the population",
+     "nüfusu temsil etmek"
+    ],
+    [
+     "be represented by",
+     "...tarafından temsil edilmek"
+    ]
+   ],
+   "example": [
+    "The sample must represent the whole population.",
+    "Örneklem tüm nüfusu temsil etmelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "random",
+   "pos": "adjective",
+   "meanings": [
+    "rastgele"
+   ],
+   "patterns": [
+    [
+     "at random",
+     "rastgele"
+    ],
+    [
+     "random selection",
+     "rastgele seçim"
+    ]
+   ],
+   "example": [
+    "Participants were chosen at random.",
+    "Katılımcılar rastgele seçildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "margin",
+   "pos": "noun",
+   "meanings": [
+    "pay",
+    "fark"
+   ],
+   "patterns": [
+    [
+     "margin of error",
+     "hata payı"
+    ],
+    [
+     "by a narrow margin",
+     "kıl payı"
+    ]
+   ],
+   "example": [
+    "The poll has a margin of error of three per cent.",
+    "Anketin yüzde üçlük bir hata payı var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "error",
+   "pos": "noun",
+   "meanings": [
+    "hata"
+   ],
+   "patterns": [
+    [
+     "human error",
+     "insan hatası"
+    ],
+    [
+     "margin of error",
+     "hata payı"
+    ]
+   ],
+   "example": [
+    "The accident was caused by human error.",
+    "Kaza insan hatasından kaynaklandı."
+   ],
+   "synonyms": [
+    "mistake"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "respond",
+   "pos": "verb",
+   "meanings": [
+    "yanıt vermek",
+    "tepki göstermek"
+   ],
+   "patterns": [
+    [
+     "respond to",
+     "...e yanıt vermek"
+    ],
+    [
+     "fail to respond",
+     "yanıt vermemek"
+    ]
+   ],
+   "example": [
+    "Only half of those contacted responded to the survey.",
+    "Ulaşılanların yalnızca yarısı ankete yanıt verdi."
+   ],
+   "synonyms": [
+    "reply",
+    "answer"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "undecided",
+   "pos": "adjective",
+   "meanings": [
+    "kararsız"
+   ],
+   "patterns": [
+    [
+     "undecided voters",
+     "kararsız seçmenler"
+    ],
+    [
+     "remain undecided",
+     "kararsız kalmak"
+    ]
+   ],
+   "example": [
+    "A large number of voters are still undecided.",
+    "Çok sayıda seçmen hâlâ kararsız."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "last-minute",
+   "pos": "adjective",
+   "meanings": [
+    "son dakika"
+   ],
+   "patterns": [
+    [
+     "last-minute changes",
+     "son dakika değişiklikleri"
+    ],
+    [
+     "a last-minute decision",
+     "son dakika kararı"
+    ]
+   ],
+   "example": [
+    "There were some last-minute changes to the programme.",
+    "Programda bazı son dakika değişiklikleri oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "weighting",
+   "pos": "noun",
+   "meanings": [
+    "ağırlıklandırma"
+   ],
+   "patterns": [
+    [
+     "statistical weighting",
+     "istatistiksel ağırlıklandırma"
+    ],
+    [
+     "apply weighting",
+     "ağırlıklandırma uygulamak"
+    ]
+   ],
+   "example": [
+    "Pollsters use weighting to correct their samples.",
+    "Anketçiler örneklemlerini düzeltmek için ağırlıklandırma kullanır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "adjust",
+   "pos": "verb",
+   "meanings": [
+    "ayarlamak",
+    "düzeltmek"
+   ],
+   "patterns": [
+    [
+     "adjust for",
+     "...e göre düzeltmek"
+    ],
+    [
+     "adjust to",
+     "...e uyum sağlamak"
+    ]
+   ],
+   "example": [
+    "The figures have been adjusted for inflation.",
+    "Rakamlar enflasyona göre düzeltildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "forecast",
+   "pos": "noun",
+   "meanings": [
+    "tahmin",
+    "öngörü"
+   ],
+   "patterns": [
+    [
+     "economic forecast",
+     "ekonomik tahmin"
+    ],
+    [
+     "weather forecast",
+     "hava durumu tahmini"
+    ]
+   ],
+   "example": [
+    "The government's economic forecast was too optimistic.",
+    "Hükümetin ekonomik tahmini fazla iyimserdi."
+   ],
+   "synonyms": [
+    "prediction"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "notoriously",
+   "pos": "adverb",
+   "meanings": [
+    "bilindiği üzere (olumsuz)"
+   ],
+   "patterns": [
+    [
+     "notoriously difficult",
+     "zorluğuyla bilinen"
+    ],
+    [
+     "notoriously unreliable",
+     "güvenilmezliğiyle bilinen"
+    ]
+   ],
+   "example": [
+    "Election results are notoriously difficult to predict.",
+    "Seçim sonuçlarını tahmin etmenin zorluğu herkesçe bilinir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sport",
+   "pos": "noun",
+   "meanings": [
+    "spor"
+   ],
+   "patterns": [
+    [
+     "team sport",
+     "takım sporu"
+    ],
+    [
+     "play sport",
+     "spor yapmak"
+    ]
+   ],
+   "example": [
+    "Football is the most popular sport in the country.",
+    "Futbol ülkedeki en popüler spordur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "team",
+   "pos": "noun",
+   "meanings": [
+    "takım",
+    "ekip"
+   ],
+   "patterns": [
+    [
+     "national team",
+     "millî takım"
+    ],
+    [
+     "team spirit",
+     "takım ruhu"
+    ]
+   ],
+   "example": [
+    "The national team won the match.",
+    "Millî takım maçı kazandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "fan",
+   "pos": "noun",
+   "meanings": [
+    "taraftar",
+    "hayran"
+   ],
+   "patterns": [
+    [
+     "football fans",
+     "futbol taraftarları"
+    ],
+    [
+     "a big fan of",
+     "...in büyük hayranı"
+    ]
+   ],
+   "example": [
+    "Thousands of fans celebrated in the streets.",
+    "Binlerce taraftar sokaklarda kutlama yaptı."
+   ],
+   "synonyms": [
+    "supporter"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "flag",
+   "pos": "noun",
+   "meanings": [
+    "bayrak"
+   ],
+   "patterns": [
+    [
+     "national flag",
+     "ulusal bayrak"
+    ],
+    [
+     "wave a flag",
+     "bayrak sallamak"
+    ]
+   ],
+   "example": [
+    "Fans waved the national flag.",
+    "Taraftarlar ulusal bayrağı salladı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "collective",
+   "pos": "adjective",
+   "meanings": [
+    "toplu",
+    "ortak"
+   ],
+   "patterns": [
+    [
+     "collective identity",
+     "ortak kimlik"
+    ],
+    [
+     "collective action",
+     "toplu eylem"
+    ]
+   ],
+   "example": [
+    "Sport can create a sense of collective identity.",
+    "Spor bir ortak kimlik duygusu yaratabilir."
+   ],
+   "synonyms": [
+    "shared",
+    "common"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "symbol",
+   "pos": "noun",
+   "meanings": [
+    "simge",
+    "sembol"
+   ],
+   "patterns": [
+    [
+     "a national symbol",
+     "ulusal bir simge"
+    ],
+    [
+     "a symbol of",
+     "...in simgesi"
+    ]
+   ],
+   "example": [
+    "The bridge has become a symbol of the city.",
+    "Köprü kentin simgesi hâline geldi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rivalry",
+   "pos": "noun",
+   "meanings": [
+    "rekabet",
+    "çekişme"
+   ],
+   "patterns": [
+    [
+     "intense rivalry",
+     "yoğun rekabet"
+    ],
+    [
+     "a long rivalry",
+     "uzun süreli çekişme"
+    ]
+   ],
+   "example": [
+    "There is a long rivalry between the two clubs.",
+    "İki kulüp arasında uzun süreli bir rekabet var."
+   ],
+   "synonyms": [
+    "competition"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "hostility",
+   "pos": "noun",
+   "meanings": [
+    "düşmanlık"
+   ],
+   "patterns": [
+    [
+     "open hostility",
+     "açık düşmanlık"
+    ],
+    [
+     "hostility towards",
+     "...e karşı düşmanlık"
+    ]
+   ],
+   "example": [
+    "The speech increased hostility towards migrants.",
+    "Konuşma göçmenlere karşı düşmanlığı artırdı."
+   ],
+   "synonyms": [
+    "enmity"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "occasionally",
+   "pos": "adverb",
+   "meanings": [
+    "ara sıra",
+    "zaman zaman"
+   ],
+   "patterns": [
+    [
+     "occasionally violent",
+     "zaman zaman şiddetli"
+    ],
+    [
+     "only occasionally",
+     "yalnızca ara sıra"
+    ]
+   ],
+   "example": [
+    "Matches occasionally end in violence.",
+    "Maçlar zaman zaman şiddetle sonuçlanıyor."
+   ],
+   "synonyms": [
+    "sometimes"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "violence",
+   "pos": "noun",
+   "meanings": [
+    "şiddet"
+   ],
+   "patterns": [
+    [
+     "domestic violence",
+     "aile içi şiddet"
+    ],
+    [
+     "political violence",
+     "siyasi şiddet"
+    ]
+   ],
+   "example": [
+    "The government condemned the violence.",
+    "Hükümet şiddeti kınadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "tournament",
+   "pos": "noun",
+   "meanings": [
+    "turnuva"
+   ],
+   "patterns": [
+    [
+     "an international tournament",
+     "uluslararası bir turnuva"
+    ],
+    [
+     "win a tournament",
+     "turnuva kazanmak"
+    ]
+   ],
+   "example": [
+    "The tournament attracted teams from forty countries.",
+    "Turnuva kırk ülkeden takım çekti."
+   ],
+   "synonyms": [
+    "competition"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "image",
+   "pos": "noun",
+   "meanings": [
+    "imaj",
+    "görüntü"
+   ],
+   "patterns": [
+    [
+     "improve the image of",
+     "...in imajını iyileştirmek"
+    ],
+    [
+     "public image",
+     "kamuoyundaki imaj"
+    ]
+   ],
+   "example": [
+    "Hosting the event improved the country's image abroad.",
+    "Etkinliğe ev sahipliği yapmak ülkenin yurt dışındaki imajını iyileştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "overestimate",
+   "pos": "verb",
+   "meanings": [
+    "abartmak",
+    "fazla tahmin etmek"
+   ],
+   "patterns": [
+    [
+     "overestimate the benefits",
+     "yararları abartmak"
+    ],
+    [
+     "greatly overestimated",
+     "büyük ölçüde abartılmış"
+    ]
+   ],
+   "example": [
+    "Planners often overestimate the benefits of big projects.",
+    "Plancılar büyük projelerin yararlarını çoğu zaman abartır."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Beyond GDP",
+   "sentences": [
+    [
+     "Gross domestic product, or GDP, measures the total value of goods and services produced in a country, and it is widely used as an indicator of progress.",
+     "Gayri safi yurt içi hasıla ya da GSYH, bir ülkede üretilen mal ve hizmetlerin toplam değerini ölçer ve ilerlemenin bir göstergesi olarak yaygın biçimde kullanılır."
+    ],
+    [
+     "However, it has important limitations.",
+     "Ancak önemli sınırlılıkları vardır."
+    ],
+    [
+     "It ignores unpaid work and leisure, and it rises even when money is spent cleaning up pollution.",
+     "Ücretsiz emeği ve boş zamanı göz ardı eder ve kirliliği temizlemek için para harcandığında bile yükselir."
+    ],
+    [
+     "Research also suggests that, beyond a certain level of income, further growth makes people only slightly happier.",
+     "Araştırmalar ayrıca belirli bir gelir düzeyinin ötesinde daha fazla büyümenin insanları yalnızca biraz daha mutlu ettiğini gösteriyor."
+    ],
+    [
+     "For this reason, some governments now publish additional measures of wellbeing, which include elements such as life expectancy, education, free time and trust in others.",
+     "Bu nedenle bazı hükümetler artık yaşam beklentisi, eğitim, boş zaman ve başkalarına güven gibi unsurları içeren ek iyi oluş ölçütleri yayımlıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "GDP",
+     "GDP"
+    ],
+    [
+     "value",
+     "value"
+    ],
+    [
+     "indicator",
+     "indicator"
+    ],
+    [
+     "unpaid",
+     "unpaid"
+    ],
+    [
+     "leisure",
+     "leisure"
+    ],
+    [
+     "pollution",
+     "pollution"
+    ],
+    [
+     "beyond",
+     "beyond"
+    ],
+    [
+     "growth",
+     "growth"
+    ],
+    [
+     "happy",
+     "happier"
+    ],
+    [
+     "measure",
+     "measures"
+    ],
+    [
+     "wellbeing",
+     "wellbeing"
+    ],
+    [
+     "element",
+     "elements"
+    ],
+    [
+     "expectancy",
+     "expectancy"
+    ],
+    [
+     "free",
+     "free"
+    ],
+    [
+     "trust",
+     "trust"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the limitations of GDP as a measure of progress",
+      "why GDP should grow faster",
+      "how to clean up pollution",
+      "why people work longer hours",
+      "the history of national accounts"
+     ],
+     "answer": 0,
+     "explanation": "Metin GSYH'nin bir ilerleme ölçütü olarak sınırlılıklarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a country with high GDP ___.",
+     "options": [
+      "is not necessarily one where people feel best",
+      "always has the happiest citizens",
+      "has no pollution",
+      "has the most leisure time",
+      "does not need other measures"
+     ],
+     "answer": 0,
+     "explanation": "GSYH önemli şeyleri dışarıda bırakır; yüksek GSYH insanların en iyi hissettiği anlamına gelmeyebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'indicator' in the passage is closest in meaning to ___.",
+     "options": [
+      "sign",
+      "cause",
+      "obstacle",
+      "reward",
+      "tax"
+     ],
+     "answer": 0,
+     "explanation": "'an indicator of progress' ilerlemenin bir işareti, göstergesi demektir.",
+     "word": "indicator"
+    }
+   ]
+  },
+  {
+   "title": "Why false stories spread",
+   "sentences": [
+    [
+     "Misinformation is false or misleading information, while disinformation is spread deliberately in order to mislead.",
+     "Yanlış bilgi yanlış ya da yanıltıcı bilgidir; dezenformasyon ise yanıltmak amacıyla kasıtlı olarak yayılır."
+    ],
+    [
+     "A large study of social media found that false stories were shared more widely and faster than accurate ones, partly because they tend to be surprising and people are attracted by novelty.",
+     "Sosyal medya üzerine yapılan geniş bir çalışma, yanlış haberlerin doğru haberlerden daha geniş ve hızlı paylaşıldığını buldu; bunun bir nedeni, yanlış haberlerin şaşırtıcı olma eğiliminde olması ve insanların yeniliğe ilgi duymasıdır."
+    ],
+    [
+     "Corrections rarely travel as far as the original claim.",
+     "Düzeltmeler nadiren ilk iddia kadar uzağa ulaşır."
+    ],
+    [
+     "Many experts therefore believe that schools should teach pupils to think critically about what they read, to check the source of a story and to become media literate.",
+     "Bu nedenle birçok uzman okulların öğrencilere okudukları hakkında eleştirel düşünmeyi, bir haberin kaynağını kontrol etmeyi ve medya okuryazarı olmayı öğretmesi gerektiğine inanıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "misinformation",
+     "Misinformation"
+    ],
+    [
+     "false",
+     "false"
+    ],
+    [
+     "deliberately",
+     "deliberately"
+    ],
+    [
+     "mislead",
+     "mislead"
+    ],
+    [
+     "share",
+     "shared"
+    ],
+    [
+     "accurate",
+     "accurate"
+    ],
+    [
+     "novelty",
+     "novelty"
+    ],
+    [
+     "correction",
+     "Corrections"
+    ],
+    [
+     "claim",
+     "claim"
+    ],
+    [
+     "teach",
+     "teach"
+    ],
+    [
+     "critically",
+     "critically"
+    ],
+    [
+     "check",
+     "check"
+    ],
+    [
+     "source",
+     "source"
+    ],
+    [
+     "literate",
+     "literate"
+    ],
+    [
+     "media",
+     "media"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why false information spreads quickly and how people can resist it",
+      "how to write a news story",
+      "why social media should be banned",
+      "the history of newspapers",
+      "why corrections are always effective"
+     ],
+     "answer": 0,
+     "explanation": "Metin yanlış bilginin neden hızla yayıldığını ve insanların ona nasıl karşı koyabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that publishing a correction ___.",
+     "options": [
+      "may not undo the damage of a false story",
+      "always reaches more people than the original",
+      "makes false stories spread faster",
+      "is unnecessary",
+      "is illegal in many countries"
+     ],
+     "answer": 0,
+     "explanation": "Düzeltmeler ilk iddia kadar yayılmaz; zararı tamamen gideremeyebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'deliberately' in the passage is closest in meaning to ___.",
+     "options": [
+      "on purpose",
+      "by accident",
+      "slowly",
+      "rarely",
+      "openly"
+     ],
+     "answer": 0,
+     "explanation": "'spread deliberately' bilerek, kasıtlı olarak yayılmak demektir.",
+     "word": "deliberately"
+    }
+   ]
+  },
+  {
+   "title": "Volunteering and civil society",
+   "sentences": [
+    [
+     "Between the state and the market lies civil society: charities, clubs, religious groups and residents' associations in which people volunteer their time without being paid.",
+     "Devlet ile piyasa arasında sivil toplum yer alır: insanların ücret almadan zamanlarını gönüllü olarak verdiği hayır kurumları, kulüpler, dinî gruplar ve mahalle dernekleri."
+    ],
+    [
+     "Such organisations often fill gaps in public services, for instance by visiting lonely older people.",
+     "Bu tür kuruluşlar çoğu zaman yalnız yaşlıları ziyaret etmek gibi yollarla kamu hizmetlerindeki boşlukları doldurur."
+    ],
+    [
+     "Volunteering also benefits the volunteers themselves, giving them a sense of purpose and new friendships.",
+     "Gönüllülük gönüllülerin kendilerine de yarar sağlar; onlara bir amaç duygusu ve yeni arkadaşlıklar kazandırır."
+    ],
+    [
+     "Sociologists use the term social capital to describe the networks and mutual trust that these activities create.",
+     "Sosyologlar bu etkinliklerin yarattığı ağları ve karşılıklı güveni tanımlamak için sosyal sermaye terimini kullanır."
+    ],
+    [
+     "Some researchers warn that membership of traditional associations has declined and that online contacts may not fully replace them.",
+     "Bazı araştırmacılar geleneksel derneklere üyeliğin azaldığı ve çevrimiçi bağlantıların onların yerini tam olarak alamayabileceği konusunda uyarıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "civil society",
+     "civil society"
+    ],
+    [
+     "charity",
+     "charities"
+    ],
+    [
+     "club",
+     "clubs"
+    ],
+    [
+     "religious",
+     "religious"
+    ],
+    [
+     "association",
+     "associations"
+    ],
+    [
+     "volunteer",
+     "volunteer"
+    ],
+    [
+     "organisation",
+     "organisations"
+    ],
+    [
+     "fill",
+     "fill"
+    ],
+    [
+     "lonely",
+     "lonely"
+    ],
+    [
+     "purpose",
+     "purpose"
+    ],
+    [
+     "social capital",
+     "social capital"
+    ],
+    [
+     "network",
+     "networks"
+    ],
+    [
+     "mutual",
+     "mutual"
+    ],
+    [
+     "decline",
+     "declined"
+    ],
+    [
+     "replace",
+     "replace"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the role and benefits of voluntary groups in society",
+      "why volunteers should be paid",
+      "how to start a football club",
+      "why the state should provide all services",
+      "the history of religious groups"
+     ],
+     "answer": 0,
+     "explanation": "Metin gönüllü grupların toplumdaki rolünü ve yararlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a fall in membership of associations could ___.",
+     "options": [
+      "reduce social capital",
+      "increase mutual trust",
+      "improve public services",
+      "create more volunteers",
+      "have no effect on communities"
+     ],
+     "answer": 0,
+     "explanation": "Dernekler ağlar ve güven yaratır; üyelikteki düşüş sosyal sermayeyi azaltabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'mutual' in the passage is closest in meaning to ___.",
+     "options": [
+      "shared by both sides",
+      "weak",
+      "official",
+      "hidden",
+      "lost"
+     ],
+     "answer": 0,
+     "explanation": "'mutual trust' iki tarafın da paylaştığı, karşılıklı güven demektir.",
+     "word": "mutual"
+    }
+   ]
+  },
+  {
+   "title": "Cities built for cars",
+   "sentences": [
+    [
+     "In the second half of the twentieth century, rising car ownership allowed many families to move to the suburbs and commute to work.",
+     "Yirminci yüzyılın ikinci yarısında artan araba sahipliği birçok ailenin banliyölere taşınıp işe gidip gelmesine olanak tanıdı."
+    ],
+    [
+     "Cities spread out, and daily journeys became longer.",
+     "Kentler yayıldı ve günlük yolculuklar uzadı."
+    ],
+    [
+     "The convenience of the car came at a cost, however: traffic congestion, air pollution and streets where people rarely walk or meet their neighbours.",
+     "Ancak arabanın sağladığı kolaylığın bir bedeli oldu: trafik sıkışıklığı, hava kirliliği ve insanların nadiren yürüdüğü ya da komşularıyla karşılaştığı sokaklar."
+    ],
+    [
+     "In recent years, a number of cities have tried to redesign their centres for pedestrians and people who travel by bicycle.",
+     "Son yıllarda birçok kent merkezlerini yayalar ve bisikletle seyahat edenler için yeniden tasarlamaya çalıştı."
+    ],
+    [
+     "Supporters argue that dense neighbourhoods with good public transport are better for both health and the environment.",
+     "Destekleyenler iyi toplu taşımaya sahip yoğun mahallelerin hem sağlık hem çevre için daha iyi olduğunu savunur."
+    ]
+   ],
+   "targets": [
+    [
+     "car",
+     "car"
+    ],
+    [
+     "suburb",
+     "suburbs"
+    ],
+    [
+     "commute",
+     "commute"
+    ],
+    [
+     "spread out",
+     "spread out"
+    ],
+    [
+     "journey",
+     "journeys"
+    ],
+    [
+     "convenience",
+     "convenience"
+    ],
+    [
+     "traffic",
+     "traffic"
+    ],
+    [
+     "congestion",
+     "congestion"
+    ],
+    [
+     "walk",
+     "walk"
+    ],
+    [
+     "neighbour",
+     "neighbours"
+    ],
+    [
+     "redesign",
+     "redesign"
+    ],
+    [
+     "pedestrian",
+     "pedestrians"
+    ],
+    [
+     "bicycle",
+     "bicycle"
+    ],
+    [
+     "dense",
+     "dense"
+    ],
+    [
+     "transport",
+     "transport"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how cars changed cities and recent efforts to reverse this",
+      "how to buy a cheap car",
+      "why suburbs are always better",
+      "the history of bicycles",
+      "how to reduce the cost of petrol"
+     ],
+     "answer": 0,
+     "explanation": "Metin arabaların kentleri nasıl değiştirdiğini ve bunu tersine çevirme çabalarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that in car-based suburbs, people ___.",
+     "options": [
+      "may have fewer chances to meet their neighbours",
+      "walk more than in city centres",
+      "never suffer from traffic",
+      "do not need cars",
+      "live closer to their work"
+     ],
+     "answer": 0,
+     "explanation": "İnsanların nadiren yürüyüp komşularıyla karşılaştığı sokaklardan söz ediliyor; komşularla tanışma fırsatı azalabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'congestion' in the passage is closest in meaning to ___.",
+     "options": [
+      "overcrowding",
+      "speed",
+      "safety",
+      "silence",
+      "cost"
+     ],
+     "answer": 0,
+     "explanation": "'traffic congestion' trafik yoğunluğu, sıkışıklık demektir.",
+     "word": "congestion"
+    }
+   ]
+  },
+  {
+   "title": "Changing family patterns",
+   "sentences": [
+    [
+     "In many traditional societies, the extended family, with grandparents, parents and children living under one roof, was the most common household.",
+     "Birçok geleneksel toplumda büyükanne ve büyükbabaların, ebeveynlerin ve çocukların tek çatı altında yaşadığı geniş aile en yaygın hane biçimiydi."
+    ],
+    [
+     "Industrialisation and urbanization encouraged a shift towards the smaller nuclear family.",
+     "Sanayileşme ve kentleşme daha küçük çekirdek aileye doğru bir kaymayı teşvik etti."
+    ],
+    [
+     "Yet relatives continue to provide care and assistance across households: grandparents often look after grandchildren, while adult children support ageing parents, a reciprocal pattern that varies widely between cultures.",
+     "Yine de akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor: büyükanne ve büyükbabalar çoğu zaman torunlara bakarken yetişkin çocuklar yaşlanan ebeveynlerini destekliyor; bu karşılıklı örüntü kültürler arasında büyük farklılık gösteriyor."
+    ],
+    [
+     "Increased longevity means that four generations may now coexist.",
+     "Artan ömür, artık dört kuşağın bir arada var olabileceği anlamına geliyor."
+    ],
+    [
+     "As a result, the family remains an important source of support, even when its members live in different places.",
+     "Bunun sonucunda aile, üyeleri farklı yerlerde yaşasa bile önemli bir destek kaynağı olmaya devam ediyor."
+    ]
+   ],
+   "targets": [
+    [
+     "extended family",
+     "extended family"
+    ],
+    [
+     "grandparent",
+     "grandparents"
+    ],
+    [
+     "roof",
+     "roof"
+    ],
+    [
+     "household",
+     "household"
+    ],
+    [
+     "industrialisation",
+     "Industrialisation"
+    ],
+    [
+     "urbanization",
+     "urbanization"
+    ],
+    [
+     "nuclear family",
+     "nuclear family"
+    ],
+    [
+     "care",
+     "care"
+    ],
+    [
+     "assistance",
+     "assistance"
+    ],
+    [
+     "grandchild",
+     "grandchildren"
+    ],
+    [
+     "reciprocal",
+     "reciprocal"
+    ],
+    [
+     "pattern",
+     "pattern"
+    ],
+    [
+     "vary",
+     "varies"
+    ],
+    [
+     "longevity",
+     "longevity"
+    ],
+    [
+     "coexist",
+     "coexist"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how family structures have changed while support between relatives continues",
+      "why grandparents should live alone",
+      "how to look after a baby",
+      "the history of houses",
+      "why nuclear families are disappearing"
+     ],
+     "answer": 0,
+     "explanation": "Metin aile yapılarının nasıl değiştiğini, akrabalar arası desteğin ise sürdüğünü anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the move to the nuclear family ___.",
+     "options": [
+      "did not end support between relatives",
+      "ended all contact with grandparents",
+      "was caused by longevity",
+      "happened only in villages",
+      "made care unnecessary"
+     ],
+     "answer": 0,
+     "explanation": "Akrabalar haneler arasında bakım ve destek sağlamayı sürdürüyor; çekirdek aileye geçiş bu desteği bitirmedi."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'reciprocal' in the passage is closest in meaning to ___.",
+     "options": [
+      "given in both directions",
+      "unusual",
+      "paid",
+      "temporary",
+      "legal"
+     ],
+     "answer": 0,
+     "explanation": "'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü demektir.",
+     "word": "reciprocal"
+    }
+   ]
+  },
+  {
+   "title": "How opinion polls work",
+   "sentences": [
+    [
+     "Opinion polls attempt to measure what a whole population thinks by asking a relatively small sample of people.",
+     "Kamuoyu yoklamaları görece küçük bir örnekleme soru sorarak bütün bir nüfusun ne düşündüğünü ölçmeye çalışır."
+    ],
+    [
+     "If the sample is chosen at random and is large enough, it can represent the population with a known margin of error.",
+     "Örneklem rastgele seçilir ve yeterince büyük olursa, nüfusu bilinen bir hata payıyla temsil edebilir."
+    ],
+    [
+     "In practice, however, certain groups are less likely to respond, so pollsters use weighting to adjust their results.",
+     "Ancak uygulamada bazı grupların yanıt verme olasılığı daha düşüktür, bu nedenle anketçiler sonuçlarını düzeltmek için ağırlıklandırma kullanır."
+    ],
+    [
+     "Even so, election forecasts are notoriously difficult, because many voters remain undecided, some make last-minute decisions and others do not vote at all.",
+     "Yine de seçim tahminlerinin zorluğu herkesçe bilinir, çünkü birçok seçmen kararsız kalır, bazıları son dakikada karar verir, bazıları ise hiç oy kullanmaz."
+    ],
+    [
+     "A poll is therefore best seen as a snapshot of opinion at one moment rather than as a prediction.",
+     "Bu nedenle bir anket bir tahminden çok, kamuoyunun belirli bir andaki fotoğrafı olarak görülmelidir."
+    ]
+   ],
+   "targets": [
+    [
+     "poll",
+     "polls"
+    ],
+    [
+     "sample",
+     "sample"
+    ],
+    [
+     "last-minute",
+     "last-minute"
+    ],
+    [
+     "random",
+     "random"
+    ],
+    [
+     "represent",
+     "represent"
+    ],
+    [
+     "margin",
+     "margin"
+    ],
+    [
+     "error",
+     "error"
+    ],
+    [
+     "respond",
+     "respond"
+    ],
+    [
+     "weighting",
+     "weighting"
+    ],
+    [
+     "adjust",
+     "adjust"
+    ],
+    [
+     "forecast",
+     "forecasts"
+    ],
+    [
+     "notoriously",
+     "notoriously"
+    ],
+    [
+     "voter",
+     "voters"
+    ],
+    [
+     "undecided",
+     "undecided"
+    ],
+    [
+     "opinion",
+     "opinion"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how opinion polls are carried out and why they can be wrong",
+      "why polls should be banned",
+      "how to win an election",
+      "why all voters decide early",
+      "the history of voting"
+     ],
+     "answer": 0,
+     "explanation": "Metin kamuoyu yoklamalarının nasıl yapıldığını ve neden yanılabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a poll taken a month before an election ___.",
+     "options": [
+      "may differ from the final result",
+      "always predicts the winner exactly",
+      "includes every voter",
+      "has no margin of error",
+      "is more accurate than one taken the day before"
+     ],
+     "answer": 0,
+     "explanation": "Anket bir andaki fotoğraftır ve seçmenler son dakikaya kadar kararsız; bir ay önceki anket sonuçtan farklı olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'adjust' in the passage is closest in meaning to ___.",
+     "options": [
+      "correct",
+      "publish",
+      "hide",
+      "repeat",
+      "ignore"
+     ],
+     "answer": 0,
+     "explanation": "'adjust their results' sonuçlarını düzeltmek demektir.",
+     "word": "adjust"
+    }
+   ]
+  },
+  {
+   "title": "Sport and national identity",
+   "sentences": [
+    [
+     "Few things unite a nation like sport.",
+     "Çok az şey bir ulusu spor kadar birleştirir."
+    ],
+    [
+     "When a national team plays in an international tournament, millions of fans wave the flag and share a sense of collective identity.",
+     "Millî takım uluslararası bir turnuvada oynadığında milyonlarca taraftar bayrak sallar ve ortak bir kimlik duygusunu paylaşır."
+    ],
+    [
+     "For this reason, governments have long used sport as a symbol of national strength, and many countries compete to host major events in the hope of improving their image abroad.",
+     "Bu nedenle hükümetler sporu uzun süredir ulusal gücün bir simgesi olarak kullanmıştır ve birçok ülke yurt dışındaki imajını iyileştirme umuduyla büyük etkinliklere ev sahipliği yapmak için yarışır."
+    ],
+    [
+     "However, rivalry between teams can occasionally turn into hostility and even violence.",
+     "Ancak takımlar arasındaki rekabet zaman zaman düşmanlığa, hatta şiddete dönüşebilir."
+    ],
+    [
+     "Economists also note that the benefits of hosting are often overestimated.",
+     "İktisatçılar da ev sahipliğinin yararlarının çoğu zaman abartıldığına dikkat çekiyor."
+    ]
+   ],
+   "targets": [
+    [
+     "unite",
+     "unite"
+    ],
+    [
+     "sport",
+     "sport"
+    ],
+    [
+     "team",
+     "team"
+    ],
+    [
+     "tournament",
+     "tournament"
+    ],
+    [
+     "fan",
+     "fans"
+    ],
+    [
+     "flag",
+     "flag"
+    ],
+    [
+     "collective",
+     "collective"
+    ],
+    [
+     "symbol",
+     "symbol"
+    ],
+    [
+     "host",
+     "host"
+    ],
+    [
+     "image",
+     "image"
+    ],
+    [
+     "rivalry",
+     "rivalry"
+    ],
+    [
+     "occasionally",
+     "occasionally"
+    ],
+    [
+     "hostility",
+     "hostility"
+    ],
+    [
+     "violence",
+     "violence"
+    ],
+    [
+     "overestimate",
+     "overestimated"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the ways sport is linked to national identity, and its drawbacks",
+      "how to train a national team",
+      "why football is the best sport",
+      "the rules of international tournaments",
+      "why fans should not wave flags"
+     ],
+     "answer": 0,
+     "explanation": "Metin sporun ulusal kimlikle bağlantısını ve olumsuz yanlarını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that hosting a major tournament ___.",
+     "options": [
+      "may bring fewer economic benefits than expected",
+      "always makes a country richer",
+      "never improves a country's image",
+      "is avoided by most countries",
+      "reduces rivalry between teams"
+     ],
+     "answer": 0,
+     "explanation": "Yararların çoğu zaman abartıldığı belirtiliyor; beklenenden az ekonomik yarar getirebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'hostility' in the passage is closest in meaning to ___.",
+     "options": [
+      "strong dislike",
+      "friendship",
+      "support",
+      "excitement",
+      "competition"
+     ],
+     "answer": 0,
+     "explanation": "'turn into hostility' düşmanlığa, güçlü bir husumete dönüşmek demektir.",
+     "word": "hostility"
+    }
+   ]
+  }
+ ]
+}

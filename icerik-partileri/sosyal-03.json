@@ -1,0 +1,3197 @@
+{
+ "section": "sosyal",
+ "batch": "03",
+ "words": [
+  {
+   "band": "temel",
+   "word": "neighbourhood",
+   "pos": "noun",
+   "meanings": [
+    "mahalle",
+    "semt"
+   ],
+   "patterns": [
+    [
+     "a poor neighbourhood",
+     "yoksul bir mahalle"
+    ],
+    [
+     "in the neighbourhood",
+     "civarda"
+    ]
+   ],
+   "example": [
+    "The neighbourhood has changed a lot in ten years.",
+    "Mahalle on yılda çok değişti."
+   ],
+   "synonyms": [
+    "district",
+    "area"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "rent",
+   "pos": "noun",
+   "meanings": [
+    "kira"
+   ],
+   "patterns": [
+    [
+     "pay rent",
+     "kira ödemek"
+    ],
+    [
+     "rent increase",
+     "kira artışı"
+    ]
+   ],
+   "example": [
+    "Rents in the city centre have doubled.",
+    "Kent merkezindeki kiralar iki katına çıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "resident",
+   "pos": "noun",
+   "meanings": [
+    "sakin",
+    "oturan"
+   ],
+   "patterns": [
+    [
+     "local residents",
+     "yerel sakinler"
+    ],
+    [
+     "long-term residents",
+     "uzun süreli sakinler"
+    ]
+   ],
+   "example": [
+    "Local residents protested against the new road.",
+    "Yerel sakinler yeni yola karşı protesto düzenledi."
+   ],
+   "synonyms": [
+    "inhabitant"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "gentrification",
+   "pos": "noun",
+   "meanings": [
+    "soylulaştırma"
+   ],
+   "patterns": [
+    [
+     "the process of gentrification",
+     "soylulaştırma süreci"
+    ],
+    [
+     "resist gentrification",
+     "soylulaştırmaya direnmek"
+    ]
+   ],
+   "example": [
+    "Gentrification has pushed many artists out of the district.",
+    "Soylulaştırma birçok sanatçıyı semtten dışarı itti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "attract",
+   "pos": "verb",
+   "meanings": [
+    "çekmek",
+    "cezbetmek"
+   ],
+   "patterns": [
+    [
+     "attract investment",
+     "yatırım çekmek"
+    ],
+    [
+     "attract attention",
+     "dikkat çekmek"
+    ]
+   ],
+   "example": [
+    "The city hopes to attract more tourists.",
+    "Kent daha çok turist çekmeyi umuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "invest",
+   "pos": "verb",
+   "meanings": [
+    "yatırım yapmak"
+   ],
+   "patterns": [
+    [
+     "invest in",
+     "...e yatırım yapmak"
+    ],
+    [
+     "invest heavily",
+     "büyük yatırım yapmak"
+    ]
+   ],
+   "example": [
+    "The government plans to invest in public housing.",
+    "Hükümet toplu konuta yatırım yapmayı planlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "renovate",
+   "pos": "verb",
+   "meanings": [
+    "yenilemek",
+    "onarmak"
+   ],
+   "patterns": [
+    [
+     "renovate old buildings",
+     "eski binaları yenilemek"
+    ],
+    [
+     "fully renovated",
+     "tamamen yenilenmiş"
+    ]
+   ],
+   "example": [
+    "They renovated an old factory and turned it into flats.",
+    "Eski bir fabrikayı yenileyip dairelere dönüştürdüler."
+   ],
+   "synonyms": [
+    "restore"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "property",
+   "pos": "noun",
+   "meanings": [
+    "mülk",
+    "emlak"
+   ],
+   "patterns": [
+    [
+     "property prices",
+     "emlak fiyatları"
+    ],
+    [
+     "private property",
+     "özel mülk"
+    ]
+   ],
+   "example": [
+    "Property prices rose sharply after the metro opened.",
+    "Metro açıldıktan sonra emlak fiyatları hızla yükseldi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "displace",
+   "pos": "verb",
+   "meanings": [
+    "yerinden etmek"
+   ],
+   "patterns": [
+    [
+     "be displaced by",
+     "...tarafından yerinden edilmek"
+    ],
+    [
+     "displaced people",
+     "yerinden edilmiş insanlar"
+    ]
+   ],
+   "example": [
+    "The war displaced millions of people.",
+    "Savaş milyonlarca insanı yerinden etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "afford",
+   "pos": "verb",
+   "meanings": [
+    "gücü yetmek",
+    "karşılayabilmek"
+   ],
+   "patterns": [
+    [
+     "can't afford to",
+     "...e gücü yetmemek"
+    ],
+    [
+     "afford a house",
+     "ev alabilmek"
+    ]
+   ],
+   "example": [
+    "Many young people cannot afford a house.",
+    "Birçok genç ev almaya güç yetiremiyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "tension",
+   "pos": "noun",
+   "meanings": [
+    "gerilim"
+   ],
+   "patterns": [
+    [
+     "social tension",
+     "toplumsal gerilim"
+    ],
+    [
+     "rising tensions",
+     "artan gerilimler"
+    ]
+   ],
+   "example": [
+    "The decision increased tension between the two groups.",
+    "Karar iki grup arasındaki gerilimi artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "regeneration",
+   "pos": "noun",
+   "meanings": [
+    "kentsel dönüşüm",
+    "canlandırma"
+   ],
+   "patterns": [
+    [
+     "urban regeneration",
+     "kentsel dönüşüm"
+    ],
+    [
+     "regeneration project",
+     "dönüşüm projesi"
+    ]
+   ],
+   "example": [
+    "The regeneration project created new parks and shops.",
+    "Dönüşüm projesi yeni parklar ve dükkânlar yarattı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "community",
+   "pos": "noun",
+   "meanings": [
+    "topluluk",
+    "toplum"
+   ],
+   "patterns": [
+    [
+     "local community",
+     "yerel topluluk"
+    ],
+    [
+     "sense of community",
+     "topluluk duygusu"
+    ]
+   ],
+   "example": [
+    "The library is the heart of the local community.",
+    "Kütüphane yerel topluluğun kalbidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "insurance",
+   "pos": "noun",
+   "meanings": [
+    "sigorta"
+   ],
+   "patterns": [
+    [
+     "health insurance",
+     "sağlık sigortası"
+    ],
+    [
+     "social insurance",
+     "sosyal sigorta"
+    ]
+   ],
+   "example": [
+    "Unemployment insurance protects workers who lose their jobs.",
+    "İşsizlik sigortası işini kaybeden işçileri korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "sickness",
+   "pos": "noun",
+   "meanings": [
+    "hastalık"
+   ],
+   "patterns": [
+    [
+     "sickness benefit",
+     "hastalık yardımı"
+    ],
+    [
+     "in sickness and in health",
+     "hastalıkta ve sağlıkta"
+    ]
+   ],
+   "example": [
+    "Workers receive pay during periods of sickness.",
+    "İşçiler hastalık dönemlerinde ücret alır."
+   ],
+   "synonyms": [
+    "illness"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "old age",
+   "pos": "noun",
+   "meanings": [
+    "yaşlılık"
+   ],
+   "patterns": [
+    [
+     "in old age",
+     "yaşlılıkta"
+    ],
+    [
+     "old age pension",
+     "yaşlılık aylığı"
+    ]
+   ],
+   "example": [
+    "Many people fear poverty in old age.",
+    "Birçok kişi yaşlılıkta yoksulluktan korkar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "pension",
+   "pos": "noun",
+   "meanings": [
+    "emekli aylığı"
+   ],
+   "patterns": [
+    [
+     "state pension",
+     "devlet emekli aylığı"
+    ],
+    [
+     "pension system",
+     "emeklilik sistemi"
+    ]
+   ],
+   "example": [
+    "The state pension is paid from the age of sixty-five.",
+    "Devlet emekli aylığı altmış beş yaşından itibaren ödenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "fund",
+   "pos": "verb",
+   "meanings": [
+    "finanse etmek"
+   ],
+   "patterns": [
+    [
+     "publicly funded",
+     "kamu tarafından finanse edilen"
+    ],
+    [
+     "fund a project",
+     "bir projeyi finanse etmek"
+    ]
+   ],
+   "example": [
+    "The research was funded by the government.",
+    "Araştırma hükümet tarafından finanse edildi."
+   ],
+   "synonyms": [
+    "finance"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "tax",
+   "pos": "noun",
+   "meanings": [
+    "vergi"
+   ],
+   "patterns": [
+    [
+     "income tax",
+     "gelir vergisi"
+    ],
+    [
+     "raise taxes",
+     "vergileri artırmak"
+    ]
+   ],
+   "example": [
+    "The new government promised to cut taxes.",
+    "Yeni hükümet vergileri düşürmeye söz verdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "benefit",
+   "pos": "noun",
+   "meanings": [
+    "sosyal yardım",
+    "fayda"
+   ],
+   "patterns": [
+    [
+     "unemployment benefit",
+     "işsizlik yardımı"
+    ],
+    [
+     "claim benefits",
+     "yardım talep etmek"
+    ]
+   ],
+   "example": [
+    "She has been receiving unemployment benefit for six months.",
+    "Altı aydır işsizlik yardımı alıyor."
+   ],
+   "synonyms": [
+    "allowance"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "generous",
+   "pos": "adjective",
+   "meanings": [
+    "cömert",
+    "bol"
+   ],
+   "patterns": [
+    [
+     "a generous system",
+     "cömert bir sistem"
+    ],
+    [
+     "generous benefits",
+     "cömert yardımlar"
+    ]
+   ],
+   "example": [
+    "Some countries have more generous welfare systems than others.",
+    "Bazı ülkelerin refah sistemleri diğerlerinden daha cömerttir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dependency",
+   "pos": "noun",
+   "meanings": [
+    "bağımlılık"
+   ],
+   "patterns": [
+    [
+     "welfare dependency",
+     "sosyal yardıma bağımlılık"
+    ],
+    [
+     "create dependency",
+     "bağımlılık yaratmak"
+    ]
+   ],
+   "example": [
+    "Critics claim that high benefits create dependency.",
+    "Eleştirmenler yüksek yardımların bağımlılık yarattığını ileri sürüyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "discourage",
+   "pos": "verb",
+   "meanings": [
+    "caydırmak",
+    "cesaretini kırmak"
+   ],
+   "patterns": [
+    [
+     "discourage people from",
+     "insanları ...den caydırmak"
+    ],
+    [
+     "strongly discourage",
+     "kesinlikle caydırmak"
+    ]
+   ],
+   "example": [
+    "High taxes may discourage investment.",
+    "Yüksek vergiler yatırımı caydırabilir."
+   ],
+   "synonyms": [
+    "deter"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "maintain",
+   "pos": "verb",
+   "meanings": [
+    "sürdürmek",
+    "korumak",
+    "savunmak"
+   ],
+   "patterns": [
+    [
+     "maintain that",
+     "...i savunmak"
+    ],
+    [
+     "maintain stability",
+     "istikrarı korumak"
+    ]
+   ],
+   "example": [
+    "It is costly to maintain a large army.",
+    "Büyük bir orduyu sürdürmek maliyetlidir."
+   ],
+   "synonyms": [
+    "keep",
+    "preserve"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "stability",
+   "pos": "noun",
+   "meanings": [
+    "istikrar"
+   ],
+   "patterns": [
+    [
+     "political stability",
+     "siyasi istikrar"
+    ],
+    [
+     "economic stability",
+     "ekonomik istikrar"
+    ]
+   ],
+   "example": [
+    "Investors look for political stability.",
+    "Yatırımcılar siyasi istikrar arar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cohesion",
+   "pos": "noun",
+   "meanings": [
+    "uyum",
+    "kaynaşma"
+   ],
+   "patterns": [
+    [
+     "social cohesion",
+     "toplumsal uyum"
+    ],
+    [
+     "weaken cohesion",
+     "uyumu zayıflatmak"
+    ]
+   ],
+   "example": [
+    "Sport can strengthen social cohesion.",
+    "Spor toplumsal uyumu güçlendirebilir."
+   ],
+   "synonyms": [
+    "unity"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "ageing",
+   "pos": "adjective",
+   "meanings": [
+    "yaşlanan"
+   ],
+   "patterns": [
+    [
+     "an ageing population",
+     "yaşlanan nüfus"
+    ],
+    [
+     "ageing societies",
+     "yaşlanan toplumlar"
+    ]
+   ],
+   "example": [
+    "An ageing population puts pressure on health services.",
+    "Yaşlanan nüfus sağlık hizmetleri üzerinde baskı oluşturur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "sustain",
+   "pos": "verb",
+   "meanings": [
+    "sürdürmek",
+    "ayakta tutmak"
+   ],
+   "patterns": [
+    [
+     "sustain growth",
+     "büyümeyi sürdürmek"
+    ],
+    [
+     "difficult to sustain",
+     "sürdürülmesi zor"
+    ]
+   ],
+   "example": [
+    "The country cannot sustain such high spending.",
+    "Ülke bu kadar yüksek harcamayı sürdüremez."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "housework",
+   "pos": "noun",
+   "meanings": [
+    "ev işi"
+   ],
+   "patterns": [
+    [
+     "do the housework",
+     "ev işlerini yapmak"
+    ],
+    [
+     "share the housework",
+     "ev işlerini paylaşmak"
+    ]
+   ],
+   "example": [
+    "Women still do most of the housework in many countries.",
+    "Birçok ülkede ev işlerinin çoğunu hâlâ kadınlar yapıyor."
+   ],
+   "synonyms": [
+    "household chores"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "gender",
+   "pos": "noun",
+   "meanings": [
+    "toplumsal cinsiyet",
+    "cinsiyet"
+   ],
+   "patterns": [
+    [
+     "gender roles",
+     "toplumsal cinsiyet rolleri"
+    ],
+    [
+     "gender equality",
+     "cinsiyet eşitliği"
+    ]
+   ],
+   "example": [
+    "The school promotes gender equality.",
+    "Okul cinsiyet eşitliğini teşvik ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "role",
+   "pos": "noun",
+   "meanings": [
+    "rol",
+    "görev"
+   ],
+   "patterns": [
+    [
+     "play a role",
+     "rol oynamak"
+    ],
+    [
+     "traditional roles",
+     "geleneksel roller"
+    ]
+   ],
+   "example": [
+    "Parents play an important role in education.",
+    "Ebeveynler eğitimde önemli bir rol oynar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "household",
+   "pos": "noun",
+   "meanings": [
+    "hane",
+    "ev halkı"
+   ],
+   "patterns": [
+    [
+     "household income",
+     "hane geliri"
+    ],
+    [
+     "single-person household",
+     "tek kişilik hane"
+    ]
+   ],
+   "example": [
+    "The average household spends a third of its income on housing.",
+    "Ortalama bir hane gelirinin üçte birini konuta harcar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "paid",
+   "pos": "adjective",
+   "meanings": [
+    "ücretli"
+   ],
+   "patterns": [
+    [
+     "paid work",
+     "ücretli iş"
+    ],
+    [
+     "well paid",
+     "iyi ücretli"
+    ]
+   ],
+   "example": [
+    "More women entered paid work after the war.",
+    "Savaştan sonra daha fazla kadın ücretli işe girdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "unpaid",
+   "pos": "adjective",
+   "meanings": [
+    "ücretsiz",
+    "ödenmemiş"
+   ],
+   "patterns": [
+    [
+     "unpaid work",
+     "ücretsiz emek"
+    ],
+    [
+     "unpaid care",
+     "ücretsiz bakım"
+    ]
+   ],
+   "example": [
+    "Unpaid care work is rarely counted in economic statistics.",
+    "Ücretsiz bakım emeği ekonomik istatistiklerde nadiren hesaba katılır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "equally",
+   "pos": "adverb",
+   "meanings": [
+    "eşit biçimde"
+   ],
+   "patterns": [
+    [
+     "share equally",
+     "eşit paylaşmak"
+    ],
+    [
+     "equally important",
+     "aynı derecede önemli"
+    ]
+   ],
+   "example": [
+    "The prize money was shared equally.",
+    "Ödül parası eşit biçimde paylaşıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "disproportionate",
+   "pos": "adjective",
+   "meanings": [
+    "orantısız"
+   ],
+   "patterns": [
+    [
+     "a disproportionate share",
+     "orantısız bir pay"
+    ],
+    [
+     "disproportionate effect",
+     "orantısız etki"
+    ]
+   ],
+   "example": [
+    "Poor families spend a disproportionate share of income on energy.",
+    "Yoksul aileler gelirlerinin orantısız bir payını enerjiye harcıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "childcare",
+   "pos": "noun",
+   "meanings": [
+    "çocuk bakımı"
+   ],
+   "patterns": [
+    [
+     "affordable childcare",
+     "uygun fiyatlı çocuk bakımı"
+    ],
+    [
+     "childcare costs",
+     "çocuk bakım masrafları"
+    ]
+   ],
+   "example": [
+    "The high cost of childcare keeps many parents at home.",
+    "Çocuk bakımının yüksek maliyeti birçok ebeveyni evde tutuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "career",
+   "pos": "noun",
+   "meanings": [
+    "kariyer",
+    "meslek yaşamı"
+   ],
+   "patterns": [
+    [
+     "career prospects",
+     "kariyer olanakları"
+    ],
+    [
+     "pursue a career",
+     "kariyer yapmak"
+    ]
+   ],
+   "example": [
+    "She left her career to care for her children.",
+    "Çocuklarına bakmak için kariyerini bıraktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "leave",
+   "pos": "noun",
+   "meanings": [
+    "izin"
+   ],
+   "patterns": [
+    [
+     "parental leave",
+     "ebeveyn izni"
+    ],
+    [
+     "on leave",
+     "izinde"
+    ]
+   ],
+   "example": [
+    "Fathers in some countries can take months of parental leave.",
+    "Bazı ülkelerde babalar aylarca ebeveyn izni alabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "attitude",
+   "pos": "noun",
+   "meanings": [
+    "tutum"
+   ],
+   "patterns": [
+    [
+     "change attitudes",
+     "tutumları değiştirmek"
+    ],
+    [
+     "attitude towards",
+     "...e karşı tutum"
+    ]
+   ],
+   "example": [
+    "Attitudes towards working mothers have changed.",
+    "Çalışan annelere yönelik tutumlar değişti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "gradually",
+   "pos": "adverb",
+   "meanings": [
+    "yavaş yavaş",
+    "giderek"
+   ],
+   "patterns": [
+    [
+     "change gradually",
+     "yavaş yavaş değişmek"
+    ],
+    [
+     "gradually increase",
+     "giderek artmak"
+    ]
+   ],
+   "example": [
+    "Attitudes are gradually changing.",
+    "Tutumlar yavaş yavaş değişiyor."
+   ],
+   "synonyms": [
+    "slowly"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "nation-state",
+   "pos": "noun",
+   "meanings": [
+    "ulus-devlet"
+   ],
+   "patterns": [
+    [
+     "the modern nation-state",
+     "modern ulus-devlet"
+    ],
+    [
+     "rise of the nation-state",
+     "ulus-devletin yükselişi"
+    ]
+   ],
+   "example": [
+    "The nation-state is a relatively recent invention.",
+    "Ulus-devlet görece yeni bir icattır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "relatively",
+   "pos": "adverb",
+   "meanings": [
+    "görece",
+    "nispeten"
+   ],
+   "patterns": [
+    [
+     "relatively small",
+     "görece küçük"
+    ],
+    [
+     "relatively recent",
+     "nispeten yeni"
+    ]
+   ],
+   "example": [
+    "The country is relatively rich.",
+    "Ülke görece zengindir."
+   ],
+   "synonyms": [
+    "comparatively"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "empire",
+   "pos": "noun",
+   "meanings": [
+    "imparatorluk"
+   ],
+   "patterns": [
+    [
+     "the fall of an empire",
+     "bir imparatorluğun çöküşü"
+    ],
+    [
+     "build an empire",
+     "imparatorluk kurmak"
+    ]
+   ],
+   "example": [
+    "The empire ruled many different peoples.",
+    "İmparatorluk birçok farklı halkı yönetiyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "loyalty",
+   "pos": "noun",
+   "meanings": [
+    "bağlılık",
+    "sadakat"
+   ],
+   "patterns": [
+    [
+     "loyalty to",
+     "...e bağlılık"
+    ],
+    [
+     "national loyalty",
+     "ulusal bağlılık"
+    ]
+   ],
+   "example": [
+    "Soldiers swore loyalty to the king.",
+    "Askerler krala bağlılık yemini etti."
+   ],
+   "synonyms": [
+    "allegiance"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "ruler",
+   "pos": "noun",
+   "meanings": [
+    "hükümdar",
+    "yönetici"
+   ],
+   "patterns": [
+    [
+     "a powerful ruler",
+     "güçlü bir hükümdar"
+    ],
+    [
+     "local rulers",
+     "yerel yöneticiler"
+    ]
+   ],
+   "example": [
+    "The ruler raised taxes to pay for the war.",
+    "Hükümdar savaşı finanse etmek için vergileri artırdı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "dynasty",
+   "pos": "noun",
+   "meanings": [
+    "hanedan"
+   ],
+   "patterns": [
+    [
+     "a ruling dynasty",
+     "hüküm süren bir hanedan"
+    ],
+    [
+     "the end of a dynasty",
+     "bir hanedanın sonu"
+    ]
+   ],
+   "example": [
+    "The dynasty ruled the country for three centuries.",
+    "Hanedan ülkeyi üç yüzyıl yönetti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "nationalism",
+   "pos": "noun",
+   "meanings": [
+    "milliyetçilik"
+   ],
+   "patterns": [
+    [
+     "rise of nationalism",
+     "milliyetçiliğin yükselişi"
+    ],
+    [
+     "economic nationalism",
+     "ekonomik milliyetçilik"
+    ]
+   ],
+   "example": [
+    "Nationalism spread across Europe in the nineteenth century.",
+    "Milliyetçilik on dokuzuncu yüzyılda Avrupa'ya yayıldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "language",
+   "pos": "noun",
+   "meanings": [
+    "dil"
+   ],
+   "patterns": [
+    [
+     "a common language",
+     "ortak bir dil"
+    ],
+    [
+     "official language",
+     "resmî dil"
+    ]
+   ],
+   "example": [
+    "People in the region speak several languages.",
+    "Bölgedeki insanlar birkaç dil konuşuyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "shared",
+   "pos": "adjective",
+   "meanings": [
+    "ortak",
+    "paylaşılan"
+   ],
+   "patterns": [
+    [
+     "shared values",
+     "ortak değerler"
+    ],
+    [
+     "shared history",
+     "ortak tarih"
+    ]
+   ],
+   "example": [
+    "A shared history can unite a nation.",
+    "Ortak bir tarih bir ulusu birleştirebilir."
+   ],
+   "synonyms": [
+    "common"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "imagined",
+   "pos": "adjective",
+   "meanings": [
+    "hayalî",
+    "tasavvur edilen"
+   ],
+   "patterns": [
+    [
+     "an imagined community",
+     "tasavvur edilmiş bir topluluk"
+    ],
+    [
+     "real or imagined",
+     "gerçek ya da hayalî"
+    ]
+   ],
+   "example": [
+    "Some scholars describe nations as imagined communities.",
+    "Bazı akademisyenler ulusları tasavvur edilmiş topluluklar olarak tanımlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "scholar",
+   "pos": "noun",
+   "meanings": [
+    "akademisyen",
+    "bilgin"
+   ],
+   "patterns": [
+    [
+     "legal scholars",
+     "hukuk akademisyenleri"
+    ],
+    [
+     "scholars argue",
+     "akademisyenler savunur"
+    ]
+   ],
+   "example": [
+    "Scholars disagree about the origins of the custom.",
+    "Akademisyenler bu geleneğin kökenleri konusunda anlaşamıyor."
+   ],
+   "synonyms": [
+    "academic"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "unite",
+   "pos": "verb",
+   "meanings": [
+    "birleştirmek",
+    "birleşmek"
+   ],
+   "patterns": [
+    [
+     "unite against",
+     "...e karşı birleşmek"
+    ],
+    [
+     "unite a nation",
+     "bir ulusu birleştirmek"
+    ]
+   ],
+   "example": [
+    "The disaster united the whole country.",
+    "Felaket bütün ülkeyi birleştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "conflict",
+   "pos": "noun",
+   "meanings": [
+    "çatışma"
+   ],
+   "patterns": [
+    [
+     "armed conflict",
+     "silahlı çatışma"
+    ],
+    [
+     "conflict between",
+     "...arasında çatışma"
+    ]
+   ],
+   "example": [
+    "The conflict lasted for more than a decade.",
+    "Çatışma on yıldan uzun sürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "minority",
+   "pos": "noun",
+   "meanings": [
+    "azınlık"
+   ],
+   "patterns": [
+    [
+     "ethnic minority",
+     "etnik azınlık"
+    ],
+    [
+     "minority rights",
+     "azınlık hakları"
+    ]
+   ],
+   "example": [
+    "The law protects the rights of every minority.",
+    "Yasa azınlıkların haklarını korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "colony",
+   "pos": "noun",
+   "meanings": [
+    "sömürge",
+    "koloni"
+   ],
+   "patterns": [
+    [
+     "former colony",
+     "eski sömürge"
+    ],
+    [
+     "establish a colony",
+     "koloni kurmak"
+    ]
+   ],
+   "example": [
+    "The island was a colony for two hundred years.",
+    "Ada iki yüz yıl boyunca bir sömürgeydi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "colonial",
+   "pos": "adjective",
+   "meanings": [
+    "sömürgeci",
+    "sömürge dönemine ait"
+   ],
+   "patterns": [
+    [
+     "colonial rule",
+     "sömürge yönetimi"
+    ],
+    [
+     "the colonial period",
+     "sömürge dönemi"
+    ]
+   ],
+   "example": [
+    "Many borders in the region were drawn in the colonial period.",
+    "Bölgedeki birçok sınır sömürge döneminde çizildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "border",
+   "pos": "noun",
+   "meanings": [
+    "sınır"
+   ],
+   "patterns": [
+    [
+     "cross the border",
+     "sınırı geçmek"
+    ],
+    [
+     "border control",
+     "sınır denetimi"
+    ]
+   ],
+   "example": [
+    "Thousands of people crossed the border every day.",
+    "Her gün binlerce kişi sınırı geçiyordu."
+   ],
+   "synonyms": [
+    "frontier"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "divide",
+   "pos": "verb",
+   "meanings": [
+    "bölmek",
+    "ayırmak"
+   ],
+   "patterns": [
+    [
+     "divide into",
+     "...e bölmek"
+    ],
+    [
+     "deeply divided",
+     "derinden bölünmüş"
+    ]
+   ],
+   "example": [
+    "The river divides the city into two parts.",
+    "Nehir kenti ikiye böler."
+   ],
+   "synonyms": [
+    "split"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "map",
+   "pos": "noun",
+   "meanings": [
+    "harita"
+   ],
+   "patterns": [
+    [
+     "draw a map",
+     "harita çizmek"
+    ],
+    [
+     "on the map",
+     "haritada"
+    ]
+   ],
+   "example": [
+    "The old map shows the city walls.",
+    "Eski harita kent surlarını gösteriyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ethnic",
+   "pos": "adjective",
+   "meanings": [
+    "etnik"
+   ],
+   "patterns": [
+    [
+     "ethnic groups",
+     "etnik gruplar"
+    ],
+    [
+     "ethnic diversity",
+     "etnik çeşitlilik"
+    ]
+   ],
+   "example": [
+    "The country is home to many ethnic groups.",
+    "Ülke birçok etnik gruba ev sahipliği yapıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rival",
+   "pos": "adjective",
+   "meanings": [
+    "rakip"
+   ],
+   "patterns": [
+    [
+     "rival groups",
+     "rakip gruplar"
+    ],
+    [
+     "rival companies",
+     "rakip şirketler"
+    ]
+   ],
+   "example": [
+    "Rival groups fought for control of the city.",
+    "Rakip gruplar kentin denetimi için savaştı."
+   ],
+   "synonyms": [
+    "competing"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "extract",
+   "pos": "verb",
+   "meanings": [
+    "çıkarmak",
+    "elde etmek"
+   ],
+   "patterns": [
+    [
+     "extract resources",
+     "kaynakları çıkarmak"
+    ],
+    [
+     "extract information",
+     "bilgi elde etmek"
+    ]
+   ],
+   "example": [
+    "Colonial powers extracted minerals and sent them abroad.",
+    "Sömürgeci güçler madenleri çıkarıp yurt dışına gönderdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "raw material",
+   "pos": "noun",
+   "meanings": [
+    "hammadde"
+   ],
+   "patterns": [
+    [
+     "import raw materials",
+     "hammadde ithal etmek"
+    ],
+    [
+     "raw material prices",
+     "hammadde fiyatları"
+    ]
+   ],
+   "example": [
+    "The country exports raw materials such as cotton and copper.",
+    "Ülke pamuk ve bakır gibi hammaddeler ihraç ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "export",
+   "pos": "verb",
+   "meanings": [
+    "ihraç etmek"
+   ],
+   "patterns": [
+    [
+     "export goods",
+     "mal ihraç etmek"
+    ],
+    [
+     "export to",
+     "...e ihraç etmek"
+    ]
+   ],
+   "example": [
+    "Turkey exports cars to many European countries.",
+    "Türkiye birçok Avrupa ülkesine otomobil ihraç ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "independence",
+   "pos": "noun",
+   "meanings": [
+    "bağımsızlık"
+   ],
+   "patterns": [
+    [
+     "gain independence",
+     "bağımsızlığını kazanmak"
+    ],
+    [
+     "declaration of independence",
+     "bağımsızlık bildirgesi"
+    ]
+   ],
+   "example": [
+    "The country gained independence after a long struggle.",
+    "Ülke uzun bir mücadelenin ardından bağımsızlığını kazandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "legacy",
+   "pos": "noun",
+   "meanings": [
+    "miras",
+    "kalıntı"
+   ],
+   "patterns": [
+    [
+     "leave a legacy",
+     "miras bırakmak"
+    ],
+    [
+     "the legacy of",
+     "...in mirası"
+    ]
+   ],
+   "example": [
+    "The legacy of the war is still visible today.",
+    "Savaşın mirası bugün hâlâ görülebiliyor."
+   ],
+   "synonyms": [
+    "heritage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "institutional",
+   "pos": "adjective",
+   "meanings": [
+    "kurumsal"
+   ],
+   "patterns": [
+    [
+     "institutional reform",
+     "kurumsal reform"
+    ],
+    [
+     "institutional weakness",
+     "kurumsal zayıflık"
+    ]
+   ],
+   "example": [
+    "Corruption is often a sign of institutional weakness.",
+    "Yolsuzluk çoğu zaman kurumsal zayıflığın bir işaretidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "behavioural economics",
+   "pos": "noun",
+   "meanings": [
+    "davranışsal iktisat"
+   ],
+   "patterns": [
+    [
+     "insights from behavioural economics",
+     "davranışsal iktisattan çıkarımlar"
+    ],
+    [
+     "a field of behavioural economics",
+     "davranışsal iktisadın bir alanı"
+    ]
+   ],
+   "example": [
+    "Behavioural economics studies how people really make decisions.",
+    "Davranışsal iktisat insanların gerçekte nasıl karar verdiğini inceler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rational",
+   "pos": "adjective",
+   "meanings": [
+    "akılcı",
+    "rasyonel"
+   ],
+   "patterns": [
+    [
+     "rational choice",
+     "akılcı seçim"
+    ],
+    [
+     "a rational decision",
+     "rasyonel bir karar"
+    ]
+   ],
+   "example": [
+    "People do not always make rational decisions.",
+    "İnsanlar her zaman akılcı kararlar vermez."
+   ],
+   "synonyms": [
+    "logical",
+    "reasonable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "calculate",
+   "pos": "verb",
+   "meanings": [
+    "hesaplamak"
+   ],
+   "patterns": [
+    [
+     "calculate the cost",
+     "maliyeti hesaplamak"
+    ],
+    [
+     "carefully calculated",
+     "dikkatle hesaplanmış"
+    ]
+   ],
+   "example": [
+    "It is hard to calculate the true cost of the project.",
+    "Projenin gerçek maliyetini hesaplamak zordur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "bias",
+   "pos": "noun",
+   "meanings": [
+    "önyargı",
+    "yanlılık"
+   ],
+   "patterns": [
+    [
+     "cognitive bias",
+     "bilişsel yanlılık"
+    ],
+    [
+     "bias against",
+     "...e karşı önyargı"
+    ]
+   ],
+   "example": [
+    "Interviewers may have a bias against older candidates.",
+    "Mülakatçılar yaşlı adaylara karşı önyargılı olabilir."
+   ],
+   "synonyms": [
+    "prejudice"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "default",
+   "pos": "noun",
+   "meanings": [
+    "varsayılan seçenek"
+   ],
+   "patterns": [
+    [
+     "by default",
+     "varsayılan olarak"
+    ],
+    [
+     "the default option",
+     "varsayılan seçenek"
+    ]
+   ],
+   "example": [
+    "Most people stay with the default option.",
+    "Çoğu kişi varsayılan seçenekte kalır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "enrol",
+   "pos": "verb",
+   "meanings": [
+    "kaydetmek",
+    "kaydolmak"
+   ],
+   "patterns": [
+    [
+     "enrol in",
+     "...e kaydolmak"
+    ],
+    [
+     "automatically enrolled",
+     "otomatik olarak kaydedilmiş"
+    ]
+   ],
+   "example": [
+    "All children must be enrolled in school by the age of six.",
+    "Bütün çocuklar altı yaşına kadar okula kaydedilmelidir."
+   ],
+   "synonyms": [
+    "register"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "scheme",
+   "pos": "noun",
+   "meanings": [
+    "program",
+    "plan"
+   ],
+   "patterns": [
+    [
+     "pension scheme",
+     "emeklilik planı"
+    ],
+    [
+     "a government scheme",
+     "bir hükümet programı"
+    ]
+   ],
+   "example": [
+    "The scheme provides free meals for school children.",
+    "Program okul çocuklarına ücretsiz yemek sağlıyor."
+   ],
+   "synonyms": [
+    "plan",
+    "programme"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "opt out",
+   "pos": "verb",
+   "meanings": [
+    "katılmamayı seçmek",
+    "ayrılmak"
+   ],
+   "patterns": [
+    [
+     "opt out of",
+     "...den ayrılmak"
+    ],
+    [
+     "the right to opt out",
+     "ayrılma hakkı"
+    ]
+   ],
+   "example": [
+    "Workers can opt out of the pension scheme at any time.",
+    "Çalışanlar emeklilik planından istedikleri zaman ayrılabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "participation",
+   "pos": "noun",
+   "meanings": [
+    "katılım"
+   ],
+   "patterns": [
+    [
+     "participation rate",
+     "katılım oranı"
+    ],
+    [
+     "political participation",
+     "siyasi katılım"
+    ]
+   ],
+   "example": [
+    "Participation in the programme was voluntary.",
+    "Programa katılım gönüllüydü."
+   ],
+   "synonyms": [
+    "involvement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "nudge",
+   "pos": "noun",
+   "meanings": [
+    "dürtme",
+    "yönlendirme"
+   ],
+   "patterns": [
+    [
+     "a gentle nudge",
+     "hafif bir yönlendirme"
+    ],
+    [
+     "nudge policies",
+     "dürtme politikaları"
+    ]
+   ],
+   "example": [
+    "A small nudge can change how people behave.",
+    "Küçük bir yönlendirme insanların davranışını değiştirebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "manipulate",
+   "pos": "verb",
+   "meanings": [
+    "manipüle etmek",
+    "yönlendirmek"
+   ],
+   "patterns": [
+    [
+     "manipulate public opinion",
+     "kamuoyunu yönlendirmek"
+    ],
+    [
+     "be manipulated",
+     "manipüle edilmek"
+    ]
+   ],
+   "example": [
+    "Advertisers try to manipulate our choices.",
+    "Reklamcılar seçimlerimizi yönlendirmeye çalışır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "freedom",
+   "pos": "noun",
+   "meanings": [
+    "özgürlük"
+   ],
+   "patterns": [
+    [
+     "freedom of speech",
+     "ifade özgürlüğü"
+    ],
+    [
+     "personal freedom",
+     "kişisel özgürlük"
+    ]
+   ],
+   "example": [
+    "Freedom of speech is protected by the constitution.",
+    "İfade özgürlüğü anayasa tarafından korunur."
+   ],
+   "synonyms": [
+    "liberty"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "voluntary",
+   "pos": "adjective",
+   "meanings": [
+    "gönüllü",
+    "isteğe bağlı"
+   ],
+   "patterns": [
+    [
+     "voluntary work",
+     "gönüllü çalışma"
+    ],
+    [
+     "on a voluntary basis",
+     "gönüllülük esasıyla"
+    ]
+   ],
+   "example": [
+    "Membership of the club is voluntary.",
+    "Kulübe üyelik isteğe bağlıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "disorder",
+   "pos": "noun",
+   "meanings": [
+    "düzensizlik",
+    "kargaşa"
+   ],
+   "patterns": [
+    [
+     "public disorder",
+     "kamu düzeninin bozulması"
+    ],
+    [
+     "social disorder",
+     "toplumsal düzensizlik"
+    ]
+   ],
+   "example": [
+    "Signs of disorder can make residents feel unsafe.",
+    "Düzensizlik belirtileri sakinlerin kendilerini güvensiz hissetmesine yol açabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "litter",
+   "pos": "noun",
+   "meanings": [
+    "çöp (yerlere atılan)"
+   ],
+   "patterns": [
+    [
+     "drop litter",
+     "yere çöp atmak"
+    ],
+    [
+     "litter bin",
+     "çöp kutusu"
+    ]
+   ],
+   "example": [
+    "There was litter everywhere after the festival.",
+    "Festivalden sonra her yerde çöp vardı."
+   ],
+   "synonyms": [
+    "rubbish"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "broken",
+   "pos": "adjective",
+   "meanings": [
+    "kırık",
+    "bozuk"
+   ],
+   "patterns": [
+    [
+     "broken windows",
+     "kırık pencereler"
+    ],
+    [
+     "a broken promise",
+     "tutulmayan söz"
+    ]
+   ],
+   "example": [
+    "Nobody repaired the broken windows.",
+    "Kimse kırık pencereleri onarmadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "signal",
+   "pos": "verb",
+   "meanings": [
+    "işaret etmek",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "signal that",
+     "...i göstermek"
+    ],
+    [
+     "signal a change",
+     "bir değişime işaret etmek"
+    ]
+   ],
+   "example": [
+    "The decision signals a change in policy.",
+    "Karar politikada bir değişime işaret ediyor."
+   ],
+   "synonyms": [
+    "indicate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "tolerate",
+   "pos": "verb",
+   "meanings": [
+    "hoş görmek",
+    "katlanmak"
+   ],
+   "patterns": [
+    [
+     "tolerate bad behaviour",
+     "kötü davranışı hoş görmek"
+    ],
+    [
+     "refuse to tolerate",
+     "katlanmayı reddetmek"
+    ]
+   ],
+   "example": [
+    "The school does not tolerate bullying.",
+    "Okul zorbalığı hoş görmez."
+   ],
+   "synonyms": [
+    "accept",
+    "allow"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "serious",
+   "pos": "adjective",
+   "meanings": [
+    "ciddi",
+    "ağır"
+   ],
+   "patterns": [
+    [
+     "serious crime",
+     "ağır suç"
+    ],
+    [
+     "a serious problem",
+     "ciddi bir sorun"
+    ]
+   ],
+   "example": [
+    "Drug use is a serious problem in some areas.",
+    "Uyuşturucu kullanımı bazı bölgelerde ciddi bir sorundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "police",
+   "pos": "verb",
+   "meanings": [
+    "denetlemek",
+    "asayişi sağlamak"
+   ],
+   "patterns": [
+    [
+     "police the streets",
+     "sokaklarda asayişi sağlamak"
+    ],
+    [
+     "heavily policed",
+     "sıkı denetlenen"
+    ]
+   ],
+   "example": [
+    "The area is heavily policed at night.",
+    "Bölge geceleri sıkı biçimde denetleniyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "minor",
+   "pos": "adjective",
+   "meanings": [
+    "küçük",
+    "önemsiz"
+   ],
+   "patterns": [
+    [
+     "minor offences",
+     "hafif suçlar"
+    ],
+    [
+     "a minor problem",
+     "küçük bir sorun"
+    ]
+   ],
+   "example": [
+    "He was fined for a minor offence.",
+    "Hafif bir suç nedeniyle para cezasına çarptırıldı."
+   ],
+   "synonyms": [
+    "small",
+    "trivial"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "offence",
+   "pos": "noun",
+   "meanings": [
+    "suç",
+    "kabahat"
+   ],
+   "patterns": [
+    [
+     "commit an offence",
+     "suç işlemek"
+    ],
+    [
+     "criminal offence",
+     "cezai suç"
+    ]
+   ],
+   "example": [
+    "Driving without insurance is a criminal offence.",
+    "Sigortasız araç kullanmak bir suçtur."
+   ],
+   "synonyms": [
+    "crime"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "decline",
+   "pos": "noun",
+   "meanings": [
+    "düşüş",
+    "azalma"
+   ],
+   "patterns": [
+    [
+     "a decline in",
+     "...de düşüş"
+    ],
+    [
+     "economic decline",
+     "ekonomik gerileme"
+    ]
+   ],
+   "example": [
+    "There has been a sharp decline in birth rates.",
+    "Doğum oranlarında keskin bir düşüş yaşandı."
+   ],
+   "synonyms": [
+    "fall",
+    "decrease"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "attribute",
+   "pos": "verb",
+   "meanings": [
+    "bağlamak",
+    "atfetmek"
+   ],
+   "patterns": [
+    [
+     "attribute something to",
+     "bir şeyi ...e bağlamak"
+    ],
+    [
+     "be attributed to",
+     "...e atfedilmek"
+    ]
+   ],
+   "example": [
+    "The fall in crime was attributed to better street lighting.",
+    "Suçtaki düşüş daha iyi sokak aydınlatmasına bağlandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "simultaneously",
+   "pos": "adverb",
+   "meanings": [
+    "aynı anda",
+    "eş zamanlı olarak"
+   ],
+   "patterns": [
+    [
+     "occur simultaneously",
+     "aynı anda olmak"
+    ],
+    [
+     "happen simultaneously",
+     "eş zamanlı gerçekleşmek"
+    ]
+   ],
+   "example": [
+    "Prices and wages rose simultaneously.",
+    "Fiyatlar ve ücretler aynı anda yükseldi."
+   ],
+   "synonyms": [
+    "at the same time"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "isolate",
+   "pos": "verb",
+   "meanings": [
+    "ayırmak",
+    "yalıtmak"
+   ],
+   "patterns": [
+    [
+     "isolate the effect of",
+     "...in etkisini ayırmak"
+    ],
+    [
+     "socially isolated",
+     "toplumsal olarak yalıtılmış"
+    ]
+   ],
+   "example": [
+    "It is difficult to isolate the effect of a single policy.",
+    "Tek bir politikanın etkisini ayırt etmek zordur."
+   ],
+   "synonyms": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "Gentrification",
+   "sentences": [
+    [
+     "When a poor urban neighbourhood begins to attract wealthier residents, rents and property prices usually rise, a process known as gentrification.",
+     "Yoksul bir kent mahallesi daha varlıklı sakinleri çekmeye başladığında kiralar ve emlak fiyatları genellikle yükselir; bu süreç soylulaştırma olarak bilinir."
+    ],
+    [
+     "Typically, artists and students arrive first, attracted by low costs, and they are followed by businesses that invest in cafés and shops and renovate old buildings.",
+     "Genellikle önce düşük maliyetlerin çektiği sanatçılar ve öğrenciler gelir; onları kafe ve dükkânlara yatırım yapan, eski binaları yenileyen işletmeler izler."
+    ],
+    [
+     "Supporters say that regeneration makes streets safer and brings jobs and services.",
+     "Destekleyenler dönüşümün sokakları daha güvenli hâle getirdiğini, iş ve hizmet getirdiğini söyler."
+    ],
+    [
+     "However, long-term residents who can no longer afford the rent are often displaced, and the sense of community they built over decades may disappear.",
+     "Ancak artık kirayı karşılayamayan uzun süreli sakinler çoğu zaman yerinden edilir ve on yıllar içinde kurdukları topluluk duygusu kaybolabilir."
+    ],
+    [
+     "As a result, the process frequently creates tension between old and new inhabitants.",
+     "Bunun sonucunda süreç sıklıkla eski ve yeni sakinler arasında gerilim yaratır."
+    ]
+   ],
+   "targets": [
+    [
+     "neighbourhood",
+     "neighbourhood"
+    ],
+    [
+     "attract",
+     "attract"
+    ],
+    [
+     "resident",
+     "residents"
+    ],
+    [
+     "rent",
+     "rents"
+    ],
+    [
+     "property",
+     "property"
+    ],
+    [
+     "gentrification",
+     "gentrification"
+    ],
+    [
+     "invest",
+     "invest"
+    ],
+    [
+     "renovate",
+     "renovate"
+    ],
+    [
+     "regeneration",
+     "regeneration"
+    ],
+    [
+     "service",
+     "services"
+    ],
+    [
+     "afford",
+     "afford"
+    ],
+    [
+     "displace",
+     "displaced"
+    ],
+    [
+     "community",
+     "community"
+    ],
+    [
+     "tension",
+     "tension"
+    ],
+    [
+     "typically",
+     "Typically"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how poor urban areas change when wealthier people move in, and the effects on residents",
+      "why artists prefer to live in cities",
+      "how to renovate an old building",
+      "why rents always fall in poor areas",
+      "the history of urban planning"
+     ],
+     "answer": 0,
+     "explanation": "Metin varlıklı kişiler taşındığında yoksul kent bölgelerinin nasıl değiştiğini ve sakinlere etkilerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the people who benefit least from gentrification are ___.",
+     "options": [
+      "poorer long-term residents",
+      "business owners",
+      "new wealthy residents",
+      "property owners",
+      "visitors to the cafés"
+     ],
+     "answer": 0,
+     "explanation": "Kirayı karşılayamayan uzun süreli sakinler yerinden edilir; en az yararlananlar onlardır."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'displaced' in the passage is closest in meaning to ___.",
+     "options": [
+      "forced to leave",
+      "employed",
+      "welcomed",
+      "protected",
+      "paid"
+     ],
+     "answer": 0,
+     "explanation": "'are often displaced' çoğu zaman yerinden edilirler, yani ayrılmak zorunda kalırlar demektir.",
+     "word": "displace"
+    }
+   ]
+  },
+  {
+   "title": "The welfare state",
+   "sentences": [
+    [
+     "Most rich countries operate some form of welfare state, which provides insurance against unemployment, sickness and poverty in old age.",
+     "Çoğu zengin ülke işsizliğe, hastalığa ve yaşlılıkta yoksulluğa karşı güvence sağlayan bir tür refah devleti işletir."
+    ],
+    [
+     "Pensions, health care and unemployment benefits are funded mainly through taxes.",
+     "Emekli aylıkları, sağlık hizmetleri ve işsizlik yardımları esas olarak vergilerle finanse edilir."
+    ],
+    [
+     "Critics argue that generous benefits create dependency and discourage people from looking for work.",
+     "Eleştirmenler cömert yardımların bağımlılık yarattığını ve insanları iş aramaktan caydırdığını savunur."
+    ],
+    [
+     "Supporters maintain that social protection promotes stability and cohesion, and that it allows workers to take risks such as changing careers.",
+     "Destekleyenler ise sosyal korumanın istikrarı ve uyumu desteklediğini ve işçilerin kariyer değiştirmek gibi riskler almasına olanak tanıdığını savunur."
+    ],
+    [
+     "In many countries, an ageing population is now raising difficult questions about how long such systems can be sustained.",
+     "Birçok ülkede yaşlanan nüfus artık bu sistemlerin ne kadar süre sürdürülebileceğine dair zor soruları gündeme getiriyor."
+    ]
+   ],
+   "targets": [
+    [
+     "ageing",
+     "ageing"
+    ],
+    [
+     "insurance",
+     "insurance"
+    ],
+    [
+     "sickness",
+     "sickness"
+    ],
+    [
+     "old age",
+     "old age"
+    ],
+    [
+     "pension",
+     "Pensions"
+    ],
+    [
+     "fund",
+     "funded"
+    ],
+    [
+     "tax",
+     "taxes"
+    ],
+    [
+     "generous",
+     "generous"
+    ],
+    [
+     "benefit",
+     "benefits"
+    ],
+    [
+     "dependency",
+     "dependency"
+    ],
+    [
+     "discourage",
+     "discourage"
+    ],
+    [
+     "maintain",
+     "maintain"
+    ],
+    [
+     "stability",
+     "stability"
+    ],
+    [
+     "cohesion",
+     "cohesion"
+    ],
+    [
+     "sustain",
+     "sustained"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what the welfare state provides and the debate about it",
+      "why taxes should be abolished",
+      "how pensions are calculated",
+      "why unemployment is rising",
+      "the history of health care"
+     ],
+     "answer": 0,
+     "explanation": "Metin refah devletinin ne sağladığını ve hakkındaki tartışmayı anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that an ageing population is a problem for the welfare state because ___.",
+     "options": [
+      "more people will need pensions and health care",
+      "older people pay more taxes",
+      "pensions will no longer be needed",
+      "young people will need more benefits",
+      "older people refuse benefits"
+     ],
+     "answer": 0,
+     "explanation": "Yaşlanan nüfus daha çok emekli aylığı ve sağlık hizmeti gerektirir; bu da sistemin sürdürülebilirliğini zorlar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'discourage' in the passage is closest in meaning to ___.",
+     "options": [
+      "make less willing",
+      "force",
+      "help",
+      "teach",
+      "pay"
+     ],
+     "answer": 0,
+     "explanation": "'discourage people from looking for work' insanların iş arama isteğini azaltmak demektir.",
+     "word": "discourage"
+    }
+   ]
+  },
+  {
+   "title": "Who does the housework?",
+   "sentences": [
+    [
+     "Although women now make up nearly half of the paid workforce in many countries, the division of housework has changed much more slowly.",
+     "Birçok ülkede kadınlar artık ücretli iş gücünün neredeyse yarısını oluştursa da ev işlerinin paylaşımı çok daha yavaş değişti."
+    ],
+    [
+     "Surveys consistently find that, even in households where both partners work full time, women do a disproportionate share of unpaid work such as cleaning, cooking and childcare.",
+     "Anketler sürekli olarak, iki eşin de tam zamanlı çalıştığı hanelerde bile temizlik, yemek ve çocuk bakımı gibi ücretsiz işlerin orantısız bir payını kadınların yaptığını buluyor."
+    ],
+    [
+     "This unequal burden can limit women's careers and contribute to the gender gap in wages.",
+     "Bu eşitsiz yük kadınların kariyerini sınırlayabilir ve ücretlerdeki cinsiyet farkına katkıda bulunabilir."
+    ],
+    [
+     "Policies such as paid parental leave for fathers aim to encourage couples to share responsibilities more equally.",
+     "Babalara ücretli ebeveyn izni gibi politikalar çiftleri sorumlulukları daha eşit paylaşmaya teşvik etmeyi amaçlar."
+    ],
+    [
+     "Traditional attitudes about gender roles are gradually changing, especially among younger people.",
+     "Toplumsal cinsiyet rollerine ilişkin geleneksel tutumlar özellikle gençler arasında yavaş yavaş değişiyor."
+    ]
+   ],
+   "targets": [
+    [
+     "paid",
+     "paid"
+    ],
+    [
+     "division",
+     "division"
+    ],
+    [
+     "housework",
+     "housework"
+    ],
+    [
+     "gender",
+     "gender"
+    ],
+    [
+     "household",
+     "households"
+    ],
+    [
+     "disproportionate",
+     "disproportionate"
+    ],
+    [
+     "unpaid",
+     "unpaid"
+    ],
+    [
+     "childcare",
+     "childcare"
+    ],
+    [
+     "career",
+     "careers"
+    ],
+    [
+     "gap",
+     "gap"
+    ],
+    [
+     "leave",
+     "leave"
+    ],
+    [
+     "equally",
+     "equally"
+    ],
+    [
+     "attitude",
+     "attitudes"
+    ],
+    [
+     "role",
+     "roles"
+    ],
+    [
+     "gradually",
+     "gradually"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the unequal sharing of housework between men and women",
+      "why women should not work",
+      "how to clean a house efficiently",
+      "why wages are rising",
+      "the cost of childcare"
+     ],
+     "answer": 0,
+     "explanation": "Metin ev işlerinin kadın ve erkek arasında eşitsiz paylaşımını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that paid leave for fathers is intended to ___.",
+     "options": [
+      "help reduce the unequal burden on women",
+      "increase the gender gap in wages",
+      "make men work longer hours",
+      "replace childcare services",
+      "reduce the number of working women"
+     ],
+     "answer": 0,
+     "explanation": "Bu politika sorumlulukların daha eşit paylaşılmasını amaçlar; kadınlar üzerindeki yükü azaltmaya yöneliktir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'disproportionate' in the passage is closest in meaning to ___.",
+     "options": [
+      "too large",
+      "fair",
+      "small",
+      "equal",
+      "hidden"
+     ],
+     "answer": 0,
+     "explanation": "'a disproportionate share' olması gerekenden büyük, orantısız bir pay demektir.",
+     "word": "disproportionate"
+    }
+   ]
+  },
+  {
+   "title": "The rise of the nation-state",
+   "sentences": [
+    [
+     "The idea that the world should be divided into nation-states, each with its own government, is relatively recent.",
+     "Dünyanın her birinin kendi hükümeti olan ulus-devletlere bölünmesi gerektiği fikri görece yenidir."
+    ],
+    [
+     "For most of history, people lived in empires or kingdoms where loyalty was owed to a ruler or a dynasty rather than to a nation.",
+     "Tarihin büyük bölümünde insanlar bağlılığın bir ulusa değil bir hükümdara ya da hanedana borçlu olduğu imparatorluklarda veya krallıklarda yaşadı."
+    ],
+    [
+     "Nationalism spread widely in the nineteenth century, encouraged by mass education, newspapers printed in a common language and the belief in a shared history.",
+     "Milliyetçilik on dokuzuncu yüzyılda kitlesel eğitim, ortak bir dilde basılan gazeteler ve ortak bir tarihe duyulan inançla desteklenerek yaygınlaştı."
+    ],
+    [
+     "Some scholars have described nations as imagined communities, since most members will never meet one another.",
+     "Bazı akademisyenler, üyelerin çoğu birbiriyle hiç karşılaşmayacağı için ulusları tasavvur edilmiş topluluklar olarak tanımlamıştır."
+    ],
+    [
+     "National identity can unite people, but it has also been a source of conflict, particularly where minorities live within the same borders.",
+     "Ulusal kimlik insanları birleştirebilir, ancak özellikle azınlıkların aynı sınırlar içinde yaşadığı yerlerde çatışma kaynağı da olmuştur."
+    ]
+   ],
+   "targets": [
+    [
+     "nation-state",
+     "nation-states"
+    ],
+    [
+     "relatively",
+     "relatively"
+    ],
+    [
+     "empire",
+     "empires"
+    ],
+    [
+     "loyalty",
+     "loyalty"
+    ],
+    [
+     "ruler",
+     "ruler"
+    ],
+    [
+     "dynasty",
+     "dynasty"
+    ],
+    [
+     "nationalism",
+     "Nationalism"
+    ],
+    [
+     "language",
+     "language"
+    ],
+    [
+     "shared",
+     "shared"
+    ],
+    [
+     "scholar",
+     "scholars"
+    ],
+    [
+     "imagined",
+     "imagined"
+    ],
+    [
+     "identity",
+     "identity"
+    ],
+    [
+     "unite",
+     "unite"
+    ],
+    [
+     "conflict",
+     "conflict"
+    ],
+    [
+     "minority",
+     "minorities"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the idea of the nation-state developed and its effects",
+      "why empires were better than nations",
+      "how newspapers are printed",
+      "why minorities should leave their countries",
+      "the life of a famous ruler"
+     ],
+     "answer": 0,
+     "explanation": "Metin ulus-devlet fikrinin nasıl geliştiğini ve etkilerini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that before the nineteenth century, most people ___.",
+     "options": [
+      "did not see themselves mainly as members of a nation",
+      "all spoke the same language",
+      "lived in nation-states",
+      "had a strong national identity",
+      "read daily newspapers"
+     ],
+     "answer": 0,
+     "explanation": "Bağlılık bir hükümdara ya da hanedana yönelikti; insanlar kendilerini esas olarak bir ulusun üyesi olarak görmüyordu."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'loyalty' in the passage is closest in meaning to ___.",
+     "options": [
+      "faithful support",
+      "tax",
+      "fear",
+      "language",
+      "land"
+     ],
+     "answer": 0,
+     "explanation": "'loyalty was owed to a ruler' bir hükümdara bağlılık, sadık destek borçlu olunurdu demektir.",
+     "word": "loyalty"
+    }
+   ]
+  },
+  {
+   "title": "The legacy of colonialism",
+   "sentences": [
+    [
+     "Between the sixteenth and twentieth centuries, European powers established colonies across Africa, Asia and the Americas.",
+     "On altıncı ve yirminci yüzyıllar arasında Avrupalı güçler Afrika, Asya ve Amerika kıtalarında sömürgeler kurdu."
+    ],
+    [
+     "Colonial officials often drew borders on maps with little knowledge of local conditions, sometimes dividing ethnic groups or placing rival groups within one territory.",
+     "Sömürge görevlileri sınırları çoğu zaman yerel koşullara ilişkin çok az bilgiyle haritalar üzerine çizdi; bazen etnik grupları bölüyor ya da rakip grupları tek bir toprak parçasına yerleştiriyorlardı."
+    ],
+    [
+     "Colonial economies were frequently designed to extract raw materials and export them to Europe rather than to develop local industry.",
+     "Sömürge ekonomileri sıklıkla yerel sanayiyi geliştirmek yerine hammadde çıkarıp Avrupa'ya ihraç etmek üzere tasarlandı."
+    ],
+    [
+     "After independence, many new states inherited these borders and economic structures.",
+     "Bağımsızlıktan sonra birçok yeni devlet bu sınırları ve ekonomik yapıları devraldı."
+    ],
+    [
+     "Economists and historians continue to debate how far present-day inequality between countries reflects this legacy and how far it reflects institutional choices made later.",
+     "İktisatçılar ve tarihçiler, ülkeler arasındaki bugünkü eşitsizliğin ne ölçüde bu mirası, ne ölçüde sonradan yapılan kurumsal tercihleri yansıttığını tartışmayı sürdürüyor."
+    ]
+   ],
+   "targets": [
+    [
+     "colony",
+     "colonies"
+    ],
+    [
+     "colonial",
+     "Colonial"
+    ],
+    [
+     "border",
+     "borders"
+    ],
+    [
+     "map",
+     "maps"
+    ],
+    [
+     "divide",
+     "dividing"
+    ],
+    [
+     "ethnic",
+     "ethnic"
+    ],
+    [
+     "rival",
+     "rival"
+    ],
+    [
+     "extract",
+     "extract"
+    ],
+    [
+     "raw material",
+     "raw materials"
+    ],
+    [
+     "export",
+     "export"
+    ],
+    [
+     "independence",
+     "independence"
+    ],
+    [
+     "historian",
+     "historians"
+    ],
+    [
+     "inequality",
+     "inequality"
+    ],
+    [
+     "legacy",
+     "legacy"
+    ],
+    [
+     "institutional",
+     "institutional"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how colonial rule shaped the borders and economies of many countries",
+      "how maps are drawn today",
+      "why Europe has no raw materials",
+      "the culture of ethnic groups in Africa",
+      "why independence was a mistake"
+     ],
+     "answer": 0,
+     "explanation": "Metin sömürge yönetiminin birçok ülkenin sınırlarını ve ekonomilerini nasıl biçimlendirdiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that some conflicts in former colonies ___.",
+     "options": [
+      "may be partly linked to borders drawn by colonial powers",
+      "have no connection with history",
+      "were caused by local industry",
+      "started before any borders existed",
+      "ended immediately after independence"
+     ],
+     "answer": 0,
+     "explanation": "Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğundan bazı çatışmalar kısmen bu sınırlarla bağlantılı olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'legacy' in the passage is closest in meaning to ___.",
+     "options": [
+      "lasting effect from the past",
+      "new law",
+      "future plan",
+      "trade agreement",
+      "local custom"
+     ],
+     "answer": 0,
+     "explanation": "'reflects this legacy' geçmişten kalan bu kalıcı etkiyi yansıtır demektir.",
+     "word": "legacy"
+    }
+   ]
+  },
+  {
+   "title": "Nudging people to save",
+   "sentences": [
+    [
+     "Traditional economic theory assumes that people are rational and carefully calculate the costs and benefits of each choice.",
+     "Geleneksel iktisat kuramı insanların akılcı olduğunu ve her seçimin maliyetini ve faydasını dikkatle hesapladığını varsayar."
+    ],
+    [
+     "Behavioural economics, however, has shown that our decisions are influenced by biases and by the way options are presented.",
+     "Ancak davranışsal iktisat kararlarımızın yanlılıklardan ve seçeneklerin sunuluş biçiminden etkilendiğini göstermiştir."
+    ],
+    [
+     "One well-known example concerns the default option: when workers are automatically enrolled in a pension scheme and must actively opt out, participation is far higher than when they must choose to join.",
+     "İyi bilinen bir örnek varsayılan seçenekle ilgilidir: çalışanlar bir emeklilik planına otomatik olarak kaydedildiğinde ve aktif olarak ayrılmaları gerektiğinde, katılım katılmayı kendilerinin seçmesi gerektiği durumdan çok daha yüksektir."
+    ],
+    [
+     "Governments have used such nudges to encourage saving and healthy behaviour.",
+     "Hükümetler bu tür yönlendirmeleri tasarrufu ve sağlıklı davranışı teşvik etmek için kullandı."
+    ],
+    [
+     "Critics, however, worry that nudges can manipulate people and limit their freedom, even though the choice formally remains voluntary.",
+     "Ancak eleştirmenler, seçim biçimsel olarak isteğe bağlı kalsa da yönlendirmelerin insanları manipüle edip özgürlüklerini sınırlayabileceğinden kaygılanıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "assume",
+     "assumes"
+    ],
+    [
+     "rational",
+     "rational"
+    ],
+    [
+     "calculate",
+     "calculate"
+    ],
+    [
+     "behavioural economics",
+     "Behavioural economics"
+    ],
+    [
+     "bias",
+     "biases"
+    ],
+    [
+     "default",
+     "default"
+    ],
+    [
+     "enrol",
+     "enrolled"
+    ],
+    [
+     "pension",
+     "pension"
+    ],
+    [
+     "scheme",
+     "scheme"
+    ],
+    [
+     "opt out",
+     "opt out"
+    ],
+    [
+     "participation",
+     "participation"
+    ],
+    [
+     "nudge",
+     "nudges"
+    ],
+    [
+     "manipulate",
+     "manipulate"
+    ],
+    [
+     "freedom",
+     "freedom"
+    ],
+    [
+     "voluntary",
+     "voluntary"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the way choices are presented can change behaviour, and concerns about this",
+      "why people are always rational",
+      "how pension schemes are funded",
+      "why saving money is difficult",
+      "the history of economic theory"
+     ],
+     "answer": 0,
+     "explanation": "Metin seçeneklerin sunuluş biçiminin davranışı nasıl değiştirebileceğini ve buna ilişkin kaygıları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that many workers who are not enrolled automatically ___.",
+     "options": [
+      "never actively join the pension scheme",
+      "join immediately",
+      "calculate the benefits carefully",
+      "prefer to opt out",
+      "are forced to save"
+     ],
+     "answer": 0,
+     "explanation": "Otomatik kayıt olmadığında katılım çok daha düşüktür; birçok çalışan plana hiç aktif olarak katılmaz."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'rational' in the passage is closest in meaning to ___.",
+     "options": [
+      "logical",
+      "emotional",
+      "careless",
+      "generous",
+      "lazy"
+     ],
+     "answer": 0,
+     "explanation": "'people are rational' insanlar mantıklı, akılcıdır demektir.",
+     "word": "rational"
+    }
+   ]
+  },
+  {
+   "title": "Broken windows",
+   "sentences": [
+    [
+     "An influential theory of policing holds that visible signs of disorder, such as litter and broken windows, signal that nobody is in control and that rule-breaking will be tolerated.",
+     "Etkili bir asayiş kuramına göre çöp ve kırık pencereler gibi görünür düzensizlik belirtileri kimsenin denetimde olmadığını ve kural ihlallerine göz yumulacağını gösterir."
+    ],
+    [
+     "According to this view, if minor offences are ignored, more serious crime will follow.",
+     "Bu görüşe göre hafif suçlar görmezden gelinirse daha ağır suçlar onu izler."
+    ],
+    [
+     "Several cities adopted this approach and policed small offences strictly, and some later reported a decline in crime.",
+     "Birkaç kent bu yaklaşımı benimseyip küçük suçları sıkı biçimde denetledi ve bazıları sonradan suçta düşüş bildirdi."
+    ],
+    [
+     "However, researchers point out that crime fell simultaneously in many places that did not use the method, so it is difficult to isolate its effect.",
+     "Ancak araştırmacılar suçun bu yöntemi kullanmayan birçok yerde de aynı anda düştüğüne dikkat çekiyor; bu yüzden yöntemin etkisini ayırt etmek zor."
+    ],
+    [
+     "Some therefore attribute the fall to other factors, such as economic growth and changes in the population.",
+     "Bazıları bu nedenle düşüşü ekonomik büyüme ve nüfustaki değişimler gibi başka etkenlere bağlıyor."
+    ]
+   ],
+   "targets": [
+    [
+     "disorder",
+     "disorder"
+    ],
+    [
+     "litter",
+     "litter"
+    ],
+    [
+     "broken",
+     "broken"
+    ],
+    [
+     "signal",
+     "signal"
+    ],
+    [
+     "tolerate",
+     "tolerated"
+    ],
+    [
+     "minor",
+     "minor"
+    ],
+    [
+     "offence",
+     "offences"
+    ],
+    [
+     "serious",
+     "serious"
+    ],
+    [
+     "crime",
+     "crime"
+    ],
+    [
+     "approach",
+     "approach"
+    ],
+    [
+     "police",
+     "policed"
+    ],
+    [
+     "decline",
+     "decline"
+    ],
+    [
+     "simultaneously",
+     "simultaneously"
+    ],
+    [
+     "isolate",
+     "isolate"
+    ],
+    [
+     "attribute",
+     "attribute"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "a theory linking small signs of disorder to crime, and doubts about its effect",
+      "why cities should remove all litter",
+      "how windows are repaired",
+      "why crime always rises in cities",
+      "the training of police officers"
+     ],
+     "answer": 0,
+     "explanation": "Metin küçük düzensizlik belirtilerini suçla ilişkilendiren bir kuramı ve etkisine ilişkin kuşkuları anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the fall in crime in cities using the approach ___.",
+     "options": [
+      "might have happened even without it",
+      "was definitely caused by it",
+      "did not happen at all",
+      "was smaller than elsewhere",
+      "led to more disorder"
+     ],
+     "answer": 0,
+     "explanation": "Suç yöntemi kullanmayan yerlerde de düştü; düşüş yöntem olmadan da gerçekleşmiş olabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'isolate' in the passage is closest in meaning to ___.",
+     "options": [
+      "separate and identify",
+      "increase",
+      "ignore",
+      "copy",
+      "punish"
+     ],
+     "answer": 0,
+     "explanation": "'isolate its effect' etkisini diğerlerinden ayırıp belirlemek demektir.",
+     "word": "isolate"
+    }
+   ]
+  }
+ ]
+}

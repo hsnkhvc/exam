@@ -1,0 +1,3101 @@
+{
+ "section": "sosyal",
+ "batch": "05",
+ "words": [
+  {
+   "band": "akademik",
+   "word": "corruption",
+   "pos": "noun",
+   "meanings": [
+    "yolsuzluk"
+   ],
+   "patterns": [
+    [
+     "fight corruption",
+     "yolsuzlukla mücadele etmek"
+    ],
+    [
+     "widespread corruption",
+     "yaygın yolsuzluk"
+    ]
+   ],
+   "example": [
+    "Corruption reduces public trust in government.",
+    "Yolsuzluk hükümete duyulan kamu güvenini azaltır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "official",
+   "pos": "noun",
+   "meanings": [
+    "yetkili",
+    "memur"
+   ],
+   "patterns": [
+    [
+     "government officials",
+     "hükümet yetkilileri"
+    ],
+    [
+     "a senior official",
+     "üst düzey bir yetkili"
+    ]
+   ],
+   "example": [
+    "A senior official resigned after the scandal.",
+    "Üst düzey bir yetkili skandalın ardından istifa etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "bribe",
+   "pos": "noun",
+   "meanings": [
+    "rüşvet"
+   ],
+   "patterns": [
+    [
+     "accept a bribe",
+     "rüşvet almak"
+    ],
+    [
+     "offer a bribe",
+     "rüşvet teklif etmek"
+    ]
+   ],
+   "example": [
+    "The officer was accused of accepting a bribe.",
+    "Memur rüşvet almakla suçlandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "permit",
+   "pos": "noun",
+   "meanings": [
+    "izin belgesi",
+    "ruhsat"
+   ],
+   "patterns": [
+    [
+     "building permit",
+     "yapı ruhsatı"
+    ],
+    [
+     "work permit",
+     "çalışma izni"
+    ]
+   ],
+   "example": [
+    "You need a permit to build an extra floor.",
+    "Ek bir kat çıkmak için ruhsat gerekir."
+   ],
+   "synonyms": [
+    "licence"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "contract",
+   "pos": "noun",
+   "meanings": [
+    "sözleşme",
+    "ihale"
+   ],
+   "patterns": [
+    [
+     "public contracts",
+     "kamu ihaleleri"
+    ],
+    [
+     "sign a contract",
+     "sözleşme imzalamak"
+    ]
+   ],
+   "example": [
+    "The company won a large government contract.",
+    "Şirket büyük bir devlet ihalesi kazandı."
+   ],
+   "synonyms": [
+    "agreement"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "waste",
+   "pos": "verb",
+   "meanings": [
+    "israf etmek",
+    "boşa harcamak"
+   ],
+   "patterns": [
+    [
+     "waste money",
+     "para israf etmek"
+    ],
+    [
+     "waste time",
+     "zaman kaybetmek"
+    ]
+   ],
+   "example": [
+    "The project wasted millions of public money.",
+    "Proje milyonlarca kamu parasını israf etti."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "investor",
+   "pos": "noun",
+   "meanings": [
+    "yatırımcı"
+   ],
+   "patterns": [
+    [
+     "foreign investors",
+     "yabancı yatırımcılar"
+    ],
+    [
+     "attract investors",
+     "yatırımcı çekmek"
+    ]
+   ],
+   "example": [
+    "Foreign investors are worried about the new tax.",
+    "Yabancı yatırımcılar yeni vergiden kaygılı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "transparency",
+   "pos": "noun",
+   "meanings": [
+    "şeffaflık"
+   ],
+   "patterns": [
+    [
+     "greater transparency",
+     "daha fazla şeffaflık"
+    ],
+    [
+     "lack of transparency",
+     "şeffaflık eksikliği"
+    ]
+   ],
+   "example": [
+    "Citizens demand more transparency in public spending.",
+    "Vatandaşlar kamu harcamalarında daha fazla şeffaflık istiyor."
+   ],
+   "synonyms": [
+    "openness"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "independent",
+   "pos": "adjective",
+   "meanings": [
+    "bağımsız"
+   ],
+   "patterns": [
+    [
+     "an independent court",
+     "bağımsız bir mahkeme"
+    ],
+    [
+     "independent media",
+     "bağımsız medya"
+    ]
+   ],
+   "example": [
+    "An independent judiciary is essential for democracy.",
+    "Bağımsız bir yargı demokrasi için vazgeçilmezdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "judiciary",
+   "pos": "noun",
+   "meanings": [
+    "yargı"
+   ],
+   "patterns": [
+    [
+     "an independent judiciary",
+     "bağımsız yargı"
+    ],
+    [
+     "the role of the judiciary",
+     "yargının rolü"
+    ]
+   ],
+   "example": [
+    "The judiciary must be free from political pressure.",
+    "Yargı siyasi baskıdan bağımsız olmalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "press",
+   "pos": "noun",
+   "meanings": [
+    "basın"
+   ],
+   "patterns": [
+    [
+     "a free press",
+     "özgür basın"
+    ],
+    [
+     "press freedom",
+     "basın özgürlüğü"
+    ]
+   ],
+   "example": [
+    "A free press helps expose corruption.",
+    "Özgür bir basın yolsuzluğun ortaya çıkmasına yardım eder."
+   ],
+   "synonyms": [
+    "media"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "expose",
+   "pos": "verb",
+   "meanings": [
+    "ortaya çıkarmak",
+    "ifşa etmek"
+   ],
+   "patterns": [
+    [
+     "expose corruption",
+     "yolsuzluğu ortaya çıkarmak"
+    ],
+    [
+     "be exposed to",
+     "...e maruz kalmak"
+    ]
+   ],
+   "example": [
+    "The journalist exposed a major scandal.",
+    "Gazeteci büyük bir skandalı ortaya çıkardı."
+   ],
+   "synonyms": [
+    "reveal"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "accountable",
+   "pos": "adjective",
+   "meanings": [
+    "hesap verebilir",
+    "sorumlu"
+   ],
+   "patterns": [
+    [
+     "hold someone accountable",
+     "birinden hesap sormak"
+    ],
+    [
+     "accountable to",
+     "...e karşı sorumlu"
+    ]
+   ],
+   "example": [
+    "Politicians must be accountable to voters.",
+    "Politikacılar seçmenlere hesap verebilir olmalıdır."
+   ],
+   "synonyms": [
+    "responsible"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "undermine",
+   "pos": "verb",
+   "meanings": [
+    "zayıflatmak",
+    "baltalamak"
+   ],
+   "patterns": [
+    [
+     "undermine trust",
+     "güveni zayıflatmak"
+    ],
+    [
+     "undermine democracy",
+     "demokrasiyi baltalamak"
+    ]
+   ],
+   "example": [
+    "The scandal undermined public trust in the police.",
+    "Skandal polise duyulan kamu güvenini zayıflattı."
+   ],
+   "synonyms": [
+    "weaken"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "informal economy",
+   "pos": "noun",
+   "meanings": [
+    "kayıt dışı ekonomi"
+   ],
+   "patterns": [
+    [
+     "work in the informal economy",
+     "kayıt dışı ekonomide çalışmak"
+    ],
+    [
+     "the size of the informal economy",
+     "kayıt dışı ekonominin büyüklüğü"
+    ]
+   ],
+   "example": [
+    "A large share of workers are employed in the informal economy.",
+    "İşçilerin büyük bir kısmı kayıt dışı ekonomide çalışıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "register",
+   "pos": "verb",
+   "meanings": [
+    "kaydetmek",
+    "kaydolmak"
+   ],
+   "patterns": [
+    [
+     "register a business",
+     "işletme kaydettirmek"
+    ],
+    [
+     "registered with",
+     "...e kayıtlı"
+    ]
+   ],
+   "example": [
+    "All companies must register with the tax office.",
+    "Bütün şirketler vergi dairesine kayıt olmalıdır."
+   ],
+   "synonyms": [
+    "enrol"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "street",
+   "pos": "noun",
+   "meanings": [
+    "sokak",
+    "cadde"
+   ],
+   "patterns": [
+    [
+     "street vendors",
+     "seyyar satıcılar"
+    ],
+    [
+     "on the street",
+     "sokakta"
+    ]
+   ],
+   "example": [
+    "Street vendors sell fruit near the station.",
+    "Seyyar satıcılar istasyonun yakınında meyve satıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "vendor",
+   "pos": "noun",
+   "meanings": [
+    "satıcı"
+   ],
+   "patterns": [
+    [
+     "street vendor",
+     "seyyar satıcı"
+    ],
+    [
+     "market vendors",
+     "pazar satıcıları"
+    ]
+   ],
+   "example": [
+    "The vendor sells newspapers every morning.",
+    "Satıcı her sabah gazete satıyor."
+   ],
+   "synonyms": [
+    "seller"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "domestic",
+   "pos": "adjective",
+   "meanings": [
+    "ev içi",
+    "yurt içi"
+   ],
+   "patterns": [
+    [
+     "domestic workers",
+     "ev işçileri"
+    ],
+    [
+     "domestic market",
+     "iç pazar"
+    ]
+   ],
+   "example": [
+    "Domestic workers often have few legal rights.",
+    "Ev işçilerinin çoğu zaman az yasal hakkı vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "smallholder",
+   "pos": "noun",
+   "meanings": [
+    "küçük çiftçi"
+   ],
+   "patterns": [
+    [
+     "smallholder farmers",
+     "küçük çiftçiler"
+    ],
+    [
+     "support smallholders",
+     "küçük çiftçileri desteklemek"
+    ]
+   ],
+   "example": [
+    "Most food in the region is grown by smallholders.",
+    "Bölgedeki gıdanın çoğu küçük çiftçiler tarafından yetiştiriliyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "estimated",
+   "pos": "adjective",
+   "meanings": [
+    "tahmini"
+   ],
+   "patterns": [
+    [
+     "an estimated",
+     "tahminen"
+    ],
+    [
+     "estimated cost",
+     "tahmini maliyet"
+    ]
+   ],
+   "example": [
+    "An estimated two million people live in the city.",
+    "Kentte tahminen iki milyon kişi yaşıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "protection",
+   "pos": "noun",
+   "meanings": [
+    "koruma"
+   ],
+   "patterns": [
+    [
+     "social protection",
+     "sosyal koruma"
+    ],
+    [
+     "legal protection",
+     "yasal koruma"
+    ]
+   ],
+   "example": [
+    "Informal workers lack legal protection.",
+    "Kayıt dışı çalışanlar yasal korumadan yoksundur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "bureaucracy",
+   "pos": "noun",
+   "meanings": [
+    "bürokrasi"
+   ],
+   "patterns": [
+    [
+     "excessive bureaucracy",
+     "aşırı bürokrasi"
+    ],
+    [
+     "cut bureaucracy",
+     "bürokrasiyi azaltmak"
+    ]
+   ],
+   "example": [
+    "Excessive bureaucracy discourages new businesses.",
+    "Aşırı bürokrasi yeni işletmeleri caydırır."
+   ],
+   "synonyms": [
+    "red tape"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "complex",
+   "pos": "adjective",
+   "meanings": [
+    "karmaşık"
+   ],
+   "patterns": [
+    [
+     "complex rules",
+     "karmaşık kurallar"
+    ],
+    [
+     "highly complex",
+     "son derece karmaşık"
+    ]
+   ],
+   "example": [
+    "The tax system is too complex for small firms.",
+    "Vergi sistemi küçük firmalar için fazla karmaşık."
+   ],
+   "synonyms": [
+    "complicated"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "simplify",
+   "pos": "verb",
+   "meanings": [
+    "basitleştirmek"
+   ],
+   "patterns": [
+    [
+     "simplify procedures",
+     "işlemleri basitleştirmek"
+    ],
+    [
+     "greatly simplified",
+     "büyük ölçüde basitleştirilmiş"
+    ]
+   ],
+   "example": [
+    "The government plans to simplify the tax system.",
+    "Hükümet vergi sistemini basitleştirmeyi planlıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "procedure",
+   "pos": "noun",
+   "meanings": [
+    "işlem",
+    "prosedür"
+   ],
+   "patterns": [
+    [
+     "legal procedures",
+     "yasal işlemler"
+    ],
+    [
+     "follow the procedure",
+     "prosedürü izlemek"
+    ]
+   ],
+   "example": [
+    "The procedure for opening a business takes weeks.",
+    "İşletme açma işlemi haftalar sürüyor."
+   ],
+   "synonyms": [
+    "process"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "formal",
+   "pos": "adjective",
+   "meanings": [
+    "resmî",
+    "kayıtlı"
+   ],
+   "patterns": [
+    [
+     "the formal sector",
+     "kayıtlı sektör"
+    ],
+    [
+     "formal education",
+     "örgün eğitim"
+    ]
+   ],
+   "example": [
+    "Jobs in the formal sector offer more security.",
+    "Kayıtlı sektördeki işler daha fazla güvence sunar."
+   ],
+   "synonyms": [
+    "official"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "controversy",
+   "pos": "noun",
+   "meanings": [
+    "tartışma",
+    "anlaşmazlık"
+   ],
+   "patterns": [
+    [
+     "cause controversy",
+     "tartışmaya yol açmak"
+    ],
+    [
+     "a subject of controversy",
+     "tartışma konusu"
+    ]
+   ],
+   "example": [
+    "The new law caused great controversy.",
+    "Yeni yasa büyük tartışmaya yol açtı."
+   ],
+   "synonyms": [
+    "dispute"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "predict",
+   "pos": "verb",
+   "meanings": [
+    "öngörmek",
+    "tahmin etmek"
+   ],
+   "patterns": [
+    [
+     "predict that",
+     "...i öngörmek"
+    ],
+    [
+     "difficult to predict",
+     "tahmin etmesi zor"
+    ]
+   ],
+   "example": [
+    "Economists predict that inflation will fall.",
+    "İktisatçılar enflasyonun düşeceğini öngörüyor."
+   ],
+   "synonyms": [
+    "forecast"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "hire",
+   "pos": "verb",
+   "meanings": [
+    "işe almak",
+    "kiralamak"
+   ],
+   "patterns": [
+    [
+     "hire staff",
+     "personel almak"
+    ],
+    [
+     "hire and fire",
+     "işe alıp çıkarmak"
+    ]
+   ],
+   "example": [
+    "The shop plans to hire ten new workers.",
+    "Dükkân on yeni işçi almayı planlıyor."
+   ],
+   "synonyms": [
+    "employ"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "empirical",
+   "pos": "adjective",
+   "meanings": [
+    "ampirik",
+    "deneysel"
+   ],
+   "patterns": [
+    [
+     "empirical evidence",
+     "ampirik kanıt"
+    ],
+    [
+     "empirical research",
+     "ampirik araştırma"
+    ]
+   ],
+   "example": [
+    "There is little empirical evidence for this claim.",
+    "Bu iddia için çok az ampirik kanıt var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "moderate",
+   "pos": "adjective",
+   "meanings": [
+    "ılımlı",
+    "orta düzeyde"
+   ],
+   "patterns": [
+    [
+     "moderate increase",
+     "ılımlı artış"
+    ],
+    [
+     "moderate views",
+     "ılımlı görüşler"
+    ]
+   ],
+   "example": [
+    "A moderate rise in wages is expected.",
+    "Ücretlerde ılımlı bir artış bekleniyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "job loss",
+   "pos": "noun",
+   "meanings": [
+    "iş kaybı"
+   ],
+   "patterns": [
+    [
+     "large job losses",
+     "büyük iş kayıpları"
+    ],
+    [
+     "cause job losses",
+     "iş kayıplarına yol açmak"
+    ]
+   ],
+   "example": [
+    "The factory closure led to hundreds of job losses.",
+    "Fabrikanın kapanması yüzlerce iş kaybına yol açtı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "turnover",
+   "pos": "noun",
+   "meanings": [
+    "personel devri",
+    "ciro"
+   ],
+   "patterns": [
+    [
+     "staff turnover",
+     "personel devir hızı"
+    ],
+    [
+     "high turnover",
+     "yüksek devir"
+    ]
+   ],
+   "example": [
+    "Low pay leads to high staff turnover.",
+    "Düşük ücret yüksek personel devrine yol açar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "productive",
+   "pos": "adjective",
+   "meanings": [
+    "verimli",
+    "üretken"
+   ],
+   "patterns": [
+    [
+     "more productive",
+     "daha verimli"
+    ],
+    [
+     "highly productive",
+     "son derece üretken"
+    ]
+   ],
+   "example": [
+    "Happy workers tend to be more productive.",
+    "Mutlu çalışanlar daha verimli olma eğilimindedir."
+   ],
+   "synonyms": [
+    "efficient"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "threshold",
+   "pos": "noun",
+   "meanings": [
+    "eşik"
+   ],
+   "patterns": [
+    [
+     "above a certain threshold",
+     "belirli bir eşiğin üstünde"
+    ],
+    [
+     "poverty threshold",
+     "yoksulluk sınırı"
+    ]
+   ],
+   "example": [
+    "Families below the poverty threshold receive help.",
+    "Yoksulluk sınırının altındaki aileler yardım alıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "harm",
+   "pos": "verb",
+   "meanings": [
+    "zarar vermek"
+   ],
+   "patterns": [
+    [
+     "harm the economy",
+     "ekonomiye zarar vermek"
+    ],
+    [
+     "seriously harmed",
+     "ciddi zarar görmüş"
+    ]
+   ],
+   "example": [
+    "High interest rates may harm small businesses.",
+    "Yüksek faiz oranları küçük işletmelere zarar verebilir."
+   ],
+   "synonyms": [
+    "damage"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "precisely",
+   "pos": "adverb",
+   "meanings": [
+    "tam olarak",
+    "kesin olarak"
+   ],
+   "patterns": [
+    [
+     "precisely because",
+     "tam da ... yüzünden"
+    ],
+    [
+     "know precisely",
+     "tam olarak bilmek"
+    ]
+   ],
+   "example": [
+    "Nobody knows precisely how many people live there.",
+    "Orada tam olarak kaç kişinin yaşadığını kimse bilmiyor."
+   ],
+   "synonyms": [
+    "exactly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "region",
+   "pos": "noun",
+   "meanings": [
+    "bölge"
+   ],
+   "patterns": [
+    [
+     "rural regions",
+     "kırsal bölgeler"
+    ],
+    [
+     "the region's economy",
+     "bölge ekonomisi"
+    ]
+   ],
+   "example": [
+    "Wages are lower in rural regions.",
+    "Kırsal bölgelerde ücretler daha düşük."
+   ],
+   "synonyms": [
+    "area"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "refugee",
+   "pos": "noun",
+   "meanings": [
+    "mülteci"
+   ],
+   "patterns": [
+    [
+     "refugee camp",
+     "mülteci kampı"
+    ],
+    [
+     "political refugee",
+     "siyasi mülteci"
+    ]
+   ],
+   "example": [
+    "The country hosts millions of refugees.",
+    "Ülke milyonlarca mülteciye ev sahipliği yapıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "flee",
+   "pos": "verb",
+   "meanings": [
+    "kaçmak"
+   ],
+   "patterns": [
+    [
+     "flee the country",
+     "ülkeden kaçmak"
+    ],
+    [
+     "flee from war",
+     "savaştan kaçmak"
+    ]
+   ],
+   "example": [
+    "Many families had to flee the fighting.",
+    "Birçok aile çatışmalardan kaçmak zorunda kaldı."
+   ],
+   "synonyms": [
+    "escape"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "persecution",
+   "pos": "noun",
+   "meanings": [
+    "zulüm",
+    "kovuşturma"
+   ],
+   "patterns": [
+    [
+     "fear of persecution",
+     "zulüm korkusu"
+    ],
+    [
+     "religious persecution",
+     "dinî zulüm"
+    ]
+   ],
+   "example": [
+    "They left their country to escape persecution.",
+    "Zulümden kaçmak için ülkelerini terk ettiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "war",
+   "pos": "noun",
+   "meanings": [
+    "savaş"
+   ],
+   "patterns": [
+    [
+     "civil war",
+     "iç savaş"
+    ],
+    [
+     "at war",
+     "savaş hâlinde"
+    ]
+   ],
+   "example": [
+    "The civil war lasted for years.",
+    "İç savaş yıllarca sürdü."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "international",
+   "pos": "adjective",
+   "meanings": [
+    "uluslararası"
+   ],
+   "patterns": [
+    [
+     "international law",
+     "uluslararası hukuk"
+    ],
+    [
+     "international trade",
+     "uluslararası ticaret"
+    ]
+   ],
+   "example": [
+    "International law protects the rights of refugees.",
+    "Uluslararası hukuk mültecilerin haklarını korur."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "asylum",
+   "pos": "noun",
+   "meanings": [
+    "sığınma"
+   ],
+   "patterns": [
+    [
+     "seek asylum",
+     "sığınma talep etmek"
+    ],
+    [
+     "asylum seekers",
+     "sığınmacılar"
+    ]
+   ],
+   "example": [
+    "More than a thousand people applied for asylum last month.",
+    "Geçen ay binden fazla kişi sığınma başvurusunda bulundu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "host",
+   "pos": "adjective",
+   "meanings": [
+    "ev sahibi"
+   ],
+   "patterns": [
+    [
+     "host country",
+     "ev sahibi ülke"
+    ],
+    [
+     "host community",
+     "ev sahibi topluluk"
+    ]
+   ],
+   "example": [
+    "Refugees can contribute to the economy of the host country.",
+    "Mülteciler ev sahibi ülkenin ekonomisine katkıda bulunabilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "neighbouring",
+   "pos": "adjective",
+   "meanings": [
+    "komşu"
+   ],
+   "patterns": [
+    [
+     "neighbouring countries",
+     "komşu ülkeler"
+    ],
+    [
+     "a neighbouring village",
+     "komşu bir köy"
+    ]
+   ],
+   "example": [
+    "Most refugees stay in neighbouring countries.",
+    "Mültecilerin çoğu komşu ülkelerde kalıyor."
+   ],
+   "synonyms": [
+    "adjacent"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "burden",
+   "pos": "noun",
+   "meanings": [
+    "yük"
+   ],
+   "patterns": [
+    [
+     "a heavy burden",
+     "ağır bir yük"
+    ],
+    [
+     "share the burden",
+     "yükü paylaşmak"
+    ]
+   ],
+   "example": [
+    "The cost of care is a heavy burden for families.",
+    "Bakım maliyeti aileler için ağır bir yüktür."
+   ],
+   "synonyms": [
+    "load"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "integration",
+   "pos": "noun",
+   "meanings": [
+    "uyum",
+    "entegrasyon"
+   ],
+   "patterns": [
+    [
+     "social integration",
+     "toplumsal uyum"
+    ],
+    [
+     "integration policies",
+     "uyum politikaları"
+    ]
+   ],
+   "example": [
+    "Language classes are important for integration.",
+    "Dil kursları uyum için önemlidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "qualification",
+   "pos": "noun",
+   "meanings": [
+    "nitelik",
+    "diploma"
+   ],
+   "patterns": [
+    [
+     "professional qualifications",
+     "mesleki nitelikler"
+    ],
+    [
+     "recognise qualifications",
+     "diplomaları tanımak"
+    ]
+   ],
+   "example": [
+    "Many refugees have qualifications that are not recognised.",
+    "Birçok mültecinin tanınmayan diplomaları var."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "recognise",
+   "pos": "verb",
+   "meanings": [
+    "tanımak",
+    "kabul etmek"
+   ],
+   "patterns": [
+    [
+     "officially recognised",
+     "resmî olarak tanınmış"
+    ],
+    [
+     "recognise the need",
+     "ihtiyacı kabul etmek"
+    ]
+   ],
+   "example": [
+    "The government recognised the new state.",
+    "Hükümet yeni devleti tanıdı."
+   ],
+   "synonyms": [
+    "acknowledge"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "media",
+   "pos": "noun",
+   "meanings": [
+    "medya"
+   ],
+   "patterns": [
+    [
+     "mass media",
+     "kitle iletişim araçları"
+    ],
+    [
+     "social media",
+     "sosyal medya"
+    ]
+   ],
+   "example": [
+    "The media played an important role in the campaign.",
+    "Medya kampanyada önemli bir rol oynadı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "agenda",
+   "pos": "noun",
+   "meanings": [
+    "gündem"
+   ],
+   "patterns": [
+    [
+     "set the agenda",
+     "gündemi belirlemek"
+    ],
+    [
+     "political agenda",
+     "siyasi gündem"
+    ]
+   ],
+   "example": [
+    "Climate change is high on the political agenda.",
+    "İklim değişikliği siyasi gündemin üst sıralarında."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "coverage",
+   "pos": "noun",
+   "meanings": [
+    "haber kapsamı",
+    "yer verme"
+   ],
+   "patterns": [
+    [
+     "media coverage",
+     "medyada yer alma"
+    ],
+    [
+     "extensive coverage",
+     "geniş yer verme"
+    ]
+   ],
+   "example": [
+    "The story received extensive media coverage.",
+    "Haber medyada geniş yer aldı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "issue",
+   "pos": "noun",
+   "meanings": [
+    "konu",
+    "sorun"
+   ],
+   "patterns": [
+    [
+     "a key issue",
+     "temel bir konu"
+    ],
+    [
+     "raise an issue",
+     "bir konuyu gündeme getirmek"
+    ]
+   ],
+   "example": [
+    "Housing is a major issue in the election.",
+    "Konut seçimde önemli bir konu."
+   ],
+   "synonyms": [
+    "matter",
+    "topic"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "headline",
+   "pos": "noun",
+   "meanings": [
+    "manşet",
+    "başlık"
+   ],
+   "patterns": [
+    [
+     "make headlines",
+     "manşetlere çıkmak"
+    ],
+    [
+     "front-page headline",
+     "birinci sayfa manşeti"
+    ]
+   ],
+   "example": [
+    "The scandal made headlines around the world.",
+    "Skandal dünya çapında manşetlere çıktı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "prominent",
+   "pos": "adjective",
+   "meanings": [
+    "önde gelen",
+    "göze çarpan"
+   ],
+   "patterns": [
+    [
+     "a prominent position",
+     "göze çarpan bir konum"
+    ],
+    [
+     "a prominent politician",
+     "önde gelen bir politikacı"
+    ]
+   ],
+   "example": [
+    "The story was given a prominent place in the newspaper.",
+    "Habere gazetede göze çarpan bir yer verildi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "priority",
+   "pos": "noun",
+   "meanings": [
+    "öncelik"
+   ],
+   "patterns": [
+    [
+     "top priority",
+     "birinci öncelik"
+    ],
+    [
+     "give priority to",
+     "...e öncelik vermek"
+    ]
+   ],
+   "example": [
+    "Education is the government's top priority.",
+    "Eğitim hükümetin birinci önceliği."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "perceive",
+   "pos": "verb",
+   "meanings": [
+    "algılamak"
+   ],
+   "patterns": [
+    [
+     "be perceived as",
+     "...olarak algılanmak"
+    ],
+    [
+     "perceive a threat",
+     "bir tehdit algılamak"
+    ]
+   ],
+   "example": [
+    "Crime is often perceived as more common than it is.",
+    "Suç çoğu zaman olduğundan daha yaygın algılanır."
+   ],
+   "synonyms": [
+    "see",
+    "regard"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "newspaper",
+   "pos": "noun",
+   "meanings": [
+    "gazete"
+   ],
+   "patterns": [
+    [
+     "daily newspaper",
+     "günlük gazete"
+    ],
+    [
+     "local newspaper",
+     "yerel gazete"
+    ]
+   ],
+   "example": [
+    "Fewer people buy printed newspapers today.",
+    "Bugün daha az kişi basılı gazete alıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "frame",
+   "pos": "verb",
+   "meanings": [
+    "çerçevelemek",
+    "sunmak"
+   ],
+   "patterns": [
+    [
+     "frame an issue",
+     "bir konuyu çerçevelemek"
+    ],
+    [
+     "framed as",
+     "...olarak sunulmuş"
+    ]
+   ],
+   "example": [
+    "How a problem is framed affects how people respond to it.",
+    "Bir sorunun nasıl çerçevelendiği insanların ona tepkisini etkiler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "portray",
+   "pos": "verb",
+   "meanings": [
+    "tasvir etmek",
+    "göstermek"
+   ],
+   "patterns": [
+    [
+     "portray as",
+     "...olarak göstermek"
+    ],
+    [
+     "negatively portrayed",
+     "olumsuz tasvir edilmiş"
+    ]
+   ],
+   "example": [
+    "The film portrays migrants as hard-working people.",
+    "Film göçmenleri çalışkan insanlar olarak tasvir ediyor."
+   ],
+   "synonyms": [
+    "depict"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "journalist",
+   "pos": "noun",
+   "meanings": [
+    "gazeteci"
+   ],
+   "patterns": [
+    [
+     "investigative journalist",
+     "araştırmacı gazeteci"
+    ],
+    [
+     "freelance journalist",
+     "serbest gazeteci"
+    ]
+   ],
+   "example": [
+    "The journalist interviewed several witnesses.",
+    "Gazeteci birkaç tanıkla görüştü."
+   ],
+   "synonyms": [
+    "reporter"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "shape",
+   "pos": "verb",
+   "meanings": [
+    "biçimlendirmek",
+    "şekillendirmek"
+   ],
+   "patterns": [
+    [
+     "shape public opinion",
+     "kamuoyunu biçimlendirmek"
+    ],
+    [
+     "be shaped by",
+     "...tarafından şekillendirilmek"
+    ]
+   ],
+   "example": [
+    "Childhood experiences shape our personality.",
+    "Çocukluk yaşantıları kişiliğimizi biçimlendirir."
+   ],
+   "synonyms": [
+    "form",
+    "influence"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "resource",
+   "pos": "noun",
+   "meanings": [
+    "kaynak"
+   ],
+   "patterns": [
+    [
+     "natural resources",
+     "doğal kaynaklar"
+    ],
+    [
+     "limited resources",
+     "sınırlı kaynaklar"
+    ]
+   ],
+   "example": [
+    "Water is a limited resource in the region.",
+    "Su bölgede sınırlı bir kaynaktır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "commons",
+   "pos": "noun",
+   "meanings": [
+    "ortak alan",
+    "ortak kaynaklar"
+   ],
+   "patterns": [
+    [
+     "the tragedy of the commons",
+     "ortak alanların trajedisi"
+    ],
+    [
+     "global commons",
+     "küresel ortak alanlar"
+    ]
+   ],
+   "example": [
+    "The oceans are a global commons.",
+    "Okyanuslar küresel bir ortak alandır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "fish",
+   "pos": "verb",
+   "meanings": [
+    "balık tutmak"
+   ],
+   "patterns": [
+    [
+     "fish in a lake",
+     "gölde balık tutmak"
+    ],
+    [
+     "go fishing",
+     "balığa çıkmak"
+    ]
+   ],
+   "example": [
+    "Local people fish in the river every summer.",
+    "Yöre halkı her yaz nehirde balık tutar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "farmer",
+   "pos": "noun",
+   "meanings": [
+    "çiftçi"
+   ],
+   "patterns": [
+    [
+     "small farmers",
+     "küçük çiftçiler"
+    ],
+    [
+     "farmers' income",
+     "çiftçi geliri"
+    ]
+   ],
+   "example": [
+    "Farmers are worried about the lack of rain.",
+    "Çiftçiler yağış eksikliğinden kaygılı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "field",
+   "pos": "noun",
+   "meanings": [
+    "tarla",
+    "alan"
+   ],
+   "patterns": [
+    [
+     "a shared field",
+     "ortak bir tarla"
+    ],
+    [
+     "in the field of",
+     "...alanında"
+    ]
+   ],
+   "example": [
+    "The cows were grazing in the field.",
+    "İnekler tarlada otluyordu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "self-interest",
+   "pos": "noun",
+   "meanings": [
+    "kişisel çıkar"
+   ],
+   "patterns": [
+    [
+     "act out of self-interest",
+     "kişisel çıkarla hareket etmek"
+    ],
+    [
+     "rational self-interest",
+     "akılcı kişisel çıkar"
+    ]
+   ],
+   "example": [
+    "Markets assume that people act out of self-interest.",
+    "Piyasalar insanların kişisel çıkarla hareket ettiğini varsayar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "overuse",
+   "pos": "verb",
+   "meanings": [
+    "aşırı kullanmak"
+   ],
+   "patterns": [
+    [
+     "overuse resources",
+     "kaynakları aşırı kullanmak"
+    ],
+    [
+     "overused land",
+     "aşırı kullanılmış toprak"
+    ]
+   ],
+   "example": [
+    "Farmers who overuse the land damage the soil.",
+    "Toprağı aşırı kullanan çiftçiler toprağa zarar verir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "deplete",
+   "pos": "verb",
+   "meanings": [
+    "tüketmek"
+   ],
+   "patterns": [
+    [
+     "deplete resources",
+     "kaynakları tüketmek"
+    ],
+    [
+     "rapidly depleted",
+     "hızla tükenmiş"
+    ]
+   ],
+   "example": [
+    "Overfishing can deplete fish stocks.",
+    "Aşırı avlanma balık stoklarını tüketebilir."
+   ],
+   "synonyms": [
+    "exhaust"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "inevitable",
+   "pos": "adjective",
+   "meanings": [
+    "kaçınılmaz"
+   ],
+   "patterns": [
+    [
+     "an inevitable result",
+     "kaçınılmaz bir sonuç"
+    ],
+    [
+     "seem inevitable",
+     "kaçınılmaz görünmek"
+    ]
+   ],
+   "example": [
+    "Conflict between the groups seemed inevitable.",
+    "Gruplar arasındaki çatışma kaçınılmaz görünüyordu."
+   ],
+   "synonyms": [
+    "unavoidable"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "privatise",
+   "pos": "verb",
+   "meanings": [
+    "özelleştirmek"
+   ],
+   "patterns": [
+    [
+     "privatise state companies",
+     "devlet şirketlerini özelleştirmek"
+    ],
+    [
+     "fully privatised",
+     "tamamen özelleştirilmiş"
+    ]
+   ],
+   "example": [
+    "The government decided to privatise the railways.",
+    "Hükümet demiryollarını özelleştirmeye karar verdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cooperate",
+   "pos": "verb",
+   "meanings": [
+    "iş birliği yapmak"
+   ],
+   "patterns": [
+    [
+     "cooperate with",
+     "...ile iş birliği yapmak"
+    ],
+    [
+     "refuse to cooperate",
+     "iş birliği yapmayı reddetmek"
+    ]
+   ],
+   "example": [
+    "Neighbouring countries must cooperate to protect the river.",
+    "Komşu ülkeler nehri korumak için iş birliği yapmalıdır."
+   ],
+   "synonyms": [
+    "collaborate"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "monitor",
+   "pos": "verb",
+   "meanings": [
+    "izlemek",
+    "denetlemek"
+   ],
+   "patterns": [
+    [
+     "monitor progress",
+     "ilerlemeyi izlemek"
+    ],
+    [
+     "closely monitored",
+     "yakından denetlenen"
+    ]
+   ],
+   "example": [
+    "Teachers monitor the progress of each pupil.",
+    "Öğretmenler her öğrencinin ilerlemesini izler."
+   ],
+   "synonyms": [
+    "observe"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sanction",
+   "pos": "noun",
+   "meanings": [
+    "yaptırım",
+    "ceza"
+   ],
+   "patterns": [
+    [
+     "impose sanctions",
+     "yaptırım uygulamak"
+    ],
+    [
+     "economic sanctions",
+     "ekonomik yaptırımlar"
+    ]
+   ],
+   "example": [
+    "The United Nations imposed sanctions on the country.",
+    "Birleşmiş Milletler ülkeye yaptırım uyguladı."
+   ],
+   "synonyms": [
+    "penalty"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "obedience",
+   "pos": "noun",
+   "meanings": [
+    "itaat"
+   ],
+   "patterns": [
+    [
+     "obedience to authority",
+     "otoriteye itaat"
+    ],
+    [
+     "blind obedience",
+     "körü körüne itaat"
+    ]
+   ],
+   "example": [
+    "The army demands complete obedience.",
+    "Ordu tam itaat bekler."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "experiment",
+   "pos": "noun",
+   "meanings": [
+    "deney"
+   ],
+   "patterns": [
+    [
+     "conduct an experiment",
+     "deney yapmak"
+    ],
+    [
+     "a famous experiment",
+     "ünlü bir deney"
+    ]
+   ],
+   "example": [
+    "The experiment was repeated in several countries.",
+    "Deney birkaç ülkede tekrarlandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "instruct",
+   "pos": "verb",
+   "meanings": [
+    "talimat vermek",
+    "öğretmek"
+   ],
+   "patterns": [
+    [
+     "instruct someone to",
+     "birine ...talimatı vermek"
+    ],
+    [
+     "as instructed",
+     "talimat verildiği gibi"
+    ]
+   ],
+   "example": [
+    "The workers were instructed to leave the building.",
+    "İşçilere binayı terk etmeleri talimatı verildi."
+   ],
+   "synonyms": [
+    "order",
+    "direct"
+   ]
+  },
+  {
+   "band": "temel",
+   "word": "shock",
+   "pos": "noun",
+   "meanings": [
+    "şok",
+    "elektrik çarpması"
+   ],
+   "patterns": [
+    [
+     "electric shock",
+     "elektrik şoku"
+    ],
+    [
+     "a sense of shock",
+     "şok duygusu"
+    ]
+   ],
+   "example": [
+    "He received a small electric shock.",
+    "Hafif bir elektrik çarptı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "apparently",
+   "pos": "adverb",
+   "meanings": [
+    "görünüşe göre",
+    "sözde"
+   ],
+   "patterns": [
+    [
+     "apparently harmless",
+     "görünüşte zararsız"
+    ],
+    [
+     "apparently because",
+     "görünüşe göre ... yüzünden"
+    ]
+   ],
+   "example": [
+    "The man was apparently unhurt.",
+    "Adam görünüşe göre yaralanmamıştı."
+   ],
+   "synonyms": [
+    "seemingly"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "disturbing",
+   "pos": "adjective",
+   "meanings": [
+    "rahatsız edici",
+    "kaygı verici"
+   ],
+   "patterns": [
+    [
+     "disturbing results",
+     "rahatsız edici sonuçlar"
+    ],
+    [
+     "deeply disturbing",
+     "son derece kaygı verici"
+    ]
+   ],
+   "example": [
+    "The report contains some disturbing findings.",
+    "Rapor bazı kaygı verici bulgular içeriyor."
+   ],
+   "synonyms": [
+    "worrying"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "authority",
+   "pos": "noun",
+   "meanings": [
+    "otorite",
+    "yetki"
+   ],
+   "patterns": [
+    [
+     "a figure of authority",
+     "otorite figürü"
+    ],
+    [
+     "obey authority",
+     "otoriteye boyun eğmek"
+    ]
+   ],
+   "example": [
+    "Children learn to respect authority at school.",
+    "Çocuklar okulda otoriteye saygı duymayı öğrenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "ordinary",
+   "pos": "adjective",
+   "meanings": [
+    "sıradan",
+    "olağan"
+   ],
+   "patterns": [
+    [
+     "ordinary people",
+     "sıradan insanlar"
+    ],
+    [
+     "an ordinary day",
+     "olağan bir gün"
+    ]
+   ],
+   "example": [
+    "Ordinary citizens can make a difference.",
+    "Sıradan vatandaşlar fark yaratabilir."
+   ],
+   "synonyms": [
+    "normal",
+    "common"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "responsibility",
+   "pos": "noun",
+   "meanings": [
+    "sorumluluk"
+   ],
+   "patterns": [
+    [
+     "take responsibility",
+     "sorumluluk almak"
+    ],
+    [
+     "a sense of responsibility",
+     "sorumluluk duygusu"
+    ]
+   ],
+   "example": [
+    "Parents have a responsibility to protect their children.",
+    "Ebeveynlerin çocuklarını koruma sorumluluğu vardır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "situation",
+   "pos": "noun",
+   "meanings": [
+    "durum",
+    "koşul"
+   ],
+   "patterns": [
+    [
+     "the current situation",
+     "mevcut durum"
+    ],
+    [
+     "in this situation",
+     "bu durumda"
+    ]
+   ],
+   "example": [
+    "The situation in the region remains tense.",
+    "Bölgedeki durum gergin olmaya devam ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "ethical",
+   "pos": "adjective",
+   "meanings": [
+    "etik",
+    "ahlaki"
+   ],
+   "patterns": [
+    [
+     "ethical standards",
+     "etik standartlar"
+    ],
+    [
+     "ethical concerns",
+     "etik kaygılar"
+    ]
+   ],
+   "example": [
+    "The study raised serious ethical concerns.",
+    "Çalışma ciddi etik kaygılar doğurdu."
+   ],
+   "synonyms": [
+    "moral"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "deceive",
+   "pos": "verb",
+   "meanings": [
+    "aldatmak",
+    "kandırmak"
+   ],
+   "patterns": [
+    [
+     "deceive the public",
+     "kamuoyunu aldatmak"
+    ],
+    [
+     "be deceived by",
+     "...tarafından kandırılmak"
+    ]
+   ],
+   "example": [
+    "Advertisements should not deceive customers.",
+    "Reklamlar müşterileri aldatmamalıdır."
+   ],
+   "synonyms": [
+    "mislead"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "distress",
+   "pos": "noun",
+   "meanings": [
+    "sıkıntı",
+    "ıstırap"
+   ],
+   "patterns": [
+    [
+     "emotional distress",
+     "duygusal sıkıntı"
+    ],
+    [
+     "cause distress",
+     "sıkıntıya yol açmak"
+    ]
+   ],
+   "example": [
+    "The noise caused great distress to residents.",
+    "Gürültü sakinlere büyük sıkıntı verdi."
+   ],
+   "synonyms": [
+    "suffering"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "The cost of corruption",
+   "sentences": [
+    [
+     "Corruption occurs when public officials use their position for private gain, for example by accepting a bribe in exchange for a permit or a government contract.",
+     "Yolsuzluk, kamu görevlilerinin konumlarını özel çıkar için kullanmasıyla, örneğin bir ruhsat ya da devlet ihalesi karşılığında rüşvet almasıyla ortaya çıkar."
+    ],
+    [
+     "It wastes public money, discourages investors and increases inequality, because the poor cannot afford to pay.",
+     "Kamu parasını israf eder, yatırımcıları caydırır ve eşitsizliği artırır, çünkü yoksulların ödemeye gücü yetmez."
+    ],
+    [
+     "It also undermines trust in institutions.",
+     "Kurumlara duyulan güveni de zayıflatır."
+    ],
+    [
+     "Research suggests that transparency is one of the most effective remedies: when budgets are published and an independent judiciary and a free press can expose wrongdoing, officials are more likely to be held accountable.",
+     "Araştırmalar şeffaflığın en etkili çarelerden biri olduğunu gösteriyor: bütçeler yayımlandığında ve bağımsız bir yargı ile özgür bir basın usulsüzlükleri ortaya çıkarabildiğinde, yetkililerden hesap sorulma olasılığı artar."
+    ]
+   ],
+   "targets": [
+    [
+     "corruption",
+     "Corruption"
+    ],
+    [
+     "official",
+     "officials"
+    ],
+    [
+     "bribe",
+     "bribe"
+    ],
+    [
+     "permit",
+     "permit"
+    ],
+    [
+     "contract",
+     "contract"
+    ],
+    [
+     "waste",
+     "wastes"
+    ],
+    [
+     "investor",
+     "investors"
+    ],
+    [
+     "accountable",
+     "accountable"
+    ],
+    [
+     "undermine",
+     "undermines"
+    ],
+    [
+     "institution",
+     "institutions"
+    ],
+    [
+     "transparency",
+     "transparency"
+    ],
+    [
+     "independent",
+     "independent"
+    ],
+    [
+     "judiciary",
+     "judiciary"
+    ],
+    [
+     "press",
+     "press"
+    ],
+    [
+     "expose",
+     "expose"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the harm caused by corruption and how transparency can reduce it",
+      "why officials should be paid more",
+      "how to apply for a building permit",
+      "why the press is often wrong",
+      "the history of public budgets"
+     ],
+     "answer": 0,
+     "explanation": "Metin yolsuzluğun verdiği zararı ve şeffaflığın onu nasıl azaltabileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that in a country without a free press ___.",
+     "options": [
+      "corruption is more likely to remain hidden",
+      "officials never accept bribes",
+      "investors feel more confident",
+      "inequality decreases",
+      "budgets are always published"
+     ],
+     "answer": 0,
+     "explanation": "Özgür basın usulsüzlükleri ortaya çıkarır; o olmadan yolsuzluk gizli kalabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'undermines' in the passage is closest in meaning to ___.",
+     "options": [
+      "weakens",
+      "builds",
+      "proves",
+      "measures",
+      "ignores"
+     ],
+     "answer": 0,
+     "explanation": "'undermines trust' güveni zayıflatır demektir.",
+     "word": "undermine"
+    }
+   ]
+  },
+  {
+   "title": "The informal economy",
+   "sentences": [
+    [
+     "In many developing countries, more than half of all workers are employed in the informal economy, meaning that their businesses are not registered and their incomes are not taxed.",
+     "Gelişmekte olan birçok ülkede tüm işçilerin yarısından fazlası kayıt dışı ekonomide çalışıyor; yani işletmeleri kayıtlı değil ve gelirleri vergilendirilmiyor."
+    ],
+    [
+     "Street vendors, domestic workers and smallholders make up a large part of this estimated workforce.",
+     "Seyyar satıcılar, ev işçileri ve küçük çiftçiler bu tahmini işgücünün büyük bir bölümünü oluşturuyor."
+    ],
+    [
+     "Informal work provides an income for people who cannot find other jobs, but it offers little protection against illness or accidents.",
+     "Kayıt dışı çalışma başka iş bulamayanlara gelir sağlar, ancak hastalık ya da kazaya karşı çok az koruma sunar."
+    ],
+    [
+     "Many people remain informal because bureaucracy is complex and expensive.",
+     "Birçok kişi bürokrasi karmaşık ve pahalı olduğu için kayıt dışı kalıyor."
+    ],
+    [
+     "Some governments have tried to simplify registration procedures in order to bring more businesses into the formal sector.",
+     "Bazı hükümetler daha fazla işletmeyi kayıtlı sektöre çekmek için kayıt işlemlerini basitleştirmeye çalıştı."
+    ]
+   ],
+   "targets": [
+    [
+     "informal economy",
+     "informal economy"
+    ],
+    [
+     "employ",
+     "employed"
+    ],
+    [
+     "register",
+     "registered"
+    ],
+    [
+     "street",
+     "Street"
+    ],
+    [
+     "vendor",
+     "vendors"
+    ],
+    [
+     "domestic",
+     "domestic"
+    ],
+    [
+     "smallholder",
+     "smallholders"
+    ],
+    [
+     "estimated",
+     "estimated"
+    ],
+    [
+     "protection",
+     "protection"
+    ],
+    [
+     "bureaucracy",
+     "bureaucracy"
+    ],
+    [
+     "complex",
+     "complex"
+    ],
+    [
+     "simplify",
+     "simplify"
+    ],
+    [
+     "registration",
+     "registration"
+    ],
+    [
+     "procedure",
+     "procedures"
+    ],
+    [
+     "formal",
+     "formal"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what the informal economy is and why many people work in it",
+      "why street vendors are rich",
+      "how to pay taxes online",
+      "why farmers prefer cities",
+      "the history of trade unions"
+     ],
+     "answer": 0,
+     "explanation": "Metin kayıt dışı ekonominin ne olduğunu ve neden birçok kişinin orada çalıştığını anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a large informal economy means that the government ___.",
+     "options": [
+      "collects less tax revenue",
+      "has no bureaucracy",
+      "employs most workers",
+      "protects all workers equally",
+      "has simple procedures"
+     ],
+     "answer": 0,
+     "explanation": "Gelirler vergilendirilmediğinden hükümet daha az vergi geliri toplar."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'simplify' in the passage is closest in meaning to ___.",
+     "options": [
+      "make easier",
+      "make longer",
+      "remove completely",
+      "make more expensive",
+      "hide"
+     ],
+     "answer": 0,
+     "explanation": "'simplify registration procedures' kayıt işlemlerini kolaylaştırmak demektir.",
+     "word": "simplify"
+    }
+   ]
+  },
+  {
+   "title": "The minimum wage debate",
+   "sentences": [
+    [
+     "Few economic policies cause as much controversy as the minimum wage.",
+     "Çok az ekonomik politika asgari ücret kadar tartışmaya yol açar."
+    ],
+    [
+     "Simple theory predicts that if wages are forced above market levels, employers will hire fewer workers.",
+     "Basit kuram, ücretler piyasa düzeyinin üstüne zorlanırsa işverenlerin daha az işçi alacağını öngörür."
+    ],
+    [
+     "However, many empirical studies have found that moderate raises in the minimum wage lead to few job losses.",
+     "Ancak birçok ampirik çalışma asgari ücretteki ılımlı artışların az sayıda iş kaybına yol açtığını buldu."
+    ],
+    [
+     "One explanation is that higher pay reduces staff turnover and makes workers more productive.",
+     "Bir açıklama, daha yüksek ücretin personel devrini azalttığı ve çalışanları daha verimli kıldığıdır."
+    ],
+    [
+     "Most economists agree, nevertheless, that above a certain threshold a minimum wage could harm employment, although they disagree about precisely where that threshold lies, and it probably differs between regions.",
+     "Yine de çoğu iktisatçı, belirli bir eşiğin üstünde asgari ücretin istihdama zarar verebileceği konusunda hemfikir; ancak bu eşiğin tam olarak nerede olduğu konusunda anlaşamıyorlar ve eşik muhtemelen bölgeden bölgeye değişiyor."
+    ]
+   ],
+   "targets": [
+    [
+     "controversy",
+     "controversy"
+    ],
+    [
+     "minimum",
+     "minimum"
+    ],
+    [
+     "predict",
+     "predicts"
+    ],
+    [
+     "hire",
+     "hire"
+    ],
+    [
+     "empirical",
+     "empirical"
+    ],
+    [
+     "moderate",
+     "moderate"
+    ],
+    [
+     "raise",
+     "raises"
+    ],
+    [
+     "job loss",
+     "job losses"
+    ],
+    [
+     "turnover",
+     "turnover"
+    ],
+    [
+     "productive",
+     "productive"
+    ],
+    [
+     "threshold",
+     "threshold"
+    ],
+    [
+     "harm",
+     "harm"
+    ],
+    [
+     "employment",
+     "employment"
+    ],
+    [
+     "precisely",
+     "precisely"
+    ],
+    [
+     "region",
+     "regions"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "the debate about how the minimum wage affects jobs",
+      "why workers should earn less",
+      "how to calculate taxes",
+      "why employers hire more workers every year",
+      "the history of trade"
+     ],
+     "answer": 0,
+     "explanation": "Metin asgari ücretin işleri nasıl etkilediğine ilişkin tartışmayı anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a very large increase in the minimum wage ___.",
+     "options": [
+      "might lead to more job losses than a moderate one",
+      "would certainly create jobs",
+      "has been proven harmless everywhere",
+      "would reduce productivity",
+      "is supported by all economists"
+     ],
+     "answer": 0,
+     "explanation": "Belirli bir eşiğin üstünde istihdama zarar verebilir; büyük bir artış ılımlı olandan daha fazla iş kaybına yol açabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'threshold' in the passage is closest in meaning to ___.",
+     "options": [
+      "limit",
+      "reward",
+      "tax",
+      "method",
+      "agreement"
+     ],
+     "answer": 0,
+     "explanation": "'above a certain threshold' belirli bir sınırın üstünde demektir.",
+     "word": "threshold"
+    }
+   ]
+  },
+  {
+   "title": "Refugees and asylum",
+   "sentences": [
+    [
+     "Refugees are people who have been forced to flee their country because of persecution, war or violence.",
+     "Mülteciler zulüm, savaş ya da şiddet nedeniyle ülkelerinden kaçmak zorunda kalmış kişilerdir."
+    ],
+    [
+     "Under international law, they are distinguished from economic migrants and have the right to seek asylum and not be returned to danger.",
+     "Uluslararası hukuka göre ekonomik göçmenlerden ayrılırlar ve sığınma talep etme ve tehlikeye geri gönderilmeme hakkına sahiptirler."
+    ],
+    [
+     "Contrary to common belief, most refugees do not travel to rich countries; the majority stay in neighbouring host countries, which often carry a heavy burden.",
+     "Yaygın kanının aksine mültecilerin çoğu zengin ülkelere gitmez; çoğunluk komşu ev sahibi ülkelerde kalır ve bu ülkeler çoğu zaman ağır bir yük taşır."
+    ],
+    [
+     "Successful integration depends on access to language classes, schools and jobs, but many refugees find that their professional qualifications are not recognised.",
+     "Başarılı uyum dil kurslarına, okullara ve işlere erişime bağlıdır, ancak birçok mülteci mesleki diplomalarının tanınmadığını görür."
+    ]
+   ],
+   "targets": [
+    [
+     "refugee",
+     "Refugees"
+    ],
+    [
+     "flee",
+     "flee"
+    ],
+    [
+     "persecution",
+     "persecution"
+    ],
+    [
+     "war",
+     "war"
+    ],
+    [
+     "international",
+     "international"
+    ],
+    [
+     "distinguish",
+     "distinguished"
+    ],
+    [
+     "asylum",
+     "asylum"
+    ],
+    [
+     "belief",
+     "belief"
+    ],
+    [
+     "majority",
+     "majority"
+    ],
+    [
+     "neighbouring",
+     "neighbouring"
+    ],
+    [
+     "host",
+     "host"
+    ],
+    [
+     "burden",
+     "burden"
+    ],
+    [
+     "integration",
+     "integration"
+    ],
+    [
+     "qualification",
+     "qualifications"
+    ],
+    [
+     "recognise",
+     "recognised"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "who refugees are, where they go, and what helps them integrate",
+      "why refugees prefer rich countries",
+      "how to apply for a passport",
+      "the causes of every war",
+      "why language classes are expensive"
+     ],
+     "answer": 0,
+     "explanation": "Metin mültecilerin kim olduğunu, nereye gittiklerini ve uyumlarına neyin yardım ettiğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a refugee doctor in a new country ___.",
+     "options": [
+      "may be unable to work as a doctor at first",
+      "will immediately find a job in a hospital",
+      "does not need language classes",
+      "is considered an economic migrant",
+      "must return to their own country"
+     ],
+     "answer": 0,
+     "explanation": "Diplomalar çoğu zaman tanınmadığından mülteci bir doktor başlangıçta doktor olarak çalışamayabilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'flee' in the passage is closest in meaning to ___.",
+     "options": [
+      "escape",
+      "visit",
+      "defend",
+      "govern",
+      "describe"
+     ],
+     "answer": 0,
+     "explanation": "'forced to flee their country' ülkelerinden kaçmak zorunda kalmış demektir.",
+     "word": "flee"
+    }
+   ]
+  },
+  {
+   "title": "Setting the agenda",
+   "sentences": [
+    [
+     "The media may not always tell people what to think, but they are very successful in telling them what to think about.",
+     "Medya insanlara her zaman ne düşüneceklerini söylemeyebilir, ama neyi düşüneceklerini söylemekte çok başarılıdır."
+    ],
+    [
+     "This is the central idea of agenda-setting research.",
+     "Bu, gündem belirleme araştırmalarının temel fikridir."
+    ],
+    [
+     "Studies have found that the issues which receive the most coverage, appearing in headlines or in a prominent position in newspapers, are the ones that the public perceives as national priorities.",
+     "Çalışmalar, manşetlerde ya da gazetelerde göze çarpan bir konumda yer alarak en çok habere konu olan meselelerin, kamuoyunun ulusal öncelik olarak algıladığı meseleler olduğunu buldu."
+    ],
+    [
+     "In addition, the way journalists frame a story, for example portraying migration as a threat or as an opportunity, can shape how audiences respond to it.",
+     "Ayrıca gazetecilerin bir haberi çerçeveleme biçimi, örneğin göçü bir tehdit ya da fırsat olarak göstermesi, izleyicilerin ona nasıl tepki vereceğini biçimlendirebilir."
+    ]
+   ],
+   "targets": [
+    [
+     "media",
+     "media"
+    ],
+    [
+     "agenda",
+     "agenda"
+    ],
+    [
+     "issue",
+     "issues"
+    ],
+    [
+     "coverage",
+     "coverage"
+    ],
+    [
+     "headline",
+     "headlines"
+    ],
+    [
+     "prominent",
+     "prominent"
+    ],
+    [
+     "newspaper",
+     "newspapers"
+    ],
+    [
+     "perceive",
+     "perceives"
+    ],
+    [
+     "priority",
+     "priorities"
+    ],
+    [
+     "journalist",
+     "journalists"
+    ],
+    [
+     "frame",
+     "frame"
+    ],
+    [
+     "portray",
+     "portraying"
+    ],
+    [
+     "opportunity",
+     "opportunity"
+    ],
+    [
+     "shape",
+     "shape"
+    ],
+    [
+     "audience",
+     "audiences"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how the media influence which issues the public considers important",
+      "why newspapers are disappearing",
+      "how journalists are trained",
+      "why migration is a threat",
+      "the history of television news"
+     ],
+     "answer": 0,
+     "explanation": "Metin medyanın kamuoyunun hangi konuları önemli gördüğünü nasıl etkilediğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that if newspapers stopped reporting on a problem, ___.",
+     "options": [
+      "the public might consider it less important",
+      "the problem would disappear",
+      "people would think about it more",
+      "journalists would lose their jobs",
+      "the government would solve it"
+     ],
+     "answer": 0,
+     "explanation": "En çok yer alan konular öncelik olarak algılanır; haber yapılmazsa kamuoyu onu daha az önemli görebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'perceives' in the passage is closest in meaning to ___.",
+     "options": [
+      "regards",
+      "rejects",
+      "creates",
+      "publishes",
+      "measures"
+     ],
+     "answer": 0,
+     "explanation": "'the public perceives as national priorities' kamuoyunun ulusal öncelik olarak gördüğü demektir.",
+     "word": "perceive"
+    }
+   ]
+  },
+  {
+   "title": "The tragedy of the commons",
+   "sentences": [
+    [
+     "Imagine a field where every farmer in a village can graze cattle, or a lake where anyone can fish.",
+     "Bir köydeki her çiftçinin sığır otlatabildiği bir tarla ya da herkesin balık tutabildiği bir göl düşünün."
+    ],
+    [
+     "Acting out of self-interest, each user has a reason to take as much as possible, since the costs of overuse are shared by everyone.",
+     "Kişisel çıkarla hareket eden her kullanıcının olabildiğince fazla alması için bir nedeni vardır, çünkü aşırı kullanımın bedeli herkes tarafından paylaşılır."
+    ],
+    [
+     "The result may be that the resource is depleted, a problem known as the tragedy of the commons.",
+     "Sonuç kaynağın tükenmesi olabilir; bu sorun ortak alanların trajedisi olarak bilinir."
+    ],
+    [
+     "It was once assumed that the only solutions were to privatise such resources or let the state control them.",
+     "Bir zamanlar tek çözümün bu tür kaynakları özelleştirmek ya da devletin denetimine bırakmak olduğu varsayılıyordu."
+    ],
+    [
+     "However, research on many communities has shown that disaster is not inevitable: users can cooperate, setting rules, monitoring each other and applying sanctions to those who break them.",
+     "Ancak birçok topluluk üzerine yapılan araştırmalar felaketin kaçınılmaz olmadığını gösterdi: kullanıcılar kurallar koyarak, birbirlerini izleyerek ve kuralları çiğneyenlere yaptırım uygulayarak iş birliği yapabilir."
+    ]
+   ],
+   "targets": [
+    [
+     "field",
+     "field"
+    ],
+    [
+     "farmer",
+     "farmer"
+    ],
+    [
+     "fish",
+     "fish"
+    ],
+    [
+     "self-interest",
+     "self-interest"
+    ],
+    [
+     "overuse",
+     "overuse"
+    ],
+    [
+     "resource",
+     "resource"
+    ],
+    [
+     "deplete",
+     "depleted"
+    ],
+    [
+     "commons",
+     "commons"
+    ],
+    [
+     "assume",
+     "assumed"
+    ],
+    [
+     "privatise",
+     "privatise"
+    ],
+    [
+     "inevitable",
+     "inevitable"
+    ],
+    [
+     "cooperate",
+     "cooperate"
+    ],
+    [
+     "monitor",
+     "monitoring"
+    ],
+    [
+     "sanction",
+     "sanctions"
+    ],
+    [
+     "community",
+     "communities"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "why shared resources can be overused and how communities can prevent this",
+      "how to catch more fish",
+      "why farmers should sell their land",
+      "the history of villages",
+      "why the state should own everything"
+     ],
+     "answer": 0,
+     "explanation": "Metin ortak kaynakların neden aşırı kullanılabileceğini ve toplulukların bunu nasıl önleyebileceğini anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that local communities ___.",
+     "options": [
+      "can sometimes manage shared resources successfully without outside control",
+      "always destroy shared resources",
+      "cannot set their own rules",
+      "need private owners to survive",
+      "never punish rule-breakers"
+     ],
+     "answer": 0,
+     "explanation": "Kullanıcılar kurallar koyup birbirini izleyerek iş birliği yapabilir; dış denetim olmadan da başarılı olabilirler."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'depleted' in the passage is closest in meaning to ___.",
+     "options": [
+      "used up",
+      "protected",
+      "shared",
+      "improved",
+      "sold"
+     ],
+     "answer": 0,
+     "explanation": "'the resource is depleted' kaynak tükenir demektir.",
+     "word": "deplete"
+    }
+   ]
+  },
+  {
+   "title": "Obedience to authority",
+   "sentences": [
+    [
+     "In a famous series of experiments in the 1960s, participants were instructed by a scientist to give increasingly strong electric shocks to another person whenever he answered a question wrongly.",
+     "1960'lardaki ünlü bir deney dizisinde katılımcılara bir bilim insanı tarafından, başka bir kişi bir soruyu her yanlış yanıtladığında ona giderek güçlenen elektrik şokları vermeleri talimatı verildi."
+    ],
+    [
+     "In fact, the shocks were not real, but the participants did not know this.",
+     "Aslında şoklar gerçek değildi, ancak katılımcılar bunu bilmiyordu."
+    ],
+    [
+     "The disturbing finding was that most ordinary people continued, apparently because they felt that responsibility lay with the authority figure.",
+     "Kaygı verici bulgu, sıradan insanların çoğunun, görünüşe göre sorumluluğun otorite figüründe olduğunu hissettikleri için devam etmesiydi."
+    ],
+    [
+     "The results suggested that obedience depends strongly on the situation.",
+     "Sonuçlar itaatin büyük ölçüde duruma bağlı olduğunu düşündürdü."
+    ],
+    [
+     "Today, such studies would not be considered ethical, since they deceived participants and caused them considerable distress.",
+     "Bugün bu tür çalışmalar katılımcıları aldattığı ve onlara ciddi sıkıntı verdiği için etik kabul edilmezdi."
+    ]
+   ],
+   "targets": [
+    [
+     "experiment",
+     "experiments"
+    ],
+    [
+     "participant",
+     "participants"
+    ],
+    [
+     "instruct",
+     "instructed"
+    ],
+    [
+     "shock",
+     "shocks"
+    ],
+    [
+     "finding",
+     "finding"
+    ],
+    [
+     "disturbing",
+     "disturbing"
+    ],
+    [
+     "ordinary",
+     "ordinary"
+    ],
+    [
+     "apparently",
+     "apparently"
+    ],
+    [
+     "responsibility",
+     "responsibility"
+    ],
+    [
+     "authority",
+     "authority"
+    ],
+    [
+     "obedience",
+     "obedience"
+    ],
+    [
+     "situation",
+     "situation"
+    ],
+    [
+     "ethical",
+     "ethical"
+    ],
+    [
+     "deceive",
+     "deceived"
+    ],
+    [
+     "distress",
+     "distress"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "an experiment showing how far people will obey authority",
+      "how electric shocks are used in medicine",
+      "why scientists always behave ethically",
+      "how to answer difficult questions",
+      "the history of psychology departments"
+     ],
+     "answer": 0,
+     "explanation": "Metin insanların otoriteye ne ölçüde itaat edeceğini gösteren bir deneyi anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the participants continued mainly because ___.",
+     "options": [
+      "they did not see themselves as responsible",
+      "they wanted to hurt the other person",
+      "they knew the shocks were not real",
+      "they were paid more for each shock",
+      "they were not ordinary people"
+     ],
+     "answer": 0,
+     "explanation": "Sorumluluğun otorite figüründe olduğunu hissettiler; kendilerini sorumlu görmüyorlardı."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'disturbing' in the passage is closest in meaning to ___.",
+     "options": [
+      "worrying",
+      "encouraging",
+      "boring",
+      "expected",
+      "unclear"
+     ],
+     "answer": 0,
+     "explanation": "'The disturbing finding' kaygı verici bulgu demektir.",
+     "word": "disturbing"
+    }
+   ]
+  }
+ ]
+}

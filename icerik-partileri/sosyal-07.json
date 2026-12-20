@@ -1,0 +1,993 @@
+{
+ "section": "sosyal",
+ "batch": "07",
+ "words": [
+  {
+   "band": "akademik",
+   "word": "remote",
+   "pos": "adjective",
+   "meanings": [
+    "uzaktan",
+    "uzak"
+   ],
+   "patterns": [
+    [
+     "remote work",
+     "uzaktan çalışma"
+    ],
+    [
+     "remote areas",
+     "uzak bölgeler"
+    ]
+   ],
+   "example": [
+    "Remote work became common during the pandemic.",
+    "Uzaktan çalışma salgın sırasında yaygınlaştı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "office",
+   "pos": "noun",
+   "meanings": [
+    "ofis",
+    "büro"
+   ],
+   "patterns": [
+    [
+     "work in an office",
+     "ofiste çalışmak"
+    ],
+    [
+     "office building",
+     "ofis binası"
+    ]
+   ],
+   "example": [
+    "The office is closed on Sundays.",
+    "Ofis pazar günleri kapalıdır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "pandemic",
+   "pos": "noun",
+   "meanings": [
+    "salgın",
+    "pandemi"
+   ],
+   "patterns": [
+    [
+     "during the pandemic",
+     "salgın sırasında"
+    ],
+    [
+     "a global pandemic",
+     "küresel bir salgın"
+    ]
+   ],
+   "example": [
+    "The pandemic changed the way people work.",
+    "Salgın insanların çalışma biçimini değiştirdi."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "employer",
+   "pos": "noun",
+   "meanings": [
+    "işveren"
+   ],
+   "patterns": [
+    [
+     "a large employer",
+     "büyük bir işveren"
+    ],
+    [
+     "employers and workers",
+     "işverenler ve işçiler"
+    ]
+   ],
+   "example": [
+    "The state is the largest employer in the region.",
+    "Devlet bölgedeki en büyük işverendir."
+   ],
+   "synonyms": [
+    "boss"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "commuting",
+   "pos": "noun",
+   "meanings": [
+    "işe gidip gelme"
+   ],
+   "patterns": [
+    [
+     "time spent commuting",
+     "işe gidip gelmeye harcanan zaman"
+    ],
+    [
+     "commuting costs",
+     "yol masrafları"
+    ]
+   ],
+   "example": [
+    "Commuting takes up two hours of her day.",
+    "İşe gidip gelmek günlük iki saatini alıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "temel",
+   "word": "colleague",
+   "pos": "noun",
+   "meanings": [
+    "iş arkadaşı",
+    "meslektaş"
+   ],
+   "patterns": [
+    [
+     "a former colleague",
+     "eski bir iş arkadaşı"
+    ],
+    [
+     "colleagues at work",
+     "işteki arkadaşlar"
+    ]
+   ],
+   "example": [
+    "She discussed the problem with her colleagues.",
+    "Sorunu iş arkadaşlarıyla konuştu."
+   ],
+   "synonyms": [
+    "co-worker"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "isolated",
+   "pos": "adjective",
+   "meanings": [
+    "yalnız",
+    "yalıtılmış"
+   ],
+   "patterns": [
+    [
+     "feel isolated",
+     "yalnız hissetmek"
+    ],
+    [
+     "socially isolated",
+     "toplumsal olarak yalıtılmış"
+    ]
+   ],
+   "example": [
+    "Some people working from home feel isolated.",
+    "Evden çalışan bazı insanlar kendini yalnız hissediyor."
+   ],
+   "synonyms": [
+    "lonely"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "junior",
+   "pos": "adjective",
+   "meanings": [
+    "kıdemsiz",
+    "alt kademe"
+   ],
+   "patterns": [
+    [
+     "junior staff",
+     "alt kademe personel"
+    ],
+    [
+     "a junior position",
+     "kıdemsiz bir pozisyon"
+    ]
+   ],
+   "example": [
+    "Junior staff learn a lot from experienced colleagues.",
+    "Kıdemsiz personel deneyimli iş arkadaşlarından çok şey öğrenir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "informal",
+   "pos": "adjective",
+   "meanings": [
+    "gayriresmî",
+    "resmî olmayan"
+   ],
+   "patterns": [
+    [
+     "informal learning",
+     "gayriresmî öğrenme"
+    ],
+    [
+     "an informal meeting",
+     "resmî olmayan bir toplantı"
+    ]
+   ],
+   "example": [
+    "Much learning at work is informal.",
+    "İşteki öğrenmenin çoğu gayriresmîdir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "hybrid",
+   "pos": "adjective",
+   "meanings": [
+    "karma",
+    "hibrit"
+   ],
+   "patterns": [
+    [
+     "hybrid working",
+     "karma çalışma"
+    ],
+    [
+     "a hybrid model",
+     "hibrit bir model"
+    ]
+   ],
+   "example": [
+    "Many firms now use a hybrid model.",
+    "Birçok firma artık karma bir model kullanıyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "compromise",
+   "pos": "noun",
+   "meanings": [
+    "uzlaşma",
+    "orta yol"
+   ],
+   "patterns": [
+    [
+     "reach a compromise",
+     "uzlaşmaya varmak"
+    ],
+    [
+     "a reasonable compromise",
+     "makul bir orta yol"
+    ]
+   ],
+   "example": [
+    "The two sides reached a compromise.",
+    "İki taraf uzlaşmaya vardı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "downtown",
+   "pos": "noun",
+   "meanings": [
+    "kent merkezi"
+   ],
+   "patterns": [
+    [
+     "shops downtown",
+     "kent merkezindeki dükkânlar"
+    ],
+    [
+     "downtown area",
+     "merkez bölge"
+    ]
+   ],
+   "example": [
+    "Many shops downtown have closed.",
+    "Kent merkezindeki birçok dükkân kapandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "empty",
+   "pos": "adjective",
+   "meanings": [
+    "boş"
+   ],
+   "patterns": [
+    [
+     "empty offices",
+     "boş ofisler"
+    ],
+    [
+     "half empty",
+     "yarı boş"
+    ]
+   ],
+   "example": [
+    "The streets were empty at night.",
+    "Sokaklar geceleri boştu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "microfinance",
+   "pos": "noun",
+   "meanings": [
+    "mikrofinans"
+   ],
+   "patterns": [
+    [
+     "microfinance institutions",
+     "mikrofinans kuruluşları"
+    ],
+    [
+     "access to microfinance",
+     "mikrofinansa erişim"
+    ]
+   ],
+   "example": [
+    "Microfinance provides small loans to poor entrepreneurs.",
+    "Mikrofinans yoksul girişimcilere küçük krediler sağlar."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "loan",
+   "pos": "noun",
+   "meanings": [
+    "kredi",
+    "borç"
+   ],
+   "patterns": [
+    [
+     "take out a loan",
+     "kredi çekmek"
+    ],
+    [
+     "repay a loan",
+     "borcu geri ödemek"
+    ]
+   ],
+   "example": [
+    "She took out a loan to buy a sewing machine.",
+    "Dikiş makinesi almak için kredi çekti."
+   ],
+   "synonyms": [
+    "credit"
+   ]
+  },
+  {
+   "band": "alan",
+   "word": "collateral",
+   "pos": "noun",
+   "meanings": [
+    "teminat"
+   ],
+   "patterns": [
+    [
+     "offer collateral",
+     "teminat göstermek"
+    ],
+    [
+     "without collateral",
+     "teminatsız"
+    ]
+   ],
+   "example": [
+    "Banks usually ask for collateral before lending money.",
+    "Bankalar borç vermeden önce genellikle teminat ister."
+   ],
+   "synonyms": [
+    "security"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "lend",
+   "pos": "verb",
+   "meanings": [
+    "borç vermek"
+   ],
+   "patterns": [
+    [
+     "lend money",
+     "borç para vermek"
+    ],
+    [
+     "lend to",
+     "...e borç vermek"
+    ]
+   ],
+   "example": [
+    "Banks are reluctant to lend to small firms.",
+    "Bankalar küçük firmalara borç vermeye isteksiz."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "alan",
+   "word": "entrepreneur",
+   "pos": "noun",
+   "meanings": [
+    "girişimci"
+   ],
+   "patterns": [
+    [
+     "young entrepreneurs",
+     "genç girişimciler"
+    ],
+    [
+     "a successful entrepreneur",
+     "başarılı bir girişimci"
+    ]
+   ],
+   "example": [
+    "The programme helps young entrepreneurs start businesses.",
+    "Program genç girişimcilerin iş kurmasına yardım ediyor."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "repay",
+   "pos": "verb",
+   "meanings": [
+    "geri ödemek"
+   ],
+   "patterns": [
+    [
+     "repay a debt",
+     "borcu geri ödemek"
+    ],
+    [
+     "repay in full",
+     "tamamen geri ödemek"
+    ]
+   ],
+   "example": [
+    "Most borrowers repay their loans on time.",
+    "Borçluların çoğu kredilerini zamanında geri ödüyor."
+   ],
+   "synonyms": [
+    "pay back"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "empower",
+   "pos": "verb",
+   "meanings": [
+    "güçlendirmek",
+    "yetki vermek"
+   ],
+   "patterns": [
+    [
+     "empower women",
+     "kadınları güçlendirmek"
+    ],
+    [
+     "feel empowered",
+     "güçlenmiş hissetmek"
+    ]
+   ],
+   "example": [
+    "Education can empower women.",
+    "Eğitim kadınları güçlendirebilir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "enthusiasm",
+   "pos": "noun",
+   "meanings": [
+    "heves",
+    "coşku"
+   ],
+   "patterns": [
+    [
+     "initial enthusiasm",
+     "ilk heves"
+    ],
+    [
+     "with enthusiasm",
+     "hevesle"
+    ]
+   ],
+   "example": [
+    "The plan was greeted with enthusiasm.",
+    "Plan coşkuyla karşılandı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "rigorous",
+   "pos": "adjective",
+   "meanings": [
+    "titiz",
+    "sıkı"
+   ],
+   "patterns": [
+    [
+     "rigorous testing",
+     "titiz testler"
+    ],
+    [
+     "rigorous research",
+     "titiz araştırma"
+    ]
+   ],
+   "example": [
+    "The drug went through rigorous testing.",
+    "İlaç titiz testlerden geçti."
+   ],
+   "synonyms": [
+    "thorough"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "transformative",
+   "pos": "adjective",
+   "meanings": [
+    "dönüştürücü"
+   ],
+   "patterns": [
+    [
+     "a transformative effect",
+     "dönüştürücü bir etki"
+    ],
+    [
+     "transformative change",
+     "köklü değişim"
+    ]
+   ],
+   "example": [
+    "The internet has had a transformative effect on trade.",
+    "İnternetin ticaret üzerinde dönüştürücü bir etkisi oldu."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "borrower",
+   "pos": "noun",
+   "meanings": [
+    "borçlu",
+    "borç alan"
+   ],
+   "patterns": [
+    [
+     "small borrowers",
+     "küçük borçlular"
+    ],
+    [
+     "borrowers and lenders",
+     "borç alanlar ve verenler"
+    ]
+   ],
+   "example": [
+    "Borrowers must pay interest on their loans.",
+    "Borçlular kredilerine faiz ödemelidir."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "debt",
+   "pos": "noun",
+   "meanings": [
+    "borç"
+   ],
+   "patterns": [
+    [
+     "in debt",
+     "borçlu"
+    ],
+    [
+     "pay off a debt",
+     "borcu kapatmak"
+    ]
+   ],
+   "example": [
+    "Many families are deeply in debt.",
+    "Birçok aile ağır borç içinde."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "modestly",
+   "pos": "adverb",
+   "meanings": [
+    "ölçülü biçimde",
+    "sınırlı ölçüde"
+   ],
+   "patterns": [
+    [
+     "modestly successful",
+     "sınırlı ölçüde başarılı"
+    ],
+    [
+     "rise modestly",
+     "az miktarda artmak"
+    ]
+   ],
+   "example": [
+    "Sales rose modestly last year.",
+    "Satışlar geçen yıl az miktarda arttı."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "tool",
+   "pos": "noun",
+   "meanings": [
+    "araç"
+   ],
+   "patterns": [
+    [
+     "a useful tool",
+     "yararlı bir araç"
+    ],
+    [
+     "a tool for",
+     "...için bir araç"
+    ]
+   ],
+   "example": [
+    "The internet is a powerful tool for learning.",
+    "İnternet öğrenme için güçlü bir araçtır."
+   ],
+   "synonyms": []
+  },
+  {
+   "band": "akademik",
+   "word": "cure",
+   "pos": "noun",
+   "meanings": [
+    "çare",
+    "tedavi"
+   ],
+   "patterns": [
+    [
+     "a cure for",
+     "...için çare"
+    ],
+    [
+     "no simple cure",
+     "basit bir çaresi yok"
+    ]
+   ],
+   "example": [
+    "There is no simple cure for poverty.",
+    "Yoksulluğun basit bir çaresi yok."
+   ],
+   "synonyms": [
+    "remedy"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "cautious",
+   "pos": "adjective",
+   "meanings": [
+    "temkinli",
+    "dikkatli"
+   ],
+   "patterns": [
+    [
+     "cautious optimism",
+     "temkinli iyimserlik"
+    ],
+    [
+     "be cautious about",
+     "...konusunda temkinli olmak"
+    ]
+   ],
+   "example": [
+    "Economists are cautious about the forecast.",
+    "İktisatçılar tahmin konusunda temkinli."
+   ],
+   "synonyms": [
+    "careful"
+   ]
+  },
+  {
+   "band": "akademik",
+   "word": "sceptical",
+   "pos": "adjective",
+   "meanings": [
+    "kuşkucu"
+   ],
+   "patterns": [
+    [
+     "sceptical about",
+     "...konusunda kuşkucu"
+    ],
+    [
+     "remain sceptical",
+     "kuşkucu kalmak"
+    ]
+   ],
+   "example": [
+    "Many voters remain sceptical about the promises.",
+    "Birçok seçmen vaatler konusunda kuşkucu kalıyor."
+   ],
+   "synonyms": [
+    "doubtful"
+   ]
+  }
+ ],
+ "paragraphs": [
+  {
+   "title": "The future of the office",
+   "sentences": [
+    [
+     "Before the pandemic, remote work was rare, but it suddenly became normal for millions of office workers.",
+     "Salgından önce uzaktan çalışma nadirdi, ancak birden milyonlarca ofis çalışanı için olağan hâle geldi."
+    ],
+    [
+     "Many employees discovered that they valued saving the time and money spent on commuting.",
+     "Birçok çalışan işe gidip gelmeye harcanan zamandan ve paradan tasarruf etmeye değer verdiğini fark etti."
+    ],
+    [
+     "Employers, however, worry that people who rarely see their colleagues may feel isolated, and that junior staff lose the informal learning that happens in an office.",
+     "Ancak işverenler, iş arkadaşlarını nadiren gören kişilerin kendini yalnız hissedebileceğinden ve kıdemsiz personelin ofiste gerçekleşen gayriresmî öğrenmeyi kaçıracağından kaygılanıyor."
+    ],
+    [
+     "A hybrid model, with some days at home and some in the office, has become a common compromise.",
+     "Bazı günleri evde, bazılarını ofiste geçirmeye dayanan karma model yaygın bir orta yol hâline geldi."
+    ],
+    [
+     "The change has also left many downtown offices empty.",
+     "Değişim birçok kent merkezi ofisini de boş bıraktı."
+    ]
+   ],
+   "targets": [
+    [
+     "pandemic",
+     "pandemic"
+    ],
+    [
+     "remote",
+     "remote"
+    ],
+    [
+     "rare",
+     "rare"
+    ],
+    [
+     "office",
+     "office"
+    ],
+    [
+     "employee",
+     "employees"
+    ],
+    [
+     "commuting",
+     "commuting"
+    ],
+    [
+     "employer",
+     "Employers"
+    ],
+    [
+     "colleague",
+     "colleagues"
+    ],
+    [
+     "isolated",
+     "isolated"
+    ],
+    [
+     "junior",
+     "junior"
+    ],
+    [
+     "informal",
+     "informal"
+    ],
+    [
+     "hybrid",
+     "hybrid"
+    ],
+    [
+     "compromise",
+     "compromise"
+    ],
+    [
+     "downtown",
+     "downtown"
+    ],
+    [
+     "empty",
+     "empty"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "how working from home has changed office work, with its benefits and drawbacks",
+      "why offices should be closed",
+      "how to find a job abroad",
+      "the history of the pandemic",
+      "why commuting is healthy"
+     ],
+     "answer": 0,
+     "explanation": "Metin evden çalışmanın ofis işini nasıl değiştirdiğini, yararları ve sakıncalarıyla anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that a young worker who never goes to the office ___.",
+     "options": [
+      "may learn less from experienced colleagues",
+      "will be promoted faster",
+      "spends more on commuting",
+      "has more informal contact with colleagues",
+      "cannot work for a large employer"
+     ],
+     "answer": 0,
+     "explanation": "Kıdemsiz personel ofisteki gayriresmî öğrenmeyi kaçırır; daha az şey öğrenebilir."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'compromise' in the passage is closest in meaning to ___.",
+     "options": [
+      "middle way",
+      "mistake",
+      "rule",
+      "failure",
+      "promise"
+     ],
+     "answer": 0,
+     "explanation": "'a common compromise' yaygın bir orta yol demektir.",
+     "word": "compromise"
+    }
+   ]
+  },
+  {
+   "title": "Can small loans end poverty?",
+   "sentences": [
+    [
+     "Poor people often cannot get a loan from a bank, because they have no collateral and banks are unwilling to lend small amounts.",
+     "Yoksullar çoğu zaman bankadan kredi alamaz, çünkü teminatları yoktur ve bankalar küçük miktarlarda borç vermeye isteksizdir."
+    ],
+    [
+     "Microfinance was developed to solve this problem by giving tiny loans to entrepreneurs, especially women, who usually repay them in small weekly amounts.",
+     "Mikrofinans bu sorunu, özellikle kadınlar olmak üzere girişimcilere genellikle küçük haftalık taksitlerle geri ödedikleri çok küçük krediler vererek çözmek için geliştirildi."
+    ],
+    [
+     "Early supporters hoped it would empower borrowers and end poverty.",
+     "İlk destekçiler onun borç alanları güçlendireceğini ve yoksulluğu sona erdireceğini umuyordu."
+    ],
+    [
+     "After the initial enthusiasm, however, rigorous studies found that its effects were real but not transformative: incomes rose only modestly, and some borrowers fell into debt.",
+     "Ancak ilk hevesin ardından titiz çalışmalar etkilerinin gerçek ama dönüştürücü olmadığını buldu: gelirler yalnızca sınırlı ölçüde arttı ve bazı borçlular borca battı."
+    ],
+    [
+     "Many economists now see microfinance as a useful tool rather than a cure.",
+     "Birçok iktisatçı artık mikrofinansı bir çare değil yararlı bir araç olarak görüyor."
+    ]
+   ],
+   "targets": [
+    [
+     "loan",
+     "loan"
+    ],
+    [
+     "collateral",
+     "collateral"
+    ],
+    [
+     "lend",
+     "lend"
+    ],
+    [
+     "microfinance",
+     "Microfinance"
+    ],
+    [
+     "entrepreneur",
+     "entrepreneurs"
+    ],
+    [
+     "repay",
+     "repay"
+    ],
+    [
+     "empower",
+     "empower"
+    ],
+    [
+     "borrower",
+     "borrowers"
+    ],
+    [
+     "poverty",
+     "poverty"
+    ],
+    [
+     "enthusiasm",
+     "enthusiasm"
+    ],
+    [
+     "rigorous",
+     "rigorous"
+    ],
+    [
+     "transformative",
+     "transformative"
+    ],
+    [
+     "modestly",
+     "modestly"
+    ],
+    [
+     "debt",
+     "debt"
+    ],
+    [
+     "cure",
+     "cure"
+    ]
+   ],
+   "questions": [
+    {
+     "kind": "anaFikir",
+     "text": "What is the passage mainly about?",
+     "options": [
+      "what microfinance is and what research has found about its effects",
+      "why banks should stop lending",
+      "how to start a business without money",
+      "why poverty has ended",
+      "the history of banks"
+     ],
+     "answer": 0,
+     "explanation": "Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır."
+    },
+    {
+     "kind": "cikarim",
+     "text": "It can be inferred from the passage that the early hopes for microfinance ___.",
+     "options": [
+      "were too optimistic",
+      "were fully achieved",
+      "were never tested",
+      "were shared by no economists",
+      "focused only on banks"
+     ],
+     "answer": 0,
+     "explanation": "Etkiler gerçek ama dönüştürücü değildi; ilk umutlar fazla iyimserdi."
+    },
+    {
+     "kind": "baglam",
+     "text": "The word 'rigorous' in the passage is closest in meaning to ___.",
+     "options": [
+      "careful and thorough",
+      "quick",
+      "expensive",
+      "early",
+      "biased"
+     ],
+     "answer": 0,
+     "explanation": "'rigorous studies' titiz, dikkatli çalışmalar demektir.",
+     "word": "rigorous"
+    }
+   ]
+  }
+ ]
+}
