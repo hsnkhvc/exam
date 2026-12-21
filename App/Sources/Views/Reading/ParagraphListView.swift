@@ -37,7 +37,7 @@ struct ParagraphListView: View {
                 .frame(width: 28)
             VStack(alignment: .leading, spacing: 2) {
                 Text(paragraph.title).font(.headline)
-                Text("\(wordCount) kelime").font(.subheadline).foregroundStyle(.secondary)
+                Text("\(wordCount) hedef kelime").font(.subheadline).foregroundStyle(.secondary)
             }
             Spacer()
             if locked {

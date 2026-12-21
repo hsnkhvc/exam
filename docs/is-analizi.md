@@ -72,7 +72,7 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | FR-22 | Edat ve kalıp boşluğu (sonradan eklendi) | Tek edatlı, en az iki kelimeli ve edatı doğrudan kelimeden sonra gelen kalıplar. İçerikte aynı kelime başka bir edatla da geçiyorsa ya da kelime elle tutulan dışlama listesindeyse kalıp sorulmaz. "of" soruları bir oturumun en çok üçte biri. Kalıbın Türkçesi ipucu olarak gösterilir; ayardan kapatılabilir. |
 | FR-24 | Yanlışlarım (sonradan eklendi) | Yanlış yanıtlanan anlama, alıştırma, çeviri, bağlaç ve edat soruları Kelimeler sekmesindeki “Yanlış” listesine girer ve oradan yeniden çalışılır. Üst üste iki doğru yanıtta listeden çıkar. iCloud ile eşitlenir. |
 | FR-36 | Puan isteği (sonradan eklendi) | Günlük plan tamamlandığında, seri en az 3 günse Apple’ın puan penceresi istenir. Aynı sürümde bir kez ve iki istek arasında en az 120 gün; Apple ayrıca yılda en çok üç kez gösterir. Ayarlar’da “Uygulamayı puanla” satırı App Store yorum sayfasını açar. |
-| FR-34 | Kilitli içeriği gösterme (sonradan eklendi) | Bugün ekranındaki Paragraflar listesinde kilitli paragraflar başlık, kelime sayısı ve kilit simgesiyle görünür. Dokununca ilk iki cümle ve paketler gösterilir. Paketler ekranında bölümün içerik sayıları yazar. |
+| FR-34 | Kilitli içeriği gösterme (sonradan eklendi) | Bugün ekranındaki Paragraflar listesinde kilitli paragraflar başlık, hedef kelime sayısı ve kilit simgesiyle görünür. Dokununca ilk iki cümle ve paketler gösterilir. Paketler ekranında bölümün içerik sayıları yazar. |
 
 ## Veri modeli
 
