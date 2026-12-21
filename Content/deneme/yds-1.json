@@ -1,0 +1,1218 @@
+{
+ "id": "yds-1",
+ "section": "yds",
+ "order": 1,
+ "title": "Deneme 1",
+ "minutes": 180,
+ "free": true,
+ "version": "2026.12.22",
+ "groups": [
+  {
+   "kind": "kelime",
+   "questions": [
+    {
+     "id": "yds-1-q01",
+     "number": 1,
+     "prompt": "The museum's new exhibition ---- the lives of ordinary workers during the Industrial Revolution, rather than focusing on famous inventors.",
+     "options": [
+      "conceals",
+      "highlights",
+      "abolishes",
+      "postpones",
+      "exaggerates"
+     ],
+     "answer": 1,
+     "explanation": "highlight: öne çıkarmak. “rather than focusing on famous inventors” sıradan işçilerin öne çıkarıldığını gösteriyor."
+    },
+    {
+     "id": "yds-1-q02",
+     "number": 2,
+     "prompt": "Despite years of research, the origin of the ancient manuscript remains ----.",
+     "options": [
+      "obscure",
+      "punctual",
+      "generous",
+      "profitable",
+      "obvious"
+     ],
+     "answer": 0,
+     "explanation": "obscure: belirsiz. Yıllarca araştırmaya karşın köken hâlâ belirsiz."
+    },
+    {
+     "id": "yds-1-q03",
+     "number": 3,
+     "prompt": "The company was forced to ---- thousands of cars after a fault was discovered in their braking systems.",
+     "options": [
+      "resign",
+      "recall",
+      "recite",
+      "recover",
+      "reveal"
+     ],
+     "answer": 1,
+     "explanation": "recall: (kusurlu ürünü) geri çağırmak."
+    },
+    {
+     "id": "yds-1-q04",
+     "number": 4,
+     "prompt": "Volunteers were ---- selected from the population to ensure that the sample was representative.",
+     "options": [
+      "illegally",
+      "randomly",
+      "hardly",
+      "reluctantly",
+      "mistakenly"
+     ],
+     "answer": 1,
+     "explanation": "randomly: rastgele. Temsil edici örneklem için katılımcılar rastgele seçilir."
+    },
+    {
+     "id": "yds-1-q05",
+     "number": 5,
+     "prompt": "The negotiations finally broke down when neither side was willing to ---- on the key issue of land rights.",
+     "options": [
+      "retire",
+      "applaud",
+      "prosper",
+      "decay",
+      "compromise"
+     ],
+     "answer": 4,
+     "explanation": "compromise: uzlaşmak, taviz vermek. Kimse taviz vermeyince görüşmeler çöktü."
+    },
+    {
+     "id": "yds-1-q06",
+     "number": 6,
+     "prompt": "Ancient Rome ---- much of its wealth from the provinces it had conquered.",
+     "options": [
+      "deserved",
+      "deprived",
+      "declined",
+      "derived",
+      "devoted"
+     ],
+     "answer": 3,
+     "explanation": "derive something from: bir şeyi -den elde etmek."
+    }
+   ]
+  },
+  {
+   "kind": "dilbilgisi",
+   "questions": [
+    {
+     "id": "yds-1-q07",
+     "number": 7,
+     "prompt": "The Great Wall of China ---- over many centuries, and parts of it ---- by successive dynasties.",
+     "options": [
+      "is built / have rebuilt",
+      "was built / were rebuilt",
+      "had been building / are rebuilt",
+      "built / had been rebuilding",
+      "has built / rebuilt"
+     ],
+     "answer": 1,
+     "explanation": "Duvar inşa edilir, bölümleri yeniden yapılır: iki fiil de geçmiş zaman edilgen."
+    },
+    {
+     "id": "yds-1-q08",
+     "number": 8,
+     "prompt": "Hardly ---- the concert begun when the power failed and the hall was plunged into darkness.",
+     "options": [
+      "was",
+      "had",
+      "did",
+      "would",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "“Hardly had … when …” devrik yapısı: … -er -mez."
+    },
+    {
+     "id": "yds-1-q09",
+     "number": 9,
+     "prompt": "I would rather you ---- the report by Friday, as the meeting has been brought forward.",
+     "options": [
+      "finishing",
+      "have finished",
+      "finished",
+      "will finish",
+      "finish"
+     ],
+     "answer": 2,
+     "explanation": "“would rather + özne” sonrasında şimdiki/gelecek istek için geçmiş zaman: finished."
+    },
+    {
+     "id": "yds-1-q10",
+     "number": 10,
+     "prompt": "Many species of frog are disappearing, mainly ---- a fungal disease that has spread ---- the world.",
+     "options": [
+      "according to / beyond",
+      "in spite of / into",
+      "instead of / among",
+      "as well as / onto",
+      "because of / across"
+     ],
+     "answer": 4,
+     "explanation": "Neden: because of; dünyaya yayılmak: spread across the world."
+    },
+    {
+     "id": "yds-1-q11",
+     "number": 11,
+     "prompt": "The professor, ---- lectures were always crowded, was known for her ability to explain complex ideas simply.",
+     "options": [
+      "which",
+      "that",
+      "whom",
+      "whose",
+      "who"
+     ],
+     "answer": 3,
+     "explanation": "Profesörün dersleri: sahiplik bildiren “whose”."
+    },
+    {
+     "id": "yds-1-q12",
+     "number": 12,
+     "prompt": "---- you have finished the questionnaire, please hand it to the researcher at the front of the room.",
+     "options": [
+      "In case",
+      "Whereas",
+      "Although",
+      "Unless",
+      "Once"
+     ],
+     "answer": 4,
+     "explanation": "Once: -ince, -dikten sonra. Anketi bitirince teslim edin."
+    },
+    {
+     "id": "yds-1-q13",
+     "number": 13,
+     "prompt": "The bridge would not have collapsed if engineers ---- the warning signs.",
+     "options": [
+      "do not ignore",
+      "would not ignore",
+      "have not ignored",
+      "had not ignored",
+      "did not ignore"
+     ],
+     "answer": 3,
+     "explanation": "Üçüncü tip koşul: would not have + V3 … if + past perfect."
+    },
+    {
+     "id": "yds-1-q14",
+     "number": 14,
+     "prompt": "She is used to ---- long hours, as she has worked in hospitals for over twenty years.",
+     "options": [
+      "have worked",
+      "worked",
+      "be working",
+      "work",
+      "working"
+     ],
+     "answer": 4,
+     "explanation": "be used to + -ing: bir şeye alışkın olmak."
+    },
+    {
+     "id": "yds-1-q15",
+     "number": 15,
+     "prompt": "Not only ---- the new policy reduce costs, but it also improved the quality of services.",
+     "options": [
+      "did",
+      "does",
+      "was",
+      "had",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "“Not only” ile başlayan devrik yapı; ikinci yan cümledeki “improved” geçmiş zaman olduğu için “did”."
+    },
+    {
+     "id": "yds-1-q16",
+     "number": 16,
+     "prompt": "The manager asked the staff ---- they had any suggestions for improving customer service.",
+     "options": [
+      "what",
+      "which",
+      "unless",
+      "that",
+      "whether"
+     ],
+     "answer": 4,
+     "explanation": "Evet/hayır sorusunun dolaylı aktarımı: whether (-ip -mediğini)."
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "yds-1-q17",
+     "number": 17,
+     "prompt": "",
+     "options": [
+      "Since",
+      "Until",
+      "Whereas",
+      "Although",
+      "Unless"
+     ],
+     "answer": 0,
+     "explanation": "Yunancanın okunabilmesi taşın anahtar olmasının nedeni: Since."
+    },
+    {
+     "id": "yds-1-q18",
+     "number": 18,
+     "prompt": "",
+     "options": [
+      "will be",
+      "had been",
+      "would",
+      "is",
+      "has been"
+     ],
+     "answer": 1,
+     "explanation": "1799'dan önce bin yılı aşkın süredir okunamayan yazı: had been able."
+    },
+    {
+     "id": "yds-1-q19",
+     "number": 19,
+     "prompt": "",
+     "options": [
+      "so that",
+      "such as",
+      "apart from",
+      "rather than",
+      "due to"
+     ],
+     "answer": 3,
+     "explanation": "İlk araştırmacılar işaretlerin ses değil fikir gösterdiğini sanıyordu: rather than."
+    },
+    {
+     "id": "yds-1-q20",
+     "number": 20,
+     "prompt": "",
+     "options": [
+      "owing to",
+      "much like",
+      "in spite of",
+      "unlike",
+      "instead of"
+     ],
+     "answer": 1,
+     "explanation": "İşaretler bir alfabedeki harfler gibi sesleri gösteriyordu: much like."
+    },
+    {
+     "id": "yds-1-q21",
+     "number": 21,
+     "prompt": "",
+     "options": [
+      "for",
+      "at",
+      "with",
+      "of",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "open the way for: -e yol açmak."
+    }
+   ],
+   "passage": "The Rosetta Stone, discovered by French soldiers in Egypt in 1799, is one of the most important objects in the history of language study. It contains the same text written in three scripts: Egyptian hieroglyphs, a later Egyptian script called Demotic, and ancient Greek. (17) ---- scholars could already read Greek, the stone offered a key to understanding hieroglyphs, which nobody (18) ---- able to read for more than a thousand years. Even so, deciphering them proved extremely difficult. Early researchers assumed that each hieroglyph represented an idea (19) ---- a sound. The breakthrough came in 1822, when the French scholar Jean-François Champollion showed that many signs in fact represented sounds, (20) ---- letters in an alphabet. His discovery opened the way (21) ---- the reading of thousands of ancient Egyptian texts."
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "yds-1-q22",
+     "number": 22,
+     "prompt": "",
+     "options": [
+      "whereas",
+      "because",
+      "unless",
+      "although",
+      "so that"
+     ],
+     "answer": 1,
+     "explanation": "Etkinin nedeni: beton ve asfaltın ısıyı tutması."
+    },
+    {
+     "id": "yds-1-q23",
+     "number": 23,
+     "prompt": "",
+     "options": [
+      "unless",
+      "whereas",
+      "so that",
+      "even if",
+      "since"
+     ],
+     "answer": 4,
+     "explanation": "Bitki eksikliğinin sorunu büyütme nedeni: bitkiler havayı serinletir."
+    },
+    {
+     "id": "yds-1-q24",
+     "number": 24,
+     "prompt": "",
+     "options": [
+      "which",
+      "whose",
+      "who",
+      "whom",
+      "where"
+     ],
+     "answer": 2,
+     "explanation": "Yaşlıları niteleyen ve özne olan ilgi zamiri: who."
+    },
+    {
+     "id": "yds-1-q25",
+     "number": 25,
+     "prompt": "",
+     "options": [
+      "to cover",
+      "being covered",
+      "are covering",
+      "have been covered",
+      "were covered"
+     ],
+     "answer": 2,
+     "explanation": "“while others are planting” ile paralel etken şimdiki zaman: are covering."
+    },
+    {
+     "id": "yds-1-q26",
+     "number": 26,
+     "prompt": "",
+     "options": [
+      "which",
+      "who",
+      "where",
+      "whose",
+      "what"
+     ],
+     "answer": 0,
+     "explanation": "Önceki cümlenin tamamını niteleyen “, which”."
+    }
+   ],
+   "passage": "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. It occurs (22) ---- materials such as concrete and asphalt absorb heat during the day and release it slowly at night. The lack of trees and other vegetation makes the problem worse, (23) ---- plants cool the air by releasing water vapour. As global temperatures rise, the effect is becoming a serious health concern, particularly for elderly people, (24) ---- are more vulnerable to heat-related illness. Many cities are now taking steps to reduce it. Some (25) ---- roofs with light-coloured materials that reflect sunlight, while others are planting thousands of trees. Studies suggest that such measures can lower local temperatures by up to two degrees, (26) ---- could save lives during heatwaves."
+  },
+  {
+   "kind": "cumle-tamamlama",
+   "questions": [
+    {
+     "id": "yds-1-q27",
+     "number": 27,
+     "prompt": "Although the novel was largely ignored when it was first published, ----.",
+     "options": [
+      "few copies were sold in its first year",
+      "the author had difficulty finding a publisher",
+      "critics described it as dull and confusing",
+      "it was written in only six months",
+      "it is now regarded as one of the greatest works of the century"
+     ],
+     "answer": 4,
+     "explanation": "“Although” karşıtlık ister: ilk başta görmezden gelinen roman bugün başyapıt sayılıyor."
+    },
+    {
+     "id": "yds-1-q28",
+     "number": 28,
+     "prompt": "If governments invested more in public transport, ----.",
+     "options": [
+      "the price of petrol rose last year",
+      "buses have been running on time",
+      "cities will have been more polluted",
+      "traffic had become much worse",
+      "fewer people would need to rely on private cars"
+     ],
+     "answer": 4,
+     "explanation": "İkinci tip koşul: if + past, would + V1."
+    },
+    {
+     "id": "yds-1-q29",
+     "number": 29,
+     "prompt": "----, many animals in the Arctic have thick layers of fat and fur.",
+     "options": [
+      "Although they live in a very cold climate",
+      "Because the Arctic summer is very long",
+      "As soon as the ice had melted",
+      "In order to survive the extreme cold",
+      "Unless they migrate south in winter"
+     ],
+     "answer": 3,
+     "explanation": "Kalın yağ ve kürkün amacı aşırı soğukta hayatta kalmak."
+    },
+    {
+     "id": "yds-1-q30",
+     "number": 30,
+     "prompt": "No sooner had the scientists published their findings ----.",
+     "options": [
+      "because they had worked on them for years",
+      "which surprised the whole scientific community",
+      "so the results were widely reported",
+      "than other researchers began trying to repeat the experiment",
+      "when the journal accepted their article"
+     ],
+     "answer": 3,
+     "explanation": "“No sooner had … than …” kalıbı."
+    },
+    {
+     "id": "yds-1-q31",
+     "number": 31,
+     "prompt": "While some people learn best by reading, ----.",
+     "options": [
+      "libraries have become less popular",
+      "most schools teach reading at an early age",
+      "it takes many years to become a fluent reader",
+      "reading is an important skill for all students",
+      "others prefer to learn through practical experience"
+     ],
+     "answer": 4,
+     "explanation": "“While” karşıtlık kurar: bazıları okuyarak, başkaları uygulayarak öğrenir."
+    },
+    {
+     "id": "yds-1-q32",
+     "number": 32,
+     "prompt": "The company decided to move its factory abroad ----.",
+     "options": [
+      "although it had been losing money for years",
+      "unless the government had offered tax incentives",
+      "even though production would be much cheaper there",
+      "so that it could reduce its labour costs",
+      "as if its workers were paid too little"
+     ],
+     "answer": 3,
+     "explanation": "Taşınmanın amacı işçilik maliyetini düşürmek: so that."
+    },
+    {
+     "id": "yds-1-q33",
+     "number": 33,
+     "prompt": "Since the invention of the smartphone, ----.",
+     "options": [
+      "the way people communicate has changed dramatically",
+      "communication will become even faster",
+      "people wrote letters to keep in touch",
+      "people had spent less time online",
+      "the first mobile phones were very heavy"
+     ],
+     "answer": 0,
+     "explanation": "“Since + geçmişteki başlangıç” ana cümlede present perfect ister."
+    },
+    {
+     "id": "yds-1-q34",
+     "number": 34,
+     "prompt": "Unless the two sides reach an agreement soon, ----.",
+     "options": [
+      "the factory was closed last year",
+      "the workers would have returned to work",
+      "the strike is likely to continue for several more weeks",
+      "most employees have already left",
+      "they had been negotiating for months"
+     ],
+     "answer": 2,
+     "explanation": "“Unless” + geniş zaman, ana cümlede gelecek anlamı: is likely to continue."
+    },
+    {
+     "id": "yds-1-q35",
+     "number": 35,
+     "prompt": "The ancient Greeks believed that the Earth was round, ----.",
+     "options": [
+      "which was first photographed from space in the 1940s",
+      "because they had travelled around it by ship",
+      "although Columbus later proved it",
+      "a view based on observations of ships disappearing over the horizon",
+      "so that sailors could find their way"
+     ],
+     "answer": 3,
+     "explanation": "Ek açıklama: bu görüş ufukta kaybolan gemilerin gözlemine dayanıyordu."
+    },
+    {
+     "id": "yds-1-q36",
+     "number": 36,
+     "prompt": "It is often said that history repeats itself, ----.",
+     "options": [
+      "since the first historians lived in ancient Greece",
+      "and therefore it is taught in all schools",
+      "unless the past had been recorded accurately",
+      "but historians warn that no two events are ever exactly the same",
+      "so that we would never make the same mistakes"
+     ],
+     "answer": 3,
+     "explanation": "Yaygın söze karşı uyarı: but."
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-en-tr",
+   "questions": [
+    {
+     "id": "yds-1-q37",
+     "number": 37,
+     "prompt": "Despite the fact that renewable energy has become cheaper than coal in many countries, fossil fuels still supply most of the world's electricity.",
+     "options": [
+      "Yenilenebilir enerjinin kömürden ucuz hâle gelmesi, fosil yakıtların elektrik üretimindeki payını hızla düşürdü.",
+      "Fosil yakıtlar dünyadaki elektriğin çoğunu sağlasa da yenilenebilir enerji yalnızca birkaç ülkede kömürden ucuzdur.",
+      "Yenilenebilir enerji pek çok ülkede kömürden daha ucuz hâle gelmiş olsa da dünyadaki elektriğin çoğunu hâlâ fosil yakıtlar sağlıyor.",
+      "Yenilenebilir enerji kömürden daha ucuz olduğu için dünyadaki elektriğin çoğu artık yenilenebilir kaynaklardan sağlanıyor.",
+      "Pek çok ülkede kömür yenilenebilir enerjiden daha ucuz olduğu için fosil yakıtlar elektriğin çoğunu sağlamaya devam ediyor."
+     ],
+     "answer": 2,
+     "explanation": "“Despite the fact that” (-se de), “in many countries” (pek çok ülkede) ve “still supply most” (çoğunu hâlâ sağlıyor) yalnızca doğru şıkta var."
+    },
+    {
+     "id": "yds-1-q38",
+     "number": 38,
+     "prompt": "The author argues that, contrary to popular belief, most great inventions were the result of gradual improvements rather than sudden flashes of genius.",
+     "options": [
+      "Yazar, yaygın inanışın aksine büyük icatların çoğunun ani dâhiyane buluşların değil, aşamalı iyileştirmelerin sonucu olduğunu savunuyor.",
+      "Yazara göre büyük icatların bir kısmı aşamalı iyileştirmelerle, bir kısmı da ani buluşlarla ortaya çıkmıştır.",
+      "Yazar, yaygın inanışa uygun olarak büyük icatların çoğunun ani dâhiyane buluşlardan doğduğunu savunuyor.",
+      "Yaygın inanışa göre büyük icatlar aşamalı iyileştirmelerin sonucudur, ancak yazar bu görüşe katılmıyor.",
+      "Yazar, aşamalı iyileştirmelerin büyük icatlardan daha önemli olduğu yönündeki yaygın inanışa karşı çıkıyor."
+     ],
+     "answer": 0,
+     "explanation": "“contrary to popular belief” (yaygın inanışın aksine), “most” (çoğu), “rather than” (… değil)."
+    },
+    {
+     "id": "yds-1-q39",
+     "number": 39,
+     "prompt": "Only a small fraction of the books published each year are ever translated into another language.",
+     "options": [
+      "Başka dillere çevrilen kitapların sayısı her yıl biraz daha azalıyor.",
+      "Her yıl yayımlanan kitapların çoğu en az bir başka dile çevrilir.",
+      "Her yıl yayımlanan kitapların küçük bir bölümü hiçbir zaman çevrilmez.",
+      "Her yıl yayımlanan kitapların yalnızca küçük bir bölümü başka bir dile çevrilir.",
+      "Her yıl yalnızca birkaç kitap başka dillerden çevrilerek yayımlanır."
+     ],
+     "answer": 3,
+     "explanation": "“Only a small fraction” = yalnızca küçük bir bölümü; çevrilen kitaplar küçük bir bölüm, çevrilmeyenler değil."
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-tr-en",
+   "questions": [
+    {
+     "id": "yds-1-q40",
+     "number": 40,
+     "prompt": "Bilim insanları, arıların sayısındaki düşüşün hem tarımı hem de doğal ekosistemleri tehdit ettiği konusunda uyarıyor.",
+     "options": [
+      "Scientists warn that bees threaten agriculture and natural ecosystems when their numbers rise.",
+      "Scientists warn that the decline in bee numbers threatens both agriculture and natural ecosystems.",
+      "According to scientists, the decline in bee numbers threatens agriculture but not natural ecosystems.",
+      "Scientists warn that agriculture and natural ecosystems are causing bee numbers to rise.",
+      "Scientists have found that bee numbers are no longer declining, which is good news for agriculture."
+     ],
+     "answer": 1,
+     "explanation": "“sayısındaki düşüş” = the decline in … numbers; “hem … hem de” = both … and."
+    },
+    {
+     "id": "yds-1-q41",
+     "number": 41,
+     "prompt": "Şehirde yaşayan insanların sayısı, tarihte ilk kez kırsal kesimde yaşayanların sayısını geçti.",
+     "options": [
+      "The number of people moving from cities to rural areas has reached a historic high.",
+      "Throughout history, more people have lived in cities than in rural areas.",
+      "For the first time in history, the number of people living in cities has exceeded the number living in rural areas.",
+      "For the first time in history, the number of people living in rural areas has risen.",
+      "Soon, for the first time in history, more people will live in cities than in rural areas."
+     ],
+     "answer": 2,
+     "explanation": "“tarihte ilk kez” = for the first time in history; “geçti” = has exceeded (gelecek değil, gerçekleşmiş)."
+    },
+    {
+     "id": "yds-1-q42",
+     "number": 42,
+     "prompt": "Kitabın ilk baskısı o kadar hızlı tükendi ki yayıncı birkaç hafta içinde ikinci baskıyı hazırlamak zorunda kaldı.",
+     "options": [
+      "Although the first edition sold out quickly, it took the publisher several years to prepare a second one.",
+      "The first edition of the book sold out so quickly that the publisher had to prepare a second edition within a few weeks.",
+      "The first edition of the book sold so slowly that the publisher decided not to print a second edition.",
+      "The publisher prepared a second edition before the first one had sold out.",
+      "The book sold out quickly because the publisher had prepared a second edition within a few weeks."
+     ],
+     "answer": 1,
+     "explanation": "“o kadar … ki” = so … that; “zorunda kaldı” = had to."
+    }
+   ]
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "yds-1-q43",
+     "number": 43,
+     "prompt": "According to the passage, the direction of the food source is indicated by ----.",
+     "options": [
+      "the angle of the bee's straight run",
+      "the smell the dancer carries",
+      "the speed at which the bee flies",
+      "the length of time the bee shakes its body",
+      "the number of times the dance is repeated"
+     ],
+     "answer": 0,
+     "explanation": "Düz koşunun dikeyle yaptığı açı, besin ile Güneş arasındaki açıya karşılık geliyor. Sallanma süresi ise uzaklığı gösteriyor."
+    },
+    {
+     "id": "yds-1-q44",
+     "number": 44,
+     "prompt": "Some scientists initially doubted von Frisch's findings because they ----.",
+     "options": [
+      "had shown that bees never leave the hive",
+      "thought the dance indicated danger",
+      "thought bees might simply be following the smell of the food",
+      "used robotic bees in their experiments",
+      "believed that bees could not see the Sun"
+     ],
+     "answer": 2,
+     "explanation": "Bazı bilim insanları arıların yalnızca dansçının taşıdığı kokuyu izlediğini savundu."
+    },
+    {
+     "id": "yds-1-q45",
+     "number": 45,
+     "prompt": "The experiments with robotic bees ----.",
+     "options": [
+      "showed that the dance alone could guide other bees",
+      "were carried out by von Frisch in the 1940s",
+      "proved that smell was more important than the dance",
+      "failed to attract any bees to food",
+      "showed that bees could not learn from machines"
+     ],
+     "answer": 0,
+     "explanation": "Robot arılı deneyler bilginin dansın kendisinde olduğunu doğruladı."
+    },
+    {
+     "id": "yds-1-q46",
+     "number": 46,
+     "prompt": "The passage is mainly about ----.",
+     "options": [
+      "the dangers faced by honeybees today",
+      "the history of the Nobel Prize",
+      "how honeybees communicate the location of food",
+      "the life of Karl von Frisch",
+      "how robots are used in biology"
+     ],
+     "answer": 2,
+     "explanation": "Parçanın tamamı arıların besin yerini nasıl ilettiğini anlatıyor."
+    }
+   ],
+   "passage": "In the 1940s, the Austrian scientist Karl von Frisch made a remarkable discovery: honeybees can tell each other where to find food. When a forager bee returns to the hive after locating a good source of nectar, it performs a so-called waggle dance on the vertical surface of the honeycomb. The bee runs forward in a straight line while shaking its body from side to side, then circles back and repeats the movement many times. Von Frisch showed that the angle of the straight run relative to the vertical corresponds to the angle between the food source and the Sun, while the duration of the waggle indicates the distance. Other bees follow the dancer closely, and many of them then fly directly to the food. At first, many scientists found it hard to believe that an insect could communicate such abstract information, and some argued that bees simply followed the smell of the food carried by the dancer. Later experiments, including some using robotic bees, confirmed that the dance itself carries the information. In 1973, von Frisch shared the Nobel Prize in Physiology or Medicine for his work on animal behaviour."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "yds-1-q47",
+     "number": 47,
+     "prompt": "According to the traditional account, the population of Easter Island collapsed because ----.",
+     "options": [
+      "the islanders destroyed the forests on which they depended",
+      "the island was settled much later than thought",
+      "rats ate all the food stored by the islanders",
+      "the statues were too heavy to move",
+      "European slave traders attacked the island"
+     ],
+     "answer": 0,
+     "explanation": "Yaygın anlatıya göre adalılar ağaçları kesti; bu da erozyon, kıtlık ve savaşa yol açtı."
+    },
+    {
+     "id": "yds-1-q48",
+     "number": 48,
+     "prompt": "Recent research suggests that rats ----.",
+     "options": [
+      "were brought to the island by Europeans in 1722",
+      "may have played a significant role in the disappearance of trees",
+      "were the main cause of the population collapse",
+      "helped the islanders grow palm trees",
+      "were eaten by islanders during famines"
+     ],
+     "answer": 1,
+     "explanation": "İlk yerleşimcilerin getirdiği fareler palmiye tohumlarını yiyerek ağaç kaybına katkıda bulunmuş olabilir."
+    },
+    {
+     "id": "yds-1-q49",
+     "number": 49,
+     "prompt": "The example of stone-protected gardens is used to show that the islanders ----.",
+     "options": [
+      "found ways to cope with the loss of trees",
+      "had too little soil to grow food",
+      "built the moai to protect their crops",
+      "learned farming from European visitors",
+      "cut down trees to build walls"
+     ],
+     "answer": 0,
+     "explanation": "Adalılar ağaçsız ortama başarıyla uyum sağladı; taşla korunan bahçeler bunun örneği."
+    },
+    {
+     "id": "yds-1-q50",
+     "number": 50,
+     "prompt": "It can be inferred from the passage that the decline of the island's population ----.",
+     "options": [
+      "was caused by warfare over the statues",
+      "began soon after the first settlers arrived",
+      "had already ended by 1722",
+      "was exaggerated by European visitors",
+      "was mainly the result of events after European contact"
+     ],
+     "answer": 4,
+     "explanation": "Araştırmacılara göre asıl felaket 1722'den sonra, hastalıklar ve köle baskınlarıyla geldi."
+    }
+   ],
+   "passage": "Easter Island, a remote island in the Pacific Ocean, is famous for its nearly 1,000 giant stone statues, known as moai. For many years, the island was presented as a warning about environmental destruction. According to this popular account, the islanders cut down all their trees to move the statues, which led to soil erosion, famine, warfare and a dramatic collapse of the population before Europeans arrived in 1722. In recent years, however, archaeologists have challenged this story. Radiocarbon dating suggests that people settled on the island later than once thought, around 1200, and that the population remained relatively stable until European contact. Rats introduced by the first settlers may have contributed more to the loss of trees than human cutting, by eating the seeds of palm trees. Moreover, the islanders seem to have adapted successfully to the treeless landscape, for example by developing gardens protected by stones that kept the soil moist. The real catastrophe, many researchers now argue, came after 1722, when diseases brought by Europeans and the slave raids of the 1860s reduced the population to little more than a hundred people."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "yds-1-q51",
+     "number": 51,
+     "prompt": "According to the passage, when people try to do two demanding tasks at once, the brain ----.",
+     "options": [
+      "handles both tasks in parallel without difficulty",
+      "completes the easier task first",
+      "moves back and forth between them",
+      "stops processing the more difficult task",
+      "becomes faster with each switch"
+     ],
+     "answer": 2,
+     "explanation": "Beyin iki işi paralel yürütmüyor, aralarında hızla geçiş yapıyor."
+    },
+    {
+     "id": "yds-1-q52",
+     "number": 52,
+     "prompt": "It is stated in the passage that people who consider themselves good at multitasking ----.",
+     "options": [
+      "prefer to turn off notifications",
+      "make fewer errors than other people",
+      "may actually be worse at controlling their attention",
+      "rarely switch between tasks",
+      "are better at automatic tasks"
+     ],
+     "answer": 2,
+     "explanation": "Kendini iyi sanan kişiler dikkat testlerinde çoğu zaman daha kötü sonuç alıyor."
+    },
+    {
+     "id": "yds-1-q53",
+     "number": 53,
+     "prompt": "According to the passage, which of the following can usually be combined successfully?",
+     "options": [
+      "Taking an exam while answering text messages",
+      "Preparing a presentation while studying for a test",
+      "Talking to a friend while folding laundry",
+      "Writing an email while following a complex meeting",
+      "Solving a maths problem while reading a report"
+     ],
+     "answer": 2,
+     "explanation": "Otomatikleşmiş işler (çamaşır katlamak) sohbetle birleştirilebilir; iki işin de bilinçli düşünce gerektirdiği durumlarda sorun çıkar."
+    },
+    {
+     "id": "yds-1-q54",
+     "number": 54,
+     "prompt": "The author's purpose in the last sentence is to ----.",
+     "options": [
+      "describe how notifications were invented",
+      "show that multitasking is a useful skill",
+      "criticise researchers for their methods",
+      "offer practical advice based on the research",
+      "explain why the brain switches tasks"
+     ],
+     "answer": 3,
+     "explanation": "Son cümle araştırmaya dayanan uygulamalı bir öneri: kesintisiz çalışma süresi ayırmak, bildirimleri kapatmak."
+    }
+   ],
+   "passage": "Many people believe they can do several things at once, such as writing emails while taking part in a meeting. Research in psychology, however, suggests that true multitasking is largely an illusion. When we try to perform two demanding tasks at the same time, the brain does not process them in parallel; instead, it switches rapidly between them. Each switch carries a small cost in time and attention, and these costs add up. Studies have found that people who frequently switch between tasks take longer to complete them and make more errors than those who focus on one task at a time. Interestingly, people who describe themselves as skilled multitaskers often perform worse on tests of attention than those who rarely multitask, perhaps because they are more easily distracted by irrelevant information. There are exceptions. Tasks that have become automatic, such as walking or folding laundry, can be combined with a conversation without much difficulty. Problems arise when both tasks require conscious thought. Researchers therefore recommend setting aside periods of uninterrupted time for important work and turning off notifications that constantly pull our attention elsewhere."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "yds-1-q55",
+     "number": 55,
+     "prompt": "According to the passage, Mercator designed his projection mainly to ----.",
+     "options": [
+      "represent the Earth without any distortion",
+      "show the true size of every continent",
+      "make Europe look larger than Africa",
+      "help sailors follow a constant compass direction",
+      "be used in school atlases"
+     ],
+     "answer": 3,
+     "explanation": "Harita denizciler için tasarlandı: sabit pusula yönü düz çizgi olarak görünüyor."
+    },
+    {
+     "id": "yds-1-q56",
+     "number": 56,
+     "prompt": "The example of Greenland and Africa is used to illustrate ----.",
+     "options": [
+      "how alternative projections distort shapes",
+      "how the Mercator projection enlarges regions far from the equator",
+      "the difficulty of mapping islands",
+      "that Africa is smaller than most people think",
+      "why Greenland is important for navigation"
+     ],
+     "answer": 1,
+     "explanation": "Ekvatordan uzak Grönland, kendisinden on dört kat büyük Afrika kadar görünüyor."
+    },
+    {
+     "id": "yds-1-q57",
+     "number": 57,
+     "prompt": "Critics of the Mercator projection argue that ----.",
+     "options": [
+      "it has shaped a misleading view of the relative size of regions",
+      "it should be replaced on local street maps",
+      "it distorts the shapes of all countries equally",
+      "it is useless for navigation at sea",
+      "it makes Africa appear larger than it is"
+     ],
+     "answer": 0,
+     "explanation": "Eleştirmenlere göre okullarda yaygın kullanımı Avrupa ve Kuzey Amerika'yı olduğundan büyük gösteren çarpık bir dünya resmi yarattı."
+    },
+    {
+     "id": "yds-1-q58",
+     "number": 58,
+     "prompt": "It can be understood from the passage that the Mercator projection is still used for street maps because ----.",
+     "options": [
+      "it was designed especially for cities",
+      "alternative projections cannot show streets",
+      "online map services are required to use it",
+      "it preserves the correct size of countries",
+      "its distortions are too small to matter at that scale"
+     ],
+     "answer": 4,
+     "explanation": "Yerel sokak haritalarında bozulmalar önemsiz (“negligible”)."
+    }
+   ],
+   "passage": "Every flat map of the world distorts reality in some way, because it is impossible to represent the surface of a sphere on a flat sheet without stretching or tearing it. The most familiar example is the Mercator projection, created by the Flemish cartographer Gerardus Mercator in 1569. Mercator designed his map for sailors: on it, a line of constant compass direction appears as a straight line, which made navigation much easier. The price of this advantage is that areas far from the equator appear much larger than they really are. Greenland, for instance, looks roughly the same size as Africa, although Africa is in fact about fourteen times larger. Critics have argued that the widespread use of the Mercator projection in schools and atlases has given people a distorted picture of the world, exaggerating the size of Europe and North America relative to Africa and South America. Several alternative projections have been proposed that preserve the correct relative sizes of countries, although they distort shapes instead. Today, many atlases and some online map services have moved away from the Mercator projection for world maps, but it remains common because it is still useful for local street maps, where its distortions are negligible."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "yds-1-q59",
+     "number": 59,
+     "prompt": "According to the passage, in the UK trial employees ----.",
+     "options": [
+      "worked fewer hours while receiving the same pay",
+      "had to attend more meetings",
+      "were chosen at random by the government",
+      "worked longer hours on four days",
+      "were paid less for working fewer hours"
+     ],
+     "answer": 0,
+     "explanation": "Çalışanlar ücret kesintisi olmadan kırk yerine yaklaşık otuz iki saat çalıştı."
+    },
+    {
+     "id": "yds-1-q60",
+     "number": 60,
+     "prompt": "Supporters believe that companies' revenues did not fall because ----.",
+     "options": [
+      "customers paid higher prices",
+      "staff took more sick days",
+      "employees used their time more efficiently",
+      "companies hired many additional workers",
+      "the trial lasted only six months"
+     ],
+     "answer": 2,
+     "explanation": "Destekçilere göre zaman azalınca insanlar daha verimli çalışıyor."
+    },
+    {
+     "id": "yds-1-q61",
+     "number": 61,
+     "prompt": "Sceptics argue that the results of the trial ----.",
+     "options": [
+      "showed a sharp fall in revenues",
+      "were rejected by most employees",
+      "may not apply to all types of companies",
+      "were invented by the participating companies",
+      "proved that healthcare workers need shorter weeks"
+     ],
+     "answer": 2,
+     "explanation": "Yalnızca gönüllü ve değişime uygun şirketler katıldı; sağlık ve üretim gibi sektörlerde uygulamak daha zor olabilir."
+    },
+    {
+     "id": "yds-1-q62",
+     "number": 62,
+     "prompt": "It can be inferred from the passage that sectors such as manufacturing ----.",
+     "options": [
+      "report higher levels of stress than other sectors",
+      "have already adopted the four-day week",
+      "took part in the UK trial in large numbers",
+      "depend less on working hours than offices do",
+      "might lose output if working hours were reduced"
+     ],
+     "answer": 4,
+     "explanation": "Bu sektörlerde üretim doğrudan çalışılan saate bağlı; saat azalırsa üretim düşebilir."
+    }
+   ],
+   "passage": "In recent years, a number of companies and governments have experimented with a four-day working week, in which employees work around thirty-two hours instead of forty, without any reduction in pay. The largest trial so far took place in the United Kingdom in 2022, involving about sixty companies and nearly 3,000 workers. At the end of six months, most of the participating companies chose to continue with the shorter week, and many made the change permanent. Employees reported less stress and burnout, better sleep and more time for family and hobbies. Perhaps more surprisingly, the companies' revenues remained broadly stable, and some even increased. Supporters explain this by arguing that people work more efficiently when they have less time: unnecessary meetings are cancelled, and staff take fewer sick days. Sceptics point out that the trial included only companies that had volunteered to take part, which were probably those best suited to the change. They also note that a shorter week may be much harder to introduce in sectors such as healthcare or manufacturing, where output depends directly on the number of hours worked. Nevertheless, the results have encouraged further trials in several other countries."
+  },
+  {
+   "kind": "diyalog",
+   "questions": [
+    {
+     "id": "yds-1-q63",
+     "number": 63,
+     "prompt": "Emma: I heard you're thinking of studying abroad next year.\nTom: ----\nEmma: That's true, but the experience would be worth it. You'd improve your language skills enormously.\nTom: You're right. I'll look into scholarships this week.",
+     "options": [
+      "No, I've never been interested in learning languages.",
+      "I studied abroad for two years when I was a child.",
+      "Yes, but I'm worried about how expensive it might be.",
+      "I've already finished my degree and started working.",
+      "Yes, I'm going to Paris for a holiday next week."
+     ],
+     "answer": 2,
+     "explanation": "Emma'nın “That's true, but …” yanıtı ve Tom'un burs araması, Tom'un maliyet kaygısını dile getirdiğini gösteriyor."
+    },
+    {
+     "id": "yds-1-q64",
+     "number": 64,
+     "prompt": "Interviewer: Your research focuses on how children learn to read. What surprised you most?\nResearcher: ----\nInterviewer: Really? I would have expected the opposite.\nResearcher: So did we, but the data were very clear.",
+     "options": [
+      "Our team included teachers, psychologists and parents.",
+      "We found that the number of books at home mattered more than the quality of the school.",
+      "Most children learn to read between the ages of five and seven.",
+      "I have been working on this project for about five years.",
+      "We published our findings in a well-known journal last month."
+     ],
+     "answer": 1,
+     "explanation": "Boşluk şaşırtıcı bir bulgu olmalı ve görüşmecinin “tersini beklerdim” demesine uymalı."
+    },
+    {
+     "id": "yds-1-q65",
+     "number": 65,
+     "prompt": "Customer: Excuse me, I bought this laptop here last week, but the screen keeps flickering.\nAssistant: I'm sorry to hear that. Do you have your receipt?\nCustomer: ----\nAssistant: That's fine. We can look you up in the system and arrange a replacement.",
+     "options": [
+      "Yes, I'd like to buy a new mouse as well.",
+      "No, I'm afraid I've lost it, but I paid by card.",
+      "No, I don't think the screen is the problem.",
+      "I'm not sure which model I need.",
+      "Yes, here it is. Can you repair it today?"
+     ],
+     "answer": 1,
+     "explanation": "Görevlinin “sistemde sizi buluruz” demesi, müşterinin fişi olmadığını ama kartla ödediğini söylediğini gösteriyor."
+    },
+    {
+     "id": "yds-1-q66",
+     "number": 66,
+     "prompt": "Student: Professor, could I have an extension on my essay? I've been ill for most of the week.\nProfessor: ----\nStudent: Yes, I can get one from the health centre this afternoon.\nProfessor: Good. Then you can hand it in next Friday.",
+     "options": [
+      "What topic did you choose for your essay?",
+      "That should be possible. Can you provide a medical note?",
+      "I'll be away at a conference next week.",
+      "I'm afraid the deadline has already passed for everyone.",
+      "You should have started working on it earlier."
+     ],
+     "answer": 1,
+     "explanation": "Öğrencinin “sağlık merkezinden alabilirim” yanıtı, profesörün rapor istediğini gösteriyor."
+    },
+    {
+     "id": "yds-1-q67",
+     "number": 67,
+     "prompt": "Anna: Did you see the documentary about plastic in the oceans last night?\nMark: Yes, it was shocking. I had no idea the problem was so serious.\nAnna: ----\nMark: Same here. I've already bought a reusable water bottle.",
+     "options": [
+      "Plastic was first invented in the nineteenth century.",
+      "I didn't watch it because I was working late.",
+      "I thought the presenter spoke too quickly.",
+      "Nor did I. It's made me want to change some of my habits.",
+      "It was filmed in several different countries."
+     ],
+     "answer": 3,
+     "explanation": "Mark'ın “Same here” ve yeniden kullanılabilir şişe alması, Anna'nın alışkanlıklarını değiştirmek istediğini söylediğini gösteriyor."
+    }
+   ]
+  },
+  {
+   "kind": "yakin-anlam",
+   "questions": [
+    {
+     "id": "yds-1-q68",
+     "number": 68,
+     "prompt": "The more one reads, the easier it becomes to understand complex texts.",
+     "options": [
+      "Understanding complex texts gets easier as a person reads more.",
+      "However much one reads, complex texts remain difficult to understand.",
+      "Complex texts should only be read by people who read a lot.",
+      "People who read a lot find simple texts difficult to understand.",
+      "Reading complex texts is the easiest way to read more."
+     ],
+     "answer": 0,
+     "explanation": "“The more …, the easier …” = … arttıkça … kolaylaşır; “as a person reads more” aynı anlamı veriyor."
+    },
+    {
+     "id": "yds-1-q69",
+     "number": 69,
+     "prompt": "It was not until the 1960s that the dangers of smoking were widely accepted by the public.",
+     "options": [
+      "By the 1960s, the public had stopped smoking because of its dangers.",
+      "The dangers of smoking were accepted by the public long before the 1960s.",
+      "In the 1960s, the public refused to accept that smoking was dangerous.",
+      "Smoking became dangerous to the public in the 1960s.",
+      "The public generally recognised the dangers of smoking only in the 1960s."
+     ],
+     "answer": 4,
+     "explanation": "“It was not until … that …” = ancak … -de; tehlikeler 1960'larda geniş kabul gördü."
+    },
+    {
+     "id": "yds-1-q70",
+     "number": 70,
+     "prompt": "Had the team prepared more carefully, they would probably have won the competition.",
+     "options": [
+      "The team prepared carefully, but they still lost the competition.",
+      "Careful preparation is the only way to win a competition.",
+      "The team won the competition even though they had not prepared carefully.",
+      "The team probably lost the competition because they had not prepared carefully enough.",
+      "If the team prepares carefully, they will probably win the competition."
+     ],
+     "answer": 3,
+     "explanation": "Geçmişe dair gerçekleşmemiş koşul: takım yeterince hazırlanmadı ve büyük olasılıkla bu yüzden kaybetti."
+    },
+    {
+     "id": "yds-1-q71",
+     "number": 71,
+     "prompt": "Despite its small size, the country has produced a remarkable number of internationally successful writers.",
+     "options": [
+      "Because the country is small, few of its writers have become well known abroad.",
+      "The country's writers are successful because they write about small countries.",
+      "The country is small, so its writers find it easy to become successful.",
+      "Many writers have moved to the country despite its small size.",
+      "Although the country is small, a surprisingly large number of its writers have achieved international success."
+     ],
+     "answer": 4,
+     "explanation": "“Despite its small size” = although the country is small; “remarkable number” = surprisingly large number."
+    }
+   ]
+  },
+  {
+   "kind": "paragraf-tamamlama",
+   "questions": [
+    {
+     "id": "yds-1-q72",
+     "number": 72,
+     "prompt": "Octopuses are among the most intelligent invertebrates. They can solve puzzles, open jars and escape from tanks. ---- Unlike humans, whose intelligence is controlled mainly by the brain, octopuses have a highly distributed nervous system, with about two-thirds of their neurons located in their arms.",
+     "options": [
+      "What makes their intelligence particularly interesting is that it is organised very differently from ours.",
+      "Some octopuses can change colour to hide from predators.",
+      "Octopuses have three hearts and blue blood.",
+      "Many people enjoy watching octopuses in aquariums.",
+      "Octopuses live for only one or two years in the wild."
+     ],
+     "answer": 0,
+     "explanation": "Sonraki cümle (“Unlike humans …”) zekânın bizimkinden farklı düzenlendiğini söyleyen bir giriş istiyor."
+    },
+    {
+     "id": "yds-1-q73",
+     "number": 73,
+     "prompt": "In the nineteenth century, many people feared that railways would be dangerous to human health. ---- Some doctors warned that the noise and vibration would damage passengers' nerves. Of course, none of these fears proved justified, and today similar worries are often expressed about new technologies such as mobile phones.",
+     "options": [
+      "It was claimed, for instance, that travelling at high speed would make it impossible to breathe.",
+      "Train tickets were too expensive for most workers at first.",
+      "Railways allowed farmers to send fresh food to distant cities.",
+      "The first public railway opened in England in 1825.",
+      "Many railway stations were built in a grand architectural style."
+     ],
+     "answer": 0,
+     "explanation": "Boşluk, sağlık korkularına bir örnek vermeli; ardından ikinci örnek (“Some doctors warned …”) geliyor."
+    },
+    {
+     "id": "yds-1-q74",
+     "number": 74,
+     "prompt": "Bilingualism was once thought to confuse children and slow down their development. ---- Bilingual children often perform better on tasks that require them to switch attention or ignore irrelevant information. Some studies even suggest that speaking two languages may delay the onset of dementia in old age.",
+     "options": [
+      "English is the most widely learned second language in the world.",
+      "Some languages are much harder to learn than others.",
+      "Children usually learn their first words at around the age of one.",
+      "Today, however, research points to several cognitive advantages of growing up with two languages.",
+      "Many parents speak a different language at home from the one used at school."
+     ],
+     "answer": 3,
+     "explanation": "Eski görüşle karşıtlık kuran ve sonraki cümlelerde örneklenen bilişsel yararları tanıtan cümle gerekiyor."
+    },
+    {
+     "id": "yds-1-q75",
+     "number": 75,
+     "prompt": "Every year, millions of tonnes of food are wasted in rich countries. ---- Supermarkets reject fruit and vegetables that look imperfect, and consumers throw away food that is still safe to eat because they misunderstand best-before dates. Reducing this waste would save money and lower greenhouse gas emissions.",
+     "options": [
+      "Some supermarkets offer discounts to regular customers.",
+      "Fruit and vegetables are an important part of a healthy diet.",
+      "Food prices have risen sharply in recent years.",
+      "Many people in poorer countries do not have enough to eat.",
+      "Much of this waste occurs not on farms but in shops and homes."
+     ],
+     "answer": 4,
+     "explanation": "Sonraki cümle israfın marketlerde ve evlerde nasıl oluştuğunu örnekliyor; boşluk bunu tanıtmalı."
+    }
+   ]
+  },
+  {
+   "kind": "anlam-bozan",
+   "questions": [
+    {
+     "id": "yds-1-q76",
+     "number": 76,
+     "prompt": "(I) The Vikings were skilled sailors who travelled from Scandinavia to many parts of Europe between the eighth and eleventh centuries. (II) Although they are often remembered as raiders, many of them were also traders and settlers. (III) Scandinavia today has some of the highest living standards in the world. (IV) They established trade routes reaching as far as Baghdad and founded settlements in Iceland and Greenland. (V) Around the year 1000, some even reached North America, nearly five centuries before Columbus.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 2,
+     "explanation": "Parça Vikinglerin yolculuklarını anlatıyor; bugünkü İskandinav yaşam standardı (III) konu dışı ve IV'teki “They” Vikinglere dönüyor."
+    },
+    {
+     "id": "yds-1-q77",
+     "number": 77,
+     "prompt": "(I) The violin developed in northern Italy in the early sixteenth century. (II) Its design changed relatively little after the work of great makers such as Antonio Stradivari in the seventeenth and eighteenth centuries. (III) Stradivari's instruments are still considered among the finest ever made. (IV) Some of them have been sold for several million dollars at auction. (V) The piano, in contrast, was invented around 1700 by Bartolomeo Cristofori.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 4,
+     "explanation": "Parça kemanı ve Stradivari'yi anlatıyor; piyanonun icadı (V) akışı bozuyor."
+    },
+    {
+     "id": "yds-1-q78",
+     "number": 78,
+     "prompt": "(I) Mangrove forests grow along tropical coastlines where land meets the sea. (II) The Amazon rainforest produces a large share of its own rainfall. (III) Their dense roots protect coasts from erosion and reduce the damage caused by storms and tsunamis. (IV) They also provide nurseries for many species of fish. (V) In addition, mangroves store large amounts of carbon, which makes them valuable in the fight against climate change.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Parça mangrov ormanlarının yararlarını anlatıyor; III'teki “Their” mangrovlara dönüyor. Amazon yağmur ormanı (II) konu dışı."
+    },
+    {
+     "id": "yds-1-q79",
+     "number": 79,
+     "prompt": "(I) Procrastination, the habit of delaying tasks, is often seen as a problem of poor time management. (II) Psychologists, however, increasingly view it as a problem of managing emotions. (III) People tend to put off tasks that make them feel anxious, bored or uncertain, choosing short-term relief over long-term goals. (IV) Time management apps have become very popular among students. (V) Learning to tolerate these uncomfortable feelings may therefore be more effective than simply making detailed schedules.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 3,
+     "explanation": "Parça ertelemenin duygusal bir sorun olduğunu savunuyor; V'teki “these uncomfortable feelings” III'e dönüyor. Uygulamaların popülerliği (IV) akışı bozuyor."
+    },
+    {
+     "id": "yds-1-q80",
+     "number": 80,
+     "prompt": "(I) Esperanto is a constructed language created in 1887 by L. L. Zamenhof, a Polish eye doctor. (II) He hoped that a simple, neutral language would help people from different nations understand each other. (III) Polish is spoken by around forty million people worldwide. (IV) Esperanto's grammar is very regular, with no irregular verbs, which makes it relatively easy to learn. (V) Although it never became a global language, it is still spoken today by enthusiasts around the world.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 2,
+     "explanation": "Parça Esperanto'yu anlatıyor; Lehçenin konuşucu sayısı (III) konu dışı."
+    }
+   ]
+  }
+ ]
+}
