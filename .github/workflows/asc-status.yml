@@ -54,6 +54,14 @@ jobs:
                   print(f"   tester: davet={ta.get('state')} tür={ta.get('inviteType')}")
           if not groups.get("data"):
               print("Test grubu yok.", json.dumps(groups)[:300])
+          iaps = get(f"/apps/{app['id']}/inAppPurchasesV2?limit=50")
+          if "error" in iaps:
+              print("Satın alım ürünleri okunamadı:", iaps)
+          for p in iaps.get("data", []):
+              pa = p["attributes"]
+              print(f"Ürün: {pa.get('productId')} tür={pa.get('inAppPurchaseType')} durum={pa.get('state')} ad={pa.get('name')}")
+          if not iaps.get("data") and "error" not in iaps:
+              print("App Store Connect'te hiç satın alım ürünü yok.")
           if not builds["data"]:
               print("Hiç derleme yok. Ham yanıt:", json.dumps(builds)[:800])
           PY
