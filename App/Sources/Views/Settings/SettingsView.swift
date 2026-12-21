@@ -211,7 +211,7 @@ struct AboutView: View {
 }
 
 enum LegalLinks {
-    // Yayından önce gerçek adreslerle değiştirilmeli (bkz. docs/YAYIN_KONTROL.md).
-    static let privacy = URL(string: "https://example.com/akademikkelime/gizlilik")!
-    static let terms = URL(string: "https://example.com/akademikkelime/kullanim-sartlari")!
+    // Metinler legal/ klasöründe; sayfalar herkese açık paylaşılmalı (bkz. docs/YAYIN_KONTROL.md).
+    static let privacy = URL(string: "https://claude.ai/artifact/LTv5ffuQEs4H2XZvC65d8r")!
+    static let terms = URL(string: "https://claude.ai/artifact/CFjJvTuN3zkVNbbg1dpZkV")!
 }
