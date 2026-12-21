@@ -29,7 +29,7 @@ struct ExerciseView: View {
                         let ex = exercises[index]
                         if i == ex.answerIndex { correctCount += 1 }
                         model.recordExerciseAnswered()
-                        model.recordAnswer(questionID: ex.id, correct: i == ex.answerIndex, kind: ex.kind, exercise: ex)
+                        model.recordAnswer(questionID: ex.id, correct: i == ex.answerIndex, kind: ex.kind, exercise: ex, chosen: i)
                     } next: {
                         index += 1
                         selected = nil
@@ -81,7 +81,7 @@ struct PracticeSessionView: View {
                         selected = i
                         let ex = exercises[index]
                         if i == ex.answerIndex { correctCount += 1 }
-                        model.recordAnswer(questionID: ex.id, correct: i == ex.answerIndex, kind: ex.kind, exercise: ex)
+                        model.recordAnswer(questionID: ex.id, correct: i == ex.answerIndex, kind: ex.kind, exercise: ex, chosen: i)
                     } next: {
                         index += 1
                         selected = nil
@@ -160,9 +160,11 @@ struct ExerciseCard: View {
             }
             if selected != nil {
                 feedback
-                Button(nextTitle, action: next)
-                    .buttonStyle(.borderedProminent)
-                    .frame(maxWidth: .infinity)
+                if !nextTitle.isEmpty {
+                    Button(nextTitle, action: next)
+                        .buttonStyle(.borderedProminent)
+                        .frame(maxWidth: .infinity)
+                }
             }
         }
         .padding()
@@ -196,5 +198,35 @@ struct ExerciseCard: View {
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(RoundedRectangle(cornerRadius: 12).fill(Color(.tertiarySystemBackground)))
+    }
+}
+
+/// Yanlışlar listesinden açılan soru: verilen yanıt kırmızı, doğrusu yeşil, açıklama ve paragraf bağlantısı (FR-24).
+struct MistakeDetailView: View {
+    let mistake: MistakeRecord
+    let exercise: Exercise
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 0) {
+                if !hasChoice {
+                    Text("Bu soruda hangi şıkkı seçtiğin kaydedilmemiş; doğru yanıt yeşil gösteriliyor.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                        .padding(.horizontal)
+                        .padding(.top)
+                        .readableWidth()
+                }
+                ExerciseCard(exercise: exercise, position: "\(mistake.wrongCount) kez yanlış", progress: 1,
+                             nextTitle: "", selected: hasChoice ? mistake.lastWrongChoice : exercise.answerIndex,
+                             onSelect: { _ in }, next: {})
+            }
+        }
+        .navigationTitle(exercise.kind.title)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var hasChoice: Bool {
+        exercise.options.indices.contains(mistake.lastWrongChoice)
     }
 }

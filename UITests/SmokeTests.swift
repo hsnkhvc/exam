@@ -151,6 +151,13 @@ final class SmokeTests: XCTestCase {
         if mistakesSegment.waitForExistence(timeout: 3) {
             mistakesSegment.tap()
             shot("12b-yanlislar")
+            let wrongRow = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Senin yanıtın'")).firstMatch
+            if wrongRow.waitForExistence(timeout: 3) {
+                wrongRow.tap()
+                XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'kez yanlış'")).firstMatch.waitForExistence(timeout: 5))
+                shot("12c-yanlis-ayrinti")
+                app.navigationBars.buttons.element(boundBy: 0).tap()
+            }
             app.buttons["Tümü"].tap()
         }
         tab("İlerleme").tap()

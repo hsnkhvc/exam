@@ -418,7 +418,7 @@ final class AppModel {
     /// Her yanıt buraya bildirilir: yanlışsa listeye girer, listedeki soru üst üste iki kez doğru
     /// yanıtlanınca çıkar.
     func recordAnswer(questionID: String, correct: Bool, kind: ExerciseKind, exercise: Exercise? = nil,
-                      section: ExamSection? = nil) {
+                      section: ExamSection? = nil, chosen: Int? = nil) {
         let id = questionID
         let existing = try? context.fetch(FetchDescriptor<MistakeRecord>(predicate: #Predicate { $0.questionID == id })).first
         if correct {
@@ -437,6 +437,7 @@ final class AppModel {
             }()
             record.wrongCount += 1
             record.correctStreak = 0
+            record.lastWrongChoice = chosen ?? -1
             record.lastAnswered = Date()
             record.updatedAt = Date()
         }

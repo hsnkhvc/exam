@@ -45,7 +45,7 @@ struct ComprehensionView: View {
                         guard selected == nil else { return }
                         answers[q.id] = i
                         model.recordAnswer(questionID: q.id, correct: i == q.answerIndex, kind: .comprehension,
-                                           section: paragraph.section)
+                                           section: paragraph.section, chosen: i)
                         // Bağlam sorusunu yanlış yapılan kelime zor kelimelere eklenir.
                         if q.kind == .context, i != q.answerIndex, let wid = q.wordID {
                             model.markHard(wid)

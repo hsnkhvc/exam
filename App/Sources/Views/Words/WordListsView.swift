@@ -143,19 +143,33 @@ struct WordListsView: View {
         } else {
             Section {
                 ForEach(items, id: \.0.questionID) { item in
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(item.1.kind.title).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
-                        Text(item.1.prompt).lineLimit(2)
-                        Text("\(item.0.wrongCount) kez yanlış" + (item.0.correctStreak > 0 ? " · 1 doğru, bir doğru daha" : ""))
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                    NavigationLink {
+                        MistakeDetailView(mistake: item.0, exercise: item.1)
+                    } label: {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(item.1.kind.title).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                            Text(item.1.prompt).lineLimit(2)
+                            if item.1.options.indices.contains(item.0.lastWrongChoice) {
+                                Text("Senin yanıtın: \(item.1.options[item.0.lastWrongChoice])")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.red)
+                                    .lineLimit(1)
+                            }
+                            Text("Doğrusu: \(item.1.options[item.1.answerIndex])")
+                                .font(.subheadline)
+                                .foregroundStyle(.green)
+                                .lineLimit(1)
+                            Text("\(item.0.wrongCount) kez yanlış" + (item.0.correctStreak > 0 ? " · 1 doğru, bir doğru daha" : ""))
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
                     }
                 }
                 .onDelete { offsets in
                     for i in offsets { model.delete(items[i].0) }
                 }
             } footer: {
-                Text("Üst üste iki doğru yanıtta soru listeden çıkar.")
+                Text("Soruya dokununca senin yanıtını, doğrusunu ve açıklamasını görürsün. Üst üste iki doğru yanıtta soru listeden çıkar.")
             }
         }
     }

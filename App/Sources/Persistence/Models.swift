@@ -82,6 +82,8 @@ final class MistakeRecord {
     var payload: String = ""
     var wrongCount: Int = 0
     var correctStreak: Int = 0
+    /// Son yanlış yanıtta seçilen şık (-1: bilinmiyor).
+    var lastWrongChoice: Int = -1
     var lastAnswered: Date = Date()
     var updatedAt: Date = Date()
 
