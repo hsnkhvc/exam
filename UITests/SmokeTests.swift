@@ -122,14 +122,14 @@ final class SmokeTests: XCTestCase {
 
         // Ek çalışma: bağlaç boşluğu (FR-21) ve paragraf listesi (FR-34).
         let connector = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Bağlaç boşluğu'")).firstMatch
+        for _ in 0..<6 where !(connector.exists && connector.isHittable) { app.swipeUp() }
         XCTAssertTrue(connector.waitForExistence(timeout: 5), "Ek çalışma bölümü")
-        for _ in 0..<4 where !connector.isHittable { app.swipeUp() }
         tap(connector, "Bağlaç alıştırması")
         tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, "Bağlaç sorusu")
         shot("16-baglac")
         app.navigationBars.buttons.element(boundBy: 0).tap()
         let paragraphList = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Bölümdeki bütün okuma parçaları'")).firstMatch
-        for _ in 0..<4 where !paragraphList.isHittable { app.swipeUp() }
+        for _ in 0..<6 where !(paragraphList.exists && paragraphList.isHittable) { app.swipeUp() }
         tap(paragraphList, "Paragraf listesi")
         XCTAssertTrue(app.navigationBars["Paragraflar"].waitForExistence(timeout: 5))
         shot("17-paragraflar")
