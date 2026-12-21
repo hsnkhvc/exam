@@ -58,6 +58,11 @@ struct ExtraPracticeSection: View {
     var body: some View {
         Section {
             NavigationLink {
+                MockExamListView()
+            } label: {
+                PracticeRow(icon: "timer", title: "Deneme sınavı", detail: "80 soru · 180 dakika · sınav biçiminde")
+            }
+            NavigationLink {
                 ParagraphListView()
             } label: {
                 PracticeRow(icon: "books.vertical", title: "Paragraflar", detail: "Bölümdeki bütün okuma parçaları")

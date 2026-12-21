@@ -25,6 +25,7 @@ public enum ExerciseKind: String, Codable, Sendable, CaseIterable {
     case connector = "baglac"           // FR-21
     case preposition = "edat"           // FR-22
     case comprehension = "anlama"       // FR-24: yanlışlarım listesinde anlama sorusu
+    case mock = "deneme"                // FR-37: deneme sınavı sorusu
 
     public var title: String {
         switch self {
@@ -34,6 +35,7 @@ public enum ExerciseKind: String, Codable, Sendable, CaseIterable {
         case .connector: return "Bağlaç"
         case .preposition: return "Edat ve kalıp"
         case .comprehension: return "Anlama"
+        case .mock: return "Deneme"
         }
     }
 }

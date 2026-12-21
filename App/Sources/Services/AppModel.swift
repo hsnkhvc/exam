@@ -26,6 +26,7 @@ final class AppModel {
     let container: ModelContainer
     let content: ContentLibrary
     let contentError: String?
+    let mockExams: [MockExam]
     let purchases: PurchaseManager
     let cloudEnabled: Bool
 
@@ -49,11 +50,13 @@ final class AppModel {
     /// UI testlerinde sistem izin pencereleri açılmaz.
     static let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
 
-    init(container: ModelContainer, cloudEnabled: Bool, content: ContentLibrary, contentError: String?) {
+    init(container: ModelContainer, cloudEnabled: Bool, content: ContentLibrary, contentError: String?,
+         mockExams: [MockExam] = []) {
         self.container = container
         self.cloudEnabled = cloudEnabled
         self.content = content
         self.contentError = contentError
+        self.mockExams = mockExams
         self.purchases = PurchaseManager()
         let ctx = container.mainContext
         Persistence.deduplicate(ctx)
@@ -651,6 +654,81 @@ final class AppModel {
             self.revision += 1
             self.updateWidget()
         }
+    }
+
+    // MARK: - Deneme sınavı (FR-37)
+
+    func mockExams(_ section: ExamSection) -> [MockExam] {
+        mockExams.filter { $0.section == section }.sorted { $0.order < $1.order }
+    }
+
+    func mockExam(id: String) -> MockExam? { mockExams.first { $0.id == id } }
+
+    func isLocked(_ exam: MockExam) -> Bool { !exam.free && !hasPremium }
+
+    private func attempts(examID: String) -> [MockAttempt] {
+        _ = revision
+        let id = examID
+        let all = (try? context.fetch(FetchDescriptor<MockAttempt>(predicate: #Predicate { $0.examID == id }))) ?? []
+        return all.sorted { $0.startedAt > $1.startedAt }
+    }
+
+    /// Bitmemiş çözüm (varsa).
+    func openAttempt(_ exam: MockExam) -> MockAttempt? {
+        attempts(examID: exam.id).first { $0.finishedAt == nil }
+    }
+
+    /// Bitmiş çözümler, yeniden eskiye.
+    func finishedAttempts(_ exam: MockExam) -> [MockAttempt] {
+        attempts(examID: exam.id).filter { $0.finishedAt != nil }
+    }
+
+    func startAttempt(_ exam: MockExam) -> MockAttempt {
+        if let open = openAttempt(exam) { return open }
+        let attempt = MockAttempt(examID: exam.id, section: exam.section.rawValue)
+        context.insert(attempt)
+        save()
+        return attempt
+    }
+
+    func saveAttempt(_ attempt: MockAttempt) {
+        attempt.updatedAt = Date()
+        save()
+    }
+
+    /// Denemeyi bitirir; yanıtlanan sorular yanlışlar listesine işlenir.
+    func finish(_ attempt: MockAttempt, exam: MockExam) {
+        guard attempt.finishedAt == nil else { return }
+        let answers = attempt.answers
+        let result = MockExamResult(exam: exam, answers: answers)
+        attempt.correctCount = result.correct
+        attempt.finishedAt = Date()
+        attempt.updatedAt = Date()
+        for group in exam.groups {
+            for q in group.questions {
+                guard let chosen = answers[q.id] else { continue }
+                recordAnswer(questionID: q.id, correct: chosen == q.answer, kind: .mock,
+                             exercise: mockExercise(q, group: group), section: exam.section, chosen: chosen)
+            }
+        }
+        save()
+    }
+
+    func delete(_ attempt: MockAttempt) {
+        context.delete(attempt)
+        save()
+    }
+
+    /// Deneme sorusunu yanlışlar listesinde gösterilecek alıştırmaya çevirir; parça ipucu olarak gelir.
+    func mockExercise(_ q: MockQuestion, group: MockGroup) -> Exercise {
+        let prompt: String
+        if q.prompt.isEmpty {
+            prompt = "Parçadaki (\(q.number)) numaralı boşluğa uygun ifade hangisidir?"
+        } else {
+            prompt = q.prompt
+        }
+        return Exercise(id: q.id, kind: .mock, wordID: "", prompt: prompt, hint: group.passage,
+                        options: q.options, answerIndex: q.answer, explanation: q.explanation)
     }
 
     // MARK: - Puan isteği (FR-36)

@@ -13,7 +13,7 @@ struct PaywallView: View {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("Bütün kelimeler ve paragraflar").font(.title2.bold())
-                        Text("Dört bölümün tüm kelimeleri, kalıpları, paragrafları ve soruları. Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır; seviye testi ve günlük plan herkese açıktır.")
+                        Text("Dört bölümün tüm kelimeleri, kalıpları, paragrafları ve soruları. Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır; seviye testi, günlük plan ve deneme sınavları herkese açıktır.")
                             .foregroundStyle(.secondary)
                         Text(model.contentSummary(model.activeSection))
                             .font(.callout.weight(.semibold))

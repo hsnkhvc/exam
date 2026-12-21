@@ -32,6 +32,7 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 | FR-22 Edat ve kalıp | `PracticeGenerator.prepositionItems`, `prepositionExercises`, `prepositionExclusions`, Ayarlar > Alıştırma | `PracticeTests.testPrepositionItemsExcludeAmbiguousAndInfinitives`, `testPrepositionExercises` |
 | FR-24 Yanlışlarım | `MistakeRecord`, `AppModel.recordAnswer` / `mistakes` / `exercise(for:)`, `WordListsView` (Yanlış), `PracticeSessionView` | UI testi 12b |
 | FR-36 Puan isteği | `ReviewPromptPolicy`, `AppModel.consumeReviewPrompt`, `TodayView` (`requestReview`), Ayarlar > Uygulamayı puanla | `ReviewPromptTests` |
+| FR-37 Deneme sınavı | `MockExam`, `MockExamFormat`, `MockExamResult`, `MockExamValidator`, `tools/build_mock.py`, `Content/deneme/*.json`, `MockAttempt`, `MockExamViews.swift` | `MockExamTests`, UI testi (deneme adımı) |
 | FR-34 Kilitli içeriği gösterme | `ParagraphListView`, `ReadingView.lockedPreview`, `LockedContentView(section:)`, `AppModel.contentSummary` | UI testi 17–18 |
 
 ## Test senaryoları

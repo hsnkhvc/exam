@@ -13,7 +13,7 @@
 | App Store gizlilik etiketi (App Privacy) | “Veri Toplanmıyor” seçilmeli: sunucu, analiz ve reklam yok; iCloud verisi kullanıcının özel veritabanında; hata bildirimi kullanıcının kendi başlattığı isteğe bağlı e-posta. |
 | Mağaza adı, alt başlık, anahtar kelimeler, ekran görüntüleri | Bekliyor (uygulama adı açık soru). |
 | Small Business Program başvurusu | Bekliyor. |
-| iCloud (CloudKit) şeması Production'a dağıtıldı | **Bekliyor.** TestFlight ve App Store sürümleri Production ortamını kullanır. CloudKit Console'da (iCloud.com.hkahveci.akademikkelime) Development şemasındaki kayıt türleri (WordProgress, PersonalWord, ParagraphProgress, UserSettings, SectionSettings, MistakeRecord) ve yeni alanlar (PersonalWord.context, contextTranslation) "Deploy Schema Changes" ile Production'a gönderilmeli. Gönderilmezse uygulama çalışır ama bu kayıtlar cihazlar arasında eşitlenmez. |
+| iCloud (CloudKit) şeması Production'a dağıtıldı | **Bekliyor.** TestFlight ve App Store sürümleri Production ortamını kullanır. CloudKit Console'da (iCloud.com.hkahveci.akademikkelime) Development şemasındaki kayıt türleri (WordProgress, PersonalWord, ParagraphProgress, UserSettings, SectionSettings, MistakeRecord, MockAttempt) ve yeni alanlar (PersonalWord.context, contextTranslation, MistakeRecord.lastWrongChoice) "Deploy Schema Changes" ile Production'a gönderilmeli. Gönderilmezse uygulama çalışır ama bu kayıtlar cihazlar arasında eşitlenmez. |
 
 ## Yer tutucuların değiştirileceği yerler
 

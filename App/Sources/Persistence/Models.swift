@@ -97,6 +97,49 @@ final class MistakeRecord {
     }
 }
 
+/// Deneme sınavı çözümü (FR-37). Yanıtlar "soruKimliği:şık" çiftleri olarak saklanır.
+@Model
+final class MockAttempt {
+    var uid: String = UUID().uuidString
+    var examID: String = ""
+    var section: String = ""
+    var answersText: String = ""
+    var flaggedText: String = ""
+    var currentIndex: Int = 0
+    var elapsedSeconds: Int = 0
+    var startedAt: Date = Date()
+    var finishedAt: Date?
+    var correctCount: Int = 0
+    var updatedAt: Date = Date()
+
+    init(examID: String, section: String) {
+        self.uid = UUID().uuidString
+        self.examID = examID
+        self.section = section
+        self.startedAt = Date()
+        self.updatedAt = Date()
+    }
+
+    var answers: [String: Int] {
+        get {
+            var map: [String: Int] = [:]
+            for pair in answersText.split(separator: ",") {
+                let parts = pair.split(separator: ":")
+                if parts.count == 2, let v = Int(parts[1]) { map[String(parts[0])] = v }
+            }
+            return map
+        }
+        set {
+            answersText = newValue.sorted { $0.key < $1.key }.map { "\($0.key):\($0.value)" }.joined(separator: ",")
+        }
+    }
+
+    var flagged: Set<String> {
+        get { Set(flaggedText.split(separator: ",").map(String.init)) }
+        set { flaggedText = newValue.sorted().joined(separator: ",") }
+    }
+}
+
 /// Paragraf ilerlemesi: okundu tarihi, soru yanıtları ve doğru sayısı.
 @Model
 final class ParagraphProgress {

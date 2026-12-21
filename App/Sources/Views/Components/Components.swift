@@ -42,6 +42,8 @@ struct ReportButton: View {
 
 enum OptionState {
     case idle, selectedCorrect, selectedWrong, revealCorrect, dimmed
+    /// Denemede işaretlenen şık: doğru ya da yanlış gösterilmez.
+    case chosen
 }
 
 /// Çoktan seçmeli şık.
@@ -87,6 +89,7 @@ struct OptionButton: View {
         switch state {
         case .selectedCorrect, .revealCorrect: return .green
         case .selectedWrong: return .red
+        case .chosen: return .accentColor
         default: return .clear
         }
     }
@@ -95,6 +98,7 @@ struct OptionButton: View {
         switch state {
         case .selectedCorrect, .revealCorrect: return "checkmark.circle.fill"
         case .selectedWrong: return "xmark.circle.fill"
+        case .chosen: return "circle.inset.filled"
         default: return nil
         }
     }
@@ -104,6 +108,7 @@ struct OptionButton: View {
         case .selectedCorrect: return ", doğru"
         case .selectedWrong: return ", yanlış"
         case .revealCorrect: return ", doğru cevap"
+        case .chosen: return ", seçili"
         default: return ""
         }
     }

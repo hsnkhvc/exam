@@ -142,6 +142,28 @@ final class SmokeTests: XCTestCase {
         }
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
+        // Deneme sınavı (FR-37).
+        let mockRow = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Deneme sınavı'")).firstMatch
+        for _ in 0..<6 where !(mockRow.exists && mockRow.isHittable) { app.swipeUp() }
+        tap(mockRow, "Deneme sınavı satırı")
+        tap(app.buttons.containing(NSPredicate(format: "label CONTAINS 'Deneme 1'")).firstMatch, "Deneme 1")
+        shot("23-deneme-bilgi")
+        tap(app.buttons["mock-start"], "Denemeye başla")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'B şıkkı'")).firstMatch, "Deneme sorusu 1")
+        shot("24-deneme-soru")
+        tap(app.buttons["mock-next"], "Sonraki soru")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'C şıkkı'")).firstMatch, "Deneme sorusu 2")
+        tap(app.buttons["mock-grid"], "Soru ızgarası")
+        shot("25-deneme-izgara")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'Soru 3,'")).firstMatch, "Izgaradan soru 3")
+        tap(app.buttons["mock-finish"], "Bitir")
+        tap(app.alerts.buttons["Bitir"], "Bitirme onayı")
+        XCTAssertTrue(app.staticTexts["mock-score"].waitForExistence(timeout: 5), "Deneme sonucu")
+        shot("26-deneme-sonuc")
+        tap(app.buttons["Kapat"], "Denemeyi kapat")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
         // Sekmeler.
         tab("Kelimeler").tap()
         XCTAssertTrue(app.buttons.containing(NSPredicate(format: "label CONTAINS 'significant'")).firstMatch.waitForExistence(timeout: 5))

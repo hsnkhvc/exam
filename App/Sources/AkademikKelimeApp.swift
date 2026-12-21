@@ -15,10 +15,12 @@ struct AkademikKelimeApp: App {
         }
         let (container, cloud) = Persistence.makeContainer(inMemory: uiTesting)
         var library = ContentLibrary(sections: [])
+        var mockExams: [MockExam] = []
         var contentError: String?
         if let url = Bundle.main.url(forResource: "Content", withExtension: nil) {
             do {
                 library = try ContentLibrary.load(from: url)
+                mockExams = try MockExamLoader.load(from: url)
             } catch {
                 contentError = String(describing: error)
             }
@@ -26,7 +28,7 @@ struct AkademikKelimeApp: App {
             contentError = "İçerik klasörü uygulama paketinde bulunamadı."
         }
         _model = State(initialValue: AppModel(container: container, cloudEnabled: cloud, content: library,
-                                              contentError: contentError))
+                                              contentError: contentError, mockExams: mockExams))
     }
 
     var body: some Scene {

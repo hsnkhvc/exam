@@ -9,7 +9,7 @@ Uygulama, YDS ve YÖKDİL adayları için bir akademik kelime ve okuma uygulamas
 - **Değer önerisi:** “Sınav alanındaki akademik kelimeleri, gerçek metin içinde ve her gün 15–20 dakikada öğren.”
 - **Hedef kullanıcı:** YÖKDİL Sağlık, Fen ve Sosyal adayları ile YDS adayları. Çoğunlukla çalışan yetişkinler: lisansüstü öğrenciler, akademisyenler, kamu çalışanları.
 - **Ayrıştığı noktalar:** alana göre içerik, kelimenin paragraf ve kalıp içinde öğretilmesi, okuduğunu anlama soruları, günlük çalışma planı, hesapsız ve reklamsız kullanım.
-- **Söylemediklerimiz:** Uygulama sınav puanı vaat etmez, ÖSYM sorusu içermez, deneme sınavı sunmaz.
+- **Söylemediklerimiz:** Uygulama sınav puanı vaat etmez, ÖSYM sorusu içermez. Deneme sınavları özgün sorulardan oluşur ve gerçek sınav puanını tahmin ettiğini söylemez.
 - **Yayın hedefi:** 12 Ocak 2027, YÖKDİL/1 (28 Şubat 2027) ve YDS/1 (28 Mart 2027) öncesi.
 
 ## Kapsam, kısıtlar ve varsayımlar
@@ -18,7 +18,7 @@ Uygulama, YDS ve YÖKDİL adayları için bir akademik kelime ve okuma uygulamas
 
 **Kapsamda:** seviye belirleme testi, günlük çalışma planı, dört bölüm (YÖKDİL Sağlık, Fen, Sosyal ve genel YDS), okuma paragrafları, okuduğunu anlama soruları, kalıp ve örneklerle kelime kartı, aralıklı tekrar, alıştırma soruları, favori ve zor kelime listeleri, telaffuz, fotoğraftan kelime ekleme, çevrimdışı çalışma, sınav geri sayımı, widget, hatırlatma bildirimi, ilerleme ve istatistik, iCloud eşitleme, satın alım ve geri yükleme, hata bildirimi.
 
-**Kapsam dışında:** deneme sınavı, ÖSYM soruları, gramer dersleri, kullanıcı hesabı ve kendi sunucumuz, yapay zekâ sohbeti, çok oyunculu mod, reklam, Android sürümü.
+**Kapsam dışında:** ÖSYM soruları (çıkmış soru), gramer dersleri, kullanıcı hesabı ve kendi sunucumuz, yapay zekâ sohbeti, çok oyunculu mod, reklam, Android sürümü.
 
 | Kısıt | Etkisi |
 | --- | --- |
@@ -72,6 +72,7 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | FR-22 | Edat ve kalıp boşluğu (sonradan eklendi) | Tek edatlı, en az iki kelimeli ve edatı doğrudan kelimeden sonra gelen kalıplar. İçerikte aynı kelime başka bir edatla da geçiyorsa ya da kelime elle tutulan dışlama listesindeyse kalıp sorulmaz. "of" soruları bir oturumun en çok üçte biri. Kalıbın Türkçesi ipucu olarak gösterilir; ayardan kapatılabilir. |
 | FR-24 | Yanlışlarım (sonradan eklendi) | Yanlış yanıtlanan anlama, alıştırma, çeviri, bağlaç ve edat soruları Kelimeler sekmesindeki “Yanlış” listesine girer ve oradan yeniden çalışılır. Üst üste iki doğru yanıtta listeden çıkar. iCloud ile eşitlenir. |
 | FR-36 | Puan isteği (sonradan eklendi) | Günlük plan tamamlandığında, seri en az 3 günse Apple’ın puan penceresi istenir. Aynı sürümde bir kez ve iki istek arasında en az 120 gün; Apple ayrıca yılda en çok üç kez gösterir. Ayarlar’da “Uygulamayı puanla” satırı App Store yorum sayfasını açar. |
+| FR-37 | Deneme sınavı (sonradan eklendi) | Her bölüm için özgün sorulardan oluşan, gerçek sınav biçiminde deneme: 80 soru, 180 dakika. YDS ve YÖKDİL soru türü dağılımları ayrı. Süre yalnız ekran açıkken işler; yarıda bırakılan deneme kaldığı yerden sürer. Soru ızgarası, işaretleme, boş sayısını söyleyen bitirme onayı. Sonuçta doğru/yanlış/boş, 1,25 puanlık puan karşılığı (gerçek puan tahmini değildir), türlere göre döküm ve soru soru inceleme. Yanlışlar Yanlış listesine girer. |
 | FR-34 | Kilitli içeriği gösterme (sonradan eklendi) | Bugün ekranındaki Paragraflar listesinde kilitli paragraflar başlık, hedef kelime sayısı ve kilit simgesiyle görünür. Dokununca ilk iki cümle ve paketler gösterilir. Paketler ekranında bölümün içerik sayıları yazar. |
 
 ## Veri modeli

@@ -187,7 +187,7 @@ struct AboutView: View {
     var body: some View {
         List {
             Section {
-                Text("YDS ve YÖKDİL adayları için akademik kelime ve okuma uygulaması. Uygulama sınav puanı vaat etmez, ÖSYM sorusu içermez ve deneme sınavı sunmaz; bütün metin ve sorular özgün olarak yazılmıştır.")
+                Text("YDS ve YÖKDİL adayları için akademik kelime ve okuma uygulaması. Uygulama sınav puanı vaat etmez ve ÖSYM sorusu içermez; denemeler dahil bütün metin ve sorular özgün olarak yazılmıştır.")
             }
             Section("Kaynaklar") {
                 Text("Kelime seçimi, Creative Commons Attribution-ShareAlike 4.0 lisanslı New General Service List (NGSL) ve New Academic Word List (NAWL) listelerine ve alan terimlerine dayanır. NGSL ve NAWL: Browne, C., Culligan, B. ve Phillips, J.")
