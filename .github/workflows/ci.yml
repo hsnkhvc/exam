@@ -56,6 +56,7 @@ jobs:
           xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime \
             -destination "id=$IPHONE" -destination "id=$IPAD" \
             -derivedDataPath build -resultBundlePath UITests.xcresult \
+            -skip-testing:AkademikKelimeUITests/StoreScreenshotTests \
             CODE_SIGNING_ALLOWED=NO test | tee uitest.log | grep -iE "error:|test case|TEST (SUCCEEDED|FAILED)|Kelime paneli" || true
           grep -q "TEST SUCCEEDED" uitest.log
       - name: Ekran görüntülerini çıkar

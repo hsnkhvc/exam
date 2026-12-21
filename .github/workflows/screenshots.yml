@@ -1,0 +1,66 @@
+name: Mağaza ekran görüntüleri
+
+# Commit mesajında [screenshots] geçince ya da elle: iPhone 6.9" ve iPad 13" simülatöründe
+# StoreScreenshotTests çalışır; tam çözünürlüklü PNG'ler artefakt olarak yüklenir ve
+# günlüğe parça parça base64 basılır ("===STORE ad parça/toplam===").
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  shots:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[screenshots]')
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | sort -V | tail -1)"
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: Ekran görüntüleri
+        run: |
+          set -o pipefail
+          mkdir -p store
+          for NAME in "iPhone 16 Pro Max" "iPad Pro 13-inch (M4)"; do
+            UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; n=sys.argv[1]; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k,v in sorted(d.items(), reverse=True) if 'iOS' in k for x in v if x['name']==n))" "$NAME")
+            xcrun simctl boot "$UDID" || true
+            xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl status_bar "$UDID" override --time "09:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
+              --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100 || true
+            TAG=$( [[ "$NAME" == iPhone* ]] && echo iphone || echo ipad )
+            rm -rf "R-$TAG.xcresult"
+            xcodebuild -project AkademikKelime.xcodeproj -scheme AkademikKelime -destination "id=$UDID" \
+              -derivedDataPath build -resultBundlePath "R-$TAG.xcresult" \
+              -only-testing:AkademikKelimeUITests/StoreScreenshotTests CODE_SIGNING_ALLOWED=NO test \
+              | grep -iE "error:|test case|TEST (SUCCEEDED|FAILED)" || true
+            mkdir -p "att-$TAG"
+            xcrun xcresulttool export attachments --path "R-$TAG.xcresult" --output-path "att-$TAG"
+            python3 - "$TAG" <<'PY'
+          import json, pathlib, shutil, sys
+          tag = sys.argv[1]
+          folder = pathlib.Path(f"att-{tag}")
+          for test in json.loads((folder / "manifest.json").read_text()):
+              for att in test.get("attachments", []):
+                  name = att.get("suggestedHumanReadableName", "")
+                  if name.startswith("store-"):
+                      stem = name.split("_")[0]
+                      shutil.copy(folder / att["exportedFileName"], f"store/{tag}-{stem[6:]}.png")
+          PY
+          done
+          ls -la store
+      - uses: actions/upload-artifact@v4
+        with:
+          name: store-screenshots
+          path: store
+      - name: Günlüğe yaz
+        run: |
+          python3 - <<'PY'
+          import base64, pathlib
+          for f in sorted(pathlib.Path("store").glob("*.png")):
+              data = base64.b64encode(f.read_bytes()).decode()
+              parts = [data[i:i + 60000] for i in range(0, len(data), 60000)]
+              for n, part in enumerate(parts, 1):
+                  print(f"===STORE {f.stem} {n}/{len(parts)}===")
+                  print(part)
+          PY
