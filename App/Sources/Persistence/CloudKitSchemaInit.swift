@@ -33,7 +33,8 @@ enum CloudKitSchemaInit {
                 }
                 return "Tamam: iCloud şeması Development ortamında oluşturuldu. Şimdi CloudKit Console'dan Deploy Schema Changes yapabilirsiniz."
             } catch {
-                return "Hata: \(error.localizedDescription)"
+                let ns = error as NSError
+                return "Hata: \(ns.localizedDescription) [\(ns.domain) \(ns.code)] \(ns.userInfo)"
             }
         }.value
     }
@@ -41,14 +42,16 @@ enum CloudKitSchemaInit {
 
 struct CloudKitSchemaInitModifier: ViewModifier {
     @State private var message: String?
+    @State private var showAlert = false
 
     func body(content: Content) -> some View {
         content
             .task {
                 guard message == nil else { return }
                 message = await CloudKitSchemaInit.run()
+                showAlert = true
             }
-            .alert("iCloud şeması", isPresented: Binding(get: { message != nil }, set: { if !$0 { message = "" } })) {
+            .alert("iCloud şeması", isPresented: $showAlert) {
                 Button("Tamam") {}
             } message: {
                 Text(message ?? "")
