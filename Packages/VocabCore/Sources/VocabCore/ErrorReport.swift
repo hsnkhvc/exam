@@ -2,7 +2,7 @@ import Foundation
 
 /// "Hata bildir" e-posta taslağı (FR-19).
 public enum ErrorReport {
-    public static let recipient = "destek@example.com"
+    public static let recipient = "khvchsn@gmail.com"
 
     public enum Kind: String, Sendable {
         case word = "Kelime"
