@@ -1,0 +1,1208 @@
+{
+ "id": "sosyal-1",
+ "section": "sosyal",
+ "order": 1,
+ "title": "Deneme 1",
+ "minutes": 180,
+ "free": true,
+ "version": "2026.12.22",
+ "groups": [
+  {
+   "kind": "kelime",
+   "questions": [
+    {
+     "id": "sosyal-1-q01",
+     "number": 1,
+     "prompt": "The government's decision to raise taxes was widely ---- by opposition parties, who argued that it would hurt low-income families.",
+     "options": [
+      "welcomed",
+      "rewarded",
+      "imitated",
+      "criticised",
+      "postponed"
+     ],
+     "answer": 3,
+     "explanation": "criticise: eleştirmek. Muhalefetin karara itiraz gerekçesi verilmiş."
+    },
+    {
+     "id": "sosyal-1-q02",
+     "number": 2,
+     "prompt": "Children who grow up in bilingual homes often switch between languages ----, choosing whichever suits the situation.",
+     "options": [
+      "spontaneously",
+      "illegally",
+      "permanently",
+      "rarely",
+      "reluctantly"
+     ],
+     "answer": 0,
+     "explanation": "spontaneously: kendiliğinden. Duruma göre dilden dile doğal biçimde geçerler."
+    },
+    {
+     "id": "sosyal-1-q03",
+     "number": 3,
+     "prompt": "Historians ---- the fall of the empire to a combination of economic decline, military defeat and political corruption.",
+     "options": [
+      "devote",
+      "conform",
+      "contribute",
+      "attribute",
+      "distribute"
+     ],
+     "answer": 3,
+     "explanation": "attribute something to: bir şeyi -e bağlamak, -e yormak."
+    },
+    {
+     "id": "sosyal-1-q04",
+     "number": 4,
+     "prompt": "Unemployment remains ---- high in the region, despite several government programmes designed to create jobs.",
+     "options": [
+      "stubbornly",
+      "politely",
+      "scarcely",
+      "generously",
+      "accidentally"
+     ],
+     "answer": 0,
+     "explanation": "stubbornly high: inatla yüksek. Programlara karşın düşmemesi bu anlamı veriyor."
+    },
+    {
+     "id": "sosyal-1-q05",
+     "number": 5,
+     "prompt": "The survey was designed to be ----, so participants were not asked to give their names or addresses.",
+     "options": [
+      "biased",
+      "repetitive",
+      "anonymous",
+      "compulsory",
+      "expensive"
+     ],
+     "answer": 2,
+     "explanation": "anonymous: adsız. Ad ve adres sorulmaması anketin anonim olmasının sonucu."
+    },
+    {
+     "id": "sosyal-1-q06",
+     "number": 6,
+     "prompt": "Rapid urbanisation has ---- traditional family structures, as young people leave villages to look for work in cities.",
+     "options": [
+      "inherited",
+      "celebrated",
+      "predicted",
+      "reinforced",
+      "undermined"
+     ],
+     "answer": 4,
+     "explanation": "undermine: zayıflatmak, sarsmak. Gençlerin köyden ayrılması geleneksel aile yapısını zayıflatır."
+    }
+   ]
+  },
+  {
+   "kind": "dilbilgisi",
+   "questions": [
+    {
+     "id": "sosyal-1-q07",
+     "number": 7,
+     "prompt": "Since the 1980s, the proportion of women in higher education ---- dramatically in most developed countries.",
+     "options": [
+      "had increased",
+      "was increasing",
+      "increased",
+      "has increased",
+      "is increasing"
+     ],
+     "answer": 3,
+     "explanation": "“Since the 1980s” bugüne uzanan bir süreç bildirir: present perfect."
+    },
+    {
+     "id": "sosyal-1-q08",
+     "number": 8,
+     "prompt": "By the time the reforms ----, the economic crisis ---- serious damage to the banking system.",
+     "options": [
+      "are introduced / has caused",
+      "have been introduced / was causing",
+      "had introduced / caused",
+      "introduced / would cause",
+      "were introduced / had already caused"
+     ],
+     "answer": 4,
+     "explanation": "Reformlar getirilir (edilgen, geçmiş); ondan önce tamamlanan zarar: past perfect."
+    },
+    {
+     "id": "sosyal-1-q09",
+     "number": 9,
+     "prompt": "If more people ---- in local elections, councils ---- more attention to residents' concerns.",
+     "options": [
+      "had voted / will pay",
+      "have voted / pay",
+      "would vote / paid",
+      "voted / would pay",
+      "vote / would have paid"
+     ],
+     "answer": 3,
+     "explanation": "Şimdiki zamana dair varsayım (ikinci tip): if + past, would + V1."
+    },
+    {
+     "id": "sosyal-1-q10",
+     "number": 10,
+     "prompt": "The museum's collection consists ---- more than 10,000 objects, many of which date back ---- the Roman period.",
+     "options": [
+      "on / by",
+      "with / at",
+      "of / to",
+      "from / for",
+      "in / from"
+     ],
+     "answer": 2,
+     "explanation": "consist of: -den oluşmak; date back to: -e dayanmak."
+    },
+    {
+     "id": "sosyal-1-q11",
+     "number": 11,
+     "prompt": "Many economists argue that globalisation has benefited consumers; ----, it has also increased inequality within many countries.",
+     "options": [
+      "similarly",
+      "however",
+      "therefore",
+      "for example",
+      "in other words"
+     ],
+     "answer": 1,
+     "explanation": "Tüketiciye yarar ile eşitsizlik artışı karşıtlık kurar: however."
+    },
+    {
+     "id": "sosyal-1-q12",
+     "number": 12,
+     "prompt": "---- the population continues to age, governments will face growing pressure on pension systems.",
+     "options": [
+      "As",
+      "So that",
+      "Although",
+      "Unless",
+      "Whereas"
+     ],
+     "answer": 0,
+     "explanation": "“As” burada “-dıkça” anlamında: nüfus yaşlandıkça baskı artacak."
+    },
+    {
+     "id": "sosyal-1-q13",
+     "number": 13,
+     "prompt": "The researcher ---- interviewed more than 200 migrants found that most of them sent money home every month.",
+     "options": [
+      "who",
+      "whom",
+      "which",
+      "where",
+      "whose"
+     ],
+     "answer": 0,
+     "explanation": "Kişiyi niteleyen ve yan cümlede özne olan ilgi zamiri: who."
+    },
+    {
+     "id": "sosyal-1-q14",
+     "number": 14,
+     "prompt": "Students are more likely to remember information if they are asked ---- it in their own words rather than simply ---- it.",
+     "options": [
+      "explained / reads",
+      "to explain / reading",
+      "explaining / to read",
+      "to explaining / to read",
+      "explain / read"
+     ],
+     "answer": 1,
+     "explanation": "be asked to do: -mesi istenmek; “rather than” sonrasında burada ulaç (reading) kullanılmış."
+    },
+    {
+     "id": "sosyal-1-q15",
+     "number": 15,
+     "prompt": "The ancient city ---- by an earthquake in the fourth century and was never rebuilt.",
+     "options": [
+      "was destroyed",
+      "is destroyed",
+      "has been destroyed",
+      "destroyed",
+      "had destroyed"
+     ],
+     "answer": 0,
+     "explanation": "Şehir yıkılır (edilgen) ve geçmişte belirli bir zamanda: was destroyed."
+    },
+    {
+     "id": "sosyal-1-q16",
+     "number": 16,
+     "prompt": "Few people realise how much their decisions ---- by social pressure.",
+     "options": [
+      "influence",
+      "are influenced",
+      "are influencing",
+      "to be influenced",
+      "have influenced"
+     ],
+     "answer": 1,
+     "explanation": "“by social pressure” edilgen yapı ister: kararlar etkilenir."
+    },
+    {
+     "id": "sosyal-1-q17",
+     "number": 17,
+     "prompt": "The new policy is not ---- effective ---- its supporters claimed it would be.",
+     "options": [
+      "more / than",
+      "so / that",
+      "as / as",
+      "too / to",
+      "such / as"
+     ],
+     "answer": 2,
+     "explanation": "not as … as: … kadar … değil."
+    },
+    {
+     "id": "sosyal-1-q18",
+     "number": 18,
+     "prompt": "---- having a degree, he could not find a job in his field for several years.",
+     "options": [
+      "Since",
+      "Because",
+      "Despite",
+      "Due to",
+      "Although"
+     ],
+     "answer": 2,
+     "explanation": "Ulaçla (having) kullanılabilen karşıtlık edatı: Despite. “Although” ardından tam cümle ister."
+    },
+    {
+     "id": "sosyal-1-q19",
+     "number": 19,
+     "prompt": "It is essential that every citizen ---- equal access to education, regardless of their family's income.",
+     "options": [
+      "will have",
+      "has had",
+      "have",
+      "had",
+      "having"
+     ],
+     "answer": 2,
+     "explanation": "“It is essential that …” yapısından sonra yalın fiil (subjunctive): have."
+    },
+    {
+     "id": "sosyal-1-q20",
+     "number": 20,
+     "prompt": "The study examined ---- social media use affects teenagers' self-esteem.",
+     "options": [
+      "how",
+      "whose",
+      "which",
+      "whom",
+      "what"
+     ],
+     "answer": 0,
+     "explanation": "Etkinin biçimi soruluyor: how (nasıl)."
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "sosyal-1-q21",
+     "number": 21,
+     "prompt": "",
+     "options": [
+      "had been leaving",
+      "leaves",
+      "is leaving",
+      "left",
+      "will leave"
+     ],
+     "answer": 3,
+     "explanation": "Geçmişte anlatılan olay; “as soon as” + simple past: left."
+    },
+    {
+     "id": "sosyal-1-q22",
+     "number": 22,
+     "prompt": "",
+     "options": [
+      "wait",
+      "had waited",
+      "will wait",
+      "are waiting",
+      "have waited"
+     ],
+     "answer": 1,
+     "explanation": "Yıllar sonraki bulgudan önce olan bekleme: had waited."
+    },
+    {
+     "id": "sosyal-1-q23",
+     "number": 23,
+     "prompt": "",
+     "options": [
+      "For instance",
+      "However",
+      "Likewise",
+      "As a result",
+      "Therefore"
+     ],
+     "answer": 1,
+     "explanation": "Yeni araştırmalar önceki yorumu sorguluyor: karşıtlık, However."
+    },
+    {
+     "id": "sosyal-1-q24",
+     "number": 24,
+     "prompt": "",
+     "options": [
+      "has taken",
+      "took",
+      "takes",
+      "is taking",
+      "was taken"
+     ],
+     "answer": 4,
+     "explanation": "take into account edilgen: aile geçmişi hesaba katıldığında, was taken."
+    },
+    {
+     "id": "sosyal-1-q25",
+     "number": 25,
+     "prompt": "",
+     "options": [
+      "when",
+      "which",
+      "what",
+      "whose",
+      "where"
+     ],
+     "answer": 4,
+     "explanation": "Yeri (evleri) niteleyen ilgi zamiri: where."
+    }
+   ],
+   "passage": "In a famous series of experiments in the 1960s, the psychologist Walter Mischel offered young children a choice: they could eat one marshmallow immediately, or wait alone in a room for about fifteen minutes and receive two. Some children ate the sweet as soon as the researcher (21) ---- the room, while others managed to wait by covering their eyes or singing to themselves. Years later, Mischel found that the children who (22) ---- longer tended to achieve higher test scores and better outcomes as adults. The study was widely interpreted as evidence that self-control is a key to success. (23) ----, more recent research has challenged this conclusion. When larger and more diverse groups of children were studied, the link became much weaker once family background (24) ---- into account. Children from poorer homes, (25) ---- promises are not always kept, may sensibly choose to eat the marshmallow while they can."
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "sosyal-1-q26",
+     "number": 26,
+     "prompt": "",
+     "options": [
+      "worked",
+      "have worked",
+      "works",
+      "working",
+      "to have worked"
+     ],
+     "answer": 3,
+     "explanation": "Kısaltılmış zarf cümlesi: yalnızca istedikleri zaman çalışarak, working."
+    },
+    {
+     "id": "sosyal-1-q27",
+     "number": 27,
+     "prompt": "",
+     "options": [
+      "alongside",
+      "except",
+      "instead",
+      "throughout",
+      "despite"
+     ],
+     "answer": 0,
+     "explanation": "alongside: -in yanı sıra; asıl işlerinin yanında ek gelir."
+    },
+    {
+     "id": "sosyal-1-q28",
+     "number": 28,
+     "prompt": "",
+     "options": [
+      "what",
+      "which",
+      "it",
+      "that",
+      "who"
+     ],
+     "answer": 1,
+     "explanation": "Önceki cümlenin tamamını niteleyen “, which means”."
+    },
+    {
+     "id": "sosyal-1-q29",
+     "number": 29,
+     "prompt": "",
+     "options": [
+      "has",
+      "are",
+      "were",
+      "have",
+      "had been"
+     ],
+     "answer": 3,
+     "explanation": "Çoğul özne (courts) ve bugüne etkisi süren karar: have ruled."
+    },
+    {
+     "id": "sosyal-1-q30",
+     "number": 30,
+     "prompt": "",
+     "options": [
+      "without",
+      "unless",
+      "beyond",
+      "against",
+      "despite"
+     ],
+     "answer": 0,
+     "explanation": "Esnekliği yok etmeden korumak: without + ulaç."
+    }
+   ],
+   "passage": "Over the past decade, the so-called gig economy has transformed the way millions of people work. Through smartphone apps, workers can find short-term jobs such as delivering food or driving passengers, (26) ---- only when they choose. Supporters argue that this flexibility is especially valuable for students, parents and people who want to earn extra income (27) ---- their main job. Critics, however, point out that gig workers are usually classified as self-employed, (28) ---- means they often have no right to a minimum wage, sick pay or holidays. In several countries, courts (29) ---- ruled that some platform workers should be treated as employees. Governments are now trying to find a balance that protects workers (30) ---- destroying the flexibility that attracts them to this kind of work."
+  },
+  {
+   "kind": "cumle-tamamlama",
+   "questions": [
+    {
+     "id": "sosyal-1-q31",
+     "number": 31,
+     "prompt": "Although the country's economy has grown rapidly over the past decade, ----.",
+     "options": [
+      "the government has invested heavily in infrastructure",
+      "the gap between rich and poor has continued to widen",
+      "foreign investment has increased significantly",
+      "many new jobs have been created in the service sector",
+      "its exports have doubled since 2015"
+     ],
+     "answer": 1,
+     "explanation": "“Although” karşıtlık ister: büyümeye karşın gelir uçurumu açıldı."
+    },
+    {
+     "id": "sosyal-1-q32",
+     "number": 32,
+     "prompt": "If the voting age were lowered to sixteen, ----.",
+     "options": [
+      "the law has been changed in several countries",
+      "young people might take a greater interest in politics",
+      "many teenagers will have joined political parties",
+      "turnout had risen in the last election",
+      "they would have voted for different parties"
+     ],
+     "answer": 1,
+     "explanation": "İkinci tip koşul: if + were, ana cümlede might/would + V1."
+    },
+    {
+     "id": "sosyal-1-q33",
+     "number": 33,
+     "prompt": "----, the ancient Egyptians were able to build enormous pyramids with remarkable precision.",
+     "options": [
+      "Because they had access to powerful engines",
+      "Although they had no modern machinery",
+      "Unless they had used thousands of workers",
+      "As soon as the Nile flooded each year",
+      "If they had known about iron tools"
+     ],
+     "answer": 1,
+     "explanation": "Modern makine olmamasına karşın büyük başarı: karşıtlık."
+    },
+    {
+     "id": "sosyal-1-q34",
+     "number": 34,
+     "prompt": "The longer people remain unemployed, ----.",
+     "options": [
+      "the economy had grown more slowly",
+      "it is important to update one's CV regularly",
+      "the harder it becomes for them to find a new job",
+      "which is why governments offer training programmes",
+      "so that they can spend more time with their families"
+     ],
+     "answer": 2,
+     "explanation": "“The longer …, the harder …” yapısı; zaman uyumu yalnızca bu şıkta var."
+    },
+    {
+     "id": "sosyal-1-q35",
+     "number": 35,
+     "prompt": "Many people move to big cities in search of better jobs, ----.",
+     "options": [
+      "so that cities would become less crowded",
+      "as if the countryside offered higher wages",
+      "although there are more opportunities in cities",
+      "which puts pressure on housing and public services",
+      "unless rural areas had been developed"
+     ],
+     "answer": 3,
+     "explanation": "Göçün sonucu: konut ve kamu hizmetleri üzerindeki baskı."
+    },
+    {
+     "id": "sosyal-1-q36",
+     "number": 36,
+     "prompt": "Unless schools teach children how to evaluate information online, ----.",
+     "options": [
+      "teachers have used computers for decades",
+      "the internet was invented in the 1960s",
+      "they would have chosen different subjects",
+      "they had been reading fewer books",
+      "they will remain vulnerable to misinformation"
+     ],
+     "answer": 4,
+     "explanation": "“Unless” + geniş zaman, ana cümlede gelecek zaman: will remain."
+    },
+    {
+     "id": "sosyal-1-q37",
+     "number": 37,
+     "prompt": "Just as the printing press changed how knowledge spread in the fifteenth century, ----.",
+     "options": [
+      "Gutenberg is known as the father of printing",
+      "the internet has transformed access to information today",
+      "libraries were built in most European cities",
+      "many people still prefer printed newspapers",
+      "books were very expensive before it was invented"
+     ],
+     "answer": 1,
+     "explanation": "“Just as” benzetme kurar: matbaa gibi internet de bilgiye erişimi dönüştürdü."
+    },
+    {
+     "id": "sosyal-1-q38",
+     "number": 38,
+     "prompt": "----, she decided to study sociology at university.",
+     "options": [
+      "Because she wanted to understand why societies change over time",
+      "So that her parents would have been disappointed",
+      "If she had failed her final exams",
+      "Unless she is accepted by a good university",
+      "Although she had always been interested in social issues"
+     ],
+     "answer": 0,
+     "explanation": "Kararın nedeni: toplumların neden değiştiğini anlamak istemesi."
+    },
+    {
+     "id": "sosyal-1-q39",
+     "number": 39,
+     "prompt": "While some historians see the treaty as a turning point, ----.",
+     "options": [
+      "many documents from that period have been lost",
+      "it is still studied in schools today",
+      "others argue that its effects have been greatly exaggerated",
+      "it was signed by twelve countries in 1648",
+      "the war had lasted for thirty years"
+     ],
+     "answer": 2,
+     "explanation": "“While” burada karşıtlık bildirir: bazı tarihçiler … iken başkaları …"
+    },
+    {
+     "id": "sosyal-1-q40",
+     "number": 40,
+     "prompt": "Children are more likely to read for pleasure ----.",
+     "options": [
+      "if they grow up in homes where books are easily available",
+      "which made libraries less popular",
+      "unless they have access to books",
+      "even though they had never learned to read",
+      "so that their parents had bought fewer books"
+     ],
+     "answer": 0,
+     "explanation": "Olasılığı artıran koşul: kitaplara kolay ulaşılabilen bir evde büyümek."
+    },
+    {
+     "id": "sosyal-1-q41",
+     "number": 41,
+     "prompt": "It was not until women gained the right to vote ----.",
+     "options": [
+      "so women have held most political offices",
+      "when the First World War ended in 1918",
+      "because they had been excluded from politics",
+      "that governments began to pay serious attention to issues such as childcare",
+      "which happened at different times in different countries"
+     ],
+     "answer": 3,
+     "explanation": "“It was not until … that …” kalıbı."
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-en-tr",
+   "questions": [
+    {
+     "id": "sosyal-1-q42",
+     "number": 42,
+     "prompt": "Although the minimum wage has risen in recent years, it has not kept pace with the cost of housing in most large cities.",
+     "options": [
+      "Asgari ücret son yıllarda arttığı için çoğu büyük şehirde konut maliyetlerini karşılamaya yetmektedir.",
+      "Asgari ücretin konut maliyetlerine ayak uydurması için büyük şehirlerde artırılması gerekmektedir.",
+      "Asgari ücret son yıllarda artmış olsa da çoğu büyük şehirde konut maliyetlerine ayak uyduramamıştır.",
+      "Çoğu büyük şehirde konut maliyetleri son yıllarda asgari ücretten daha yavaş artmıştır.",
+      "Asgari ücret son yıllarda değişmediği için konut maliyetleri çoğu büyük şehirde düşmüştür."
+     ],
+     "answer": 2,
+     "explanation": "“Although … has risen” (artmış olsa da) ve “has not kept pace with” (ayak uyduramamıştır)."
+    },
+    {
+     "id": "sosyal-1-q43",
+     "number": 43,
+     "prompt": "The more educated a population becomes, the less likely it is to accept political decisions without question.",
+     "options": [
+      "Bir toplum siyasi kararları sorguladıkça eğitim düzeyi yükselir.",
+      "Siyasi kararları sorgulamadan kabul eden toplumlar daha az eğitime ihtiyaç duyar.",
+      "Eğitimli toplumlar, siyasi kararları sorgulamadan kabul etmeye daha yatkındır.",
+      "Eğitim düzeyi yüksek toplumlarda siyasi kararlar her zaman sorgulanmadan kabul edilir.",
+      "Bir toplumun eğitim düzeyi yükseldikçe siyasi kararları sorgulamadan kabul etme olasılığı azalır."
+     ],
+     "answer": 4,
+     "explanation": "“The more …, the less likely …” = … yükseldikçe … olasılığı azalır."
+    },
+    {
+     "id": "sosyal-1-q44",
+     "number": 44,
+     "prompt": "Many historians now believe that the plague, rather than war, was the main cause of the population decline in fourteenth-century Europe.",
+     "options": [
+      "Pek çok tarihçi eskiden nüfus düşüşünü vebaya bağlıyordu, ancak bugün savaşın temel neden olduğuna inanıyor.",
+      "Tarihçilere göre on dördüncü yüzyıl Avrupa'sında vebaya yol açan temel etken savaştı.",
+      "On dördüncü yüzyıl Avrupa'sında savaşlar nüfusu artırmış, veba ise yalnızca bazı bölgeleri etkilemiştir.",
+      "Pek çok tarihçi bugün on dördüncü yüzyıl Avrupa'sındaki nüfus düşüşünün temel nedeninin savaş değil veba olduğuna inanıyor.",
+      "Pek çok tarihçi, on dördüncü yüzyıl Avrupa'sında nüfusun hem veba hem de savaş nedeniyle eşit ölçüde azaldığını düşünüyor."
+     ],
+     "answer": 3,
+     "explanation": "“the plague, rather than war” = savaş değil veba; “now believe” = bugün inanıyor."
+    },
+    {
+     "id": "sosyal-1-q45",
+     "number": 45,
+     "prompt": "Unless urgent action is taken, the number of languages spoken in the world could fall by half by the end of the century.",
+     "options": [
+      "Acil önlem alınsa bile dünyada konuşulan dillerin yarısı yüzyılın sonunda yok olacak.",
+      "Acil önlem alındığı takdirde dünyadaki dillerin sayısı yüzyılın sonuna kadar iki katına çıkabilir.",
+      "Dünyada konuşulan dillerin sayısı geçen yüzyılda yarı yarıya azaldığı için acil önlem alınmalıdır.",
+      "Yüzyılın sonuna kadar dillerin yarısının korunması için alınan acil önlemler yetersiz kaldı.",
+      "Acil önlem alınmazsa dünyada konuşulan dillerin sayısı yüzyılın sonuna kadar yarı yarıya azalabilir."
+     ],
+     "answer": 4,
+     "explanation": "“Unless” = -mazsa; “could fall by half” = yarı yarıya azalabilir."
+    },
+    {
+     "id": "sosyal-1-q46",
+     "number": 46,
+     "prompt": "Researchers found that people who volunteer regularly report higher levels of life satisfaction than those who do not.",
+     "options": [
+      "Araştırmacılara göre gönüllü çalışmak, kişilerin yaşam doyumunu kesinlikle artırır.",
+      "Araştırmacılar, düzenli olarak gönüllü çalışan kişilerin çalışmayanlara göre daha yüksek yaşam doyumu bildirdiğini buldu.",
+      "Araştırmacılar, yaşam doyumu yüksek olan kişilerin gönüllü çalışmaya daha az zaman ayırdığını buldu.",
+      "Araştırmacılar, insanları düzenli olarak gönüllü çalışmaya teşvik etmenin yollarını buldu.",
+      "Araştırmacılar, gönüllü çalışan ve çalışmayan kişilerin yaşam doyumu arasında fark bulamadı."
+     ],
+     "answer": 1,
+     "explanation": "Cümle bir karşılaştırma bildiriyor (“report higher levels … than”); kesin bir neden-sonuç (“kesinlikle artırır”) söylemiyor."
+    },
+    {
+     "id": "sosyal-1-q47",
+     "number": 47,
+     "prompt": "It was only in the twentieth century that primary education became compulsory in most countries.",
+     "options": [
+      "İlköğretimin zorunlu olması, yirminci yüzyılda pek çok ülkede tartışılmaya başlandı.",
+      "İlköğretim yirminci yüzyıldan önce de çoğu ülkede zorunluydu.",
+      "İlköğretim çoğu ülkede ancak yirminci yüzyılda zorunlu hâle geldi.",
+      "Yirminci yüzyılda ilköğretim yalnızca birkaç ülkede zorunlu hâle getirildi.",
+      "Yirminci yüzyılda çoğu ülke ilköğretimi zorunlu olmaktan çıkardı."
+     ],
+     "answer": 2,
+     "explanation": "“It was only in … that …” = ancak … -de; “in most countries” = çoğu ülkede."
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-tr-en",
+   "questions": [
+    {
+     "id": "sosyal-1-q48",
+     "number": 48,
+     "prompt": "Sosyal medya, haberlerin hızla yayılmasını sağlarken yanlış bilgilerin de aynı hızla dolaşmasına neden oluyor.",
+     "options": [
+      "Social media spreads news quickly, but it prevents false information from circulating.",
+      "Because false information spreads quickly, social media has become a less popular source of news.",
+      "News spread quickly before social media, which has caused false information to circulate.",
+      "Social media allows false information to spread more slowly than real news.",
+      "While social media allows news to spread quickly, it also causes false information to circulate just as fast."
+     ],
+     "answer": 4,
+     "explanation": "“sağlarken” = while … allows; “aynı hızla dolaşmasına neden oluyor” = causes … to circulate just as fast."
+    },
+    {
+     "id": "sosyal-1-q49",
+     "number": 49,
+     "prompt": "Ekonomik krizler genellikle en çok düşük gelirli aileleri etkiler.",
+     "options": [
+      "Low-income families are rarely affected by economic crises.",
+      "Economic crises usually affect low-income families the most.",
+      "Low-income families usually cause economic crises.",
+      "Economic crises usually affect all families equally, regardless of income.",
+      "Economic crises affect high-income families more than low-income ones."
+     ],
+     "answer": 1,
+     "explanation": "“genellikle” = usually; “en çok” = the most."
+    },
+    {
+     "id": "sosyal-1-q50",
+     "number": 50,
+     "prompt": "Göçmenlerin çoğu, yeni ülkelerinde dil öğrenmeyi uyum sürecinin en zor parçası olarak görüyor.",
+     "options": [
+      "Most migrants see learning the language as the most difficult part of adapting to their new country.",
+      "Learning the language is the first step that all migrants take in their new country.",
+      "Most migrants find it easy to learn the language of their new country.",
+      "According to most migrants, finding a job is harder than learning the language.",
+      "Few migrants consider learning the language necessary for adapting to their new country."
+     ],
+     "answer": 0,
+     "explanation": "“Göçmenlerin çoğu” = most migrants; “en zor parçası olarak görüyor” = see … as the most difficult part."
+    },
+    {
+     "id": "sosyal-1-q51",
+     "number": 51,
+     "prompt": "Arkeologlar, kentin sanıldığından çok daha önce kurulduğunu gösteren kanıtlar buldu.",
+     "options": [
+      "Archaeologists have long known exactly when the city was founded.",
+      "Archaeologists have found evidence showing that the city was founded much earlier than had been thought.",
+      "Archaeologists believed the city was very old, but no evidence has been found.",
+      "Archaeologists have found evidence that the city was founded later than expected.",
+      "The evidence found by archaeologists shows that the city was abandoned much earlier than thought."
+     ],
+     "answer": 1,
+     "explanation": "“sanıldığından çok daha önce” = much earlier than had been thought; “kurulduğunu” = was founded."
+    },
+    {
+     "id": "sosyal-1-q52",
+     "number": 52,
+     "prompt": "Uzmanlar, çocukların ekran başında geçirdiği sürenin sınırlandırılması gerektiğini düşünse de kesin bir üst sınır konusunda hemfikir değil.",
+     "options": [
+      "Although experts think that the time children spend in front of screens should be limited, they do not agree on an exact upper limit.",
+      "Since experts cannot agree on a limit, they think children's screen time should not be restricted.",
+      "Experts agree on exactly how many hours children should spend in front of screens.",
+      "Experts believe that children should spend more time in front of screens, although they disagree on how much.",
+      "Although experts disagree about screen time, they have set a strict upper limit for children."
+     ],
+     "answer": 0,
+     "explanation": "“düşünse de” = although they think; “hemfikir değil” = do not agree."
+    },
+    {
+     "id": "sosyal-1-q53",
+     "number": 53,
+     "prompt": "Kadınların iş gücüne katılımı arttıkça çocuk bakımı hizmetlerine olan talep de artmaktadır.",
+     "options": [
+      "More women would join the workforce if childcare services were free.",
+      "Women's participation in the workforce depends entirely on the cost of childcare services.",
+      "The demand for childcare services has fallen as more women have joined the workforce.",
+      "As women's participation in the workforce increases, so does the demand for childcare services.",
+      "As the demand for childcare increases, fewer women participate in the workforce."
+     ],
+     "answer": 3,
+     "explanation": "“arttıkça … de artmaktadır” = as … increases, so does …"
+    }
+   ]
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "sosyal-1-q54",
+     "number": 54,
+     "prompt": "According to the passage, supporters of UBI believe that it would ----.",
+     "options": [
+      "make welfare systems more complicated",
+      "be paid only to people who are unemployed",
+      "encourage companies to replace workers with machines",
+      "give people more freedom to change careers or care for family members",
+      "require large cuts to public services"
+     ],
+     "answer": 3,
+     "explanation": "Destekçilere göre temel gelir insanlara yeniden eğitim alma, iş kurma ya da yakınlarına bakma güvencesi verir."
+    },
+    {
+     "id": "sosyal-1-q55",
+     "number": 55,
+     "prompt": "The Finnish experiment mentioned in the passage suggests that ----.",
+     "options": [
+      "UBI should be introduced across Europe immediately",
+      "stress levels rose among those who received payments",
+      "UBI is too expensive for any country to afford",
+      "most participants stopped looking for jobs",
+      "unconditional payments did not make people less likely to work"
+     ],
+     "answer": 4,
+     "explanation": "Katılımcıların iş bulma olasılığı karşılaştırma grubundan düşük değildi."
+    },
+    {
+     "id": "sosyal-1-q56",
+     "number": 56,
+     "prompt": "Economists are cautious about the results of pilot schemes because ----.",
+     "options": [
+      "the participants did not report their stress levels honestly",
+      "they believe automation will not affect jobs",
+      "small temporary trials may not reflect the effects of a permanent national policy",
+      "the payments were too large to be realistic",
+      "the schemes were run only in Finland"
+     ],
+     "answer": 2,
+     "explanation": "Denemeler küçük, geçici ve belirli gruplarla sınırlı; bütün ülkede kalıcı uygulamanın sonucunu gösteremez."
+    }
+   ],
+   "passage": "Universal basic income (UBI) is the idea that every adult citizen should receive a regular, unconditional payment from the government, regardless of whether they work. Supporters argue that it would reduce poverty, simplify complex welfare systems and give people the security to retrain, start businesses or care for relatives. Some also see it as a response to automation, which they fear could eliminate millions of jobs in the coming decades. Critics raise two main objections. The first is cost: paying a meaningful amount to every adult would require either much higher taxes or cuts to other public services. The second is the concern that people might stop working if they received money without conditions. Evidence from pilot schemes has so far offered little support for this second fear. In Finland, for example, an experiment in 2017 and 2018 gave 2,000 unemployed people a monthly payment with no conditions attached. Participants were no less likely to find work than a comparison group, and they reported lower stress and greater trust in institutions. However, because such trials are small, temporary and limited to particular groups, economists caution that they cannot show what would happen if an entire country adopted the policy permanently."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "sosyal-1-q57",
+     "number": 57,
+     "prompt": "According to the passage, the actors in Asch's experiments were told to ----.",
+     "options": [
+      "write their answers privately",
+      "interview the participants afterwards",
+      "choose the line they personally believed was correct",
+      "disagree with each other",
+      "give the same incorrect answer"
+     ],
+     "answer": 4,
+     "explanation": "Oyuncular aynı yanlış yanıtı vermekle görevlendirilmişti."
+    },
+    {
+     "id": "sosyal-1-q58",
+     "number": 58,
+     "prompt": "Which of the following reduced conformity in the later experiments?",
+     "options": [
+      "Making the lines more difficult to compare",
+      "Telling participants that the others were actors",
+      "Asking participants to answer aloud",
+      "Increasing the number of actors in the group",
+      "The presence of a single person who gave the right answer"
+     ],
+     "answer": 4,
+     "explanation": "Gruptan tek bir kişinin doğru yanıt vermesi uyumu keskin biçimde düşürdü."
+    },
+    {
+     "id": "sosyal-1-q59",
+     "number": 59,
+     "prompt": "The final sentence suggests that conformity ----.",
+     "options": [
+      "is caused by poor eyesight",
+      "is influenced by culture and may change over time",
+      "is the same in every society",
+      "cannot be studied scientifically",
+      "was first discovered in the 1950s"
+     ],
+     "answer": 1,
+     "explanation": "Uyum düzeyi kültüre ve döneme göre değişiyor; toplumsal normlarla şekilleniyor."
+    }
+   ],
+   "passage": "In the early 1950s, the psychologist Solomon Asch carried out a series of experiments on conformity, the tendency to adjust one's behaviour to match that of a group. Participants were shown a line and asked which of three other lines was the same length. The answer was obvious, but each participant was placed in a group with several actors who had been instructed to give the same wrong answer. Remarkably, about a third of the responses given by real participants agreed with the incorrect majority, and around three quarters of participants conformed at least once. When interviewed afterwards, some said they had doubted their own eyesight, while others admitted that they had known the answer was wrong but had not wanted to stand out. Later variations revealed important limits to this effect. When just one other person in the group gave the correct answer, conformity dropped sharply. It also fell when participants could write their answers privately rather than say them aloud. Researchers have since found that levels of conformity vary across cultures and historical periods, which suggests that the pressure to agree with others is shaped by social norms rather than being a fixed feature of human nature."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "sosyal-1-q60",
+     "number": 60,
+     "prompt": "According to the passage, coffee was first popular among ----.",
+     "options": [
+      "government officials in Cairo",
+      "scientists in Venice",
+      "merchants in London",
+      "storytellers in Istanbul",
+      "religious groups in Yemen who needed to stay awake"
+     ],
+     "answer": 4,
+     "explanation": "Kahveyi ilk yaygın biçimde Yemen'de gece ibadetinde uyanık kalmak isteyen Sufiler içti."
+    },
+    {
+     "id": "sosyal-1-q61",
+     "number": 61,
+     "prompt": "Authorities were sometimes suspicious of coffeehouses because ----.",
+     "options": [
+      "most customers came from foreign countries",
+      "they were too expensive for ordinary people",
+      "they did not collect enough taxes from them",
+      "coffee was believed to be harmful to health",
+      "they feared these places could encourage political criticism"
+     ],
+     "answer": 4,
+     "explanation": "Yönetim, kahvehanelerin siyasi eleştiri merkezine dönüşmesinden korkuyordu."
+    },
+    {
+     "id": "sosyal-1-q62",
+     "number": 62,
+     "prompt": "The example of Lloyd's of London is given to show that ----.",
+     "options": [
+      "London coffeehouses were open only to shipowners",
+      "insurance was invented in Istanbul",
+      "coffeehouses were closed by the authorities",
+      "some coffeehouses grew into important commercial institutions",
+      "coffee was more expensive in London than in Paris"
+     ],
+     "answer": 3,
+     "explanation": "“Some of them developed into important institutions” cümlesinin örneği."
+    }
+   ],
+   "passage": "Coffee was first drunk widely in Yemen in the fifteenth century, where Sufi mystics used it to stay awake during night-time prayers. From there it spread to Mecca, Cairo and, by the mid-sixteenth century, Istanbul, where the first coffeehouses opened in the 1550s. These establishments quickly became important social spaces. Men of different backgrounds gathered in them to talk, play games, listen to storytellers and discuss the news. Precisely because they encouraged conversation, coffeehouses were sometimes viewed with suspicion by the authorities, who feared they could become centres of political criticism, and on several occasions they were temporarily closed. Coffee reached Europe in the seventeenth century, and coffeehouses soon appeared in Venice, London and Paris. In London, they became known as penny universities, because for the price of a cup anyone could join discussions on politics, science and trade. Some of them developed into important institutions: the famous insurance market Lloyd's of London, for example, began as a coffeehouse where merchants and shipowners met to exchange information. Historians have argued that, by bringing people together to debate public affairs, coffeehouses played a part in the development of modern public opinion."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "sosyal-1-q63",
+     "number": 63,
+     "prompt": "According to the passage, immigrants who arrive as adults ----.",
+     "options": [
+      "usually speak without an accent after many years",
+      "learn grammar more slowly than children in the early stages",
+      "rarely lose their foreign accent completely",
+      "never learn the new language at all",
+      "have more exposure to the language than children"
+     ],
+     "answer": 2,
+     "explanation": "Yetişkin gelenler yıllar sonra bile nadiren aksansız konuşabiliyor."
+    },
+    {
+     "id": "sosyal-1-q64",
+     "number": 64,
+     "prompt": "The 2018 study mentioned in the passage found that ----.",
+     "options": [
+      "adults learn grammar better than teenagers",
+      "pronunciation is easier to learn than grammar",
+      "the ability to learn grammar begins to decline in the late teens",
+      "the critical period does not exist",
+      "learning ability declines sharply at the age of five"
+     ],
+     "answer": 2,
+     "explanation": "Dil bilgisi öğrenme yeteneği 17–18 yaşına kadar güçlü kalıp sonra azalıyor."
+    },
+    {
+     "id": "sosyal-1-q65",
+     "number": 65,
+     "prompt": "The author suggests that the gap between child and adult learners ----.",
+     "options": [
+      "disappears completely with enough study",
+      "is caused entirely by changes in the brain",
+      "is largest in the early stages of learning",
+      "has been greatly exaggerated by immigrants",
+      "may be partly due to differences in social circumstances"
+     ],
+     "answer": 4,
+     "explanation": "Son cümle: düşüş yalnızca biyolojik olmayabilir; zaman, maruz kalma ve uyum ihtiyacı gibi toplumsal etkenler farkın bir bölümünü açıklayabilir."
+    }
+   ],
+   "passage": "For decades, researchers have debated whether there is a critical period for learning a language, after which it becomes much harder to achieve native-like ability. Evidence for such a period comes partly from studies of immigrants. Those who arrive in a new country as young children usually end up speaking the language without a foreign accent, whereas those who arrive as adults rarely do, even after many years. A large study published in 2018, which analysed online grammar tests taken by nearly 670,000 people, suggested that the ability to learn grammar remains strong until about the age of seventeen or eighteen and then declines. However, the authors noted that this does not mean adults cannot learn languages well. Adults often make faster progress than children in the early stages, thanks to their greater knowledge, study skills and memory strategies. The difference lies mainly in the final level that learners reach, especially in pronunciation and subtle points of grammar. Moreover, the decline may not be purely biological: adults usually have less time, less exposure and less need to fit in with native speakers than children do, and these social factors may explain part of the gap."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "sosyal-1-q66",
+     "number": 66,
+     "prompt": "According to the passage, behavioural economists have challenged the idea that ----.",
+     "options": [
+      "governments should collect taxes",
+      "workplace pensions are useful",
+      "people always make carefully reasoned choices",
+      "options can be presented in different ways",
+      "habits influence everyday decisions"
+     ],
+     "answer": 2,
+     "explanation": "Davranışsal iktisatçılar insanların hep akılcı karar verdiği varsayımını sorguladı."
+    },
+    {
+     "id": "sosyal-1-q67",
+     "number": 67,
+     "prompt": "The pension example shows that ----.",
+     "options": [
+      "pension schemes should be compulsory by law",
+      "most employees prefer not to save for retirement",
+      "participation rates fall when people are enrolled automatically",
+      "making a choice the default can greatly change people's behaviour",
+      "automatic enrolment removes employees' freedom to leave"
+     ],
+     "answer": 3,
+     "explanation": "Otomatik kayıt (varsayılan seçenek) katılımı yarıdan yüzde doksanın üstüne çıkarıyor."
+    },
+    {
+     "id": "sosyal-1-q68",
+     "number": 68,
+     "prompt": "Some critics of nudges argue that ----.",
+     "options": [
+      "they take advantage of people's tendency not to reflect on their choices",
+      "they increase wages for low-income workers",
+      "they have no effect on people's decisions",
+      "they require new laws and bans",
+      "they are too expensive for governments to use"
+     ],
+     "answer": 0,
+     "explanation": "Eleştirmenlere göre dürtmeler insanların dikkatle düşünmeme eğiliminden yararlandığı için manipülatif olabilir."
+    }
+   ],
+   "passage": "Traditional economic theory assumed that people make rational decisions, carefully weighing costs and benefits to maximise their own well-being. Behavioural economists, however, have shown that real human choices are often shaped by habits, emotions and the way options are presented. One of the most influential ideas to emerge from this field is the nudge: a small change in how a choice is framed that steers people towards a particular decision without restricting their freedom. A well-known example concerns pension savings. When employees must actively sign up for a workplace pension, many never get round to it. When they are enrolled automatically but are free to leave, participation rates often rise from around half to over ninety per cent. Governments in several countries have since set up special units to apply such insights to areas ranging from tax collection to organ donation. Nudges are attractive because they are cheap and do not involve new laws or bans. Critics, however, argue that they can be manipulative, since they work partly by exploiting people's tendency not to think carefully. Others point out that nudges alone cannot solve problems that have deeper causes, such as low wages that leave people with little money to save."
+  },
+  {
+   "kind": "paragraf-tamamlama",
+   "questions": [
+    {
+     "id": "sosyal-1-q69",
+     "number": 69,
+     "prompt": "In many countries, the average age at which women have their first child has risen steadily since the 1970s. ---- As a result, women now spend more years in education and building careers before starting a family. This trend has contributed to falling birth rates, since starting later often means having fewer children overall.",
+     "options": [
+      "In the 1970s, many families had three or more children.",
+      "Some couples choose not to have children at all.",
+      "Fertility treatments have become more successful in recent years.",
+      "Childcare costs vary widely from one country to another.",
+      "One major reason is the expansion of educational and job opportunities for women."
+     ],
+     "answer": 4,
+     "explanation": "“As a result, women now spend more years in education …” öncesinde eğitim ve iş fırsatlarının arttığı söylenmeli."
+    },
+    {
+     "id": "sosyal-1-q70",
+     "number": 70,
+     "prompt": "---- Before it was invented, most people lived and worked within a few kilometres of their homes. The railway made it possible to travel long distances quickly and cheaply, allowing cities to grow, markets to expand and ideas to spread faster than ever before.",
+     "options": [
+      "Few inventions changed nineteenth-century society as deeply as the railway.",
+      "Steam engines were also used in factories and ships.",
+      "Horses were the main form of transport in many rural areas.",
+      "The first passenger trains were slow and uncomfortable.",
+      "Many railway lines were later closed in the twentieth century."
+     ],
+     "answer": 0,
+     "explanation": "“Before it was invented” ifadesindeki “it” demiryolunu gösteriyor; giriş cümlesi demiryolunu konu olarak tanıtmalı."
+    },
+    {
+     "id": "sosyal-1-q71",
+     "number": 71,
+     "prompt": "Democracy depends not only on free elections but also on citizens who are well informed. ---- When fewer journalists cover town councils and courts, corruption becomes harder to detect and fewer people take part in local politics. Some foundations have therefore begun funding non-profit news organisations.",
+     "options": [
+      "In recent years, however, many local newspapers have closed because of falling advertising revenue.",
+      "Journalists are trained to check their sources carefully.",
+      "Some countries require all citizens to vote.",
+      "Social media has made it easier for politicians to communicate with voters.",
+      "Elections are held every four or five years in most democracies."
+     ],
+     "answer": 0,
+     "explanation": "Sonraki cümledeki “fewer journalists” ve vakıfların yerel habere destek vermesi, yerel gazetelerin kapandığını söyleyen bir cümle gerektiriyor."
+    },
+    {
+     "id": "sosyal-1-q72",
+     "number": 72,
+     "prompt": "Archaeologists once assumed that the first farmers abandoned hunting and gathering as soon as they learned to grow crops. ---- Early farming was hard work, and skeletons from the period often show signs of poorer nutrition and more disease than those of hunter-gatherers. Many communities therefore combined farming with hunting for thousands of years.",
+     "options": [
+      "Hunter-gatherers usually lived in small groups.",
+      "Wheat and barley were among the first crops to be grown.",
+      "Recent evidence, however, suggests that the transition was slow and uneven.",
+      "Farming allowed populations to grow much larger.",
+      "Archaeologists use many methods to date ancient bones."
+     ],
+     "answer": 2,
+     "explanation": "Eski varsayımla (“once assumed”) karşıtlık kuran ve geçişin yavaş olduğunu söyleyen cümle akışı tamamlıyor."
+    },
+    {
+     "id": "sosyal-1-q73",
+     "number": 73,
+     "prompt": "Many people believe that money cannot buy happiness. ---- Beyond that point, however, further increases in income appear to have a much smaller effect on day-to-day well-being. This suggests that reducing poverty may do more to raise overall happiness than making the rich even richer.",
+     "options": [
+      "Research shows, however, that higher income does make people happier until their basic needs are comfortably met.",
+      "Many countries now measure national well-being as well as economic growth.",
+      "Some of the richest people in the world give much of their money to charity.",
+      "Happiness is difficult to measure in a scientific way.",
+      "Lottery winners often spend their money very quickly."
+     ],
+     "answer": 0,
+     "explanation": "“Beyond that point” ifadesi, önceki cümlede bir eşikten (temel ihtiyaçlar) söz edilmesini gerektiriyor."
+    },
+    {
+     "id": "sosyal-1-q74",
+     "number": 74,
+     "prompt": "Teachers have long noticed that students who are praised for being clever sometimes avoid difficult tasks. ---- In contrast, students who are praised for their effort tend to see challenges as opportunities to learn and keep trying after a setback. For this reason, many educators now recommend praising the process rather than the person.",
+     "options": [
+      "Some students prefer working in groups rather than alone.",
+      "Intelligence tests were first developed in France.",
+      "They may fear that failing would show they are not clever after all.",
+      "Homework is an important part of learning in most schools.",
+      "Most students enjoy receiving praise from their teachers."
+     ],
+     "answer": 2,
+     "explanation": "Boşluk, zekâsı övülen öğrencilerin zor işten neden kaçındığını açıklamalı; ardından gelen “In contrast” buna dayanıyor."
+    }
+   ]
+  },
+  {
+   "kind": "anlam-bozan",
+   "questions": [
+    {
+     "id": "sosyal-1-q75",
+     "number": 75,
+     "prompt": "(I) The Silk Road was not a single route but a network of trade routes linking China with the Mediterranean. (II) Along it travelled silk, spices, paper and precious metals. (III) Just as important, however, was the exchange of ideas, religions and technologies between distant cultures. (IV) Silk is produced by the larvae of a moth that feeds on mulberry leaves. (V) Buddhism, for example, spread from India to China partly through merchants who used these routes.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 3,
+     "explanation": "Parça İpek Yolu'ndaki ticaret ve kültür alışverişini anlatıyor; ipeğin nasıl üretildiği (IV) konu dışı."
+    },
+    {
+     "id": "sosyal-1-q76",
+     "number": 76,
+     "prompt": "(I) Social mobility refers to the ability of individuals to move up or down the economic ladder during their lives. (II) The term middle class was first used in Britain in the eighteenth century. (III) In societies with high mobility, a child's future income depends relatively little on that of their parents. (IV) Research suggests that access to good-quality early education is one of the strongest factors promoting such mobility. (V) Countries with lower income inequality also tend to show higher levels of mobility.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Parça toplumsal hareketliliği anlatıyor; “orta sınıf” teriminin tarihi (II) akışı bozuyor."
+    },
+    {
+     "id": "sosyal-1-q77",
+     "number": 77,
+     "prompt": "(I) Inflation occurs when the general level of prices rises over time, reducing the purchasing power of money. (II) Moderate inflation is generally considered normal in a growing economy. (III) When it becomes very high, however, it can wipe out people's savings and make it hard for businesses to plan. (IV) Central banks usually try to control inflation by raising interest rates, which discourages borrowing and spending. (V) The first paper money was introduced in China more than a thousand years ago.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 4,
+     "explanation": "Parça enflasyonu ve denetimini anlatıyor; kâğıt paranın tarihi (V) konu dışı."
+    },
+    {
+     "id": "sosyal-1-q78",
+     "number": 78,
+     "prompt": "(I) Volunteering offers benefits not only to communities but also to volunteers themselves. (II) Studies have linked regular volunteering to lower rates of depression and a stronger sense of purpose. (III) Many charities depend on donations from large companies. (IV) Older volunteers in particular seem to benefit, as volunteering helps them stay socially active after retirement. (V) Some researchers even suggest that it may contribute to a longer life.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 2,
+     "explanation": "Parça gönüllülüğün gönüllülere yararını anlatıyor; büyük şirketlerin bağışları (III) bu akışı bozuyor."
+    },
+    {
+     "id": "sosyal-1-q79",
+     "number": 79,
+     "prompt": "(I) Public libraries have changed considerably in the digital age. (II) Besides lending books, many now offer free internet access, which is essential for people who cannot afford it at home. (III) They also run courses in computer skills, language learning and job applications. (IV) The Library of Alexandria was one of the largest libraries of the ancient world. (V) In this way, libraries continue to play an important role in reducing social inequality.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 3,
+     "explanation": "Parça kütüphanelerin dijital çağdaki değişimini anlatıyor; antik İskenderiye Kütüphanesi (IV) konu dışı."
+    },
+    {
+     "id": "sosyal-1-q80",
+     "number": 80,
+     "prompt": "(I) Many cities around the world are experimenting with car-free zones in their centres. (II) The first cars were invented in Germany in the late nineteenth century. (III) Supporters argue that such zones reduce air pollution and make streets safer and more pleasant for pedestrians. (IV) Local shopkeepers often fear that they will lose customers, but studies in several cities have found that trade actually increases. (V) As a result, the idea is gaining popularity among urban planners.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Parça araçsız şehir merkezlerini anlatıyor; III'teki “such zones” I'e dönüyor. Otomobilin icadı (II) akışı bozuyor."
+    }
+   ]
+  }
+ ]
+}
