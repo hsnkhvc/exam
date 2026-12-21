@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 import VocabCore
 
@@ -5,6 +6,7 @@ import VocabCore
 struct TodayView: View {
     @Environment(AppModel.self) private var model
     @State private var showExamPicker = false
+    @Environment(\.requestReview) private var requestReview
 
     var body: some View {
         @Bindable var model = model
@@ -31,6 +33,14 @@ struct TodayView: View {
                 ExtraPracticeSection()
             }
             .navigationTitle("Bugün")
+            .onChange(of: model.planRecord?.isComplete ?? false) { wasComplete, isComplete in
+                // Plan bu ekrandayken tamamlandığında, kutlama göründükten biraz sonra sor.
+                guard isComplete, !wasComplete, model.consumeReviewPrompt() else { return }
+                Task {
+                    try? await Task.sleep(for: .seconds(1.5))
+                    requestReview()
+                }
+            }
             .navigationDestination(isPresented: $model.showLinkedReview) {
                 ReviewView()
             }

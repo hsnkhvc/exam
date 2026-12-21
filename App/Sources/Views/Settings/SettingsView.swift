@@ -27,7 +27,12 @@ struct SettingsView: View {
                           systemImage: model.cloudEnabled ? "icloud" : "icloud.slash")
                 }
                 Section {
+                    Link(destination: AppModel.appStoreReviewURL) {
+                        Label("Uygulamayı puanla", systemImage: "star")
+                    }
                     NavigationLink("Hakkında") { AboutView() }
+                } footer: {
+                    Text("Yorumun, uygulamayı başka adayların bulmasına yardım eder.")
                 }
             }
             .navigationTitle("Ayarlar")

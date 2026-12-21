@@ -31,6 +31,7 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 | FR-21 Bağlaç boşluğu | `ConnectorCatalog`, `PracticeGenerator.connectors` | `PracticeTests.testConnectorExercises`, `testConnectorHitsPreferLongerForms`, `testSentenceInitialConnectorShowsPreviousSentence`, UI testi 16 |
 | FR-22 Edat ve kalıp | `PracticeGenerator.prepositionItems`, `prepositionExercises`, `prepositionExclusions`, Ayarlar > Alıştırma | `PracticeTests.testPrepositionItemsExcludeAmbiguousAndInfinitives`, `testPrepositionExercises` |
 | FR-24 Yanlışlarım | `MistakeRecord`, `AppModel.recordAnswer` / `mistakes` / `exercise(for:)`, `WordListsView` (Yanlış), `PracticeSessionView` | UI testi 12b |
+| FR-36 Puan isteği | `ReviewPromptPolicy`, `AppModel.consumeReviewPrompt`, `TodayView` (`requestReview`), Ayarlar > Uygulamayı puanla | `ReviewPromptTests` |
 | FR-34 Kilitli içeriği gösterme | `ParagraphListView`, `ReadingView.lockedPreview`, `LockedContentView(section:)`, `AppModel.contentSummary` | UI testi 17–18 |
 
 ## Test senaryoları

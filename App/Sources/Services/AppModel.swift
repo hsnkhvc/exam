@@ -652,6 +652,28 @@ final class AppModel {
         }
     }
 
+    // MARK: - Puan isteği (FR-36)
+
+    static let reviewAskedDayKey = "reviewAskedDay"
+    static let reviewAskedVersionKey = "reviewAskedVersion"
+    static let appStoreReviewURL = URL(string: "https://apps.apple.com/app/id6849805452?action=write-review")!
+
+    var shortVersion: String {
+        Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "?"
+    }
+
+    /// Plan az önce tamamlandıysa ve kural izin veriyorsa true döner ve isteği kaydeder.
+    func consumeReviewPrompt() -> Bool {
+        let defaults = UserDefaults.standard
+        let last = defaults.string(forKey: Self.reviewAskedDayKey).flatMap(Day.init(iso:))
+        guard ReviewPromptPolicy.shouldAsk(streak: streak, today: today, lastAsked: last,
+                                           lastAskedVersion: defaults.string(forKey: Self.reviewAskedVersionKey),
+                                           currentVersion: shortVersion) else { return false }
+        defaults.set(today.iso, forKey: Self.reviewAskedDayKey)
+        defaults.set(shortVersion, forKey: Self.reviewAskedVersionKey)
+        return true
+    }
+
     // MARK: - Sürüm bilgisi (FR-19)
 
     var appVersion: String {
