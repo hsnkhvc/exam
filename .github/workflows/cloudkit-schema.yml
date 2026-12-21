@@ -23,29 +23,24 @@ jobs:
         run: |
           sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | sort -V | tail -1)"
           xcrun cktool --version || true
-          xcrun cktool --help || true
-          xcrun cktool save-token --help || true
-          xcrun cktool import-schema --help || true
       - name: Anahtar
         id: token
         run: |
           if [ -z "$CK_TOKEN" ]; then echo "CK_MANAGEMENT_TOKEN secret'ı yok."; echo "ready=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          printf '%s\n' "$CK_TOKEN" | xcrun cktool save-token --type management --method file \
-            || printf '%s\n' "$CK_TOKEN" | xcrun cktool save-token --type management
           echo "ready=true" >> "$GITHUB_OUTPUT"
       - name: Development şemasını dışa aktar
         if: steps.token.outputs.ready == 'true'
         run: |
-          xcrun cktool export-schema --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --output-file dev.ckdb
+          xcrun cktool export-schema --token "$CK_TOKEN" --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --output-file dev.ckdb
           echo "=== Development şeması ==="; cat dev.ckdb
-          xcrun cktool export-schema --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment production --output-file prod.ckdb || true
+          xcrun cktool export-schema --token "$CK_TOKEN" --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment production --output-file prod.ckdb || true
           echo "=== Production şeması ==="; cat prod.ckdb || true
       - name: Dosyayı doğrula
         if: steps.token.outputs.ready == 'true'
-        run: xcrun cktool validate-schema --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --file cloudkit/schema.ckdb
+        run: xcrun cktool validate-schema --token "$CK_TOKEN" --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --file cloudkit/schema.ckdb
       - name: Development'a yükle
         if: steps.token.outputs.ready == 'true' && env.IMPORT == 'true'
         run: |
-          xcrun cktool import-schema --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --file cloudkit/schema.ckdb
-          xcrun cktool export-schema --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --output-file after.ckdb
+          xcrun cktool import-schema --token "$CK_TOKEN" --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --file cloudkit/schema.ckdb
+          xcrun cktool export-schema --token "$CK_TOKEN" --team-id "$TEAM_ID" --container-id "$CONTAINER" --environment development --output-file after.ckdb
           echo "=== Yükleme sonrası Development ==="; cat after.ckdb
