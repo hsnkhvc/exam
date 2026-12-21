@@ -1,0 +1,1208 @@
+{
+ "id": "fen-1",
+ "section": "fen",
+ "order": 1,
+ "title": "Deneme 1",
+ "minutes": 180,
+ "free": true,
+ "version": "2026.12.22",
+ "groups": [
+  {
+   "kind": "kelime",
+   "questions": [
+    {
+     "id": "fen-1-q01",
+     "number": 1,
+     "prompt": "Because the new alloy can ---- extremely high temperatures without deforming, it is ideal for jet engine components.",
+     "options": [
+      "withstand",
+      "accelerate",
+      "evaporate",
+      "imitate",
+      "dissolve"
+     ],
+     "answer": 0,
+     "explanation": "withstand: dayanmak. Biçim bozulmadan yüksek sıcaklığa dayanabildiği için motor parçasına uygun."
+    },
+    {
+     "id": "fen-1-q02",
+     "number": 2,
+     "prompt": "The two experiments produced ---- results, so the team had to check whether the equipment had been calibrated correctly.",
+     "options": [
+      "inconsistent",
+      "predictable",
+      "reliable",
+      "identical",
+      "accurate"
+     ],
+     "answer": 0,
+     "explanation": "inconsistent: tutarsız. Tutarsız sonuçlar cihaz ayarının kontrol edilmesini gerektirir."
+    },
+    {
+     "id": "fen-1-q03",
+     "number": 3,
+     "prompt": "Earthquakes cannot yet be predicted with any ----, although scientists can estimate the long-term probability of a major quake in a given region.",
+     "options": [
+      "abundance",
+      "hostility",
+      "reluctance",
+      "precision",
+      "generosity"
+     ],
+     "answer": 3,
+     "explanation": "precision: kesinlik. Depremler kesinlikle önceden bilinemez, yalnızca uzun vadeli olasılık hesaplanır."
+    },
+    {
+     "id": "fen-1-q04",
+     "number": 4,
+     "prompt": "Plastic waste breaks down into tiny fragments that ---- in the ocean for hundreds of years.",
+     "options": [
+      "flourish",
+      "evaporate",
+      "persist",
+      "germinate",
+      "retreat"
+     ],
+     "answer": 2,
+     "explanation": "persist: kalıcı olmak, sürmek. Plastik parçacıklar yüzyıllarca okyanusta kalır."
+    },
+    {
+     "id": "fen-1-q05",
+     "number": 5,
+     "prompt": "The theory was eventually ---- when new observations showed that its predictions were consistently wrong.",
+     "options": [
+      "celebrated",
+      "inspired",
+      "confirmed",
+      "abandoned",
+      "extended"
+     ],
+     "answer": 3,
+     "explanation": "abandon: terk etmek. Öngörüleri sürekli yanlış çıkan kuram bırakılır."
+    },
+    {
+     "id": "fen-1-q06",
+     "number": 6,
+     "prompt": "Solar panels convert sunlight ---- into electricity, without any moving parts or combustion.",
+     "options": [
+      "rarely",
+      "barely",
+      "directly",
+      "loosely",
+      "reluctantly"
+     ],
+     "answer": 2,
+     "explanation": "directly: doğrudan. Hareketli parça ya da yanma olmadan doğrudan dönüşüm."
+    }
+   ]
+  },
+  {
+   "kind": "dilbilgisi",
+   "questions": [
+    {
+     "id": "fen-1-q07",
+     "number": 7,
+     "prompt": "Astronomers ---- more than 5,000 planets outside our solar system since the first one ---- in 1995.",
+     "options": [
+      "have discovered / was confirmed",
+      "discovered / has been confirmed",
+      "are discovering / had confirmed",
+      "will discover / confirmed",
+      "had discovered / is confirmed"
+     ],
+     "answer": 0,
+     "explanation": "“since” ile bugüne uzanan süreç present perfect; 1995'teki tek olay simple past ve edilgen (gezegen doğrulanır)."
+    },
+    {
+     "id": "fen-1-q08",
+     "number": 8,
+     "prompt": "When the power failure occurred, the researchers ---- the samples for nearly six hours, so the experiment had to be repeated.",
+     "options": [
+      "are heating",
+      "had been heating",
+      "have heated",
+      "will have heated",
+      "heat"
+     ],
+     "answer": 1,
+     "explanation": "Geçmişteki bir andan önce süregelen eylem: past perfect continuous."
+    },
+    {
+     "id": "fen-1-q09",
+     "number": 9,
+     "prompt": "If the Earth ---- no atmosphere, its average surface temperature ---- well below freezing.",
+     "options": [
+      "had / would be",
+      "had had / will be",
+      "has had / was",
+      "would have / is",
+      "has / would have been"
+     ],
+     "answer": 0,
+     "explanation": "Şimdiki zamana dair gerçek dışı koşul (ikinci tip): if + past, would + V1."
+    },
+    {
+     "id": "fen-1-q10",
+     "number": 10,
+     "prompt": "Water boils at a lower temperature at high altitudes ---- the air pressure is lower there.",
+     "options": [
+      "whereas",
+      "unless",
+      "so that",
+      "because",
+      "although"
+     ],
+     "answer": 3,
+     "explanation": "Düşük kaynama sıcaklığının nedeni düşük basınç: because."
+    },
+    {
+     "id": "fen-1-q11",
+     "number": 11,
+     "prompt": "The bridge was designed ---- strong winds, but engineers did not take ---- account the effect of resonance.",
+     "options": [
+      "resisted / at",
+      "to resist / into",
+      "resist / on",
+      "resisting / in",
+      "to resisting / to"
+     ],
+     "answer": 1,
+     "explanation": "be designed to do: bir şey yapmak üzere tasarlanmak; take into account: hesaba katmak."
+    },
+    {
+     "id": "fen-1-q12",
+     "number": 12,
+     "prompt": "Most of the energy ---- by a traditional light bulb is released as heat rather than light.",
+     "options": [
+      "consumes",
+      "to consume",
+      "consumed",
+      "consuming",
+      "has consumed"
+     ],
+     "answer": 2,
+     "explanation": "Enerji ampul tarafından tüketilir: edilgen anlamlı kısaltılmış ilgi cümlesi, “consumed”."
+    },
+    {
+     "id": "fen-1-q13",
+     "number": 13,
+     "prompt": "The experiment could not be completed ---- a shortage of liquid nitrogen.",
+     "options": [
+      "instead of",
+      "in case of",
+      "as long as",
+      "so as to",
+      "due to"
+     ],
+     "answer": 4,
+     "explanation": "Tamamlanamamanın nedeni sıvı azot eksikliği: due to."
+    },
+    {
+     "id": "fen-1-q14",
+     "number": 14,
+     "prompt": "Diamonds and graphite are both made of pure carbon; ----, they have very different properties because their atoms are arranged differently.",
+     "options": [
+      "in other words",
+      "nevertheless",
+      "as a result",
+      "similarly",
+      "therefore"
+     ],
+     "answer": 1,
+     "explanation": "Aynı elementten oluşmalarına karşın özellikleri farklı: karşıtlık, nevertheless."
+    },
+    {
+     "id": "fen-1-q15",
+     "number": 15,
+     "prompt": "Only after satellite measurements became available ---- how quickly the ice sheets were melting.",
+     "options": [
+      "scientists have realised",
+      "scientists did realise",
+      "did scientists realise",
+      "scientists realised",
+      "had scientists been realised"
+     ],
+     "answer": 2,
+     "explanation": "“Only after …” ile başlayan cümlede devrik yapı gerekir: did + özne + fiil."
+    },
+    {
+     "id": "fen-1-q16",
+     "number": 16,
+     "prompt": "The more carbon dioxide the oceans absorb, ---- acidic they become.",
+     "options": [
+      "the most",
+      "so more",
+      "more",
+      "much more",
+      "the more"
+     ],
+     "answer": 4,
+     "explanation": "“The more …, the more …” karşılaştırma yapısı."
+    },
+    {
+     "id": "fen-1-q17",
+     "number": 17,
+     "prompt": "A catalyst is a substance ---- speeds up a chemical reaction without ---- consumed itself.",
+     "options": [
+      "what / to be",
+      "that / being",
+      "whose / having",
+      "which / be",
+      "who / been"
+     ],
+     "answer": 1,
+     "explanation": "Nesneyi niteleyen ilgi zamiri “that”; “without” edatından sonra edilgen ulaç “being consumed”."
+    },
+    {
+     "id": "fen-1-q18",
+     "number": 18,
+     "prompt": "Engineers are testing the new battery ---- whether it can survive thousands of charging cycles.",
+     "options": [
+      "for see",
+      "seeing",
+      "in order seeing",
+      "to see",
+      "so that see"
+     ],
+     "answer": 3,
+     "explanation": "Amaç bildiren mastar: to see (görmek için)."
+    },
+    {
+     "id": "fen-1-q19",
+     "number": 19,
+     "prompt": "---- the fact that nuclear power produces very little carbon dioxide, many countries remain reluctant to build new reactors.",
+     "options": [
+      "Owing to",
+      "Due to",
+      "In addition to",
+      "Because of",
+      "Despite"
+     ],
+     "answer": 4,
+     "explanation": "Az karbon salmasına karşın ülkeler isteksiz: karşıtlık, Despite."
+    },
+    {
+     "id": "fen-1-q20",
+     "number": 20,
+     "prompt": "Neither the satellite's camera ---- its main antenna ---- after the solar storm.",
+     "options": [
+      "nor / was working",
+      "nor / have been worked",
+      "and / have worked",
+      "but / works",
+      "or / were working"
+     ],
+     "answer": 0,
+     "explanation": "neither … nor; fiil yakınındaki tekil özneye (antenna) uyar ve geçmişte süren durumu anlatır: was working."
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "fen-1-q21",
+     "number": 21,
+     "prompt": "",
+     "options": [
+      "would have",
+      "have been",
+      "will be",
+      "are",
+      "had been"
+     ],
+     "answer": 4,
+     "explanation": "Geçmişte öne sürülen ve ondan da önceki bir durum: had been joined."
+    },
+    {
+     "id": "fen-1-q22",
+     "number": 22,
+     "prompt": "",
+     "options": [
+      "had been found",
+      "would find",
+      "have found",
+      "were finding",
+      "find"
+     ],
+     "answer": 0,
+     "explanation": "Fosiller bulunur (edilgen) ve Wegener'den önce bulunmuştur: had been found."
+    },
+    {
+     "id": "fen-1-q23",
+     "number": 23,
+     "prompt": "",
+     "options": [
+      "According to",
+      "Despite",
+      "Because of",
+      "Thanks to",
+      "As well as"
+     ],
+     "answer": 1,
+     "explanation": "Kanıta karşın kuram reddedildi: Despite."
+    },
+    {
+     "id": "fen-1-q24",
+     "number": 24,
+     "prompt": "",
+     "options": [
+      "should",
+      "must",
+      "could",
+      "need",
+      "shall"
+     ],
+     "answer": 2,
+     "explanation": "Kıtaları hareket ettirebilecek güç: olasılık/yetenek, could."
+    },
+    {
+     "id": "fen-1-q25",
+     "number": 25,
+     "prompt": "",
+     "options": [
+      "which",
+      "that",
+      "when",
+      "so",
+      "what"
+     ],
+     "answer": 1,
+     "explanation": "“It was not until … that …” kalıbı."
+    }
+   ],
+   "passage": "In 1912, the German scientist Alfred Wegener proposed that the continents (21) ---- joined together in a single giant landmass, which later broke apart. He pointed out that the coastlines of South America and Africa fit together almost like pieces of a puzzle, and that identical fossils (22) ---- on both continents. (23) ---- this evidence, most geologists rejected his theory, mainly because he could not explain what force (24) ---- be strong enough to move entire continents. It was not until the 1960s, when studies of the ocean floor revealed that new crust is constantly forming along underwater ridges, (25) ---- Wegener's idea of continental drift finally gained acceptance as part of the theory of plate tectonics."
+  },
+  {
+   "kind": "cloze",
+   "questions": [
+    {
+     "id": "fen-1-q26",
+     "number": 26,
+     "prompt": "",
+     "options": [
+      "which",
+      "what",
+      "whose",
+      "where",
+      "that"
+     ],
+     "answer": 2,
+     "explanation": "Metallerin çıkarılması: sahiplik bildiren “whose extraction”."
+    },
+    {
+     "id": "fen-1-q27",
+     "number": 27,
+     "prompt": "",
+     "options": [
+      "at present",
+      "in advance",
+      "by mistake",
+      "on purpose",
+      "in vain"
+     ],
+     "answer": 0,
+     "explanation": "Şu anda yalnızca küçük bir bölüm geri dönüştürülüyor: at present."
+    },
+    {
+     "id": "fen-1-q28",
+     "number": 28,
+     "prompt": "",
+     "options": [
+      "unless",
+      "although",
+      "so that",
+      "since",
+      "even if"
+     ],
+     "answer": 3,
+     "explanation": "Güvenle sökmenin zor olmasının nedeni yangın riski: since."
+    },
+    {
+     "id": "fen-1-q29",
+     "number": 29,
+     "prompt": "",
+     "options": [
+      "from",
+      "as",
+      "that",
+      "so",
+      "than"
+     ],
+     "answer": 4,
+     "explanation": "“cheaper … than …” karşılaştırması."
+    },
+    {
+     "id": "fen-1-q30",
+     "number": 30,
+     "prompt": "",
+     "options": [
+      "profitably",
+      "profited",
+      "profiting",
+      "profit",
+      "profitable"
+     ],
+     "answer": 4,
+     "explanation": "“more” + sıfat: more profitable (daha kârlı); “safer” ile paralel."
+    }
+   ],
+   "passage": "Lithium-ion batteries power everything from mobile phones to electric cars, and demand for them is growing rapidly. Producing them, however, requires metals such as lithium, cobalt and nickel, (26) ---- extraction can damage the environment and, in some regions, involves poor working conditions. Recycling old batteries could reduce the need for new mining, but (27) ----, only a small proportion are recycled. One reason is that batteries are difficult to take apart safely, (28) ---- they can catch fire if they are damaged. Another is that it is often cheaper to mine new metals (29) ---- to recover them from used cells. Researchers are therefore developing new methods that could make recycling both safer and more (30) ----."
+  },
+  {
+   "kind": "cumle-tamamlama",
+   "questions": [
+    {
+     "id": "fen-1-q31",
+     "number": 31,
+     "prompt": "Although the Moon appears to shine brightly at night, ----.",
+     "options": [
+      "it can be seen clearly only with a telescope",
+      "it produces no light of its own and simply reflects sunlight",
+      "its gravity causes tides in the oceans",
+      "it is about a quarter of the size of the Earth",
+      "astronauts first landed on it in 1969"
+     ],
+     "answer": 1,
+     "explanation": "“Although” karşıtlık ister: parlak görünmesine karşın kendi ışığı yok."
+    },
+    {
+     "id": "fen-1-q32",
+     "number": 32,
+     "prompt": "If scientists could store solar energy cheaply and efficiently, ----.",
+     "options": [
+      "solar panels have become cheaper in recent years",
+      "renewable sources could meet a much larger share of our electricity needs",
+      "the sun will continue to shine for billions of years",
+      "electricity was generated at night",
+      "coal power stations had been closed long ago"
+     ],
+     "answer": 1,
+     "explanation": "İkinci tip koşul: if + could, ana cümlede could/would + V1."
+    },
+    {
+     "id": "fen-1-q33",
+     "number": 33,
+     "prompt": "----, the spacecraft will be able to send data back to Earth for at least another decade.",
+     "options": [
+      "Since it had stopped working in 2015",
+      "Unless its instruments are still functioning",
+      "As long as its power supply does not fail",
+      "Even though its batteries have run out completely",
+      "Before it was designed by engineers"
+     ],
+     "answer": 2,
+     "explanation": "Veri gönderimi bir koşula bağlı: güç kaynağı bozulmadığı sürece."
+    },
+    {
+     "id": "fen-1-q34",
+     "number": 34,
+     "prompt": "Just as plants convert sunlight into chemical energy, ----.",
+     "options": [
+      "animals need oxygen to survive",
+      "the sun is the largest object in the solar system",
+      "some plants can grow without soil",
+      "photosynthesis takes place in the leaves",
+      "solar cells convert it into electrical energy"
+     ],
+     "answer": 4,
+     "explanation": "“Just as” benzetme kurar: bitkiler gibi güneş hücreleri de ışığı dönüştürür."
+    },
+    {
+     "id": "fen-1-q35",
+     "number": 35,
+     "prompt": "The reason why the sky appears blue is ----.",
+     "options": [
+      "that blue light is scattered more strongly by air molecules than red light",
+      "which the atmosphere contains mostly nitrogen",
+      "when the sun is low on the horizon",
+      "so that we can see it during the day",
+      "because the oceans reflect their colour onto the clouds"
+     ],
+     "answer": 0,
+     "explanation": "“The reason … is that …” yapısı; bilimsel açıklama da yalnızca bu şıkta doğru."
+    },
+    {
+     "id": "fen-1-q36",
+     "number": 36,
+     "prompt": "Unless engineers find a way to reduce the weight of electric cars, ----.",
+     "options": [
+      "more charging stations were built last year",
+      "petrol prices had risen sharply",
+      "they would have been banned in many cities",
+      "batteries have become much more efficient",
+      "their range will remain limited compared with petrol vehicles"
+     ],
+     "answer": 4,
+     "explanation": "“Unless” + geniş zaman, ana cümlede gelecek zaman: will remain."
+    },
+    {
+     "id": "fen-1-q37",
+     "number": 37,
+     "prompt": "Although some scientists predicted that the experiment would fail, ----.",
+     "options": [
+      "it was expected to be very expensive",
+      "it was cancelled because of a lack of funding",
+      "most of them refused to take part",
+      "they had not been told about the equipment",
+      "it produced results that confirmed the original hypothesis"
+     ],
+     "answer": 4,
+     "explanation": "Başarısızlık beklentisine karşıt sonuç: deney hipotezi doğruladı."
+    },
+    {
+     "id": "fen-1-q38",
+     "number": 38,
+     "prompt": "Glass appears to be a solid, ----.",
+     "options": [
+      "but its atoms are arranged in a disordered pattern more typical of a liquid",
+      "since it melts at very low temperatures",
+      "and therefore it can be easily shaped when cold",
+      "unless it is heated in a furnace",
+      "which was invented by the ancient Egyptians"
+     ],
+     "answer": 0,
+     "explanation": "“appears to be” görünüşle gerçeği karşılaştırır: katı görünür ama atom dizilişi sıvıya benzer."
+    },
+    {
+     "id": "fen-1-q39",
+     "number": 39,
+     "prompt": "----, the researchers were able to observe the chemical reaction in real time.",
+     "options": [
+      "Although they had the most advanced equipment available",
+      "Because the reaction took place too quickly to be seen",
+      "Using a new type of high-speed camera",
+      "If the camera had broken down",
+      "Unless the temperature is kept constant"
+     ],
+     "answer": 2,
+     "explanation": "Tepkimeyi gözlemeyi sağlayan araç: yeni yüksek hızlı kamera."
+    },
+    {
+     "id": "fen-1-q40",
+     "number": 40,
+     "prompt": "Scientists believe that the dinosaurs died out about 66 million years ago, ----.",
+     "options": [
+      "unless the climate changes again",
+      "although they lived on every continent",
+      "when a huge asteroid struck what is now Mexico",
+      "so that mammals could take their place",
+      "after humans began to hunt them for food"
+     ],
+     "answer": 2,
+     "explanation": "Yok oluşun zamanı ve nedeni: büyük bir asteroit çarpması."
+    },
+    {
+     "id": "fen-1-q41",
+     "number": 41,
+     "prompt": "No matter how powerful telescopes become, ----.",
+     "options": [
+      "astronomers have discovered thousands of new galaxies",
+      "the Hubble Space Telescope was launched in 1990",
+      "they were first used by Galileo in 1609",
+      "they are usually built on high mountains",
+      "they will never be able to see beyond the edge of the observable universe"
+     ],
+     "answer": 4,
+     "explanation": "“No matter how …” (ne kadar … olursa olsun) bir sınır bildiren sonuç ister."
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-en-tr",
+   "questions": [
+    {
+     "id": "fen-1-q42",
+     "number": 42,
+     "prompt": "Unlike most metals, mercury is liquid at room temperature, which makes it useful in thermometers but also dangerous if spilled.",
+     "options": [
+      "Oda sıcaklığında katı olan cıva, döküldüğünde tehlikeli olduğu için artık termometrelerde kullanılmamaktadır.",
+      "Çoğu metalin aksine cıva oda sıcaklığında sıvıdır; bu da onu termometrelerde yararlı, ancak döküldüğünde tehlikeli kılar.",
+      "Cıva, çoğu metal gibi oda sıcaklığında sıvı olduğu için termometrelerde kullanılır ve döküldüğünde zararsızdır.",
+      "Çoğu metal oda sıcaklığında sıvı olduğundan cıva termometrelerde tehlikeli bir madde olarak görülür.",
+      "Cıvanın oda sıcaklığında sıvı olması onu yalnızca termometrelerde yararlı kılar."
+     ],
+     "answer": 1,
+     "explanation": "“Unlike most metals” (çoğu metalin aksine) ve “useful … but also dangerous” (yararlı ancak tehlikeli) yalnızca doğru şıkta birlikte var."
+    },
+    {
+     "id": "fen-1-q43",
+     "number": 43,
+     "prompt": "It was only after the invention of the telescope that astronomers were able to show that the Earth is not at the centre of the universe.",
+     "options": [
+      "Teleskop icat edildikten sonra gökbilimciler Dünya'nın evrenin merkezinde olduğunu kanıtladılar.",
+      "Teleskobun icadından önce gökbilimciler Dünya'nın evrenin merkezinde olmadığını biliyordu.",
+      "Teleskobun icadı, gökbilimcilerin Dünya'nın evrendeki yerini tartışmasını hemen sona erdirdi.",
+      "Gökbilimciler teleskobu, Dünya'nın evrenin merkezinde olmadığını göstermek amacıyla icat ettiler.",
+      "Gökbilimciler, Dünya'nın evrenin merkezinde olmadığını ancak teleskobun icadından sonra gösterebildiler."
+     ],
+     "answer": 4,
+     "explanation": "“It was only after … that …” = ancak … -den sonra; “were able to show” = gösterebildiler."
+    },
+    {
+     "id": "fen-1-q44",
+     "number": 44,
+     "prompt": "Engineers estimate that the new dam will supply electricity to around two million homes once it is fully operational.",
+     "options": [
+      "Mühendisler, yeni barajın tam olarak faaliyete geçtiğinde yaklaşık iki milyon eve elektrik sağlayacağını tahmin ediyor.",
+      "Yeni barajın yaklaşık iki milyon eve elektrik sağlaması için mühendislerin tahminlerinin doğrulanması gerekiyor.",
+      "Mühendislere göre yeni baraj şu anda iki milyondan fazla eve elektrik sağlıyor.",
+      "Yeni baraj tam kapasiteyle çalışmaya başlamadan önce yaklaşık iki milyon eve elektrik sağlamıştı.",
+      "Mühendisler, yeni barajın iki milyon evin elektrik ihtiyacını karşılamaya yetmeyeceğini düşünüyor."
+     ],
+     "answer": 0,
+     "explanation": "“will supply” (sağlayacak), “once it is fully operational” (tam olarak faaliyete geçtiğinde) ve “around” (yaklaşık) doğru şıkta karşılanıyor."
+    },
+    {
+     "id": "fen-1-q45",
+     "number": 45,
+     "prompt": "Although wind power is clean and renewable, its output varies with the weather, so it must be combined with other sources or storage.",
+     "options": [
+      "Rüzgâr enerjisi temiz ve yenilenebilir olsa da üretimi hava koşullarına göre değiştiğinden başka kaynaklarla ya da depolamayla birleştirilmelidir.",
+      "Rüzgâr enerjisi başka kaynaklarla birleştirildiğinde temiz ve yenilenebilir olmaktan çıkar.",
+      "Rüzgâr enerjisi hava koşullarına bağlı olsa da diğer kaynaklardan daha temiz ve ucuzdur.",
+      "Rüzgâr enerjisi temiz ve yenilenebilir olduğu için başka kaynaklara ya da depolamaya gerek duymaz.",
+      "Hava koşullarından etkilenmeyen rüzgâr enerjisi, temiz ve yenilenebilir bir kaynak olarak tek başına yeterlidir."
+     ],
+     "answer": 0,
+     "explanation": "Karşıtlık (olsa da), neden (değiştiğinden) ve zorunluluk (birleştirilmelidir) yalnızca doğru şıkta var."
+    },
+    {
+     "id": "fen-1-q46",
+     "number": 46,
+     "prompt": "Scientists are still debating whether there was ever enough liquid water on Mars to support life.",
+     "options": [
+      "Bilim insanları, Mars'taki sıvı suyun yaşamı desteklemek için fazla soğuk olduğunu düşünüyor.",
+      "Mars'ta sıvı su olmadığı için bilim insanları orada hiç yaşam olmadığı konusunda hemfikir.",
+      "Bilim insanları, Mars'ta bugün yaşamı destekleyecek kadar sıvı su bulunup bulunmadığını tartışmayı bıraktı.",
+      "Bilim insanları, Mars'ta yaşamı destekleyecek kadar sıvı suyun hiç olup olmadığını hâlâ tartışıyor.",
+      "Bilim insanları, Mars'ta bir zamanlar yaşamı destekleyecek kadar sıvı su bulunduğunu kanıtladı."
+     ],
+     "answer": 3,
+     "explanation": "“still debating” (hâlâ tartışıyor), “whether there was ever” (hiç olup olmadığı)."
+    },
+    {
+     "id": "fen-1-q47",
+     "number": 47,
+     "prompt": "The faster an object moves, the more energy is needed to stop it.",
+     "options": [
+      "Bir cisim ne kadar hızlı hareket ederse onu durdurmak için o kadar fazla enerji gerekir.",
+      "Bir cisim hızlandıkça onu durdurmak kolaylaşır.",
+      "Bir cismi durdurmak için gereken enerji, cismin hızından bağımsızdır.",
+      "Hızlı hareket eden cisimler, durdukları anda daha fazla enerji açığa çıkarır.",
+      "Bir cismi hızlandırmak, onu durdurmaktan daha fazla enerji gerektirir."
+     ],
+     "answer": 0,
+     "explanation": "“The faster …, the more …” = ne kadar … o kadar …"
+    }
+   ]
+  },
+  {
+   "kind": "ceviri-tr-en",
+   "questions": [
+    {
+     "id": "fen-1-q48",
+     "number": 48,
+     "prompt": "Okyanuslar, atmosfere salınan karbondioksitin yaklaşık dörtte birini emer.",
+     "options": [
+      "The oceans absorb almost all of the carbon dioxide released into the atmosphere.",
+      "The oceans release about a quarter of the carbon dioxide found in the atmosphere.",
+      "The oceans absorb about a quarter of the carbon dioxide released into the atmosphere.",
+      "About a quarter of the oceans have been damaged by carbon dioxide from the atmosphere.",
+      "The atmosphere absorbs about a quarter of the carbon dioxide released by the oceans."
+     ],
+     "answer": 2,
+     "explanation": "“emer” = absorb; “atmosfere salınan” = released into the atmosphere; “dörtte biri” = a quarter."
+    },
+    {
+     "id": "fen-1-q49",
+     "number": 49,
+     "prompt": "Yeni malzeme, çelikten hem daha hafif hem de daha dayanıklı olduğu için havacılık sektöründe ilgi görüyor.",
+     "options": [
+      "Although the new material is lighter and stronger than steel, the aviation industry is not interested in it.",
+      "The new material is attracting interest in many industries except aviation, as it is as heavy as steel.",
+      "The aviation industry has replaced steel with the new material, which is heavier but stronger.",
+      "The new material is attracting interest in the aviation industry because it is both lighter and stronger than steel.",
+      "The new material is lighter than steel but not as strong, so it has attracted little interest in aviation."
+     ],
+     "answer": 3,
+     "explanation": "“hem daha hafif hem de daha dayanıklı” = both lighter and stronger; “olduğu için” = because."
+    },
+    {
+     "id": "fen-1-q50",
+     "number": 50,
+     "prompt": "Depremin büyüklüğü, ölçüm istasyonlarına ulaşan verilerin incelenmesinden sonra yeniden hesaplandı.",
+     "options": [
+      "After the earthquake, new measuring stations were built to examine its magnitude.",
+      "Data from the earthquake could not reach the measuring stations, so its magnitude was never calculated.",
+      "The magnitude of the earthquake was recalculated after the data reaching the measuring stations had been examined.",
+      "The measuring stations recalculated the earthquake's magnitude before any data had reached them.",
+      "The magnitude of the earthquake was calculated only once, as soon as the data reached the stations."
+     ],
+     "answer": 2,
+     "explanation": "“yeniden hesaplandı” = was recalculated; “incelenmesinden sonra” = after … had been examined."
+    },
+    {
+     "id": "fen-1-q51",
+     "number": 51,
+     "prompt": "Işık, boşlukta saniyede yaklaşık 300.000 kilometre yol alır ve hiçbir şey ondan daha hızlı hareket edemez.",
+     "options": [
+      "Light travels about 300,000 kilometres per second in a vacuum, and nothing can move faster than it.",
+      "Light travels about 300,000 kilometres per hour in a vacuum, although some particles move faster.",
+      "Nothing travels as slowly as light in a vacuum, which covers about 300,000 kilometres per second.",
+      "Light travels about 300,000 kilometres per second, but it moves faster in air than in a vacuum.",
+      "In a vacuum, light can travel faster than 300,000 kilometres per second if nothing blocks it."
+     ],
+     "answer": 0,
+     "explanation": "“saniyede” = per second; “hiçbir şey ondan daha hızlı hareket edemez” = nothing can move faster than it."
+    },
+    {
+     "id": "fen-1-q52",
+     "number": 52,
+     "prompt": "Araştırmacılar, bu bakterinin plastikleri parçalayabildiğini keşfetmelerine rağmen sürecin çok yavaş olduğunu belirtiyor.",
+     "options": [
+      "Although the process is very slow, researchers believe that the bacterium will solve the plastic problem soon.",
+      "Although researchers have discovered that this bacterium can break down plastics, they point out that the process is very slow.",
+      "Researchers have discovered a bacterium that breaks down plastics very quickly.",
+      "Since the process is very slow, researchers have not yet discovered whether the bacterium can break down plastics.",
+      "Researchers point out that this bacterium can break down plastics only if the process is speeded up."
+     ],
+     "answer": 1,
+     "explanation": "“keşfetmelerine rağmen” = although they have discovered; “belirtiyor” = point out."
+    },
+    {
+     "id": "fen-1-q53",
+     "number": 53,
+     "prompt": "Kuraklık süreleri uzadıkça bazı bölgelerde tarım yapmak giderek zorlaşacak.",
+     "options": [
+      "Farming has become easier in some regions despite longer periods of drought.",
+      "Farming will become difficult in all regions unless droughts become longer.",
+      "As farming becomes more difficult, periods of drought will become shorter in some regions.",
+      "In some regions, longer periods of drought have been caused by farming.",
+      "As periods of drought become longer, farming will become increasingly difficult in some regions."
+     ],
+     "answer": 4,
+     "explanation": "“uzadıkça” = as … become longer; “giderek zorlaşacak” = will become increasingly difficult."
+    }
+   ]
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "fen-1-q54",
+     "number": 54,
+     "prompt": "According to the passage, fusion differs from fission in that it ----.",
+     "options": [
+      "produces large amounts of greenhouse gases",
+      "combines light atoms instead of splitting heavy ones",
+      "has already been used in commercial power stations",
+      "takes place at relatively low temperatures",
+      "uses uranium extracted from seawater"
+     ],
+     "answer": 1,
+     "explanation": "Fisyon ağır atomları böler; füzyon hafif hidrojen atomlarını birleştirir."
+    },
+    {
+     "id": "fen-1-q55",
+     "number": 55,
+     "prompt": "It is stated in the passage that magnetic fields are used in a tokamak because ----.",
+     "options": [
+      "they are cheaper than lasers",
+      "they help to extract hydrogen from seawater",
+      "they reduce the temperature of the plasma to a safe level",
+      "no material could survive contact with the extremely hot plasma",
+      "they turn helium back into hydrogen"
+     ],
+     "answer": 3,
+     "explanation": "Hiçbir malzeme bu sıcaklığa dayanamadığı için plazma manyetik alanla tutuluyor."
+    },
+    {
+     "id": "fen-1-q56",
+     "number": 56,
+     "prompt": "It can be understood from the passage that the 2022 experiment ----.",
+     "options": [
+      "generated more energy than the entire facility consumed",
+      "failed to produce any energy at all",
+      "was carried out by a private company",
+      "was an important step but did not make fusion a practical energy source",
+      "proved that commercial fusion stations can be built within a few years"
+     ],
+     "answer": 3,
+     "explanation": "Deney yakıta verilenden fazla enerji üretti, ama tesis bütün olarak ürettiğinden çok daha fazlasını tüketti; ticari santraller hâlâ uzak."
+    }
+   ],
+   "passage": "Nuclear fusion, the process that powers the Sun, has long been described as the ideal energy source. Unlike fission, which splits heavy atoms such as uranium, fusion joins light atoms of hydrogen to form helium, releasing enormous amounts of energy. It produces no greenhouse gases and very little long-lived radioactive waste, and its fuel can be extracted from seawater. The difficulty lies in recreating the conditions found in the Sun's core. To make hydrogen nuclei fuse, scientists must heat them to more than 100 million degrees Celsius and hold them together long enough for reactions to occur. No material can withstand such temperatures, so the hot gas, or plasma, is held in place by powerful magnetic fields inside a doughnut-shaped machine called a tokamak. In 2022, researchers in the United States announced that, for the first time, a fusion experiment had produced more energy than the lasers delivered to the fuel. However, the facility as a whole still consumed far more energy than it generated. Most experts believe that commercial fusion power stations are still several decades away, although a number of private companies claim they can achieve it much sooner."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "fen-1-q57",
+     "number": 57,
+     "prompt": "According to the passage, birds that navigate by the Sun ----.",
+     "options": [
+      "are unaffected by the Earth's magnetic field",
+      "learn to do so in planetariums",
+      "cannot fly at night under any circumstances",
+      "need an internal sense of time to account for its movement",
+      "rely entirely on smells near their destination"
+     ],
+     "answer": 3,
+     "explanation": "Güneş'in gökyüzündeki hareketini bir iç saatle hesaba katıyorlar."
+    },
+    {
+     "id": "fen-1-q58",
+     "number": 58,
+     "prompt": "The theory about a protein in the bird's eye ----.",
+     "options": [
+      "was developed by studying birds in cities",
+      "has been proven beyond any doubt",
+      "is one possible explanation of how birds sense magnetic fields",
+      "explains how birds recognise coastlines",
+      "shows that birds are unable to see colours"
+     ],
+     "answer": 2,
+     "explanation": "Mekanizma hâlâ tartışmalı; protein kuramı “one leading theory”, yani olası bir açıklama."
+    },
+    {
+     "id": "fen-1-q59",
+     "number": 59,
+     "prompt": "The author mentions artificial light and electromagnetic noise in order to ----.",
+     "options": [
+      "describe a new method of studying migration",
+      "explain why birds migrate in autumn",
+      "point out a possible threat to birds' ability to navigate",
+      "show that birds prefer to live in cities",
+      "suggest that birds use electricity to navigate"
+     ],
+     "answer": 2,
+     "explanation": "“Worryingly” ile başlayan cümle, şehirlerin kuşların yön bulmasını bozabileceği kaygısını dile getiriyor."
+    }
+   ],
+   "passage": "Every autumn, billions of birds fly thousands of kilometres to warmer regions, often returning in spring to exactly the same nesting sites. How they find their way has puzzled scientists for centuries. It is now clear that birds use several sources of information. Some species navigate by the position of the Sun during the day, adjusting for its movement across the sky with an internal clock. Others rely on the stars; experiments in planetariums have shown that young birds learn to recognise the point in the night sky around which the stars rotate. Many birds can also sense the Earth's magnetic field. The mechanism behind this ability is still debated, but one leading theory suggests that a protein in the bird's eye reacts to magnetic fields, possibly allowing the bird to see the direction of the field as a pattern laid over its normal vision. Landmarks such as coastlines and mountain ranges, and perhaps even smells, help birds fine-tune their route as they approach their destination. Worryingly, recent research suggests that artificial light and electromagnetic noise from cities may interfere with some of these senses, causing birds to become disoriented."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "fen-1-q60",
+     "number": 60,
+     "prompt": "According to the passage, cement production releases carbon dioxide ----.",
+     "options": [
+      "mainly during the transport of concrete",
+      "only when concrete hardens",
+      "both from fuel and from the chemical change in limestone",
+      "in smaller amounts than the aviation industry does",
+      "only because of the fuel burned in kilns"
+     ],
+     "answer": 2,
+     "explanation": "İki kaynak var: yakıtın yanması ve kireçtaşının kimyasal dönüşümü."
+    },
+    {
+     "id": "fen-1-q61",
+     "number": 61,
+     "prompt": "It is stated in the passage that reducing emissions from concrete is difficult partly because ----.",
+     "options": [
+      "limestone is becoming rare",
+      "demand for concrete is falling in developing countries",
+      "concrete cannot be used in cold climates",
+      "few alternative materials are as strong and cheap",
+      "engineers have not proposed any solutions"
+     ],
+     "answer": 3,
+     "explanation": "Betonun dayanıklılığı ve düşük maliyetiyle yarışabilecek az malzeme var."
+    },
+    {
+     "id": "fen-1-q62",
+     "number": 62,
+     "prompt": "The author's view of the solutions mentioned in the passage is that they ----.",
+     "options": [
+      "should be abandoned in favour of other materials",
+      "are too expensive to be worth developing",
+      "will increase the industry's emissions",
+      "have limited impact today but could be effective in the future",
+      "have already solved the problem"
+     ],
+     "answer": 3,
+     "explanation": "Son cümle: henüz büyük fark yaratacak kadar yaygın değiller, ama gelecekte salımları önemli ölçüde azaltabilirler."
+    }
+   ],
+   "passage": "Concrete is the most widely used construction material in the world, and its production has a surprisingly large impact on the climate. The key ingredient, cement, is made by heating limestone and clay to around 1,450 degrees Celsius in huge kilns. This process releases carbon dioxide in two ways: from burning fuel to reach such high temperatures, and from the chemical breakdown of limestone itself, which gives off carbon dioxide as it turns into lime. Together, these emissions account for roughly eight per cent of global carbon dioxide output, more than the entire aviation industry. Reducing them is not simple. Demand for concrete is rising as cities in developing countries expand, and there are few materials that can match its strength, durability and low cost. Engineers are exploring several solutions, including replacing part of the cement with waste products such as ash from coal power stations, capturing carbon dioxide at cement plants and storing it underground, and developing new types of cement that require lower temperatures. Some researchers are even experimenting with concrete that absorbs carbon dioxide from the air as it hardens. None of these approaches is yet used widely enough to make a major difference, but together they could significantly cut the industry's emissions in the coming decades."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "fen-1-q63",
+     "number": 63,
+     "prompt": "According to the passage, the air bubbles in ice cores are useful because they ----.",
+     "options": [
+      "reveal the age of the bedrock beneath the ice",
+      "explain why ice ages occur every 41,000 years",
+      "show how quickly the ice sheet is melting today",
+      "can be used to produce clean drinking water",
+      "contain samples of the atmosphere from different periods"
+     ],
+     "answer": 4,
+     "explanation": "Her katman belirli bir dönemin atmosferinden örnek saklıyor."
+    },
+    {
+     "id": "fen-1-q64",
+     "number": 64,
+     "prompt": "The 800,000-year ice core shows that ----.",
+     "options": [
+      "ice ages occurred every 41,000 years throughout the period",
+      "carbon dioxide levels today are higher than at any time it records",
+      "the Earth was warmer in the past than it is now",
+      "temperatures were unrelated to carbon dioxide levels",
+      "methane levels have always been higher than today"
+     ],
+     "answer": 1,
+     "explanation": "Bugünkü karbondioksit düzeyi o dönemin hiçbir noktasında görülmemiş kadar yüksek."
+    },
+    {
+     "id": "fen-1-q65",
+     "number": 65,
+     "prompt": "Scientists want to find older ice mainly in order to ----.",
+     "options": [
+      "prove that carbon dioxide has no effect on temperature",
+      "measure the heat coming from the Earth",
+      "replace the 800,000-year core, which has been damaged",
+      "understand why the pattern of ice ages changed",
+      "find out when Antarctica was first covered in ice"
+     ],
+     "answer": 3,
+     "explanation": "Yaklaşık bir milyon yıl önce buzul çağı döngüsünün yavaşlamasını anlamak istiyorlar."
+    }
+   ],
+   "passage": "Ice cores drilled from the Antarctic ice sheet are among the most valuable records of the Earth's past climate. As snow falls and is gradually compressed into ice, it traps tiny bubbles of air. Because the ice builds up layer by layer, each section of a core preserves a sample of the atmosphere from a particular period. By analysing these bubbles, scientists can measure how much carbon dioxide and methane the air contained at the time. The chemical composition of the ice itself also reveals the temperature when the snow fell. The longest continuous core obtained so far covers about 800,000 years and shows a clear pattern: periods of high carbon dioxide have consistently coincided with warmer temperatures. It also shows that current carbon dioxide levels are far higher than at any point during that period. Scientists are now searching for older ice, possibly up to 1.5 million years old, in the hope of understanding a puzzling change that occurred about a million years ago, when the cycle of ice ages slowed from roughly every 41,000 years to every 100,000 years. Finding such ice is difficult, because the oldest layers lie near the bedrock, where heat from the Earth can melt them."
+  },
+  {
+   "kind": "okuma",
+   "questions": [
+    {
+     "id": "fen-1-q66",
+     "number": 66,
+     "prompt": "According to the passage, a major disadvantage of traditional numerical models is that they ----.",
+     "options": [
+      "require enormous computing power and time",
+      "cannot divide the atmosphere into cells",
+      "ignore the laws of physics",
+      "are less accurate than simple guesses",
+      "rely entirely on past weather data"
+     ],
+     "answer": 0,
+     "explanation": "Dünyanın en güçlü süper bilgisayarlarını gerektiriyor ve saatlerce çalışıyorlar."
+    },
+    {
+     "id": "fen-1-q67",
+     "number": 67,
+     "prompt": "Meteorologists are cautious about machine-learning forecasts mainly because these systems ----.",
+     "options": [
+      "may perform poorly when conditions differ from anything in their training data",
+      "are not able to forecast more than one day ahead",
+      "take hours to produce a single forecast",
+      "have never matched the accuracy of traditional models",
+      "cannot be run on a single computer"
+     ],
+     "answer": 0,
+     "explanation": "Geçmişten öğrendikleri için eşi görülmemiş olayları öngörmekte zorlanabilirler."
+    },
+    {
+     "id": "fen-1-q68",
+     "number": 68,
+     "prompt": "The passage suggests that, at present, machine learning and traditional models ----.",
+     "options": [
+      "are most useful when used together",
+      "are both unable to predict heatwaves",
+      "are competing to replace each other",
+      "produce exactly the same forecasts",
+      "are no longer used by meteorologists"
+     ],
+     "answer": 0,
+     "explanation": "Uzmanlar iki yaklaşımı rakip değil ortak olarak görüyor; makine öğrenmesi başlangıç koşulları için geleneksel modellere bağlı."
+    }
+   ],
+   "passage": "Weather forecasting has traditionally relied on numerical models: computer programs that divide the atmosphere into a three-dimensional grid and use the laws of physics to calculate how conditions in each cell will change. These models are remarkably accurate, but they require some of the most powerful supercomputers in the world and can take hours to run. In recent years, technology companies have developed forecasting systems based on machine learning. Instead of solving physical equations, these systems are trained on decades of past weather data and learn to recognise patterns that tend to come before particular conditions. Once trained, they can produce a ten-day global forecast in less than a minute on a single computer. In several tests, their forecasts have matched or even exceeded the accuracy of the best traditional models for many variables. Meteorologists remain cautious, however. Because machine-learning systems learn from the past, they may struggle to predict rare or unprecedented events, such as record-breaking heatwaves, which are becoming more common as the climate warms. They also depend on traditional models to provide the starting conditions for each forecast. For now, most experts see the two approaches as partners rather than rivals."
+  },
+  {
+   "kind": "paragraf-tamamlama",
+   "questions": [
+    {
+     "id": "fen-1-q69",
+     "number": 69,
+     "prompt": "Bats are the only mammals capable of true flight. ---- They emit high-pitched sounds and listen to the echoes that bounce back from objects around them. This technique, known as echolocation, allows them to hunt insects even in complete darkness.",
+     "options": [
+      "Birds and insects, by contrast, evolved flight independently.",
+      "In some cultures, bats are seen as symbols of good luck.",
+      "Some bats can live for more than thirty years.",
+      "Their wings are made of thin skin stretched between long finger bones.",
+      "Many species also have a remarkable way of finding food at night."
+     ],
+     "answer": 4,
+     "explanation": "Boşluk, ardından anlatılan ekolokasyona ve gece avlanmaya bir giriş istiyor: gece yiyecek bulma yolu."
+    },
+    {
+     "id": "fen-1-q70",
+     "number": 70,
+     "prompt": "Most of the universe appears to be made of something that cannot be seen. Astronomers noticed that galaxies rotate so quickly that the visible matter they contain could not hold them together. ---- Scientists call this invisible substance dark matter, but despite decades of searching, they still do not know what it is.",
+     "options": [
+      "Some stars are much larger and brighter than the Sun.",
+      "There must therefore be additional mass whose gravity prevents them from flying apart.",
+      "Galaxies come in many shapes, including spirals and ellipses.",
+      "The nearest large galaxy to our own is Andromeda.",
+      "Telescopes have become much more powerful in recent decades."
+     ],
+     "answer": 1,
+     "explanation": "“this invisible substance” ifadesinden önce görünmeyen ek kütleden söz edilmeli."
+    },
+    {
+     "id": "fen-1-q71",
+     "number": 71,
+     "prompt": "Coral reefs cover less than one per cent of the ocean floor. ---- They provide food and shelter for fish, protect coastlines from storms and support the livelihoods of millions of people. Yet rising sea temperatures are causing widespread coral bleaching, threatening their survival.",
+     "options": [
+      "Some fish change colour as they grow older.",
+      "The Great Barrier Reef can be seen from space.",
+      "Many tourists visit tropical islands every year.",
+      "Corals are tiny animals related to jellyfish.",
+      "Nevertheless, they are home to about a quarter of all marine species."
+     ],
+     "answer": 4,
+     "explanation": "Küçük alan kaplamalarına karşın önemli olduklarını söyleyen “Nevertheless” cümlesi akışı kuruyor."
+    },
+    {
+     "id": "fen-1-q72",
+     "number": 72,
+     "prompt": "For centuries, people believed that heavier objects fall faster than lighter ones. ---- He showed that, if air resistance is ignored, all objects fall at the same rate regardless of their mass. Centuries later, an astronaut demonstrated this on the Moon by dropping a hammer and a feather, which landed at the same moment.",
+     "options": [
+      "The Moon has no atmosphere to slow falling objects.",
+      "Gravity on the Moon is about one-sixth of that on Earth.",
+      "Feathers are much lighter than hammers.",
+      "In the late sixteenth century, however, Galileo challenged this idea through careful experiments.",
+      "This belief was first proposed by the Greek philosopher Aristotle."
+     ],
+     "answer": 3,
+     "explanation": "“He showed that …” fikri çürüten bir kişiyi gerektiriyor: Galileo. Aristoteles bu inancı savunan kişi olduğu için uymaz."
+    },
+    {
+     "id": "fen-1-q73",
+     "number": 73,
+     "prompt": "Most smartphones today contain more than thirty different chemical elements. ---- Mining these elements often causes environmental damage, and some come from regions affected by conflict. Recycling old phones could therefore reduce both environmental harm and dependence on unstable supply chains.",
+     "options": [
+      "The first smartphone was released in the 1990s.",
+      "Some of them, such as cobalt and certain rare earth metals, are scarce and difficult to extract.",
+      "Smartphones are now used by more than half of the world's population.",
+      "Batteries are the heaviest component of most phones.",
+      "Smartphone screens are usually made of strengthened glass."
+     ],
+     "answer": 1,
+     "explanation": "Boşluk, elementlerin çıkarılmasının sorunlu olduğunu anlatan sonraki cümleye köprü olmalı."
+    },
+    {
+     "id": "fen-1-q74",
+     "number": 74,
+     "prompt": "Volcanic eruptions can affect the climate of the entire planet. ---- These particles reflect sunlight back into space, cooling the Earth's surface. After the eruption of Mount Pinatubo in 1991, for example, global temperatures fell by about half a degree for more than a year.",
+     "options": [
+      "Volcanic soil is often very fertile and good for farming.",
+      "Lava can reach temperatures of more than 1,000 degrees Celsius.",
+      "Most volcanoes are located along the edges of tectonic plates.",
+      "Large eruptions throw huge amounts of ash and sulphur gases high into the atmosphere.",
+      "Some volcanoes have been inactive for thousands of years."
+     ],
+     "answer": 3,
+     "explanation": "“These particles” ifadesinden önce atmosfere atılan parçacıklardan söz edilmeli."
+    }
+   ]
+  },
+  {
+   "kind": "anlam-bozan",
+   "questions": [
+    {
+     "id": "fen-1-q75",
+     "number": 75,
+     "prompt": "(I) Graphene is a material made of a single layer of carbon atoms arranged in a honeycomb pattern. (II) Despite being only one atom thick, it is about two hundred times stronger than steel. (III) Carbon dating is a method used to estimate the age of ancient organic materials. (IV) It also conducts electricity and heat extremely well. (V) These properties make it a promising material for flexible electronics and better batteries.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 2,
+     "explanation": "Parça grafeni anlatıyor; karbonla yaş tayini (III) konu dışı ve IV'teki “It” grafene dönüyor."
+    },
+    {
+     "id": "fen-1-q76",
+     "number": 76,
+     "prompt": "(I) Tides are caused mainly by the gravitational pull of the Moon on the Earth's oceans. (II) The side of the Earth facing the Moon experiences a high tide, as does the side directly opposite. (III) The Sun also affects tides, though its influence is weaker because it is much farther away. (IV) When the Sun and Moon are aligned, their combined pull produces especially high tides, known as spring tides. (V) The Moon's surface is covered with craters formed by meteorite impacts.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 4,
+     "explanation": "Parça gelgitleri anlatıyor; Ay yüzeyindeki kraterler (V) gelgitle ilgisiz."
+    },
+    {
+     "id": "fen-1-q77",
+     "number": 77,
+     "prompt": "(I) Recycling aluminium requires only about five per cent of the energy needed to produce it from raw ore. (II) Aluminium is the most abundant metal in the Earth's crust. (III) Moreover, aluminium can be recycled again and again without losing its quality. (IV) This is why aluminium cans are among the most commonly recycled items in many countries. (V) Some countries now recycle more than ninety per cent of the cans sold.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Parça alüminyum geri dönüşümünün yararlarını sıralıyor; III'teki “Moreover” I'e ekleme yapıyor. Yer kabuğundaki bolluk (II) bu akışı bozuyor."
+    },
+    {
+     "id": "fen-1-q78",
+     "number": 78,
+     "prompt": "(I) Antibiotic-resistant bacteria are a growing concern for scientists around the world. (II) Some researchers are turning to bacteriophages, viruses that infect and kill specific bacteria. (III) Because each phage targets only certain bacteria, it can destroy harmful strains while leaving beneficial ones unharmed. (IV) The common cold is caused by more than two hundred different viruses. (V) Phage therapy has already saved the lives of several patients with infections that no antibiotic could cure.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 3,
+     "explanation": "Parça fajlarla tedaviyi anlatıyor; soğuk algınlığı virüsleri (IV) konu dışı."
+    },
+    {
+     "id": "fen-1-q79",
+     "number": 79,
+     "prompt": "(I) Desalination is the process of removing salt from seawater to produce fresh water. (II) It has become an important source of drinking water in dry regions such as the Middle East. (III) The Dead Sea is so salty that people can float on its surface without effort. (IV) However, the process consumes large amounts of energy, which makes the water expensive. (V) It also produces a highly salty waste that can harm marine life when it is returned to the sea.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 2,
+     "explanation": "Parça tuzdan arındırmayı ve sakıncalarını anlatıyor; Lut Gölü (III) konu dışı."
+    },
+    {
+     "id": "fen-1-q80",
+     "number": 80,
+     "prompt": "(I) The Earth's magnetic field protects the planet from charged particles streaming from the Sun. (II) Compasses were first used for navigation in China around a thousand years ago. (III) Without this protection, these particles would gradually strip away the atmosphere. (IV) Scientists believe this is what happened to Mars, which lost its global magnetic field billions of years ago. (V) Today Mars has only a thin atmosphere and no liquid water on its surface.",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Parça manyetik alanın koruyucu rolünü anlatıyor; III'teki “this protection” I'e dönüyor. Pusulanın tarihi (II) akışı bozuyor."
+    }
+   ]
+  }
+ ]
+}
