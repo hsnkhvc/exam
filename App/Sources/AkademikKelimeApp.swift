@@ -33,9 +33,16 @@ struct AkademikKelimeApp: App {
 
     var body: some Scene {
         WindowGroup {
+            #if CLOUDKIT_SCHEMA_INIT
             RootView()
                 .environment(model)
                 .modelContainer(model.container)
+                .modifier(CloudKitSchemaInitModifier())
+            #else
+            RootView()
+                .environment(model)
+                .modelContainer(model.container)
+            #endif
         }
     }
 }

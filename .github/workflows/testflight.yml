@@ -109,14 +109,23 @@ jobs:
         run: python3 ci_scripts/asc_signing.py setup
       - name: Arşivle
         if: steps.key.outputs.ready == 'true'
+        env:
+          # Commit mesajında [icloud-dev] varsa: tek seferlik, iCloud Development ortamına bağlı ve
+          # açılışta CloudKit şemasını oluşturan yapı (şema Production'a gönderilmeden önce gerekir).
+          ICLOUD_DEV: ${{ contains(github.event.head_commit.message, '[icloud-dev]') }}
         run: |
           set -o pipefail
+          EXTRA=()
+          if [ "$ICLOUD_DEV" = "true" ]; then
+            echo "iCloud Development yapısı: şema oluşturma açık"
+            EXTRA=(ICLOUD_ENVIRONMENT=Development 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) CLOUDKIT_SCHEMA_INIT')
+          fi
           xcodebuild archive -project AkademikKelime.xcodeproj -scheme AkademikKelime -configuration Release \
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/AkademikKelime.xcarchive" \
             DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" \
             APP_PROFILE_NAME="$APP_PROFILE_NAME" WIDGET_PROFILE_NAME="$WIDGET_PROFILE_NAME" \
             OTHER_CODE_SIGN_FLAGS="--keychain $RUNNER_TEMP/signing.keychain-db" \
-            CURRENT_PROJECT_VERSION="$BUILD_NUMBER" -quiet
+            CURRENT_PROJECT_VERSION="$BUILD_NUMBER" "${EXTRA[@]}" -quiet
       - name: Dışa aktar ve yükle
         if: steps.key.outputs.ready == 'true'
         run: |
