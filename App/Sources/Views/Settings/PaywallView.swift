@@ -15,6 +15,8 @@ struct PaywallView: View {
                         Text("Bütün kelimeler ve paragraflar").font(.title2.bold())
                         Text("Dört bölümün tüm kelimeleri, kalıpları, paragrafları ve soruları. Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır; seviye testi ve günlük plan herkese açıktır.")
                             .foregroundStyle(.secondary)
+                        Text(model.contentSummary(model.activeSection))
+                            .font(.callout.weight(.semibold))
                     }
                     .padding(.vertical, 4)
                 }

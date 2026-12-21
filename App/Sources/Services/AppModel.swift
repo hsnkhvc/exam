@@ -145,6 +145,16 @@ final class AppModel {
         return hasPremium ? Set(paragraphs.map(\.id)) : AccessPolicy.freeParagraphIDs(in: paragraphs)
     }
 
+    /// FR-34: "Bu bölümde 600 kelime ve 50 paragraf var, 100 kelime ve 5 paragrafı açık."
+    func contentSummary(_ section: ExamSection) -> String {
+        let words = content.words(in: section).count
+        let paragraphs = content.paragraphs(in: section).count
+        if hasPremium { return "Bu bölümde \(words) kelime ve \(paragraphs) paragraf var; hepsi açık." }
+        let openWords = min(words, AccessPolicy.freeWordsPerSection)
+        let openParagraphs = min(paragraphs, AccessPolicy.freeParagraphsPerSection)
+        return "Bu bölümde \(words) kelime ve \(paragraphs) paragraf var, \(openWords) kelime ve \(openParagraphs) paragrafı açık."
+    }
+
     func isLocked(_ word: Word) -> Bool { !accessibleWordIDs(word.section).contains(word.id) }
     func isLocked(_ paragraph: Paragraph) -> Bool { !accessibleParagraphIDs(paragraph.section).contains(paragraph.id) }
 
@@ -335,6 +345,8 @@ final class AppModel {
 
     // MARK: - Alıştırma (FR-08)
 
+    /// Günün 5 sorusu: 1 çeviri (okunmuş paragraf varsa), 1 bağlaç ya da edat (günlere göre sırayla),
+    /// kalanı kelime soruları. Çeviri en çok 2 olabilir (FR-20); burada 1 tutulur.
     func todayExercises() -> [Exercise] {
         guard let plan = planRecord?.plan, plan.exerciseTarget > 0 else { return [] }
         let words = content.words(in: plan.section)
@@ -343,8 +355,115 @@ final class AppModel {
         let newWords = plan.newWordIDs.compactMap { content.wordsByID[$0] }
         let learning = words.filter { accessible.contains($0.id) && progress[$0.id]?.status == .learning }
         let pool = words.filter { accessible.contains($0.id) }
-        return ExerciseGenerator.make(count: plan.exerciseTarget, focus: newWords + learning, pool: pool,
-                                      seed: "\(plan.date.iso)-\(plan.section.rawValue)")
+        let seed = "\(plan.date.iso)-\(plan.section.rawValue)"
+        var extra: [Exercise] = []
+        if plan.exerciseTarget >= 4 {
+            // Yalnızca dünden önce okunan paragraflar: gün içinde paragraf okununca sorular kaymasın.
+            extra += practiceExercises(.translation, count: 1, seed: seed, section: plan.section, readBefore: plan.date)
+            let grammar: ExerciseKind = Self.stableParity(plan.date.iso) ? .connector : .preposition
+            extra += practiceExercises(grammar, count: 1, seed: seed, section: plan.section)
+        }
+        let vocabulary = ExerciseGenerator.make(count: plan.exerciseTarget - extra.count, focus: newWords + learning,
+                                                pool: pool, seed: seed)
+        // Kelime soruları önce; çeviri ve dil bilgisi sonda.
+        return vocabulary + extra
+    }
+
+    /// Süreçten sürece değişmeyen çift/tek seçimi (String.hashValue her açılışta değişir).
+    static func stableParity(_ text: String) -> Bool {
+        text.utf8.reduce(0) { ($0 &+ Int($1)) }.isMultiple(of: 2)
+    }
+
+    /// Okunmuş (3 sorusu yanıtlanmış) paragraflar; `before` verilirse o günden önce okunanlar.
+    func readParagraphs(_ section: ExamSection, before: Day? = nil) -> [Paragraph] {
+        let records = (try? context.fetch(FetchDescriptor<ParagraphProgress>())) ?? []
+        let read = Set(records.filter { r in
+            guard let iso = r.readOn else { return false }
+            guard let before else { return true }
+            return iso < before.iso
+        }.map(\.paragraphID))
+        return content.paragraphs(in: section).filter { read.contains($0.id) }
+    }
+
+    /// Ek alıştırmalar (FR-20, FR-21, FR-22). Yalnızca erişilebilir içerikten üretilir.
+    func practiceExercises(_ kind: ExerciseKind, count: Int, seed: String? = nil,
+                           section: ExamSection? = nil, readBefore: Day? = nil) -> [Exercise] {
+        let section = section ?? activeSection
+        let seed = seed ?? UUID().uuidString
+        let accessibleWords = accessibleWordIDs(section)
+        let accessibleParagraphs = accessibleParagraphIDs(section)
+        let words = content.words(in: section).filter { accessibleWords.contains($0.id) }
+        let paragraphs = content.paragraphs(in: section).filter { accessibleParagraphs.contains($0.id) }
+        switch kind {
+        case .translation:
+            let read = readParagraphs(section, before: readBefore).filter { accessibleParagraphs.contains($0.id) }
+            return PracticeGenerator.translations(read: read, pool: paragraphs, count: count, seed: seed,
+                                                  startWithEnglish: Self.stableParity(seed))
+        case .connector:
+            return PracticeGenerator.connectors(from: PracticeGenerator.sentences(paragraphs: paragraphs, words: words),
+                                                count: count, seed: seed)
+        case .preposition:
+            let all = ExamSection.allCases.flatMap { content.words(in: $0) }
+            return PracticeGenerator.prepositionExercises(words: words, allWords: all, count: count, seed: seed,
+                                                          showHint: UserDefaults.standard.object(forKey: Self.prepositionHintKey) as? Bool ?? true)
+        default:
+            return []
+        }
+    }
+
+    static let prepositionHintKey = "prepositionHint"
+
+    // MARK: - Yanlışlarım (FR-24)
+
+    /// Her yanıt buraya bildirilir: yanlışsa listeye girer, listedeki soru üst üste iki kez doğru
+    /// yanıtlanınca çıkar.
+    func recordAnswer(questionID: String, correct: Bool, kind: ExerciseKind, exercise: Exercise? = nil,
+                      section: ExamSection? = nil) {
+        let id = questionID
+        let existing = try? context.fetch(FetchDescriptor<MistakeRecord>(predicate: #Predicate { $0.questionID == id })).first
+        if correct {
+            guard let record = existing else { return }
+            record.correctStreak += 1
+            record.lastAnswered = Date()
+            record.updatedAt = Date()
+            if record.correctStreak >= 2 { context.delete(record) }
+        } else {
+            let payload = exercise.flatMap { try? JSONEncoder().encode($0) }.flatMap { String(data: $0, encoding: .utf8) } ?? ""
+            let record = existing ?? {
+                let created = MistakeRecord(questionID: questionID, section: (section ?? activeSection).rawValue,
+                                            kind: kind.rawValue, payload: payload)
+                context.insert(created)
+                return created
+            }()
+            record.wrongCount += 1
+            record.correctStreak = 0
+            record.lastAnswered = Date()
+            record.updatedAt = Date()
+        }
+        save()
+    }
+
+    func mistakes() -> [MistakeRecord] {
+        _ = revision
+        let section = activeSection.rawValue
+        let all = (try? context.fetch(FetchDescriptor<MistakeRecord>(sortBy: [SortDescriptor(\.lastAnswered, order: .reverse)]))) ?? []
+        return all.filter { $0.section == section }
+    }
+
+    /// Kayıttan yeniden sorulabilir soru. Anlama sorusu içerikten okunur.
+    func exercise(for mistake: MistakeRecord) -> Exercise? {
+        if mistake.kind == ExerciseKind.comprehension.rawValue {
+            guard let q = content.questionsByID[mistake.questionID] else { return nil }
+            return Exercise(id: q.id, kind: .comprehension, wordID: q.wordID ?? "", prompt: q.text, hint: nil,
+                            options: q.options, answerIndex: q.answerIndex, explanation: q.explanation,
+                            paragraphID: q.paragraphID)
+        }
+        return try? JSONDecoder().decode(Exercise.self, from: Data(mistake.payload.utf8))
+    }
+
+    func delete(_ mistake: MistakeRecord) {
+        context.delete(mistake)
+        save()
     }
 
     func recordExerciseAnswered() {

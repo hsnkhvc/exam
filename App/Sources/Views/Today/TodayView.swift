@@ -28,6 +28,7 @@ struct TodayView: View {
                 } else {
                     Text("Plan hazırlanıyor…")
                 }
+                ExtraPracticeSection()
             }
             .navigationTitle("Bugün")
             .navigationDestination(isPresented: $model.showLinkedReview) {

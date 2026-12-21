@@ -7,12 +7,20 @@ struct SettingsView: View {
     @State private var showExamPicker = false
     @State private var showLevelTest = false
     @State private var showPaywall = false
+    @AppStorage(AppModel.prepositionHintKey) private var prepositionHint = true
 
     var body: some View {
         NavigationStack {
             Form {
                 sectionPart
                 reminderPart
+                Section {
+                    Toggle("Edat sorularında Türkçe ipucu", isOn: $prepositionHint)
+                } header: {
+                    Text("Alıştırma")
+                } footer: {
+                    Text("Açıkken edat ve kalıp sorularının altında kalıbın Türkçesi görünür.")
+                }
                 purchasePart
                 Section("Eşitleme") {
                     Label(model.cloudEnabled ? "iCloud ile eşitleniyor" : "iCloud kapalı; ilerleme yalnızca bu cihazda",

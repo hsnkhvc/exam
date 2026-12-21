@@ -120,10 +120,39 @@ final class SmokeTests: XCTestCase {
         app.navigationBars.buttons.element(boundBy: 0).tap()
         shot("11-bugun-ilerleme")
 
+        // Ek çalışma: bağlaç boşluğu (FR-21) ve paragraf listesi (FR-34).
+        let connector = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Bağlaç boşluğu'")).firstMatch
+        XCTAssertTrue(connector.waitForExistence(timeout: 5), "Ek çalışma bölümü")
+        for _ in 0..<4 where !connector.isHittable { app.swipeUp() }
+        tap(connector, "Bağlaç alıştırması")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, "Bağlaç sorusu")
+        shot("16-baglac")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let paragraphList = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Bölümdeki bütün okuma parçaları'")).firstMatch
+        for _ in 0..<4 where !paragraphList.isHittable { app.swipeUp() }
+        tap(paragraphList, "Paragraf listesi")
+        XCTAssertTrue(app.navigationBars["Paragraflar"].waitForExistence(timeout: 5))
+        shot("17-paragraflar")
+        let locked = app.buttons.containing(NSPredicate(format: "label CONTAINS 'kilitli'")).firstMatch
+        if locked.waitForExistence(timeout: 3) && locked.isHittable {
+            locked.tap()
+            XCTAssertTrue(app.buttons["Paketleri gör"].waitForExistence(timeout: 5), "Kilitli paragraf önizlemesi")
+            shot("18-kilitli-paragraf")
+            app.navigationBars.buttons.element(boundBy: 0).tap()
+        }
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
         // Sekmeler.
         tab("Kelimeler").tap()
         XCTAssertTrue(app.buttons.containing(NSPredicate(format: "label CONTAINS 'significant'")).firstMatch.waitForExistence(timeout: 5))
         shot("12-kelimeler")
+        // Yanlışlarım (FR-24): anlama sorularında hep A seçildiği için liste büyük olasılıkla dolu.
+        let mistakesSegment = app.buttons["Yanlış"]
+        if mistakesSegment.waitForExistence(timeout: 3) {
+            mistakesSegment.tap()
+            shot("12b-yanlislar")
+            app.buttons["Tümü"].tap()
+        }
         tab("İlerleme").tap()
         XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label CONTAINS 'Öğrenilen kelime'")).firstMatch.waitForExistence(timeout: 5))
         shot("13-ilerleme")

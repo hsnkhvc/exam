@@ -18,14 +18,22 @@ public struct SeededRandom: RandomNumberGenerator, Sendable {
     }
 }
 
-public enum ExerciseKind: String, Codable, Sendable {
+public enum ExerciseKind: String, Codable, Sendable, CaseIterable {
     case fillBlank = "bosluk"
     case synonym = "esAnlam"
+    case translation = "ceviri"         // FR-20
+    case connector = "baglac"           // FR-21
+    case preposition = "edat"           // FR-22
+    case comprehension = "anlama"       // FR-24: yanlışlarım listesinde anlama sorusu
 
     public var title: String {
         switch self {
         case .fillBlank: return "Boşluk doldurma"
         case .synonym: return "Eş anlam"
+        case .translation: return "Çeviri"
+        case .connector: return "Bağlaç"
+        case .preposition: return "Edat ve kalıp"
+        case .comprehension: return "Anlama"
         }
     }
 }
@@ -33,12 +41,30 @@ public enum ExerciseKind: String, Codable, Sendable {
 public struct Exercise: Codable, Hashable, Identifiable, Sendable {
     public var id: String
     public var kind: ExerciseKind
+    /// İçerik kelimesine bağlıysa kelime kimliği; çeviri, bağlaç ve edat sorularında boş.
     public var wordID: String
     public var prompt: String
-    /// Boşluk doldurmada cümlenin Türkçesi.
+    /// Boşluk doldurmada ipucu; edat sorusunda kalıbın Türkçesi.
     public var hint: String?
     public var options: [String]
     public var answerIndex: Int
+    /// Yanıttan sonra gösterilen kısa Türkçe açıklama.
+    public var explanation: String?
+    /// Çeviri ve bağlaç sorusunda cümlenin geçtiği paragraf.
+    public var paragraphID: String?
+
+    public init(id: String, kind: ExerciseKind, wordID: String, prompt: String, hint: String?,
+                options: [String], answerIndex: Int, explanation: String? = nil, paragraphID: String? = nil) {
+        self.id = id
+        self.kind = kind
+        self.wordID = wordID
+        self.prompt = prompt
+        self.hint = hint
+        self.options = options
+        self.answerIndex = answerIndex
+        self.explanation = explanation
+        self.paragraphID = paragraphID
+    }
 }
 
 /// Alıştırma soruları: örnek cümle ve kalıplardan otomatik üretilir (FR-08).

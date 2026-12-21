@@ -7,6 +7,7 @@ enum Persistence {
 
     static let schema = Schema([
         WordProgress.self, PersonalWord.self, ParagraphProgress.self, UserSettings.self, SectionSettings.self,
+        MistakeRecord.self,
     ])
 
     /// iCloud hesabı varsa CloudKit özel veritabanıyla, yoksa yalnızca yerel çalışır (FR-17).
@@ -45,6 +46,7 @@ enum Persistence {
         run(ParagraphProgress.self, key: \.paragraphID, updatedAt: \.updatedAt)
         run(UserSettings.self, key: \.key, updatedAt: \.updatedAt)
         run(SectionSettings.self, key: \.section, updatedAt: \.updatedAt)
+        run(MistakeRecord.self, key: \.questionID, updatedAt: \.updatedAt)
         try? context.save()
     }
 }

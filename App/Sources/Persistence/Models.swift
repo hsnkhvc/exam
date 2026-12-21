@@ -71,6 +71,30 @@ final class PersonalWord {
     var progressID: String { "p-\(uid)" }
 }
 
+/// Yanlış yanıtlanan soru (FR-24). Anlama sorusunda yalnızca kimlik; alıştırma sorularında
+/// soru kendisi JSON olarak saklanır, çünkü bu sorular içerikten her gün yeniden üretilir.
+/// Üst üste iki doğru yanıtta kayıt silinir.
+@Model
+final class MistakeRecord {
+    var questionID: String = ""
+    var section: String = ""
+    var kind: String = ""
+    var payload: String = ""
+    var wrongCount: Int = 0
+    var correctStreak: Int = 0
+    var lastAnswered: Date = Date()
+    var updatedAt: Date = Date()
+
+    init(questionID: String, section: String, kind: String, payload: String) {
+        self.questionID = questionID
+        self.section = section
+        self.kind = kind
+        self.payload = payload
+        self.lastAnswered = Date()
+        self.updatedAt = Date()
+    }
+}
+
 /// Paragraf ilerlemesi: okundu tarihi, soru yanıtları ve doğru sayısı.
 @Model
 final class ParagraphProgress {

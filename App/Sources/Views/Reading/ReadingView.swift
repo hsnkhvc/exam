@@ -25,10 +25,33 @@ struct ReadingView: View {
 
     var body: some View {
         if model.isLocked(paragraph) {
-            LockedContentView()
+            lockedPreview
         } else {
             content
         }
+    }
+
+    /// FR-34: kilitli paragrafın başlığı ve ilk iki cümlesi, ardından paketler.
+    private var lockedPreview: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Text(paragraph.label)
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                Text(paragraph.title).font(.title2.bold())
+                ForEach(Array(paragraph.sentences.prefix(2).enumerated()), id: \.offset) { _, sentence in
+                    Text(sentence.en).font(.body).lineSpacing(4)
+                }
+                Text("…").font(.title3).foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .mask(LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom))
+                LockedContentView(section: paragraph.section)
+                    .frame(minHeight: 260)
+            }
+            .padding()
+            .readableWidth()
+        }
+        .navigationBarTitleDisplayMode(.inline)
     }
 
     private var content: some View {

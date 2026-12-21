@@ -1,7 +1,8 @@
 import SwiftUI
 import VocabCore
 
-/// Kelime listeleri: tümü, favoriler, zor kelimeler, kişisel kelimeler (FR-09, FR-11).
+/// Kelime listeleri: tümü, favoriler, zor kelimeler, kişisel kelimeler ve yanlış yanıtlanan sorular
+/// (FR-09, FR-11, FR-24).
 struct WordListsView: View {
     @Environment(AppModel.self) private var model
     @State private var list = ListKind.all
@@ -9,7 +10,7 @@ struct WordListsView: View {
     @State private var showPhoto = false
 
     enum ListKind: String, CaseIterable, Identifiable {
-        case all = "Tümü", favorites = "Favoriler", hard = "Zor", personal = "Kişisel"
+        case all = "Tümü", favorites = "Favoriler", hard = "Zor", personal = "Kişisel", mistakes = "Yanlış"
         var id: String { rawValue }
     }
 
@@ -28,6 +29,7 @@ struct WordListsView: View {
                 case .favorites: progressRows(model.favoriteWordIDs(), emptyText: "Kelime kartındaki yıldızla favori ekleyebilirsin.")
                 case .hard: progressRows(model.hardWordIDs(), emptyText: "Tekrarda iki kez Bilmiyorum dediğin ya da bağlam sorusunda yanlış yaptığın kelimeler burada toplanır.")
                 case .personal: personalRows
+                case .mistakes: mistakeRows
                 }
             }
             .searchable(text: $query, prompt: "Kelime ya da anlam ara")
@@ -40,7 +42,18 @@ struct WordListsView: View {
                         Label("Fotoğraftan ekle", systemImage: "camera.viewfinder")
                     }
                 }
-                if list != .all {
+                if list == .mistakes {
+                    ToolbarItem(placement: .topBarLeading) {
+                        NavigationLink {
+                            PracticeSessionView(title: "Yanlışlarım", emptyText: "Yanlış yaptığın soru kalmadı.") {
+                                model.mistakes().compactMap(model.exercise(for:))
+                            }
+                        } label: {
+                            Label("Çalış", systemImage: "arrow.counterclockwise")
+                        }
+                        .disabled(model.mistakes().isEmpty)
+                    }
+                } else if list != .all {
                     ToolbarItem(placement: .topBarLeading) {
                         NavigationLink {
                             ListStudyView(title: list.rawValue, items: studyItems)
@@ -116,9 +129,40 @@ struct WordListsView: View {
         }
     }
 
+    @ViewBuilder
+    private var mistakeRows: some View {
+        let records = model.mistakes()
+        let items = records.compactMap { r in model.exercise(for: r).map { (r, $0) } }
+            .filter { matches($0.1.prompt, $0.1.options[$0.1.answerIndex]) }
+        if items.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Yanlış yaptığın soru yok.")
+                Text("Anlama, alıştırma, çeviri, bağlaç ve edat sorularında yanlış yaptıkların burada toplanır. Bir soruyu üst üste iki kez doğru yanıtlayınca listeden çıkar.")
+                    .foregroundStyle(.secondary)
+            }
+        } else {
+            Section {
+                ForEach(items, id: \.0.questionID) { item in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(item.1.kind.title).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                        Text(item.1.prompt).lineLimit(2)
+                        Text("\(item.0.wrongCount) kez yanlış" + (item.0.correctStreak > 0 ? " · 1 doğru, bir doğru daha" : ""))
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+                .onDelete { offsets in
+                    for i in offsets { model.delete(items[i].0) }
+                }
+            } footer: {
+                Text("Üst üste iki doğru yanıtta soru listeden çıkar.")
+            }
+        }
+    }
+
     private var studyItems: [ReviewItem] {
         switch list {
-        case .all: return []
+        case .all, .mistakes: return []
         case .favorites: return model.favoriteWordIDs().compactMap(model.reviewItem(for:))
         case .hard: return model.hardWordIDs().compactMap(model.reviewItem(for:))
         case .personal: return model.personalWords().compactMap { model.reviewItem(for: $0.progressID) }

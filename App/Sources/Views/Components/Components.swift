@@ -190,13 +190,19 @@ struct Chip: View {
 
 /// Ücretli içerik kilidi.
 struct LockedContentView: View {
+    @Environment(AppModel.self) private var model
     @State private var showPaywall = false
+    var section: ExamSection? = nil
 
     var body: some View {
         ContentUnavailableView {
             Label("Bu içerik paketlere dahil", systemImage: "lock")
         } description: {
-            Text("Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır.")
+            if let section {
+                Text(model.contentSummary(section))
+            } else {
+                Text("Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır.")
+            }
         } actions: {
             Button("Paketleri gör") { showPaywall = true }
                 .buttonStyle(.borderedProminent)
