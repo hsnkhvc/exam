@@ -27,6 +27,11 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 | FR-17 iCloud | `Persistence.makeContainer` (CloudKit özel veritabanı / yerel), `Persistence.deduplicate` + `SyncMerge` | `AccessAndSyncTests.testLastWriterWins` |
 | FR-18 Satın alım | `PurchaseManager` (StoreKit 2, `Transaction.all`, `AppStore.sync`), `AccessPolicy` (90 gün, 100 kelime / 5 paragraf), `PaywallView`, `App/Products.storekit` | `AccessAndSyncTests` |
 | FR-19 Hata bildirimi | `ErrorReport` (mailto: içerik kimliği, uygulama ve içerik sürümü), `ReportButton` | `AccessAndSyncTests.testErrorReportContainsIDs` |
+| FR-20 Çeviri soruları | `PracticeGenerator.translations`, `AppModel.practiceExercises`, `todayExercises`, `ExerciseCard` (paragraf bağlantısı) | `PracticeTests.testTranslationsUseReadParagraphsAndSimilarLengths`, `testNoTranslationsWithoutReadParagraphs` |
+| FR-21 Bağlaç boşluğu | `ConnectorCatalog`, `PracticeGenerator.connectors` | `PracticeTests.testConnectorExercises`, `testConnectorHitsPreferLongerForms`, `testSentenceInitialConnectorShowsPreviousSentence`, UI testi 16 |
+| FR-22 Edat ve kalıp | `PracticeGenerator.prepositionItems`, `prepositionExercises`, `prepositionExclusions`, Ayarlar > Alıştırma | `PracticeTests.testPrepositionItemsExcludeAmbiguousAndInfinitives`, `testPrepositionExercises` |
+| FR-24 Yanlışlarım | `MistakeRecord`, `AppModel.recordAnswer` / `mistakes` / `exercise(for:)`, `WordListsView` (Yanlış), `PracticeSessionView` | UI testi 12b |
+| FR-34 Kilitli içeriği gösterme | `ParagraphListView`, `ReadingView.lockedPreview`, `LockedContentView(section:)`, `AppModel.contentSummary` | UI testi 17–18 |
 
 ## Test senaryoları
 

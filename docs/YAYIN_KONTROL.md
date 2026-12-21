@@ -12,6 +12,7 @@
 | Gizlilik politikası, kullanım şartları, NGSL/NAWL atfı | Atıf Hakkında ekranında. Politika ve şart sayfaları yazılıp `LegalLinks` güncellenmeli. |
 | Mağaza adı, alt başlık, anahtar kelimeler, ekran görüntüleri | Bekliyor (uygulama adı açık soru). |
 | Small Business Program başvurusu | Bekliyor. |
+| iCloud (CloudKit) şeması Production'a dağıtıldı | **Bekliyor.** TestFlight ve App Store sürümleri Production ortamını kullanır. CloudKit Console'da (iCloud.com.hkahveci.akademikkelime) Development şemasındaki kayıt türleri (WordProgress, PersonalWord, ParagraphProgress, UserSettings, SectionSettings, MistakeRecord) ve yeni alanlar (PersonalWord.context, contextTranslation) "Deploy Schema Changes" ile Production'a gönderilmeli. Gönderilmezse uygulama çalışır ama bu kayıtlar cihazlar arasında eşitlenmez. |
 
 ## Yer tutucuların değiştirileceği yerler
 

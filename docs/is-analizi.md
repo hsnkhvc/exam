@@ -67,6 +67,11 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | FR-17 | iCloud eşitleme | İlerleme, listeler ve kişisel kelimeler CloudKit özel veritabanıyla eşitlenir. Çakışmada kelime bazında son güncellenen kayıt kazanır. iCloud kapalıysa uygulama yerel çalışır ve bir kez bilgi verir. |
 | FR-18 | Satın alım ve geri yükleme | StoreKit 2 ile iki ürün: 3 aylık paket (otomatik yenilenmeyen abonelik, 149,99 TL) ve ömür boyu (kalıcı ürün, 349,99 TL). Paketin bitiş tarihi = satın alma tarihi + 90 gün. Satın alım aynı Apple hesabındaki her cihazda giriş gerekmeden açılır; ayarlarda “Satın alımları geri yükle” vardır. Ücretsiz kullanımda her bölümün ilk 100 kelimesi ve 5 paragrafı açıktır; seviye testi ve günlük plan herkese açıktır. |
 | FR-19 | Hata bildirimi | Kelime, paragraf ve soru ekranlarında “Hata bildir” düğmesi, içerik kimliği ve uygulama sürümü yazılı bir e-posta taslağı açar. |
+| FR-20 | Çeviri soruları (sonradan eklendi) | Okunan paragrafların cümlelerinden İngilizce→Türkçe ve Türkçe→İngilizce sorular. Çeldiriciler erişilebilir paragrafların öteki cümleleridir; uzunluk farkı en fazla %30, aynı hedef kelimeyi içerenler önce. 5 kelimeden kısa cümleler sorulmaz. Günlük alıştırmada 1 çeviri sorusu (önceki günlerde okunan paragraflardan); Ek çalışmada ayrı mod. Yanıttan sonra paragrafa bağlantı. |
+| FR-21 | Bağlaç boşluğu (sonradan eklendi) | Yaklaşık 50 bağlaçlık sabit liste; anlam grubu (karşıtlık, sonuç, ekleme, koşul, neden, örnek…) ve cümledeki görevi (zarf, yan cümle bağlacı, edat) kodda. Şıklar aynı görevden ve farklı anlam grubundan seçilir. Cümle başındaki bağlaçta önceki cümle de gösterilir. Büyük harf korunur; yanıttan sonra Türkçe açıklama. |
+| FR-22 | Edat ve kalıp boşluğu (sonradan eklendi) | Tek edatlı, en az iki kelimeli ve edatı doğrudan kelimeden sonra gelen kalıplar. İçerikte aynı kelime başka bir edatla da geçiyorsa ya da kelime elle tutulan dışlama listesindeyse kalıp sorulmaz. "of" soruları bir oturumun en çok üçte biri. Kalıbın Türkçesi ipucu olarak gösterilir; ayardan kapatılabilir. |
+| FR-24 | Yanlışlarım (sonradan eklendi) | Yanlış yanıtlanan anlama, alıştırma, çeviri, bağlaç ve edat soruları Kelimeler sekmesindeki “Yanlış” listesine girer ve oradan yeniden çalışılır. Üst üste iki doğru yanıtta listeden çıkar. iCloud ile eşitlenir. |
+| FR-34 | Kilitli içeriği gösterme (sonradan eklendi) | Bugün ekranındaki Paragraflar listesinde kilitli paragraflar başlık, kelime sayısı ve kilit simgesiyle görünür. Dokununca ilk iki cümle ve paketler gösterilir. Paketler ekranında bölümün içerik sayıları yazar. |
 
 ## Veri modeli
 
@@ -78,7 +83,8 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 | Paragraf | id, bölüm, başlık, cümleler (İngilizce + Türkçe), hedef kelimeler, sorular | Uygulama paketi |
 | Soru | id, tür (ana fikir / çıkarım / bağlam / seviye), paragraf ya da kelime, soru metni, 5 şık, doğru şık, Türkçe açıklama | Uygulama paketi |
 | Kelime ilerlemesi | kelime id, durum (yeni / tanıdık / öğreniliyor / öğrenildi), aralık basamağı, sonraki tekrar tarihi, yanlış sayısı, favori, zor, son güncelleme | Cihaz + iCloud |
-| Kişisel kelime | id, kelime, kök, Türkçe anlam, kaynak (fotoğraf ya da paragraf), geçtiği cümle ve Türkçesi, eklenme tarihi | Cihaz + iCloud |
+| Kişisel kelime | id, kelime, kök, Türkçe anlam, kaynak (fotoğraf ya da paragraf), geçtiği cümle ve Türkçesi, eklenme tarihi |
+| Yanlış soru | soru kimliği, bölüm, tür, soru (alıştırma soruları için JSON), yanlış sayısı, üst üste doğru sayısı, son yanıt tarihi | Cihaz + iCloud |
 | Paragraf ilerlemesi | paragraf id, okundu tarihi, soru yanıtları ve doğru sayısı | Cihaz + iCloud |
 | Kullanıcı ayarları | aktif bölüm, sınav tarihi, seviye, seri, son tamamlanan gün, hatırlatma saati | Cihaz + iCloud |
 | Günlük plan | tarih, yeni kelime ve tekrar hedefi, seçilen paragraf ve sorular, tamamlanan maddeler | Yalnızca cihaz; her gün yeniden hesaplanır |
