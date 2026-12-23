@@ -24,7 +24,7 @@
    {"q": "Although wind power is clean and renewable, its output varies with the weather, so it must be combined with other sources or storage.",
     "o": ["Rüzgâr enerjisi temiz ve yenilenebilir olsa da üretimi hava koşullarına göre değiştiğinden başka kaynaklarla ya da depolamayla birleştirilmelidir.",
           "Rüzgâr enerjisi temiz ve yenilenebilir olduğu için başka kaynaklara ya da depolamaya gerek duymaz.",
-          "Hava koşullarından neredeyse hiç etkilenmeyen rüzgâr enerjisinin, temiz ve yenilenebilir bir kaynak olduğundan başka kaynaklarla ya da depolamayla birleştirilmesi gerekmez.",
+          "Hava koşullarından neredeyse hiç etkilenmeyen rüzgâr enerjisinin, temiz ve yenilenebilir bir kaynak olduğu için başka kaynaklarla ya da depolamayla birleştirilmesi gerekmez.",
           "Rüzgâr enerjisi hava koşullarına bağlı olsa da diğer kaynaklardan daha temiz ve ucuzdur.",
           "Rüzgâr enerjisi başka kaynaklarla birleştirildiğinde temiz ve yenilenebilir olmaktan çıkar."],
     "e": "Karşıtlık (olsa da), neden (değiştiğinden) ve zorunluluk (birleştirilmelidir) yalnızca doğru şıkta var."},
