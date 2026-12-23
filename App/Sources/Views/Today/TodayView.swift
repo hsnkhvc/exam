@@ -107,8 +107,15 @@ struct TodayView: View {
                     Button {
                         showPaywall = true
                     } label: {
-                        PlanRow(icon: "lock", title: "Ücretsiz kelimeler bitti",
-                                detail: "Yeni kelimeler paketlere dahil. Paketleri gör", done: true)
+                        VStack(alignment: .leading, spacing: 0) {
+                            PlanRow(icon: "lock", title: "Ücretsiz kelimeler bitti",
+                                    detail: "Yeni kelimeler paketlere dahil.", done: true)
+                            Text("Paketleri gör")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(Color.accentColor)
+                                .padding(.leading, 40)
+                                .padding(.bottom, 4)
+                        }
                     }
                     .tint(.primary)
                     .accessibilityIdentifier("today-paywall")
