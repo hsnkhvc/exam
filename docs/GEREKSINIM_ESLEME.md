@@ -24,7 +24,7 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 | FR-14 Widget | `Widget/Sources/PlanWidget.swift`, `WidgetSnapshot`, `WidgetBridge`, `DeepLink` | `AccessAndSyncTests` |
 | FR-15 Hatırlatma | `ReminderScheduler` (gün gün bildirim, plan bitince bugünkü iptal), varsayılan 20:00 | — |
 | FR-16 İstatistik | `SectionStatistics`, `StatsView` (deneme sonuçları dâhil) | UI testi 13 |
-| FR-17 iCloud | `Persistence.makeContainer` (CloudKit özel veritabanı / yerel), `Persistence.deduplicate` + `SyncMerge`; ayarlar ve seri `Persistence.mergeSettings` + `SettingsSnapshot`, `AppModel.mergeRemoteChanges` | `AccessAndSyncTests` (`testLastWriterWins`, `testNewDeviceDoesNotEraseSettings`, `testBothDevicesOnboardedKeepNewestChoiceAndStreak`, `testStreakMerge`), UI testi 29 |
+| FR-17 iCloud | `Persistence.makeContainer` (CloudKit özel veritabanı / yerel), `Persistence.deduplicate` + `SyncMerge`; ayarlar ve seri `Persistence.mergeSettings` + `SettingsSnapshot`, `AppModel.mergeRemoteChanges` | `AccessAndSyncTests` (`testLastWriterWins`, `testNewDeviceDoesNotEraseSettings`, `testBothDevicesOnboardedKeepNewestChoiceAndStreak`, `testLevelTestOnNewDeviceKeepsStudiedProgress`, `testStreakMerge`), UI testi 29–30 |
 | FR-18 Satın alım | `PurchaseManager` (StoreKit 2, `Transaction.all`, `AppStore.sync`), `AccessPolicy` (90 gün, 100 kelime / 5 paragraf), `PaywallView`, `App/Products.storekit` | `AccessAndSyncTests` |
 | FR-19 Hata bildirimi | `ErrorReport` (mailto: içerik kimliği, uygulama ve içerik sürümü), `ReportButton` | `AccessAndSyncTests.testErrorReportContainsIDs` |
 | FR-20 Çeviri soruları | `PracticeGenerator.translations`, `AppModel.practiceExercises`, `todayExercises`, `ExerciseCard` (paragraf bağlantısı) | `PracticeTests.testTranslationsUseReadParagraphsAndSimilarLengths`, `testNoTranslationsWithoutReadParagraphs` |
@@ -71,5 +71,6 @@ iPhone ve iPad'de elle denenmesi gerekenleri gösterir.
 - **Alıştırma çeldiricileri** hedef kelimenin eş anlamlısı olamaz ve onunla ortak bir Türkçe anlam taşıyamaz (iki doğru cevabı önlemek için). Otomatik üretim yine de anlamca yakın, dilbilgisi olarak uyan bir çeldirici seçebilir (ör. "can _____ quality of life" sorusunda "affect"); bu sınırlama bilinen bir risk.
 - **Liste çalışması** (favori, zor, kişisel) tekrar takvimini değiştirmez.
 - **Ayarların birleştirilmesi:** ayar kaydı ilk kurulum bitmeden oluşturulmaz. Birden çok kayıt varsa kurulumu bitmiş ve en son değiştirilmiş olan kalır; bitişik ya da örtüşen seriler toplanır. Bozulan seri kayda yazılmaz, yalnızca gösterimde sıfırlanır.
+- **Kelime kayıtlarının birleştirilmesi:** aynı kelimenin iki kaydı varsa daha çok çalışılmış olan kalır (tekrar edilmiş > yeni öğrenilmiş > seviye testinden tanıdık > yeni); eşitlikte son güncellenen. Favori korunur.
 - **Şık uzunluğu:** doğru şık soruların en çok %30'unda tek başına en uzun şık olabilir (rastgele beklenti %20). Testler denetler; ölçüm `tools/length_bias.py`.
 - **Bölüm ilerlemesi yüzdesi** = (öğrenildi + tanıdık) ÷ bölümdeki kelime.

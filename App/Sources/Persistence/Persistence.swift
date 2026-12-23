@@ -42,7 +42,7 @@ enum Persistence {
             let r = SyncMerge.resolve(all, key: key, updatedAt: updatedAt)
             for item in r.discard { context.delete(item) }
         }
-        run(WordProgress.self, key: \.wordID, updatedAt: \.updatedAt)
+        mergeProgress(context)
         run(PersonalWord.self, key: \.uid, updatedAt: \.updatedAt)
         run(ParagraphProgress.self, key: \.paragraphID, updatedAt: \.updatedAt)
         keepLevelResults(context)
@@ -50,6 +50,22 @@ enum Persistence {
         run(MistakeRecord.self, key: \.questionID, updatedAt: \.updatedAt)
         run(MockAttempt.self, key: \.uid, updatedAt: \.updatedAt)
         if context.hasChanges { try? context.save() }
+    }
+
+    /// Yeni cihazda çözülen seviye testi, iCloud'dan sonra gelen kelime ilerlemesini ezmesin.
+    @MainActor
+    private static func mergeProgress(_ context: ModelContext) {
+        guard let all = try? context.fetch(FetchDescriptor<WordProgress>()) else { return }
+        for (_, group) in Dictionary(grouping: all, by: \.wordID) where group.count > 1 {
+            let snapshots = group.map { ProgressSnapshot(srs: $0.srs, isFavorite: $0.isFavorite, updatedAt: $0.updatedAt) }
+            guard let merged = SyncMerge.mergeProgress(snapshots) else { continue }
+            for (i, record) in group.enumerated() where i != merged.keep { context.delete(record) }
+            guard merged.value != snapshots[merged.keep] else { continue }
+            let record = group[merged.keep]
+            record.srs = merged.value.srs
+            record.isFavorite = merged.value.isFavorite
+            record.updatedAt = merged.value.updatedAt
+        }
     }
 
     /// İkinci cihazda yeniden seçilen sınav, ilk cihazdaki seviye testi sonucunu silmesin.

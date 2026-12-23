@@ -82,6 +82,47 @@ final class AccessAndSyncTests: XCTestCase {
         XCTAssertEqual([a, b][ab.keep], [b, a][ba.keep])
     }
 
+    func testLevelTestOnNewDeviceKeepsStudiedProgress() throws { // T-16
+        let today = Fixtures.day("2027-01-10")
+        let later = t0.addingTimeInterval(86_400)
+        let learned = ProgressSnapshot(srs: SRSState(status: .learned, stage: 4, nextReview: today, wrongCount: 1), updatedAt: t0)
+        let introduced = SpacedRepetition.introduce(.new, today: today)
+        let fromNewDevice: [ProgressSnapshot] = [
+            ProgressSnapshot(srs: .new, isFavorite: true, updatedAt: later),
+            ProgressSnapshot(srs: SpacedRepetition.markFamiliar(.new, today: today), updatedAt: later),
+            ProgressSnapshot(srs: introduced, updatedAt: later),
+        ]
+        for new in fromNewDevice {
+            for items in [[learned, new], [new, learned]] {
+                let merged = try XCTUnwrap(SyncMerge.mergeProgress(items))
+                XCTAssertEqual(items[merged.keep], learned)
+                XCTAssertEqual(merged.value.srs, learned.srs)
+                XCTAssertEqual(merged.value.isFavorite, new.isFavorite, "favori kaybolmamalı")
+                XCTAssertEqual(merged.value.updatedAt, learned.updatedAt)
+            }
+        }
+        // Yeni öğrenilen kelime, daha yeni tarihli seviye testi kaydına üstün gelir.
+        let started = ProgressSnapshot(srs: introduced, updatedAt: t0)
+        XCTAssertEqual(SyncMerge.mergeProgress([fromNewDevice[1], started])?.value, started)
+        XCTAssertNil(SyncMerge.mergeProgress([]))
+    }
+
+    func testReviewedOnBothDevicesNewestWins() throws { // T-16
+        let today = Fixtures.day("2027-01-10")
+        let old = ProgressSnapshot(srs: SRSState(status: .learned, stage: 4, nextReview: today), updatedAt: t0)
+        // Yeni cihazda "Bilmiyorum" denmiş: daha yeni ve gerçek bir değerlendirme.
+        let new = ProgressSnapshot(srs: SpacedRepetition.review(.new, grade: .again, today: today).state,
+                                   updatedAt: t0.addingTimeInterval(60))
+        for items in [[old, new], [new, old]] {
+            XCTAssertEqual(SyncMerge.mergeProgress(items)?.value, new)
+        }
+        // Sonradan zor işaretlenen kelime, eski çalışılmış kayıt kalsa da zor listesinde kalır.
+        let hard = ProgressSnapshot(srs: SRSState(isHard: true), updatedAt: t0.addingTimeInterval(60))
+        let merged = try XCTUnwrap(SyncMerge.mergeProgress([old, hard]))
+        XCTAssertEqual(merged.value.srs.stage, 4)
+        XCTAssertTrue(merged.value.srs.isHard)
+    }
+
     func testStreakMerge() {
         func s(_ count: Int, _ last: String?) -> StreakState { StreakState(count: count, lastCompletedDay: last.map(Fixtures.day)) }
         XCTAssertEqual(SyncMerge.mergeStreaks([]), s(0, nil))

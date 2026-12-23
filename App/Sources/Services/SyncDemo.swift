@@ -3,7 +3,8 @@ import SwiftData
 import VocabCore
 
 /// UI testi için iCloud'dan gelmiş gibi duran kayıtlar (`-syncDemo`): eski cihazın gerçek ayarları ve yeni
-/// kurulumun daha yeni tarihli boş ayar kaydı. Ücretsiz 100 kelimenin hepsi öğrenilmiştir.
+/// kurulumun daha yeni tarihli boş ayar kaydı. Ücretsiz 100 kelimenin hepsi eski cihazda
+/// öğrenilmiş, yeni cihazda ise seviye testiyle "tanıdık" işaretlenmiştir.
 enum SyncDemo {
     static let isActive = ProcessInfo.processInfo.arguments.contains("-syncDemo")
 
@@ -40,7 +41,11 @@ enum SyncDemo {
         for word in words where free.contains(word.id) {
             let p = WordProgress(wordID: word.id, section: section.rawValue)
             p.srs = SRSState(status: .learned, stage: 3, nextReview: today.adding(days: 9))
+            p.updatedAt = monthAgo
             context.insert(p)
+            let familiar = WordProgress(wordID: word.id, section: section.rawValue)
+            familiar.srs = SpacedRepetition.markFamiliar(.new, today: today)
+            context.insert(familiar)
         }
         try? context.save()
     }

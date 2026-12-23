@@ -220,6 +220,13 @@ final class SmokeTests: XCTestCase {
                       "İlk kurulum yeniden açılmamalı")
         XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label == 'Seri 12 gün'")).firstMatch.exists, "Seri korunmalı")
         shot("29-kelimeler-bitti")
+        // Yeni cihazdaki seviye testi, eski cihazda öğrenilen 100 kelimeyi "tanıdık"a düşürmemeli.
+        tab("İlerleme").tap()
+        XCTAssertTrue(app.descendants(matching: .any).containing(
+            NSPredicate(format: "label CONTAINS 'Öğrenilen kelime' AND label CONTAINS '100'")).firstMatch.waitForExistence(timeout: 5),
+            "Kelime ilerlemesi korunmalı")
+        shot("30-ilerleme-korundu")
+        tab("Bugün").tap()
         tap(app.buttons["today-paywall"], "Paketlere yönlendirme")
         XCTAssertTrue(app.staticTexts["Bütün kelimeler ve paragraflar"].waitForExistence(timeout: 5))
     }
