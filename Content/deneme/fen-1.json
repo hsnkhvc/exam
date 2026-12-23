@@ -473,7 +473,7 @@
      "options": [
       "solar panels have become cheaper in recent years",
       "renewable sources could meet a much larger share of our electricity needs",
-      "the sun will continue to shine for billions of years",
+      "the sun will continue to shine for another five billion years before it dies",
       "electricity was generated at night",
       "coal power stations had been closed long ago"
      ],
@@ -517,7 +517,7 @@
       "which the atmosphere contains mostly nitrogen",
       "when the sun is low on the horizon",
       "so that we can see it during the day",
-      "because the oceans reflect their colour onto the clouds"
+      "because the oceans reflect their own blue colour onto the clouds and the air above them"
      ],
      "answer": 0,
      "explanation": "“The reason … is that …” yapısı; bilimsel açıklama da yalnızca bu şıkta doğru."
@@ -542,7 +542,7 @@
      "prompt": "Although some scientists predicted that the experiment would fail, ----.",
      "options": [
       "it was expected to be very expensive",
-      "it was cancelled because of a lack of funding",
+      "it was cancelled at the last minute because of a lack of funding and staff",
       "most of them refused to take part",
       "they had not been told about the equipment",
       "it produced results that confirmed the original hypothesis"
@@ -557,7 +557,7 @@
      "options": [
       "but its atoms are arranged in a disordered pattern more typical of a liquid",
       "since it melts at very low temperatures",
-      "and therefore it can be easily shaped when cold",
+      "and therefore it can be bent into almost any shape without first being heated in a furnace",
       "unless it is heated in a furnace",
       "which was invented by the ancient Egyptians"
      ],
@@ -597,7 +597,7 @@
      "number": 41,
      "prompt": "No matter how powerful telescopes become, ----.",
      "options": [
-      "astronomers have discovered thousands of new galaxies",
+      "astronomers have discovered thousands of new galaxies during the last thirty years",
       "the Hubble Space Telescope was launched in 1990",
       "they were first used by Galileo in 1609",
       "they are usually built on high mountains",
@@ -618,7 +618,7 @@
      "options": [
       "Oda sıcaklığında katı olan cıva, döküldüğünde tehlikeli olduğu için artık termometrelerde kullanılmamaktadır.",
       "Çoğu metalin aksine cıva oda sıcaklığında sıvıdır; bu da onu termometrelerde yararlı, ancak döküldüğünde tehlikeli kılar.",
-      "Cıva, çoğu metal gibi oda sıcaklığında sıvı olduğu için termometrelerde kullanılır ve döküldüğünde zararsızdır.",
+      "Cıva, çoğu metal gibi oda sıcaklığında sıvı olduğu için termometrelerde yaygın olarak kullanılır ve döküldüğünde tehlike yaratmaz.",
       "Çoğu metal oda sıcaklığında sıvı olduğundan cıva termometrelerde tehlikeli bir madde olarak görülür.",
       "Cıvanın oda sıcaklığında sıvı olması onu yalnızca termometrelerde yararlı kılar."
      ],
@@ -632,7 +632,7 @@
      "options": [
       "Teleskop icat edildikten sonra gökbilimciler Dünya'nın evrenin merkezinde olduğunu kanıtladılar.",
       "Teleskobun icadından önce gökbilimciler Dünya'nın evrenin merkezinde olmadığını biliyordu.",
-      "Teleskobun icadı, gökbilimcilerin Dünya'nın evrendeki yerini tartışmasını hemen sona erdirdi.",
+      "Teleskobun icadı, gökbilimcilerin Dünya'nın evrenin merkezinde olup olmadığı konusundaki tartışmasını hemen sona erdirdi.",
       "Gökbilimciler teleskobu, Dünya'nın evrenin merkezinde olmadığını göstermek amacıyla icat ettiler.",
       "Gökbilimciler, Dünya'nın evrenin merkezinde olmadığını ancak teleskobun icadından sonra gösterebildiler."
      ],
@@ -648,7 +648,7 @@
       "Yeni barajın yaklaşık iki milyon eve elektrik sağlaması için mühendislerin tahminlerinin doğrulanması gerekiyor.",
       "Mühendislere göre yeni baraj şu anda iki milyondan fazla eve elektrik sağlıyor.",
       "Yeni baraj tam kapasiteyle çalışmaya başlamadan önce yaklaşık iki milyon eve elektrik sağlamıştı.",
-      "Mühendisler, yeni barajın iki milyon evin elektrik ihtiyacını karşılamaya yetmeyeceğini düşünüyor."
+      "Mühendisler, yeni barajın tam olarak faaliyete geçse bile yaklaşık iki milyon evin elektrik ihtiyacını karşılamaya yetmeyeceğini düşünüyor."
      ],
      "answer": 0,
      "explanation": "“will supply” (sağlayacak), “once it is fully operational” (tam olarak faaliyete geçtiğinde) ve “around” (yaklaşık) doğru şıkta karşılanıyor."
@@ -662,7 +662,7 @@
       "Rüzgâr enerjisi başka kaynaklarla birleştirildiğinde temiz ve yenilenebilir olmaktan çıkar.",
       "Rüzgâr enerjisi hava koşullarına bağlı olsa da diğer kaynaklardan daha temiz ve ucuzdur.",
       "Rüzgâr enerjisi temiz ve yenilenebilir olduğu için başka kaynaklara ya da depolamaya gerek duymaz.",
-      "Hava koşullarından etkilenmeyen rüzgâr enerjisi, temiz ve yenilenebilir bir kaynak olarak tek başına yeterlidir."
+      "Hava koşullarından neredeyse hiç etkilenmeyen rüzgâr enerjisinin, temiz ve yenilenebilir bir kaynak olduğundan başka kaynaklarla ya da depolamayla birleştirilmesi gerekmez."
      ],
      "answer": 0,
      "explanation": "Karşıtlık (olsa da), neden (değiştiğinden) ve zorunluluk (birleştirilmelidir) yalnızca doğru şıkta var."
@@ -723,7 +723,7 @@
       "The new material is attracting interest in many industries except aviation, as it is as heavy as steel.",
       "The aviation industry has replaced steel with the new material, which is heavier but stronger.",
       "The new material is attracting interest in the aviation industry because it is both lighter and stronger than steel.",
-      "The new material is lighter than steel but not as strong, so it has attracted little interest in aviation."
+      "The new material is lighter than steel but not as strong, so it has attracted little interest in the aviation industry so far."
      ],
      "answer": 3,
      "explanation": "“hem daha hafif hem de daha dayanıklı” = both lighter and stronger; “olduğu için” = because."
@@ -737,7 +737,7 @@
       "Data from the earthquake could not reach the measuring stations, so its magnitude was never calculated.",
       "The magnitude of the earthquake was recalculated after the data reaching the measuring stations had been examined.",
       "The measuring stations recalculated the earthquake's magnitude before any data had reached them.",
-      "The magnitude of the earthquake was calculated only once, as soon as the data reached the stations."
+      "The magnitude of the earthquake was calculated only once, as soon as the first data had reached the measuring stations."
      ],
      "answer": 2,
      "explanation": "“yeniden hesaplandı” = was recalculated; “incelenmesinden sonra” = after … had been examined."
@@ -776,7 +776,7 @@
      "prompt": "Kuraklık süreleri uzadıkça bazı bölgelerde tarım yapmak giderek zorlaşacak.",
      "options": [
       "Farming has become easier in some regions despite longer periods of drought.",
-      "Farming will become difficult in all regions unless droughts become longer.",
+      "Farming will become increasingly difficult in all regions unless periods of drought become much longer.",
       "As farming becomes more difficult, periods of drought will become shorter in some regions.",
       "In some regions, longer periods of drought have been caused by farming.",
       "As periods of drought become longer, farming will become increasingly difficult in some regions."
@@ -810,7 +810,7 @@
      "options": [
       "they are cheaper than lasers",
       "they help to extract hydrogen from seawater",
-      "they reduce the temperature of the plasma to a safe level",
+      "they reduce the temperature of the plasma to a level that is safe for the walls",
       "no material could survive contact with the extremely hot plasma",
       "they turn helium back into hydrogen"
      ],
@@ -826,7 +826,7 @@
       "failed to produce any energy at all",
       "was carried out by a private company",
       "was an important step but did not make fusion a practical energy source",
-      "proved that commercial fusion stations can be built within a few years"
+      "proved that commercial fusion stations can be built within the next few years"
      ],
      "answer": 3,
      "explanation": "Deney yakıta verilenden fazla enerji üretti, ama tesis bütün olarak ürettiğinden çok daha fazlasını tüketti; ticari santraller hâlâ uzak."
@@ -846,7 +846,7 @@
       "learn to do so in planetariums",
       "cannot fly at night under any circumstances",
       "need an internal sense of time to account for its movement",
-      "rely entirely on smells near their destination"
+      "rely entirely on familiar smells when they are close to their destination"
      ],
      "answer": 3,
      "explanation": "Güneş'in gökyüzündeki hareketini bir iç saatle hesaba katıyorlar."
@@ -874,7 +874,7 @@
       "explain why birds migrate in autumn",
       "point out a possible threat to birds' ability to navigate",
       "show that birds prefer to live in cities",
-      "suggest that birds use electricity to navigate"
+      "suggest that birds use electricity from power lines to find their way"
      ],
      "answer": 2,
      "explanation": "“Worryingly” ile başlayan cümle, şehirlerin kuşların yön bulmasını bozabileceği kaygısını dile getiriyor."
@@ -918,7 +918,7 @@
      "number": 62,
      "prompt": "The author's view of the solutions mentioned in the passage is that they ----.",
      "options": [
-      "should be abandoned in favour of other materials",
+      "should be abandoned in favour of other materials such as wood and steel",
       "are too expensive to be worth developing",
       "will increase the industry's emissions",
       "have limited impact today but could be effective in the future",
@@ -952,7 +952,7 @@
      "number": 64,
      "prompt": "The 800,000-year ice core shows that ----.",
      "options": [
-      "ice ages occurred every 41,000 years throughout the period",
+      "ice ages occurred regularly every 41,000 years throughout the whole period",
       "carbon dioxide levels today are higher than at any time it records",
       "the Earth was warmer in the past than it is now",
       "temperatures were unrelated to carbon dioxide levels",
@@ -1003,7 +1003,7 @@
       "may perform poorly when conditions differ from anything in their training data",
       "are not able to forecast more than one day ahead",
       "take hours to produce a single forecast",
-      "have never matched the accuracy of traditional models",
+      "have never matched the accuracy of traditional models, even for short-term forecasts",
       "cannot be run on a single computer"
      ],
      "answer": 0,
@@ -1050,7 +1050,7 @@
      "options": [
       "Some stars are much larger and brighter than the Sun.",
       "There must therefore be additional mass whose gravity prevents them from flying apart.",
-      "Galaxies come in many shapes, including spirals and ellipses.",
+      "Galaxies come in many shapes, including spirals, ellipses and others with no regular form at all.",
       "The nearest large galaxy to our own is Andromeda.",
       "Telescopes have become much more powerful in recent decades."
      ],
@@ -1064,7 +1064,7 @@
      "options": [
       "Some fish change colour as they grow older.",
       "The Great Barrier Reef can be seen from space.",
-      "Many tourists visit tropical islands every year.",
+      "Many tourists visit tropical islands every year to swim, sail and enjoy the sunshine.",
       "Corals are tiny animals related to jellyfish.",
       "Nevertheless, they are home to about a quarter of all marine species."
      ],
@@ -1092,7 +1092,7 @@
      "options": [
       "The first smartphone was released in the 1990s.",
       "Some of them, such as cobalt and certain rare earth metals, are scarce and difficult to extract.",
-      "Smartphones are now used by more than half of the world's population.",
+      "Smartphones are now used by more than half of the world's population, including many people in poorer countries.",
       "Batteries are the heaviest component of most phones.",
       "Smartphone screens are usually made of strengthened glass."
      ],

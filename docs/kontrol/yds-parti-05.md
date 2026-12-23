@@ -271,7 +271,7 @@ Açıklama: Kahkaha öncelikle bağları güçlendiren toplumsal bir işarettir.
 - A) rare
 - B) easily spread to others ✅
 - C) loud
-- D) dangerous
+- D) dangerous for older people
 - E) false
 
 Açıklama: 'highly contagious' başkalarına kolayca geçen demektir.
@@ -345,7 +345,7 @@ Açıklama: Metin hızlı ve yavaş dillerin bilgiyi neden benzer hızlarda akta
 - A) is not limited by the constraints of the human brain
 - B) usually conveys more information than a slow one
 - C) does not necessarily communicate more information per second ✅
-- D) is much harder for the human brain to process
+- D) is much harder for the human brain to process than a slow one
 - E) has more information in each of its syllables
 
 Açıklama: Hızlı konuşulan dillerde her hece daha az bilgi taşır; saniyede daha fazla bilgi aktarmaz.

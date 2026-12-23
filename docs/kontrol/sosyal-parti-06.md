@@ -222,7 +222,7 @@ Açıklama: Dernekler ağlar ve güven yaratır; üyelikteki düşüş sosyal se
 - A) shared by both sides ✅
 - B) lost
 - C) weak
-- D) hidden
+- D) hidden from the public
 - E) official
 
 Açıklama: 'mutual trust' iki tarafın da paylaştığı, karşılıklı güven demektir.
@@ -307,7 +307,7 @@ Açıklama: Akrabalar haneler arasında bakım ve destek sağlamayı sürdürüy
 - B) temporary
 - C) given in both directions ✅
 - D) legal
-- E) paid
+- E) paid for by the government
 
 Açıklama: 'a reciprocal pattern' iki yönlü, karşılıklı bir örüntü demektir.
 

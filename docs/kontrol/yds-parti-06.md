@@ -315,7 +315,7 @@ Açıklama: Sakinler manzara nedeniyle itiraz ediyor; açık deniz santralleri m
 
 - A) dangerous
 - B) cheap
-- C) powerful
+- C) extremely powerful
 - D) permanent
 - E) not continuous ✅
 

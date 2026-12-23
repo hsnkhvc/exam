@@ -473,7 +473,7 @@
      "options": [
       "the law has been changed in several countries",
       "young people might take a greater interest in politics",
-      "many teenagers will have joined political parties",
+      "many teenagers will have joined political parties by the next election",
       "turnout had risen in the last election",
       "they would have voted for different parties"
      ],
@@ -529,7 +529,7 @@
      "options": [
       "teachers have used computers for decades",
       "the internet was invented in the 1960s",
-      "they would have chosen different subjects",
+      "they would have chosen different subjects at university",
       "they had been reading fewer books",
       "they will remain vulnerable to misinformation"
      ],
@@ -544,7 +544,7 @@
       "Gutenberg is known as the father of printing",
       "the internet has transformed access to information today",
       "libraries were built in most European cities",
-      "many people still prefer printed newspapers",
+      "many people still prefer printed newspapers to reading the news online",
       "books were very expensive before it was invented"
      ],
      "answer": 1,
@@ -569,7 +569,7 @@
      "number": 39,
      "prompt": "While some historians see the treaty as a turning point, ----.",
      "options": [
-      "many documents from that period have been lost",
+      "many documents from that period have been lost or damaged over the centuries",
       "it is still studied in schools today",
       "others argue that its effects have been greatly exaggerated",
       "it was signed by twelve countries in 1648",
@@ -587,7 +587,7 @@
       "which made libraries less popular",
       "unless they have access to books",
       "even though they had never learned to read",
-      "so that their parents had bought fewer books"
+      "so that their parents had bought fewer books and magazines for the house"
      ],
      "answer": 0,
      "explanation": "Olasılığı artıran koşul: kitaplara kolay ulaşılabilen bir evde büyümek."
@@ -648,7 +648,7 @@
       "Tarihçilere göre on dördüncü yüzyıl Avrupa'sında vebaya yol açan temel etken savaştı.",
       "On dördüncü yüzyıl Avrupa'sında savaşlar nüfusu artırmış, veba ise yalnızca bazı bölgeleri etkilemiştir.",
       "Pek çok tarihçi bugün on dördüncü yüzyıl Avrupa'sındaki nüfus düşüşünün temel nedeninin savaş değil veba olduğuna inanıyor.",
-      "Pek çok tarihçi, on dördüncü yüzyıl Avrupa'sında nüfusun hem veba hem de savaş nedeniyle eşit ölçüde azaldığını düşünüyor."
+      "Pek çok tarihçi bugün, on dördüncü yüzyıl Avrupa'sında nüfusun hem veba hem de savaş nedeniyle eşit ölçüde azaldığını düşünüyor."
      ],
      "answer": 3,
      "explanation": "“the plague, rather than war” = savaş değil veba; “now believe” = bugün inanıyor."
@@ -660,7 +660,7 @@
      "options": [
       "Acil önlem alınsa bile dünyada konuşulan dillerin yarısı yüzyılın sonunda yok olacak.",
       "Acil önlem alındığı takdirde dünyadaki dillerin sayısı yüzyılın sonuna kadar iki katına çıkabilir.",
-      "Dünyada konuşulan dillerin sayısı geçen yüzyılda yarı yarıya azaldığı için acil önlem alınmalıdır.",
+      "Dünyada konuşulan dillerin sayısı geçen yüzyılda yarı yarıya azaldığı için bir an önce önlem alınmalıdır.",
       "Yüzyılın sonuna kadar dillerin yarısının korunması için alınan acil önlemler yetersiz kaldı.",
       "Acil önlem alınmazsa dünyada konuşulan dillerin sayısı yüzyılın sonuna kadar yarı yarıya azalabilir."
      ],
@@ -674,7 +674,7 @@
      "options": [
       "Araştırmacılara göre gönüllü çalışmak, kişilerin yaşam doyumunu kesinlikle artırır.",
       "Araştırmacılar, düzenli olarak gönüllü çalışan kişilerin çalışmayanlara göre daha yüksek yaşam doyumu bildirdiğini buldu.",
-      "Araştırmacılar, yaşam doyumu yüksek olan kişilerin gönüllü çalışmaya daha az zaman ayırdığını buldu.",
+      "Araştırmacılar, yaşam doyumu daha yüksek olan kişilerin düzenli olarak gönüllü çalışmaya diğerlerine göre daha az zaman ayırdığını buldu.",
       "Araştırmacılar, insanları düzenli olarak gönüllü çalışmaya teşvik etmenin yollarını buldu.",
       "Araştırmacılar, gönüllü çalışan ve çalışmayan kişilerin yaşam doyumu arasında fark bulamadı."
      ],
@@ -706,7 +706,7 @@
      "prompt": "Sosyal medya, haberlerin hızla yayılmasını sağlarken yanlış bilgilerin de aynı hızla dolaşmasına neden oluyor.",
      "options": [
       "Social media spreads news quickly, but it prevents false information from circulating.",
-      "Because false information spreads quickly, social media has become a less popular source of news.",
+      "Because false information spreads as fast as real news, social media has become a much less popular source of news.",
       "News spread quickly before social media, which has caused false information to circulate.",
       "Social media allows false information to spread more slowly than real news.",
       "While social media allows news to spread quickly, it also causes false information to circulate just as fast."
@@ -737,7 +737,7 @@
       "Learning the language is the first step that all migrants take in their new country.",
       "Most migrants find it easy to learn the language of their new country.",
       "According to most migrants, finding a job is harder than learning the language.",
-      "Few migrants consider learning the language necessary for adapting to their new country."
+      "Few migrants consider learning the language to be a necessary part of adapting to life in their new country."
      ],
      "answer": 0,
      "explanation": "“Göçmenlerin çoğu” = most migrants; “en zor parçası olarak görüyor” = see … as the most difficult part."
@@ -776,7 +776,7 @@
      "prompt": "Kadınların iş gücüne katılımı arttıkça çocuk bakımı hizmetlerine olan talep de artmaktadır.",
      "options": [
       "More women would join the workforce if childcare services were free.",
-      "Women's participation in the workforce depends entirely on the cost of childcare services.",
+      "Women's participation in the workforce depends entirely on the cost and quality of childcare services.",
       "The demand for childcare services has fallen as more women have joined the workforce.",
       "As women's participation in the workforce increases, so does the demand for childcare services.",
       "As the demand for childcare increases, fewer women participate in the workforce."
@@ -796,7 +796,7 @@
      "options": [
       "make welfare systems more complicated",
       "be paid only to people who are unemployed",
-      "encourage companies to replace workers with machines",
+      "encourage companies to replace more of their workers with machines and robots",
       "give people more freedom to change careers or care for family members",
       "require large cuts to public services"
      ],
@@ -809,7 +809,7 @@
      "prompt": "The Finnish experiment mentioned in the passage suggests that ----.",
      "options": [
       "UBI should be introduced across Europe immediately",
-      "stress levels rose among those who received payments",
+      "stress levels rose sharply among those who received the monthly payments",
       "UBI is too expensive for any country to afford",
       "most participants stopped looking for jobs",
       "unconditional payments did not make people less likely to work"
@@ -857,7 +857,7 @@
      "prompt": "Which of the following reduced conformity in the later experiments?",
      "options": [
       "Making the lines more difficult to compare",
-      "Telling participants that the others were actors",
+      "Telling participants in advance that all the others were actors",
       "Asking participants to answer aloud",
       "Increasing the number of actors in the group",
       "The presence of a single person who gave the right answer"
@@ -874,7 +874,7 @@
       "is influenced by culture and may change over time",
       "is the same in every society",
       "cannot be studied scientifically",
-      "was first discovered in the 1950s"
+      "was first discovered in the 1950s and has not been studied since"
      ],
      "answer": 1,
      "explanation": "Uyum düzeyi kültüre ve döneme göre değişiyor; toplumsal normlarla şekilleniyor."
@@ -907,7 +907,7 @@
       "most customers came from foreign countries",
       "they were too expensive for ordinary people",
       "they did not collect enough taxes from them",
-      "coffee was believed to be harmful to health",
+      "coffee was believed to be harmful to the health of young customers",
       "they feared these places could encourage political criticism"
      ],
      "answer": 4,
@@ -922,7 +922,7 @@
       "insurance was invented in Istanbul",
       "coffeehouses were closed by the authorities",
       "some coffeehouses grew into important commercial institutions",
-      "coffee was more expensive in London than in Paris"
+      "coffee was much more expensive in London than in other European cities"
      ],
      "answer": 3,
      "explanation": "“Some of them developed into important institutions” cümlesinin örneği."
@@ -968,7 +968,7 @@
      "options": [
       "disappears completely with enough study",
       "is caused entirely by changes in the brain",
-      "is largest in the early stages of learning",
+      "is largest in the early stages of learning and then gradually disappears",
       "has been greatly exaggerated by immigrants",
       "may be partly due to differences in social circumstances"
      ],
@@ -1002,7 +1002,7 @@
      "options": [
       "pension schemes should be compulsory by law",
       "most employees prefer not to save for retirement",
-      "participation rates fall when people are enrolled automatically",
+      "participation rates fall sharply when people are enrolled automatically",
       "making a choice the default can greatly change people's behaviour",
       "automatic enrolment removes employees' freedom to leave"
      ],
@@ -1037,7 +1037,7 @@
       "In the 1970s, many families had three or more children.",
       "Some couples choose not to have children at all.",
       "Fertility treatments have become more successful in recent years.",
-      "Childcare costs vary widely from one country to another.",
+      "Childcare costs vary widely from one country to another and even between cities in the same country.",
       "One major reason is the expansion of educational and job opportunities for women."
      ],
      "answer": 4,
@@ -1052,7 +1052,7 @@
       "Steam engines were also used in factories and ships.",
       "Horses were the main form of transport in many rural areas.",
       "The first passenger trains were slow and uncomfortable.",
-      "Many railway lines were later closed in the twentieth century."
+      "Many railway lines were later closed in the twentieth century as cars became more common."
      ],
      "answer": 0,
      "explanation": "“Before it was invented” ifadesindeki “it” demiryolunu gösteriyor; giriş cümlesi demiryolunu konu olarak tanıtmalı."
@@ -1077,7 +1077,7 @@
      "prompt": "Archaeologists once assumed that the first farmers abandoned hunting and gathering as soon as they learned to grow crops. ---- Early farming was hard work, and skeletons from the period often show signs of poorer nutrition and more disease than those of hunter-gatherers. Many communities therefore combined farming with hunting for thousands of years.",
      "options": [
       "Hunter-gatherers usually lived in small groups.",
-      "Wheat and barley were among the first crops to be grown.",
+      "Wheat and barley were among the first crops to be grown by farmers in the Middle East.",
       "Recent evidence, however, suggests that the transition was slow and uneven.",
       "Farming allowed populations to grow much larger.",
       "Archaeologists use many methods to date ancient bones."
@@ -1104,7 +1104,7 @@
      "number": 74,
      "prompt": "Teachers have long noticed that students who are praised for being clever sometimes avoid difficult tasks. ---- In contrast, students who are praised for their effort tend to see challenges as opportunities to learn and keep trying after a setback. For this reason, many educators now recommend praising the process rather than the person.",
      "options": [
-      "Some students prefer working in groups rather than alone.",
+      "Some students prefer working in groups rather than alone, especially in science lessons.",
       "Intelligence tests were first developed in France.",
       "They may fear that failing would show they are not clever after all.",
       "Homework is an important part of learning in most schools.",

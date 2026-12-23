@@ -25,6 +25,15 @@ final class ContentTests: XCTestCase {
         XCTAssertFalse(lib.version.isEmpty)
     }
 
+    func testCorrectAnswerIsNotUsuallyTheLongest() throws {
+        let lib = try ContentLibrary.load(from: Fixtures.contentDirectory)
+        for section in ExamSection.allCases {
+            let items = lib.questions(in: section).map { (options: $0.options, answer: $0.answerIndex) }
+            XCTAssertLessThan(AnswerLength.longestShare(items), 0.3, section.rawValue)
+        }
+        XCTAssertEqual(AnswerLength.longestShare([(options: ["a", "bbb"], answer: 1), (options: ["aa", "bb"], answer: 0)]), 0.5)
+    }
+
     func testValidatorCatchesProblems() {
         let w = Word(id: "x-1", section: .health, band: .basic, word: "risk", partOfSpeech: "noun", meanings: ["risk"],
                      patterns: [], example: Bilingual(en: "No match here.", tr: "Yok."), rank: 1)

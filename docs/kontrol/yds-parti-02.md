@@ -281,7 +281,7 @@ Açıklama: Algler mercanlara besin sağlıyor; beyazlaşmada algleri atınca be
 **☐ yds-p012-q3 (baglam)** The word 'prolonged' in the passage is closest in meaning to ___.
 
 - A) rare
-- B) sudden
+- B) sudden and brief
 - C) natural
 - D) long-lasting ✅
 - E) mild
@@ -305,7 +305,7 @@ Açıklama: 'prolonged heat' uzun süren sıcaklık demektir.
 - A) how city noise affects birds and how they respond ✅
 - B) why traffic noise is increasing in cities
 - C) why birds prefer living in cities to forests
-- D) how birds find food in busy urban areas
+- D) how birds find enough food for their young in busy urban areas
 - E) how engineers build quieter road surfaces
 
 Açıklama: Metin kent gürültüsünün kuşları nasıl etkilediğini ve kuşların nasıl tepki verdiğini anlatır.
@@ -398,7 +398,7 @@ Açıklama: Metin bakterilerin antibiyotiklere nasıl direnç kazandığını ve
 
 - A) makes routine surgery much safer
 - B) is what most experts recommend
-- C) cures the virus that causes the cold
+- C) cures the virus that causes the cold within days
 - D) reduces the need for new antibiotics
 - E) does not help and may add to resistance ✅
 
@@ -409,7 +409,7 @@ Açıklama: Soğuk algınlığı virüs kaynaklı; antibiyotik işe yaramaz ve d
 - A) increase in number ✅
 - B) become weaker
 - C) die
-- D) change shape
+- D) change shape and colour
 - E) move away
 
 Açıklama: 'survive and multiply' hayatta kalıp sayıca artmak demektir.
@@ -450,7 +450,7 @@ Açıklama: Projeler yerel sakinler katıldığında en iyi sonucu verir; katıl
 
 - A) measure
 - B) bring back to a good condition ✅
-- C) divide
+- C) divide into several equal parts
 - D) abandon
 - E) sell
 

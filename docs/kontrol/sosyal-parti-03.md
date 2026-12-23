@@ -122,7 +122,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 - B) why artists and students prefer to live in wealthy parts of a city
 - C) why rents and property prices usually fall when artists move into poor areas
 - D) why long-term residents usually benefit most from new cafés and shops
-- E) how old buildings in poor neighbourhoods should be renovated by local residents
+- E) how old buildings in poor neighbourhoods should be renovated by local residents and artists
 
 Açıklama: Metin varlıklı kişiler taşındığında yoksul kent bölgelerinin nasıl değiştiğini ve sakinlere etkilerini anlatır.
 
@@ -138,7 +138,7 @@ Açıklama: Kirayı karşılayamayan uzun süreli sakinler yerinden edilir; en a
 
 **☐ sos-p015-q3 (baglam)** The word 'displaced' in the passage is closest in meaning to ___.
 
-- A) welcomed
+- A) given a warm welcome
 - B) employed
 - C) paid
 - D) forced to leave ✅
@@ -180,7 +180,7 @@ Açıklama: Yaşlanan nüfus daha çok emekli aylığı ve sağlık hizmeti gere
 
 **☐ sos-p016-q3 (baglam)** The word 'discourage' in the passage is closest in meaning to ___.
 
-- A) help
+- A) help to find a job
 - B) teach
 - C) make less willing ✅
 - D) force
@@ -257,7 +257,7 @@ Açıklama: Metin ulus-devlet fikrinin nasıl geliştiğini ve etkilerini anlat�
 - A) mostly spoke the same language as their rulers
 - B) regularly read newspapers in their own language
 - C) already lived in modern nation-states
-- D) had a strong sense of national identity
+- D) already had a strong sense of their own national identity
 - E) did not see themselves mainly as members of a nation ✅
 
 Açıklama: Bağlılık bir hükümdara ya da hanedana yönelikti; insanlar kendilerini esas olarak bir ulusun üyesi olarak görmüyordu.
@@ -308,7 +308,7 @@ Açıklama: Sınırlar etnik grupları bölüp rakip grupları bir araya koyduğ
 
 - A) local custom
 - B) trade agreement
-- C) future plan
+- C) ambitious plan for the future
 - D) lasting effect from the past ✅
 - E) new law
 
@@ -391,7 +391,7 @@ Açıklama: Suç yöntemi kullanmayan yerlerde de düştü; düşüş yöntem ol
 **☐ sos-p021-q3 (baglam)** The word 'isolate' in the passage is closest in meaning to ___.
 
 - A) punish
-- B) increase
+- B) increase in large numbers
 - C) separate and identify ✅
 - D) copy
 - E) ignore

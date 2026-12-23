@@ -460,7 +460,7 @@
       "doctors recommend a balanced diet and regular exercise",
       "researchers increasingly point to the role of environment, income and genetics",
       "it is one of the leading causes of type 2 diabetes",
-      "most people who are overweight eat more calories than they burn",
+      "most people who are overweight consume far more calories than they burn during the day",
       "the number of obese adults has nearly tripled since 1975"
      ],
      "answer": 1,
@@ -486,7 +486,7 @@
      "prompt": "----, the researchers had to repeat the trial with a larger group of volunteers.",
      "options": [
       "As long as the volunteers agree to take part",
-      "Even though the results of the first trial were clear and convincing",
+      "Because the results of the first trial were already clear, convincing and widely accepted",
       "Since the first study included too few participants to give reliable results",
       "Whenever a new drug is approved by the authorities",
       "Unless the drug turns out to be harmful"
@@ -515,7 +515,7 @@
      "options": [
       "even if the skin is completely covered",
       "although it is found mostly in sunlight",
-      "so it should never be taken as a supplement",
+      "so doctors agree that it should never be taken as a supplement in winter",
       "until the body had stored too much of it",
       "which is why deficiency is more common in the winter months"
      ],
@@ -544,7 +544,7 @@
       "regular exercise had been neglected by most adults",
       "the human body benefits from routine check-ups that catch problems early",
       "a healthy diet costs more than fast food",
-      "many drivers ignore warning lights on the dashboard",
+      "many drivers ignore the warning lights on the dashboard until the engine fails",
       "doctors were once trained to repair engines"
      ],
      "answer": 1,
@@ -569,7 +569,7 @@
      "number": 39,
      "prompt": "Many people believe that cold weather causes colds, ----.",
      "options": [
-      "because they have never caught one in their lives",
+      "because they have never caught a cold in their lives, even after walking home in heavy snow",
       "but colds are in fact caused by viruses, which spread more easily indoors in winter",
       "and therefore they wear warm clothes all summer",
       "while doctors had recommended staying indoors",
@@ -584,7 +584,7 @@
      "prompt": "Patients are often asked not to eat for several hours before surgery ----.",
      "options": [
       "since they will be very hungry afterwards",
-      "even though the operation had already finished",
+      "even though the operation had already been completed without any serious problems",
       "as if they were being punished",
       "so that food does not enter the lungs while they are under anaesthesia",
       "unless they are allergic to the anaesthetic"
@@ -601,7 +601,7 @@
       "that scientists could see the bacteria responsible for many diseases",
       "which made treatment much cheaper",
       "when doctors began to wash their hands",
-      "so scientists have identified every virus"
+      "so scientists have now identified every virus that causes disease in humans"
      ],
      "answer": 1,
      "explanation": "“It was not until … that …” kalıbı: ancak mikroskop bulununca bakteriler görülebildi."
@@ -648,7 +648,7 @@
       "Uzmanlar, sağlıklı beslenme ve yaşlanan nüfuslar sayesinde diyabetli sayısının önümüzdeki yirmi yılda azalacağını tahmin ediyor.",
       "Diyabetle yaşayan insanların sayısının önümüzdeki yirmi yılda biraz artması, yalnızca nüfusun yaşlanmasına bağlanıyor.",
       "Diyabetle yaşayan insanların sayısının, esas olarak yaşlanan nüfuslar ve sağlıksız beslenmenin bir sonucu olarak önümüzdeki yirmi yılda önemli ölçüde artması bekleniyor.",
-      "Önümüzdeki yirmi yılda diyabetle yaşayan insanların sayısının artması beklense de bunun temel nedeni yaşlanma değil, sağlıksız beslenmedir."
+      "Önümüzdeki yirmi yılda diyabetle yaşayan insanların sayısının önemli ölçüde artması beklense de bunun temel nedeni nüfusun yaşlanması değil, giderek yaygınlaşan sağlıksız beslenmedir."
      ],
      "answer": 3,
      "explanation": "“is expected to rise considerably” (önemli ölçüde artması bekleniyor), “over the next two decades” (önümüzdeki yirmi yılda) ve iki neden birlikte yalnızca doğru şıkta var."
@@ -689,7 +689,7 @@
       "Önceki çalışmalar katılımcıların kendi beslenmeleri hakkında bildirdiklerine dayanırken yeni araştırma besin öğelerini doğrudan kan örneklerinde ölçtü.",
       "Katılımcıların beslenmeleri hakkında bildirdikleri, yeni araştırmada kan örnekleriyle karşılaştırılarak doğrulandı.",
       "Yeni araştırma, önceki çalışmalar gibi katılımcıların kendi beslenmeleri hakkında bildirdiklerine dayandı.",
-      "Önceki çalışmalar besin öğelerini kan örneklerinde ölçerken yeni araştırma katılımcıların bildirimlerine dayandı.",
+      "Önceki çalışmalar besin öğelerini doğrudan kan örneklerinde ölçerken yeni araştırma, katılımcıların kendi beslenmeleri hakkında bildirdiklerine dayandı ve daha güvenilir bulundu.",
       "Hem önceki çalışmalar hem de yeni araştırma, besin öğelerini katılımcıların kan örneklerinde ölçtü."
      ],
      "answer": 0,
@@ -823,7 +823,7 @@
      "prompt": "Which of the following can be inferred from the passage?",
      "options": [
       "Placebos should replace conventional drugs for chronic pain.",
-      "Cheap medicines are always less effective than expensive ones.",
+      "Cheap medicines are always less effective than expensive ones, whatever patients believe.",
       "Doctors' behaviour towards patients may influence how well a treatment works.",
       "Endorphins are found only in patients taking sugar pills.",
       "Clinical trials no longer need a placebo group."
@@ -846,7 +846,7 @@
       "they need less sleep than younger children",
       "a change in their hormone levels delays the feeling of sleepiness",
       "school starts too late in most countries",
-      "they use smartphones more than adults do"
+      "they use smartphones in bed far more often than adults and younger children do"
      ],
      "answer": 2,
      "explanation": "Ergenlikte melatonin yaklaşık iki saat geç salgılanıyor; bu yüzden uyku hissi gecikiyor."
@@ -872,7 +872,7 @@
      "options": [
       "generally supportive while acknowledging practical difficulties",
       "completely dismissive of the scientific evidence",
-      "strongly opposed because of the difficulties for parents",
+      "strongly opposed because of the difficulties for parents and bus companies",
       "indifferent, since teenagers are simply lazy",
       "doubtful about the role of biology"
      ],
@@ -939,7 +939,7 @@
      "prompt": "According to the passage, many surgeons were at first doubtful about the checklist because they ----.",
      "options": [
       "believed experienced staff would not forget such basic tasks",
-      "had already been using similar lists for years",
+      "had already been using similar lists in their own hospitals for many years",
       "considered it too complicated for junior staff",
       "thought it would take too long to complete",
       "feared that nurses would lose their jobs"
@@ -967,7 +967,7 @@
      "prompt": "It can be understood from the last sentence that the checklist ----.",
      "options": [
       "should only be used by experienced surgeons",
-      "works best when it is completed as quickly as possible",
+      "works best when it is completed as quickly as possible by a single nurse",
       "has been abandoned by most hospitals",
       "is of little use if staff complete it without real attention",
       "has been proven useless by later studies"
@@ -1017,7 +1017,7 @@
       "People can protect themselves completely by staying indoors.",
       "Reducing air pollution depends largely on policies rather than personal decisions.",
       "Transport is the only source of air pollution.",
-      "Individual choices are the most effective way to reduce health risks.",
+      "Individual choices are the most effective way to reduce the health risks of air pollution.",
       "Governments have already solved the problem of air pollution."
      ],
      "answer": 1,
@@ -1048,7 +1048,7 @@
      "number": 70,
      "prompt": "---- In the past, such cases were often dismissed as stress or ageing. Today, however, doctors recognise that the thyroid gland, which controls the body's metabolism, can become underactive gradually over many years. Simple blood tests can now identify the problem, and daily medication usually brings symptoms under control.",
      "options": [
-      "Blood tests are used to diagnose a wide range of diseases.",
+      "Blood tests are used to diagnose a wide range of diseases, and in most hospitals the results are available on the same day as the sample is taken.",
       "Stress is one of the most common causes of high blood pressure.",
       "The thyroid is a small gland located in the front of the neck.",
       "Daily medication can sometimes cause unpleasant side effects.",
@@ -1062,7 +1062,7 @@
      "number": 71,
      "prompt": "Vaccines work by exposing the immune system to a harmless version or part of a germ. The body then produces antibodies and memory cells that recognise the germ. ---- This is why a vaccinated person often does not become ill at all, or develops only mild symptoms.",
      "options": [
-      "The first vaccine was developed against smallpox in the eighteenth century.",
+      "The first vaccine was developed against smallpox in the eighteenth century by an English country doctor called Edward Jenner.",
       "Some people are afraid of needles and avoid getting vaccinated.",
       "Antibiotics, by contrast, are effective only against bacteria.",
       "If the real germ enters the body later, the immune system can respond quickly and strongly.",
@@ -1080,7 +1080,7 @@
       "Smoking is banned in public places in most European countries.",
       "Loneliness is more common in large cities than in villages.",
       "Studies have linked social isolation to higher rates of heart disease, depression and early death.",
-      "Social media allows people to keep in touch with friends abroad."
+      "Social media allows people to keep in touch with friends and relatives who live in other countries or cities."
      ],
      "answer": 3,
      "explanation": "Boşluk, yalnızlığın bedensel sağlığa etkisini kanıtlarla destekleyen ve “even” ile güçlendirilen bir cümle istiyor."
@@ -1104,7 +1104,7 @@
      "number": 74,
      "prompt": "Noise in hospitals has risen steadily over the past fifty years, with alarms, equipment and conversations often exceeding recommended limits. This is more than a minor irritation. ---- Some hospitals have responded by introducing quiet hours at night and replacing loud alarms with silent alerts sent to nurses' phones.",
      "options": [
-      "Hospital equipment has become much more expensive in recent years.",
+      "Hospital equipment has become much more expensive in recent years, especially in large teaching hospitals.",
       "Most hospitals were built more than fifty years ago.",
       "Nurses usually carry mobile phones during their shifts.",
       "Some patients prefer to listen to music while they rest.",

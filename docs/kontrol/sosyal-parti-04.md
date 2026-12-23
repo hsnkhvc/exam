@@ -126,7 +126,7 @@ Açıklama: Metin aile geçmişinin insanların toplumda yükselme şansını na
 
 - A) people would eventually earn the same income
 - B) children would stop inheriting from parents
-- C) children would be required to attend the same school
+- C) children would be required by law to attend the same school
 - D) private tutors would be banned by the government
 - E) parents' income would predict less about their children's ✅
 
@@ -177,7 +177,7 @@ Açıklama: İşçi sayılsalar ücretli izin ve asgari ücret gibi haklardan ya
 **☐ sos-p023-q3 (baglam)** The word 'insecure' in the passage is closest in meaning to ___.
 
 - A) dangerous to health
-- B) well paid
+- B) well paid and highly respected
 - C) boring
 - D) illegal
 - E) uncertain and unprotected ✅
@@ -208,7 +208,7 @@ Açıklama: Metin reklamın satın almayı mutlulukla nasıl ilişkilendirdiğin
 
 **☐ sos-p024-q2 (cikarim)** It can be inferred from the passage that the message of many advertisements ___.
 
-- A) has been proven true by scientists
+- A) has been proven true by scientists many times
 - B) is designed mainly for psychologists
 - C) has little effect on children
 - D) usually aims to reduce consumption
@@ -264,7 +264,7 @@ Açıklama: İnsanlar görüş bildirmekten kaçınırsa kamusal tartışma zay�
 - B) criticise
 - C) hide
 - D) reduce
-- E) pay for
+- E) pay for with public money
 
 Açıklama: 'justify surveillance on grounds of security' gözetimi güvenlik gerekçesiyle savunmak demektir.
 

@@ -37490,7 +37490,7 @@
       "text": "The word 'retain' in the passage is closest in meaning to ___.",
       "options": [
         "keep in mind",
-        "repeat",
+        "repeat out loud",
         "forget",
         "write down",
         "explain"
@@ -37671,7 +37671,7 @@
       "options": [
         "is rarely translated by human translators",
         "is likely to be difficult for machine translation",
-        "was used mainly to train early programs",
+        "was used mainly to train the earliest translation programs",
         "contains very little ambiguity of meaning",
         "is easy to translate correctly word for word"
       ],
@@ -37689,7 +37689,7 @@
         "old-fashioned",
         "very long",
         "grammatically wrong",
-        "very simple"
+        "very simple and easy to follow"
       ],
       "answer": 0,
       "explanation": "'a sentence is ambiguous' cümle birden fazla anlama gelebilir demektir.",
@@ -37737,7 +37737,7 @@
         "dangerously",
         "quickly",
         "for a limited time",
-        "forever",
+        "for hundreds of years",
         "slightly"
       ],
       "answer": 2,
@@ -37785,7 +37785,7 @@
       "options": [
         "unnecessary",
         "possible to deal with",
-        "expensive",
+        "too expensive to afford",
         "boring",
         "very difficult"
       ],
@@ -37931,7 +37931,7 @@
       "text": "The word 'prolonged' in the passage is closest in meaning to ___.",
       "options": [
         "rare",
-        "sudden",
+        "sudden and brief",
         "natural",
         "long-lasting",
         "mild"
@@ -37950,7 +37950,7 @@
         "how city noise affects birds and how they respond",
         "why traffic noise is increasing in cities",
         "why birds prefer living in cities to forests",
-        "how birds find food in busy urban areas",
+        "how birds find enough food for their young in busy urban areas",
         "how engineers build quieter road surfaces"
       ],
       "answer": 0,
@@ -38063,7 +38063,7 @@
       "options": [
         "makes routine surgery much safer",
         "is what most experts recommend",
-        "cures the virus that causes the cold",
+        "cures the virus that causes the cold within days",
         "reduces the need for new antibiotics",
         "does not help and may add to resistance"
       ],
@@ -38080,7 +38080,7 @@
         "increase in number",
         "become weaker",
         "die",
-        "change shape",
+        "change shape and colour",
         "move away"
       ],
       "answer": 0,
@@ -38128,7 +38128,7 @@
       "options": [
         "measure",
         "bring back to a good condition",
-        "divide",
+        "divide into several equal parts",
         "abandon",
         "sell"
       ],
@@ -38374,7 +38374,7 @@
         "in most cases",
         "rarely",
         "recently",
-        "officially",
+        "in official documents",
         "never"
       ],
       "answer": 0,
@@ -38421,7 +38421,7 @@
       "text": "The word 'irreversible' in the passage is closest in meaning to ___.",
       "options": [
         "unimportant",
-        "easy to prevent",
+        "fairly easy to prevent",
         "temporary",
         "surprising",
         "impossible to undo"
@@ -38472,7 +38472,7 @@
         "agreement to stop fighting",
         "religious ceremony",
         "journey",
-        "competition",
+        "competition between two teams",
         "tax"
       ],
       "answer": 0,
@@ -38567,7 +38567,7 @@
       "paragraph": "yds-p025",
       "text": "The word 'enforced' in the passage is closest in meaning to ___.",
       "options": [
-        "written",
+        "written in simple language",
         "ignored",
         "cancelled",
         "discussed",
@@ -38716,7 +38716,7 @@
       "options": [
         "read aloud",
         "give the main points",
-        "repeat exactly",
+        "repeat every word exactly",
         "forget",
         "translate"
       ],
@@ -38765,7 +38765,7 @@
       "options": [
         "completely removed",
         "spread",
-        "studied",
+        "studied in great detail",
         "weakened",
         "described"
       ],
@@ -38781,7 +38781,7 @@
       "text": "What is the passage mainly about?",
       "options": [
         "why loneliness and social isolation mean exactly the same thing",
-        "how doctors measure blood pressure in people who live alone",
+        "how doctors measure the blood pressure of older patients who live alone at home",
         "why older people prefer to live alone after they have retired",
         "what loneliness is, how it affects health, and how it can be reduced",
         "why retirement usually protects people's health and wellbeing"
@@ -38812,7 +38812,7 @@
       "paragraph": "yds-p030",
       "text": "The word 'subjective' in the passage is closest in meaning to ___.",
       "options": [
-        "easy to measure",
+        "easy to measure with a machine",
         "permanent",
         "rare",
         "physical",
@@ -38962,7 +38962,7 @@
         "rare",
         "easily spread to others",
         "loud",
-        "dangerous",
+        "dangerous for older people",
         "false"
       ],
       "answer": 1,
@@ -39044,7 +39044,7 @@
         "is not limited by the constraints of the human brain",
         "usually conveys more information than a slow one",
         "does not necessarily communicate more information per second",
-        "is much harder for the human brain to process",
+        "is much harder for the human brain to process than a slow one",
         "has more information in each of its syllables"
       ],
       "answer": 2,
@@ -39157,7 +39157,7 @@
       "options": [
         "dangerous",
         "cheap",
-        "powerful",
+        "extremely powerful",
         "permanent",
         "not continuous"
       ],
@@ -39662,7 +39662,7 @@
       "paragraph": "yds-p048",
       "text": "What is the passage mainly about?",
       "options": [
-        "the environmental cost of electronic rubbish",
+        "the environmental cost of throwing away electronic rubbish",
         "how the first smartphone came to be invented",
         "how companies decide which products to unveil",
         "why older equipment is hard to use today",
@@ -39860,7 +39860,7 @@
       "options": [
         "why muscle mass dwindles as people grow older",
         "how trainers treat injuries caused by sport",
-        "how intensive training improves the heart",
+        "how intensive training improves the heart more than gentle exercise",
         "how exercise changes the body and how to train safely",
         "why motivation is the key to regular exercise"
       ],
@@ -39911,7 +39911,7 @@
         "why meaning is often unclear and how writers help readers",
         "the difference between abstract and concrete ideas",
         "why contracts must state their rules explicitly",
-        "how readers infer the sense of words like 'bank'"
+        "how readers learn to infer the sense of difficult words like 'bank'"
       ],
       "answer": 1,
       "explanation": "Metin dildeki anlam belirsizliğini ve yazarların okura nasıl yardım ettiğini anlatır.",
@@ -39990,7 +39990,7 @@
       "options": [
         "based on no clear reason",
         "very expensive",
-        "made in secret",
+        "made in secret by a few people",
         "carefully calculated",
         "approved by everyone"
       ],
@@ -40103,7 +40103,7 @@
       "paragraph": "yds-p057",
       "text": "What is the passage mainly about?",
       "options": [
-        "why blackened trees can be seen from far away",
+        "why blackened trees can be seen from far away after a forest fire",
         "why some trees need fire to release their seeds",
         "how animals spread seeds through burnt forests",
         "why forests differ in how well they recover after fire",
@@ -40286,7 +40286,7 @@
         "frightening and difficult",
         "short and simple",
         "pleasant and relaxing",
-        "new and exciting"
+        "new and extremely exciting"
       ],
       "answer": 1,
       "explanation": "'daunting' göz korkutucu demektir.",
@@ -40579,7 +40579,7 @@
         "limited to children",
         "carefully monitored",
         "spreading out of control",
-        "easily treated",
+        "easily treated with medicine",
         "slowly disappearing"
       ],
       "answer": 2,
@@ -40724,7 +40724,7 @@
       "text": "The word 'nominal' in the passage is closest in meaning to ___.",
       "options": [
         "carefully planned",
-        "legally required",
+        "legally required for everyone",
         "newly invented",
         "existing in name only",
         "widely respected"

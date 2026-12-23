@@ -156,6 +156,18 @@ final class SmokeTests: XCTestCase {
         tap(app.buttons["mock-grid"], "Soru ızgarası")
         shot("25-deneme-izgara")
         tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'Soru 3,'")).firstMatch, "Izgaradan soru 3")
+        // Parçalı soru: parça yerinde kalır, büyütülebilir.
+        tap(app.buttons["mock-grid"], "Soru ızgarası")
+        tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'Soru 21,'")).firstMatch, "Izgaradan soru 21")
+        XCTAssertTrue(app.scrollViews["mock-passage"].waitForExistence(timeout: 5), "Parça alanı")
+        shot("27-deneme-parca")
+        if app.buttons["mock-passage-size"].exists {
+            app.buttons["mock-passage-size"].tap()
+            shot("28-deneme-parca-buyuk")
+            app.buttons["mock-passage-size"].tap()
+        }
+        tap(app.buttons["mock-next"], "Parçada sonraki soru")
+        XCTAssertTrue(app.scrollViews["mock-passage"].exists, "Parça sonraki soruda da görünür")
         tap(app.buttons["mock-finish"], "Bitir")
         tap(app.alerts.buttons["Bitir"], "Bitirme onayı")
         XCTAssertTrue(app.staticTexts["mock-score"].waitForExistence(timeout: 5), "Deneme sonucu")
@@ -185,12 +197,31 @@ final class SmokeTests: XCTestCase {
         tab("İlerleme").tap()
         XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label CONTAINS 'Öğrenilen kelime'")).firstMatch.waitForExistence(timeout: 5))
         shot("13-ilerleme")
+        let mockResult = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Deneme 1' AND label CONTAINS 'puan'")).firstMatch
+        for _ in 0..<3 where !(mockResult.exists && mockResult.isHittable) { app.swipeUp() }
+        tap(mockResult, "İlerleme'de deneme sonucu")
+        XCTAssertTrue(app.staticTexts["mock-score"].waitForExistence(timeout: 5), "İlerleme'den sonuç ayrıntısı")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
         tab("Ayarlar").tap()
         XCTAssertTrue(app.buttons["Satın alımları geri yükle"].waitForExistence(timeout: 5))
         shot("14-ayarlar")
         app.buttons["Paketleri gör"].tap()
         XCTAssertTrue(app.staticTexts["Bütün kelimeler ve paragraflar"].waitForExistence(timeout: 5))
         shot("15-paketler")
+    }
+
+    /// Yeni cihazın daha yeni tarihli boş ayar kaydı, eski cihazın ayarlarını ve serisini silmemeli (FR-17).
+    /// Ücretsiz kelimeler bittiğinde Bugün ekranı paketlere yönlendirir (FR-18).
+    func testSyncedSettingsSurviveAndPaywallPointer() throws {
+        app.terminate()
+        app.launchArguments.append("-syncDemo")
+        app.launch()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label BEGINSWITH 'Sınava'")).firstMatch.waitForExistence(timeout: 15),
+                      "İlk kurulum yeniden açılmamalı")
+        XCTAssertTrue(app.descendants(matching: .any).containing(NSPredicate(format: "label == 'Seri 12 gün'")).firstMatch.exists, "Seri korunmalı")
+        shot("29-kelimeler-bitti")
+        tap(app.buttons["today-paywall"], "Paketlere yönlendirme")
+        XCTAssertTrue(app.staticTexts["Bütün kelimeler ve paragraflar"].waitForExistence(timeout: 5))
     }
 
     func testLevelTestAndDeepLinks() throws {

@@ -241,7 +241,7 @@ Açıklama: İyi yönetmelikler denetimle uygulanmadıkça işe yaramaz; tek ba�
 
 **☐ yds-p025-q3 (baglam)** The word 'enforced' in the passage is closest in meaning to ___.
 
-- A) written
+- A) written in simple language
 - B) ignored
 - C) cancelled
 - D) discussed
@@ -369,7 +369,7 @@ Açıklama: Klavyeyle yazanlar kelimesi kelimesine kopyalıyor; içerik üzerind
 
 - A) read aloud
 - B) give the main points ✅
-- C) repeat exactly
+- C) repeat every word exactly
 - D) forget
 - E) translate
 
@@ -411,7 +411,7 @@ Açıklama: Asya ve Afrika'da eski bir uygulama vardı; fikir ilk aşıdan önce
 
 - A) completely removed ✅
 - B) spread
-- C) studied
+- C) studied in great detail
 - D) weakened
 - E) described
 
@@ -433,7 +433,7 @@ Açıklama: 'eradicated smallpox' çiçek hastalığını tamamen ortadan kaldı
 **☐ yds-p030-q1 (anaFikir)** What is the passage mainly about?
 
 - A) why loneliness and social isolation mean exactly the same thing
-- B) how doctors measure blood pressure in people who live alone
+- B) how doctors measure the blood pressure of older patients who live alone at home
 - C) why older people prefer to live alone after they have retired
 - D) what loneliness is, how it affects health, and how it can be reduced ✅
 - E) why retirement usually protects people's health and wellbeing
@@ -452,7 +452,7 @@ Açıklama: Yalnızlık başkalarıyla çevrili olsa bile hissedilebilen öznel 
 
 **☐ yds-p030-q3 (baglam)** The word 'subjective' in the passage is closest in meaning to ___.
 
-- A) easy to measure
+- A) easy to measure with a machine
 - B) permanent
 - C) rare
 - D) physical

@@ -180,12 +180,26 @@ final class UserSettings {
         self.updatedAt = Date()
     }
 
-    var streakState: StreakState {
-        get { StreakState(count: streak, lastCompletedDay: lastCompletedDay.flatMap(Day.init(iso:))) }
+    var snapshot: SettingsSnapshot {
+        get {
+            var s = SettingsSnapshot(updatedAt: updatedAt)
+            s.activeSection = activeSection
+            s.onboardingDone = onboardingDone
+            s.reminderEnabled = reminderEnabled
+            s.reminderHour = reminderHour
+            s.reminderMinute = reminderMinute
+            s.streak = StreakState(count: streak, lastCompletedDay: lastCompletedDay.flatMap(Day.init(iso:)))
+            return s
+        }
         set {
-            streak = newValue.count
-            lastCompletedDay = newValue.lastCompletedDay?.iso
-            updatedAt = Date()
+            activeSection = newValue.activeSection
+            onboardingDone = newValue.onboardingDone
+            reminderEnabled = newValue.reminderEnabled
+            reminderHour = newValue.reminderHour
+            reminderMinute = newValue.reminderMinute
+            streak = newValue.streak.count
+            lastCompletedDay = newValue.streak.lastCompletedDay?.iso
+            updatedAt = newValue.updatedAt
         }
     }
 }

@@ -12,6 +12,7 @@ struct NewWordsView: View {
         let words = ids.compactMap { model.content.wordsByID[$0] }
         Group {
             if words.isEmpty {
+                // Plan boşsa Bugün ekranı buraya bağlantı vermez; bu görünüm yalnızca gün dönümünde açık kalırsa çıkar.
                 ContentUnavailableView("Bugün yeni kelime yok", systemImage: "checkmark.circle",
                                        description: Text("Tekrar ve paragrafla devam et."))
             } else {

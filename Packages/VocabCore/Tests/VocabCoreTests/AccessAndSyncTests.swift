@@ -39,6 +39,65 @@ final class AccessAndSyncTests: XCTestCase {
         XCTAssertEqual(r.discard.map(\.grade), ["iphone"])
     }
 
+    private func settings(_ section: String, done: Bool = true, streak: Int = 0, last: String? = nil,
+                          at offset: TimeInterval) -> SettingsSnapshot {
+        var s = SettingsSnapshot(updatedAt: t0.addingTimeInterval(offset))
+        s.activeSection = section
+        s.onboardingDone = done
+        s.streak = StreakState(count: streak, lastCompletedDay: last.map(Fixtures.day))
+        return s
+    }
+
+    func testNewDeviceDoesNotEraseSettings() throws { // T-16
+        let iphone = settings("saglik", streak: 12, last: "2027-01-10", at: 0)
+        let ipad = settings("", done: false, at: 86_400)  // yeni kurulum, daha yeni tarihli boş kayıt
+        for items in [[iphone, ipad], [ipad, iphone]] {
+            let merged = try XCTUnwrap(SyncMerge.mergeSettings(items))
+            XCTAssertEqual(merged.value, iphone)
+            XCTAssertEqual(items[merged.keep], iphone)
+        }
+        XCTAssertNil(SyncMerge.mergeSettings([]))
+    }
+
+    func testBothDevicesOnboardedKeepNewestChoiceAndStreak() throws { // T-16
+        let iphone = settings("saglik", streak: 12, last: "2027-01-10", at: 0)
+        var ipad = settings("fen", at: 60)
+        ipad.reminderHour = 9
+        for items in [[iphone, ipad], [ipad, iphone]] {
+            let merged = try XCTUnwrap(SyncMerge.mergeSettings(items))
+            XCTAssertEqual(items[merged.keep], ipad)
+            XCTAssertEqual(merged.value.activeSection, "fen")
+            XCTAssertEqual(merged.value.reminderHour, 9)
+            XCTAssertEqual(merged.value.streak, iphone.streak)
+            XCTAssertEqual(merged.value.updatedAt, ipad.updatedAt)
+            // Birleşmiş değer yeniden birleşince değişmez (cihazlar arasında gidip gelme olmaz).
+            XCTAssertEqual(SyncMerge.mergeSettings([merged.value, iphone])?.value, merged.value)
+        }
+    }
+
+    func testSameDateSettingsMergeIsOrderIndependent() throws {
+        let a = settings("saglik", at: 0), b = settings("yds", at: 0)
+        let ab = try XCTUnwrap(SyncMerge.mergeSettings([a, b])), ba = try XCTUnwrap(SyncMerge.mergeSettings([b, a]))
+        XCTAssertEqual(ab.value, ba.value)
+        XCTAssertEqual([a, b][ab.keep], [b, a][ba.keep])
+    }
+
+    func testStreakMerge() {
+        func s(_ count: Int, _ last: String?) -> StreakState { StreakState(count: count, lastCompletedDay: last.map(Fixtures.day)) }
+        XCTAssertEqual(SyncMerge.mergeStreaks([]), s(0, nil))
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(0, nil), s(3, "2027-01-05")]), s(3, "2027-01-05"))
+        // Bitişik: dün biten 10 + bugün başlayan 1.
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(1, "2027-01-11"), s(10, "2027-01-10")]), s(11, "2027-01-11"))
+        // Örtüşen.
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(3, "2027-01-11"), s(5, "2027-01-10")]), s(6, "2027-01-11"))
+        // Aralarında boş gün varsa yalnızca son seri.
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(2, "2027-01-11"), s(9, "2027-01-08")]), s(2, "2027-01-11"))
+        // Aynı gün: büyük olan.
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(0, "2027-01-11"), s(4, "2027-01-11")]), s(4, "2027-01-11"))
+        // Sıfırlanmış kayıt eski seriyi canlandırmaz.
+        XCTAssertEqual(SyncMerge.mergeStreaks([s(0, "2027-01-11"), s(4, "2027-01-05")]), s(0, "2027-01-11"))
+    }
+
     func testErrorReportContainsIDs() { // FR-19
         let url = ErrorReport.mailtoURL(kind: .word, contentID: "sag-0001", appVersion: "1.0 (3)", contentVersion: "saglik:x", system: "iOS 18.2")
         let s = url!.absoluteString.removingPercentEncoding!

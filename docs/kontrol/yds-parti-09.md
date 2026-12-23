@@ -25,7 +25,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ yds-p057-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why blackened trees can be seen from far away
+- A) why blackened trees can be seen from far away after a forest fire
 - B) why some trees need fire to release their seeds
 - C) how animals spread seeds through burnt forests
 - D) why forests differ in how well they recover after fire ✅
@@ -177,7 +177,7 @@ Açıklama: Başarılı olanlar azimlidir ve başarısızlığa dayanır.
 - B) frightening and difficult ✅
 - C) short and simple
 - D) pleasant and relaxing
-- E) new and exciting
+- E) new and extremely exciting
 
 Açıklama: 'daunting' göz korkutucu demektir.
 

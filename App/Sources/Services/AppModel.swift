@@ -31,7 +31,8 @@ final class AppModel {
     let cloudEnabled: Bool
 
     var today: Day = .today()
-    var settings: UserSettings
+    /// Ayarların bellekteki değeri. Yalnızca `updateSettings` ile değişir; kayda oradan yazılır.
+    private(set) var settings: SettingsSnapshot
     var planRecord: DailyPlanRecord?
     /// Arayüzün SwiftData değişikliklerini yeniden okuması için sayaç.
     var revision = 0
@@ -44,6 +45,8 @@ final class AppModel {
 
     @ObservationIgnored private var remoteChangeObserver: NSObjectProtocol?
     @ObservationIgnored private var dedupeTask: Task<Void, Never>?
+    /// Son planın hesaplandığı sınav günü; eşitlemeyle değişirse plan yenilenir.
+    @ObservationIgnored private var plannedExamDay: Day?
 
     var context: ModelContext { container.mainContext }
 
@@ -60,14 +63,8 @@ final class AppModel {
         self.purchases = PurchaseManager()
         let ctx = container.mainContext
         Persistence.deduplicate(ctx)
-        if let existing = try? ctx.fetch(FetchDescriptor<UserSettings>()).first {
-            settings = existing
-        } else {
-            let s = UserSettings()
-            ctx.insert(s)
-            try? ctx.save()
-            settings = s
-        }
+        // Kayıt yoksa ilk kurulum bitene kadar oluşturulmaz: yeni cihazın boş kaydı iCloud'a çıkmasın.
+        settings = Persistence.mergeSettings(ctx) ?? SettingsSnapshot()
         // iCloud kapalıysa bir kez bilgi verilir (FR-17).
         let noticeKey = "iCloudNoticeShown"
         if !cloudEnabled && !UserDefaults.standard.bool(forKey: noticeKey) {
@@ -88,11 +85,26 @@ final class AppModel {
     var activeSection: ExamSection {
         get { ExamSection(rawValue: settings.activeSection) ?? .health }
         set {
-            settings.activeSection = newValue.rawValue
-            settings.updatedAt = Date()
-            save()
+            updateSettings {
+                $0.activeSection = newValue.rawValue
+                $0.updatedAt = Date()
+            }
             rebuildPlan()
         }
+    }
+
+    /// Ayarı değiştirir ve kayda yazar. Önce kayıtlar birleştirilir ki başka cihazdan gelen değer ezilmesin.
+    func updateSettings(_ change: (inout SettingsSnapshot) -> Void) {
+        if let stored = Persistence.mergeSettings(context) { settings = stored }
+        change(&settings)
+        if let record = (try? context.fetch(FetchDescriptor<UserSettings>()))?.first {
+            record.snapshot = settings
+        } else if settings.onboardingDone {
+            let created = UserSettings()
+            created.snapshot = settings
+            context.insert(created)
+        }
+        save()
     }
 
     func sectionSettings(_ section: ExamSection) -> SectionSettings? {
@@ -123,10 +135,11 @@ final class AppModel {
     var countdown: Countdown { Countdown(today: today, exam: examDay) }
 
     func completeOnboarding(section: ExamSection) {
-        settings.activeSection = section.rawValue
-        settings.onboardingDone = true
-        settings.updatedAt = Date()
-        save()
+        updateSettings {
+            $0.activeSection = section.rawValue
+            $0.onboardingDone = true
+            $0.updatedAt = Date()
+        }
         rebuildPlan()
         Task {
             if settings.reminderEnabled && !Self.isUITesting { _ = await ReminderScheduler.requestAuthorization() }
@@ -156,6 +169,11 @@ final class AppModel {
         let openWords = min(words, AccessPolicy.freeWordsPerSection)
         let openParagraphs = min(paragraphs, AccessPolicy.freeParagraphsPerSection)
         return "Bu bölümde \(words) kelime ve \(paragraphs) paragraf var, \(openWords) kelime ve \(openParagraphs) paragrafı açık."
+    }
+
+    /// Bölümde paket olmadan açılmayan kelime var mı.
+    func hasLockedWords(_ section: ExamSection) -> Bool {
+        accessibleWordIDs(section).count < content.words(in: section).count
     }
 
     func isLocked(_ word: Word) -> Bool { !accessibleWordIDs(word.section).contains(word.id) }
@@ -504,15 +522,13 @@ final class AppModel {
     /// Uygulama öne geldiğinde ve gece yarısında çağrılır.
     func refreshDay() {
         today = .today()
-        let refreshed = settings.streakState.refreshed(today: today)
-        if refreshed != settings.streakState {
-            settings.streakState = refreshed
-            save()
-        }
+        // Bozulan seri kayda yazılmaz: henüz eşitlenmemiş bir cihaz, diğerindeki seriyi sıfırlamasın.
+        // Gösterimde (`streak`) ve plan tamamlanınca güncel değer zaten hesaplanır.
         if let data = UserDefaults.standard.data(forKey: planKey(activeSection)),
            let record = try? JSONDecoder().decode(DailyPlanRecord.self, from: data),
            record.plan.date == today {
             planRecord = record
+            plannedExamDay = plannedExamDay ?? examDay
         } else {
             rebuildPlan()
         }
@@ -548,6 +564,7 @@ final class AppModel {
             if old.progress.paragraphDone { plan.paragraphID = old.plan.paragraphID }
         }
         planRecord = DailyPlanRecord(plan: plan, progress: progress)
+        plannedExamDay = examDay
         persistPlan()
         updateWidget()
     }
@@ -564,8 +581,7 @@ final class AppModel {
         planRecord = record
         persistPlan()
         if record.isComplete && !wasComplete {
-            settings.streakState = settings.streakState.completing(today: today)
-            save()
+            updateSettings { $0.streak = $0.streak.completing(today: today) }
             ReminderScheduler.cancelToday()
         }
         updateWidget()
@@ -582,7 +598,7 @@ final class AppModel {
 
     var streak: Int {
         _ = revision
-        return settings.streakState.refreshed(today: today).count
+        return settings.streak.refreshed(today: today).count
     }
 
     // MARK: - Widget ve bildirim
@@ -604,11 +620,12 @@ final class AppModel {
     }
 
     func setReminder(enabled: Bool, hour: Int, minute: Int) {
-        settings.reminderEnabled = enabled
-        settings.reminderHour = hour
-        settings.reminderMinute = minute
-        settings.updatedAt = Date()
-        save()
+        updateSettings {
+            $0.reminderEnabled = enabled
+            $0.reminderHour = hour
+            $0.reminderMinute = minute
+            $0.updatedAt = Date()
+        }
         Task {
             if enabled && !Self.isUITesting { _ = await ReminderScheduler.requestAuthorization() }
             await rescheduleReminders()
@@ -649,10 +666,34 @@ final class AppModel {
         dedupeTask = Task { @MainActor [weak self] in
             try? await Task.sleep(nanoseconds: 1_500_000_000)
             guard let self, !Task.isCancelled else { return }
-            Persistence.deduplicate(self.context)
-            if let s = try? self.context.fetch(FetchDescriptor<UserSettings>()).first { self.settings = s }
-            self.revision += 1
-            self.updateWidget()
+            self.mergeRemoteChanges()
+        }
+    }
+
+    /// Başka cihazdan gelen kayıtları işler ve gerekiyorsa günün planını yeniler.
+    private func mergeRemoteChanges() {
+        let before = settings
+        Persistence.deduplicate(context)
+        if let merged = Persistence.mergeSettings(context), merged != settings { settings = merged }
+        revision += 1
+        guard settings.onboardingDone else { return }
+        if planRecord?.plan.section != activeSection {
+            refreshDay()
+        } else if planIsStale {
+            rebuildPlan(keepProgress: true)
+        } else {
+            updateWidget()
+        }
+        if settings != before { Task { await rescheduleReminders() } }
+    }
+
+    /// Plandaki bir yeni kelime başka cihazda öğrenildiyse ya da sınav tarihi değiştiyse plan eskidir.
+    private var planIsStale: Bool {
+        guard let record = planRecord else { return true }
+        if let plannedExamDay, plannedExamDay != examDay { return true }
+        let progress = progressMap(record.plan.section)
+        return record.plan.newWordIDs.contains { id in
+            !record.progress.learnedNewWordIDs.contains(id) && (progress[id]?.status ?? .new) != .new
         }
     }
 
@@ -681,6 +722,13 @@ final class AppModel {
     /// Bitmiş çözümler, yeniden eskiye.
     func finishedAttempts(_ exam: MockExam) -> [MockAttempt] {
         attempts(examID: exam.id).filter { $0.finishedAt != nil }
+    }
+
+    /// Bölümün bütün denemelerindeki bitmiş çözümler, yeniden eskiye.
+    func finishedAttempts(in section: ExamSection) -> [(exam: MockExam, attempt: MockAttempt)] {
+        mockExams(section)
+            .flatMap { exam in finishedAttempts(exam).map { (exam: exam, attempt: $0) } }
+            .sorted { ($0.attempt.finishedAt ?? .distantPast) > ($1.attempt.finishedAt ?? .distantPast) }
     }
 
     func startAttempt(_ exam: MockExam) -> MockAttempt {

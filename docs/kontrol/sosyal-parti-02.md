@@ -305,7 +305,7 @@ Açıklama: Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken e
 
 - A) usually closes the gap between children
 - B) is what most economists now recommend
-- C) is the most effective approach available
+- C) is the most effective approach available to schools
 - D) may be less effective than helping them earlier ✅
 - E) costs much more than preschool programmes do
 

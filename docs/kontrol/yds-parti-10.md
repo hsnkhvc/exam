@@ -90,7 +90,7 @@ Açıklama: Dirençli böceklerin çoğalması eski yöntemleri daha az etkili k
 - A) limited to children
 - B) carefully monitored
 - C) spreading out of control ✅
-- D) easily treated
+- D) easily treated with medicine
 - E) slowly disappearing
 
 Açıklama: 'rampant' kontrolsüz yayılan demektir.
@@ -216,7 +216,7 @@ Açıklama: Göstermelik tanınan bir dil kâğıt üzerinde resmîdir, ama kull
 **☐ yds-p069-q3 (baglam)** The word 'nominal' in the passage is closest in meaning to ___.
 
 - A) carefully planned
-- B) legally required
+- B) legally required for everyone
 - C) newly invented
 - D) existing in name only ✅
 - E) widely respected

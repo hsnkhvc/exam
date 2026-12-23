@@ -19,9 +19,11 @@ extension AppModel {
         s.levelTestDone = true
         context.insert(s)
 
-        settings.activeSection = section.rawValue
-        settings.onboardingDone = true
-        settings.streakState = StreakState(count: 12, lastCompletedDay: today.adding(days: -1))
+        updateSettings {
+            $0.activeSection = section.rawValue
+            $0.onboardingDone = true
+            $0.streak = StreakState(count: 12, lastCompletedDay: today.adding(days: -1))
+        }
 
         for (i, word) in content.words(in: section).prefix(90).enumerated() {
             let p = WordProgress(wordID: word.id, section: section.rawValue)

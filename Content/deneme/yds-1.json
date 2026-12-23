@@ -417,7 +417,7 @@
      "options": [
       "the price of petrol rose last year",
       "buses have been running on time",
-      "cities will have been more polluted",
+      "cities will have been more crowded and polluted than ever",
       "traffic had become much worse",
       "fewer people would need to rely on private cars"
      ],
@@ -444,7 +444,7 @@
      "prompt": "No sooner had the scientists published their findings ----.",
      "options": [
       "because they had worked on them for years",
-      "which surprised the whole scientific community",
+      "which surprised the whole scientific community and the general public",
       "so the results were widely reported",
       "than other researchers began trying to repeat the experiment",
       "when the journal accepted their article"
@@ -460,7 +460,7 @@
       "libraries have become less popular",
       "most schools teach reading at an early age",
       "it takes many years to become a fluent reader",
-      "reading is an important skill for all students",
+      "reading is an important skill for students of all ages and levels",
       "others prefer to learn through practical experience"
      ],
      "answer": 4,
@@ -489,7 +489,7 @@
       "communication will become even faster",
       "people wrote letters to keep in touch",
       "people had spent less time online",
-      "the first mobile phones were very heavy"
+      "the first mobile phones were very heavy and could only make calls"
      ],
      "answer": 0,
      "explanation": "“Since + geçmişteki başlangıç” ana cümlede present perfect ister."
@@ -500,7 +500,7 @@
      "prompt": "Unless the two sides reach an agreement soon, ----.",
      "options": [
       "the factory was closed last year",
-      "the workers would have returned to work",
+      "the workers would have returned to work at the beginning of the month",
       "the strike is likely to continue for several more weeks",
       "most employees have already left",
       "they had been negotiating for months"
@@ -514,7 +514,7 @@
      "prompt": "The ancient Greeks believed that the Earth was round, ----.",
      "options": [
       "which was first photographed from space in the 1940s",
-      "because they had travelled around it by ship",
+      "because they had already travelled all the way around it by ship several times",
       "although Columbus later proved it",
       "a view based on observations of ships disappearing over the horizon",
       "so that sailors could find their way"
@@ -531,7 +531,7 @@
       "and therefore it is taught in all schools",
       "unless the past had been recorded accurately",
       "but historians warn that no two events are ever exactly the same",
-      "so that we would never make the same mistakes"
+      "so that we would never make the same mistakes as our grandparents had made"
      ],
      "answer": 3,
      "explanation": "Yaygın söze karşı uyarı: but."
@@ -550,7 +550,7 @@
       "Fosil yakıtlar dünyadaki elektriğin çoğunu sağlasa da yenilenebilir enerji yalnızca birkaç ülkede kömürden ucuzdur.",
       "Yenilenebilir enerji pek çok ülkede kömürden daha ucuz hâle gelmiş olsa da dünyadaki elektriğin çoğunu hâlâ fosil yakıtlar sağlıyor.",
       "Yenilenebilir enerji kömürden daha ucuz olduğu için dünyadaki elektriğin çoğu artık yenilenebilir kaynaklardan sağlanıyor.",
-      "Pek çok ülkede kömür yenilenebilir enerjiden daha ucuz olduğu için fosil yakıtlar elektriğin çoğunu sağlamaya devam ediyor."
+      "Pek çok ülkede kömür yenilenebilir enerjiden daha ucuz hâle geldiği için dünyadaki elektriğin çoğunu fosil yakıtlar sağlamaya devam ediyor."
      ],
      "answer": 2,
      "explanation": "“Despite the fact that” (-se de), “in many countries” (pek çok ülkede) ve “still supply most” (çoğunu hâlâ sağlıyor) yalnızca doğru şıkta var."
@@ -563,7 +563,7 @@
       "Yazar, yaygın inanışın aksine büyük icatların çoğunun ani dâhiyane buluşların değil, aşamalı iyileştirmelerin sonucu olduğunu savunuyor.",
       "Yazara göre büyük icatların bir kısmı aşamalı iyileştirmelerle, bir kısmı da ani buluşlarla ortaya çıkmıştır.",
       "Yazar, yaygın inanışa uygun olarak büyük icatların çoğunun ani dâhiyane buluşlardan doğduğunu savunuyor.",
-      "Yaygın inanışa göre büyük icatlar aşamalı iyileştirmelerin sonucudur, ancak yazar bu görüşe katılmıyor.",
+      "Yaygın inanışa göre büyük icatların çoğu ani dâhiyane buluşların değil, aşamalı iyileştirmelerin sonucudur, ancak yazar bu görüşe katılmıyor.",
       "Yazar, aşamalı iyileştirmelerin büyük icatlardan daha önemli olduğu yönündeki yaygın inanışa karşı çıkıyor."
      ],
      "answer": 0,
@@ -576,7 +576,7 @@
      "options": [
       "Başka dillere çevrilen kitapların sayısı her yıl biraz daha azalıyor.",
       "Her yıl yayımlanan kitapların çoğu en az bir başka dile çevrilir.",
-      "Her yıl yayımlanan kitapların küçük bir bölümü hiçbir zaman çevrilmez.",
+      "Her yıl yayımlanan kitapların küçük bir bölümü hiçbir zaman başka bir dile çevrilmez.",
       "Her yıl yayımlanan kitapların yalnızca küçük bir bölümü başka bir dile çevrilir.",
       "Her yıl yalnızca birkaç kitap başka dillerden çevrilerek yayımlanır."
      ],
@@ -621,7 +621,7 @@
      "number": 42,
      "prompt": "Kitabın ilk baskısı o kadar hızlı tükendi ki yayıncı birkaç hafta içinde ikinci baskıyı hazırlamak zorunda kaldı.",
      "options": [
-      "Although the first edition sold out quickly, it took the publisher several years to prepare a second one.",
+      "Although the first edition of the book sold out very quickly, it took the publisher several years to prepare a second edition.",
       "The first edition of the book sold out so quickly that the publisher had to prepare a second edition within a few weeks.",
       "The first edition of the book sold so slowly that the publisher decided not to print a second edition.",
       "The publisher prepared a second edition before the first one had sold out.",
@@ -658,7 +658,7 @@
       "thought the dance indicated danger",
       "thought bees might simply be following the smell of the food",
       "used robotic bees in their experiments",
-      "believed that bees could not see the Sun"
+      "believed that bees could not see the Sun from inside a dark hive"
      ],
      "answer": 2,
      "explanation": "Bazı bilim insanları arıların yalnızca dansçının taşıdığı kokuyu izlediğini savundu."
@@ -706,7 +706,7 @@
       "the island was settled much later than thought",
       "rats ate all the food stored by the islanders",
       "the statues were too heavy to move",
-      "European slave traders attacked the island"
+      "European slave traders attacked the island and took most people away"
      ],
      "answer": 0,
      "explanation": "Yaygın anlatıya göre adalılar ağaçları kesti; bu da erozyon, kıtlık ve savaşa yol açtı."
@@ -716,7 +716,7 @@
      "number": 48,
      "prompt": "Recent research suggests that rats ----.",
      "options": [
-      "were brought to the island by Europeans in 1722",
+      "were brought to the island by the first European ships, which arrived in 1722",
       "may have played a significant role in the disappearance of trees",
       "were the main cause of the population collapse",
       "helped the islanders grow palm trees",
@@ -745,7 +745,7 @@
      "prompt": "It can be inferred from the passage that the decline of the island's population ----.",
      "options": [
       "was caused by warfare over the statues",
-      "began soon after the first settlers arrived",
+      "began soon after the first settlers arrived and started farming",
       "had already ended by 1722",
       "was exaggerated by European visitors",
       "was mainly the result of events after European contact"
@@ -779,7 +779,7 @@
      "prompt": "It is stated in the passage that people who consider themselves good at multitasking ----.",
      "options": [
       "prefer to turn off notifications",
-      "make fewer errors than other people",
+      "make fewer errors than other people when they switch tasks",
       "may actually be worse at controlling their attention",
       "rarely switch between tasks",
       "are better at automatic tasks"
@@ -826,7 +826,7 @@
      "number": 55,
      "prompt": "According to the passage, Mercator designed his projection mainly to ----.",
      "options": [
-      "represent the Earth without any distortion",
+      "represent the whole surface of the Earth without any distortion",
       "show the true size of every continent",
       "make Europe look larger than Africa",
       "help sailors follow a constant compass direction",
@@ -856,7 +856,7 @@
      "options": [
       "it has shaped a misleading view of the relative size of regions",
       "it should be replaced on local street maps",
-      "it distorts the shapes of all countries equally",
+      "it distorts the shapes of all countries equally, wherever they are located",
       "it is useless for navigation at sea",
       "it makes Africa appear larger than it is"
      ],
@@ -871,7 +871,7 @@
       "it was designed especially for cities",
       "alternative projections cannot show streets",
       "online map services are required to use it",
-      "it preserves the correct size of countries",
+      "it preserves the correct size of countries and continents",
       "its distortions are too small to matter at that scale"
      ],
      "answer": 4,
@@ -967,7 +967,7 @@
       "Our team included teachers, psychologists and parents.",
       "We found that the number of books at home mattered more than the quality of the school.",
       "Most children learn to read between the ages of five and seven.",
-      "I have been working on this project for about five years.",
+      "I have been working on this project with the same group of colleagues for about five years now.",
       "We published our findings in a well-known journal last month."
      ],
      "answer": 1,
@@ -1007,7 +1007,7 @@
      "prompt": "Anna: Did you see the documentary about plastic in the oceans last night?\nMark: Yes, it was shocking. I had no idea the problem was so serious.\nAnna: ----\nMark: Same here. I've already bought a reusable water bottle.",
      "options": [
       "Plastic was first invented in the nineteenth century.",
-      "I didn't watch it because I was working late.",
+      "I didn't watch it because I was working late at the office again.",
       "I thought the presenter spoke too quickly.",
       "Nor did I. It's made me want to change some of my habits.",
       "It was filmed in several different countries."
@@ -1102,7 +1102,7 @@
      "options": [
       "It was claimed, for instance, that travelling at high speed would make it impossible to breathe.",
       "Train tickets were too expensive for most workers at first.",
-      "Railways allowed farmers to send fresh food to distant cities.",
+      "Railways allowed farmers to send fresh food to distant cities much more quickly than they had done before.",
       "The first public railway opened in England in 1825.",
       "Many railway stations were built in a grand architectural style."
      ],
@@ -1118,7 +1118,7 @@
       "Some languages are much harder to learn than others.",
       "Children usually learn their first words at around the age of one.",
       "Today, however, research points to several cognitive advantages of growing up with two languages.",
-      "Many parents speak a different language at home from the one used at school."
+      "Many parents speak a different language at home from the one that their children use every day at school."
      ],
      "answer": 3,
      "explanation": "Eski görüşle karşıtlık kuran ve sonraki cümlelerde örneklenen bilişsel yararları tanıtan cümle gerekiyor."
@@ -1129,7 +1129,7 @@
      "prompt": "Every year, millions of tonnes of food are wasted in rich countries. ---- Supermarkets reject fruit and vegetables that look imperfect, and consumers throw away food that is still safe to eat because they misunderstand best-before dates. Reducing this waste would save money and lower greenhouse gas emissions.",
      "options": [
       "Some supermarkets offer discounts to regular customers.",
-      "Fruit and vegetables are an important part of a healthy diet.",
+      "Fruit and vegetables are an important part of a healthy diet, especially for young children.",
       "Food prices have risen sharply in recent years.",
       "Many people in poorer countries do not have enough to eat.",
       "Much of this waste occurs not on farms but in shops and homes."

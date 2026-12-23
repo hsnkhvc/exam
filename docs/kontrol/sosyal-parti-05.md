@@ -364,7 +364,7 @@ Açıklama: 'the resource is depleted' kaynak tükenir demektir.
 **☐ sos-p035-q1 (anaFikir)** What is the passage mainly about?
 
 - A) the reasons why scientists tend to behave ethically
-- B) the use of electric shocks in medicine in the 1960s
+- B) the use of electric shocks in hospital medicine during the 1960s
 - C) the way the experiment caused real physical harm
 - D) the reasons why unusual people obey authority
 - E) an experiment showing how far people will obey authority ✅

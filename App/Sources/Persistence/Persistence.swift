@@ -45,10 +45,33 @@ enum Persistence {
         run(WordProgress.self, key: \.wordID, updatedAt: \.updatedAt)
         run(PersonalWord.self, key: \.uid, updatedAt: \.updatedAt)
         run(ParagraphProgress.self, key: \.paragraphID, updatedAt: \.updatedAt)
-        run(UserSettings.self, key: \.key, updatedAt: \.updatedAt)
+        keepLevelResults(context)
         run(SectionSettings.self, key: \.section, updatedAt: \.updatedAt)
         run(MistakeRecord.self, key: \.questionID, updatedAt: \.updatedAt)
         run(MockAttempt.self, key: \.uid, updatedAt: \.updatedAt)
-        try? context.save()
+        if context.hasChanges { try? context.save() }
+    }
+
+    /// İkinci cihazda yeniden seçilen sınav, ilk cihazdaki seviye testi sonucunu silmesin.
+    @MainActor
+    private static func keepLevelResults(_ context: ModelContext) {
+        guard let all = try? context.fetch(FetchDescriptor<SectionSettings>()) else { return }
+        for (_, group) in Dictionary(grouping: all, by: \.section) where group.count > 1 {
+            let sorted = group.sorted { $0.updatedAt > $1.updatedAt }
+            guard !sorted[0].levelTestDone, let tested = sorted.first(where: \.levelTestDone) else { continue }
+            sorted[0].level = tested.level
+            sorted[0].levelTestDone = true
+        }
+    }
+
+    /// Ayar kayıtlarını tek kayda indirir ve birleşmiş değeri döndürür; hiç kayıt yoksa nil.
+    @MainActor
+    static func mergeSettings(_ context: ModelContext) -> SettingsSnapshot? {
+        guard let all = try? context.fetch(FetchDescriptor<UserSettings>()),
+              let merged = SyncMerge.mergeSettings(all.map(\.snapshot)) else { return nil }
+        for (i, record) in all.enumerated() where i != merged.keep { context.delete(record) }
+        if all[merged.keep].snapshot != merged.value { all[merged.keep].snapshot = merged.value }
+        if context.hasChanges { try? context.save() }
+        return merged.value
     }
 }

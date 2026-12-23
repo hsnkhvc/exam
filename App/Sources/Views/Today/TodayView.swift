@@ -6,6 +6,7 @@ import VocabCore
 struct TodayView: View {
     @Environment(AppModel.self) private var model
     @State private var showExamPicker = false
+    @State private var showPaywall = false
     @Environment(\.requestReview) private var requestReview
 
     var body: some View {
@@ -44,6 +45,7 @@ struct TodayView: View {
             .navigationDestination(isPresented: $model.showLinkedReview) {
                 ReviewView()
             }
+            .sheet(isPresented: $showPaywall) { PaywallView() }
             .sheet(isPresented: $showExamPicker) {
                 NavigationStack {
                     ExamPickerView(section: model.activeSection) { id, name, date in
@@ -100,6 +102,20 @@ struct TodayView: View {
             if plan.isFinalWeek {
                 PlanRow(icon: "sparkles", title: "Yeni kelime yok",
                         detail: "Sınava son 7 gün: yalnızca tekrar ve paragraf.", done: true)
+            } else if plan.newWordIDs.isEmpty {
+                if model.hasLockedWords(plan.section) {
+                    Button {
+                        showPaywall = true
+                    } label: {
+                        PlanRow(icon: "lock", title: "Ücretsiz kelimeler bitti",
+                                detail: "Yeni kelimeler paketlere dahil. Paketleri gör", done: true)
+                    }
+                    .tint(.primary)
+                    .accessibilityIdentifier("today-paywall")
+                } else {
+                    PlanRow(icon: "plus.rectangle.on.rectangle", title: "Yeni kelime kalmadı",
+                            detail: "Bu bölümün bütün kelimelerini gördün.", done: true)
+                }
             } else {
                 NavigationLink {
                     NewWordsView()

@@ -194,7 +194,7 @@ Açıklama: Uyku bilgiyi uzun süreli belleğe aktarır; iyi uyuyan öğrenci da
 **☐ yds-p003-q3 (baglam)** The word 'retain' in the passage is closest in meaning to ___.
 
 - A) keep in mind ✅
-- B) repeat
+- B) repeat out loud
 - C) forget
 - D) write down
 - E) explain
@@ -351,7 +351,7 @@ Açıklama: Metin makine çevirisindeki ilerlemeyi ve kalan sınırlılıkları 
 
 - A) is rarely translated by human translators
 - B) is likely to be difficult for machine translation ✅
-- C) was used mainly to train early programs
+- C) was used mainly to train the earliest translation programs
 - D) contains very little ambiguity of meaning
 - E) is easy to translate correctly word for word
 
@@ -363,7 +363,7 @@ Açıklama: Deyimler bilinen bir sorun; deyim dolu bir metin makine çevirisi i�
 - B) old-fashioned
 - C) very long
 - D) grammatically wrong
-- E) very simple
+- E) very simple and easy to follow
 
 Açıklama: 'a sentence is ambiguous' cümle birden fazla anlama gelebilir demektir.
 
@@ -404,7 +404,7 @@ Açıklama: Gezegen geçici olarak soğur; etki kalıcı değildir.
 - A) dangerously
 - B) quickly
 - C) for a limited time ✅
-- D) forever
+- D) for hundreds of years
 - E) slightly
 
 Açıklama: 'temporarily cool the planet' gezegeni bir süreliğine soğutmak demektir.
@@ -445,7 +445,7 @@ Açıklama: Anında rahatlama sağlar, sonra suçluluk ve stres artar; kısa vad
 
 - A) unnecessary
 - B) possible to deal with ✅
-- C) expensive
+- C) too expensive to afford
 - D) boring
 - E) very difficult
 

@@ -159,6 +159,8 @@ struct MockExamSessionView: View {
     @State private var showGrid = false
     @State private var confirmFinish = false
     @State private var finished = false
+    @State private var passageExpanded = false
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private let tick = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
     private var questions: [MockQuestion] { exam.questions }
@@ -196,7 +198,11 @@ struct MockExamSessionView: View {
             }
             .navigationBarTitleDisplayMode(.inline)
         }
-        .onAppear(perform: load)
+        .onAppear {
+            load()
+            UIApplication.shared.isIdleTimerDisabled = !finished  // Uzun parçayı okurken ekran kapanmasın.
+        }
+        .onDisappear { UIApplication.shared.isIdleTimerDisabled = false }
         .onReceive(tick) { _ in
             guard !finished, scenePhase == .active else { return }
             elapsed += 1
@@ -222,58 +228,33 @@ struct MockExamSessionView: View {
         }
     }
 
+    /// Parçalı sorularda parça yerinde kalır, yalnızca soru değişir: geniş ekranda yan yana, telefonda üstte.
     private var questionView: some View {
         let q = questions[index]
         let group = exam.group(of: q.id)
         return VStack(spacing: 0) {
-            ScrollViewReader { proxy in
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 14) {
-                        Color.clear.frame(height: 0).id("top")
-                        HStack {
-                            Text("Soru \(q.number)/\(questions.count) · \(group?.kind.title ?? "")")
-                                .font(.caption.weight(.semibold))
-                                .foregroundStyle(.secondary)
-                            Spacer()
-                            Button {
-                                if flagged.contains(q.id) { flagged.remove(q.id) } else { flagged.insert(q.id) }
-                            } label: {
-                                Label(flagged.contains(q.id) ? "İşaretli" : "Sonra bak",
-                                      systemImage: flagged.contains(q.id) ? "flag.fill" : "flag")
-                                    .font(.caption)
-                            }
-                            .tint(.orange)
+            GeometryReader { geo in
+                if let group, let passage = group.passage {
+                    if sizeClass == .regular && geo.size.width > 700 {
+                        HStack(spacing: 0) {
+                            passagePane(group, passage).frame(width: geo.size.width * 0.5)
+                            Divider()
+                            questionPane(q, group: group)
                         }
-                        if let group {
-                            Text(group.kind.instruction).font(.footnote).foregroundStyle(.secondary)
-                            if let passage = group.passage {
-                                Text(passage)
-                                    .font(.callout)
-                                    .padding(12)
-                                    .frame(maxWidth: .infinity, alignment: .leading)
-                                    .background(RoundedRectangle(cornerRadius: 12).fill(Color(.secondarySystemBackground)))
-                            }
-                        }
-                        if !q.prompt.isEmpty {
-                            Text(q.prompt).font(.body.weight(.semibold))
-                        } else {
-                            Text("(\(q.number)) numaralı boşluğa uygun ifade hangisidir?").font(.body.weight(.semibold))
-                        }
-                        ForEach(Array(q.options.enumerated()), id: \.offset) { i, option in
-                            OptionButton(letter: OptionButton.letter(i), text: option,
-                                         state: answers[q.id] == i ? .chosen : .idle) {
-                                if answers[q.id] == i { answers[q.id] = nil } else { answers[q.id] = i }
-                            }
+                    } else {
+                        VStack(spacing: 0) {
+                            passagePane(group, passage)
+                                .frame(height: geo.size.height * (passageExpanded ? 0.75 : 0.4))
+                                .overlay(alignment: .bottomTrailing) { expandButton }
+                            Divider()
+                            questionPane(q, group: group)
                         }
                     }
-                    .padding()
-                    .readableWidth()
-                }
-                .onChange(of: index) { _, _ in
-                    persist()
-                    proxy.scrollTo("top", anchor: .top)
+                } else {
+                    questionPane(q, group: group)
                 }
             }
+            .onChange(of: index) { _, _ in persist() }
             Divider()
             HStack {
                 Button {
@@ -306,6 +287,71 @@ struct MockExamSessionView: View {
         }
     }
 
+    private var expandButton: some View {
+        Button {
+            withAnimation { passageExpanded.toggle() }
+        } label: {
+            Image(systemName: passageExpanded ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right")
+                .font(.footnote.weight(.semibold))
+                .padding(10)
+                .background(.regularMaterial, in: Circle())
+        }
+        .padding(8)
+        .accessibilityLabel(passageExpanded ? "Parçayı küçült" : "Parçayı büyüt")
+        .accessibilityIdentifier("mock-passage-size")
+    }
+
+    private func passagePane(_ group: MockGroup, _ passage: String) -> some View {
+        ScrollView {
+            Text(passage)
+                .font(.callout)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding()
+                .padding(.bottom, 32)
+        }
+        .background(Color(.secondarySystemBackground))
+        .id(group.questions.first?.id ?? "")  // Yeni parçada başa döner, aynı parçada yerinde kalır.
+        .accessibilityIdentifier("mock-passage")
+    }
+
+    private func questionPane(_ q: MockQuestion, group: MockGroup?) -> some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                HStack {
+                    Text("Soru \(q.number)/\(questions.count) · \(group?.kind.title ?? "")")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                    Spacer()
+                    Button {
+                        if flagged.contains(q.id) { flagged.remove(q.id) } else { flagged.insert(q.id) }
+                    } label: {
+                        Label(flagged.contains(q.id) ? "İşaretli" : "Sonra bak",
+                              systemImage: flagged.contains(q.id) ? "flag.fill" : "flag")
+                            .font(.caption)
+                    }
+                    .tint(.orange)
+                }
+                if let group {
+                    Text(group.kind.instruction).font(.footnote).foregroundStyle(.secondary)
+                }
+                if !q.prompt.isEmpty {
+                    Text(q.prompt).font(.body.weight(.semibold))
+                } else {
+                    Text("(\(q.number)) numaralı boşluğa uygun ifade hangisidir?").font(.body.weight(.semibold))
+                }
+                ForEach(Array(q.options.enumerated()), id: \.offset) { i, option in
+                    OptionButton(letter: OptionButton.letter(i), text: option,
+                                 state: answers[q.id] == i ? .chosen : .idle) {
+                        if answers[q.id] == i { answers[q.id] = nil } else { answers[q.id] = i }
+                    }
+                }
+            }
+            .padding()
+            .readableWidth()
+        }
+        .id(q.id)  // Her soru baştan başlar.
+    }
+
     private func load() {
         answers = attempt.answers
         flagged = attempt.flagged
@@ -327,6 +373,7 @@ struct MockExamSessionView: View {
         persist()
         model.finish(attempt, exam: exam)
         finished = true
+        UIApplication.shared.isIdleTimerDisabled = false
     }
 }
 

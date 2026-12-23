@@ -56,7 +56,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 - A) how junior staff learn more effectively when they work from home
 - B) how working from home has changed office work, with its benefits and drawbacks ✅
-- C) why employers want to close their offices and let staff work at home
+- C) why most employers want to close their offices and let all their staff work at home
 - D) how the pandemic made remote work less common among office workers
 - E) why commuting to the office is healthier than working from home
 

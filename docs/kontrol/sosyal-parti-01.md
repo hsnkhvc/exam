@@ -106,7 +106,7 @@ Onaylanan kayıtlar içerik dosyasında `"approved": true` yapılır. Kimlikler 
 
 **☐ sos-p003-q1 (anaFikir)** What is the passage mainly about?
 
-- A) why prices stay the same in a healthy and growing economy
+- A) why prices usually stay the same for years in a healthy and growing economy
 - B) the causes of inflation and how central banks try to control it ✅
 - C) how central banks lower interest rates to reduce spending
 - D) why cost-push inflation is more dangerous than demand-pull
@@ -127,7 +127,7 @@ Açıklama: Faiz artışı enflasyonu yavaşlatır ama çok sert olursa durgunlu
 **☐ sos-p003-q3 (baglam)** The word 'distinguish' in the passage is closest in meaning to ___.
 
 - A) tell the difference ✅
-- B) combine
+- B) bring closer together
 - C) measure
 - D) reduce
 - E) ignore
@@ -234,7 +234,7 @@ Açıklama: 'working conditions were often harsh' çalışma koşulları çoğu 
 
 - A) why compulsory voting has reduced trust in politicians
 - B) why older voters have lost trust in democratic institutions
-- C) how postal voting has caused turnout to fall in democracies
+- C) how postal voting has caused turnout to fall sharply in many democracies
 - D) why voting has declined and how countries try to increase it ✅
 - E) why young people have lost interest in political activity
 
@@ -254,7 +254,7 @@ Açıklama: Gençler başka siyasi katılım biçimlerinde etkindir; düşük ka
 
 - A) unusual
 - B) required by law ✅
-- C) optional
+- C) left to personal choice
 - D) popular
 - E) expensive
 

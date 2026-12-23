@@ -365,7 +365,7 @@ Açıklama: Avantaj yenilenebilir enerji kullanılan yerlerde önemlidir.
 - A) in most cases ✅
 - B) rarely
 - C) recently
-- D) officially
+- D) in official documents
 - E) never
 
 Açıklama: 'generally find' çoğu durumda bulur demektir.
@@ -405,7 +405,7 @@ Açıklama: Buzullar yazın su salar; buzul kaybolunca yazın nehirlerde daha az
 **☐ yds-p022-q3 (baglam)** The word 'irreversible' in the passage is closest in meaning to ___.
 
 - A) unimportant
-- B) easy to prevent
+- B) fairly easy to prevent
 - C) temporary
 - D) surprising
 - E) impossible to undo ✅
@@ -449,7 +449,7 @@ Açıklama: Resmî ödül çelenkti ama kentler kazananları cömertçe ödülle
 - A) agreement to stop fighting ✅
 - B) religious ceremony
 - C) journey
-- D) competition
+- D) competition between two teams
 - E) tax
 
 Açıklama: 'A truce was declared' ateşkes, yani savaşmayı durdurma anlaşması ilan edildi demektir.

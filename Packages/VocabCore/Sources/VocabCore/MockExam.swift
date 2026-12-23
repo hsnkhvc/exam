@@ -185,6 +185,20 @@ public enum MockExamLoader {
     }
 }
 
+/// Doğru şıkkın uzunluğundan tahmin edilip edilemediğini ölçer.
+public enum AnswerLength {
+    /// Doğru şıkkın tek başına en uzun olduğu soruların oranı.
+    public static func longestShare(_ items: [(options: [String], answer: Int)]) -> Double {
+        guard !items.isEmpty else { return 0 }
+        let hits = items.filter { item in
+            guard item.options.indices.contains(item.answer) else { return false }
+            let length = item.options[item.answer].count
+            return !item.options.enumerated().contains { $0.offset != item.answer && $0.element.count >= length }
+        }
+        return Double(hits.count) / Double(items.count)
+    }
+}
+
 public enum MockExamValidator {
     public static func problems(in exam: MockExam) -> [String] {
         var issues: [String] = []
@@ -225,6 +239,10 @@ public enum MockExamValidator {
                 if q.explanation.isEmpty { issues.append("\(q.id): açıklama yok") }
             }
         }
+        // Doğru şık uzunluğundan belli olmamalı: rastgele beklenti %20.
+        let lengthShare = AnswerLength.longestShare(exam.groups.filter { $0.kind != .irrelevant }
+            .flatMap(\.questions).map { ($0.options, $0.answer) })
+        if lengthShare > 0.3 { issues.append("\(exam.id): doğru şık soruların %\(Int(lengthShare * 100)) kadarında en uzun şık") }
         // Yanıtlar şıklara dengeli dağılmalı.
         let byLetter = Dictionary(grouping: qs, by: \.answer).mapValues(\.count)
         for letter in 0..<5 where !(12...20).contains(byLetter[letter] ?? 0) {

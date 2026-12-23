@@ -23,6 +23,19 @@ struct StatsView: View {
                             detail: "\(stats.correctComprehension)/\(stats.answeredComprehension) doğru")
                     StatRow(title: "Bekleyen tekrar", value: "\(model.pendingReviewCount)", detail: nil)
                 }
+                let attempts = model.finishedAttempts(in: model.activeSection)
+                if !attempts.isEmpty {
+                    Section("Deneme sonuçları") {
+                        ForEach(attempts, id: \.attempt.id) { exam, attempt in
+                            NavigationLink {
+                                MockResultView(exam: exam, attempt: attempt)
+                            } label: {
+                                StatRow(title: exam.title, value: "\(MockClock.points(attempt.correctCount)) puan",
+                                        detail: "\(attempt.correctCount)/\(exam.questions.count) doğru · \((attempt.finishedAt ?? attempt.startedAt).formatted(date: .abbreviated, time: .omitted))")
+                            }
+                        }
+                    }
+                }
                 Section("Bütün bölümler") {
                     ForEach(ExamSection.allCases) { section in
                         let s = model.statistics(section)

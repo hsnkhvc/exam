@@ -319,7 +319,7 @@ Açıklama: 'reluctant' isteksiz demektir.
 
 **☐ yds-p048-q1 (anaFikir)** What is the passage mainly about?
 
-- A) the environmental cost of electronic rubbish
+- A) the environmental cost of throwing away electronic rubbish
 - B) how the first smartphone came to be invented
 - C) how companies decide which products to unveil
 - D) why older equipment is hard to use today

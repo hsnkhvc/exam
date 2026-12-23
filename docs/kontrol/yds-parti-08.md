@@ -158,7 +158,7 @@ Açıklama: 'owing to' ...nedeniyle demektir.
 
 - A) why muscle mass dwindles as people grow older
 - B) how trainers treat injuries caused by sport
-- C) how intensive training improves the heart
+- C) how intensive training improves the heart more than gentle exercise
 - D) how exercise changes the body and how to train safely ✅
 - E) why motivation is the key to regular exercise
 
@@ -203,7 +203,7 @@ Açıklama: 'dwindles' azalmak, küçülmek demektir.
 - B) why meaning is often unclear and how writers help readers ✅
 - C) the difference between abstract and concrete ideas
 - D) why contracts must state their rules explicitly
-- E) how readers infer the sense of words like 'bank'
+- E) how readers learn to infer the sense of difficult words like 'bank'
 
 Açıklama: Metin dildeki anlam belirsizliğini ve yazarların okura nasıl yardım ettiğini anlatır.
 
@@ -264,7 +264,7 @@ Açıklama: Keyfî görünen seçimler güveni zedeler.
 
 - A) based on no clear reason ✅
 - B) very expensive
-- C) made in secret
+- C) made in secret by a few people
 - D) carefully calculated
 - E) approved by everyone
 

@@ -27,6 +27,7 @@ struct AkademikKelimeApp: App {
         } else {
             contentError = "İçerik klasörü uygulama paketinde bulunamadı."
         }
+        if uiTesting && SyncDemo.isActive { SyncDemo.seed(container.mainContext, content: library) }
         let model = AppModel(container: container, cloudEnabled: cloud, content: library,
                              contentError: contentError, mockExams: mockExams)
         if uiTesting && AppModel.isStoreDemo { model.seedStoreDemo() }
