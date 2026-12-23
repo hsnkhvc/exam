@@ -92,9 +92,9 @@ final class SmokeTests: XCTestCase {
         // Anlama soruları (FR-05).
         tap(app.buttons["Anlama sorularına geç"], "Sorulara geç")
         for i in 0..<3 {
-            tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, "Soru \(i + 1)")
-            if i == 0 { shot("08-anlama-sorusu") }
             let next = app.buttons[i < 2 ? "Sonraki soru" : "Bitir"]
+            tap(app.buttons.containing(NSPredicate(format: "label BEGINSWITH 'A şıkkı'")).firstMatch, until: next, "Soru \(i + 1)")
+            if i == 0 { shot("08-anlama-sorusu") }
             if !next.isHittable { app.swipeUp() }
             tap(next, "İlerle \(i + 1)")
         }
