@@ -13,7 +13,7 @@
 | App Store gizlilik etiketi (App Privacy) | “Veri Toplanmıyor” seçilmeli: sunucu, analiz ve reklam yok; iCloud verisi kullanıcının özel veritabanında; hata bildirimi kullanıcının kendi başlattığı isteğe bağlı e-posta. |
 | Mağaza adı, alt başlık, anahtar kelimeler, ekran görüntüleri | Hazır: metinler `docs/MAGAZA_METNI.md`, görüntüler `store/`. App Store Connect'e girilmesi bekliyor. |
 | Small Business Program başvurusu | Bekliyor. |
-| iCloud (CloudKit) şeması Production'a dağıtıldı | **Bekliyor.** TestFlight ve App Store sürümleri Production ortamını kullanır. Development şeması `cloudkit/schema.ckdb` dosyasından cktool ile içe aktarıldı (`cloudkit-schema.yml`) ve geçerli. CloudKit Console'da "Deploy Schema Changes" ile Production'a gönderilmeli. Ayar kayıtlarını birleştirme düzeltmesini içeren yapıdan **önce** gönderilmemeli; eski yapılar (57 ve öncesi) cihazlardan silinmeli. Sonra iki cihazla eşitleme denenmeli. |
+| iCloud (CloudKit) şeması Production'a dağıtıldı | **Bekliyor.** TestFlight ve App Store sürümleri Production ortamını kullanır. Development şeması `cloudkit/schema.ckdb` dosyasından cktool ile içe aktarıldı (`cloudkit-schema.yml`) ve geçerli. CloudKit Console'da "Deploy Schema Changes" ile Production'a gönderilmeli. Önce bütün cihazlar yapı 65'e (ya da sonrasına) **güncellenmeli**: 57 ve öncesi, birleştirme düzeltmelerini içermiyor. Uygulama silinmemeli; şema gönderilmeden önceki ilerleme yalnızca cihazda duruyor. Sonra iki cihazla eşitleme denenmeli. |
 
 ## Yer tutucuların değiştirileceği yerler
 
