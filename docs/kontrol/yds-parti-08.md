@@ -203,7 +203,7 @@ Açıklama: 'dwindles' azalmak, küçülmek demektir.
 - B) why meaning is often unclear and how writers help readers ✅
 - C) the difference between abstract and concrete ideas
 - D) why contracts must state their rules explicitly
-- E) how readers learn to infer the sense of difficult words like 'bank'
+- E) how readers learn to infer the sense of everyday words like 'bank'
 
 Açıklama: Metin dildeki anlam belirsizliğini ve yazarların okura nasıl yardım ettiğini anlatır.
 

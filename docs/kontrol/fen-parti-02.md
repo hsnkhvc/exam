@@ -313,7 +313,7 @@ Açıklama: Asteroitler gezegenlerin oluşumundan arta kalmış parçalardır; d
 **☐ fen-p012-q3 (baglam)** The word 'countless' in the passage is closest in meaning to ___.
 
 - A) very few
-- B) very bright
+- B) too bright to look at
 - C) too many to count ✅
 - D) identical
 - E) invisible

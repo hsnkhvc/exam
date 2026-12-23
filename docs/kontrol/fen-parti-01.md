@@ -251,7 +251,7 @@ Açıklama: Buhar hava soğudukça yoğuşur ve bulut oluşturur; hava soğumasa
 
 - A) all the time ✅
 - B) rarely
-- C) once
+- C) only once a year
 - D) slowly
 - E) suddenly
 

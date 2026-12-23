@@ -112,7 +112,7 @@ Seviye testi yalnızca ilk açılışta çalışır ve planın hangi kelimelerde
 
 1. Etiket: bölüm ve sıra, örneğin “HEALTH SCIENCES · READING 01”.
 2. Başlık: konu, örneğin “The effects of regular exercise on cardiovascular health”.
-3. Metin: 80–120 kelime, akademik dil, 10–15 hedef kelime, uydurma istatistik ya da gerçek kişi adı yok.
+3. Metin: 80–120 kelime, akademik dil, 10–15 hedef kelime, uydurma istatistik ya da gerçek kişi adı yok (deneme sınavı parçalarında tarihî ve bilimsel kişi adları kullanılabilir).
 4. Cümle cümle Türkçe çeviri.
 5. Üç anlama sorusu: ana fikir, çıkarım, bağlamda kelime anlamı; her biri 5 şık ve Türkçe açıklamayla.
 

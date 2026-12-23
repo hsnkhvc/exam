@@ -216,7 +216,7 @@ Açıklama: Halkını ezen rejimler her eleştiriyi cezalandırır.
 - A) strict
 - B) mild ✅
 - C) costly
-- D) fair
+- D) lengthy
 - E) recent
 
 Açıklama: 'lenient' hoşgörülü, hafif demektir.

@@ -259,7 +259,7 @@ Açıklama: Yazarların çalışmalarının sınırlılıklarını kabul etmesi 
 
 - A) shallow ✅
 - B) official
-- C) costly
+- C) expensive
 - D) thorough
 - E) original
 

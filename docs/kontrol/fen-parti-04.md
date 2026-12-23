@@ -187,7 +187,7 @@ Açıklama: Güneş gibi yıldızlar beyaz cüce olur; süpernova ve kara delik 
 **☐ fen-p023-q3 (baglam)** The word 'collapse' in the passage is closest in meaning to ___.
 
 - A) fall in on itself ✅
-- B) shine brightly
+- B) shine more brightly than before
 - C) cool slowly
 - D) move away
 - E) grow larger
@@ -312,7 +312,7 @@ Açıklama: Mavi renk ışığın gaz molekülleriyle saçılmasından gelir; at
 
 **☐ fen-p026-q3 (baglam)** The word 'scatter' in the passage is closest in meaning to ___.
 
-- A) absorb completely
+- A) absorb completely and store as heat
 - B) slow down
 - C) spread in many directions ✅
 - D) create

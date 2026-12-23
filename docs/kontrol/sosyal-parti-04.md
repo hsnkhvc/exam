@@ -301,7 +301,7 @@ Açıklama: Çoğu çalışma yalnızca sınırlı etki buluyor ve bir politika 
 
 **☐ sos-p026-q3 (baglam)** The word 'modest' in the passage is closest in meaning to ___.
 
-- A) large
+- A) very large
 - B) harmful
 - C) small ✅
 - D) surprising

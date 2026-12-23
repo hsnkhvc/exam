@@ -100,7 +100,7 @@ Açıklama: 'a common compromise' yaygın bir orta yol demektir.
 - B) how poor people can start a business without borrowing money
 - C) what microfinance is and what research has found about its effects ✅
 - D) how microfinance has ended poverty among women in many countries
-- E) how banks began offering microfinance to large firms
+- E) how commercial banks began offering microfinance loans to large international firms
 
 Açıklama: Metin mikrofinansın ne olduğunu ve araştırmaların etkileri hakkında ne bulduğunu anlatır.
 

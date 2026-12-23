@@ -137,7 +137,7 @@ Açıklama: GSYH önemli şeyleri dışarıda bırakır; yüksek GSYH insanları
 **☐ sos-p036-q3 (baglam)** The word 'indicator' in the passage is closest in meaning to ___.
 
 - A) reward
-- B) tax
+- B) target
 - C) sign ✅
 - D) obstacle
 - E) cause

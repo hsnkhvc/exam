@@ -2,65 +2,221 @@
 
 Bu sorularda yalnızca birer yanlış şık uzatıldı; doğru yanıtlar değişmedi. Lütfen yeni şıkkın yanlış kaldığını ve dilinin doğal olduğunu kontrol edin.
 
-## YÖKDİL Sosyal
+## YÖKDİL Fen
 
-### 1. What causes inflation? (sos-p003-q1)
+### 1. The journey of water (fen-p006-q3)
 
-> Inflation refers to a general rise in the prices of goods and services over time, which reduces the purchasing power of money. Economists distinguish between two main causes. Demand-pull inflation occurs when consumers and businesses want to buy more than the economy can produce, whereas cost-push inflation arises when production costs, such as wages or energy, increase. Central banks usually respond by raising interest rates, which makes borrowing more expensive and slows spending. However, if rates rise too sharply, the economy may enter a recession, with falling output and rising unemployment.
+> Water on Earth moves constantly between the oceans, the air and the land in a cycle that has no beginning or end. Heat from the sun causes water at the surface of oceans and lakes to evaporate, and the vapour rises into the atmosphere. As the air cools, the vapour condenses into tiny droplets that form clouds. When the droplets become heavy enough, they fall as rain or snow, a process known as precipitation. Some of this water flows into rivers, while some soaks into the ground and is stored for long periods in underground layers of rock.
 
-**What is the passage mainly about?**
+**The word 'constantly' in the passage is closest in meaning to \_\_\_.**
 
-A) why prices usually stay the same for years in a healthy and growing economy  
-B) the causes of inflation and how central banks try to control it  
-C) how central banks lower interest rates to reduce spending  
-D) why cost-push inflation is more dangerous than demand-pull  
-E) why rising unemployment tends to lead to higher inflation
+A) all the time  
+B) rarely  
+C) only once a year  
+D) slowly  
+E) suddenly
 
-Doğru yanıt: **B** · Değişen şık: **A**
+Doğru yanıt: **A** · Değişen şık: **C**
 
-### 2. What causes inflation? (sos-p003-q3)
+### 2. Our Solar System (fen-p012-q3)
 
-> Inflation refers to a general rise in the prices of goods and services over time, which reduces the purchasing power of money. Economists distinguish between two main causes. Demand-pull inflation occurs when consumers and businesses want to buy more than the economy can produce, whereas cost-push inflation arises when production costs, such as wages or energy, increase. Central banks usually respond by raising interest rates, which makes borrowing more expensive and slows spending. However, if rates rise too sharply, the economy may enter a recession, with falling output and rising unemployment.
+> The Solar System consists of the Sun and all the objects that orbit it, including eight planets and countless smaller bodies. The four inner planets are small and rocky, whereas the outer planets are giants made mostly of gas or ice. Between Mars and Jupiter lies a belt of asteroids, rocky fragments left over from the formation of the planets about 4.6 billion years ago. Comets, which are composed of ice and dust, develop bright tails when they come close to the Sun. Space probes have sent back detailed images of many of these worlds, revealing that some moons may contain liquid water beneath their surfaces.
 
-**The word 'distinguish' in the passage is closest in meaning to \_\_\_.**
+**The word 'countless' in the passage is closest in meaning to \_\_\_.**
 
-A) tell the difference  
-B) bring closer together  
-C) measure  
-D) reduce  
-E) ignore
+A) very few  
+B) too bright to look at  
+C) too many to count  
+D) identical  
+E) invisible
+
+Doğru yanıt: **C** · Değişen şık: **B**
+
+### 3. Coral reefs under threat (fen-p015-q3)
+
+> Coral reefs cover less than one per cent of the ocean floor, yet they support roughly a quarter of all marine species. Each reef is built by tiny animals that produce a hard structure of calcium carbonate. When sea temperatures increase, corals expel the algae that live inside them and turn white, an effect known as bleaching. Moreover, as oceans absorb carbon dioxide, the water becomes more acidic, which can reduce the ability of corals to build their skeletons. Recent surveys indicate that many reefs have already been badly affected, and scientists are investigating which factors might help them recover.
+
+**The word 'expel' in the passage is closest in meaning to \_\_\_.**
+
+A) attract  
+B) force out  
+C) feed  
+D) protect from harm  
+E) grow
+
+Doğru yanıt: **B** · Değişen şık: **D**
+
+### 4. Plastic in the sea (fen-p020-q3)
+
+> Every year, millions of tonnes of plastic enter the oceans, mainly from rivers and coastal cities. Because plastic is durable, it does not decompose like natural materials; instead, sunlight and waves gradually break it into smaller and smaller pieces. These microplastics have been identified in sea water, sediments and even in the stomachs of fish and shellfish. Researchers estimate that some of them eventually enter the human food chain, although their effects on our health are still unclear. Reducing single-use plastic and improving waste management are therefore seen as urgent priorities.
+
+**The word 'durable' in the passage is closest in meaning to \_\_\_.**
+
+A) cheap  
+B) light  
+C) long-lasting  
+D) soft and flexible  
+E) colourful
+
+Doğru yanıt: **C** · Değişen şık: **D**
+
+### 5. The life and death of stars (fen-p023-q3)
+
+> Stars are born inside huge clouds of gas and dust called nebulae. As gravity pulls the material together, the core becomes hot and dense enough for hydrogen nuclei to fuse into helium, releasing vast amounts of light and heat. A star like the Sun spends billions of years in this stable phase. When its fuel runs out, it expands into a red giant and finally shrinks into a small, faint white dwarf. Much more massive stars end their lives in a violent explosion called a supernova, and the remaining core may collapse to form a black hole, from which not even light can escape.
+
+**The word 'collapse' in the passage is closest in meaning to \_\_\_.**
+
+A) fall in on itself  
+B) shine more brightly than before  
+C) cool slowly  
+D) move away  
+E) grow larger
 
 Doğru yanıt: **A** · Değişen şık: **B**
 
-### 3. Why fewer people vote (sos-p006-q1)
+### 6. Why the sky is blue (fen-p026-q3)
 
-> In many democracies, the proportion of citizens who vote in elections has declined over recent decades. Political scientists have proposed several explanations for this trend. Some voters feel that a single vote is unlikely to change the result, while others have lost trust in politicians and institutions. Young people participate less than older generations, although they are often active in other forms of political engagement, such as protests and online campaigns. To increase turnout, some countries have made voting compulsory, whereas others have made registration easier or allowed citizens to vote by post.
+> Sunlight appears white, but it contains all the colours of the visible spectrum. As it passes through the atmosphere, it collides with gas molecules, which scatter blue light much more strongly than red light because blue has a shorter wavelength. This scattered light reaches our eyes from every direction, so the sky looks blue. At sunset, light must travel through a much thicker layer of air, and most of the blue is scattered away, leaving the reds and oranges. Rainbows form in a similar way to the colours from a prism: each raindrop bends and reflects sunlight, splitting it into separate colours.
 
-**What is the passage mainly about?**
+**The word 'scatter' in the passage is closest in meaning to \_\_\_.**
 
-A) why compulsory voting has reduced trust in politicians  
-B) why older voters have lost trust in democratic institutions  
-C) how postal voting has caused turnout to fall sharply in many democracies  
-D) why voting has declined and how countries try to increase it  
-E) why young people have lost interest in political activity
+A) absorb completely and store as heat  
+B) slow down  
+C) spread in many directions  
+D) create  
+E) collect
+
+Doğru yanıt: **C** · Değişen şık: **A**
+
+### 7. Turning sea water into drinking water (fen-p031-q3)
+
+> Although water covers most of the planet, only a small fraction of it is fresh water that people can drink. In dry regions, governments are therefore turning to desalination, the removal of salt from sea water. The most common technique forces water at high pressure through a thin membrane that lets water molecules pass but blocks salt. The process is reliable, but it consumes a great deal of energy and produces a concentrated salty waste called brine. If brine is released carelessly, it can harm marine life, so engineers are searching for an approach that minimises its impact.
+
+**The word 'minimises' in the passage is closest in meaning to \_\_\_.**
+
+A) hides  
+B) studies  
+C) reduces as much as possible  
+D) increases  
+E) measures with great accuracy
+
+Doğru yanıt: **C** · Değişen şık: **E**
+
+### 8. The Earth's invisible shield (fen-p032-q3)
+
+> Deep inside the Earth, the movement of molten iron in the outer core generates a magnetic field that surrounds the planet. This field acts as a shield, deflecting most of the charged particles that stream constantly from the Sun. Without it, the solar wind could gradually strip away parts of the atmosphere, as appears to have happened on Mars. Near the poles, some particles escape the shield and collide with gases in the upper atmosphere, producing the colourful lights known as auroras. Interestingly, the field is not fixed: its strength varies, and over geological time the magnetic poles have reversed many times.
+
+**The word 'deflecting' in the passage is closest in meaning to \_\_\_.**
+
+A) absorbing  
+B) attracting  
+C) heating rapidly  
+D) turning aside  
+E) creating
 
 Doğru yanıt: **D** · Değişen şık: **C**
 
-### 4. Why fewer people vote (sos-p006-q3)
+### 9. Seeing with sound (fen-p033-q3)
 
-> In many democracies, the proportion of citizens who vote in elections has declined over recent decades. Political scientists have proposed several explanations for this trend. Some voters feel that a single vote is unlikely to change the result, while others have lost trust in politicians and institutions. Young people participate less than older generations, although they are often active in other forms of political engagement, such as protests and online campaigns. To increase turnout, some countries have made voting compulsory, whereas others have made registration easier or allowed citizens to vote by post.
+> Sound is a wave of vibrations that travels through air, water or solids, but unlike light it cannot cross a vacuum, because there are no particles to carry it. Some animals have evolved a remarkable ability to use sound for navigation. Bats and dolphins produce high-pitched clicks and listen for the echoes that bounce back from nearby objects. By measuring the delay and the frequency of each echo, they can work out the distance, size and even the texture of their prey in complete darkness. Engineers have copied this concept in sonar systems, which ships use to map the ocean floor and to detect submarines.
 
-**The word 'compulsory' in the passage is closest in meaning to \_\_\_.**
+**The word 'bounce' in the passage is closest in meaning to \_\_\_.**
 
-A) unusual  
-B) required by law  
-C) left to personal choice  
-D) popular  
-E) expensive
+A) stop  
+B) be reflected  
+C) disappear completely  
+D) grow louder  
+E) slow down
 
 Doğru yanıt: **B** · Değişen şık: **C**
 
-### 5. Investing in the early years (sos-p012-q2)
+### 10. When the sea rises: tsunamis (fen-p035-q3)
+
+> A tsunami is a series of enormous waves usually triggered by an undersea earthquake, although landslides and volcanic eruptions can also generate one. In the deep ocean, a tsunami may be less than a metre high and pass unnoticed beneath ships, yet it travels as fast as a jet aircraft. As it reaches the coast and the water becomes shallow, the wave slows down and its height increases dramatically. Often the sea first withdraws from the shore, exposing the seabed, which is a natural warning sign. Early warning systems that combine seismic sensors and ocean buoys now give coastal communities valuable time to evacuate.
+
+**The word 'unnoticed' in the passage is closest in meaning to \_\_\_.**
+
+A) with great noise  
+B) alone  
+C) without being seen  
+D) very slowly  
+E) at a dangerous speed
+
+Doğru yanıt: **C** · Değişen şık: **E**
+
+### 11. Robots on Mars (fen-p040-q3)
+
+> Since the 1990s, several robotic rovers have explored the surface of Mars. Controlled from Earth, they travel slowly across the dusty ground, photographing rocks and drilling into them to collect samples. Because radio signals take between three and twenty-two minutes to reach the planet, the rovers must be able to make some decisions on their own. Their discoveries have been extremely valuable: they have found minerals that only form in water, which suggests that Mars was once warmer and wetter. Scientists now hope to bring samples back to Earth, where laboratories can examine them in far more detail for possible signs of ancient life.
+
+**The word 'examine' in the passage is closest in meaning to \_\_\_.**
+
+A) send  
+B) collect  
+C) clean and store safely  
+D) study carefully  
+E) destroy
+
+Doğru yanıt: **D** · Değişen şık: **C**
+
+### 12. Why wildfires are getting worse (fen-p041-q3)
+
+> Wildfires are a natural part of many ecosystems, but in recent years they have become larger and more destructive. Hotter summers and longer droughts dry out vegetation, turning forests into fuel that can ignite from a single spark. Most fires are caused by human activity, and strong winds then spread the flames rapidly. Fires release vast amounts of smoke, which can expose people hundreds of kilometres away to dangerous air pollution. Firefighters cannot always compensate for these conditions, so authorities increasingly rely on early warning systems and on removing dry material before the fire season.
+
+**The word 'ignite' in the passage is closest in meaning to \_\_\_.**
+
+A) cool down  
+B) grow back quickly  
+C) disappear  
+D) catch fire  
+E) dry out
+
+Doğru yanıt: **D** · Değişen şık: **B**
+
+### 13. The problem of electronic waste (fen-p042-q3)
+
+> Each year the world throws away more than fifty million tonnes of electronic waste, from old phones to broken washing machines. These devices contain valuable metals such as gold, copper and rare elements used in magnets and screens, yet only a small proportion is collected and recycled properly. Much of the rest ends up in landfill or is processed informally, where workers burn cables to recover copper and breathe toxic fumes. Better design would make devices easier to dismantle, and stronger laws could require each manufacturer to take responsibility for its products at the end of their life. The benefits would include less pollution and a reduced need for new mining.
+
+**The word 'dismantle' in the passage is closest in meaning to \_\_\_.**
+
+A) sell  
+B) charge quickly  
+C) build  
+D) take apart  
+E) repair
+
+Doğru yanıt: **D** · Değişen şık: **B**
+
+## YÖKDİL Sosyal
+
+### 14. How reliable are eyewitnesses? (sos-p009-q3)
+
+> Courts have traditionally given great weight to the testimony of eyewitnesses. Psychological research, however, shows that memory is not a perfect recording of events but is reconstructed each time it is recalled. In one well-known type of study, participants watched a film of a car accident and were then asked how fast the cars were going when they "smashed" or "hit" each other. Those who heard the word "smashed" gave higher estimates of speed and were more likely to report seeing broken glass, although there was none. Such findings have changed how police interview witnesses, with the aim of avoiding leading questions.
+
+**The word 'reconstructed' in the passage is closest in meaning to \_\_\_.**
+
+A) recorded  
+B) completely erased  
+C) copied exactly  
+D) rebuilt  
+E) forgotten
+
+Doğru yanıt: **D** · Değişen şık: **B**
+
+### 15. The printing press and the spread of ideas (sos-p010-q3)
+
+> Before the middle of the fifteenth century, books in Europe were copied by hand, which made them rare and expensive. The introduction of the printing press with movable type changed this dramatically. Within a few decades, printers in dozens of cities were producing books in large numbers and at a much lower cost. As a result, literacy gradually increased, and new ideas could circulate far more quickly than before. Historians argue that printing played a significant role in the religious and scientific debates of the following centuries, because it allowed authors to reach a wide audience without the approval of the authorities.
+
+**The word 'circulate' in the passage is closest in meaning to \_\_\_.**
+
+A) be printed  
+B) spread  
+C) be banned  
+D) be changed  
+E) disappear
+
+Doğru yanıt: **B** · Değişen şık: **D**
+
+### 16. Investing in the early years (sos-p012-q2)
 
 > A child's brain develops faster in the first five years of life than at any later stage. Experiences during this period, including the amount of language children hear and the quality of their relationships with caregivers, have lasting effects on their development. Children from low-income families are more likely to start school behind their peers, and this gap often widens over time. For this reason, many economists consider high-quality early education one of the most effective forms of public spending. Programmes that combine preschool with support for parents have been shown to improve later outcomes in education, employment and health.
 
@@ -68,533 +224,113 @@ Doğru yanıt: **B** · Değişen şık: **C**
 
 A) usually closes the gap between children  
 B) is what most economists now recommend  
-C) is the most effective approach available to schools  
+C) is far more effective than any help given before school  
 D) may be less effective than helping them earlier  
 E) costs much more than preschool programmes do
 
 Doğru yanıt: **D** · Değişen şık: **C**
 
-### 6. Gentrification (sos-p015-q1)
+### 17. Nudging people to save (sos-p020-q3)
 
-> When a poor urban neighbourhood begins to attract wealthier residents, rents and property prices usually rise, a process known as gentrification. Typically, artists and students arrive first, attracted by low costs, and they are followed by businesses that invest in cafés and shops and renovate old buildings. Supporters say that regeneration makes streets safer and brings jobs and services. However, long-term residents who can no longer afford the rent are often displaced, and the sense of community they built over decades may disappear. As a result, the process frequently creates tension between old and new inhabitants.
+> Traditional economic theory assumes that people are rational and carefully calculate the costs and benefits of each choice. Behavioural economics, however, has shown that our decisions are influenced by biases and by the way options are presented. One well-known example concerns the default option: when workers are automatically enrolled in a pension scheme and must actively opt out, participation is far higher than when they must choose to join. Governments have used such nudges to encourage saving and healthy behaviour. Critics, however, worry that nudges can manipulate people and limit their freedom, even though the choice formally remains voluntary.
 
-**What is the passage mainly about?**
+**The word 'rational' in the passage is closest in meaning to \_\_\_.**
 
-A) how poor areas change when wealthier people arrive, and how residents are affected  
-B) why artists and students prefer to live in wealthy parts of a city  
-C) why rents and property prices usually fall when artists move into poor areas  
-D) why long-term residents usually benefit most from new cafés and shops  
-E) how old buildings in poor neighbourhoods should be renovated by local residents and artists
+A) logical  
+B) emotional  
+C) generous  
+D) careless  
+E) impatient
 
 Doğru yanıt: **A** · Değişen şık: **E**
 
-### 7. Gentrification (sos-p015-q3)
+### 18. Falling birth rates (sos-p026-q3)
 
-> When a poor urban neighbourhood begins to attract wealthier residents, rents and property prices usually rise, a process known as gentrification. Typically, artists and students arrive first, attracted by low costs, and they are followed by businesses that invest in cafés and shops and renovate old buildings. Supporters say that regeneration makes streets safer and brings jobs and services. However, long-term residents who can no longer afford the rent are often displaced, and the sense of community they built over decades may disappear. As a result, the process frequently creates tension between old and new inhabitants.
+> In many countries, the fertility rate has fallen below the replacement level of about 2.1 children per woman, which means that, without migration, the population will eventually shrink. The reasons include wider access to contraception, more women in higher education and the workforce, and the high cost of raising children and of housing. Some governments offer incentives such as cash payments for each new baby, but most studies find only a modest effect. Over the coming decades, countries may need a combination of policies, including better childcare and immigration.
 
-**The word 'displaced' in the passage is closest in meaning to \_\_\_.**
+**The word 'modest' in the passage is closest in meaning to \_\_\_.**
 
-A) given a warm welcome  
-B) employed  
-C) paid  
-D) forced to leave  
-E) protected
-
-Doğru yanıt: **D** · Değişen şık: **A**
-
-### 8. The welfare state (sos-p016-q3)
-
-> Most rich countries operate some form of welfare state, which provides insurance against unemployment, sickness and poverty in old age. Pensions, health care and unemployment benefits are funded mainly through taxes. Critics argue that generous benefits create dependency and discourage people from looking for work. Supporters maintain that social protection promotes stability and cohesion, and that it allows workers to take risks such as changing careers. In many countries, an ageing population is now raising difficult questions about how long such systems can be sustained.
-
-**The word 'discourage' in the passage is closest in meaning to \_\_\_.**
-
-A) help to find a job  
-B) teach  
-C) make less willing  
-D) force  
-E) pay
+A) very large  
+B) harmful  
+C) small  
+D) surprising  
+E) immediate
 
 Doğru yanıt: **C** · Değişen şık: **A**
 
-### 9. The rise of the nation-state (sos-p018-q2)
+### 19. The minimum wage debate (sos-p031-q3)
 
-> The idea that the world should be divided into nation-states, each with its own government, is relatively recent. For most of history, people lived in empires or kingdoms where loyalty was owed to a ruler or a dynasty rather than to a nation. Nationalism spread widely in the nineteenth century, encouraged by mass education, newspapers printed in a common language and the belief in a shared history. Some scholars have described nations as imagined communities, since most members will never meet one another. National identity can unite people, but it has also been a source of conflict, particularly where minorities live within the same borders.
+> Few economic policies cause as much controversy as the minimum wage. Simple theory predicts that if wages are forced above market levels, employers will hire fewer workers. However, many empirical studies have found that moderate raises in the minimum wage lead to few job losses. One explanation is that higher pay reduces staff turnover and makes workers more productive. Most economists agree, nevertheless, that above a certain threshold a minimum wage could harm employment, although they disagree about precisely where that threshold lies, and it probably differs between regions.
 
-**It can be inferred from the passage that before the nineteenth century, most people \_\_\_.**
+**The word 'threshold' in the passage is closest in meaning to \_\_\_.**
 
-A) mostly spoke the same language as their rulers  
-B) regularly read newspapers in their own language  
-C) already lived in modern nation-states  
-D) already had a strong sense of their own national identity  
-E) did not see themselves mainly as members of a nation
+A) limit  
+B) method  
+C) reward  
+D) penalty  
+E) agreement
 
-Doğru yanıt: **E** · Değişen şık: **D**
+Doğru yanıt: **A** · Değişen şık: **D**
 
-### 10. The legacy of colonialism (sos-p019-q3)
+### 20. Beyond GDP (sos-p036-q3)
 
-> Between the sixteenth and twentieth centuries, European powers established colonies across Africa, Asia and the Americas. Colonial officials often drew borders on maps with little knowledge of local conditions, sometimes dividing ethnic groups or placing rival groups within one territory. Colonial economies were frequently designed to extract raw materials and export them to Europe rather than to develop local industry. After independence, many new states inherited these borders and economic structures. Economists and historians continue to debate how far present-day inequality between countries reflects this legacy and how far it reflects institutional choices made later.
+> Gross domestic product, or GDP, measures the total value of goods and services produced in a country, and it is widely used as an indicator of progress. However, it has important limitations. It ignores unpaid work and leisure, and it rises even when money is spent cleaning up pollution. Research also suggests that, beyond a certain level of income, further growth makes people only slightly happier. For this reason, some governments now publish additional measures of wellbeing, which include elements such as life expectancy, education, free time and trust in others.
 
-**The word 'legacy' in the passage is closest in meaning to \_\_\_.**
+**The word 'indicator' in the passage is closest in meaning to \_\_\_.**
 
-A) local custom  
-B) trade agreement  
-C) ambitious plan for the future  
-D) lasting effect from the past  
-E) new law
-
-Doğru yanıt: **D** · Değişen şık: **C**
-
-### 11. Broken windows (sos-p021-q3)
-
-> An influential theory of policing holds that visible signs of disorder, such as litter and broken windows, signal that nobody is in control and that rule-breaking will be tolerated. According to this view, if minor offences are ignored, more serious crime will follow. Several cities adopted this approach and policed small offences strictly, and some later reported a decline in crime. However, researchers point out that crime fell simultaneously in many places that did not use the method, so it is difficult to isolate its effect. Some therefore attribute the fall to other factors, such as economic growth and changes in the population.
-
-**The word 'isolate' in the passage is closest in meaning to \_\_\_.**
-
-A) punish  
-B) increase in large numbers  
-C) separate and identify  
-D) copy  
-E) ignore
+A) reward  
+B) target  
+C) sign  
+D) obstacle  
+E) cause
 
 Doğru yanıt: **C** · Değişen şık: **B**
 
-### 12. Social mobility (sos-p022-q2)
+### 21. Can small loans end poverty? (sos-p044-q1)
 
-> Social mobility refers to the extent to which people can move to a different economic position from that of their parents. In societies with low mobility, there is a strong correlation between the income or occupation of one generation and the next. Children from wealthy families are advantaged in many ways: they can attend better schools, pay for private tutors and use their parents' networks to find jobs. Although modern societies claim to reward merit, such differences persist. Many economists therefore argue that equal opportunity cannot be achieved by schools alone, because children also inherit advantages from their families.
-
-**It can be inferred from the passage that in a society with high social mobility \_\_\_.**
-
-A) people would eventually earn the same income  
-B) children would stop inheriting from parents  
-C) children would be required by law to attend the same school  
-D) private tutors would be banned by the government  
-E) parents' income would predict less about their children's
-
-Doğru yanıt: **E** · Değişen şık: **C**
-
-### 13. The gig economy (sos-p023-q3)
-
-> In the gig economy, people work as drivers, delivery riders or freelancers, finding individual tasks through online platforms rather than holding a permanent job. Supporters emphasise the flexibility it offers, since workers can choose their own schedule. However, because these workers are usually classified as self-employed rather than as employees, they are often not entitled to paid holiday, sick pay or the minimum wage. Their income can also change greatly from week to week, which makes their situation insecure. Several countries have introduced legislation to give platform workers more protection.
-
-**The word 'insecure' in the passage is closest in meaning to \_\_\_.**
-
-A) dangerous to health  
-B) well paid and highly respected  
-C) boring  
-D) illegal  
-E) uncertain and unprotected
-
-Doğru yanıt: **E** · Değişen şık: **B**
-
-### 14. Advertising and happiness (sos-p024-q2)
-
-> Modern advertising does more than provide information about products; it tries to persuade people that consumption will improve their lives. Advertisements often associate goods with a desirable lifestyle, suggesting that happiness can be bought. Research in psychology, however, suggests that people who place great value on possessions, a tendency known as materialism, report lower satisfaction with their lives. The pleasure of buying something new is usually temporary. For this reason, some countries restrict advertising aimed at children, who are considered especially vulnerable to its influence.
-
-**It can be inferred from the passage that the message of many advertisements \_\_\_.**
-
-A) has been proven true by scientists many times  
-B) is designed mainly for psychologists  
-C) has little effect on children  
-D) usually aims to reduce consumption  
-E) is not supported by psychological research
-
-Doğru yanıt: **E** · Değişen şık: **A**
-
-### 15. Surveillance and privacy (sos-p025-q3)
-
-> Today, governments and companies collect enormous amounts of personal data, from our location and online searches to our purchases and contacts. Companies use this information to build detailed profiles of customers and show them targeted advertisements. Governments often justify surveillance on grounds of security, and some citizens accept it, saying that they have nothing to hide. Critics reply that privacy is a basic right and that collected data can be stolen or used for abuse. They also warn that people who know they are being watched may avoid expressing opinions, a so-called chilling effect.
-
-**The word 'justify' in the passage is closest in meaning to \_\_\_.**
-
-A) give reasons to defend  
-B) criticise  
-C) hide  
-D) reduce  
-E) pay for with public money
-
-Doğru yanıt: **A** · Değişen şık: **E**
-
-### 16. Obedience to authority (sos-p035-q1)
-
-> In a famous series of experiments in the 1960s, participants were instructed by a scientist to give increasingly strong electric shocks to another person whenever he answered a question wrongly. In fact, the shocks were not real, but the participants did not know this. The disturbing finding was that most ordinary people continued, apparently because they felt that responsibility lay with the authority figure. The results suggested that obedience depends strongly on the situation. Today, such studies would not be considered ethical, since they deceived participants and caused them considerable distress.
+> Poor people often cannot get a loan from a bank, because they have no collateral and banks are unwilling to lend small amounts. Microfinance was developed to solve this problem by giving tiny loans to entrepreneurs, especially women, who usually repay them in small weekly amounts. Early supporters hoped it would empower borrowers and end poverty. After the initial enthusiasm, however, rigorous studies found that its effects were real but not transformative: incomes rose only modestly, and some borrowers fell into debt. Many economists now see microfinance as a useful tool rather than a cure.
 
 **What is the passage mainly about?**
 
-A) the reasons why scientists tend to behave ethically  
-B) the use of electric shocks in hospital medicine during the 1960s  
-C) the way the experiment caused real physical harm  
-D) the reasons why unusual people obey authority  
-E) an experiment showing how far people will obey authority
-
-Doğru yanıt: **E** · Değişen şık: **B**
-
-### 17. Volunteering and civil society (sos-p038-q3)
-
-> Between the state and the market lies civil society: charities, clubs, religious groups and residents' associations in which people volunteer their time without being paid. Such organisations often fill gaps in public services, for instance by visiting lonely older people. Volunteering also benefits the volunteers themselves, giving them a sense of purpose and new friendships. Sociologists use the term social capital to describe the networks and mutual trust that these activities create. Some researchers warn that membership of traditional associations has declined and that online contacts may not fully replace them.
-
-**The word 'mutual' in the passage is closest in meaning to \_\_\_.**
-
-A) shared by both sides  
-B) lost  
-C) weak  
-D) hidden from the public  
-E) official
-
-Doğru yanıt: **A** · Değişen şık: **D**
-
-### 18. Changing family patterns (sos-p040-q3)
-
-> In many traditional societies, the extended family, with grandparents, parents and children living under one roof, was the most common household. Industrialisation and urbanisation encouraged a shift towards the smaller nuclear family. Yet relatives continue to provide care and assistance across households: grandparents often look after grandchildren, while adult children support ageing parents, a reciprocal pattern that varies widely between cultures. Increased longevity means that four generations may now coexist. As a result, the family remains an important source of support, even when its members live in different places.
-
-**The word 'reciprocal' in the passage is closest in meaning to \_\_\_.**
-
-A) unusual  
-B) temporary  
-C) given in both directions  
-D) legal  
-E) paid for by the government
+A) why banks have stopped lending to people without collateral  
+B) how poor people can start a business without borrowing money  
+C) what microfinance is and what research has found about its effects  
+D) how microfinance has ended poverty among women in many countries  
+E) how commercial banks began offering microfinance loans to large international firms
 
 Doğru yanıt: **C** · Değişen şık: **E**
 
-### 19. The future of the office (sos-p043-q1)
-
-> Before the pandemic, remote work was rare, but it suddenly became normal for millions of office workers. Many employees discovered that they valued saving the time and money spent on commuting. Employers, however, worry that people who rarely see their colleagues may feel isolated, and that junior staff lose the informal learning that happens in an office. A hybrid model, with some days at home and some in the office, has become a common compromise. The change has also left many offices in the city centre empty.
-
-**What is the passage mainly about?**
-
-A) how junior staff learn more effectively when they work from home  
-B) how working from home has changed office work, with its benefits and drawbacks  
-C) why most employers want to close their offices and let all their staff work at home  
-D) how the pandemic made remote work less common among office workers  
-E) why commuting to the office is healthier than working from home
-
-Doğru yanıt: **B** · Değişen şık: **C**
-
 ## Genel YDS
 
-### 20. Sleep and memory (yds-p003-q3)
+### 22. The placebo effect (yds-p010-q3)
 
-> Scientists have long known that sleep is important for health, but research shows that it also helps the brain consolidate memories. During deep sleep, the brain appears to process information learned during the day and transfer it to long-term memory. In experiments, people who were deprived of sleep after a learning session performed considerably worse in later tests than those who slept normally. This has clear implications for students: staying up all night to cram before an exam may be counterproductive, because they are less likely to retain what they have studied.
+> A placebo is a substance with no active ingredients, such as a sugar pill. Surprisingly, patients who receive one often report a genuine improvement in their symptoms, especially pain. Researchers believe that the expectation of feeling better can trigger changes in the brain that affect the perception of pain. Conversely, patients who are warned about possible adverse effects sometimes experience them even when they have taken nothing. For this reason, a new treatment must be tested in a trial that will compare it with a placebo.
 
-**The word 'retain' in the passage is closest in meaning to \_\_\_.**
+**The word 'trigger' in the passage is closest in meaning to \_\_\_.**
 
-A) keep in mind  
-B) repeat out loud  
-C) forget  
-D) write down  
-E) explain
+A) conceal  
+B) cause  
+C) prevent  
+D) measure  
+E) reduce
 
-Doğru yanıt: **A** · Değişen şık: **B**
+Doğru yanıt: **B** · Değişen şık: **A**
 
-### 21. Can machines translate? (yds-p007-q2)
+### 23. Making and changing laws (yds-p045-q3)
 
-> Early translation programs relied on grammar rules written by linguists and often produced strange results. Modern systems, by contrast, learn from vast amounts of text that people have already translated, and their output is often surprisingly fluent. However, they can still miss subtle nuances of meaning, particularly when a sentence is ambiguous or its interpretation depends on context. Idioms are a well-known problem, since a literal translation may make no sense. For this reason, few experts believe that machines will soon eliminate the need for human translators or completely replace them.
+> In a democracy, parliament may enact a law to prohibit a harmful practice or to make a safety measure mandatory. Some groups may be exempt, and a law can later be amended if it proves unfair. Courts must be impartial when they uphold such rules, whether the penalties they impose are stringent or lenient. In free societies, peaceful dissent is regarded as legitimate, and citizens may condemn a law openly without fear. By contrast, regimes that oppress their people demand complete allegiance and punish any criticism.
 
-**It can be inferred from the passage that a text full of idioms \_\_\_.**
+**The word 'lenient' in the passage is closest in meaning to \_\_\_.**
 
-A) is rarely translated by human translators  
-B) is likely to be difficult for machine translation  
-C) was used mainly to train the earliest translation programs  
-D) contains very little ambiguity of meaning  
-E) is easy to translate correctly word for word
-
-Doğru yanıt: **B** · Değişen şık: **C**
-
-### 22. Can machines translate? (yds-p007-q3)
-
-> Early translation programs relied on grammar rules written by linguists and often produced strange results. Modern systems, by contrast, learn from vast amounts of text that people have already translated, and their output is often surprisingly fluent. However, they can still miss subtle nuances of meaning, particularly when a sentence is ambiguous or its interpretation depends on context. Idioms are a well-known problem, since a literal translation may make no sense. For this reason, few experts believe that machines will soon eliminate the need for human translators or completely replace them.
-
-**The word 'ambiguous' in the passage is closest in meaning to \_\_\_.**
-
-A) having more than one meaning  
-B) old-fashioned  
-C) very long  
-D) grammatically wrong  
-E) very simple and easy to follow
-
-Doğru yanıt: **A** · Değişen şık: **E**
-
-### 23. Volcanoes and climate (yds-p008-q3)
-
-> When a large volcano erupts, it can send huge amounts of ash and gas high into the atmosphere. Tiny particles formed from these gases can block part of the sunlight reaching the Earth and temporarily cool the planet. Historical records show that after some major eruptions, summers were unusually cold, the harvest failed in several regions and famine followed. Such events give scientists valuable insight into how the climate system works. Some have even suggested geoengineering methods that imitate this effect, although the idea remains highly controversial.
-
-**The word 'temporarily' in the passage is closest in meaning to \_\_\_.**
-
-A) dangerously  
-B) quickly  
-C) for a limited time  
-D) for hundreds of years  
-E) slightly
-
-Doğru yanıt: **C** · Değişen şık: **D**
-
-### 24. Why we procrastinate (yds-p009-q3)
-
-> Almost everyone tends to procrastinate, postponing important tasks until the deadline is close. Psychologists increasingly argue that procrastination is not simply a matter of laziness but a failure to regulate emotions. When a task causes unpleasant feelings such as boredom or anxiety, we avoid it and feel immediate relief. Later, however, guilt and stress increase, creating a cycle that is hard to break. A useful strategy is to divide a large task into manageable steps and to remove any distraction, such as a phone, from the work area.
-
-**The word 'manageable' in the passage is closest in meaning to \_\_\_.**
-
-A) unnecessary  
-B) possible to deal with  
-C) too expensive to afford  
-D) boring  
-E) very difficult
-
-Doğru yanıt: **B** · Değişen şık: **C**
-
-### 25. Coral reefs under threat (yds-p012-q3)
-
-> Although coral reefs cover only a tiny part of the ocean floor, they support a large share of all marine species. Corals live in partnership with algae, which provide them with food. When the water becomes too warm, corals expel these algae and turn white, a process known as bleaching. Corals can recover if temperatures return to normal, but prolonged heat may kill them. The loss of reefs would threaten the livelihood of millions of people who depend on fishing and tourism, and it would leave many coastlines less protected from storms.
-
-**The word 'prolonged' in the passage is closest in meaning to \_\_\_.**
-
-A) rare  
-B) sudden and brief  
-C) natural  
-D) long-lasting  
-E) mild
-
-Doğru yanıt: **D** · Değişen şık: **B**
-
-### 26. Birds in noisy cities (yds-p013-q1)
-
-> Birds sing to communicate, whether to attract a mate or to defend their territory. In cities, however, loud traffic noise can drown out their songs. Studies have found that some urban birds adapt by singing at a higher pitch, since most traffic noise is concentrated at low frequencies. Others sing earlier in the morning, before the roads become busy. Nevertheless, noise is a source of stress and can make it harder for birds to breed, so quieter road surfaces and green spaces may be beneficial for wildlife as well as for people.
-
-**What is the passage mainly about?**
-
-A) how city noise affects birds and how they respond  
-B) why traffic noise is increasing in cities  
-C) why birds prefer living in cities to forests  
-D) how birds find enough food for their young in busy urban areas  
-E) how engineers build quieter road surfaces
-
-Doğru yanıt: **A** · Değişen şık: **D**
-
-### 27. Antibiotic resistance (yds-p015-q2)
-
-> Antibiotics have saved millions of lives by killing the bacteria that cause infection. However, when they are used, a few bacteria that happen to be resistant may survive and multiply. Misuse makes this problem worse: doctors sometimes prescribe antibiotics unnecessarily, for example for a cold, which is caused by a virus, and in many countries they are routinely given to livestock. If resistance continues to spread, even routine surgery could become risky. Experts therefore stress the urgent need for new drugs and for better use of existing ones.
-
-**It can be inferred from the passage that taking antibiotics for a cold \_\_\_.**
-
-A) makes routine surgery much safer  
-B) is what most experts recommend  
-C) cures the virus that causes the cold within days  
-D) reduces the need for new antibiotics  
-E) does not help and may add to resistance
-
-Doğru yanıt: **E** · Değişen şık: **C**
-
-### 28. Antibiotic resistance (yds-p015-q3)
-
-> Antibiotics have saved millions of lives by killing the bacteria that cause infection. However, when they are used, a few bacteria that happen to be resistant may survive and multiply. Misuse makes this problem worse: doctors sometimes prescribe antibiotics unnecessarily, for example for a cold, which is caused by a virus, and in many countries they are routinely given to livestock. If resistance continues to spread, even routine surgery could become risky. Experts therefore stress the urgent need for new drugs and for better use of existing ones.
-
-**The word 'multiply' in the passage is closest in meaning to \_\_\_.**
-
-A) increase in number  
-B) become weaker  
-C) die  
-D) change shape and colour  
-E) move away
-
-Doğru yanıt: **A** · Değişen şık: **D**
-
-### 29. Stopping the desert (yds-p016-q3)
-
-> Desertification is the process by which fertile land gradually becomes desert. Although drought plays a role, human activities such as overgrazing and the decision to cut down trees are often the main causes. Without plants, the soil is exposed and is easily eroded by wind and rain. In some dry regions, governments have launched initiatives to restore land by planting a barrier of trees. Experience suggests that such projects work best when local residents are involved and there is a long-term commitment to caring for the trees.
-
-**The word 'restore' in the passage is closest in meaning to \_\_\_.**
-
-A) measure  
-B) bring back to a good condition  
-C) divide into several equal parts  
-D) abandon  
-E) sell
-
-Doğru yanıt: **B** · Değişen şık: **C**
-
-### 30. How clean are electric cars? (yds-p021-q3)
-
-> Electric vehicles produce no emissions from the exhaust, but making their batteries requires minerals whose mining can cause environmental damage and, in some places, involves poor labour conditions. Nevertheless, studies that consider the whole lifetime of a car generally find that electric vehicles are responsible for lower total emissions than petrol cars. The size of this advantage depends on how the electricity is generated: it is smaller where coal is burned and considerable where renewable energy is used. Battery recycling may reduce the need for new mining.
-
-**The word 'generally' in the passage is closest in meaning to \_\_\_.**
-
-A) in most cases  
-B) rarely  
-C) recently  
-D) in official documents  
-E) never
-
-Doğru yanıt: **A** · Değişen şık: **D**
-
-### 31. Melting glaciers (yds-p022-q3)
-
-> Mountain glaciers around the world are melting, and in many regions the process has accelerated in recent decades. Glaciers act as natural water towers, storing snow in winter and releasing water in summer, so millions of people depend on them for their water supply, especially during the dry season. In the short term, faster melting can increase the risk of floods, but in the long run it may lead to water shortages. Melting ice on land also contributes to rising sea levels. Some of these changes are now irreversible, but reducing emissions can still slow them.
-
-**The word 'irreversible' in the passage is closest in meaning to \_\_\_.**
-
-A) unimportant  
-B) fairly easy to prevent  
-C) temporary  
-D) surprising  
-E) impossible to undo
-
-Doğru yanıt: **E** · Değişen şık: **B**
-
-### 32. The ancient Olympic Games (yds-p023-q3)
-
-> The ancient Olympic Games were held every four years in Greece as part of a religious festival to honour the gods. Athletes from many cities competed in running races, wrestling and chariot racing. A truce was declared so that competitors and visitors could travel safely to the games. The official prize was only a wreath of olive leaves, but winners gained great fame and were often rewarded generously by their home cities. The games were eventually abolished, and the idea was revived only at the end of the nineteenth century, when the modern Olympics began.
-
-**The word 'truce' in the passage is closest in meaning to \_\_\_.**
-
-A) agreement to stop fighting  
-B) religious ceremony  
-C) journey  
-D) competition between two teams  
-E) tax
-
-Doğru yanıt: **A** · Değişen şık: **D**
-
-### 33. Building for earthquakes (yds-p025-q3)
-
-> Earthquakes themselves rarely kill people directly; most casualties occur when buildings collapse. For this reason, the quality of construction is crucial. Engineers have developed techniques that allow buildings to bend without breaking, such as flexible steel frames and foundations that absorb part of the movement. However, good regulations are useless unless they are enforced through regular inspection. Since scientists cannot predict exactly when an earthquake will occur, the best strategy is to strengthen existing buildings and to prepare the public in advance.
-
-**The word 'enforced' in the passage is closest in meaning to \_\_\_.**
-
-A) written in simple language  
-B) ignored  
-C) cancelled  
-D) discussed  
-E) made sure to be obeyed
-
-Doğru yanıt: **E** · Değişen şık: **A**
-
-### 34. Is handwriting still important? (yds-p028-q3)
-
-> In many schools, the keyboard has largely replaced the pen, and some people question whether children still need to learn handwriting. Research suggests that the skill may have advantages. Students who take notes by hand during a lecture often remember the material better than those who type on a laptop. One explanation is that typists have a tendency to copy what they hear word for word, whereas writing by hand is slower and forces students to summarise, which requires more mental effort and leads to deeper processing. Handwriting also helps young children develop fine motor skills.
-
-**The word 'summarise' in the passage is closest in meaning to \_\_\_.**
-
-A) read aloud  
-B) give the main points  
-C) repeat every word exactly  
-D) forget  
-E) translate
-
-Doğru yanıt: **B** · Değişen şık: **C**
-
-### 35. The story of vaccination (yds-p029-q3)
-
-> For centuries, smallpox was one of the most deadly diseases, and survivors were often left with scars. In parts of Asia and Africa, there was an old practice of deliberately infecting healthy people with material from a mild case to protect them. In the eighteenth century, a safer method using a related cattle disease was developed, which led to the first vaccine. A global campaign eventually eradicated smallpox in the twentieth century. Today, however, vaccine hesitancy has allowed outbreaks of some diseases to reappear in several countries.
-
-**The word 'eradicated' in the passage is closest in meaning to \_\_\_.**
-
-A) completely removed  
-B) spread  
-C) studied in great detail  
-D) weakened  
-E) described
-
-Doğru yanıt: **A** · Değişen şık: **C**
-
-### 36. Loneliness in later life (yds-p030-q1)
-
-> Loneliness is not the same as being alone. Researchers distinguish between social isolation, which can be measured objectively, and loneliness, a subjective feeling that can affect people even when they are surrounded by others. Chronic loneliness has been associated with higher blood pressure, depression and an increased risk of dementia. Older people are particularly at risk after retirement or bereavement. Some local schemes, in which volunteers make regular visits or phone calls, aim to increase social contact. Such simple measures can make a real difference to wellbeing.
-
-**What is the passage mainly about?**
-
-A) why loneliness and social isolation mean exactly the same thing  
-B) how doctors measure the blood pressure of older patients who live alone at home  
-C) why older people prefer to live alone after they have retired  
-D) what loneliness is, how it affects health, and how it can be reduced  
-E) why retirement usually protects people's health and wellbeing
-
-Doğru yanıt: **D** · Değişen şık: **B**
-
-### 37. Loneliness in later life (yds-p030-q3)
-
-> Loneliness is not the same as being alone. Researchers distinguish between social isolation, which can be measured objectively, and loneliness, a subjective feeling that can affect people even when they are surrounded by others. Chronic loneliness has been associated with higher blood pressure, depression and an increased risk of dementia. Older people are particularly at risk after retirement or bereavement. Some local schemes, in which volunteers make regular visits or phone calls, aim to increase social contact. Such simple measures can make a real difference to wellbeing.
-
-**The word 'subjective' in the passage is closest in meaning to \_\_\_.**
-
-A) easy to measure with a machine  
-B) permanent  
-C) rare  
-D) physical  
-E) based on personal feelings
-
-Doğru yanıt: **E** · Değişen şık: **A**
-
-### 38. Why do we laugh? (yds-p033-q3)
-
-> Most laughter does not follow jokes. Studies of ordinary conversation show that people usually laugh at comments that are not particularly funny, which suggests that laughter is primarily a social signal that strengthens bonds between people. It is also highly contagious: we are far more likely to laugh with a companion than alone. Other primates make similar sounds during play, so laughter probably predates language. Laughing may reduce tension and trigger the release of endorphins, which can even raise the pain threshold.
-
-**The word 'contagious' in the passage is closest in meaning to \_\_\_.**
-
-A) rare  
-B) easily spread to others  
-C) loud  
-D) dangerous for older people  
-E) false
+A) strict  
+B) mild  
+C) costly  
+D) lengthy  
+E) recent
 
 Doğru yanıt: **B** · Değişen şık: **D**
 
-### 39. Fast and slow languages (yds-p035-q2)
-
-> Some languages, such as Spanish or Japanese, seem to be spoken much faster than others. Researchers who measured the number of syllables per second confirmed that speakers of these languages do talk faster. However, their syllables carry less information each, while languages with information-dense syllables are spoken more slowly. The two factors compensate for each other, so all the languages studied convey information at a roughly similar rate. This surprisingly universal pattern may reflect cognitive constraints on how quickly the human brain can process speech, and a trade-off between speed and efficiency.
-
-**It can be inferred from the passage that a language spoken very quickly \_\_\_.**
-
-A) is not limited by the constraints of the human brain  
-B) usually conveys more information than a slow one  
-C) does not necessarily communicate more information per second  
-D) is much harder for the human brain to process than a slow one  
-E) has more information in each of its syllables
-
-Doğru yanıt: **C** · Değişen şık: **D**
-
-### 40. The rise of wind power (yds-p037-q3)
-
-> The cost of electricity from wind turbines has fallen sharply, and in many places wind power is now competitive with fossil fuels. Like other renewable sources, however, it is intermittent: turbines produce electricity only when the wind blows. To keep the grid stable, energy companies need ways to store surplus power or to import it from other regions. Some residents also object to turbines because they change the landscape, which is one reason why more offshore wind farms are being built.
-
-**The word 'intermittent' in the passage is closest in meaning to \_\_\_.**
-
-A) dangerous  
-B) cheap  
-C) extremely powerful  
-D) permanent  
-E) not continuous
-
-Doğru yanıt: **E** · Değişen şık: **C**
-
-### 41. Old and new technologies (yds-p048-q1)
-
-> Every innovative technology eventually becomes obsolete. The invention of the smartphone, for example, superseded many separate devices, because a single versatile machine could replace a camera, a map and a music player. Older equipment often seems cumbersome by comparison, and new software may be incompatible with it. Companies unveil sophisticated products every year, and features that were once a breakthrough soon become ubiquitous. Yet many devices are replaced long before their capability has been fully utilised, which adds to the growing problem of electronic rubbish.
-
-**What is the passage mainly about?**
-
-A) the environmental cost of throwing away electronic rubbish  
-B) how the first smartphone came to be invented  
-C) how companies decide which products to unveil  
-D) why older equipment is hard to use today  
-E) how new technologies replace older ones and spread
-
-Doğru yanıt: **E** · Değişen şık: **A**
-
-### 42. How muscles respond to exercise (yds-p052-q1)
-
-> Regular exercise can transform the body within a few months. Intensive training stimulates muscles to grow stronger, and it can enhance the heart's ability to pump blood. Without activity, by contrast, strength diminishes and joints may deteriorate. In older adults, muscle mass naturally dwindles, but even light training can partly rejuvenate the body, because small gains accumulate over time. However, trainers warn against trying to escalate the effort too quickly, since this can magnify the risk of injury. It is better to alter a programme step by step, modify any exercise that causes pain and augment the load gradually, which can also heighten motivation.
-
-**What is the passage mainly about?**
-
-A) why muscle mass dwindles as people grow older  
-B) how trainers treat injuries caused by sport  
-C) how intensive training improves the heart more than gentle exercise  
-D) how exercise changes the body and how to train safely  
-E) why motivation is the key to regular exercise
-
-Doğru yanıt: **D** · Değişen şık: **C**
-
-### 43. Why language is hard to understand (yds-p053-q1)
+### 24. Why language is hard to understand (yds-p053-q1)
 
 > Language is full of ambiguity. A word such as 'bank' can denote very different things, and readers must infer the intended sense from the context. Some messages are explicit, while others are implicit and must be read between the lines. When a text is vague, its meaning obscure or its style opaque, people may interpret it in several ways. Abstract ideas are especially difficult, so good writers illustrate a notion with an example or an analogy. A well-known paradox, the sentence 'This statement is false', shows how language can trap us, which is why contracts state their rules explicitly.
 
@@ -604,76 +340,20 @@ A) how a famous paradox shows the limits of logic
 B) why meaning is often unclear and how writers help readers  
 C) the difference between abstract and concrete ideas  
 D) why contracts must state their rules explicitly  
-E) how readers learn to infer the sense of difficult words like 'bank'
+E) how readers learn to infer the sense of everyday words like 'bank'
 
 Doğru yanıt: **B** · Değişen şık: **E**
 
-### 44. Choosing a site for a hospital (yds-p054-q3)
+### 25. Writing up a research project (yds-p070-q3)
 
-> Deciding where to build a new hospital is a classic dilemma for planners. They assess several sites against a clear criterion, such as travel time for patients, and appraise the cost of each. A feasibility study then examines whether the project is viable, and experts try to gauge future demand. The optimal site is not always the cheapest one. Because public money is involved, every decision faces close scrutiny, and journalists scrutinise the rationale behind it. Choices that seem arbitrary damage trust, so officials must explain why one site is deemed better than another; local opinion can also be decisive, and strong objections may warrant a second review.
+> After researchers conceive an idea for a project, they must justify it in a proposal that they submit to a funding body. The study is then conducted according to a precise schedule, and the results are evaluated carefully. In the final report, authors should acknowledge the limitations of their work and avoid any deliberate attempt to exaggerate its importance. A superficial analysis may lead to a hasty conclusion, whereas careful work can resolve earlier disagreements. Clear writing facilitates communication with other scientists, and reviewers look for tangible evidence that the findings are sound.
 
-**The word 'arbitrary' in the passage is closest in meaning to \_\_\_.**
+**The word 'superficial' in the passage is closest in meaning to \_\_\_.**
 
-A) based on no clear reason  
-B) very expensive  
-C) made in secret by a few people  
-D) carefully calculated  
-E) approved by everyone
+A) shallow  
+B) official  
+C) expensive  
+D) thorough  
+E) original
 
 Doğru yanıt: **A** · Değişen şık: **C**
-
-### 45. How forests recover from fire (yds-p057-q1)
-
-> After an intense wildfire, the damage to a forest is immediately apparent, and the blackened trees are conspicuous from far away. Yet the differences in how ecosystems recover are enormous. Some are surprisingly robust: within a few years, vigorous new growth is evident, and certain trees even need fire to release their seeds. Others are fragile, and the effects of a single fire can be profound and long-lasting. Recovery is most pronounced where the soil remains healthy, while a feeble seedling on damaged soil often dies. One notable finding concerns the immense significance of animals that spread seeds: without them, even resilient forests struggle to recover.
-
-**What is the passage mainly about?**
-
-A) why blackened trees can be seen from far away after a forest fire  
-B) why some trees need fire to release their seeds  
-C) how animals spread seeds through burnt forests  
-D) why forests differ in how well they recover after fire  
-E) how wildfires damage the soil of a forest
-
-Doğru yanıt: **D** · Değişen şık: **A**
-
-### 46. Becoming a musician (yds-p060-q3)
-
-> Becoming a professional musician is an arduous endeavour. Students often devote several hours a day to practice, and many dedicate their whole youth to a single instrument. The task can seem daunting, and the incessant repetition of scales tests the zeal of even the most fervent beginner. Those who thrive tend to be persistent: they endure failure, strive to improve their weak points and pursue clear goals. Few ever attain fame, but many accomplish something more valuable, namely a lifelong ability to enjoy music and share it with others.
-
-**The word 'daunting' in the passage is closest in meaning to \_\_\_.**
-
-A) cheap and easy  
-B) frightening and difficult  
-C) short and simple  
-D) pleasant and relaxing  
-E) new and extremely exciting
-
-Doğru yanıt: **B** · Değişen şık: **E**
-
-### 47. Fighting a widespread disease (yds-p066-q3)
-
-> In some regions, a disease carried by mosquitoes is so widespread that almost every family has been affected. Where poverty is pervasive, the plight of patients is especially serious, and infection remains prevalent among children. Crowded housing and poor drainage exacerbate the problem, while the proliferation of resistant insects makes old methods less effective. To tackle the disease, health authorities implement a comprehensive programme that incorporates bed nets, spraying and early treatment. Volunteers undertake home visits to ensure that every eligible family receives a net. When infections become rampant, the disease can inflict heavy costs on local economies, because sick adults cannot work.
-
-**The word 'rampant' in the passage is closest in meaning to \_\_\_.**
-
-A) limited to children  
-B) carefully monitored  
-C) spreading out of control  
-D) easily treated with medicine  
-E) slowly disappearing
-
-Doğru yanıt: **C** · Değişen şık: **D**
-
-### 48. Language and identity (yds-p069-q3)
-
-> For many communities, language does more than represent ideas; it constitutes a central part of their identity. Minority groups may embrace their language to foster belonging and adhere to traditions with parallels in nearby cultures. Older speakers lament that the young speak it poorly, and emigrants yearn for the sounds of home. In some states, a minority language enjoys only nominal recognition: it is official on paper, but the scope of its use is narrow. Pride in the language may manifest itself in festivals and songs, while radical groups demand that the region become a separate political entity. The borders of a language seldom correspond to those of a country, and a single nation may encompass many linguistic groups.
-
-**The word 'nominal' in the passage is closest in meaning to \_\_\_.**
-
-A) carefully planned  
-B) legally required for everyone  
-C) newly invented  
-D) existing in name only  
-E) widely respected
-
-Doğru yanıt: **D** · Değişen şık: **B**

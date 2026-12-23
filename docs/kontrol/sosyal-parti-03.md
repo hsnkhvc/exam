@@ -352,7 +352,7 @@ Açıklama: Otomatik kayıt olmadığında katılım çok daha düşüktür; bir
 - B) emotional
 - C) generous
 - D) careless
-- E) lazy
+- E) impatient
 
 Açıklama: 'people are rational' insanlar mantıklı, akılcıdır demektir.
 

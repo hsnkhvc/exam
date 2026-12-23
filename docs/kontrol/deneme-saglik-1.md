@@ -454,7 +454,7 @@ E) Whether this drug works in the long term has already been established.
 
 **52.** Sigarayı bırakan kişilerde kalp krizi riski, birkaç yıl içinde hiç sigara içmemiş olanlarınkine yaklaşır.
 
-A) In people who quit smoking, the risk of a heart attack approaches that of people who have never smoked within a few years.  
+A) Within a few years, the heart attack risk of people who quit smoking approaches that of people who have never smoked.  
 B) People who have never smoked have the same heart attack risk as smokers for a few years.  
 C) Unless they quit smoking within a few years, people's risk of a heart attack doubles.  
 D) The risk of a heart attack drops immediately in people who quit smoking, but it never approaches that of non-smokers.  

@@ -220,7 +220,7 @@ Açıklama: Belirli bir eşiğin üstünde istihdama zarar verebilir; büyük bi
 - A) limit ✅
 - B) method
 - C) reward
-- D) tax
+- D) penalty
 - E) agreement
 
 Açıklama: 'above a certain threshold' belirli bir sınırın üstünde demektir.

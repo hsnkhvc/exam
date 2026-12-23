@@ -196,7 +196,7 @@ Açıklama: Plasebo da iyileşme sağlayabildiğinden, karşılaştırma olmadan
 
 **☐ yds-p010-q3 (baglam)** The word 'trigger' in the passage is closest in meaning to ___.
 
-- A) hide
+- A) conceal
 - B) cause ✅
 - C) prevent
 - D) measure

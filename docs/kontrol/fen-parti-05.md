@@ -232,7 +232,7 @@ Açıklama: Sürecin temel sorunlarından biri çok enerji tüketmesidir; daha a
 - B) studies
 - C) reduces as much as possible ✅
 - D) increases
-- E) measures
+- E) measures with great accuracy
 
 Açıklama: 'minimises its impact' etkisini en aza indirir demektir.
 
@@ -272,7 +272,7 @@ Açıklama: Mars'ta atmosferin sıyrılmış gibi görünmesi, güçlü bir many
 
 - A) absorbing
 - B) attracting
-- C) heating
+- C) heating rapidly
 - D) turning aside ✅
 - E) creating
 
@@ -314,7 +314,7 @@ Açıklama: Gecikme uzaklığa göre belirlenir; yankı ne kadar geç dönerse c
 
 - A) stop
 - B) be reflected ✅
-- C) disappear
+- C) disappear completely
 - D) grow louder
 - E) slow down
 
@@ -400,7 +400,7 @@ Açıklama: Denizin aniden çekilmesi doğal bir uyarı işaretidir; insanlar h�
 - B) alone
 - C) without being seen ✅
 - D) very slowly
-- E) dangerously
+- E) at a dangerous speed
 
 Açıklama: 'pass unnoticed' fark edilmeden geçmek demektir.
 

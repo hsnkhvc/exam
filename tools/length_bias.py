@@ -22,7 +22,7 @@ def questions(path):
         if isinstance(x, dict):
             a = next((x[k] for k in ("answerIndex", "answer") if isinstance(x.get(k), int)), None)
             if isinstance(x.get("options"), list) and a is not None:
-                yield x.get("type", "soru"), x.get("id", ""), x.get("text", x.get("prompt", "")), x["options"], a, x
+                yield x.get("kind", "soru"), x.get("id", ""), x.get("text", x.get("prompt", "")), x["options"], a, x
             for v in x.values():
                 yield from walk(v)
         elif isinstance(x, list):

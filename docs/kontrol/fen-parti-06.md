@@ -314,7 +314,7 @@ Açıklama: Sinyaller dakikalarca gecikir; aracı anlık olarak Dünya'dan yöne
 
 - A) send
 - B) collect
-- C) clean
+- C) clean and store safely
 - D) study carefully ✅
 - E) destroy
 
@@ -355,7 +355,7 @@ Açıklama: Kuraklık ormanları yakıta dönüştürür; kuru malzemeyi temizle
 **☐ fen-p041-q3 (baglam)** The word 'ignite' in the passage is closest in meaning to ___.
 
 - A) cool down
-- B) grow
+- B) grow back quickly
 - C) disappear
 - D) catch fire ✅
 - E) dry out
@@ -397,7 +397,7 @@ Açıklama: Kayıt dışı işlemede işçiler zehirli dumanlar solur; bu sağl�
 **☐ fen-p042-q3 (baglam)** The word 'dismantle' in the passage is closest in meaning to ___.
 
 - A) sell
-- B) charge
+- B) charge quickly
 - C) build
 - D) take apart ✅
 - E) repair

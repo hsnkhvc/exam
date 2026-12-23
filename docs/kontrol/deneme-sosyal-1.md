@@ -733,7 +733,7 @@ E) V
 | 11 | B | Tüketiciye yarar ile eşitsizlik artışı karşıtlık kurar: however. |
 | 12 | A | “As” burada “-dıkça” anlamında: nüfus yaşlandıkça baskı artacak. |
 | 13 | A | Kişiyi niteleyen ve yan cümlede özne olan ilgi zamiri: who. |
-| 14 | B | be asked to do: -mesi istenmek; “rather than” sonrasında burada ulaç (reading) kullanılmış. |
+| 14 | B | be asked to do: -mesi istenmek; “rather than” sonrasında burada ulaç (reading) seçilmiş; yalın fiil (read) de kullanılabilirdi. |
 | 15 | A | Şehir yıkılır (edilgen) ve geçmişte belirli bir zamanda: was destroyed. |
 | 16 | B | “by social pressure” edilgen yapı ister: kararlar etkilenir. |
 | 17 | C | not as … as: … kadar … değil. |

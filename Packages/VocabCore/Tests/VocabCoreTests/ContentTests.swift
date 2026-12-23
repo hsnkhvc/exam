@@ -30,6 +30,11 @@ final class ContentTests: XCTestCase {
         for section in ExamSection.allCases {
             let items = lib.questions(in: section).map { (options: $0.options, answer: $0.answerIndex) }
             XCTAssertLessThan(AnswerLength.longestShare(items), 0.3, section.rawValue)
+            // Türler ayrı ayrı da dengeli olmalı: toplam oran, tek bir türdeki ipucunu gizleyebilir.
+            for kind in [QuestionKind.mainIdea, .inference, .context] {
+                let ofKind = lib.questions(in: section).filter { $0.kind == kind }.map { (options: $0.options, answer: $0.answerIndex) }
+                XCTAssertLessThan(AnswerLength.longestShare(ofKind), 0.3, "\(section.rawValue) \(kind.rawValue)")
+            }
         }
         XCTAssertEqual(AnswerLength.longestShare([(options: ["a", "bbb"], answer: 1), (options: ["aa", "bb"], answer: 0)]), 0.5)
     }

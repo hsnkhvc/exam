@@ -73,7 +73,7 @@
           "Long-term use of this drug is unsafe, although this has not been officially announced."],
     "e": "“güvenli olup olmadığı” = whether … is safe; “henüz bilinmiyor” = it is not yet known."},
    {"q": "Sigarayı bırakan kişilerde kalp krizi riski, birkaç yıl içinde hiç sigara içmemiş olanlarınkine yaklaşır.",
-    "o": ["In people who quit smoking, the risk of a heart attack approaches that of people who have never smoked within a few years.",
+    "o": ["Within a few years, the heart attack risk of people who quit smoking approaches that of people who have never smoked.",
           "People who have never smoked have the same heart attack risk as smokers for a few years.",
           "Within a few years of quitting smoking, people's risk of a heart attack becomes lower than that of those who have never smoked.",
           "The risk of a heart attack drops immediately in people who quit smoking, but it never approaches that of non-smokers.",

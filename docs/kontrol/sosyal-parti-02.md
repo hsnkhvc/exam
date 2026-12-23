@@ -188,7 +188,7 @@ Açıklama: "Smashed" sözcüğü tahminleri ve anıları değiştirdi; sorunun 
 **☐ sos-p009-q3 (baglam)** The word 'reconstructed' in the passage is closest in meaning to ___.
 
 - A) recorded
-- B) deleted
+- B) completely erased
 - C) copied exactly
 - D) rebuilt ✅
 - E) forgotten
@@ -232,7 +232,7 @@ Açıklama: Matbaa yazarların onay olmadan geniş kitleye ulaşmasını sağlad
 - A) be printed
 - B) spread ✅
 - C) be banned
-- D) change
+- D) be changed
 - E) disappear
 
 Açıklama: 'new ideas could circulate' yeni fikirler yayılabilirdi demektir.
@@ -305,7 +305,7 @@ Açıklama: Metin yaşamın ilk yıllarının neden önemli olduğunu ve erken e
 
 - A) usually closes the gap between children
 - B) is what most economists now recommend
-- C) is the most effective approach available to schools
+- C) is far more effective than any help given before school
 - D) may be less effective than helping them earlier ✅
 - E) costs much more than preschool programmes do
 

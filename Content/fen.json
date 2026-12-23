@@ -22884,7 +22884,7 @@
       "options": [
         "all the time",
         "rarely",
-        "once",
+        "only once a year",
         "slowly",
         "suddenly"
       ],
@@ -23177,7 +23177,7 @@
       "text": "The word 'countless' in the passage is closest in meaning to ___.",
       "options": [
         "very few",
-        "very bright",
+        "too bright to look at",
         "too many to count",
         "identical",
         "invisible"
@@ -23326,7 +23326,7 @@
         "attract",
         "force out",
         "feed",
-        "protect",
+        "protect from harm",
         "grow"
       ],
       "answer": 1,
@@ -23571,7 +23571,7 @@
         "cheap",
         "light",
         "long-lasting",
-        "soft",
+        "soft and flexible",
         "colourful"
       ],
       "answer": 2,
@@ -23716,7 +23716,7 @@
       "text": "The word 'collapse' in the passage is closest in meaning to ___.",
       "options": [
         "fall in on itself",
-        "shine brightly",
+        "shine more brightly than before",
         "cool slowly",
         "move away",
         "grow larger"
@@ -23862,7 +23862,7 @@
       "paragraph": "fen-p026",
       "text": "The word 'scatter' in the passage is closest in meaning to ___.",
       "options": [
-        "absorb completely",
+        "absorb completely and store as heat",
         "slow down",
         "spread in many directions",
         "create",
@@ -24111,7 +24111,7 @@
         "studies",
         "reduces as much as possible",
         "increases",
-        "measures"
+        "measures with great accuracy"
       ],
       "answer": 2,
       "explanation": "'minimises its impact' etkisini en aza indirir demektir.",
@@ -24158,7 +24158,7 @@
       "options": [
         "absorbing",
         "attracting",
-        "heating",
+        "heating rapidly",
         "turning aside",
         "creating"
       ],
@@ -24207,7 +24207,7 @@
       "options": [
         "stop",
         "be reflected",
-        "disappear",
+        "disappear completely",
         "grow louder",
         "slow down"
       ],
@@ -24307,7 +24307,7 @@
         "alone",
         "without being seen",
         "very slowly",
-        "dangerously"
+        "at a dangerous speed"
       ],
       "answer": 2,
       "explanation": "'pass unnoticed' fark edilmeden geçmek demektir.",
@@ -24550,7 +24550,7 @@
       "options": [
         "send",
         "collect",
-        "clean",
+        "clean and store safely",
         "study carefully",
         "destroy"
       ],
@@ -24598,7 +24598,7 @@
       "text": "The word 'ignite' in the passage is closest in meaning to ___.",
       "options": [
         "cool down",
-        "grow",
+        "grow back quickly",
         "disappear",
         "catch fire",
         "dry out"
@@ -24647,7 +24647,7 @@
       "text": "The word 'dismantle' in the passage is closest in meaning to ___.",
       "options": [
         "sell",
-        "charge",
+        "charge quickly",
         "build",
         "take apart",
         "repair"

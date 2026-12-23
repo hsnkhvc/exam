@@ -147,7 +147,7 @@ Açıklama: Resifler deniz türlerinin yaklaşık dörtte birine ev sahipliği y
 - A) attract
 - B) force out ✅
 - C) feed
-- D) protect
+- D) protect from harm
 - E) grow
 
 Açıklama: 'expel the algae' algleri dışarı atmak demektir.
@@ -357,7 +357,7 @@ Açıklama: Etkileri hâlâ belirsiz olduğuna göre daha fazla araştırma gere
 - A) cheap
 - B) light
 - C) long-lasting ✅
-- D) soft
+- D) soft and flexible
 - E) colourful
 
 Açıklama: 'plastic is durable' plastik dayanıklıdır, uzun ömürlüdür demektir.
