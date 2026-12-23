@@ -30,8 +30,14 @@ extension SyncMerge {
     /// Bitişik ya da örtüşen serileri tek seride toplar: iPhone'da dün biten 10 günlük seri ile iPad'de
     /// bugün başlayan 1 günlük seri 11 gün eder.
     public static func mergeStreaks(_ streaks: [StreakState]) -> StreakState {
-        let runs = streaks.compactMap { s in s.lastCompletedDay.map { (last: $0, count: max(s.count, 0)) } }
-            .sorted { $0.last == $1.last ? $0.count > $1.count : $0.last > $1.last }
+        var runs: [(last: Day, count: Int)] = []
+        for s in streaks {
+            if let last = s.lastCompletedDay { runs.append((last: last, count: max(s.count, 0))) }
+        }
+        runs.sort { a, b in
+            if a.last == b.last { return a.count > b.count }
+            return a.last > b.last
+        }
         guard let latest = runs.first else { return StreakState() }
         var start = latest.last.adding(days: 1 - latest.count)
         for run in runs.dropFirst() where run.count > 0 && run.last >= start.adding(days: -1) {
@@ -48,7 +54,10 @@ extension SyncMerge {
     }
 
     private static func tieKey(_ s: SettingsSnapshot) -> String {
-        [s.activeSection, s.streak.lastCompletedDay?.iso ?? "", String(format: "%06d", s.streak.count),
-         "\(s.reminderEnabled)", String(format: "%02d:%02d", s.reminderHour, s.reminderMinute)].joined(separator: "|")
+        let day: String = s.streak.lastCompletedDay?.iso ?? ""
+        let count: String = String(format: "%06d", s.streak.count)
+        let time: String = String(format: "%02d:%02d", s.reminderHour, s.reminderMinute)
+        let parts: [String] = [s.activeSection, day, count, String(s.reminderEnabled), time]
+        return parts.joined(separator: "|")
     }
 }
